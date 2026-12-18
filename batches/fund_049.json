@@ -1,0 +1,356 @@
+{
+ "5431": {
+  "a": 0,
+  "x": "A falling heart rate (126 to 100 bpm) shows the body no longer needs to compensate as hard, so perfusion is improving. A lower systolic BP is worse, and a small amount of dark, concentrated urine suggests ongoing poor renal perfusion.",
+  "xa": "نزول النبض من 126 إلى 100 يدل على تحسن التروية (perfusion)."
+ },
+ "5432": {
+  "x": "Pulseless VF is a shockable rhythm, and early defibrillation is the single most effective treatment when a defibrillator is available. CPR is done until the shock is ready, and epinephrine comes later.",
+  "xa": "الرجفان البطيني بدون نبض (VF) علاجه الأول الصدمة الكهربائية (defibrillation)."
+ },
+ "5433": {
+  "x": "Blood pooling behind the neck dressing signals active hemorrhage that can compress the airway, so it needs immediate action. Mild sore throat, hoarseness and some swallowing discomfort are common after thyroidectomy.",
+  "xa": "بعد عملية الغدة الدرقية، النزيف خلف الرقبة خطير لأنه يضغط على مجرى الهواء."
+ },
+ "5434": {
+  "x": "Cardiac catheterization with angiography shows the coronary arteries and locates narrowing or blockage. It is not used to measure temperature, hearing or only for pacing.",
+  "xa": "قسطرة القلب تكشف تضيق أو انسداد الشرايين التاجية (coronary arteries)."
+ },
+ "5435": {
+  "x": "Pain under a cast may signal impaired circulation or compartment syndrome, so the nurse checks distal pulses first to confirm blood flow. Color, capillary refill and temperature are also part of the neurovascular check.",
+  "xa": "عند ألم تحت الجبس نفحص النبض الطرفي (pedal pulse) أولاً للتأكد من الدورة الدموية."
+ },
+ "5437": {
+  "x": "A complete wound assessment records size, depth, color of the wound bed and the type and amount of drainage. Looking at only one feature misses important information.",
+  "xa": "تقييم الجرح يشمل الحجم والعمق واللون والإفرازات (drainage)."
+ },
+ "5438": {
+  "x": "A difference in pulses or BP between the arms suggests aortic dissection or injury affecting blood flow to the branches. The other findings are non-specific.",
+  "xa": "اختلاف النبض بين الذراعين علامة خطيرة لإصابة الشريان الأبهر (aorta)."
+ },
+ "5439": {
+  "x": "Arterial PO₂ (PaO₂) directly measures oxygen dissolved in arterial blood and is the most accurate indicator of oxygenation. PCO₂ reflects ventilation, and HR/RR are indirect.",
+  "xa": "أدق مؤشر للأكسجين في الدم هو PaO₂ في غازات الدم."
+ },
+ "5440": {
+  "x": "Pulse pressure is systolic minus diastolic: 134 − 80 = 54 mmHg.",
+  "xa": "ضغط النبض = الانقباضي − الانبساطي = 134 − 80 = 54."
+ },
+ "5441": {
+  "x": "When burns cover the arms and other peripheral sites, the apical pulse taken with a stethoscope is the most reliable and accessible way to count the heart rate.",
+  "xa": "إذا كانت الحروق على الأطراف نقيس النبض القمي (apical pulse)."
+ },
+ "5443": {
+  "x": "Cyanotic nails and cold extremities suggest poor oxygenation or perfusion, so respiratory status and SpO₂ are checked first. Temperature, pain and height are not the priority.",
+  "xa": "زرقة الأظافر تعني نقص أكسجين، فنقيس التنفس والتشبع (SpO₂) أولاً."
+ },
+ "5444": {
+  "x": "Edema is assessed by inspecting for swelling and palpating (pressing) to check pitting and its depth. Percussion and auscultation do not help assess peripheral edema.",
+  "xa": "الوذمة (edema) نقيّمها بالنظر (inspection) والجس (palpation)."
+ },
+ "5445": {
+  "x": "BP is the key vital sign after a stroke because both high and low pressures affect brain perfusion and the risk of more bleeding or ischemia.",
+  "xa": "بعد الجلطة الدماغية أهم علامة نراقبها ضغط الدم (BP)."
+ },
+ "5446": {
+  "x": "Inspiratory stridor after extubation means laryngeal edema or spasm narrowing the upper airway, which can quickly become complete obstruction. The other findings are expected or minor.",
+  "xa": "الصرير (stridor) بعد نزع أنبوب التنفس علامة انسداد مجرى الهواء ويحتاج تدخل فوري."
+ },
+ "5447": {
+  "x": "Low BP with rising pulse after tonsillectomy suggests hemorrhage; blood often trickles down the back of the throat and is swallowed, so the nurse checks there for bleeding. Fluids, waiting or analgesia would delay action.",
+  "xa": "هبوط الضغط وارتفاع النبض بعد استئصال اللوزتين يعني نزيف، فنفحص الخلف بحثاً عن الدم."
+ },
+ "5448": {
+  "x": "TPN has a high dextrose content, so hyperglycemia is the main early risk and blood glucose must be checked regularly. The other assessments are unrelated.",
+  "xa": "مع التغذية الوريدية (TPN) نراقب سكر الدم لأنها غنية بالجلوكوز."
+ },
+ "5449": {
+  "x": "A regular, narrow-QRS tachycardia around 180 bpm is typical of SVT. Sinus tachycardia is usually slower, AF is irregular, and VT has wide complexes.",
+  "xa": "تسرع منتظم وضيق QRS بمعدل 180 هو SVT."
+ },
+ "5450": {
+  "x": "Protein in the urine points to kidney damage, often linked to hypertension (or pre-eclampsia in pregnancy), so BP is monitored.",
+  "xa": "وجود بروتين في البول (proteinuria) يستدعي مراقبة ضغط الدم."
+ },
+ "5451": {
+  "x": "Morphine is an opioid that depresses the respiratory center, so respiratory rate is the priority assessment.",
+  "xa": "المورفين يثبط التنفس، فنراقب معدل التنفس (RR)."
+ },
+ "5453": {
+  "x": "Tremors make peripheral pulses hard to feel accurately, so the apical pulse with a stethoscope gives a reliable count.",
+  "xa": "مع الرجفة (tremors) نقيس النبض القمي (apical) لأنه أدق."
+ },
+ "5454": {
+  "x": "If peripheral pulses cannot be palpated, the apical pulse is auscultated over the heart to count the rate.",
+  "xa": "إذا صعب جس النبض الطرفي نقيس النبض القمي (apical pulse)."
+ },
+ "5455": {
+  "x": "Restraints can cut off circulation, so the nurse first checks the pulse distal to the restraint to confirm blood flow; skin and other checks follow.",
+  "xa": "مع المقيّدات (restraints) نتأكد أولاً من الدورة الدموية بفحص النبض."
+ },
+ "5456": {
+  "x": "Peripheral cyanosis is commonly caused by cold, which constricts peripheral vessels and slows blood flow to the extremities.",
+  "xa": "الزرقة الطرفية (peripheral cyanosis) سببها الشائع البرد."
+ },
+ "5457": {
+  "x": "Urine output of at least 30 mL/hour shows the kidneys are well perfused, which is a good indicator of overall tissue perfusion.",
+  "xa": "إخراج بول 30 مل/ساعة أو أكثر يدل على تروية جيدة للأنسجة."
+ },
+ "5458": {
+  "x": "Low calcium increases nerve and muscle excitability, causing twitching, tetany, and positive Chvostek and Trousseau signs. Hyporeflexia and a negative Trousseau sign are the opposite.",
+  "xa": "نقص الكالسيوم يسبب تشنجات ورعشة عضلية (tetany)."
+ },
+ "5459": {
+  "x": "Alcoholic ketoacidosis produces ketones, causing an anion-gap metabolic acidosis, usually with normal or only mildly low glucose.",
+  "xa": "الحماض الكيتوني الكحولي (AKA) يسبب حماض استقلابي (metabolic acidosis)."
+ },
+ "5460": {
+  "x": "Nephrotic syndrome causes heavy protein loss and low albumin, so fluid leaks into tissues; periorbital edema is often the first sign, followed by generalized edema and ascites.",
+  "xa": "أول علامة في المتلازمة الكلوية (nephrotic) تورم حول العين."
+ },
+ "5462": {
+  "x": "An inguinal hernia appears as a groin bulge that gets bigger when abdominal pressure rises, such as with coughing or straining.",
+  "xa": "الفتق الإربي (inguinal hernia) انتفاخ بالمنطقة يزيد مع الكحة أو الحزق."
+ },
+ "5463": {
+  "x": "Pulseless VT is treated like cardiac arrest: start CPR right away and defibrillate as soon as possible. Oxygen alone, atropine or checking BP waste time.",
+  "xa": "VT بدون نبض = توقف قلب، نبدأ الإنعاش (CPR) فوراً."
+ },
+ "5465": {
+  "x": "High Fowler's position is wrong in hypovolemic shock because it lowers venous return and BP; the patient should lie flat with legs raised. The other actions are appropriate.",
+  "xa": "في صدمة نقص الحجم لا نجلس المريض (High Fowler)، بل نمدده ونرفع الرجلين."
+ },
+ "5467": {
+  "x": "Pulseless VT is a cardiac arrest, so chest compressions start at once, followed by defibrillation (not synchronized cardioversion, which is for VT with a pulse).",
+  "xa": "VT بدون نبض: نبدأ الضغطات (CPR) فوراً."
+ },
+ "5468": {
+  "x": "Anticoagulants raise the risk of internal bleeding, and a falling BP is a key sign of blood loss, so BP is closely monitored along with pulse.",
+  "xa": "مع مميعات الدم نراقب ضغط الدم لاكتشاف النزيف الداخلي."
+ },
+ "5469": {
+  "x": "Oxygen is given to keep tissues supplied with oxygen and prevent hypoxia and organ damage. It does not treat pain, raise BP or aid digestion.",
+  "xa": "الأكسجين يُعطى لمنع نقص الأكسجين في الأنسجة (hypoxia)."
+ },
+ "5471": {
+  "x": "TPN contains concentrated glucose, so blood glucose is monitored to detect hyperglycemia (and hypoglycemia if it is stopped suddenly).",
+  "xa": "مع TPN نراقب سكر الدم أولاً."
+ },
+ "5472": {
+  "x": "Bleeding is the main complication of anticoagulants, and changes in BP help detect blood loss; a falling BP with rising pulse should be reported at once.",
+  "xa": "مع مميعات الدم نراقب ضغط الدم لكشف النزيف مبكراً."
+ },
+ "5473": {
+  "o": [
+   "Verify tube placement (gastric aspirate pH) before feeding",
+   "Keep the patient flat (supine) during feeding",
+   "Check tube placement by auscultation only",
+   "Give the feeding rapidly to save time"
+  ],
+  "x": "Before any enteral feeding the nurse confirms the tube is in the stomach (aspirate pH, or X-ray initially) to prevent aspiration. Auscultation alone is unreliable, and lying flat or rapid feeding raises aspiration risk.",
+  "xa": "قبل التغذية بالأنبوب نتأكد من مكانه (pH أو أشعة) لمنع الشفط (aspiration)."
+ },
+ "5474": {
+  "x": "After an MI, changes in BP (especially a drop) may signal complications such as cardiogenic shock, heart failure or dysrhythmias. Mild fatigue, low appetite and dry skin are not urgent.",
+  "xa": "بعد الجلطة القلبية تغيّر ضغط الدم قد يدل على مضاعفات خطيرة."
+ },
+ "5475": {
+  "x": "After heart surgery, falling urine output usually reflects reduced cardiac output and lower renal perfusion. Overhydration would raise output, and 30 mL/hr is not yet renal failure.",
+  "xa": "قلة البول بعد عملية القلب تدل على نقص النتاج القلبي (cardiac output)."
+ },
+ "5476": {
+  "x": "Hypotension and tachycardia after tonsillectomy suggest bleeding, so the nurse checks the back of the throat for blood first. Analgesics or fluids would delay detection.",
+  "xa": "بعد استئصال اللوزتين، هبوط الضغط وتسارع النبض يعني نزيف، نفحص الخلف."
+ },
+ "5477": {
+  "a": 3,
+  "o": [
+   "Monitor temperature",
+   "Assess for bleeding",
+   "Encourage fluid intake",
+   "Monitor vital signs"
+  ],
+  "x": "During physical therapy the nurse monitors vital signs (HR, BP, RR) before, during and after activity to judge activity tolerance and stop if they change markedly. Bleeding is not a general concern for PT.",
+  "xa": "أثناء العلاج الطبيعي نراقب العلامات الحيوية لمعرفة تحمل المريض للنشاط."
+ },
+ "5478": {
+  "x": "A pulseless, unresponsive patient with a chaotic rhythm is in VF, which needs immediate CPR and defibrillation. Asystole is not shockable, and the other options assume a pulse.",
+  "xa": "VF بدون نبض: CPR وصدمة كهربائية فوراً."
+ },
+ "5480": {
+  "x": "A white pupil (leukocoria), such as from cataract or retinoblastoma, is screened with the red reflex test using an ophthalmoscope; an absent or white reflex is abnormal.",
+  "xa": "البياض في العين نفحصه باختبار الانعكاس الأحمر (red reflex)."
+ },
+ "5481": {
+  "x": "With distention and tympany from gas, the NG tube is placed to decompress the stomach and bowel by removing air and fluid, not for feeding or lavage.",
+  "xa": "أنبوب الأنف المعدي هنا لتفريغ الغازات والسوائل (decompression)."
+ },
+ "5482": {
+  "x": "Blocked bile flow means bilirubin does not reach the gut (clay-colored stool), builds up in blood (pruritus from bile salts) and is excreted by the kidneys (dark urine).",
+  "xa": "اليرقان الانسدادي: براز فاتح (clay)، حكة، وبول غامق."
+ },
+ "5483": {
+  "x": "Urine should be tested within about one hour; if that is not possible it should be refrigerated to stop bacterial growth and chemical changes. Long storage at room temperature makes results inaccurate.",
+  "xa": "عينة البول تُحلّل خلال ساعة أو تُحفظ في الثلاجة."
+ },
+ "5485": {
+  "x": "An enema works when the patient passes stool and constipation is relieved; the other outcomes are unrelated.",
+  "xa": "نجاح الحقنة الشرجية (enema) يعني خروج البراز وراحة من الإمساك."
+ },
+ "5486": {
+  "x": "Magnesium toxicity depresses the CNS and breathing, so respiratory rate (with deep tendon reflexes and urine output) is the priority; RR below 12 needs action.",
+  "xa": "مع المغنيسيوم (MgSO₄) نراقب التنفس أولاً لأنه يثبطه."
+ },
+ "5488": {
+  "x": "An unresponsive, pulseless patient is in cardiac arrest, so the nurse calls for help and starts CPR immediately; the other actions waste time.",
+  "xa": "مريض بدون نبض ولا استجابة: نطلب المساعدة ونبدأ CPR."
+ },
+ "5489": {
+  "x": "Rescuers first make sure the scene is safe (no wet floor, cords or hazards) so they do not get hurt, then call for help and start compressions without delay.",
+  "xa": "قبل الإنعاش نتأكد من أمان المكان للمريض والفريق."
+ },
+ "5491": {
+  "x": "A pericardial catheter may be left in to keep draining fluid and prevent it from reaccumulating and causing tamponade again.",
+  "xa": "نترك القسطرة بعد سحب سائل التامور لمنع تجمعه مرة ثانية."
+ },
+ "5492": {
+  "x": "Left lateral (Sims') position with the right knee flexed follows the natural path of the rectum and sigmoid colon, making scope insertion easier and more comfortable.",
+  "xa": "وضعية الجنب الأيسر تسهل إدخال المنظار وتريح المريض."
+ },
+ "5493": {
+  "x": "Cold, pale, mottled legs without pulses after AAA repair suggest graft occlusion or embolism causing acute limb ischemia, which is a surgical emergency. The other findings are expected.",
+  "xa": "غياب النبض وبرودة الرجلين بعد عملية الأبهر حالة طارئة."
+ },
+ "5494": {
+  "x": "Worsening COPD threatens gas exchange, so the nurse checks oxygen saturation first to detect hypoxemia.",
+  "xa": "مع تدهور COPD نقيس تشبع الأكسجين (SpO₂) أولاً."
+ },
+ "5496": {
+  "x": "Thyroid storm causes extreme hypermetabolism with severe tachycardia, high fever and agitation. Exophthalmos is a feature of Graves' disease, not a sign of storm, and bradycardia or constipation are the opposite.",
+  "xa": "العاصفة الدرقية (thyroid storm) أهم علاماتها تسارع شديد في النبض."
+ },
+ "5497": {
+  "x": "Feeding increases oxygen demand and effort, which in Tetralogy of Fallot raises right-to-left shunting of deoxygenated blood and triggers cyanotic 'tet' spells.",
+  "xa": "في رباعية فالو (TOF) الرضاعة تزيد حاجة الجسم للأكسجين فتسبب الزرقة."
+ },
+ "5498": {
+  "x": "Normal color, warmth and capillary refill show circulation is fine, so inability to move the fingers points to nerve compression or damage.",
+  "xa": "إذا الدورة طبيعية لكن ما يقدر يحرك الأصابع فالمشكلة عصبية."
+ },
+ "5500": {
+  "o": [
+   "Notify the physician if the radial pulse is outside the set range.",
+   "Avoid lifting heavy objects (>10 lbs) or excessive arm movement on the side of the pacemaker initially.",
+   "Monitor the incision site for hyperpigmentation.",
+   "Use a heating pad over the pacemaker site for comfort."
+  ],
+  "x": "Limiting arm movement and heavy lifting on the pacemaker side at first prevents the leads from dislodging while they become fixed in place. Heating pads and watching for pigmentation are not appropriate priorities.",
+  "xa": "بعد تركيب منظم القلب (pacemaker) نتجنب رفع الأثقال وحركة الذراع بنفس الجهة."
+ },
+ "5502": {
+  "a": 1,
+  "x": "With burns to the face, forearm and upper torso, the radial, carotid and apical sites lie in or near burned areas, so the femoral pulse in unburned skin is the most appropriate site.",
+  "xa": "إذا الحروق في الوجه والذراع والصدر نقيس النبض الفخذي (femoral)."
+ },
+ "5503": {
+  "x": "Lactulose pulls ammonia into the bowel and removes it in stool; 2–3 soft stools daily with clearer thinking show it is working.",
+  "xa": "اللاكتولوز ناجح إذا صار 2-3 مرات براز لين وتحسن الوعي."
+ },
+ "5504": {
+  "x": "Rising ICP produces Cushing's triad: bradycardia, widening pulse pressure with rising systolic BP, and irregular breathing.",
+  "xa": "ارتفاع ضغط الدماغ (ICP) يسبب بطء النبض (bradycardia)."
+ },
+ "5505": {
+  "x": "Raising the head (about 30°) helps venous blood drain from the brain, which lowers intracranial pressure.",
+  "xa": "رفع الرأس يساعد تصريف الدم الوريدي ويقلل ضغط الدماغ."
+ },
+ "5506": {
+  "x": "Pancytopenia causes anemia (and possible bleeding or infection), so the body compensates with tachycardia and tachypnea, often with lower BP.",
+  "xa": "نقص كل خلايا الدم يسبب تسارع النبض والتنفس مع ضغط منخفض."
+ },
+ "5507": {
+  "x": "Autonomic dysreflexia is most often triggered by a full bladder, so the nurse first checks whether the catheter is kinked or blocked and removes the trigger.",
+  "xa": "في خلل الانعكاس اللاإرادي (autonomic dysreflexia) نتأكد أن القسطرة غير مسدودة."
+ },
+ "5508": {
+  "a": 2,
+  "x": "Deep tendon reflexes such as the patellar reflex can be tested with the patient lying still and help localize spinal cord damage. Romberg needs the patient to stand, which is unsafe in suspected spinal injury, and Kernig's tests for meningitis.",
+  "xa": "في إصابة الحبل الشوكي نفحص المنعكسات مثل منعكس الركبة (patellar reflex)."
+ },
+ "5509": {
+  "x": "BP 160/100 and pulse 115 are both abnormal, while RR and temperature are normal, so the nurse focuses on BP and pulse.",
+  "xa": "الضغط والنبض مرتفعان، فهما الأولوية."
+ },
+ "5510": {
+  "x": "Pulse pressure is systolic minus diastolic: 135 − 70 = 65 mmHg.",
+  "xa": "ضغط النبض = 135 − 70 = 65 ملم زئبق."
+ },
+ "5511": {
+  "x": "A platelet count of 40,000/mm³ means high bleeding risk, so the nurse uses bleeding precautions such as a soft toothbrush and electric razor. IM injections, rectal temperatures and contact sports can cause bleeding.",
+  "xa": "الصفائح منخفضة: فرشاة ناعمة وماكينة حلاقة كهربائية لمنع النزيف."
+ },
+ "5512": {
+  "x": "When a patient is pulseless, the nurse calls for help and starts CPR immediately, then defibrillates when the defibrillator arrives if the rhythm is shockable.",
+  "xa": "مريض بدون نبض: نطلب المساعدة ونبدأ CPR."
+ },
+ "5513": {
+  "x": "In VT the ventricles beat so fast that they cannot fill properly, giving a rapid but ineffective heartbeat with poor cardiac output.",
+  "xa": "في VT القلب سريع جداً لكن ضخه ضعيف."
+ },
+ "5515": {
+  "x": "A rising pulse after surgery may signal bleeding, pain, hypovolemia or infection, so the nurse assesses and reports it to the physician.",
+  "xa": "تسارع النبض بعد العملية نبلغ عنه الطبيب لأنه قد يدل على نزيف."
+ },
+ "5516": {
+  "x": "Fever with borderline SpO₂ and a normal BP points to possible infection that needs further assessment (cultures, chest exam) and treatment. The BP does not require vasopressors or a large fluid bolus.",
+  "xa": "الحرارة مع تشبع 92% تحتاج تقييم إضافي لاحتمال وجود التهاب."
+ },
+ "5517": {
+  "o": [
+   "Temperature and pulse",
+   "Blood pressure and pulse",
+   "Respiratory rate only",
+   "Pulse only"
+  ],
+  "x": "BP 160/95 and pulse 105 are above normal, while 37.3°C and RR 14 are within normal limits, so only BP and pulse are elevated.",
+  "xa": "المرتفع هنا الضغط والنبض فقط، الحرارة 37.3 طبيعية."
+ },
+ "5518": {
+  "o": [
+   "Prosthetic valve dysfunction or paravalvular leak",
+   "Normal post-surgical finding",
+   "Fluid overload",
+   "Anesthetic effects"
+  ],
+  "x": "A new murmur after valve surgery most likely means the new valve is not working properly or blood is leaking around it, and it must be reported. It is not explained by normal recovery or anesthesia.",
+  "xa": "ظهور نفخة (murmur) جديدة بعد عملية الصمام تدل على خلل أو تسرب في الصمام."
+ },
+ "5519": {
+  "x": "With normal BP, SpO₂ and temperature, the rise in heart rate is the child's way of keeping up cardiac output (for example due to pain, stress or fluid loss). It still needs follow-up, but it is a compensatory response.",
+  "xa": "تسارع نبض الطفل هنا محاولة تعويضية للحفاظ على النتاج القلبي."
+ },
+ "5520": {
+  "x": "Tachycardia together with low BP after surgery points to hypovolemia from blood or fluid loss; pain or anxiety usually raise BP rather than lower it.",
+  "xa": "تسارع النبض مع هبوط الضغط بعد العملية يدل على نقص السوائل (hypovolemia)."
+ },
+ "5521": {
+  "x": "Stable BP close to preoperative baseline is a key discharge criterion from PACU. Persistent nausea, SpO₂ of 88% and uncontrolled pain all delay transfer.",
+  "xa": "جاهزية الخروج من الإفاقة: ضغط الدم قريب من القراءة قبل العملية."
+ },
+ "5522": {
+  "x": "The rectal area is very vascular, so bleeding is the priority risk after hemorrhoidectomy, even though pain is common.",
+  "xa": "بعد عملية البواسير أهم شيء نراقب النزيف."
+ },
+ "5523": {
+  "x": "After cardiac surgery the nurse closely monitors apical pulse and BP to detect dysrhythmias, bleeding or low cardiac output early.",
+  "xa": "بعد عملية القلب نراقب النبض القمي وضغط الدم."
+ },
+ "5524": {
+  "x": "Restraints can impair blood flow, so circulation distal to the restraint is checked, including capillary refill, pulse, color and sensation.",
+  "xa": "مع المقيّدات نفحص امتلاء الشعيرات (capillary refill) للتأكد من الدورة."
+ },
+ "5525": {
+  "x": "For the abdomen the order is inspection, auscultation, percussion, palpation, because touching first can change bowel sounds.",
+  "xa": "ترتيب فحص البطن: نظر، سماع، طرق، جس."
+ }
+}

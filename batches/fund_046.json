@@ -1,0 +1,500 @@
+{
+ "5054": {
+  "x": "Standardized chemotherapy protocols with independent double-checks catch dosing and patient errors before administration; skipping checks, rushing, or relying on verbal orders increases risk.",
+  "xa": "استخدام بروتوكولات موحدة والتحقق المزدوج يقلل أخطاء العلاج الكيميائي."
+ },
+ "5055": {
+  "x": "The Z-track method displaces the skin before injection so the needle track is sealed when released, preventing the drug from leaking into subcutaneous tissue.",
+  "xa": "طريقة Z-track تمنع تسرب الدواء إلى تحت الجلد في حقن العضل."
+ },
+ "5056": {
+  "x": "Adult urine output below 30 mL/hr (about 0.5 mL/kg/hr) suggests poor renal perfusion or hypovolemia and must be reported; the other values are acceptable.",
+  "xa": "البول أقل من 30 مل/ساعة يجب إبلاغ الطبيب عنه."
+ },
+ "5057": {
+  "x": "Some vaccines (e.g., MMR, varicella) contain trace neomycin, so they are contraindicated in a person with a severe (anaphylactic) neomycin allergy.",
+  "xa": "اللقاحات التي تحتوي على neomycin ممنوعة لمن عنده حساسية شديدة منه."
+ },
+ "5058": {
+  "x": "After a wrong-patient antihypertensive, the nurse first assesses and records vital signs, notifies the physician, monitors the patient closely, then documents the full event (incident report); delaying notification or inducing vomiting is wrong.",
+  "xa": "قيّم العلامات الحيوية، بلّغ الطبيب، راقب المريض، ثم وثّق الحادثة كاملة.",
+  "o": [
+   "Document the entire scenario, then notify the doctor only if BP drops further",
+   "Document vital signs, notify doctor, monitor the patient, document the entire scenario",
+   "Document vital signs, then notify the doctor only if BP drops further",
+   "Document vital signs, induce vomiting, administer antidote, monitor"
+  ]
+ },
+ "5059": {
+  "x": "Newborns have low vitamin K stores and sterile guts, so a single 0.5–1 mg IM dose is given at birth to prevent vitamin K deficiency (hemorrhagic disease) bleeding.",
+  "xa": "فيتامين K يُعطى للمولود 0.5-1 ملغ عضل لمنع النزيف."
+ },
+ "5060": {
+  "x": "The dorsogluteal site lies close to the sciatic nerve and major vessels, so injections there risk sciatic nerve injury; the ventrogluteal site is preferred.",
+  "xa": "تجنب الحقن في dorsogluteal بسبب خطر إصابة العصب الوركي (sciatic nerve).",
+  "q": "Why should intramuscular injections be avoided in the dorsogluteal site?",
+  "o": [
+   "Risk of injury to the sciatic nerve",
+   "Higher pain",
+   "Slower absorption",
+   "Risk of hematoma only"
+  ]
+ },
+ "5063": {
+  "x": "Aspirin irreversibly inhibits platelet cyclooxygenase, reducing thromboxane A2 and platelet aggregation, so it prevents further clot growth; it does not dissolve clots or affect prothrombin or vitamin K.",
+  "xa": "الأسبرين يمنع تجمع الصفائح الدموية (platelet aggregation).",
+  "q": "A woman with MI is given aspirin. What is the indication (action) of the aspirin?",
+  "o": [
+   "Breaks down thrombus",
+   "Decreases platelet plug formation",
+   "Inhibits prothrombin conversion",
+   "Interferes with vitamin K"
+  ]
+ },
+ "5064": {
+  "x": "To raise a solution's strength from 0.15% to 0.5%, more solute (drug or concentrated solution) must be added; adding water would dilute it further.",
+  "xa": "لزيادة التركيز نضيف دواء أو محلول مركّز، وليس ماء."
+ },
+ "5065": {
+  "x": "Atropine is the first-line drug for symptomatic bradycardia because it blocks vagal effects and raises heart rate; adenosine and digoxin slow the heart, and epinephrine is a second-line option.",
+  "xa": "الأتروبين (Atropine) هو العلاج الأول لبطء القلب مع أعراض.",
+  "q": "A patient is experiencing symptomatic bradycardia (heart rate < 50 bpm) with hypotension and dizziness. What is the most appropriate initial medication treatment?"
+ },
+ "5067": {
+  "x": "Normal adult fasting blood glucose is 70–99 mg/dL; 100–125 mg/dL indicates prediabetes, 126 mg/dL or higher indicates diabetes, and below 70 mg/dL is hypoglycemia.",
+  "xa": "سكر الصيام الطبيعي 70-99 mg/dL.",
+  "q": "What is the normal range for adult fasting blood glucose?",
+  "o": [
+   "100–125 mg/dL",
+   "70–99 mg/dL",
+   "126 mg/dL or higher",
+   "Below 70 mg/dL"
+  ]
+ },
+ "5068": {
+  "x": "A cardiac stress test evaluates how the heart performs under exercise or drug-induced stress to detect ischemia or coronary artery disease; it is not a resting test nor used to diagnose acute MI.",
+  "xa": "اختبار الجهد يقيّم استجابة القلب للمجهود أو الأدوية.",
+  "q": "What is the primary purpose of a \"stress test\" (cardiac stress test)?"
+ },
+ "5069": {
+  "x": "Dose = 450 mg ÷ 300 mg per tablet = 1.5 tablets, which is possible because the tablets are scored.",
+  "xa": "450 ÷ 300 = 1.5 قرص.",
+  "q": "Order: Allopurinol 450 mg PO daily. Available: Allopurinol 300 mg scored tablets. How many tablets will you administer?",
+  "o": [
+   "0.5 tablet",
+   "2.5 tablets",
+   "2 tablets",
+   "1.5 tablets"
+  ]
+ },
+ "5070": {
+  "x": "Teaching a teenager to give his own insulin builds knowledge and independence in managing his health, which is empowerment; delegating and supervising involve assigning tasks to staff.",
+  "xa": "تعليم المريض إعطاء الإنسولين لنفسه يُسمى تمكين (Empowering).",
+  "q": "A nurse is teaching a 13-year-old patient how to self-administer an insulin injection. What is the description of the nurse's action?"
+ },
+ "5071": {
+  "x": "A competent client has the right to refuse treatment, so the nurse documents the refusal and informs the provider; forcing the dose, leaving it at the bedside, or pressuring via family violates autonomy.",
+  "xa": "احترم رفض المريض الواعي، وثّق الرفض وبلّغ الطبيب.",
+  "q": "A client with diabetes is admitted for wound care and refuses the prescribed insulin dose, stating religious reasons. The client is alert and oriented. The nurse explains the risks but respects the decision. What is the nurse's first action?"
+ },
+ "5072": {
+  "x": "Calcium binds iron and markedly reduces its absorption, so the two supplements should be taken at least 2 hours apart; doubling iron or stopping calcium is not the best first step.",
+  "xa": "الكالسيوم يقلل امتصاص الحديد، لذا يُفصل بينهما ساعتين.",
+  "q": "A 33-week pregnant mother is on routine iron, folic acid, multivitamins, and calcium supplements. Despite this, her hemoglobin has not increased in two months, and she is experiencing fatigue and lethargy (Hgb 80 g/L, Hct 0.22). Which intervention is most desired?"
+ },
+ "5073": {
+  "x": "ST elevation indicates acute STEMI from an occlusive thrombus; a thrombolytic like streptokinase dissolves the clot, whereas heparin, warfarin, and aspirin only prevent clot formation or extension.",
+  "xa": "المذيب للجلطة (thrombolytic) مثل Streptokinase يذيب الخثرة في STEMI.",
+  "q": "A patient presents with chest pain, and an electrocardiogram shows elevated ST segments. Which medication is most likely to be given to dissolve the thrombus?",
+  "o": [
+   "Heparin",
+   "Warfarin",
+   "Streptokinase",
+   "Aspirin"
+  ]
+ },
+ "5074": {
+  "x": "In COPD, airflow obstruction directly impairs oxygenation and CO2 removal, so impaired gas exchange is the priority by ABCs over activity intolerance, anxiety, or infection risk.",
+  "xa": "الأولوية في COPD هي ضعف تبادل الغازات (Impaired gas exchange).",
+  "q": "The nurse is caring for a patient admitted for treatment of chronic obstructive pulmonary disease (COPD). Which nursing diagnosis is the most important priority?"
+ },
+ "5075": {
+  "x": "Extrapyramidal symptoms result from dopamine (D2) blockade in the brain and are most commonly caused by antipsychotics, especially typical agents such as haloperidol.",
+  "xa": "الأعراض خارج الهرمية (EPS) ترتبط بمضادات الذهان (Antipsychotics).",
+  "q": "Extrapyramidal side effects (EPS) are most often associated with which of the following drug classes?"
+ },
+ "5076": {
+  "x": "Corticosteroids suppress the immune system, so live vaccines may be ineffective or cause disease; acetaminophen, calcium, and iron do not interfere.",
+  "xa": "الكورتيزون يضعف المناعة فيقلل فعالية وأمان اللقاحات الحية.",
+  "q": "Prior to the administration of a scheduled live attenuated vaccine, the nurse reviews the client's medication history. Which class of medications is known to potentially compromise the efficacy and safety of live vaccines?"
+ },
+ "5077": {
+  "x": "STAT means the medication must be given immediately, usually as a one-time urgent dose.",
+  "xa": "STAT تعني فوراً.",
+  "q": "A doctor orders a medication to be given STAT. What does this mean?"
+ },
+ "5078": {
+  "x": "Stereognosis is the ability to recognize a familiar object by touch alone with eyes closed; graphesthesia is identifying traced numbers, and kinesthesia is sensing body position.",
+  "xa": "التعرف على شيء باللمس مع إغلاق العينين يسمى Stereognosis.",
+  "q": "A nurse is performing a neurological assessment and asks the patient to identify a familiar object placed in their hand with eyes closed. What is this test called?"
+ },
+ "5079": {
+  "x": "Green leafy vegetables are rich in vitamin K, which antagonizes warfarin, so intake should be kept low and consistent; red meat and dairy do not significantly affect it.",
+  "xa": "الخضار الورقية غنية بفيتامين K وتقلل مفعول الوارفارين.",
+  "q": "A patient is on warfarin. What should the nurse instruct the patient to avoid?",
+  "o": [
+   "Red meat",
+   "Green leafy vegetables",
+   "Dairy products",
+   "All of the above"
+  ]
+ },
+ "5080": {
+  "x": "Levothyroxine absorption is reduced by food and calcium, so it is taken daily on an empty stomach 30–60 minutes before breakfast, not only when symptomatic.",
+  "xa": "الليفوثيروكسين يؤخذ على معدة فارغة قبل الفطور بـ30-60 دقيقة.",
+  "q": "A patient is starting on levothyroxine for hypothyroidism. The nurse should instruct the patient to take this medication:"
+ },
+ "5081": {
+  "x": "RR 8/min and SpO2 86% after morphine indicate opioid-induced respiratory depression, reversed by naloxone; flumazenil reverses benzodiazepines, and midazolam would worsen depression.",
+  "xa": "نالوكسون (Naloxone) يعكس تثبيط التنفس الناتج عن المورفين.",
+  "q": "The nurse administered a dose of morphine sulfate to a patient in the PACU. The patient's respiratory rate is 8/min and O2 saturation is 86%. The nurse should IMMEDIATELY administer:"
+ },
+ "5082": {
+  "x": "Type 2 diabetes is managed first with diet, exercise, and weight control; it is not curable, does not always require insulin, and carbohydrates are controlled rather than eliminated.",
+  "xa": "تعديل نمط الحياة (غذاء، رياضة، وزن) أهم تعليم لمريض السكري النوع الثاني.",
+  "q": "What is the most important teaching for a patient with newly diagnosed type 2 diabetes mellitus?"
+ },
+ "5083": {
+  "x": "Respiratory depression after morphine is reversed with the opioid antagonist naloxone; flumazenil is for benzodiazepines, charcoal for oral poisoning, and atropine for bradycardia.",
+  "xa": "نالوكسون هو مضاد المورفين.",
+  "q": "A nurse administers morphine sulfate to a patient in the PACU. The patient's respiratory rate is 8, and O2 saturation is 86%. What should the nurse administer immediately?"
+ },
+ "5084": {
+  "x": "For most warfarin indications (e.g., DVT, atrial fibrillation) the therapeutic INR target is 2.0–3.0; mechanical valves may need 2.5–3.5.",
+  "xa": "INR العلاجي مع الوارفارين 2-3.",
+  "q": "A patient is on warfarin. What is the therapeutic international normalized ratio (INR) range?",
+  "o": [
+   "1.0–1.5",
+   "1.5–2.0",
+   "2.0–3.0",
+   "3.5–4.5"
+  ]
+ },
+ "5085": {
+  "x": "Gastroenteritis causes fluid and electrolyte loss through vomiting and diarrhea, so maintaining hydration is the priority; antibiotics and antidiarrheals are not routinely indicated.",
+  "xa": "الأهم في التهاب المعدة والأمعاء هو تعويض السوائل والأملاح.",
+  "q": "What is the most important nursing intervention for a patient with acute gastroenteritis?"
+ },
+ "5088": {
+  "x": "The initial step is to address the colleague privately about charting a drug before giving it, allowing correction; escalation through the chain of command follows if the behavior continues, while ignoring it or telling family is inappropriate.",
+  "xa": "الخطوة الأولى التحدث مع الزميل على انفراد بشأن التوثيق الخاطئ.",
+  "q": "During a shift, a nurse directly observes a colleague signing off on a medication administration record before the drug has actually been given to the patient. What is the most appropriate initial action by the observing nurse?"
+ },
+ "5089": {
+  "x": "Metformin commonly causes GI upset such as diarrhea, nausea, and abdominal discomfort; it tends to cause weight loss or neutrality rather than weight gain.",
+  "xa": "الإسهال من الأعراض الجانبية الشائعة للميتفورمين.",
+  "q": "A patient is prescribed metformin for type 2 diabetes. What is a common gastrointestinal side effect?"
+ },
+ "5090": {
+  "x": "Taking the antihypertensive at bedtime lets peak hypotensive effects occur during sleep, reducing daytime dizziness and fall risk; patients should never skip or double doses on their own.",
+  "xa": "تناول دواء الضغط وقت النوم يقلل الدوخة والسقوط في النهار.",
+  "q": "A hypertensive patient reports dizziness from his medication. What instruction should the nurse provide?"
+ },
+ "5091": {
+  "x": "Proper hand hygiene is the single most effective measure to prevent healthcare-associated infections; continuous glove use, routine antibiotics, and visitor bans are not substitutes.",
+  "xa": "غسل اليدين هو أهم وسيلة لمنع عدوى المستشفيات.",
+  "q": "To minimize hospital-acquired (nosocomial) infections, which nursing intervention is considered the most effective?"
+ },
+ "5092": {
+  "x": "Insulin lowers blood glucose mainly by promoting glucose uptake into muscle and fat cells and storage as glycogen; it inhibits hepatic glucose production and fat breakdown.",
+  "xa": "الإنسولين يساعد الخلايا على امتصاص الجلوكوز.",
+  "q": "What is the primary role of insulin in the body?"
+ },
+ "5094": {
+  "x": "Unrelieved angina needs prompt medical evaluation, and nitroglycerin doses must not be changed based on AI advice; the client should keep the prescribed dose and seek urgent care.",
+  "xa": "لا تغيّر جرعة النيتروجليسرين بناءً على الذكاء الاصطناعي، واطلب تقييماً طبياً عاجلاً.",
+  "q": "A cardiac client reports consulting an AI chatbot (ChatGPT) for recommendations on increasing their nitroglycerin dosage due to unresolved angina. What is the priority nursing intervention?"
+ },
+ "5095": {
+  "x": "A black box (boxed) warning is the strongest FDA label warning, indicating a drug carries a risk of serious or life-threatening adverse effects so prescribers and patients are alerted.",
+  "xa": "التحذير الصندوقي (Black box warning) أقوى تحذير يعني خطر آثار جانبية خطيرة.",
+  "q": "What is the meaning of a black box warning on a medication?",
+  "o": [
+   "The strongest FDA warning that a drug carries a risk of serious or life-threatening adverse effects",
+   "The drug is available over the counter",
+   "The drug has no known side effects",
+   "The drug can only be used in emergencies"
+  ]
+ },
+ "5096": {
+  "x": "Shuffling gait, rigidity, and pill-rolling tremor in a patient on antipsychotics indicate drug-induced pseudoparkinsonism; akathisia is restlessness, dystonia is acute muscle spasm, and tardive dyskinesia is late involuntary oral-facial movements.",
+  "xa": "المشية المتثاقلة ورجفة لف الحبوب تدل على Pseudoparkinsonism.",
+  "q": "A patient taking an antipsychotic medication develops a shuffling gait and pill-rolling movement of his hands. Which side effect is most likely?"
+ },
+ "5097": {
+  "x": "Total ORS = 75 mL/kg × 12 kg = 900 mL over 4 hours.",
+  "xa": "75 × 12 = 900 مل.",
+  "q": "A child weighing 12 kg with some dehydration is ordered oral rehydration solution (ORS) 75 mL/kg over 4 hours. How much ORS should the child receive in total over the 4 hours?"
+ },
+ "5098": {
+  "x": "Kernig's sign is pain and resistance when trying to extend the knee with the hip flexed, indicating meningeal irritation; Brudzinski's is neck flexion causing hip/knee flexion, while Trousseau's and Chvostek's indicate hypocalcemia.",
+  "xa": "عدم القدرة على فرد الرجل مع تيبس الرقبة = علامة Kernig.",
+  "q": "A patient came in with a stiff neck and cannot straighten the leg (extend the knee) when the hip is flexed. What is this called?"
+ },
+ "5099": {
+  "x": "Insulin is routinely given subcutaneously for slow, steady absorption; it is destroyed in the GI tract orally, and only regular insulin can be given IV.",
+  "xa": "الإنسولين يُعطى تحت الجلد (Subcutaneous).",
+  "q": "What is the usual route of insulin administration?"
+ },
+ "5100": {
+  "x": "Opioid-induced sedation with RR 8 requires stopping the opioid, stimulating the patient, supporting ventilation, and preparing naloxone; continuing or delaying is unsafe and flumazenil does not reverse opioids.",
+  "xa": "أوقف المورفين، نبّه المريض، ادعم التنفس، وجهّز النالوكسون.",
+  "q": "A postoperative patient receiving IV morphine is difficult to arouse, and his respiratory rate has decreased to 8 breaths per minute. What should the nurse do first?"
+ },
+ "5103": {
+  "x": "Normal fasting blood glucose is 70–99 mg/dL; 100–125 is prediabetes, 126 or above is diabetes, and below 70 is hypoglycemia.",
+  "xa": "سكر الصيام الطبيعي 70-99 mg/dL.",
+  "q": "What is the normal range for adult fasting blood glucose?",
+  "o": [
+   "70–99 mg/dL",
+   "100–125 mg/dL",
+   "126 mg/dL and above",
+   "Below 70 mg/dL"
+  ]
+ },
+ "5104": {
+  "x": "Ventricular fibrillation is a pulseless lethal rhythm, and immediate defibrillation is the only effective first treatment; atropine, diet, and heparin do not correct VF.",
+  "xa": "الرجفان البطيني (VF) يحتاج صدمة كهربائية فورية (Defibrillation).",
+  "q": "A patient is experiencing severe chest pain. An ECG reveals ventricular fibrillation (VF). What is the priority nursing action?"
+ },
+ "5105": {
+  "x": "Rate = (300 mL × 20 gtt/mL) ÷ (5 × 60 min) = 6000 ÷ 300 = 20 gtt/min.",
+  "xa": "(300 × 20) ÷ 300 دقيقة = 20 نقطة/دقيقة.",
+  "q": "A patient is to receive 300 mL of normal saline over 5 hours. The IV set's drop factor is 20 drops/mL. How many drops per minute should the nurse set?"
+ },
+ "5106": {
+  "x": "Calcium in milk binds certain drugs (e.g., tetracyclines, ciprofloxacin, iron) forming insoluble complexes that reduce absorption.",
+  "xa": "الحليب يقلل امتصاص بعض الأدوية بسبب الكالسيوم.",
+  "q": "Why should milk not be taken with certain medications?"
+ },
+ "5107": {
+  "x": "Normal adult serum magnesium is about 1.5–2.5 mEq/L (1.3–2.1 in some labs); 3.5–5.0 mEq/L is the normal potassium range.",
+  "xa": "المغنيسيوم الطبيعي 1.5-2.5 mEq/L.",
+  "q": "What is the normal range for adult serum magnesium?",
+  "o": [
+   "0.5–1.0 mEq/L",
+   "1.5–2.5 mEq/L",
+   "3.5–5.0 mEq/L",
+   "4.5–5.5 mEq/L"
+  ]
+ },
+ "5108": {
+  "x": "Flumazenil can precipitate seizures, especially in long-term benzodiazepine users or mixed overdoses, so seizure risk must be assessed before giving it.",
+  "xa": "الفلومازينيل (Flumazenil) قد يسبب تشنجات.",
+  "q": "A psychiatric patient received an overdose of a benzodiazepine, and the doctor prescribed flumazenil as the antidote. Which adverse effect of flumazenil should the nurse watch for?"
+ },
+ "5109": {
+  "x": "Prophylactic antibiotics are given shortly before incision to achieve tissue levels that lower the risk of surgical site infection; they do not treat existing infection or relieve pain.",
+  "xa": "المضاد الحيوي الوقائي قبل الجراحة يقلل خطر عدوى الجرح.",
+  "q": "What is the purpose of prophylactic antibiotics before surgery?"
+ },
+ "5110": {
+  "x": "With signs of lithium toxicity, the first action is to withhold the next dose to stop further accumulation, then assess and notify the provider; lithium has no specific antidote.",
+  "xa": "عند الاشتباه بتسمم الليثيوم، أوقف الدواء أولاً.",
+  "q": "The nurse finds a patient taking lithium confused, with slurred speech, tremors, and muscle twitching, and suspects lithium toxicity. Which intervention would the nurse perform first?"
+ },
+ "5112": {
+  "x": "Beta-blockers slow heart rate and lower BP, so patients should monitor pulse and blood pressure regularly and never stop the drug abruptly due to rebound hypertension.",
+  "xa": "مع الأتينولول راقب الضغط والنبض بانتظام ولا توقفه فجأة.",
+  "q": "What is the most important teaching for a patient prescribed atenolol (a beta-blocker)?"
+ },
+ "5113": {
+  "x": "Digoxin slows heart rate, so the apical pulse is counted for a full minute before each dose and the drug is held if below about 60 bpm in adults; nausea may signal toxicity and should be reported.",
+  "xa": "قِس النبض القمي دقيقة كاملة قبل الديجوكسين وأوقفه إذا أقل من 60.",
+  "q": "What is the most important teaching for a patient prescribed digoxin?"
+ },
+ "5114": {
+  "x": "Sublingual nitroglycerin is absorbed rapidly through the oral mucosa, bypassing first-pass metabolism and relieving acute angina within minutes; transdermal is for prevention.",
+  "xa": "النيتروجليسرين للذبحة الحادة يُعطى تحت اللسان (Sublingual).",
+  "q": "What is the most common route of administration of nitroglycerin for acute angina?"
+ },
+ "5115": {
+  "x": "Insulin is a high-alert medication, so verifying the dose with a second nurse and checking current blood glucose before giving it prevents serious errors.",
+  "xa": "الإنسولين دواء عالي الخطورة: تحقق مزدوج وافحص السكر قبل الإعطاء.",
+  "q": "A nurse is preparing to administer insulin. What is the most important step to prevent medication errors?"
+ },
+ "5117": {
+  "x": "After a fall with head trauma, warfarin combined with an NSAID (diclofenac) greatly increases the risk of intracranial bleeding, so a head injury/concussion is the most serious concern.",
+  "xa": "المريض على وارفارين ودايكلوفيناك بعد سقوط معرض لنزيف بالمخ، فإصابة الرأس أخطر.",
+  "q": "An elderly patient is brought in after a fall at home. His medication regimen includes metformin, loratadine, warfarin, and diclofenac. Which of the following should most concern the nurse?",
+  "o": [
+   "Bleeding",
+   "Bone fracture",
+   "Brain concussion",
+   "Hypoglycemia"
+  ]
+ },
+ "5118": {
+  "x": "Suspected PE is an emergency: raise the head of bed to ease breathing, give oxygen, and notify the physician; ambulation or massage may dislodge more clot, and thrombolytics need a prescription.",
+  "xa": "في الاشتباه بالانصمام الرئوي: رفع الرأس، أكسجين، وإبلاغ الطبيب فوراً.",
+  "q": "What is the primary nursing intervention for a patient with a suspected deep vein thrombosis (DVT) and signs of pulmonary embolism (PE)?"
+ },
+ "5119": {
+  "x": "Fluid overload is treated with prescribed diuretics to remove excess fluid and by elevating the head of the bed to ease breathing; extra fluids or sodium worsen it.",
+  "xa": "زيادة السوائل تعالج بمدرات البول (diuretics) ورفع رأس السرير.",
+  "q": "A patient is exhibiting signs of fluid overload (e.g., crackles in lungs, peripheral edema). What is the priority nursing intervention?"
+ },
+ "5120": {
+  "x": "Bacterial infection, most often Streptococcus pneumoniae, is the leading cause of community-acquired pneumonia in adults.",
+  "xa": "أشهر سبب للالتهاب الرئوي عند البالغين هو البكتيريا Streptococcus pneumoniae.",
+  "q": "What is the most common cause of pneumonia in adults?"
+ },
+ "5121": {
+  "x": "Leaking urine on coughing is stress incontinence; in a long-term smoker, chronic coughing repeatedly raises intra-abdominal pressure and weakens the pelvic floor, making it the most likely risk factor here.",
+  "xa": "السعال المزمن عند المدخنين يضعف عضلات الحوض ويسبب سلس البول الإجهادي.",
+  "a": 2,
+  "q": "A 65-year-old female complains of leaking urine when she coughs. She has a history of 3 normal deliveries and is a long-term smoker. Which is the most likely risk factor for her condition?",
+  "o": [
+   "Diabetes mellitus",
+   "Sedentary lifestyle",
+   "Chronic coughing",
+   "Multiple pregnancies"
+  ]
+ },
+ "5122": {
+  "x": "After a fall, warfarin plus diclofenac greatly raises the risk of intracranial hemorrhage, so signs of head injury/concussion are the most urgent concern.",
+  "xa": "الوارفارين مع الدايكلوفيناك بعد السقوط يزيد خطر نزيف المخ.",
+  "q": "An elderly patient is brought in after a fall at home. His medication regimen includes metformin, loratadine, warfarin, and diclofenac. Which of the following should most concern the nurse?",
+  "o": [
+   "Bleeding",
+   "Bone fracture",
+   "Brain concussion",
+   "Hypoglycemia"
+  ]
+ },
+ "5123": {
+  "x": "HS (hora somni) means at bedtime.",
+  "xa": "HS تعني وقت النوم.",
+  "q": "What does the abbreviation \"HS\" mean on a medication order?"
+ },
+ "5124": {
+  "x": "Constipation is the most common and persistent opioid side effect because tolerance does not develop to reduced bowel motility, unlike nausea and sedation.",
+  "xa": "الإمساك أشهر عرض جانبي للمسكنات الأفيونية.",
+  "q": "What is the most common adverse effect of opioid analgesics?"
+ },
+ "5127": {
+  "x": "To calculate a heparin infusion rate you need the solution concentration (units/mL) and the ordered dose (units/hr), plus the drop factor for gtt/min; aPTT guides adjustment but is not part of the calculation.",
+  "xa": "لحساب معدل الهيبارين تحتاج تركيز المحلول والجرعة الموصوفة.",
+  "q": "A patient is on a heparin drip. A nurse needs to calculate the infusion rate in mL/hr and gtt/min. What information is essential for this calculation?"
+ },
+ "5129": {
+  "x": "After tonsillectomy, cold soft bland foods soothe the throat and reduce bleeding risk; hot, spicy, citrus, carbonated, or crunchy foods irritate the surgical site.",
+  "xa": "بعد استئصال اللوزتين: آيس كريم وأطعمة باردة ولينة.",
+  "q": "What is the appropriate food choice for a patient who has just had a tonsillectomy?"
+ },
+ "5130": {
+  "x": "Before digoxin, the apical pulse is counted for one full minute because it is the most accurate rate; hold the dose if below 60 bpm in adults.",
+  "xa": "قِس النبض القمي (Apical pulse) قبل إعطاء الديجوكسين.",
+  "q": "A patient with heart failure is taking digoxin. What should the nurse assess before administering the medication?"
+ },
+ "5131": {
+  "x": "Volume = (500 mg ÷ 250 mg) × 5 mL = 10 mL.",
+  "xa": "(500 ÷ 250) × 5 = 10 مل.",
+  "q": "The physician orders amoxicillin 500 mg orally. The available suspension is 250 mg/5 mL. How many mL should the nurse give?",
+  "o": [
+   "2.5 mL",
+   "5 mL",
+   "10 mL",
+   "20 mL"
+  ]
+ },
+ "5132": {
+  "x": "Normal arterial pH is 7.35–7.45 and bicarbonate is 22–26 mEq/L; values below these indicate acidosis and above indicate alkalosis.",
+  "xa": "الطبيعي: pH 7.35-7.45 و HCO3 22-26.",
+  "q": "What are the normal ranges of arterial blood pH and bicarbonate (HCO3)?",
+  "o": [
+   "pH 7.35–7.45, HCO3 22–26 mEq/L",
+   "pH 7.25–7.35, HCO3 18–22 mEq/L",
+   "pH 7.45–7.55, HCO3 24–28 mEq/L",
+   "pH 7.30–7.40, HCO3 26–30 mEq/L"
+  ]
+ },
+ "5133": {
+  "x": "Daily dose = 10 mg/kg × 15 kg = 150 mg; volume = 150 ÷ 125 × 5 = 6 mL/day, given as 3 mL twice daily (bid).",
+  "xa": "150 ملغ يومياً = 6 مل، أي 3 مل مرتين يومياً.",
+  "q": "A 4-year-old patient weighing 15 kg is ordered a medication 10 mg/kg/day. Available: 125 mg/5 mL. How many mL should be given?"
+ },
+ "5134": {
+  "x": "If the disease returns after a full antibiotic course, the causative organism (agent) was not eradicated, often due to resistance or persistence, so the agent is the factor in the epidemiologic triad.",
+  "xa": "عودة المرض بعد إكمال المضاد الحيوي سببها العامل المسبب (Agent) مثل المقاومة.",
+  "a": 0,
+  "q": "A patient completed a full course of antibiotics, then the disease returned. What is the causative factor?"
+ },
+ "5137": {
+  "x": "Furosemide is a loop diuretic that causes potassium loss in urine, so hypokalemia is a common side effect requiring potassium monitoring.",
+  "xa": "اللازكس (Furosemide) يسبب نقص البوتاسيوم (Hypokalemia).",
+  "q": "A patient is prescribed furosemide (Lasix). What electrolyte imbalance is a common side effect?"
+ },
+ "5138": {
+  "x": "Propylthiouracil inhibits the synthesis of thyroid hormones (and peripheral T4-to-T3 conversion); it does not replace or block the action of circulating hormone.",
+  "xa": "PTU يمنع تصنيع هرمونات الغدة الدرقية.",
+  "q": "A patient with hyperthyroidism is prescribed propylthiouracil (PTU). What is the main action of this medication?"
+ },
+ "5139": {
+  "x": "Lactulose acidifies the colon, trapping ammonia as ammonium and expelling it in stool, which lowers serum ammonia in hepatic encephalopathy.",
+  "xa": "اللاكتولوز (Lactulose) يخفض الأمونيا في اعتلال الدماغ الكبدي.",
+  "q": "A patient with hepatic encephalopathy secondary to cirrhosis has an ammonia level drop to normal baseline within 24 hours. Which medication is most likely responsible for this improvement?"
+ },
+ "5140": {
+  "x": "Concentration = 25,000 units ÷ 250 mL = 100 units/mL; rate = 1500 ÷ 100 = 15 mL/hr.",
+  "xa": "1500 ÷ 100 = 15 مل/ساعة.",
+  "q": "A patient is prescribed a heparin infusion at 1500 units/hour. The available solution is 25,000 units of heparin in 250 mL of D5W. What is the correct infusion rate in mL/hr?"
+ },
+ "5141": {
+  "x": "An ethical dilemma involves conflicting moral principles with no clearly right choice; honoring a competent client's confidentiality conflicts with the family's interest in knowing, whereas the other situations have clear actions (policy, client autonomy).",
+  "xa": "المعضلة الأخلاقية: مريض واعٍ يطلب إخفاء تشخيصه عن العائلة.",
+  "a": 2,
+  "q": "Which of the following situations represents an ethical dilemma for the nurse?",
+  "o": [
+   "A client asks the provider for a prescription for pain medication prior to transfer for treatment",
+   "A client reports observing staff smoking on facility grounds where smoking is banned for residents and family members",
+   "A competent client who has received a terminal diagnosis asks the nurse not to reveal it to the family, fearing they will seek long-term mechanical ventilation",
+   "A client wishes to have a do-not-resuscitate (DNR) order to prevent heroic measures in the event of cardiac or respiratory arrest"
+  ]
+ },
+ "5142": {
+  "x": "Verifying identity with two unique identifiers (e.g., full name and date of birth/MRN) on the wristband prevents wrong-patient errors; first name, room number, or another person's word are unreliable.",
+  "xa": "تأكد من هوية المريض بمعرّفين اثنين (two identifiers) من السوار.",
+  "q": "On a busy ward, four clients share the same first name and occupy adjacent rooms. Before medication administration, what is the safest nursing action to prevent errors?"
+ },
+ "5143": {
+  "x": "Digoxin is renally excreted, so renal failure leads to toxicity, shown by nausea, vomiting, and bradycardia (HR 45).",
+  "xa": "الغثيان وبطء النبض مع فشل كلوي يدلان على تسمم الديجوكسين.",
+  "q": "An older adult with renal failure reports nausea and vomiting. The client's heart rate is 45 beats/min. The nurse is most concerned about which medication?"
+ },
+ "5144": {
+  "x": "A short-acting bronchodilator such as albuterol rapidly opens airways in an acute asthma attack, followed by reassessment; oral steroids act slowly and prone positioning worsens breathing.",
+  "xa": "في نوبة الربو: موسع شعب سريع مثل Albuterol وتقييم التنفس.",
+  "q": "What is the primary nursing intervention for a patient experiencing an acute asthma attack?"
+ },
+ "5146": {
+  "x": "Hemodialysis removes glucose and the patient may not eat, so insulin doses may need to be held or reduced to prevent hypoglycemia around dialysis.",
+  "xa": "قد يُعدّل أو يُؤجل الإنسولين قبل الغسيل الكلوي لتجنب هبوط السكر.",
+  "q": "A diabetic client is preparing for scheduled hemodialysis. Because of the risk of sudden hypoglycemia, which medication may require temporary withholding or dose adjustment around dialysis?"
+ },
+ "5147": {
+  "x": "Vitamin B12 is needed for DNA synthesis in red blood cell production and for myelin and nerve function; deficiency causes megaloblastic anemia and neuropathy.",
+  "xa": "فيتامين B12 ضروري لتكوين كريات الدم الحمراء ووظيفة الأعصاب.",
+  "q": "A nurse is administering vitamin B12 injections to a patient. The nurse knows this vitamin is essential for:"
+ },
+ "5151": {
+  "x": "A missing controlled substance must be reported immediately to the supervisor, documented, and handled per facility policy; replacing, hiding, or delaying is illegal and unsafe.",
+  "xa": "فقدان جرعة مخدر يُبلّغ عنه فوراً ويوثّق حسب سياسة المستشفى.",
+  "q": "A nurse in charge of narcotic medications finds a missing dose. What should she do?"
+ },
+ "5152": {
+  "x": "Magnesium sulfate is used in preeclampsia/eclampsia mainly to prevent seizures by depressing the CNS; it is not a primary antihypertensive, and steroids promote fetal lung maturity.",
+  "xa": "كبريتات المغنيسيوم (MgSO4) تمنع التشنجات في تسمم الحمل.",
+  "q": "What is the function of magnesium sulfate in pregnancy (preeclampsia)?"
+ }
+}

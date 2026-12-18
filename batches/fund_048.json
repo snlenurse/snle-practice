@@ -1,0 +1,390 @@
+{
+ "5328": {
+  "x": "An AED analyzes the heart rhythm and delivers a shock for shockable, life-threatening rhythms such as ventricular fibrillation and pulseless ventricular tachycardia; it does not measure BP, give oxygen, or do compressions.",
+  "xa": "جهاز AED يحلل نبض القلب ويعطي صدمة كهربائية لاضطرابات النظم الخطيرة مثل VF.",
+  "q": "What is the purpose of an Automated External Defibrillator (AED)?"
+ },
+ "5330": {
+  "x": "Without an advance directive or DNR order, the nurse must assume the client wants full resuscitation and start CPR immediately; declaring death or postmortem care is not appropriate.",
+  "xa": "إذا ما فيه أمر DNR لازم الممرضة تبدأ الإنعاش CPR فوراً.",
+  "q": "What nursing action is most appropriate when an unresponsive client with terminal cancer, who has no advance directive or \"do not resuscitate\" order, stops breathing and has no pulse?",
+  "o": [
+   "Note the time of death",
+   "Notify the physician",
+   "Perform postmortem care",
+   "Begin resuscitative efforts"
+  ]
+ },
+ "5332": {
+  "x": "Scene safety comes first: the rescuer checks that the environment is safe before approaching the victim, to avoid becoming a second casualty.",
+  "xa": "أول خطوة في الإسعاف: تأكد إن المكان آمن (scene safety)."
+ },
+ "5333": {
+  "x": "A clavicle fracture can injure the nearby subclavian vessels and brachial plexus, so checking neurovascular status of the affected arm (pulses, color, sensation, movement) is the priority.",
+  "xa": "في كسر الترقوة أهم شي فحص الدورة الدموية والأعصاب في اليد المصابة (neurovascular).",
+  "a": 0,
+  "q": "When assessing a patient with a clavicle fracture, which assessment is most important?",
+  "o": [
+   "Neurovascular status of the affected arm (pulses, sensation, movement)",
+   "Diastolic blood pressure",
+   "Respiratory rate",
+   "Bowel sounds"
+  ]
+ },
+ "5334": {
+  "x": "An apical-radial pulse is counted by two nurses at the same time for one full minute, using one watch, so any pulse deficit (apical minus radial) can be detected.",
+  "xa": "النبض القمي والكعبري يُقاس في نفس الوقت بممرضتين لمدة دقيقة لاكتشاف pulse deficit.",
+  "a": 2
+ },
+ "5337": {
+  "x": "An AED is used only on a victim who is unresponsive, not breathing normally, and pulseless; it is never applied to a conscious patient or one with a pulse.",
+  "xa": "يُستخدم AED للمريض الفاقد للوعي واللي ما عنده نبض."
+ },
+ "5338": {
+  "x": "A heart rate below 60 beats/min in an adult is bradycardia; tachycardia is above 100 beats/min.",
+  "xa": "النبض أقل من 60 في الدقيقة يسمى بطء القلب (bradycardia)."
+ },
+ "5339": {
+  "x": "Before any rescue action, the nurse ensures the scene is safe for both rescuer and victim, then checks responsiveness and calls for help.",
+  "xa": "أول شي عند الوصول للمصاب: تأكد من أمان المكان."
+ },
+ "5340": {
+  "x": "The popliteal pulse is palpated in the popliteal fossa behind the knee, best felt with the knee slightly flexed.",
+  "xa": "نبض popliteal يُجس خلف الركبة.",
+  "q": "Where is the popliteal pulse located?",
+  "o": [
+   "Behind the knee",
+   "Ankle",
+   "Wrist",
+   "Groin"
+  ]
+ },
+ "5342": {
+  "x": "After finding a pulseless, unresponsive patient, the nurse first calls for help and activates the emergency (code) system, then starts high-quality CPR at 100-120 compressions/min.",
+  "xa": "إذا ما فيه نبض: أول شي فعّل كود الطوارئ واطلب المساعدة ثم ابدأ CPR."
+ },
+ "5343": {
+  "x": "Contact precautions require gloves and a gown to prevent transmission by direct or indirect touch; masks and N95 respirators are for droplet and airborne spread.",
+  "xa": "العزل التلامسي (contact) يحتاج قفازات وروب (gloves and gown).",
+  "q": "What type of personal protective equipment (PPE) is most appropriate for a nurse to wear when caring for a patient with a contact-transmitted infection?"
+ },
+ "5346": {
+  "x": "A slow respiratory rate (9/min) with severe hypoxemia (SpO2 85%) and compensatory tachycardia indicates failing ventilation, i.e. respiratory failure, rather than asthma or MI.",
+  "xa": "تنفس بطيء مع تشبع أكسجين 85% يدل على فشل تنفسي (respiratory failure).",
+  "q": "A patient has the following vital signs: heart rate 130/min, respiratory rate 9/min, temperature 38.1°C, oxygen saturation 85%. What is the most likely condition?",
+  "o": [
+   "Bronchial asthma",
+   "Respiratory failure",
+   "Pulmonary embolism",
+   "Myocardial infarction"
+  ]
+ },
+ "5348": {
+  "x": "Methylergonovine causes vasoconstriction and can raise blood pressure, so BP must be checked first; it is withheld if the patient is hypertensive.",
+  "xa": "قبل إعطاء Methergine لازم نقيس ضغط الدم لأنه يرفع الضغط.",
+  "q": "Before administering methylergonovine (Methergine) to a postpartum patient, the nurse must assess which vital sign as a priority?"
+ },
+ "5349": {
+  "x": "Wheezes are high-pitched, musical sounds caused by air moving through narrowed airways, usually on expiration; crackles are discontinuous and rhonchi are low-pitched.",
+  "xa": "صوت الصفير الموسيقي العالي أثناء الزفير هو wheezing.",
+  "q": "During a respiratory assessment, the nurse notes a high-pitched, musical, squeaking sound, often heard on expiration. This adventitious breath sound is characteristic of:"
+ },
+ "5354": {
+  "x": "A regular, rapid (about 180/min) wide-complex rhythm with no P waves and T waves opposite to the QRS after an MI is ventricular tachycardia; SVT and flutter usually have narrow QRS complexes.",
+  "xa": "نظم سريع منتظم مع QRS عريض وبدون P waves هو ventricular tachycardia.",
+  "q": "A 64-year-old man is admitted to the coronary care unit after an anterior myocardial infarction. While the nurse is checking his vital signs, he suddenly complains of palpitations and dizziness. The cardiac monitor shows a regular, rapid rhythm at about 180 beats/min with wide, bizarre QRS complexes longer than 0.12 seconds, no visible P waves, and T waves pointing in the opposite direction to the QRS complexes. He is still conscious and has a weak carotid pulse. Which rhythm is shown on the ECG tracing?"
+ },
+ "5356": {
+  "x": "Repeated vomiting has caused fluid loss and metabolic alkalosis (pH 7.50, high HCO3) with hypotension, tachycardia and dizziness, so the immediate life-threatening problem is decreased cardiac output; nutrition is important but less urgent.",
+  "xa": "المريضة عندها هبوط ضغط وتسارع نبض ودوخة بسبب التقيؤ، فالأولوية decreased cardiac output.",
+  "q": "A 21-year-old woman in oversized clothing presents to the hospital feeling dizzy and faint. Her hair and nails appear thin and dry, her skin is pale, and she has sunken eye sockets and skin tenting. Her body mass index is 16. She often induces vomiting after eating. Vital signs: blood pressure 90/52 mmHg, heart rate 118/min, respiratory rate 26/min, temperature 37.2°C, oxygen saturation 97%. ABG: HCO3 31 mmol/L (normal 22-28), PCO2 10.3 kPa (normal 4.7-6.0), pH 7.50 (normal 7.36-7.45). Which nursing problem is the most appropriate?",
+  "o": [
+   "Impaired nutrition",
+   "Decreased cardiac output",
+   "Ineffective airway clearance",
+   "Ineffective breathing pattern"
+  ]
+ },
+ "5358": {
+  "x": "After axillary lymph node dissection, BP cuffs, injections and venipuncture are avoided on the operative arm to prevent lymphedema and injury, so BP is taken on the left arm.",
+  "xa": "بعد استئصال الثدي والغدد الإبطية يُقاس الضغط في الذراع الثانية (عكس جهة العملية)."
+ },
+ "5359": {
+  "x": "When a choking victim becomes unconscious, lower them to the floor, activate the emergency response, and start CPR beginning with chest compressions; look in the mouth before breaths but avoid blind finger sweeps.",
+  "xa": "إذا فقد المختنق وعيه: نزّله للأرض، اطلب الطوارئ، وابدأ CPR بالضغطات."
+ },
+ "5360": {
+  "x": "Dysrhythmias are the most common complication after a myocardial infarction and the leading cause of early death; heart failure is also common but less frequent.",
+  "xa": "أكثر مضاعفات الجلطة القلبية شيوعاً هي اضطرابات النظم (dysrhythmias).",
+  "a": 0,
+  "q": "A 50-year-old woman post myocardial infarction was admitted to the medical ward. Vital signs: blood pressure 140/80 mmHg, heart rate 120/min, respiratory rate 22/min, temperature 37.5°C, O2 saturation 95%. What is the most common complication after myocardial infarction?",
+  "o": [
+   "Dysrhythmias",
+   "Endocarditis",
+   "Cardiac failure",
+   "Pericarditis"
+  ]
+ },
+ "5361": {
+  "x": "A regular rhythm at 190/min with wide (>0.12 s) bizarre QRS complexes, no P waves and a palpable pulse is ventricular tachycardia; VF is chaotic with no identifiable complexes.",
+  "xa": "QRS عريض ومنتظم وسريع بدون P waves مع وجود نبض = VT."
+ },
+ "5362": {
+  "x": "A chaotic, wavy baseline without identifiable P, QRS or T waves in a pulseless patient is ventricular fibrillation; asystole is a flat line and PEA shows organized complexes without a pulse.",
+  "xa": "خط متعرج فوضوي بدون موجات واضحة ومريض بدون نبض = ventricular fibrillation."
+ },
+ "5363": {
+  "x": "Sudden collapse without a pulse and a chaotic, irregular baseline with no recognizable waves is ventricular fibrillation, which needs immediate defibrillation.",
+  "xa": "خط فوضوي بدون QRS مع فقدان النبض = VF ويحتاج صدمة فوراً."
+ },
+ "5364": {
+  "x": "The child is breathing and has a pulse, but a fall from a height with head injury suggests possible spinal injury, so manual cervical spine stabilization is the priority; CPR is not indicated and moving him risks spinal damage.",
+  "xa": "في السقوط من مكان عالي مع إصابة الرأس: ثبّت الرقبة (cervical spine) أولاً."
+ },
+ "5365": {
+  "x": "Recent head injury with brief loss of consciousness in an elderly woman puts her at risk of intracranial bleeding and declining consciousness, which is the most life-threatening problem to monitor first.",
+  "xa": "بعد إصابة الرأس مع فقدان وعي قصير، الأولوية مراقبة مستوى الوعي.",
+  "q": "A 72-year-old woman is admitted to the neurosurgery ward with a hairline fracture of the right cranial region after a fall 24 hours ago. She had a brief loss of consciousness at the time of the fall and has bruises on her face and right arm. She complains of pain in her right hip. Blood pressure 90/58 mmHg, heart rate 102/min, respiratory rate 27/min, temperature 37.8°C. Which nursing diagnosis should be focused on first?"
+ },
+ "5366": {
+  "x": "Crackles, tachypnea (28/min), fever and a semi-conscious state with a nasogastric tube suggest aspiration/chest infection, so airway clearance takes priority over mobility or self-care (ABC).",
+  "xa": "الأولوية دائماً للمجرى الهوائي: الكراكلز وسرعة التنفس تعني ineffective airway clearance.",
+  "q": "A 73-year-old bedridden man is admitted to the geriatric ward in a semi-conscious state, accompanied by a neighbor. He has had intermittent loose stools for the past few months. He wears a diaper and has a nasogastric tube. He has bruises on his forearms and is developing pressure ulcers on the sacral area. Mild crackles are heard bilaterally in the upper chest and at the sternum. Blood pressure 106/86 mmHg, heart rate 96/min, respiratory rate 28/min, temperature 39.6°C. Which nursing problem should be prioritized?"
+ },
+ "5367": {
+  "x": "Expressed breast milk should be collected in clean containers, refrigerated or frozen promptly, and labeled with date and time so the oldest milk is used first; boiling destroys its protective components.",
+  "xa": "حليب الأم يُحفظ في أوعية نظيفة بالثلاجة أو الفريزر مع كتابة التاريخ والوقت."
+ },
+ "5368": {
+  "x": "VF is a pulseless rhythm, so the priority is immediate CPR and defibrillation as soon as possible.",
+  "xa": "في VF ابدأ CPR وجهّز الصدمة الكهربائية (defibrillation) فوراً."
+ },
+ "5369": {
+  "x": "A cast can compress swelling tissue, so regular neurovascular checks (pain, pulses, color, warmth, sensation, movement) of the casted limb are the priority to detect compartment syndrome.",
+  "xa": "مع الجبس أهم شي فحص neurovascular والألم بشكل منتظم."
+ },
+ "5370": {
+  "x": "Cyanosis and clubbing reflect chronic hypoxia, so assessing respiratory status, beginning with respiratory rate and effort, is the priority.",
+  "xa": "الزرقة وتعجر الأصابع تدل على نقص أكسجين مزمن، فالأولوية تقييم التنفس."
+ },
+ "5371": {
+  "x": "With normal oxygen saturation and respiratory rate, no emergency intervention is needed; the nurse continues to monitor SpO2 to detect any deterioration.",
+  "xa": "إذا التشبع والتنفس طبيعيين نكمل المراقبة بجهاز pulse oximeter."
+ },
+ "5372": {
+  "x": "Vomiting makes oral measurement unsafe and inaccurate, and diarrhea contraindicates the rectal route, so the axillary route is most appropriate.",
+  "xa": "مع القيء والإسهال نقيس الحرارة من الإبط (axillary).",
+  "a": 2
+ },
+ "5373": {
+  "x": "If a choking victim becomes unresponsive, the rescuer lowers them to the ground, calls for help, and starts CPR with chest compressions, which may also dislodge the object.",
+  "xa": "إذا فقد المختنق وعيه نبدأ الضغطات الصدرية (CPR)."
+ },
+ "5374": {
+  "x": "Diarrhea makes the rectal route least appropriate because it may stimulate the bowel and cause irritation or injury; vomiting also limits the oral route.",
+  "xa": "مع الإسهال لا نقيس الحرارة من الشرج (rectal)."
+ },
+ "5375": {
+  "x": "Oral measurement is unreliable with vomiting and the rectal route is contraindicated with diarrhea, so the axillary route is the safest choice.",
+  "xa": "مع القيء والإسهال الأفضل قياس الحرارة من الإبط."
+ },
+ "5376": {
+  "x": "Pulse pressure = systolic - diastolic = 145 - 85 = 60 mmHg.",
+  "xa": "ضغط النبض = الانقباضي - الانبساطي = 145 - 85 = 60."
+ },
+ "5377": {
+  "x": "A block rising to T2 with hypotension indicates a high epidural block causing sympathetic blockade; the nurse stops the infusion, raises the legs, and supports BP with IV fluids and a vasopressor such as ephedrine. Sitting the patient up worsens hypotension.",
+  "xa": "هبوط الضغط مع تخدير عالي (T2) يعني نوقف الـ epidural ونرفع الرجلين ونعطي سوائل."
+ },
+ "5378": {
+  "x": "The gag reflex has its sensory part through the glossopharyngeal nerve (IX) and motor part through the vagus nerve (X), so both are tested before oral feeding.",
+  "xa": "منعكس التقيؤ (gag reflex) يعتمد على العصب IX و X."
+ },
+ "5379": {
+  "x": "Falling forced vital capacity and negative inspiratory force are the earliest objective signs of respiratory muscle weakness in Guillain-Barre syndrome and guide the need for intubation.",
+  "xa": "في Guillain-Barré نراقب FVC و NIF لاكتشاف فشل التنفس مبكراً."
+ },
+ "5380": {
+  "x": "A patent AV fistula has a palpable thrill and an audible continuous bruit from turbulent arterial flow into the vein; absent sounds suggest clotting.",
+  "xa": "الناسور الشرياني الوريدي يكون شغال إذا فيه thrill و bruit."
+ },
+ "5381": {
+  "x": "Burns of the face and neck carry a high risk of inhalation injury and airway edema, so airway patency is the first priority (ABC).",
+  "xa": "حروق الوجه والرقبة: أهم شي المجرى الهوائي واحتمال إصابة الاستنشاق."
+ },
+ "5382": {
+  "x": "Pulse pressure = 130 - 80 = 50 mmHg.",
+  "xa": "ضغط النبض = 130 - 80 = 50."
+ },
+ "5383": {
+  "x": "Restraints can impair circulation to the hand, so the nurse checks circulation distal to the restraint, such as capillary refill, and repeats it regularly.",
+  "xa": "مع ربط المعصم نفحص الدورة الدموية (capillary refill) في اليد."
+ },
+ "5384": {
+  "x": "The main danger of wrist restraints is impaired distal circulation, so checking capillary refill below the restraint is the primary action, followed by skin checks and documentation.",
+  "xa": "أهم إجراء مع قيود المعصم فحص capillary refill لليد."
+ },
+ "5385": {
+  "x": "Artificial nails and nail polish interfere with pulse oximeter light and hide nail-bed color, which the nurse uses to assess oxygenation.",
+  "xa": "الأظافر الصناعية تمنع قراءة الأكسجين ورؤية لون الأظافر."
+ },
+ "5386": {
+  "x": "Full-thickness loss with visible subcutaneous fat but no exposed bone, tendon or muscle, and slough not hiding the depth, is a Stage 3 pressure injury.",
+  "xa": "ظهور الدهون بدون عظم أو عضل = Stage 3."
+ },
+ "5387": {
+  "x": "Most vaccines must be kept refrigerated at 2-8°C (the cold chain); higher temperatures or freezing can reduce their potency.",
+  "xa": "أغلب اللقاحات تُحفظ بين 2 و 8 درجات مئوية."
+ },
+ "5388": {
+  "x": "A sudden high fever in a hospitalized client may signal a serious or communicable infection, so the nurse informs the physician promptly and uses precautions until the cause is known; antipyretics need an order.",
+  "xa": "ارتفاع حرارة مفاجئ 40 درجة يحتاج إبلاغ الطبيب وبدء احتياطات العزل."
+ },
+ "5389": {
+  "x": "A manual pulse taken by the nurse is considered more reliable than an electronic device, which can give false readings because of movement or poor perfusion.",
+  "xa": "القياس اليدوي للنبض أدق من الجهاز."
+ },
+ "5390": {
+  "x": "Newborns, especially preterm ones, lose heat quickly, so an incubator provides a warm, controlled environment for temperature regulation.",
+  "xa": "الحضانة (incubator) للحفاظ على حرارة المولود."
+ },
+ "5391": {
+  "x": "After tracheoesophageal fistula repair, respiratory compromise and aspiration are the main dangers, so cyanosis is the priority finding.",
+  "xa": "بعد إصلاح TEF أهم شي مراقبة الزرقة (cyanosis) ومشاكل التنفس."
+ },
+ "5392": {
+  "x": "The apical pulse (PMI) is felt at the left 5th intercostal space at the midclavicular line in adults.",
+  "xa": "النبض القمي في المسافة الضلعية الخامسة يسار عند خط منتصف الترقوة."
+ },
+ "5393": {
+  "x": "An irregular pulse must be counted for a full 60 seconds, because multiplying a 30-second count gives an inaccurate rate.",
+  "xa": "إذا النبض غير منتظم نعده دقيقة كاملة."
+ },
+ "5394": {
+  "x": "The dorsum (back) of the hand is more sensitive to temperature and is commonly used to feel skin temperature; fingertips are better for fine touch.",
+  "xa": "نحس حرارة الجلد بظهر اليد."
+ },
+ "5395": {
+  "x": "Capillary refill time directly shows peripheral circulation distal to a fracture; color, temperature and pain alone are less specific.",
+  "xa": "أفضل تقييم للدورة الدموية بعد الكسر هو capillary refill."
+ },
+ "5396": {
+  "x": "Normal pulse pressure is about 30-50 mmHg (around 40); a value above this, such as 54 mmHg, is widened and may reflect arterial stiffness and cardiovascular risk.",
+  "xa": "ضغط النبض الطبيعي حوالي 40، و54 يعتبر مرتفع ويدل على خطر قلبي."
+ },
+ "5397": {
+  "x": "Measurable data observed by the nurse, such as BP and temperature, are objective data; subjective data are what the patient says.",
+  "xa": "البيانات اللي نقيسها مثل الضغط والحرارة = objective data."
+ },
+ "5398": {
+  "x": "When the radial pulse is irregular, the nurse should assess the apical pulse for a full minute, which is more accurate and can reveal a pulse deficit.",
+  "xa": "إذا النبض الكعبري غير منتظم نقيس النبض القمي (apical) لمدة دقيقة."
+ },
+ "5399": {
+  "x": "Shifting dullness is detected by percussing from the midline to the flanks, then repeating after the patient turns, as fluid moves to the dependent side.",
+  "xa": "shifting dullness يُكتشف بالطَّرْق (percussion) على البطن والجوانب."
+ },
+ "5400": {
+  "x": "Arterial blood gases measure PaO2, PaCO2 and pH directly, giving the most accurate picture of whether oxygen therapy is effective.",
+  "xa": "أدق طريقة لتقييم الأكسجين هي ABG."
+ },
+ "5401": {
+  "x": "Warmth, redness and pain along the vein are classic signs of phlebitis; the IV should be removed and restarted at a new site. Infiltration causes a cool, pale, swollen site.",
+  "xa": "احمرار وسخونة وألم مكان الكانيولا = phlebitis، نشيلها ونركب بمكان جديد.",
+  "a": 3,
+  "q": "A nurse inserted an intravenous cannula. After five minutes there is a small hematoma at the insertion site, the infusion flow has slowed, and the skin proximal to the catheter site is warm, reddened and painful on palpation. Which complication is most likely, and what is the most appropriate nursing action?",
+  "o": [
+   "Diagnosis: Infiltration; Action: Apply ice pack for twenty minutes at the site.",
+   "Diagnosis: Thrombophlebitis; Action: Increase the infusion rate on the pump.",
+   "Diagnosis: Extravasation; Action: Position the arm below the level of the heart.",
+   "Diagnosis: Phlebitis; Action: Discontinue the IV and re-establish a new site."
+  ]
+ },
+ "5402": {
+  "x": "Without an X-ray, the best bedside check is aspirating gastric contents and testing pH (usually 5.5 or less); the air auscultation (whoosh) test is unreliable.",
+  "xa": "بدون أشعة نتأكد من مكان أنبوب المعدة بفحص pH للسائل المسحوب."
+ },
+ "5403": {
+  "x": "When the position of an NG tube is uncertain, an X-ray is the gold standard to confirm placement before use.",
+  "xa": "أدق طريقة للتأكد من مكان NGT هي الأشعة (X-ray)."
+ },
+ "5404": {
+  "x": "Heat moving directly between the baby's skin and the warm water by contact is conduction.",
+  "xa": "انتقال الحرارة باللمس المباشر مع الماء = conduction."
+ },
+ "5407": {
+  "x": "A heart rate of 105 exceeds 100 (tachycardia) and 139/79 is above the normal 120/80 (elevated/stage 1 range); temperature 37.3°C and RR 14 are normal.",
+  "xa": "النبض 105 والضغط 139/79 غير طبيعيين، والحرارة والتنفس طبيعيين."
+ },
+ "5408": {
+  "x": "Pulse pressure is systolic minus diastolic; here 140 - 90 = 50 mmHg.",
+  "xa": "ضغط النبض = الانقباضي ناقص الانبساطي."
+ },
+ "5409": {
+  "x": "Pulse pressure is the difference between systolic and diastolic pressure; mean arterial pressure is a different value.",
+  "xa": "ضغط النبض هو الفرق بين الانقباضي والانبساطي."
+ },
+ "5412": {
+  "x": "Cold stress increases a preterm infant's oxygen and glucose use, so the incubator keeps a neutral thermal environment to reduce oxygen demand.",
+  "xa": "الحضانة تحافظ على حرارة الخديج عشان ما يزيد استهلاك الأكسجين."
+ },
+ "5414": {
+  "x": "In abdominal assessment, auscultation is done right after inspection because percussion and palpation can change bowel sounds.",
+  "xa": "في فحص البطن: نظر ثم سماع ثم طرق ثم جس."
+ },
+ "5415": {
+  "x": "Physical assessment always begins with inspection, followed by palpation, percussion and auscultation (except the abdomen).",
+  "xa": "أول خطوة في الفحص الجسدي هي النظر (inspection)."
+ },
+ "5416": {
+  "x": "Driving, shopping and living independently depend on cognition, vision and motor skills, so these are assessed to judge IADL ability.",
+  "xa": "القدرة على السواقة والتسوق تعتمد على الإدراك والنظر والحركة."
+ },
+ "5418": {
+  "x": "Subjective data are what the client reports, such as feeling short of breath when lying down; edema, crackles and SpO2 are objective findings.",
+  "xa": "كلام المريض عن شعوره = subjective data.",
+  "o": [
+   "Pitting edema (+2) in the lower extremities.",
+   "Crackles heard upon auscultation of lungs.",
+   "Client stating, \"I feel like I can't catch my breath when I lie down.\"",
+   "Oxygen saturation of 88% on room air."
+  ]
+ },
+ "5420": {
+  "x": "The corneal reflex is tested by lightly touching the cornea with a wisp of sterile cotton, which should make the patient blink (CN V and VII).",
+  "xa": "منعكس القرنية نفحصه بخصلة قطن معقم."
+ },
+ "5421": {
+  "x": "Sensory testing uses cotton for light touch, a safety pin for sharp/dull pain, and a reflex hammer for reflexes.",
+  "xa": "فحص الإحساس يحتاج قطن ودبوس ومطرقة."
+ },
+ "5423": {
+  "x": "Among these sites, rectal temperature most closely reflects core body temperature; axillary is least accurate.",
+  "xa": "أدق مكان لقياس الحرارة من الخيارات هو الشرج (rectal)."
+ },
+ "5425": {
+  "x": "Once the victim becomes unconscious, the nurse lowers them to the floor, activates help, and quickly checks breathing and pulse to start CPR; sitting up or giving fluids is unsafe.",
+  "xa": "إذا فقد المختنق وعيه نفحص النبض والتنفس ونبدأ CPR."
+ },
+ "5426": {
+  "x": "The Weber test places a vibrating tuning fork on the midline of the head to see if sound lateralizes to one ear; the Rinne test compares air and bone conduction behind the ear.",
+  "xa": "الشوكة الرنانة فوق الرأس = Weber test."
+ },
+ "5427": {
+  "x": "A respiratory rate of 15/min is within the normal 12-20 range; tachycardia over 100 and a temperature of 38.6°C are abnormal.",
+  "xa": "معدل تنفس 15 طبيعي ويدل على استقرار المريض."
+ },
+ "5428": {
+  "x": "Kernig's sign (pain/resistance when extending the knee with the hip flexed) indicates meningeal irritation; Babinski, Trousseau and Murphy signs relate to other conditions.",
+  "xa": "علامة Kernig الإيجابية تدل على التهاب السحايا."
+ },
+ "5429": {
+  "x": "A patient with acute appendicitis who will likely need urgent surgery must be kept NPO to reduce aspiration risk under anesthesia and avoid increasing bowel activity.",
+  "xa": "في التهاب الزائدة نخلي المريض صائم NPO.",
+  "q": "A patient with severe acute appendicitis presents with a temperature of 39.2°C, tachycardia, and severe rebound tenderness. Which intervention carries the highest clinical priority?"
+ },
+ "5430": {
+  "x": "Fever, tachycardia and hypertension after thyroidectomy suggest thyroid storm, caused by release of excess T3 and T4 producing a hypermetabolic state.",
+  "xa": "بعد عملية الغدة الدرقية: حرارة وتسارع نبض = thyroid storm بسبب زيادة T3 و T4."
+ }
+}

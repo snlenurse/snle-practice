@@ -1,0 +1,612 @@
+{
+ "5153": {
+  "x": "Calcium gluconate reverses magnesium sulfate toxicity by antagonizing magnesium at the neuromuscular junction; naloxone reverses opioids and hydralazine and RhoGAM are unrelated.",
+  "xa": "ترياق تسمم المغنيسيوم سلفات هو Calcium gluconate.",
+  "q": "Which of the following drugs is the antidote for magnesium sulfate toxicity?"
+ },
+ "5154": {
+  "x": "1 g equals 1000 mg, and 1000 mg ÷ 250 mg per tablet = 4 tablets, so the nurse gives four 250 mg tablets; the order is valid and needs no hold or new supply.",
+  "xa": "1 جرام = 1000 ملغ، يعني نعطي 4 حبات من 250 ملغ.",
+  "q": "A medication is ordered as 1 g tablet QID, and the pharmacy supplied 250 mg tablets. Which of the following is the most appropriate nursing action?",
+  "o": [
+   "Ask the pharmacy to provide 1 g tablets",
+   "Call the doctor to recheck the dosage",
+   "Give the patient four 250 mg tablets",
+   "Hold the medication and document in nursing notes"
+  ]
+ },
+ "5156": {
+  "x": "Acute diverticulitis is treated by resting the bowel (NPO or clear liquids) and giving antibiotics; high fiber is for prevention later, and laxatives can worsen inflammation or cause perforation.",
+  "xa": "علاج التهاب الرتوج الحاد: راحة للأمعاء (NPO أو سوائل صافية) مع مضاد حيوي.",
+  "q": "What is the primary nursing intervention for a patient with acute diverticulitis?"
+ },
+ "5157": {
+  "x": "Vitamin K counteracts warfarin, so intake should stay consistent rather than be eliminated, keeping the INR stable; the drug must be taken daily as prescribed.",
+  "xa": "مع الوارفارين خل أكل فيتامين K ثابت بدون تغيير كبير، لا تمنعه كليًا.",
+  "q": "What is the most important teaching for a patient prescribed warfarin (Coumadin)?"
+ },
+ "5158": {
+  "x": "5000 IU in 5 ml gives 1000 IU per ml, so 2000 IU ÷ 1000 IU/ml = 2 ml.",
+  "xa": "التركيز 1000 وحدة لكل 1 مل، إذن 2000 وحدة = 2 مل.",
+  "q": "Heparin is available as 5000 IU in 5 ml (1000 IU/ml). If the order is for 2000 IU, how many ml should be administered?"
+ },
+ "5159": {
+  "x": "Metformin commonly causes GI upset (nausea, diarrhea), so it is taken with meals; it does not cause weight gain, and a metallic taste is a minor side effect, not a reason to stop.",
+  "xa": "الميتفورمين يؤخذ مع الأكل لتقليل اضطراب المعدة.",
+  "q": "What is the most important teaching for a patient prescribed metformin (for type 2 diabetes)?"
+ },
+ "5160": {
+  "x": "NPH is intermediate-acting insulin with onset 1–2 hours and peak about 4–12 hours after injection, so of these times 10 AM (4 hours after a 6 AM dose) carries the greatest hypoglycemia risk, continuing into the afternoon.",
+  "xa": "أنسولين NPH ذروته بعد 4–12 ساعة، فخطر هبوط السكر يبدأ تقريبًا من الساعة 10 صباحًا.",
+  "q": "A patient took NPH insulin at 6 AM. When will he be most at risk for hypoglycemia?"
+ },
+ "5161": {
+  "x": "Digoxin slows conduction through the AV node and increases vagal tone, so bradycardia is a common effect; hypokalemia (not hyperkalemia) raises the risk of toxicity.",
+  "xa": "من أشهر آثار الديجوكسين بطء القلب (bradycardia).",
+  "q": "A patient is prescribed digoxin. What is a common side effect the nurse should monitor for?"
+ },
+ "5162": {
+  "x": "Placing a tablet between the cheek and gum is the buccal route; sublingual means under the tongue.",
+  "xa": "الحبة بين الخد واللثة = buccal، وتحت اللسان = sublingual.",
+  "q": "A physician prescribes a tablet with instructions to place it between the inner cheek and the gum. This describes which route of drug administration?"
+ },
+ "5163": {
+  "x": "Antibiotics such as penicillin in rheumatic fever eradicate group A streptococcus and prevent recurrent strep infections that would cause further heart damage; they do not relieve pain or repair existing damage.",
+  "xa": "المضاد الحيوي في الحمى الروماتيزمية يمنع تكرار عدوى البكتيريا العقدية (strep).",
+  "q": "A patient with rheumatic fever is prescribed an antibiotic. What is the main purpose of this medication?"
+ },
+ "5164": {
+  "x": "Ibuprofen is available over the counter, while morphine, atorvastatin and lisinopril all need a prescription.",
+  "xa": "الإيبوبروفين يُصرف بدون وصفة (OTC).",
+  "q": "Which of the following medications does not require a prescription for a patient to purchase?"
+ },
+ "5165": {
+  "x": "Digoxin can cause bradycardia and dysrhythmias, so the apical pulse is counted for a full minute before giving it; it is usually held if below 60/min in adults.",
+  "xa": "قبل الديجوكسين نقيس النبض القمي (apical pulse) لمدة دقيقة كاملة.",
+  "q": "A patient is prescribed digoxin. What vital sign must be assessed before administering the medication?"
+ },
+ "5166": {
+  "x": "Pain that worsens with activity and eases with rest suggests osteoarthritis, and acetaminophen is the first-line choice because it relieves pain with fewer GI and kidney risks than NSAIDs such as aspirin, ibuprofen or naproxen.",
+  "xa": "أول علاج لألم خشونة المفاصل (osteoarthritis) هو الباراسيتامول (acetaminophen).",
+  "q": "A woman's joint pain has worsened, and she can no longer take her daily walks and must limit activity. The pain is absent at night and during rest. The nurse counsels her regarding medication options. Which medication would be most appropriate?"
+ },
+ "5171": {
+  "x": "Otic refers to the ear; ophthalmic is for the eye and nasal for the nose.",
+  "xa": "كلمة Otic تعني الأذن."
+ },
+ "5182": {
+  "x": "After infective endocarditis the patient is high risk, and dental procedures that cause gum bleeding release mouth bacteria into the blood, so antibiotic prophylaxis is recommended before dental care.",
+  "xa": "مريض التهاب بطانة القلب يحتاج مضاد حيوي وقائي قبل علاج الأسنان.",
+  "q": "A 16-year-old girl developed infective endocarditis after nose piercing. On admission she had a fever of 38°C, a heart murmur and petechiae over the whole body, and was treated with IV antibiotics. The nurse explains she is at high risk for re-infection and provides discharge teaching on preventive measures. Which of the following would most likely require prophylactic treatment?",
+  "o": [
+   "Pelvic examination",
+   "Dental care",
+   "Bronchoscopy",
+   "Urinary catheterization"
+  ]
+ },
+ "5185": {
+  "x": "In the abdomen auscultation comes right after inspection, before percussion and palpation, because touching the abdomen can change bowel sounds.",
+  "xa": "ترتيب فحص البطن: نظر ثم سماع ثم قرع ثم جس."
+ },
+ "5186": {
+  "x": "Shallow breathing and immobility after abdominal surgery cause alveolar collapse, seen as dyspnea, diminished breath sounds and low SpO2 with no fever, which fits atelectasis.",
+  "xa": "عدم التنفس العميق والحركة بعد العملية يسبب انخماص الرئة (atelectasis).",
+  "q": "A nurse is caring for a patient who had abdominal surgery three days ago. Due to pain, the patient has not been able to breathe deeply or get out of bed since surgery, and now complains of shortness of breath with diminished lung sounds. BP 120/70 mmHg, HR 75/min, RR 22/min, T 36.4°C, SpO2 89%. Which condition should the nurse suspect?"
+ },
+ "5188": {
+  "x": "0.45% sodium chloride (half-normal saline) is the hypotonic solution; 0.9% saline and Lactated Ringer's are isotonic, and 10% dextrose is hypertonic.",
+  "xa": "المحلول ناقص التوتر (hypotonic) هو 0.45% NaCl.",
+  "q": "A patient is admitted for diarrhea and vomiting and looks pale and lethargic. The nurse is preparing to give a hypotonic IV solution. BP 110/70 mmHg, HR 76/min, RR 18/min, T 36.1°C. Which IV solution is most appropriate?",
+  "o": [
+   "0.9% sodium chloride",
+   "Lactated Ringer's",
+   "10% dextrose in water",
+   "0.45% sodium chloride"
+  ]
+ },
+ "5189": {
+  "x": "Self-induced vomiting has caused fluid loss and metabolic alkalosis (likely with hypokalemia), giving hypotension, tachycardia and dizziness, so reduced circulation (decreased cardiac output) is the priority problem over long-term nutrition.",
+  "xa": "الأولوية هنا الدورة الدموية: هبوط الضغط وتسارع النبض بسبب الاستفراغ يعني decreased cardiac output.",
+  "q": "A 21-year-old in oversized clothing presents feeling dizzy and faint. Her hair and nails are thin and dry, skin is pale, eyes sunken, with skin tenting. BMI is 16 and she often induces vomiting after eating. BP 90/52 mmHg, HR 118/min, RR 26/min, T 37.2°C, SpO2 97%. ABG: pH 7.50, HCO3 31 mmol/L, PCO2 high. Which nursing problem is the most appropriate priority?",
+  "o": [
+   "Imbalanced nutrition",
+   "Decreased cardiac output",
+   "Ineffective airway clearance",
+   "Ineffective breathing pattern"
+  ]
+ },
+ "5190": {
+  "x": "Fever with flushed skin during or after transfusion signals a transfusion reaction (febrile or hemolytic) and must be reported immediately; the transfusion is stopped and the line kept open with saline.",
+  "xa": "ارتفاع الحرارة واحمرار الجلد بعد نقل الدم علامة تفاعل (transfusion reaction) ويبلغ فورًا.",
+  "q": "A 42-year-old man with thalassemia received a packed cell transfusion. The nurse monitors vital signs and general condition every two hours. Which finding should the nurse report immediately?",
+  "o": [
+   "Severe headache and raised blood pressure",
+   "Raised body temperature and flushed skin",
+   "Joint pain, body ache and listlessness",
+   "Restlessness and bradycardia"
+  ]
+ },
+ "5191": {
+  "x": "BNP is released by stretched ventricles and rises in heart failure, so it helps separate a heart failure exacerbation from COPD as the cause of dyspnea.",
+  "xa": "تحليل BNP يرتفع في تفاقم فشل القلب ويفرقه عن COPD.",
+  "q": "A patient with chronic heart failure and COPD comes to the emergency unit with cough and severe dyspnea. BP 110/70 mmHg, HR 87/min, RR 23/min, T 37.3°C. Which diagnostic test will be most beneficial to determine if there is an exacerbation of heart failure?"
+ },
+ "5192": {
+  "x": "Hypotension and tachycardia after thyroidectomy suggest hemorrhage, and blood pools behind the neck, so the nurse should immediately check the back of the neck dressing.",
+  "xa": "بعد استئصال الغدة الدرقية مع هبوط الضغط وتسارع النبض افحص خلف الرقبة للنزيف.",
+  "q": "A patient returned to the surgical unit after thyroidectomy. The patient is arousable. BP 90/60 mmHg, HR 108/min. What immediate action should the nurse take?"
+ },
+ "5196": {
+  "x": "Thick green sputum, fever and tachypnea indicate pneumonia with consolidation; solid lung transmits sound well, so bronchial breath sounds are heard over the area (with increased, not decreased, fremitus and dull percussion).",
+  "xa": "في الالتهاب الرئوي مع تصلب الرئة (consolidation) نسمع أصوات bronchial.",
+  "q": "A man presents to the Emergency Department with breathing difficulty. He appears restless and reports a cough with thick green sputum for several days. BP 130/80 mmHg, HR 100/min irregular, RR 24/min, T 39.0°C. Which clinical finding is most likely heard over the right lower lobe?",
+  "o": [
+   "Decreased vocal resonance",
+   "Decreased fremitus",
+   "Tympany",
+   "Bronchial breath sounds"
+  ]
+ },
+ "5197": {
+  "x": "About two weeks after chemotherapy is the neutrophil nadir, so a temperature of 38°C or more may mean neutropenic sepsis, an emergency that must be reported; hair loss, nausea and fatigue are expected effects.",
+  "xa": "الحرارة 38 بعد أسبوعين من الكيماوي قد تعني عدوى مع نقص المناعة (neutropenic fever) ويجب التبليغ.",
+  "a": 0,
+  "q": "A woman is receiving chemotherapy for breast cancer. Two weeks after the initial treatment she telephones the nurse and reports hair loss, nausea, tiredness, a temperature of 38.1°C, and air hunger. Which finding most likely indicates she needs to report to the clinic?"
+ },
+ "5198": {
+  "x": "Prior MI, orthopnea (three pillows), exertional dyspnea and bilateral basal crackles show pulmonary congestion, which comes from left ventricular failure.",
+  "xa": "احتقان الرئة وضيق النفس عند الاستلقاء يدل على فشل البطين الأيسر.",
+  "q": "A 70-year-old woman presents with increasing dyspnea on exertion with household tasks. She had a myocardial infarction at 57, sleeps on three pillows, and has bilateral basal crackles and cold, damp skin. BP 172/94 mmHg, HR 94/min, RR 36/min, T 37.1°C, SpO2 90% on room air. Which heart chamber most likely failed first?",
+  "o": [
+   "Right atrium",
+   "Right ventricle",
+   "Left ventricle",
+   "Left atrium"
+  ]
+ },
+ "5200": {
+  "x": "Cold, pale-blue toes and fingertip ulcers in a young non-diabetic smoker suggest thromboangiitis obliterans (Buerger disease), and stopping smoking is the most effective treatment.",
+  "xa": "أهم علاج لمرض Buerger عند المدخنين هو ترك التدخين.",
+  "q": "A 40-year-old male smoker presents to the clinic. His toes are cold, extremities pale to blue, and there are small skin ulcers on the fingers. Blood glucose is normal and there is no history of diabetes. BP 140/90 mmHg, HR 86/min, RR 22/min, SpO2 98%. Which of the following would be most effective?"
+ },
+ "5201": {
+  "x": "Hypothermia, bradycardia, hypotension and non-pitting edema suggest myxedema coma; passive rewarming with blankets is used because active external heat causes vasodilation and circulatory collapse.",
+  "xa": "في غيبوبة الميكسيديما نستخدم تدفئة بطيئة بالبطانيات، لا نستخدم حرارة مباشرة.",
+  "q": "A 65-year-old woman treated for hyperthyroidism at age 45 is brought by ambulance with a severely decreased level of consciousness, shallow irregular breathing, cool dry pale skin, and generalized non-pitting edema. BP 70/40 mmHg, HR 60/min, RR 12/min, T 35.5°C. What is the most appropriate method to rewarm this patient?",
+  "o": [
+   "Warmed intravenous isotonic fluids",
+   "Place the patient in a warm bath",
+   "Apply heat packs to the head and neck",
+   "Cover the patient with hospital blankets"
+  ]
+ },
+ "5202": {
+  "x": "60 ml urine in 2 hours is about 30 ml/h, below about 0.5 ml/kg/h for an adult, which may signal low cardiac output or renal hypoperfusion after cardiac surgery; 200 ml dark red chest drainage over 2 hours and SpO2 94% on oxygen are acceptable early after surgery.",
+  "xa": "إخراج البول 30 مل/ساعة أو أقل بعد جراحة القلب يُبلَّغ للطبيب.",
+  "a": 1,
+  "q": "A 69-year-old man is admitted to ICU after cardiac surgery. Two hours later the chest tube drainage is 200 ml, dark red, and urine output from the catheter is 60 ml. BP 138/68 mmHg, HR 76/min, RR 16/min, T 37.0°C, SpO2 94% on 6 L/min nasal cannula. Which finding should be reported to the doctor?"
+ },
+ "5203": {
+  "x": "Bluish discoloration around the umbilicus (Cullen sign) with tachycardia and low BP after trauma suggests intra-abdominal bleeding, so the nurse prepares for diagnostic peritoneal lavage.",
+  "xa": "الزرقة حول السرة (Cullen sign) بعد حادث تعني نزيف بالبطن، نجهز peritoneal lavage.",
+  "q": "A patient arrives in the ED after a motor vehicle collision, smells strongly of alcohol, is restless, and has bluish discoloration around the umbilicus. T 37.2°C, HR 120/min, BP 100/62 mmHg. While the team evaluates the patient, the nurse should obtain:"
+ },
+ "5204": {
+  "x": "An SpO2 of 95–100% indicates adequate oxygenation; values below about 90% show hypoxemia.",
+  "xa": "تشبع الأكسجين الطبيعي 95% فأكثر.",
+  "q": "A nurse is caring for a patient on oxygen and checks oxygen saturation with a pulse oximeter. Which reading indicates adequate oxygenation?"
+ },
+ "5205": {
+  "x": "Urinary retention causes overflow voiding of small amounts at a time with a distended bladder; 35 ml/h is adequate output.",
+  "xa": "التبول بكميات قليلة متكررة مع انتفاخ أسفل البطن يدل على احتباس البول.",
+  "q": "A nurse is caring for a 55-year-old patient with abdominal pain and notes lower abdominal distention on palpation, raising concern for urinary retention. Which clinical indicator supports the nurse's concern?",
+  "o": [
+   "Hyperthermia",
+   "Urine output of 35 ml/hour",
+   "Imbalanced electrolyte levels",
+   "Voiding small amounts of urine at a time"
+  ]
+ },
+ "5206": {
+  "x": "Breastfeeding releases oxytocin, which helps the uterus shrink back to its pre-pregnancy (non-pregnant) size, so saying it returns to 'pregnancy size' is wrong and needs correction; the other statements are true.",
+  "xa": "الرضاعة تساعد الرحم يرجع لحجمه قبل الحمل (pre-pregnancy)، فالعبارة غلط وتحتاج تعليم.",
+  "q": "A nurse is educating a primigravida at 30 weeks about breastfeeding. Which statement by the woman indicates she needs additional teaching?",
+  "o": [
+   "Breast milk can be stored at room temperature",
+   "Breastfeeding should be based on the baby's demand",
+   "The baby can be held in different ways during feeding",
+   "Breastfeeding helps the uterus return to pregnancy size"
+  ]
+ },
+ "5207": {
+  "x": "Subjective data is what the client reports, such as a pain rating; rash, blood pressure and weight are observed or measured (objective).",
+  "xa": "المعلومات الذاتية (subjective) هي ما يقوله المريض مثل درجة الألم."
+ },
+ "5208": {
+  "x": "Equipment for an isolated patient stays in the room and is dedicated to that patient to prevent spreading organisms.",
+  "xa": "أدوات مريض العزل تبقى داخل غرفته."
+ },
+ "5210": {
+  "x": "In infants the brachial artery is used for the pulse check because the short, chubby neck makes the carotid hard to feel.",
+  "xa": "عند الرضيع نفحص النبض من الشريان العضدي (brachial).",
+  "q": "An infant arrives in the Emergency Department not breathing and without a pulse. When starting CPR, which artery is appropriate for pulse checks?",
+  "o": [
+   "Carotid",
+   "Radial",
+   "Brachial",
+   "Temporal"
+  ]
+ },
+ "5211": {
+  "x": "A solid, round mass extending below the skin surface (usually over 1 cm) is a nodule; a papule is small and raised, a pustule contains pus, and a blister contains fluid.",
+  "xa": "الكتلة الصلبة المستديرة تحت الجلد تسمى nodule.",
+  "q": "During skin assessment the nurse observes a round, solid mass beneath the skin. Which term best describes the lesion?",
+  "o": [
+   "Nodule",
+   "Papule",
+   "Pustule",
+   "Blister"
+  ]
+ },
+ "5212": {
+  "x": "The apical pulse is assessed with the patient supine (or sitting) so the point of maximal impulse at the 5th intercostal space, left midclavicular line, is in its usual place; lying on the left side shifts it laterally.",
+  "xa": "لقياس النبض القمي يكون المريض مستلقي على ظهره (supine) أو جالس.",
+  "q": "During the initial assessment, a nurse decides to measure the apical pulse of a patient with coronary artery disease. In which position is it best to place the patient?",
+  "o": [
+   "Prone position",
+   "Supine position",
+   "Left side-lying position",
+   "Right side-lying position"
+  ]
+ },
+ "5221": {
+  "x": "For a child over 1 year, the carotid (or femoral) artery is checked during CPR; the brachial is used for infants.",
+  "xa": "عند الطفل فوق سنة نفحص النبض من الشريان السباتي (carotid)."
+ },
+ "5223": {
+  "x": "37.6°C is within the accepted adult range (about 36–38°C) and reflects normal daily variation, so with everything else normal there is no reason to delay discharge or give extra medication.",
+  "xa": "حرارة 37.6 ضمن الطبيعي مع تغير الحرارة خلال اليوم، فلا داعي لتأخير الخروج.",
+  "q": "A post-operative patient is to be discharged and his temperature is 37.6°C at 08:00. Everything else is normal. What should the nurse do?",
+  "o": [
+   "Inform the physician to delay discharge",
+   "Give an aspirin dose earlier than scheduled",
+   "Consider the temperature normal for the time of day",
+   "Suspect an infection"
+  ]
+ },
+ "5224": {
+  "x": "Normal fetal heart rate is 110–160 bpm, so 180 bpm is fetal tachycardia and must be reported; Hb 11 g/dl, WBC 12,000 in labor and maternal pulse 85 are normal.",
+  "xa": "نبض الجنين الطبيعي 110–160، و180 يعتبر تسارع ويبلغ للطبيب.",
+  "q": "A nurse is assessing a woman in labor. Which assessment finding indicates a need to notify the physician?"
+ },
+ "5229": {
+  "x": "A COPD patient with SpO2 85%, a dangerously low RR of 9 and lethargy (suggesting CO2 retention) is in respiratory failure, likely triggered by infection.",
+  "xa": "مريض COPD مع تنفس بطيء وتشبع 85% وخمول = فشل تنفسي (respiratory failure).",
+  "q": "A 56-year-old man with COPD is rushed to the ED with chest pain, shortness of breath, fever and cough. Crackles are heard over the lower lobes and he looks pale and lethargic. BP 110/70 mmHg, HR 130/min, RR 9/min, T 38.1°C, SpO2 85%. What is the most likely condition?",
+  "o": [
+   "Bronchial asthma",
+   "Respiratory failure",
+   "Pulmonary embolism",
+   "Myocardial infarction"
+  ]
+ },
+ "5233": {
+  "x": "A hematoma, slowed flow, and warm, red, painful skin indicate a failed site with phlebitis, so the infusion is stopped and a new IV is started at another site; increasing the pump rate would worsen the problem.",
+  "xa": "عند ظهور ورم دموي واحمرار وألم مكان الكانيولا نوقف ونركب كانيولا بمكان جديد.",
+  "q": "A nurse inserted an IV cannula into a patient's right forearm and began erythromycin 500 mg by pump. After five minutes there is a small hematoma at the insertion site, the flow is slower than expected when the arm is elevated, and the skin near the catheter is warm, red and painful. What is the most appropriate nursing action?",
+  "o": [
+   "Apply an ice pack for 20 minutes at the site",
+   "Discontinue and re-establish a new site",
+   "Increase the pump infusion rate",
+   "Position the arm below the level of the heart"
+  ]
+ },
+ "5236": {
+  "x": "Edema, distended neck veins, bounding pulse, rapid weight gain, crackles/wheezing and intake far above output all indicate excess fluid volume.",
+  "xa": "الوذمة وانتفاخ أوردة الرقبة وزيادة الوزن ودخل أكثر من الخارج = زيادة السوائل (excess fluid volume).",
+  "q": "A patient presents with 3+ edema of the lower extremities, distended neck veins, tachycardia, bounding pulse, a 4 kg weight gain in 7 days, shortness of breath and wheezing. Intake over 24 hours was 3700 ml and output about 2400 ml. Which is the most likely nursing diagnosis?",
+  "o": [
+   "Excess fluid volume",
+   "Deficient fluid volume",
+   "Impaired urinary elimination",
+   "Risk for infection"
+  ]
+ },
+ "5237": {
+  "x": "After inspection, the abdomen is auscultated before percussion and palpation so bowel sounds are not altered by touch.",
+  "xa": "بعد النظر نسمع البطن أولًا ثم نقرع ثم نجس.",
+  "q": "A woman with fever, weight loss and watery diarrhea is admitted. On inspection the nurse notes the abdomen is concave. In which order should the additional assessment proceed?"
+ },
+ "5241": {
+  "x": "A diastolic pressure of 92 mmHg is above normal (under 80, or under 90 in older thresholds); the temperature, pulse and respirations are normal.",
+  "xa": "الضغط الانبساطي 92 مرتفع، والباقي طبيعي.",
+  "q": "A patient comes for a follow-up appointment. Vital signs: BP 130/92 mmHg, RR 18/min, HR 86/min, T 37°C. Which vital sign is abnormal?"
+ },
+ "5242": {
+  "x": "Severe pain and an absent pulse under a cast suggest compartment syndrome or arterial compromise, an emergency that requires notifying the physician immediately.",
+  "xa": "ألم شديد وغياب النبض تحت الجبس = متلازمة الحيز (compartment syndrome)، بلّغ الطبيب فورًا.",
+  "q": "A patient with a cast on his arm complains of severe pain, and the nurse cannot palpate the pulse. What is the first action?",
+  "o": [
+   "Consider it normal",
+   "Continue observation",
+   "Report to the physician",
+   "Elevate the arm and reassess later"
+  ]
+ },
+ "5243": {
+  "x": "Fluid in the pericardial sac muffles heart sounds, part of Beck's triad with hypotension and distended neck veins; tachycardia, not bradycardia, is expected.",
+  "xa": "علامات انصباب التامور: أصوات قلب مكتومة وهبوط ضغط وانتفاخ أوردة الرقبة (Beck's triad).",
+  "q": "A patient has cardiac tamponade. Which sign is expected?",
+  "o": [
+   "Tachypnea, bradycardia and fever",
+   "Muffled heart sounds",
+   "Cyanosis in extremities only",
+   "Hypertension with bounding pulse"
+  ]
+ },
+ "5244": {
+  "x": "Pulse deficit is the apical rate minus the radial rate, counted at the same time, and shows beats that do not reach the periphery.",
+  "xa": "عجز النبض (pulse deficit) هو الفرق بين النبض القمي والكعبري."
+ },
+ "5253": {
+  "x": "The newborn is inspected first, then heart and lungs are auscultated while the baby is calm, followed by percussion and palpation, which may make the infant cry.",
+  "xa": "في فحص المولود نبدأ بالنظر ثم السماع وهو هادئ ثم القرع والجس.",
+  "a": 1,
+  "q": "What is the correct order of the newborn physical examination after delivery?",
+  "o": [
+   "Palpation only",
+   "Inspection, auscultation, percussion, palpation, vital signs",
+   "Palpation, inspection, auscultation, percussion, vital signs",
+   "Auscultation, inspection, palpation, percussion, vital signs"
+  ]
+ },
+ "5256": {
+  "x": "Blood left at room temperature for over 4 hours risks bacterial growth and red cell breakdown, which releases potassium and can cause hyperkalemia.",
+  "xa": "الدم إذا جلس أكثر من 4 ساعات تتكسر خلاياه ويرتفع البوتاسيوم (hyperkalemia).",
+  "q": "What may happen to the patient if a whole blood transfusion exceeds four hours at room temperature?"
+ },
+ "5261": {
+  "x": "A temperature of 38°C or more in an infant under 3 months may indicate serious infection, so the infant needs referral for medical assessment before deciding on immunization.",
+  "xa": "الرضيع أقل من 3 شهور مع حرارة 38 يحتاج تحويل للطبيب للتقييم.",
+  "a": 2,
+  "q": "A 2-month-old infant is brought to the health center for immunization and has a temperature of 38.1°C. What is the best course of action?",
+  "o": [
+   "Give the vaccines as scheduled",
+   "Give paracetamol and wait for the fever to subside",
+   "Refer the infant to the physician for further assessment",
+   "Advise the mother to bring him back for immunization when he is well"
+  ]
+ },
+ "5264": {
+  "x": "Long-term safety depends on the patient checking his pulse daily and knowing which signs (dizziness, slow pulse, fainting, swelling) to report, since these show pacemaker malfunction.",
+  "xa": "أهم نتيجة لمريض جهاز تنظيم القلب أن يقيس نبضه ويعرف العلامات اللي يبلغ عنها.",
+  "o": [
+   "The patient understands how the pacemaker operates.",
+   "The patient is able to identify signs of pacemaker detachment.",
+   "The patient will always wear a pacemaker alert sign.",
+   "The patient is able to monitor their pulse rate and identify signs and symptoms that require immediate reporting."
+  ]
+ },
+ "5270": {
+  "x": "The GCS scores eye opening, verbal response and motor response, for a total of 3–15.",
+  "xa": "مقياس غلاسكو (GCS) يقيس العين والكلام والحركة."
+ },
+ "5276": {
+  "x": "Blood pressure and pulse in an unconscious patient show hemodynamic stability and circulatory status, which is basic to monitoring perfusion.",
+  "xa": "قياس الضغط والنبض للمريض الفاقد الوعي لتقييم استقرار الدورة الدموية."
+ },
+ "5278": {
+  "x": "A wisp of sterile cotton gently touched to the cornea tests the blink reflex without scratching the eye; firmer objects can abrade the cornea.",
+  "xa": "لفحص منعكس القرنية نستخدم خصلة قطن ناعمة (wisp of cotton).",
+  "q": "A nurse plans to assess the corneal reflex on an unconscious client. Which stimulus is safest to touch the client's cornea?"
+ },
+ "5279": {
+  "x": "Neuropathy reduces heat sensation, so testing water temperature with a thermometer prevents burns; feet should be inspected daily, lotion kept out from between the toes, and nails cut straight across.",
+  "xa": "مريض السكري يفحص حرارة الماء بالترمومتر قبل غسل القدم لتجنب الحروق.",
+  "o": [
+   "“I will apply a moisturizing cream between my toes daily.”",
+   "“I will inspect my feet for cuts and blisters every Friday.”",
+   "“I will check the water temperature with a thermometer before bathing my feet.”",
+   "“I will cut my toenails deeply in a curved manner after a shower.”"
+  ]
+ },
+ "5283": {
+  "x": "Pulse pressure equals systolic minus diastolic: 132 − 78 = 54 mmHg.",
+  "xa": "ضغط النبض = الانقباضي − الانبساطي = 132 − 78 = 54."
+ },
+ "5284": {
+  "x": "The Weber test places a vibrating tuning fork on the top of the head to compare hearing by bone conduction in both ears, detecting conductive or sensorineural loss.",
+  "xa": "اختبار Weber يقيس السمع عن طريق التوصيل العظمي بالشوكة الرنانة.",
+  "o": [
+   "Visual acuity",
+   "Peripheral sensation",
+   "Auditory function and bone conduction",
+   "Deep tendon reflexes"
+  ]
+ },
+ "5287": {
+  "x": "The emergency response is activated before the pulse check, so once no pulse is confirmed the next step is immediate high-quality compressions at 100–120/min.",
+  "xa": "بعد التأكد من عدم وجود نبض نبدأ الإنعاش فورًا بمعدل 100–120 ضغطة بالدقيقة.",
+  "a": 0,
+  "q": "After checking a patient and confirming there is no pulse, what is the nurse's first action?",
+  "o": [
+   "Start high-quality CPR at 100–120/min",
+   "Start CPR at 60/min",
+   "Activate the emergency response",
+   "Give epinephrine"
+  ]
+ },
+ "5289": {
+  "x": "Adult single-rescuer CPR uses a 30:2 ratio, so 2 rescue breaths follow 30 compressions.",
+  "xa": "في الإنعاش: 30 ضغطة ثم نفسين (30:2)."
+ },
+ "5291": {
+  "x": "The apical pulse is auscultated with the patient supine (or sitting), at the 5th intercostal space, left midclavicular line; left lateral positioning displaces the apex and is mainly used to hear certain heart sounds.",
+  "xa": "أفضل وضع لقياس النبض القمي: الاستلقاء على الظهر (supine) أو الجلوس.",
+  "a": 1,
+  "q": "What is the best position to auscultate the apical pulse?"
+ },
+ "5296": {
+  "x": "The radial pulse is the routine site for adult assessment because it is easy to reach; the carotid is used in emergencies such as cardiac arrest.",
+  "xa": "النبض الكعبري (radial) هو الموقع المعتاد لقياس النبض عند البالغ.",
+  "a": 0,
+  "q": "For a normal adult, which pulse site is commonly used for routine assessment?"
+ },
+ "5297": {
+  "x": "The apical pulse is heard at the point of maximal impulse, the 5th intercostal space at the left midclavicular line.",
+  "xa": "النبض القمي في المسافة الضلعية الخامسة يسار على خط منتصف الترقوة.",
+  "q": "Where is the apical pulse assessed?",
+  "o": [
+   "Radial artery",
+   "Carotid artery",
+   "Femoral artery",
+   "5th intercostal space, left midclavicular line"
+  ]
+ },
+ "5298": {
+  "x": "In sickle cell crisis, oxygen reduces sickling and vessel blockage, so less pain shows the therapy is working.",
+  "xa": "في أزمة الأنيميا المنجلية، نقص الألم يدل على فعالية الأكسجين.",
+  "q": "How does the nurse know oxygen therapy is effective during a sickle cell vaso-occlusive crisis?"
+ },
+ "5299": {
+  "x": "Visible chest rise and fall confirms the patient is breathing effectively after resuscitation.",
+  "xa": "ارتفاع الصدر يدل على أن المريض يتنفس بعد الإنعاش.",
+  "q": "How can the nurse verify the patient is breathing properly after CPR?"
+ },
+ "5302": {
+  "x": "A high fever of unknown cause may be a transmissible infection, so the patient is placed in the communicable disease (isolation) area until infection is ruled out.",
+  "xa": "مريض الحرارة العالية غير معروفة السبب يحول لقسم الأمراض المعدية حتى نتأكد.",
+  "q": "A patient comes to the ER and has a temperature of 40°C. To which area should the patient be referred?"
+ },
+ "5303": {
+  "x": "A cherry-red mucosa after exposure to running engine fumes indicates carbon monoxide poisoning, so 100% oxygen by non-rebreather mask is given first; pulse oximetry falsely reads normal in CO poisoning.",
+  "xa": "تسمم أول أكسيد الكربون: أعط أكسجين 100% بقناع non-rebreather فورًا.",
+  "q": "A patient is found in a car with the motor running and has cherry-red buccal mucosa. What is the first intervention?",
+  "o": [
+   "Psychiatric consult",
+   "Apply 100% oxygen via non-rebreather mask",
+   "Prepare for hyperbaric chamber",
+   "Check O2 with pulse oximeter"
+  ]
+ },
+ "5304": {
+  "x": "Tremors make peripheral pulses hard to palpate accurately, so the apical pulse is auscultated with a stethoscope.",
+  "xa": "إذا كان عند المريض رجفة نقيس النبض القمي (apical) بالسماعة.",
+  "q": "A patient has tremors in all extremities. Where should the nurse measure the pulse?"
+ },
+ "5306": {
+  "x": "An accurate ECG for chest pain depends on correct electrode and lead placement; misplaced leads can mimic or hide ischemia.",
+  "xa": "لتخطيط القلب الصحيح لازم وضع الأقطاب (leads) في أماكنها الصحيحة.",
+  "q": "A patient with mid-sternal chest pain needs an ECG. What must the nurse ensure for an accurate tracing?",
+  "o": [
+   "Pulse only",
+   "Oxygen saturation",
+   "Correct lead placement for ECG",
+   "Blood pressure"
+  ]
+ },
+ "5307": {
+  "x": "For suspected acute coronary syndrome a 12-lead ECG should be obtained within 10 minutes to identify MI; oxygen is given only if SpO2 is below 90%.",
+  "xa": "ألم الصدر مع تعرق ودوخة: أول خطوة تخطيط قلب (ECG) خلال 10 دقائق.",
+  "q": "A patient has mid-sternal chest pain, diaphoresis and dizziness. What is the best initial action?",
+  "o": [
+   "Administer oxygen via nasal cannula",
+   "Obtain an ECG",
+   "Inform the doctor immediately",
+   "Encourage the patient to ambulate"
+  ]
+ },
+ "5309": {
+  "x": "A temperature of 40°C with normal BP and only mild anemia points to infection, so antibiotics (after cultures) are the priority; fluids and transfusion are not needed for these values.",
+  "xa": "حرارة 40 مع ضغط مقبول تعني عدوى، فالأولوية للمضاد الحيوي.",
+  "q": "A patient has BP 100/70 mmHg, T 40°C, HR 89/min and Hgb 11.7 g/dl. What is the first action for the nurse?",
+  "o": [
+   "Corticosteroid for inflammation",
+   "Antibiotics for infection",
+   "IV fluids for blood pressure",
+   "Blood transfusion for Hgb"
+  ]
+ },
+ "5311": {
+  "x": "37.6°C is a mild rise that often follows surgery from inflammation or mild dehydration; with everything else normal, encouraging fluids is appropriate and discharge need not be delayed.",
+  "xa": "حرارة 37.6 بعد العملية بسيطة، نشجع المريض يشرب سوائل أكثر.",
+  "q": "A post-operative patient is to be discharged and his temperature is 37.6°C at 08:00. Everything else is normal. What should the nurse do?",
+  "o": [
+   "Inform the physician to delay discharge",
+   "Give an aspirin dose earlier than scheduled",
+   "Increase fluid intake",
+   "Measure temperature twice, morning and evening"
+  ]
+ },
+ "5313": {
+  "x": "Post-operative assessment follows ABC, so after breathing (oxygen saturation) the nurse checks circulation with blood pressure, then level of consciousness, the surgical site and urine output.",
+  "xa": "بعد العملية نتبع ABC: بعد التشبع نقيس الضغط (الدورة الدموية).",
+  "a": 2,
+  "q": "A nurse assessed a post-operative patient's oxygen saturation. What is the next assessment?",
+  "o": [
+   "Site of surgery",
+   "Urine output",
+   "Blood pressure",
+   "Level of consciousness"
+  ]
+ },
+ "5314": {
+  "x": "The Weber test needs a vibrating tuning fork (usually 512 Hz) placed on the top of the head; an otoscope views the ear canal and a Snellen chart tests vision.",
+  "xa": "اختبار Weber يحتاج شوكة رنانة (tuning fork).",
+  "q": "A nurse is preparing to perform the Weber test on a patient. Which piece of equipment is essential?"
+ },
+ "5316": {
+  "x": "Respirations are counted without the patient knowing, since awareness changes breathing, and a full minute gives the most accurate count, especially if the rhythm is irregular.",
+  "xa": "نعد التنفس دقيقة كاملة بدون ما يدري المريض.",
+  "q": "When assessing a patient's respiratory rate, what is the most appropriate method?"
+ },
+ "5320": {
+  "x": "A relapsing fever alternates febrile periods of a day or more with one or more days of normal temperature; intermittent fever returns to normal daily and remittent never reaches normal.",
+  "xa": "الحمى الناكسة (relapsing): أيام حرارة ثم أيام طبيعية بالتناوب.",
+  "q": "A patient has febrile episodes lasting more than 24 hours interrupted by periods of normal temperature that also last more than 24 hours. What is this fever pattern?",
+  "o": [
+   "Intermittent fever",
+   "Remittent fever",
+   "Relapsing fever",
+   "Continuous fever"
+  ]
+ },
+ "5321": {
+  "x": "The popliteal pulse is often hard to feel in older adults, so the nurse checks the more distal pedal pulse; if it is present, circulation to the leg is adequate, and a Doppler is used if pulses still cannot be found.",
+  "xa": "إذا ما لقينا النبض المأبضي نفحص النبض في القدم (pedal) لتقييم الدورة.",
+  "q": "A nurse receives an older client after hip surgery and is unable to locate the left popliteal pulse. Which action will the nurse take next?",
+  "o": [
+   "Check the femoral pulse",
+   "Check the pedal pulse",
+   "Use a Doppler ultrasound to locate it",
+   "Measure the blood pressure on the left thigh"
+  ]
+ },
+ "5324": {
+  "x": "Blood pressure is measured with a sphygmomanometer (cuff and gauge), often used with a stethoscope.",
+  "xa": "جهاز قياس الضغط اسمه sphygmomanometer.",
+  "q": "What is the device used to measure blood pressure?",
+  "o": [
+   "Sphygmomanometer",
+   "Stethoscope",
+   "Thermometer",
+   "Pulse oximeter"
+  ]
+ },
+ "5325": {
+  "x": "Abdominal assessment is inspection, auscultation, percussion, then palpation, so bowel sounds are heard before touching alters them.",
+  "xa": "ترتيب فحص البطن: نظر، سماع، قرع، جس."
+ },
+ "5326": {
+  "x": "Ineffective peripheral tissue perfusion shows as absent or weak distal pulses, with cool pale skin and delayed capillary refill.",
+  "xa": "غياب النبض في القدم علامة ضعف التروية (ineffective tissue perfusion).",
+  "q": "What is a correct sign of ineffective tissue perfusion?",
+  "o": [
+   "Warm skin",
+   "Strong pulse",
+   "Absent pedal and tibial pulses",
+   "Normal capillary refill"
+  ]
+ }
+}
