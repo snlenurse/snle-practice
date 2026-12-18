@@ -1,9 +1,4 @@
-// ============================================================
-//  إعدادات الموقع — هذا الملف الوحيد اللي تعدّل فيه
-//  الصق الرابط والمفتاح من Supabase بين علامات التنصيص ' '
-// ============================================================
-
 window.SNLE_CONFIG = {
-  SUPABASE_URL: 'PASTE_PROJECT_URL_HERE',
-  SUPABASE_KEY: 'PASTE_PUBLISHABLE_KEY_HERE'
+  SUPABASE_URL: 'https://mtjrsnvpqugrfzrjybjd.supabase.co',
+  SUPABASE_KEY: 'sb_publishable_UX1EddUlz5VeFNu_jX5d_g_HQZ14biH'
 };
