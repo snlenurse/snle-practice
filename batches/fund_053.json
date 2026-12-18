@@ -1,0 +1,343 @@
+{
+ "5899": {
+  "x": "The patient has the right to decide who knows about her health information, so honoring her request keeps the information confidential; it is not a dilemma or illegal act.",
+  "xa": "المريضة من حقها تمنع إخبار أهلها، وهذا اسمه السرية (Confidentiality)."
+ },
+ "5900": {
+  "x": "The mother is the patient and has the right to know about her fetus and make decisions about her own body, so the nurse upholds her autonomy rather than the husband's wishes.",
+  "xa": "الأم هي صاحبة القرار عن جسمها وجنينها، فنحترم استقلاليتها (Autonomy)."
+ },
+ "5901": {
+  "x": "Professionalism is built on ethical values such as respecting patient autonomy and protecting confidentiality; technical skill or experience alone is not enough, and blind obedience is not professional.",
+  "xa": "أساس المهنية احترام استقلالية المريض والحفاظ على السرية."
+ },
+ "5902": {
+  "x": "Encouraging continuous development of skills and attending workshops throughout a career is the concept of lifelong learning; delegation and appraisal are different management functions.",
+  "xa": "التشجيع على التعلم المستمر طول المسيرة المهنية اسمه التعلم مدى الحياة (Lifelong learning)."
+ },
+ "5904": {
+  "x": "Acting on staff suggestions and giving them the knowledge they need increases their power and confidence to make decisions, which is empowerment.",
+  "xa": "لما المدير ياخذ باقتراح الموظفين ويعلمهم، هذا تمكين (Empowerment)."
+ },
+ "5905": {
+  "x": "If supplies were available but never used after teaching, the staff did not adopt the new practice, which shows the teaching was not effective; unused supplies rule out shortage and successful change.",
+  "xa": "المستلزمات موجودة وما استخدموها، يعني التعليم ما كان فعّال."
+ },
+ "5906": {
+  "x": "A leader who motivates nurses to keep studying and updating their knowledge is promoting lifelong learning, not delegation or authority.",
+  "xa": "تشجيع الممرضين على مواصلة التعليم يعزز التعلم مدى الحياة (Lifelong learning)."
+ },
+ "5907": {
+  "x": "Continuing education and attending courses support ongoing professional growth, which is lifelong learning.",
+  "xa": "حضور الدورات والتعليم المستمر يدعم التعلم مدى الحياة (Lifelong learning)."
+ },
+ "5909": {
+  "x": "Encouraging staff to keep learning new skills over time reflects lifelong learning, a long-term professional commitment rather than a short-term goal.",
+  "xa": "تعلم مهارات جديدة باستمرار = التعلم مدى الحياة (Lifelong learning)."
+ },
+ "5910": {
+  "x": "Ongoing education and skill development throughout a career is lifelong learning; it goes beyond short-term or mandatory training.",
+  "xa": "التعليم المستمر وتطوير المهارات هو التعلم مدى الحياة (Lifelong learning)."
+ },
+ "5911": {
+  "x": "Legal consent requires mental competence: the patient must be cognitively aware and able to understand the information; a nod, being confused, or writing a name do not prove understanding.",
+  "xa": "المريض يقدر يوقع الموافقة إذا كان واعي ويفهم المعلومات (competent)."
+ },
+ "5912": {
+  "x": "Withholding the diagnosis from the child conflicts with veracity, the duty to tell the truth to the patient in an age-appropriate way.",
+  "xa": "إخفاء التشخيص عن الطفل يتعارض مع مبدأ قول الحقيقة (Veracity)."
+ },
+ "5914": {
+  "x": "Admitting one's own mistake and accepting its consequences is accountability, being answerable for one's actions.",
+  "xa": "الاعتراف بالخطأ وتحمل نتيجته اسمه المساءلة (Accountability)."
+ },
+ "5917": {
+  "x": "Disclosing patient information to an unauthorized person, even by accident, violates confidentiality.",
+  "xa": "كشف معلومات المريض لشخص غير مخول يخالف السرية (Confidentiality)."
+ },
+ "5918": {
+  "x": "Giving the wrong drug through carelessness caused direct harm to the patient, which violates non-maleficence, the duty to do no harm.",
+  "xa": "الإهمال اللي سبب ضرر للمريض يخالف مبدأ عدم الإيذاء (Non-maleficence)."
+ },
+ "5920": {
+  "x": "Recognizing and reporting one's own medication error shows accountability; negligence and malpractice describe the error itself, not the honest reporting.",
+  "xa": "الإبلاغ عن الخطأ مباشرة يدل على المساءلة (Accountability)."
+ },
+ "5921": {
+  "x": "When a nurse admits her own medication error she is accepting responsibility for her actions, which is accountability; justice, beneficence and fidelity do not describe owning a mistake.",
+  "xa": "الاعتراف بالخطأ الدوائي = المساءلة (Accountability).",
+  "o": [
+   "Justice",
+   "Accountability",
+   "Beneficence",
+   "Fidelity"
+  ]
+ },
+ "5922": {
+  "x": "Justice requires fair and equal care for all patients regardless of wealth or status, so favoring a wealthy patient violates justice.",
+  "xa": "التفرقة بين المرضى حسب الغنى تخالف مبدأ العدالة (Justice)."
+ },
+ "5923": {
+  "x": "The RN who delegates keeps overall accountability for the patient's outcome and for appropriate delegation and supervision.",
+  "xa": "الممرضة اللي فوضت المهمة تبقى مسؤولة عن رعاية المريض."
+ },
+ "5924": {
+  "x": "Both the nurse who delegated (for appropriate delegation) and the nurse who accepted the task (for performing it safely) share accountability for the patient's safety.",
+  "xa": "المسؤولية مشتركة بين اللي فوض واللي قبل التفويض.",
+  "o": [
+   "The Nurse Aide (if involved).",
+   "The Charge Nurse.",
+   "The nurse who delegated the tasks and the nurse who accepted the delegation (shared accountability).",
+   "The nurse who accepted the delegation only."
+  ]
+ },
+ "5925": {
+  "x": "Accountability is shared: the delegator remains answerable for the decision to delegate, and the delegate is answerable for how the care was carried out.",
+  "xa": "المسؤولية على الاثنين: اللي فوض (Delegator) واللي استلم (Delegate)."
+ },
+ "5927": {
+  "x": "Recognizing that a procedure was done incorrectly and answering for correcting it falls under accountability.",
+  "xa": "اكتشاف خطأ في الإجراء وتحمل تصحيحه = المساءلة (Accountability)."
+ },
+ "5928": {
+  "x": "Being honest and truthful about a mistake is veracity; fidelity is keeping promises and justice is fairness.",
+  "xa": "الصدق في الاعتراف بالخطأ هو قول الحقيقة (Veracity)."
+ },
+ "5929": {
+  "x": "Sharing or discussing patient information where unauthorized people can hear it breaches confidentiality; patient data may only be shared with those directly involved in care.",
+  "xa": "الحديث عن المريض في مكان عام يخالف السرية (Confidentiality)."
+ },
+ "5930": {
+  "x": "Talking about a patient's condition in a public area exposes private information and violates confidentiality.",
+  "xa": "مناقشة حالة المريض في مكان عام تخالف السرية (Confidentiality)."
+ },
+ "5931": {
+  "x": "Discussing a diagnosis in a hallway lets others overhear private health information, which violates confidentiality.",
+  "xa": "الكلام عن تشخيص المريض في الممر يخالف السرية (Confidentiality)."
+ },
+ "5932": {
+  "x": "Patient information discussed in public can reach unauthorized people, breaching confidentiality.",
+  "xa": "كشف معلومات المريض في العلن = خرق السرية (Confidentiality)."
+ },
+ "5933": {
+  "x": "Admitting the improper disposal of a needle shows the nurse is answerable for her own actions, which is accountability; responsibility is the duty itself, not owning up to a failure.",
+  "xa": "الاعتراف بالخطأ لما تنسأل = المساءلة (Accountability)."
+ },
+ "5934": {
+  "x": "Owning up to a mistake when questioned is accountability, being answerable for one's conduct.",
+  "xa": "الاعتراف بالخطأ عند السؤال يعني المساءلة (Accountability)."
+ },
+ "5935": {
+  "x": "Documenting care that was not given is falsification and a failure of accountability, since the nurse must answer truthfully for what she actually did.",
+  "xa": "توثيق إجراء ما تم تنفيذه يخالف المساءلة (Accountability) وهو تزوير."
+ },
+ "5936": {
+  "x": "Charting a medication before giving it is inaccurate documentation that breaks the nurse's accountability for truthful records; document only after administration.",
+  "xa": "توثيق الدواء قبل إعطائه يخالف المساءلة (Accountability)؛ وثّق بعد الإعطاء."
+ },
+ "5937": {
+  "x": "Lifelong learning means continuous education and regular updating of skills throughout a career, not a one-time certificate.",
+  "xa": "التعلم مدى الحياة يعني تعليم وتحديث مهارات بشكل مستمر."
+ },
+ "5938": {
+  "x": "Giving the family information so they can take part in decisions empowers them; advocacy is speaking on the patient's behalf.",
+  "xa": "إعطاء الأسرة المعلومات عشان يشاركون في القرار اسمه التمكين (Empowerment)."
+ },
+ "5939": {
+  "x": "Recommending a treatment because its benefits outweigh its risks reflects beneficence, acting for the patient's good.",
+  "xa": "اختيار علاج فوائده أكثر من مخاطره يعكس مبدأ فعل الخير (Beneficence)."
+ },
+ "5940": {
+  "x": "Forcing a patient to ambulate ignores his right to make decisions about his care, violating autonomy; the nurse should educate and encourage instead.",
+  "xa": "إجبار المريض على المشي يخالف استقلاليته (Autonomy)؛ نشجع ونثقف بدل الإجبار."
+ },
+ "5942": {
+  "x": "Going beyond basic care to check the home for hazards actively promotes the client's welfare and safety, which is beneficence.",
+  "xa": "فحص بيت المريض وتأمينه هو عمل الخير له (Beneficence)."
+ },
+ "5943": {
+  "x": "A breach of confidentiality violates the principle of confidentiality, the duty to protect patient information.",
+  "xa": "خرق السرية يخالف مبدأ السرية (Confidentiality)."
+ },
+ "5944": {
+  "x": "Performing a procedure outside the nurse's license and job description is practicing beyond scope, a form of professional misconduct classed as malpractice.",
+  "xa": "تنفيذ إجراء خارج حدود الترخيص والوصف الوظيفي يعتبر سوء ممارسة (Malpractice)."
+ },
+ "5946": {
+  "x": "Malpractice is professional negligence: a licensed professional fails to meet the standard of care, causing harm; it is not intentional harm.",
+  "xa": "سوء الممارسة (Malpractice) = إهمال مهني من شخص مرخص يسبب ضرر."
+ },
+ "5947": {
+  "x": "Giving patient information to family without the patient's permission violates confidentiality.",
+  "xa": "إعطاء معلومات المريض للأهل بدون إذنه يخالف السرية (Confidentiality)."
+ },
+ "5949": {
+  "x": "Even between nurses, discussing a diagnosis in a hallway where others can hear violates confidentiality; such talk belongs in private areas.",
+  "xa": "مناقشة التشخيص في الممر حتى بين الممرضين تخالف السرية (Confidentiality)."
+ },
+ "5950": {
+  "x": "Lifelong learning in nursing means continuous education throughout one's career; it is not optional, one-time, or only for managers.",
+  "xa": "التعلم مدى الحياة في التمريض = تعليم مستمر طوال المسيرة."
+ },
+ "5951": {
+  "x": "Encouraging a new nurse to join education and professional organizations offers professional support for career development.",
+  "xa": "تشجيع الممرضة الجديدة على التعليم والجمعيات المهنية هو دعم مهني (Professional support)."
+ },
+ "5952": {
+  "x": "Valid informed consent requires that the patient understands the procedure, its risks, benefits and alternatives; major procedures need written consent from the competent patient.",
+  "xa": "الموافقة المستنيرة لازم المريض يفهم المخاطر والفوائد."
+ },
+ "5953": {
+  "x": "Inappropriate talk about a patient with a colleague exposes private information and violates confidentiality.",
+  "xa": "الكلام عن المريض بشكل غير لائق مع زميل يخالف السرية (Confidentiality)."
+ },
+ "5955": {
+  "x": "Encouraging staff to keep studying and growing professionally promotes lifelong learning.",
+  "xa": "تشجيع الموظفين على النمو المهني والتعليم = التعلم مدى الحياة (Lifelong learning)."
+ },
+ "5956": {
+  "x": "Reporting one's own medication error and completing an incident report demonstrates accountability.",
+  "xa": "الإبلاغ عن الخطأ وتعبئة تقرير الحادثة (Incident report) = المساءلة (Accountability)."
+ },
+ "5957": {
+  "x": "Reporting her own error to the head nurse shows the nurse accepts responsibility for her actions, which is accountability; justice relates to fairness.",
+  "xa": "إبلاغ رئيسة التمريض عن الخطأ = المساءلة (Accountability).",
+  "a": 2,
+  "o": [
+   "Confidentiality",
+   "Justice",
+   "Accountability",
+   "Autonomy"
+  ]
+ },
+ "5958": {
+  "x": "Motivating staff to attend lectures and improve continuously promotes lifelong learning, not short-term training.",
+  "xa": "تحفيز الموظفين على المحاضرات والتطور المستمر يعزز التعلم مدى الحياة."
+ },
+ "5959": {
+  "x": "Encouraging new staff to continue learning and take part in professional development reflects lifelong learning.",
+  "xa": "التشجيع على التعلم والتطوير المهني = التعلم مدى الحياة (Lifelong learning)."
+ },
+ "5960": {
+  "x": "Continuing to learn and improve skills throughout a career is called lifelong learning; orientation and preceptorship are short programs for new staff.",
+  "xa": "التعلم طوال المسيرة المهنية اسمه Lifelong learning."
+ },
+ "5961": {
+  "x": "Empowerment gives staff authority, resources and confidence to make decisions; it expands rather than restricts their roles.",
+  "xa": "التمكين (Empowerment) يعطي الموظفين القدرة على اتخاذ القرار."
+ },
+ "5963": {
+  "x": "Lifelong learning means nurses keep learning throughout their careers to keep up with new evidence and practice changes; education does not end with licensure.",
+  "xa": "الممرض لازم يستمر يتعلم طول حياته المهنية عشان يواكب الجديد."
+ },
+ "5964": {
+  "x": "In a centralized structure decisions come from the top, which gives uniform, consistent decisions and clear direction; autonomy and innovation are features of decentralization.",
+  "xa": "الإدارة المركزية ميزتها توحيد القرارات وسرعتها من الأعلى."
+ },
+ "5965": {
+  "x": "Admitting the improper needle disposal and owning the mistake reflects accountability.",
+  "xa": "الاعتراف برمي الإبرة في مكان غلط = المساءلة (Accountability)."
+ },
+ "5966": {
+  "x": "An ethical dilemma exists when one must choose between two options that each carry risks or conflicts, with no clearly better choice.",
+  "xa": "الاختيار بين خيارين كلهم فيهم مخاطر وما فيه أفضل واضح = معضلة أخلاقية (Ethical dilemma)."
+ },
+ "5967": {
+  "x": "A licensed nurse failing to follow the professional standard of checking allergies before a transfusion, resulting in harm, is malpractice (professional negligence).",
+  "xa": "الممرضة ما تحققت من الحساسية قبل نقل الدم وصار ضرر = سوء ممارسة (Malpractice)."
+ },
+ "5968": {
+  "x": "The nurse must not proceed without informed consent; she reports/notifies the physician responsible so consent is obtained before the procedure.",
+  "xa": "إذا الموافقة ناقصة لا تكمل، بلغ الطبيب المسؤول.",
+  "q": "A nurse notes that informed consent is missing for a procedure. What should the nurse do?"
+ },
+ "5970": {
+  "x": "Failing to report a colleague's unsafe practice is a failure to act as a reasonable nurse would and is considered negligence; nurses must report errors to protect patients.",
+  "xa": "عدم الإبلاغ عن خطأ زميل بسبب الخوف يعتبر إهمال (Negligence)."
+ },
+ "5971": {
+  "x": "Patient safety comes first, so the nurse must report the error through the proper chain of command; ignoring it or waiting puts the patient at risk.",
+  "xa": "الأولوية سلامة المريض: بلغ عن الخطأ عن طريق التسلسل الإداري (Chain of command)."
+ },
+ "5972": {
+  "x": "Informed consent respects the patient's right to make his own decisions about care, which is autonomy.",
+  "xa": "الموافقة المستنيرة مبنية على احترام استقلالية المريض (Autonomy)."
+ },
+ "5973": {
+  "x": "Posting photos in uniform with the hospital name risks exposing the workplace and possibly patients or private information, breaching confidentiality and social media policy.",
+  "xa": "نشر صورة بالزي وفيها اسم المستشفى يخالف السرية (Confidentiality) وسياسة التواصل الاجتماعي."
+ },
+ "5974": {
+  "x": "Discussing a patient's condition in a public area is a breach of confidentiality.",
+  "xa": "مناقشة حالة المريض في مكان عام = خرق السرية (Breach of confidentiality)."
+ },
+ "5975": {
+  "x": "Patient details discussed in a corridor can be heard by unauthorized people, violating confidentiality.",
+  "xa": "الكلام عن المريض في الممر يخالف السرية (Confidentiality)."
+ },
+ "5976": {
+  "x": "Sharing or discussing patient information where unauthorized people can hear it breaches confidentiality; patient data may only be shared with those directly involved in care.",
+  "xa": "مناقشة معلومات المريض في العلن تخالف السرية (Confidentiality)."
+ },
+ "5977": {
+  "x": "Discussing a named patient's diagnosis and complications in a public elevator violates patient confidentiality and privacy laws such as HIPAA.",
+  "xa": "ذكر اسم المريض وتشخيصه في المصعد يخالف السرية والخصوصية (HIPAA)."
+ },
+ "5978": {
+  "x": "Students talking about a patient's diagnosis and lab results in a cafeteria is a breach of confidentiality.",
+  "xa": "الطلاب يتكلمون عن تشخيص المريض في الكافتيريا = خرق السرية."
+ },
+ "5979": {
+  "x": "Non-maleficence is the duty to do no harm, so an action that harms the client violates it.",
+  "xa": "أي فعل يسبب ضرر للمريض يخالف مبدأ عدم الإيذاء (Nonmaleficence)."
+ },
+ "5981": {
+  "x": "Posting patient information on social media exposes it publicly and violates confidentiality.",
+  "xa": "نشر معلومات المريض على مواقع التواصل يخالف السرية (Confidentiality)."
+ },
+ "5983": {
+  "x": "Planning care carefully and doing one's best to promote the patient's well-being reflects beneficence, doing good.",
+  "xa": "الاهتمام بكل احتياجات المريض لتعزيز صحته = فعل الخير (Beneficence)."
+ },
+ "5984": {
+  "x": "Preparing the wrong leg is a failure of a licensed professional to meet the standard of care, which is malpractice.",
+  "xa": "تجهيز الرجل الغلط للعملية = سوء ممارسة (Malpractice)."
+ },
+ "5985": {
+  "x": "Protecting a patient from harm reflects non-maleficence, the duty to avoid and prevent harm.",
+  "xa": "حماية المريض من الأذى = عدم الإيذاء (Nonmaleficence)."
+ },
+ "5986": {
+  "x": "Promptly reporting a medication error shows the nurse takes responsibility for it, which is accountability.",
+  "xa": "الإبلاغ الفوري عن الخطأ الدوائي = المساءلة (Accountability)."
+ },
+ "5988": {
+  "x": "Tracking a rise in pressure injuries and starting preventive strategies with management is a quality improvement role.",
+  "xa": "متابعة زيادة قرح الفراش ووضع خطط وقاية = تحسين الجودة (Quality improvement)."
+ },
+ "5989": {
+  "x": "Respecting a patient's right to refuse treatment demonstrates autonomy, the right to self-determination.",
+  "xa": "احترام حق المريض في رفض العلاج = الاستقلالية (Autonomy)."
+ },
+ "5990": {
+  "x": "The right to refuse treatment is based on autonomy, the patient's right to make his own decisions; non-maleficence is about avoiding harm.",
+  "xa": "حق المريض في رفض العلاج مبني على الاستقلالية (Autonomy).",
+  "a": 2
+ },
+ "5991": {
+  "x": "Obtaining informed consent is the prescribing physician's duty, so the nurse should ask the physician to obtain and document it before starting the transfusion.",
+  "xa": "الطبيب هو المسؤول عن أخذ الموافقة، فالممرضة تطلب منه ياخذها قبل نقل الدم."
+ },
+ "5992": {
+  "x": "Sharing patient information inappropriately violates confidentiality.",
+  "xa": "مشاركة معلومات المريض بشكل غير مناسب تخالف السرية (Confidentiality)."
+ },
+ "5993": {
+  "x": "Sharing patient information without authorization is a breach of confidentiality.",
+  "xa": "مشاركة معلومات المريض بدون إذن = خرق السرية (Breach of confidentiality)."
+ },
+ "5994": {
+  "x": "Supporting and protecting a patient's own decisions is the advocacy role of the nurse.",
+  "xa": "دعم قرار المريض والدفاع عنه = المناصرة (Advocacy)."
+ }
+}

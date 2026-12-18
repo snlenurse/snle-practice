@@ -1,0 +1,418 @@
+{
+ "5526": {
+  "x": "The back (dorsal surface) of the hand has thin skin and is most sensitive to temperature, so it is used to feel skin warmth; turgor is tested by pinching and edema by pressing.",
+  "xa": "ظهر اليد يُستخدم لتقييم حرارة الجلد (Temperature)."
+ },
+ "5527": {
+  "x": "Hypovolemic shock triggers compensation: the heart rate rises to maintain cardiac output and breathing becomes rapid; BP falls rather than rises.",
+  "xa": "في صدمة نقص الحجم (Hypovolemic shock) يزيد النبض وسرعة التنفس."
+ },
+ "5528": {
+  "x": "If urine cannot be tested promptly it should be refrigerated to stop bacterial growth and chemical changes; room temperature or dilution alters the results.",
+  "xa": "عينة البول اللي ما تنفحص فوراً تُحفظ في الثلاجة (Refrigerate)."
+ },
+ "5529": {
+  "x": "Her BP, glucose and temperature are essentially normal (37.6°C is not a true fever), so the only problem needing action is moderate pain of 6/10.",
+  "xa": "العلامات طبيعية والمشكلة الوحيدة الألم 6/10، فنبدأ بعلاج الألم."
+ },
+ "5531": {
+  "x": "The indwelling pericardial catheter allows fluid to keep draining so it does not re-accumulate and cause cardiac tamponade again.",
+  "xa": "القسطرة تبقى عشان تمنع رجوع الانضغاط القلبي (Cardiac tamponade)."
+ },
+ "5533": {
+  "x": "Amniocentesis can cause fetal distress, bleeding or leakage, so the fetal heart rate is monitored first to confirm fetal well-being.",
+  "xa": "بعد بزل السلى (Amniocentesis) الأولوية مراقبة نبض الجنين (FHR)."
+ },
+ "5535": {
+  "x": "A new cast can compress swelling tissue, so checking neurovascular status (circulation, sensation, movement, pulses) is the priority to detect compartment syndrome.",
+  "xa": "بعد الجبس الأولوية فحص الدورة الدموية والأعصاب (Neurovascular status)."
+ },
+ "5536": {
+  "x": "After circumcision the nurse checks for bleeding and confirms the infant voids, since swelling can obstruct urine flow; feeding and sleep are less urgent.",
+  "xa": "بعد الختان نتأكد إن الطفل يتبول (Urine output) ونراقب النزيف."
+ },
+ "5537": {
+  "x": "Epidural anesthesia blocks sympathetic nerves causing vasodilation, so hypotension is the main complication and BP is monitored closely.",
+  "xa": "بعد الإبرة الظهرية (Epidural) أهم شي مراقبة ضغط الدم لأن الهبوط شائع."
+ },
+ "5538": {
+  "x": "After retinal detachment repair the patient must avoid bending, heavy lifting, straining and rubbing the eye, because these raise eye pressure and can re-detach the retina.",
+  "xa": "بعد عملية انفصال الشبكية يتجنب الانحناء ورفع الأشياء الثقيلة والضغط.",
+  "q": "After left retinal detachment surgery, which of the following is the most appropriate health education?",
+  "o": [
+   "Avoid bending, heavy lifting, and straining",
+   "Rub the eye gently if it feels itchy",
+   "Resume contact sports after 2 days",
+   "Lie in any position you find comfortable"
+  ]
+ },
+ "5540": {
+  "x": "Swelling, hematoma, laryngeal nerve injury or hypocalcemic laryngospasm after thyroidectomy can block the airway, so airway assessment comes first.",
+  "xa": "بعد استئصال الغدة الدرقية الأولوية مراقبة انسداد مجرى الهواء (Airway)."
+ },
+ "5542": {
+  "x": "Inferior MI usually involves the right coronary artery, which supplies the SA/AV nodes, so bradycardia, heart block and hypotension are common; BP and pulse are key.",
+  "xa": "احتشاء القلب السفلي (Inferior MI) يسبب بطء نبض وهبوط ضغط، فنراقب الضغط والنبض."
+ },
+ "5543": {
+  "x": "Pulse pressure is systolic minus diastolic pressure (normally about 40 mmHg); the difference between apical and radial rates is the pulse deficit.",
+  "xa": "ضغط النبض (Pulse pressure) = الانقباضي ناقص الانبساطي.",
+  "q": "Pulse pressure is defined as:"
+ },
+ "5544": {
+  "x": "C. difficile spores are not killed by alcohol, so hands must be washed with soap and running water to physically remove them.",
+  "xa": "مع C. difficile لازم غسل اليدين بالماء والصابون لأن الكحول ما يقتل الأبواغ.",
+  "o": [
+   "Alcohol-based hand sanitizer rub for 15 seconds",
+   "Washing thoroughly with antimicrobial soap and warm running water",
+   "Wiping hands with sterile alcohol swabs",
+   "Applying chlorhexidine foam without water"
+  ]
+ },
+ "5545": {
+  "x": "Antipyretics such as acetaminophen inhibit prostaglandin production in the hypothalamus, lowering the raised set point and reducing fever.",
+  "xa": "خافض الحرارة (Antipyretic) مثل الباراسيتامول يرجع مركز الحرارة لوضعه الطبيعي."
+ },
+ "5546": {
+  "x": "ABG interpretation starts with pH to decide acidosis or alkalosis, then PaCO2 and HCO3 identify the cause and compensation.",
+  "xa": "أول خطوة في تحليل غازات الدم (ABG) هي قراءة الـ pH."
+ },
+ "5547": {
+  "x": "A pulse of 154 is unexpected, so the nurse first verifies it by measuring it herself before reporting or acting.",
+  "xa": "لو النبض غير متوقع، الممرضة تعيد قياسه بنفسها أولاً."
+ },
+ "5548": {
+  "x": "The carotid artery is the most accessible central pulse and persists when peripheral pulses disappear, so it is checked in an unresponsive adult.",
+  "xa": "في البالغ الفاقد للوعي نفحص النبض السباتي (Carotid)."
+ },
+ "5549": {
+  "x": "The apical pulse (point of maximal impulse) is at the 5th intercostal space, left midclavicular line, near the heart's apex.",
+  "xa": "النبض القمي (Apical) في المسافة الضلعية الخامسة على خط منتصف الترقوة الأيسر."
+ },
+ "5550": {
+  "x": "The apex of the heart lies at the left 5th intercostal space in the midclavicular line, where the apical pulse is auscultated.",
+  "xa": "مكان النبض القمي: 5th ICS على خط منتصف الترقوة."
+ },
+ "5551": {
+  "x": "A suspected closed fracture can compromise blood flow, so checking the distal pulse (neurovascular status) below the injury is the priority over pain or tenderness.",
+  "xa": "في الكسر نفحص النبض تحت الكسر أولاً (Neurovascular)."
+ },
+ "5553": {
+  "x": "Any trauma victim from an MVA is assumed to have a cervical spine injury, so the head and neck are stabilized first to protect the spinal cord and airway.",
+  "xa": "في حوادث السيارات أول شي تثبيت الرأس والرقبة (C-spine).",
+  "q": "A patient was involved in a motor vehicle accident (MVA). What is the priority nursing intervention?",
+  "o": [
+   "Check temperature",
+   "Give fluids",
+   "Support the head and neck",
+   "Assess pain"
+  ]
+ },
+ "5554": {
+  "x": "Keeping the head of the bed at or below 30° and using a 30° side-lying position reduces shear and pressure over bony areas; massaging reddened skin causes further damage.",
+  "xa": "لمنع قرح الفراش نخلي رأس السرير 30° مع وضعية جانبية، وما ندلك الجلد المحمر.",
+  "q": "A nurse cares for an immobile, ventilated patient at high risk for pressure ulcers. Which intervention should the nurse prioritize to prevent pressure ulcers?"
+ },
+ "5555": {
+  "x": "Methergine causes vasoconstriction and can raise BP sharply, so it is withheld if the patient is hypertensive; BP must be checked before giving it.",
+  "xa": "قبل الميثرجين (Methergine) نقيس الضغط لأنه يرفع الضغط.",
+  "q": "Before administering Methergine, what should the nurse check?",
+  "o": [
+   "Uterine atony",
+   "Blood pressure",
+   "Pulse rate",
+   "Temperature"
+  ]
+ },
+ "5556": {
+  "x": "Methylergometrine is a vasoconstrictor contraindicated in hypertension and preeclampsia, so blood pressure is assessed first.",
+  "xa": "الميثرجين ممنوع مع ارتفاع الضغط، فنقيس الضغط أول."
+ },
+ "5557": {
+  "x": "Methylergonovine constricts blood vessels and can cause hypertensive crisis, so BP is checked before each dose.",
+  "xa": "قبل Methergine لازم نقيس ضغط الدم."
+ },
+ "5558": {
+  "x": "Methylergonovine raises blood pressure through vasoconstriction, so BP is the most important pre-administration assessment.",
+  "xa": "أهم تقييم قبل الميثرجين هو ضغط الدم."
+ },
+ "5559": {
+  "x": "Morphine depresses the respiratory center, so the respiratory rate is checked first and the dose held if it is low (e.g., below 12/min).",
+  "xa": "قبل المورفين نعد التنفس لأنه يثبط التنفس (Respiratory depression)."
+ },
+ "5560": {
+  "x": "Most fatal transfusion reactions come from giving the wrong blood, so patient identity and ABO/Rh compatibility are verified by two nurses before starting.",
+  "xa": "قبل نقل الدم نتأكد من هوية المريض وتوافق فصيلة الدم."
+ },
+ "5561": {
+  "x": "Radiographic (X-ray) confirmation is the most reliable way to verify NG tube placement; pH testing is a useful bedside check and auscultation is unreliable.",
+  "xa": "أدق طريقة للتأكد من مكان أنبوب الأنف (NGT) هي الأشعة (X-ray)."
+ },
+ "5562": {
+  "x": "Methergine can cause severe hypertension, so blood pressure must be checked before giving it.",
+  "xa": "قبل إعطاء Methergine نقيس الضغط."
+ },
+ "5563": {
+  "x": "Blood group and crossmatch confirm the unit is compatible with the patient, preventing a hemolytic transfusion reaction.",
+  "xa": "قبل نقل الدم نتأكد من الفصيلة والتوافق (Crossmatch)."
+ },
+ "5564": {
+  "x": "The apical pulse is usually assessed with the patient supine (or sitting), which allows easy access to the 5th intercostal space; prone hides the chest.",
+  "xa": "النبض القمي يُقاس والمريض مستلقي على ظهره (Supine)."
+ },
+ "5567": {
+  "x": "A BP of 80/50 indicates hypotension and possible shock needing immediate action; RR 22 is only slightly high and 37°C is normal.",
+  "xa": "ضغط 80/50 منخفض ويحتاج تدخل فوري.",
+  "q": "A patient has the following vital signs: BP 80/50 mmHg, RR 22/min, temperature 37°C. Which finding is abnormal and requires immediate intervention?",
+  "o": [
+   "Respiratory rate",
+   "Temperature",
+   "Blood pressure",
+   "All findings are normal"
+  ]
+ },
+ "5569": {
+  "x": "With burns over the chest, placing a stethoscope for an apical pulse is painful and risks contaminating the wound, so an unburned peripheral site such as the radial artery is used.",
+  "xa": "لو الحروق في الصدر نقيس النبض من مكان سليم مثل الكعبري (Radial).",
+  "q": "A patient has extensive chest burns. Which pulse is most appropriate to assess?",
+  "a": 1
+ },
+ "5570": {
+  "x": "A pulseless patient is in cardiac arrest, so the nurse immediately activates the emergency response (code) and begins CPR; waiting or giving only oxygen wastes critical time.",
+  "xa": "المريض بدون نبض: نطلب الكود فوراً (Activate emergency code) ونبدأ الإنعاش.",
+  "q": "A patient is assessed and found to have no pulse. What should the nurse do?"
+ },
+ "5571": {
+  "x": "An unresponsive, pulseless patient needs immediate high-quality chest compressions (after calling for help) to maintain blood flow to the brain and heart.",
+  "xa": "المريض فاقد الوعي وبدون نبض نبدأ الإنعاش (CPR) فوراً.",
+  "q": "What is the first action when a patient is found unresponsive with no pulse?"
+ },
+ "5572": {
+  "x": "No pulse means cardiac arrest; the nurse calls a code to bring the resuscitation team and starts CPR without delay.",
+  "xa": "بدون نبض = توقف قلب، نفعل الكود ونبدأ CPR.",
+  "q": "A patient is assessed and found to have no pulse. What should the nurse do?"
+ },
+ "5575": {
+  "x": "The oral route is the most accessible and convenient for alert adults; rectal is more invasive and axillary is less accurate.",
+  "xa": "أسهل طريقة لقياس الحرارة هي الفم (Oral).",
+  "q": "The most accessible and convenient method for taking temperature is:"
+ },
+ "5576": {
+  "x": "CN IX (glossopharyngeal) and X (vagus) are tested by watching the uvula and soft palate rise and checking the gag reflex with a penlight and tongue depressor.",
+  "xa": "العصب 9 و10 نفحصهم بالكشاف وخافض اللسان (منعكس التقيؤ Gag reflex).",
+  "q": "Which method is used to assess cranial nerves IX and X?"
+ },
+ "5579": {
+  "x": "A regular, narrow-QRS tachycardia around 150-250/min with sudden palpitations is supraventricular tachycardia; VT has wide QRS complexes and AF is irregularly irregular.",
+  "xa": "تسرع منتظم مع QRS ضيق = SVT، أما VT فيكون QRS عريض.",
+  "q": "A 57-year-old man is admitted to the cardiac unit with palpitations, headache, and chest tightness. An S3 gallop and a murmur are heard. BP 97/60 mmHg, HR 170/min, RR 25/min, temperature 37.3°C. The ECG shows a regular narrow-complex tachycardia. What is the rhythm?"
+ },
+ "5580": {
+  "x": "On the pulse scale, 0 is absent, +1 is weak/thready and hard to palpate, +2 is normal, and +3/+4 are full to bounding, so a weak pulse is +1.",
+  "xa": "النبض الضعيف الصعب جسّه يُوثق +1، والطبيعي +2.",
+  "a": 3
+ },
+ "5581": {
+  "x": "Except for the abdomen, examination begins with inspection followed by palpation, percussion and auscultation, so the foot is inspected before it is palpated.",
+  "xa": "ترتيب الفحص: النظر (Inspection) ثم الجس (Palpation)."
+ },
+ "5582": {
+  "x": "The dorsal surface of the hand is most sensitive to warmth, so it is used to assess skin temperature; fingertips assess texture and moisture.",
+  "xa": "ظهر اليد لتقييم حرارة الجلد."
+ },
+ "5583": {
+  "x": "Palpating peripheral pulses for rate, strength and equality directly reflects blood flow to the extremities, making it the most precise bedside measure of peripheral perfusion here.",
+  "xa": "تقييم قوة النبض الطرفي يعكس التروية الطرفية (Peripheral perfusion)."
+ },
+ "5585": {
+  "x": "An S3 can be a normal physiologic sound in children and young adults under about 30-40 years; in older adults it suggests heart failure.",
+  "xa": "صوت S3 طبيعي عند الشباب تحت 30 سنة تقريباً."
+ },
+ "5586": {
+  "x": "Bloody aspirate means the catheter tip is in a blood vessel, and injecting local anesthetic could cause systemic toxicity, seizures or cardiac arrest, so the procedure must stop.",
+  "xa": "لو سحبنا دم من قسطرة الإبرة الظهرية نوقف فوراً لأنها داخل وعاء دموي.",
+  "o": [
+   "Aspiration of frank, bloody fluid into the syringe",
+   "Negative aspiration for blood or cerebrospinal fluid",
+   "Disinfection of the port with alcohol for 15 seconds",
+   "Maternal blood pressure remaining within normal baseline"
+  ]
+ },
+ "5589": {
+  "x": "Orientation is assessed by asking about person, place and time (oriented x3); mood and memory are separate parts of the mental status exam.",
+  "xa": "التوجه (Orientation) نقيمه بسؤال عن الشخص والمكان والزمان."
+ },
+ "5590": {
+  "x": "Inspection is purposeful observation, such as noting posture and skin color; listening is auscultation and touching is palpation.",
+  "xa": "الفحص بالنظر (Inspection) يعني ملاحظة الوضعية ولون الجلد."
+ },
+ "5592": {
+  "x": "No pulse and no cardiac activity means cardiac arrest, so CPR is started immediately unless there is a valid DNR order.",
+  "xa": "بدون نبض ولا نشاط قلبي نبدأ CPR فوراً."
+ },
+ "5593": {
+  "x": "A pulseless patient needs immediate chest compressions; checking BP or giving oxygen alone delays life-saving circulation.",
+  "xa": "بدون نبض نبدأ الإنعاش (CPR) فوراً."
+ },
+ "5594": {
+  "x": "Stridor with respiratory distress after thyroidectomy signals airway obstruction (edema, hematoma, nerve injury or hypocalcemia) and is an emergency; mild hoarseness is expected.",
+  "xa": "بعد الدرقية الصرير (Stridor) وضيق التنفس طوارئ نبلغ عنها فوراً."
+ },
+ "5595": {
+  "x": "An irregular pulse must be counted apically with a stethoscope for a full minute, because short counts and weak beats at the wrist cause errors.",
+  "xa": "النبض غير المنتظم يُقاس قمياً (Apical) لمدة دقيقة كاملة."
+ },
+ "5601": {
+  "x": "If a choking victim becomes unconscious, the rescuer lowers them to the ground, activates EMS and begins CPR, checking the mouth for the object before giving breaths.",
+  "xa": "لو فقد الوعي أثناء هيمليك نبدأ الإنعاش (CPR)."
+ },
+ "5603": {
+  "x": "The nurse palpates the mother's radial pulse while listening to the fetal heart; if the rates differ (FHR normally 110-160), the sound is fetal.",
+  "xa": "نقارن نبض الجنين مع نبض الأم في نفس الوقت للتمييز بينهم."
+ },
+ "5604": {
+  "x": "Initial NGT placement is confirmed by chest/abdominal X-ray before the first feeding or medication; BP, pulse and coughing do not confirm position.",
+  "xa": "أول تأكيد لمكان أنبوب NGT يكون بالأشعة (X-ray).",
+  "q": "How can the nurse verify that a nasogastric tube (NGT) is correctly placed initially?"
+ },
+ "5605": {
+  "x": "Urine flowing into the catheter and tubing after insertion confirms the tip is in the bladder; only then is the balloon inflated.",
+  "xa": "نتأكد إن القسطرة البولية بالمثانة لما ينزل البول فيها.",
+  "q": "How do you confirm that a urinary catheter is correctly placed in the bladder?",
+  "o": [
+   "Urine flows through the catheter",
+   "Listen for sounds in the catheter",
+   "Measure blood pressure",
+   "Check for signs of infection"
+  ]
+ },
+ "5606": {
+  "x": "Pulse pressure equals systolic minus diastolic BP, e.g., 120 - 80 = 40 mmHg.",
+  "xa": "ضغط النبض = الانقباضي − الانبساطي."
+ },
+ "5607": {
+  "x": "Immediately after birth the dried newborn is placed skin-to-skin on the mother's chest and covered, which is the recommended way to prevent heat loss; warmers or incubators are used when this is not possible.",
+  "xa": "للحفاظ على حرارة المولود نحطه على صدر أمه (Skin-to-skin).",
+  "q": "How can the nurse maintain the baby's temperature after birth?",
+  "o": [
+   "Blanket on a warming bed",
+   "Room temperature only",
+   "Incubator",
+   "Skin-to-skin contact with the mother"
+  ]
+ },
+ "5610": {
+  "x": "Hyperpyrexia is a very high fever, generally defined as 40°C or above (some sources use 41°C), which can damage cells.",
+  "xa": "ارتفاع الحرارة الشديد (Hyperpyrexia) = 40°C أو أكثر."
+ },
+ "5611": {
+  "x": "In SBAR, the Assessment section presents the nurse's findings and interpretation, including changes in vital signs.",
+  "xa": "في SBAR تغيرات العلامات الحيوية تدخل في التقييم (Assessment)."
+ },
+ "5612": {
+  "x": "Pulseless VF is cardiac arrest: call for help and begin CPR immediately, then defibrillate as soon as the defibrillator arrives; drugs and intubation come later.",
+  "xa": "الرجفان البطيني بدون نبض: نطلب المساعدة ونبدأ CPR ثم الصدمة أول ما يتوفر الجهاز.",
+  "q": "In the ER, a patient's ECG shows ventricular fibrillation, and no carotid pulse is palpable. What is the immediate action?"
+ },
+ "5614": {
+  "x": "An infant with a weak pulse, poor perfusion and no response still needs ongoing compressions and ventilation; CPR continues until recovery or the team decides to stop.",
+  "xa": "الرضيع ما استجاب ونبضه ضعيف نكمل الإنعاش (Continue CPR).",
+  "q": "An infant has a weak pulse, is pale, and is not responding to resuscitation. What is the priority action?"
+ },
+ "5615": {
+  "x": "Inspection uses vision to observe features such as skin color, symmetry, movement and posture; palpation, percussion and reflexes are other techniques.",
+  "xa": "الفحص بالنظر يشمل لون الجلد والتماثل."
+ },
+ "5622": {
+  "x": "An irregular radial pulse requires counting the apical pulse for a full minute to get an accurate rate and detect a pulse deficit.",
+  "xa": "لو النبض الكعبري غير منتظم نقيس القمي (Apical) دقيقة كاملة."
+ },
+ "5625": {
+  "x": "Acute otitis media causes pus behind the eardrum, so the tympanic membrane appears red and bulging; a retracted membrane is seen with eustachian tube dysfunction.",
+  "xa": "التهاب الأذن الوسطى (Otitis media) يسبب طبلة منتفخة وحمراء (Bulging).",
+  "a": 0
+ },
+ "5630": {
+  "x": "Respiratory depression is the most dangerous side effect of morphine, so respiratory rate and depth are monitored closely.",
+  "xa": "مع المورفين أهم شي مراقبة التنفس."
+ },
+ "5631": {
+  "x": "37.9°C is only a slight elevation with otherwise normal signs, so the nurse documents and continues monitoring rather than giving drugs or calling the doctor.",
+  "xa": "حرارة 37.9 مع علامات طبيعية: نوثق ونستمر بالمراقبة.",
+  "o": [
+   "Give antipyretic",
+   "Take labs",
+   "Document findings",
+   "Notify doctor"
+  ]
+ },
+ "5634": {
+  "x": "Dizziness with low BP and pulse needs medical evaluation, so the patient is advised to visit the clinic; it should not be ignored, and if severe symptoms appear, emergency care is needed.",
+  "xa": "دوخة مع ضغط ونبض منخفض: ننصحه يراجع العيادة.",
+  "q": "A patient at home reports dizziness with low blood pressure and pulse. What should the nurse advise?"
+ },
+ "5640": {
+  "x": "Following ABC priorities, shallow breathing threatens oxygenation (atelectasis, PE or opioid effect) and is addressed before fever, pain or slight bleeding.",
+  "xa": "حسب أولوية ABC التنفس السطحي هو الأهم.",
+  "a": 3,
+  "q": "A post hip replacement patient has pain 7/10, temperature 38.4°C, shallow breathing, and slight bleeding at the incision. Which finding is the priority?"
+ },
+ "5641": {
+  "x": "With a pericardial catheter left in place, the nurse monitors the amount and character of drainage to detect re-accumulation or bleeding that could lead to tamponade.",
+  "xa": "مع قسطرة التامور نراقب كمية وطبيعة السائل المصرف (Drainage)."
+ },
+ "5644": {
+  "x": "A rise in pulse after surgery can be an early sign of bleeding or hypovolemic shock, so the nurse assesses the dressing, BP and other signs before deciding further action.",
+  "xa": "زيادة النبض بعد العملية ممكن تدل على نزيف، فنقيم المريض.",
+  "o": [
+   "This is normal",
+   "Assess for bleeding and other signs of shock",
+   "Continue monitoring only",
+   "Give medication"
+  ]
+ },
+ "5645": {
+  "x": "BP 80/50 signals hypotension and possible shock, which is the most concerning; RR 22 is mildly raised and 37°C is normal.",
+  "xa": "أخطر علامة هنا ضغط 80/50.",
+  "q": "A patient presents with BP 80/50 mmHg, RR 22/min, and temperature 37°C. Which finding is most concerning?",
+  "o": [
+   "Temperature",
+   "Respiratory rate",
+   "Blood pressure",
+   "All findings are normal"
+  ]
+ },
+ "5646": {
+  "x": "Lying flat for several hours after lumbar puncture (with good fluid intake) helps reduce CSF leakage and post-puncture headache.",
+  "xa": "بعد البزل القطني (Lumbar puncture) المريض يستلقي مسطح عدة ساعات."
+ },
+ "5648": {
+  "x": "When a pulse cannot be palpated, a Doppler ultrasound is used to detect whether flow is present at that site before assuming it is absent.",
+  "xa": "إذا ما قدرنا نحس النبض نستخدم الدوبلر (Doppler).",
+  "q": "A patient has a fracture of the right hip, and the nurse cannot palpate the popliteal pulse. What should the nurse do?"
+ },
+ "5649": {
+  "x": "With fractures in all extremities, peripheral pulse sites are inaccessible or unreliable, so the apical pulse over the chest is used.",
+  "xa": "كسور بكل الأطراف: نقيس النبض القمي (Apical).",
+  "q": "A patient has fractures in all extremities. Which pulse should the nurse assess?"
+ },
+ "5650": {
+  "x": "Burns on the upper torso and arms rule out radial, brachial and apical sites, so the femoral artery in the unburned groin is used.",
+  "xa": "حروق الجذع العلوي والذراعين: نقيس النبض الفخذي (Femoral).",
+  "q": "A patient has burns on the upper torso and arms. Where should the pulse be assessed?"
+ },
+ "5651": {
+  "x": "A pulse deficit is the apical rate minus the radial rate, showing beats that do not reach the periphery, as in atrial fibrillation.",
+  "xa": "عجز النبض (Pulse deficit) = الفرق بين النبض القمي والكعبري.",
+  "q": "A pulse deficit is found. What does this mean?"
+ },
+ "5652": {
+  "x": "Pulse deficit is found by counting apical and radial rates at the same time and subtracting the radial from the apical.",
+  "xa": "عجز النبض = القمي − الكعبري."
+ },
+ "5656": {
+  "x": "An irregular pulse, lung crackles and pitting edema result from excess circulating fluid, i.e., fluid volume excess; dehydration causes dry skin and a weak rapid pulse.",
+  "xa": "الخراخر والوذمة تدل على زيادة السوائل (Hypervolemia).",
+  "q": "A nurse assesses a patient and notes an irregular pulse, fine crackles in the lungs, and pitting edema in the lower extremities. Which condition do these findings suggest?"
+ }
+}

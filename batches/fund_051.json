@@ -1,0 +1,401 @@
+{
+ "5657": {
+  "x": "Amlodipine is a calcium channel blocker metabolized by CYP3A4, so grapefruit juice can raise its blood level and cause hypotension; it should never be stopped just because BP is normal.",
+  "xa": "تجنّب عصير الجريب فروت مع Amlodipine لأنه يرفع تركيز الدواء في الدم.",
+  "q": "What is the most important teaching point for a patient prescribed Amlodipine (Norvasc)?"
+ },
+ "5659": {
+  "x": "The client is hypoxic and in distress (dyspnea, RR 33, pallor), so following ABCs the first action is giving oxygen before fluids, vasopressors, or pain medication.",
+  "xa": "حسب ABC أول إجراء هو إعطاء الأكسجين.",
+  "q": "A client presents to the emergency room with dyspnea, chest pain, and syncope. The nurse assesses the client and notes that the following assessment cues: pale, diaphoretic, blood pressure of 90/60, respirations of 33. The client is also anxious and fearing death. Which action should the nurse take first?"
+ },
+ "5662": {
+  "x": "A temperature of 38.6 °C may signal infection such as ventilator-associated pneumonia and must be reported; mild rises in HR, RR, and BP are expected transiently after suctioning.",
+  "xa": "الحرارة المرتفعة (38.6) قد تدل على عدوى ويجب إبلاغ الممرضة فوراً.",
+  "q": "After the respiratory therapist performs suctioning on a patient who is intubated, the nursing assistant measures vital signs for the patient. Which vital sign value should the nursing assistant report to the registered nurse immediately?"
+ },
+ "5663": {
+  "x": "Weight loss, decreased urine output, thready rapid pulse, hypotension, and concentrated urine (high specific gravity) are classic signs of dehydration; renal failure usually produces low, fixed specific gravity.",
+  "xa": "ارتفاع الكثافة النوعية للبول مع قلة البول وضعف النبض يدل على الجفاف (Dehydration).",
+  "q": "A patient presents to the emergency department with diminished and thready pulses, hypotension and an increased pulse rate. The patient reports weight loss, lethargy, and decreased urine output. The lab work reveals increased urine specific gravity. The nurse should suspect:"
+ },
+ "5664": {
+  "x": "Frequent swallowing, restlessness, and rising pulse after tonsillectomy are early signs of hemorrhage, so the nurse must inspect the throat for bleeding and notify the physician.",
+  "xa": "البلع المتكرر بعد استئصال اللوزتين علامة نزيف: افحص الحلق وأبلغ الطبيب.",
+  "q": "You are the nurse providing post-operative care for a 9 year old boy who is 6 hours post- tonsillectomy. He is sleeping, but on routine observation you notice that his pulse has increased, he seems to be restless and trying to swallow frequently. Your immediate action would be:"
+ },
+ "5665": {
+  "x": "Edema, distended neck veins, dyspnea, and hypertension in acute renal failure show fluid retention from reduced glomerular filtration, so excess fluid volume is the priority diagnosis.",
+  "xa": "الوذمة وانتفاخ أوردة الرقبة في الفشل الكلوي تعني زيادة حجم السوائل (Excess fluid volume).",
+  "q": "A patient is admitted to a hospital with acute renal failure. The patient wakes up complaining of abdominal pain. On assessment, the nurse observes edema to the patient's ankles and distended neck veins. The patient is dyspneic with a blood pressure of 200/96 mmHg. The proper nursing diagnosis for this patient is:"
+ },
+ "5666": {
+  "x": "Urine output below 30 mL/hr after major surgery suggests hypovolemia or poor renal perfusion and needs close monitoring; serosanguineous drainage, BP 105/65, and 37.6 °C are acceptable early post-op.",
+  "xa": "إخراج بول أقل من 30 مل/ساعة بعد العملية علامة خطر يجب متابعتها.",
+  "q": "When taking routine post-operative observations on a patient who underwent an exploratory laparotomy, the nurse plans to monitor which important finding over the next hour?"
+ },
+ "5667": {
+  "x": "The apical pulse (point of maximal impulse) is heard best at the left 5th intercostal space in the midclavicular line, over the apex of the heart.",
+  "xa": "النبض القمي (Apical) يُسمع في المسافة الضلعية الخامسة اليسرى على الخط منتصف الترقوة.",
+  "q": "The apical pulse can be best auscultated at the:"
+ },
+ "5668": {
+  "x": "A small BP drop with a normal pulse and warm, dry skin is within the normal range and shows no sign of shock, so the nurse continues monitoring.",
+  "xa": "انخفاض بسيط في الضغط مع نبض طبيعي وجلد دافئ لا يحتاج إلا للمتابعة.",
+  "q": "The patient's pre-operative blood pressure was 120/68 mmHg. On admission to the Post Anesthesia Care Unit, the blood pressure was 124/70 mmHg. Thirty minutes after admission, the patient's blood pressure falls to 112/60 mmHg, pulse to 72 BPM, and the skin appears warm and dry. The most appropriate action by the nurse at this time is to:"
+ },
+ "5669": {
+  "x": "Droplet precautions for meningococcal meningitis can be stopped once the client has received 24 hours of effective antibiotic therapy; fever drop or clear sputum alone does not prove the client is no longer infectious.",
+  "xa": "توقف احتياطات الرذاذ (Droplet) بعد 24 ساعة من المضاد الحيوي الفعّال.",
+  "o": [
+   "The client has received effective antibiotic therapy for 24 hours",
+   "Cough is productive of clear, nonpurulent mucus",
+   "Pupils are equal and reactive to light",
+   "Temperature is lower than 100°F (37.8°C)"
+  ],
+  "q": "The nurse is assigned to a client with meningococcal meningitis. Which information about the client is the best indicator that the nurse can discontinue droplet precautions?"
+ },
+ "5670": {
+  "x": "The primary survey follows ABCDE, and 'D' (disability) is a brief neurologic check such as AVPU/GCS and pupils; a full set of vital signs and abdominal exam belong to the secondary survey.",
+  "xa": "التقييم الأولي للإصابات ABCDE ويشمل تقييم عصبي سريع (Disability).",
+  "q": "What is regarded as one of the priority actions that must be accomplished when a primary assessment of a trauma client is conveyed?"
+ },
+ "5675": {
+  "x": "Sickle cell crises cause hypoxia and severe vaso-occlusive pain, so checking oxygen saturation and assessing pain are priority interventions.",
+  "xa": "في فقر الدم المنجلي الأولوية: قياس الأكسجين وتقييم الألم."
+ },
+ "5676": {
+  "x": "Fever, chills, and flushing are early signs of a transfusion reaction; reactions typically cause tachycardia rather than bradycardia or low temperature.",
+  "xa": "ارتفاع الحرارة واحمرار الجلد علامة تفاعل نقل الدم: أوقف النقل فوراً."
+ },
+ "5680": {
+  "x": "Pulse deficit is the apical rate minus the radial rate, seen when some heartbeats are too weak to reach the periphery, as in atrial fibrillation; pulse pressure is systolic minus diastolic.",
+  "xa": "الفرق بين النبض القمي والكعبري يسمى Pulse deficit."
+ },
+ "5682": {
+  "x": "The difference between apical and radial pulse rates is the pulse deficit, which indicates ineffective contractions not perfused to the periphery.",
+  "xa": "الفرق بين النبض القمي والكعبري يسمى Pulse deficit."
+ },
+ "5683": {
+  "x": "Accurate data require a working device, so the nurse should use another functioning thermometer; estimating, guessing, or documenting 'normal' is unsafe and dishonest.",
+  "xa": "إذا تعطّل الميزان استخدم ميزاناً آخر يعمل، ولا تخمّن القراءة."
+ },
+ "5684": {
+  "x": "Fever raises metabolic demand and causes sinus tachycardia (regular rhythm, normal P waves, rate 100–150); treatment targets the fever.",
+  "xa": "الحمّى تسبب تسارع القلب الجيبي (Sinus tachycardia)."
+ },
+ "5685": {
+  "x": "Pulse pressure = systolic − diastolic = 120 − 80 = 40 mmHg.",
+  "xa": "ضغط النبض = الانقباضي − الانبساطي = 40."
+ },
+ "5686": {
+  "x": "Pulse pressure = 128 − 76 = 52 mmHg.",
+  "xa": "ضغط النبض = 128 − 76 = 52 ملم زئبق."
+ },
+ "5687": {
+  "x": "A pulse that is weak, thready, and hard to feel is graded +1; 0 is absent, +2 normal, and +3 bounding.",
+  "xa": "النبض الضعيف الصعب الجسّ يُسجّل +1."
+ },
+ "5688": {
+  "x": "After mastectomy the affected arm is elevated on pillows above the level of the right atrium (heart) to promote venous and lymphatic drainage and reduce edema.",
+  "xa": "بعد استئصال الثدي يُرفع الذراع على وسادة أعلى من مستوى القلب لتقليل التورم.",
+  "o": [
+   "Elevated on a pillow above the level of the right atrium",
+   "Level with the right atrium",
+   "Dependent to the right atrium",
+   "Adducted and internally rotated against the chest"
+  ],
+  "q": "The nurse has admitted a client to the clinical nursing unit after a right mastectomy. The nurse should plan to place the right arm in which position?"
+ },
+ "5690": {
+  "x": "Chest pain during ambulation after CABG means myocardial demand is exceeding supply, so the nurse first stops the activity by having the patient sit, then assesses further.",
+  "xa": "إذا شعر المريض بألم صدر أثناء المشي: أجلسه أولاً ثم قيّم."
+ },
+ "5691": {
+  "x": "Repeated swallowing with tachycardia (150/min) and low BP after tonsillectomy strongly suggests hemorrhage, so the nurse should first inspect the throat for bleeding and notify the surgeon.",
+  "xa": "البلع المتكرر وتسارع النبض بعد استئصال اللوزتين = نزيف: افحص الحلق وأبلغ الجراح.",
+  "o": [
+   "Inspect the throat for bleeding and notify the surgeon",
+   "Elevate the head of bed",
+   "Administer analgesic",
+   "Administer an IV fluid bolus"
+  ],
+  "q": "The nurse is caring for a 5-year-old boy in the postoperative unit after tonsillectomy. The child's gag reflex is intact and he is lying on his side. The nurse notices that he is repeatedly swallowing. He rates his pain at 8 on the faces pain scale. BP 90/50 mmHg, HR 150/min, RR 26/min, temperature 37.1 °C. What is the most appropriate initial nursing response?"
+ },
+ "5692": {
+  "x": "Pulse pressure is the difference between systolic and diastolic pressures, normally about 30–50 mmHg.",
+  "xa": "ضغط النبض هو الفرق بين الضغط الانقباضي والانبساطي."
+ },
+ "5693": {
+  "x": "The hypoglossal nerve (CN XII) controls tongue movement, tested by sticking out the tongue and moving it side to side; shrugging is CN XI, facial expression CN VII, eye movement CN III/IV/VI.",
+  "xa": "العصب XII (Hypoglossal) يُفحص بإخراج اللسان وتحريكه."
+ },
+ "5694": {
+  "x": "The abdomen is assessed by inspection, auscultation, percussion, then palpation, because percussion and palpation can alter bowel sounds.",
+  "xa": "فحص البطن: نظر ثم سماع ثم قرع ثم جس."
+ },
+ "5695": {
+  "x": "Anosognosia is unawareness or denial of the affected side after a right-hemisphere stroke, leading to neglect of that side; care plans must address safety and attention to it.",
+  "xa": "Anosognosia تعني إنكار الجهة المصابة وإهمالها بعد الجلطة.",
+  "q": "The nurse is preparing a plan of care for a client with a brain attack (stroke). On reviewing the client's record, the nurse notes an assessment finding of anosognosia. The nursing care plan should address which manifestation related to this finding?"
+ },
+ "5697": {
+  "x": "Before an enteral feeding the nurse must confirm tube placement and check gastric residual by aspirating stomach contents; lavage is not part of feeding, and matching the order and room temperature are less critical.",
+  "xa": "قبل التغذية بالأنبوب تأكد من مكانه واسحب محتوى المعدة لقياس المتبقي.",
+  "a": 2,
+  "o": [
+   "Lavage the stomach",
+   "Check that the feeding solution matches the dietary order",
+   "Aspirate gastric contents to confirm placement and check residual volume",
+   "Ensure that the feeding solution is at room temperature"
+  ],
+  "q": "The nurse is preparing to administer an enteral feeding to a client via a nasogastric feeding tube. What is the most important action of the nurse?"
+ },
+ "5698": {
+  "x": "If a finger probe gives no reading, the nurse should first move it to another site (another finger or earlobe), since poor perfusion or placement is the usual cause.",
+  "xa": "إذا لم يقرأ جهاز الأكسجين غيّر مكان الحسّاس أولاً."
+ },
+ "5700": {
+  "x": "Gastric aspirate normally has a pH of 5.5 or less; a pH of 7.5 suggests intestinal or respiratory placement, so an X-ray is needed to confirm position, and air auscultation is unreliable.",
+  "xa": "إذا كان pH أعلى من 5.5 فالأنبوب غير مؤكد في المعدة: اطلب أشعة X-ray."
+ },
+ "5703": {
+  "x": "In pulseless VT the rescuer calls for help and starts high-quality CPR immediately until the defibrillator is ready, then shocks as soon as possible; epinephrine comes later.",
+  "xa": "في VT بدون نبض: اطلب المساعدة وابدأ الإنعاش CPR فوراً ثم الصدمة."
+ },
+ "5704": {
+  "x": "Most vaccines, especially inactivated ones like hepatitis B and DTaP, are damaged by freezing and must be kept at 2–8 °C; exposure to air is not the concern.",
+  "xa": "التجميد يتلف اللقاحات، لذلك تُحفظ بين 2 و8 درجات.",
+  "a": 2
+ },
+ "5706": {
+  "x": "Kidney disease with proteinuria commonly causes fluid retention and hypertension, so blood pressure is the key vital sign to monitor for complications.",
+  "xa": "في أمراض الكلى أهم علامة حيوية للمتابعة هي ضغط الدم.",
+  "q": "A child is admitted with changes in urine color and proteinuria, along with other symptoms indicating kidney dysfunction. Which vital sign should the nurse monitor most closely to prevent complications?"
+ },
+ "5710": {
+  "x": "A neutral thermal environment keeps the newborn's body temperature normal with the lowest oxygen consumption and metabolic rate.",
+  "xa": "البيئة الحرارية المتعادلة تحافظ على حرارة المولود بأقل استهلاك للأكسجين."
+ },
+ "5711": {
+  "x": "In newborn examination, vital signs (heart rate and respirations while the baby is quiet) are obtained first, followed by the head-to-toe physical exam.",
+  "xa": "في فحص المولود تُقاس العلامات الحيوية أولاً ثم الفحص الجسدي.",
+  "o": [
+   "Vital Signs, Inspection, Auscultation, Percussion, Palpation",
+   "Inspection, Auscultation, Percussion, Palpation, Vital Signs",
+   "Palpation, Inspection, Auscultation, Percussion, Vital Signs",
+   "Auscultation, Inspection, Palpation, Percussion, Vital Signs"
+  ],
+  "q": "What is the sequence of the newborn examination after delivery?"
+ },
+ "5712": {
+  "x": "Pulse pressure = 137 − 83 = 54 mmHg.",
+  "xa": "ضغط النبض = 137 − 83 = 54."
+ },
+ "5713": {
+  "x": "Abdominal assessment order is inspection, auscultation, percussion, palpation so bowel sounds are not altered by touch.",
+  "xa": "ترتيب فحص البطن: نظر، سماع، قرع، جس."
+ },
+ "5714": {
+  "x": "A thermometer gives an objective, accurate measurement; touch or visual impression only estimates temperature.",
+  "xa": "أدق طريقة لقياس الحرارة هي الميزان (Thermometer)."
+ },
+ "5715": {
+  "x": "Every assessment, including the abdomen, starts with inspection; auscultation comes second in the abdomen, before percussion and palpation.",
+  "xa": "أول خطوة في فحص البطن هي النظر (Inspection).",
+  "a": 3
+ },
+ "5716": {
+  "x": "The foot (extremities) is assessed by inspection first, then palpation of temperature, pulses, and capillary refill.",
+  "xa": "فحص القدم يبدأ بالنظر ثم الجس."
+ },
+ "5718": {
+  "x": "For an unresponsive patient without a pulse, call for help and begin CPR immediately; any delay worsens survival.",
+  "xa": "المريض فاقد الوعي بدون نبض: ابدأ الإنعاش CPR فوراً."
+ },
+ "5720": {
+  "x": "Urinalysis helps identify urinary tract infection, assess kidney function, and detect metabolic disorders such as diabetes.",
+  "xa": "تحليل البول يكشف العدوى ووظائف الكلى والاضطرابات الأيضية."
+ },
+ "5721": {
+  "x": "Elevating the head of the bed (at least 30–45°, ideally upright) before feeding reduces the risk of aspiration.",
+  "xa": "ارفع رأس السرير قبل الأكل لمنع الشفط (Aspiration)."
+ },
+ "5722": {
+  "x": "Most vaccines are stored in a refrigerator at +2 °C to +8 °C (35–46 °F); freezing or warmer temperatures reduce potency.",
+  "xa": "تُحفظ معظم اللقاحات في الثلاجة بين +2 و+8 درجات مئوية.",
+  "a": 0,
+  "o": [
+   "+2°C to +8°C (+35°F to +46°F)",
+   "-2°C to +2°C",
+   "+10°C to +15°C",
+   "+15°C to +20°C"
+  ]
+ },
+ "5723": {
+  "x": "The purpose of a neutral thermal environment is to maintain normal body temperature while keeping oxygen and calorie consumption at a minimum.",
+  "xa": "هدف البيئة الحرارية المتعادلة: حرارة طبيعية بأقل استهلاك أكسجين."
+ },
+ "5724": {
+  "x": "The dorsal (back) surface of the hand has thin skin and is most sensitive to temperature, so it is used to assess skin warmth.",
+  "xa": "ظهر اليد (Dorsal) هو الأفضل لتحسّس حرارة الجلد."
+ },
+ "5725": {
+  "x": "Restraints can impair circulation, so checking capillary refill, pulses, color, and sensation distal to the restraint is the most important assessment.",
+  "xa": "مع القيود (Restraints) أهم تقييم هو الدورة الدموية وإعادة امتلاء الشعيرات."
+ },
+ "5728": {
+  "x": "Urine should be tested within about 1–2 hours; if that is not possible, refrigerating it and testing within 24 hours prevents bacterial growth and chemical changes.",
+  "xa": "إذا تأخر فحص البول يُحفظ في الثلاجة ويُفحص خلال 24 ساعة."
+ },
+ "5730": {
+  "x": "In adults the apical pulse is heard best at the 5th intercostal space, left midclavicular line.",
+  "xa": "النبض القمي عند البالغين: المسافة الخامسة على خط منتصف الترقوة الأيسر."
+ },
+ "5731": {
+  "x": "The apical pulse is located at the left 5th intercostal space at the midclavicular line, the apex of the heart.",
+  "xa": "النبض القمي في المسافة الضلعية الخامسة اليسرى."
+ },
+ "5734": {
+  "x": "The apical pulse is auscultated at the 5th intercostal space, left midclavicular line; the 2nd right ICS is the aortic area.",
+  "xa": "النبض القمي يُسمع في المسافة الخامسة على خط منتصف الترقوة."
+ },
+ "5735": {
+  "x": "Pulse should be checked over intact, unburned skin, because burned tissue and edema make palpation inaccurate and cause pain.",
+  "xa": "يُقاس النبض على جلد غير محروق."
+ },
+ "5736": {
+  "x": "When all limbs are burned, the carotid artery in the neck is a central, accessible site for pulse assessment.",
+  "xa": "إذا احترقت كل الأطراف يُقاس النبض من الشريان السباتي (Carotid)."
+ },
+ "5737": {
+  "x": "Creatinine is cleared by the kidneys, so an elevated serum creatinine is a key indicator of reduced kidney function.",
+  "xa": "ارتفاع الكرياتينين في الدم مؤشر على الفشل الكلوي."
+ },
+ "5740": {
+  "x": "Subjective data are what the patient reports, such as describing pain; vital signs are objective measured data.",
+  "xa": "البيانات الذاتية (Subjective) هي ما يقوله المريض مثل الألم."
+ },
+ "5741": {
+  "x": "Low circulating volume triggers a compensatory tachycardia; hypovolemia also causes hypotension, weak pulse, and weight loss.",
+  "xa": "نقص حجم الدم يسبب تسارع النبض (Tachycardia)."
+ },
+ "5742": {
+  "x": "Psoriasis typically shows well-defined red plaques covered with silvery scales.",
+  "xa": "الصدفية تظهر كبقع حمراء عليها قشور فضية."
+ },
+ "5743": {
+  "x": "Pyloric stenosis causes projectile non-bilious vomiting and a palpable olive-shaped mass in the right upper abdomen from the hypertrophied pylorus.",
+  "xa": "تضيق البواب يتميز بكتلة بحجم الزيتونة وقيء غير صفراوي."
+ },
+ "5744": {
+  "x": "Jugular vein distention reflects increased venous volume and is a sign of fluid overload; the other options suggest fluid deficit.",
+  "xa": "انتفاخ وريد الرقبة (JVD) علامة زيادة السوائل."
+ },
+ "5745": {
+  "x": "Infiltration is IV fluid leaking into tissue, causing a pale, cool, swollen, painful site; redness and warmth suggest phlebitis.",
+  "xa": "تسرّب المحلول (Infiltration): المكان بارد وشاحب ومتورم ومؤلم."
+ },
+ "5746": {
+  "x": "A float nurse should get a stable, predictable patient whose care matches their skills, such as one awaiting step-down transfer; complex critical patients need experienced ICU nurses.",
+  "xa": "الممرضة المنتدبة تأخذ المريض المستقر الذي تعرف رعايته."
+ },
+ "5748": {
+  "x": "A 4-year-old falls in the child category (1 year to puberty), so a pulse check (carotid or femoral) is done for no more than 10 seconds per pediatric BLS.",
+  "xa": "الطفل بعمر 4 سنوات يُعامل كفئة Child، ويُفحص النبض في أقل من 10 ثوانٍ.",
+  "q": "During CPR, a pulse check of no more than 10 seconds in a 4-year-old follows the guideline for which age group?"
+ },
+ "5749": {
+  "x": "Sputum culture growing Mycobacterium tuberculosis confirms active TB; a skin test only shows exposure or infection.",
+  "xa": "تأكيد السل النشط يكون بزراعة البلغم (Sputum culture)."
+ },
+ "5750": {
+  "x": "Documentation should be objective and specific, such as lung sounds auscultated bilaterally, rather than vague statements or patient opinions.",
+  "xa": "التوثيق الدقيق يكون موضوعياً مثل سماع أصوات الرئة في الجهتين."
+ },
+ "5751": {
+  "x": "Return of bowel sounds and tolerance of diet show bowel function has recovered after abdominal surgery.",
+  "xa": "عودة أصوات الأمعاء وتحمّل الأكل تدل على التعافي بعد استئصال الزائدة."
+ },
+ "5752": {
+  "x": "Coarse crackles (rhonchi) over the large airways indicate secretions that need suctioning; clear sounds and normal RR do not.",
+  "xa": "الخرخرة (Rhonchi) تدل على إفرازات تحتاج شفط.",
+  "o": [
+   "Clear breath sounds",
+   "Coarse crackles (rhonchi) over the large airways",
+   "Moist mucous membranes",
+   "Normal respiratory rate"
+  ]
+ },
+ "5753": {
+  "x": "A weak, rapid (thready) pulse signals significant blood loss and shock after tonsillectomy; sore throat, mild temperature, and occasional throat clearing are expected.",
+  "xa": "النبض السريع الضعيف بعد استئصال اللوزتين علامة نزيف وصدمة.",
+  "a": 2,
+  "o": [
+   "Temperature of 37.5 °C",
+   "Occasional clearing of the throat",
+   "Weak and rapid pulse",
+   "Reporting a sore throat"
+  ],
+  "q": "Which finding is a serious late indicator of hemorrhage or shock following a tonsillectomy?"
+ },
+ "5754": {
+  "x": "The radial pulse is felt with the pads of the index and middle fingers using light pressure; the thumb has its own pulse and pressing hard obliterates the pulse.",
+  "xa": "يُقاس النبض الكعبري بالسبابة والوسطى بضغط خفيف."
+ },
+ "5755": {
+  "x": "Pulse deficit is the difference between the apical and radial pulse rates, measured simultaneously by two nurses.",
+  "xa": "Pulse deficit هو الفرق بين النبض القمي والكعبري."
+ },
+ "5756": {
+  "x": "A patient's own statement such as 'I have chest pain' is subjective data; measured values are objective.",
+  "xa": "كلام المريض عن ألمه بيانات ذاتية (Subjective)."
+ },
+ "5759": {
+  "x": "The dorsal surface of the hand is most sensitive to temperature, so it is used to assess skin warmth.",
+  "xa": "ظهر اليد يُستخدم لتقييم حرارة الجلد."
+ },
+ "5760": {
+  "x": "The normal adult pulse is 60–100 bpm; 40 is bradycardic and 120–140 are tachycardic.",
+  "xa": "النبض الطبيعي للبالغ 60–100 نبضة/دقيقة."
+ },
+ "5761": {
+  "x": "Sensory testing uses a tuning fork for vibration, a cotton swab for light touch, and a reflex hammer (with pin end) for reflexes and sharp sensation.",
+  "xa": "أدوات فحص الإحساس: شوكة رنانة، مطرقة الانعكاس، قطن."
+ },
+ "5762": {
+  "x": "A safety pin tests sharp/dull pain sensation, the reflex hammer tests reflexes, and a broken tongue blade can also test sharp/dull, making these standard sensory tools.",
+  "xa": "الدبوس يُستخدم لفحص الإحساس بالألم (حاد/كليل).",
+  "o": [
+   "Tuning fork, hammer, tongue blade",
+   "Safety pin, hammer, tongue blade",
+   "Thermometer, stethoscope, reflex hammer",
+   "Cotton swab only"
+  ]
+ },
+ "5763": {
+  "x": "Cushing's triad of increased ICP is hypertension with widened pulse pressure, bradycardia, and irregular respirations.",
+  "xa": "ارتفاع ضغط الدماغ: بطء النبض وارتفاع الضغط (Cushing's triad)."
+ },
+ "5764": {
+  "x": "A temperature of 39 °C is a fever and above the normal range (about 36.5–37.5 °C); the others are normal.",
+  "xa": "حرارة 39 درجة أعلى من الطبيعي (حمّى)."
+ },
+ "5765": {
+  "x": "Sudden tachypnea and cyanosis in PACU suggest airway obstruction by secretions, so the nurse should clear the airway by suctioning first.",
+  "xa": "في الإفاقة: ضيق تنفس مفاجئ وزرقة = افتح مجرى الهواء بالشفط."
+ },
+ "5766": {
+  "x": "For a child (1 year to puberty) in CPR, the carotid or femoral pulse is checked; the brachial pulse is used for infants.",
+  "xa": "في إنعاش الطفل يُفحص النبض السباتي أو الفخذي، والعضدي للرضيع."
+ },
+ "5767": {
+  "x": "In adult CPR, the carotid pulse is checked for no more than 10 seconds because it is central and easily accessible.",
+  "xa": "في إنعاش البالغ يُفحص النبض السباتي (Carotid)."
+ },
+ "5768": {
+  "x": "Apical 100 minus radial 82 equals an 18 beats/min pulse deficit, common in atrial fibrillation when some beats fail to reach the periphery.",
+  "xa": "الفرق بين النبض القمي والكعبري (18) يسمى Pulse deficit.",
+  "q": "While performing a simultaneous dual assessment on an adult client with atrial fibrillation, the nurse counts an apical pulse of 100 beats/min and a radial pulse of 82 beats/min. How is this 18 beats/min discrepancy documented?"
+ }
+}

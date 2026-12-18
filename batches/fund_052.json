@@ -1,0 +1,509 @@
+{
+ "5769": {
+  "x": "Crepitus (a crackling feel under the skin) around a tracheostomy means air has leaked into the subcutaneous tissue, i.e. subcutaneous emphysema; it is not part of normal healing and should be reported.",
+  "xa": "الطقطقة تحت الجلد حول فتحة القصبة تعني تسرب هواء (Subcutaneous emphysema)."
+ },
+ "5770": {
+  "x": "Infant BP is hard to measure because the correct small cuff is needed and infants move and cry, which distorts readings; the other options do not explain the difficulty.",
+  "xa": "قياس الضغط عند الرضع صعب بسبب صغر حجم الكفة وكثرة حركة الطفل."
+ },
+ "5771": {
+  "x": "Keeping the head midline (neutral) avoids kinking the jugular veins, so venous blood drains from the brain and ICP falls.",
+  "xa": "وضع الرأس في المنتصف يسهل تصريف الدم الوريدي من الدماغ فيقل ضغط الجمجمة (ICP)."
+ },
+ "5772": {
+  "x": "A central or proximal pulse such as the subclavian is checked when the arms cannot be used (injury, casts, poor perfusion) to confirm circulation; it does not measure BP, apical rate or saturation.",
+  "xa": "نفحص النبض تحت الترقوة إذا كانت الأطراف العلوية غير متاحة أو متأثرة."
+ },
+ "5776": {
+  "q": "What is the appropriate needle angle for a subcutaneous injection?",
+  "x": "Subcutaneous injections are usually given at 45 degrees (90 degrees if the client has enough fat tissue); 15 degrees is for intradermal and 90 degrees is standard for intramuscular.",
+  "xa": "زاوية الإبرة تحت الجلد (SC) عادة 45 درجة."
+ },
+ "5777": {
+  "q": "Which assessment indicates the therapeutic effect of mannitol (Osmitrol)?",
+  "x": "Mannitol is an osmotic diuretic given mainly to pull fluid out of the brain, so a fall in intracranial pressure shows it worked; increased urine output is its mechanism, not the therapeutic goal.",
+  "xa": "الهدف من المانيتول (Mannitol) هو خفض ضغط الدماغ (ICP)."
+ },
+ "5779": {
+  "q": "A patient has no response and only shallow (abnormal) breathing. What should you do?",
+  "x": "An unresponsive patient with absent or only abnormal (gasping/shallow) breathing is treated as cardiac arrest, so CPR is started immediately; temperature, antipyretics and oral fluids delay life-saving care.",
+  "xa": "مريض لا يستجيب وتنفسه غير طبيعي: ابدأ الإنعاش القلبي (CPR) فوراً."
+ },
+ "5780": {
+  "q": "A physician refers a client to the physical therapist to progress ambulation from 50 to 100 feet several times a day. Which action is necessary to ensure the client's needs are met?",
+  "o": [
+   "Collaborate with the physical therapist to coordinate the ambulation plan",
+   "Instruct the physical therapist not to proceed with ambulation without the nurse present",
+   "Inform the physician about the physical therapist's decision on ambulation",
+   "Cancel the referral to the physical therapist"
+  ],
+  "x": "Meeting the client's needs requires interdisciplinary collaboration, so the nurse coordinates the ambulation plan with the physical therapist; restricting, cancelling or bypassing the therapist does not help the client.",
+  "xa": "التعاون مع أخصائي العلاج الطبيعي لتنسيق خطة المشي هو الأفضل للمريض."
+ },
+ "5783": {
+  "q": "A patient with pneumonia is experiencing shortness of breath. What is the most appropriate nursing intervention?",
+  "x": "Breathing comes first, so giving prescribed oxygen relieves the dyspnea immediately; antibiotics treat the cause but act slowly, and ambulation increases oxygen demand.",
+  "xa": "مريض الالتهاب الرئوي مع ضيق نفس: أعطِ الأكسجين حسب الأمر أولاً."
+ },
+ "5785": {
+  "q": "Rebound tenderness occurs during which assessment step?",
+  "o": [
+   "Inspection",
+   "Palpation",
+   "Percussion",
+   "Auscultation"
+  ],
+  "x": "Rebound tenderness is elicited by pressing deeply and releasing quickly, which is a palpation technique; it suggests peritoneal irritation.",
+  "xa": "الألم الارتدادي (Rebound tenderness) يظهر أثناء الجس (Palpation)."
+ },
+ "5786": {
+  "q": "What is the most important teaching for a patient with newly diagnosed hypertension?",
+  "o": [
+   "Hypertension is only a concern if symptoms are present.",
+   "Lifestyle modifications (diet, exercise, sodium restriction) are crucial.",
+   "Medication is the only way to control blood pressure.",
+   "Blood pressure will normalize after a few weeks of medication."
+  ],
+  "x": "Hypertension is a lifelong, often silent disease, so lifestyle changes such as less salt, exercise and weight control are essential alongside any medication.",
+  "xa": "تعديل نمط الحياة (تقليل الملح والرياضة) أساسي في علاج ارتفاع الضغط."
+ },
+ "5788": {
+  "q": "An adult client presents to the emergency department with severe right lower quadrant abdominal pain, nausea, and low-grade fever. The nurse notes guarding. Which palpation finding best supports the diagnosis of appendicitis?",
+  "x": "Rebound tenderness in the right lower quadrant (over McBurney's point) indicates peritoneal irritation from an inflamed appendix; left-sided pain and hyperactive bowel sounds are not typical.",
+  "xa": "الألم الارتدادي في الربع الأيمن السفلي (McBurney's point) يدل على الزائدة."
+ },
+ "5789": {
+  "q": "What is the primary nursing intervention for a patient with acute stroke and elevated blood pressure?",
+  "x": "In acute ischemic stroke a moderately high BP is often allowed (permissive hypertension) to keep blood flowing to the ischemic brain; lowering it rapidly can extend the infarct.",
+  "xa": "في الجلطة الدماغية الحادة نترك الضغط مرتفعاً نسبياً حسب الأمر للحفاظ على تروية الدماغ."
+ },
+ "5790": {
+  "q": "What is the most important teaching for a patient with Type 1 Diabetes Mellitus regarding exercise?",
+  "x": "Exercise lowers blood glucose, so a type 1 diabetic should check glucose before, during and after activity and adjust insulin or carbohydrates to avoid hypoglycemia; avoiding exercise is wrong.",
+  "xa": "مريض السكري النوع الأول يقيس السكر قبل وأثناء وبعد الرياضة ويعدل الأنسولين أو الأكل."
+ },
+ "5791": {
+  "q": "What is the most important assessment for a patient with a suspected deep vein thrombosis (DVT)?",
+  "x": "DVT causes unilateral leg swelling, so measuring and comparing both calf circumferences is the key assessment; radial pulse and skin turgor are unrelated.",
+  "xa": "في الجلطة الوريدية (DVT) نقيس محيط الساقين ونقارن بينهما."
+ },
+ "5792": {
+  "q": "What is the term for the difference between the apical pulse and a peripheral (radial) pulse?",
+  "x": "Pulse deficit is the apical rate minus the radial rate counted at the same time; it shows beats that are not reaching the periphery, as in atrial fibrillation.",
+  "xa": "الفرق بين النبض القمي والنبض الطرفي يسمى عجز النبض (Pulse deficit)."
+ },
+ "5793": {
+  "q": "A study comparing COVID-19 cases between 2024 and 2025 using existing records is an example of:",
+  "x": "A study that looks back at data already collected in past years is retrospective; prospective studies follow subjects forward and experimental studies manipulate an intervention.",
+  "xa": "الدراسة التي تحلل بيانات سابقة تسمى دراسة استرجاعية (Retrospective)."
+ },
+ "5794": {
+  "q": "A physician refers a client to the physical therapist to progress ambulation from 50 to 100 feet several times a day. Which action is necessary to ensure the client's needs are met?",
+  "o": [
+   "Collaborate with the physical therapist to coordinate the ambulation plan",
+   "Instruct the physical therapist not to proceed with ambulation without the nurse present",
+   "Inform the physician about the physical therapist's decision on ambulation",
+   "Cancel the referral to the physical therapist"
+  ],
+  "x": "The client's mobility goal is best met through teamwork, so the nurse collaborates with the physical therapist on the plan; blocking or cancelling therapy works against the client.",
+  "xa": "التنسيق مع أخصائي العلاج الطبيعي يضمن تلبية احتياجات المريض."
+ },
+ "5796": {
+  "q": "The doctor performs a Weber test on a patient. Where should the tuning fork be placed?",
+  "x": "In the Weber test the vibrating fork is placed in the midline of the skull (center of forehead or vertex) to see whether sound lateralizes; the mastoid is used for the Rinne test.",
+  "xa": "في اختبار ويبر (Weber) توضع الشوكة الرنانة في منتصف الجبهة."
+ },
+ "5801": {
+  "q": "What is the most important assessment to perform before administering an opioid analgesic?",
+  "o": [
+   "Blood pressure",
+   "Respiratory rate",
+   "Urine output",
+   "Body temperature"
+  ],
+  "x": "Opioids depress the respiratory center, so the respiratory rate is checked first and the dose held if it is low (commonly below 12/min).",
+  "xa": "قبل إعطاء المورفين ومشتقاته (Opioids) نقيس معدل التنفس."
+ },
+ "5802": {
+  "q": "A patient in the last stage of cancer refuses chemotherapy. What is the most appropriate nursing action?",
+  "x": "A competent patient has the right to refuse treatment (autonomy), so the nurse respects the decision and documents it; pressuring the patient or continuing treatment violates that right.",
+  "xa": "نحترم حق المريض في رفض العلاج ونوثق قراره."
+ },
+ "5803": {
+  "q": "What is the normal range for adult body temperature?",
+  "o": [
+   "Below 36.0°C (below 96.8°F)",
+   "36.5–37.5°C (97.7–99.5°F)",
+   "37.5–38.5°C (99.5–101.3°F)",
+   "Above 38.5°C (101.3°F)"
+  ],
+  "x": "Normal adult oral temperature is roughly 36.5–37.5°C; below 36°C is hypothermic and above 37.5–38°C indicates fever.",
+  "xa": "الحرارة الطبيعية للبالغ تقريباً من 36.5 إلى 37.5 درجة مئوية."
+ },
+ "5804": {
+  "q": "Which of the following vaccines is used to prevent meningitis?",
+  "o": [
+   "Meningococcal vaccine",
+   "Varicella vaccine",
+   "BCG vaccine",
+   "Rubella vaccine"
+  ],
+  "x": "The meningococcal vaccine protects against Neisseria meningitidis, the main cause of epidemic bacterial meningitis, and is required for Hajj pilgrims; varicella, BCG and rubella vaccines target other diseases.",
+  "xa": "لقاح الحمى الشوكية (Meningococcal) يقي من التهاب السحايا، وهو مطلوب للحجاج."
+ },
+ "5807": {
+  "q": "What is this ECG rhythm: an early, wide QRS complex?",
+  "x": "A single wide QRS that comes earlier than expected is a premature ventricular complex (PVC); ventricular tachycardia is a run of three or more such beats.",
+  "xa": "نبضة مبكرة ذات QRS عريض تسمى PVC."
+ },
+ "5808": {
+  "q": "A client reports nausea, hair loss, a temperature of 38.1°C, and air hunger. Which finding most likely indicates she needs to report to the clinic?",
+  "o": [
+   "Pyrexia",
+   "Nausea",
+   "Hair loss",
+   "Air hunger"
+  ],
+  "x": "Air hunger signals respiratory compromise, which takes priority by the ABCs and needs prompt evaluation; nausea and hair loss are expected side effects and the low-grade fever is less urgent.",
+  "xa": "ضيق النفس (Air hunger) هو الأخطر حسب أولوية ABC ويستدعي المراجعة."
+ },
+ "5810": {
+  "q": "A patient has fever, weight loss, and watery diarrhea, and the nurse notes a concave abdomen. In which order should the nurse proceed with the abdominal assessment after inspection?",
+  "x": "Abdominal assessment is inspection, auscultation, percussion, then palpation, because touching the abdomen first can change bowel sounds.",
+  "xa": "ترتيب فحص البطن: نظر ثم سماع ثم قرع ثم جس."
+ },
+ "5811": {
+  "q": "Which of the following is subjective data?",
+  "x": "Subjective data is what only the patient can report, such as a pain rating of 9/10; vital signs, wound drainage and respiratory rate are measured or observed, so they are objective.",
+  "xa": "المعلومات الذاتية (Subjective) هي ما يقوله المريض مثل شدة الألم."
+ },
+ "5818": {
+  "q": "A nursing assistant with 20 years of experience tells a newly graduated nurse who recently passed the licensing examination, \"The only difference between you and me is the size of our paychecks.\" Which is the most appropriate response for the newly graduated nurse?",
+  "o": [
+   "Assert a hierarchical position.",
+   "Emphasize the additional education received.",
+   "Explain the legal difference in the scope of practice.",
+   "Focus on the need to work together for quality client care."
+  ],
+  "x": "Shifting the focus to teamwork for quality client care defuses the conflict and builds a working relationship; asserting rank or education creates defensiveness.",
+  "xa": "الأفضل التركيز على العمل كفريق من أجل جودة رعاية المريض."
+ },
+ "5820": {
+  "q": "A 26-year-old married woman is admitted to plastic surgery for correction of burn contractures and skin grafting on her neck and face under general anesthesia. The surgeon explains she will need a series of surgeries and must use family planning until treatment is completed. The patient asks the nurse whether she will be normal again. What initial assessment is required?",
+  "x": "Her question reveals anxiety about body image and the future, so the nurse first assesses her need for psychological support to reduce anxiety.",
+  "xa": "سؤالها يدل على قلق، فنقيم حاجتها للدعم النفسي أولاً."
+ },
+ "5823": {
+  "x": "Autonomy, the right of individuals to make their own informed choices, is the principle that underpins independent decision-making; justice, beneficence and nonmaleficence concern fairness, doing good and avoiding harm.",
+  "xa": "مبدأ الاستقلالية (Autonomy) هو أساس حرية اتخاذ القرار."
+ },
+ "5824": {
+  "q": "What term describes communication between people who share the same culture, goals, values, and ethics?",
+  "o": [
+   "Intrapersonal communication",
+   "Interpersonal communication",
+   "Intergroup communication",
+   "Interorganizational communication"
+  ],
+  "x": "Interpersonal communication is the exchange between two or more people; intrapersonal is communication with oneself, and intergroup/interorganizational occur between different groups or organizations.",
+  "xa": "التواصل بين الأشخاص يسمى Interpersonal communication."
+ },
+ "5825": {
+  "q": "A newly graduated nurse is inserting an IV cannula when another nurse calls for help. She secures the catheter and throws the needle into the waste basket instead of the sharps container. When asked who threw the needle in the bin, she admits her mistake. Which professional act best describes her response?",
+  "x": "Accepting ownership of one's own actions and their consequences, including mistakes, is accountability; responsibility refers to the duties one is obligated to perform.",
+  "xa": "الاعتراف بالخطأ وتحمل نتيجته يسمى المساءلة (Accountability)."
+ },
+ "5828": {
+  "x": "Forcing a patient to walk against his wishes overrides his right to decide about his own care, violating autonomy.",
+  "xa": "إجبار المريض على شيء ضد رغبته يخالف مبدأ الاستقلالية (Autonomy)."
+ },
+ "5829": {
+  "x": "Preparing the wrong knee is a failure by a professional to meet the expected standard of care, which is malpractice (professional negligence); assault and battery involve threats or unconsented touching.",
+  "xa": "تجهيز الركبة الخطأ خطأ مهني يسمى Malpractice."
+ },
+ "5830": {
+  "q": "A surgeon asks a nurse to witness an elderly patient's informed consent for surgery. During the explanation it becomes clear the patient is confused and does not understand the procedure, but reluctantly signs. The nurse should:",
+  "o": [
+   "Sign the form as a witness, making a note that the patient did not appear to understand.",
+   "Not sign the form as a witness and notify the nurse supervisor.",
+   "Not sign the form and answer the patient's questions after the surgeon leaves the room.",
+   "Sign the form and tell the surgeon that the patient does not understand the procedure."
+  ],
+  "x": "Consent is not valid if the patient does not understand, so the nurse must not witness it and should escalate to the supervisor; explaining the surgery is the surgeon's role.",
+  "xa": "إذا لم يفهم المريض الإجراء لا توقّع كشاهد وأبلغ المشرفة."
+ },
+ "5831": {
+  "q": "During surgery for an inguinal hernia, the doctor finds another hernia site not included in the informed consent. What is the most appropriate action?",
+  "o": [
+   "Do the extra operation, then get consent later when the patient is aware",
+   "Wait to do the extra procedure until the patient signs another consent",
+   "Call the client's medical power of attorney to provide additional informed consent",
+   "Obtain additional informed consent and document in patient care"
+  ],
+  "a": 1,
+  "x": "A non-emergency procedure outside the signed consent must not be done; the patient is only temporarily unable to decide under anesthesia, so it is postponed until he can give his own consent rather than using a surrogate.",
+  "xa": "الإجراء الإضافي غير الطارئ يؤجل حتى يوقّع المريض نفسه موافقة جديدة."
+ },
+ "5834": {
+  "x": "Battery is actual physical contact without consent, such as forcing an injection on a refusing patient; assault is only the threat of such contact.",
+  "xa": "إعطاء الحقنة بالقوة رغم الرفض يسمى Battery."
+ },
+ "5836": {
+  "q": "A woman diagnosed with breast cancer will undergo a mastectomy. She asks the nurse not to inform anyone except her husband. Which ethical principle applies?",
+  "o": [
+   "Beneficence",
+   "Privacy",
+   "Autonomy",
+   "Justice"
+  ],
+  "a": 1,
+  "x": "The patient is controlling who may access her personal health information, which is protected under privacy (confidentiality); beneficence and justice do not address disclosure.",
+  "xa": "طلب المريضة عدم إخبار أحد غير زوجها يتعلق بالخصوصية (Privacy)."
+ },
+ "5838": {
+  "q": "A nurse tells a research participant, \"Your identity will not be linked to your responses.\" What is the ethical principle?",
+  "x": "Anonymity means even the researcher cannot connect responses to the participant's identity; confidentiality means identity is known but kept private.",
+  "xa": "عدم ربط هوية المشارك بإجاباته يسمى Anonymity."
+ },
+ "5841": {
+  "q": "What term describes communication within oneself about one's own beliefs, culture, goals, values, and ethics?",
+  "o": [
+   "Interpersonal communication",
+   "Intrapersonal communication",
+   "Intergroup communication",
+   "Interorganizational communication"
+  ],
+  "x": "Intrapersonal communication is the internal dialogue a person has with oneself about personal beliefs and values; interpersonal involves other people.",
+  "xa": "الحوار الداخلي مع النفس يسمى Intrapersonal communication."
+ },
+ "5842": {
+  "x": "A 15-year-old is a minor who cannot legally consent, so the parent or legal guardian gives consent for non-life-threatening urgent surgery; physicians and nurses cannot consent for patients.",
+  "xa": "القاصر (أقل من 18) يوقّع عنه ولي الأمر (Legal guardian)."
+ },
+ "5843": {
+  "x": "Discussing a patient's condition in a public elevator exposes private information, violating confidentiality.",
+  "xa": "الحديث عن حالة المريض في المصعد يخالف السرية (Confidentiality)."
+ },
+ "5845": {
+  "x": "Continually updating knowledge through workshops and courses across a career is lifelong learning; orientation and preceptorship are short introductory programs.",
+  "xa": "حضور الدورات والتعليم المستمر طوال المهنة يسمى التعلم مدى الحياة (Lifelong learning)."
+ },
+ "5846": {
+  "q": "A patient is suspected of being physically abused by a family member. What is the nurse's legal and ethical responsibility?",
+  "o": [
+   "Confront the family member.",
+   "Document the suspicions in the patient's chart.",
+   "Report the abuse to the appropriate authorities.",
+   "Inform the patient's family about the suspicions."
+  ],
+  "a": 2,
+  "x": "Nurses are mandated reporters, so suspected abuse must be reported to the proper authorities; documenting alone is not enough, and confronting or telling the family can endanger the patient.",
+  "xa": "عند الاشتباه بالعنف يجب إبلاغ الجهات المختصة."
+ },
+ "5848": {
+  "o": [
+   "Localizing to the pain.",
+   "Following simple commands.",
+   "Decorticate or decerebrate posturing.",
+   "Withdrawal from the pain stimulus."
+  ],
+  "x": "A GCS of 6 reflects severe brain injury, typically with abnormal flexion (decorticate) or extension (decerebrate) to pain; localizing and obeying commands indicate better function.",
+  "xa": "مقياس غلاسكو 6 يدل على إصابة شديدة مع وضعيات غير طبيعية (Decorticate/Decerebrate)."
+ },
+ "5852": {
+  "x": "Arranging hospitalization to protect the patient from harm is acting for the patient's good, which is beneficence; malfeasance, misfeasance and negligence describe wrongful acts.",
+  "xa": "التصرف لمصلحة المريض وحمايته يسمى الإحسان (Beneficence)."
+ },
+ "5853": {
+  "q": "The nurse is caring for a critically ill patient on mechanical ventilation who cannot make decisions. The physician identifies the need for a bronchoscopy, which requires informed consent. What should be done?",
+  "o": [
+   "Wait for the patient to awaken from mechanical ventilation",
+   "Obtain consent from the medical staff (physician)",
+   "Ask the patient to nod his head to indicate agreement",
+   "Contact the family member (legal representative)"
+  ],
+  "a": 3,
+  "x": "When a patient lacks capacity, informed consent is obtained from the legal representative or next of kin; a physician cannot consent for the patient, and a nod is not valid informed consent.",
+  "xa": "إذا كان المريض غير قادر على القرار تؤخذ الموافقة من أهله أو ممثله القانوني."
+ },
+ "5856": {
+  "q": "A patient is scheduled for an operation. The doctor informs the patient about expected complications and that the outcomes may not be acceptable. Which ethical concept does this situation represent?",
+  "o": [
+   "Malpractice",
+   "Negligence",
+   "Ethical dilemma",
+   "Moral distress"
+  ],
+  "x": "Choosing between undergoing surgery with possibly unacceptable outcomes and declining it involves two undesirable options, which is an ethical dilemma; no wrongful act (malpractice or negligence) has occurred.",
+  "xa": "الاختيار بين خيارين كلاهما غير مرغوب يسمى معضلة أخلاقية (Ethical dilemma)."
+ },
+ "5861": {
+  "q": "A doctor tells a nurse that performing a stress test on every patient who comes in with chest pain is a misuse of resources. What ethical principle is the doctor addressing?",
+  "x": "Fair and appropriate distribution of limited healthcare resources is justice (distributive justice).",
+  "xa": "التوزيع العادل للموارد الصحية يسمى العدالة (Justice)."
+ },
+ "5863": {
+  "q": "A 69-year-old semiconscious woman with pancreatic cancer metastasized to the liver and lungs is admitted for supportive care. The physicians tell the family she will not receive CPR if she arrests. Her two sons agree but her daughter is undecided. What is the critical thinking behind not providing CPR?",
+  "o": [
+   "Unilateral judgment of health professionals",
+   "Refusal of the patient's right to treatment",
+   "Ethical dilemma and indecisiveness",
+   "Medical futility: CPR would not benefit the patient and would prolong suffering"
+  ],
+  "x": "A DNR in terminal metastatic cancer rests on medical futility: CPR would not restore meaningful life and would only add suffering; it is not euthanasia or a denial of rights.",
+  "xa": "عدم الإنعاش في السرطان المنتشر سببه أن الإنعاش بلا فائدة ويزيد المعاناة (Futility)."
+ },
+ "5864": {
+  "o": [
+   "Accountability",
+   "Responsibility",
+   "Authority",
+   "Delegation"
+  ],
+  "x": "Admitting one's own mistake and accepting its consequences is accountability.",
+  "xa": "اعتراف الممرضة بخطئها يسمى المساءلة (Accountability)."
+ },
+ "5865": {
+  "x": "Using a second trained person to observe and verify each step (central line checklist) maintains sterile technique and reduces errors and CLABSI; documentation and speed do not ensure safety during the procedure.",
+  "xa": "وجود شخص ثانٍ يتحقق من الخطوات عند تركيب القسطرة المركزية يزيد سلامة المريض."
+ },
+ "5866": {
+  "x": "Being answerable for the care one reports and owning the missed dressing change is accountability.",
+  "xa": "تحمّل مسؤولية العمل غير المنجز يسمى المساءلة (Accountability)."
+ },
+ "5867": {
+  "x": "Taking vital signs for all patients is a task allocated within the nurse's own role, which describes assignment; delegation is transferring a task to another person while retaining accountability.",
+  "xa": "تحديد المهام ضمن العمل يسمى Assignment وليس Delegation."
+ },
+ "5868": {
+  "x": "A valid DNR reflects the patient's own wishes and is legally binding, so the nurse explains this to the daughter and does not start CPR.",
+  "xa": "أمر عدم الإنعاش (DNR) الساري يُحترم حتى لو طلب الأهل الإنعاش."
+ },
+ "5869": {
+  "x": "Disbelief about having a colostomy shows the patient may not truly understand the surgery, so the physician must re-explain before consent is valid; false reassurance or persuasion is inappropriate.",
+  "xa": "إذا لم يفهم المريض نتيجة العملية نبلغ الطبيب ليعيد الشرح قبل الموافقة."
+ },
+ "5870": {
+  "x": "Restrained patients need frequent checks of circulation, sensation and skin (about every 15 minutes initially); restraint orders cannot be PRN and do not require a court order.",
+  "xa": "مع القيود نفحص الدورة الدموية والأعصاب كل 15 دقيقة في البداية، ولا تُطلب PRN."
+ },
+ "5872": {
+  "x": "Dividing care by task (one nurse for medications, another for dressings, etc.) is functional nursing; team, primary and total care organize care by patient.",
+  "xa": "تقسيم العمل حسب المهام يسمى التمريض الوظيفي (Functional nursing)."
+ },
+ "5873": {
+  "x": "BCG is a live attenuated vaccine that stimulates active immunity and mainly protects children against severe TB such as miliary TB and TB meningitis; it does not prevent all TB or give lifelong immunity.",
+  "xa": "لقاح BCG يعطي مناعة نشطة تحمي من أشكال السل الشديدة."
+ },
+ "5874": {
+  "q": "What is the primary purpose of nursing documentation?",
+  "o": [
+   "Avoid legal responsibility",
+   "Prevent conflict",
+   "Provide communication and continuity of care",
+   "Reduce workload"
+  ],
+  "x": "Documentation mainly communicates the patient's status and care among team members so care is continuous and safe; legal protection is a secondary benefit.",
+  "xa": "الهدف الأساسي من التوثيق هو التواصل واستمرارية الرعاية."
+ },
+ "5875": {
+  "x": "Speaking up so the doctor maintains sterile technique protects the patient from infection, which is patient advocacy.",
+  "xa": "تذكير الطبيب بلبس القفازات المعقمة لحماية المريض يسمى الدفاع عن المريض (Advocacy)."
+ },
+ "5876": {
+  "q": "Which ethical principle means the nurse should not allow personal beliefs, feelings, or pressure from others or patients to affect decisions?",
+  "x": "Objectivity means basing decisions on facts and evidence without personal bias or outside pressure; subjectivity is the opposite.",
+  "xa": "اتخاذ القرار دون تأثير المشاعر أو الضغوط يسمى الموضوعية (Objectivity)."
+ },
+ "5877": {
+  "x": "Signing and dating every entry establishes who wrote it and when, which makes the record authentic and legally reliable.",
+  "xa": "التوقيع وكتابة التاريخ على كل ملاحظة يضمن مصداقية السجل."
+ },
+ "5878": {
+  "q": "What is the fundamental ethical principle that ensures the patient's right to self-determination in decisions about their care?",
+  "x": "Self-determination, the patient's right to make his own informed choices, is the principle of autonomy.",
+  "xa": "حق المريض في تقرير مصيره هو الاستقلالية (Autonomy)."
+ },
+ "5881": {
+  "x": "Consent is only valid when the patient understands, so the nurse first ensures the procedure is clarified (by the surgeon) before any signing.",
+  "xa": "لا يوقّع المريض حتى يفهم الإجراء ومخاطره."
+ },
+ "5883": {
+  "x": "Making sure every delegated task follows hospital policy and procedure is following policy in delegation, keeping tasks within each staff member's legal scope.",
+  "xa": "الالتزام بسياسات المستشفى عند توزيع المهام يضمن تفويضاً آمناً."
+ },
+ "5884": {
+  "x": "The client has the right to decide who learns about his diagnosis, so respecting his wish honors autonomy (and confidentiality).",
+  "xa": "احترام قرار المريض بعدم إخبار أهله يمثل الاستقلالية (Autonomy)."
+ },
+ "5886": {
+  "x": "Participants may withdraw from research at any time without penalty, which is the right to self-determination (autonomy).",
+  "xa": "انسحاب المشارك من الدراسة حق له يسمى تقرير المصير (Autonomy)."
+ },
+ "5887": {
+  "a": 0,
+  "x": "Visiting a confused elderly patient to assess home safety is acting to promote his well-being and prevent harm, which is beneficence; the confused patient is not exercising autonomous choice here.",
+  "xa": "زيارة المسن المشوش لتقييم سلامته هي عمل خير لمصلحته (Beneficence)."
+ },
+ "5888": {
+  "x": "A competent adult may refuse treatment based on personal beliefs, and supporting that decision upholds autonomy.",
+  "xa": "احترام رفض المريض الواعي لنقل الدم يمثل الاستقلالية (Autonomy)."
+ },
+ "5889": {
+  "q": "The wife of a conscious elderly patient requests that his diagnosis be hidden from him. If the nurse agrees, which ethical principle is violated?",
+  "x": "A conscious, competent patient has the right to know his diagnosis to make his own decisions, so hiding it at the wife's request violates his autonomy.",
+  "xa": "إخفاء التشخيص عن المريض الواعي بطلب زوجته يخالف الاستقلالية (Autonomy)."
+ },
+ "5890": {
+  "q": "A critically ill patient on mechanical ventilation who cannot make decisions requires a bronchoscopy that needs informed consent. What should the nurse do?",
+  "o": [
+   "Wait until the patient wakes up from mechanical ventilation",
+   "Obtain consent from the physician (medical staff)",
+   "Ask the patient to nod his head to indicate agreement",
+   "Obtain consent from the legal next of kin"
+  ],
+  "a": 3,
+  "x": "If the patient lacks capacity, informed consent comes from the legal representative or next of kin; the physician cannot consent on the patient's behalf.",
+  "xa": "المريض غير القادر تؤخذ الموافقة من أقربائه أو ممثله القانوني."
+ },
+ "5891": {
+  "a": 2,
+  "x": "When a doctor pushes an intervention against the patient's wishes, the nurse's role is to advocate for the patient and support his right to decide; an ethics referral may follow if the conflict persists.",
+  "xa": "دور الممرضة هنا هو الدفاع عن رغبة المريض (Patient advocacy)."
+ },
+ "5892": {
+  "x": "Not inserting the NG tube because a competent patient refused respects his right to self-determination, which is autonomy.",
+  "xa": "احترام رفض المريض الواعي للأنبوب الأنفي يمثل الاستقلالية (Autonomy)."
+ },
+ "5893": {
+  "x": "Ordering a test for every patient regardless of indication wastes limited resources, which is overuse of healthcare resources (a justice issue).",
+  "xa": "طلب التحاليل لكل المرضى بدون داعٍ يعتبر هدراً للموارد."
+ },
+ "5894": {
+  "x": "An improper professional act by a licensed practitioner that departs from the standard of care is classified as malpractice.",
+  "xa": "الخطأ المهني من الطبيب يسمى Malpractice."
+ },
+ "5895": {
+  "x": "When a professional's improper or careless act breaches the standard of care and harms a patient, it is malpractice (professional negligence).",
+  "xa": "إهمال مهني يسبب ضرراً للمريض يسمى Malpractice."
+ },
+ "5896": {
+  "x": "Recommending a high-risk surgery because it is the only option to help the child reflects beneficence: acting for the patient's good when the expected benefit outweighs the risk.",
+  "xa": "التوصية بالعملية لأنها الخيار الوحيد لمصلحة الطفل تمثل الإحسان (Beneficence)."
+ },
+ "5897": {
+  "x": "Limiting disclosure of her diagnosis to her spouse at her request is protecting her health information, which is confidentiality.",
+  "xa": "إخبار الزوج فقط حسب طلب المريضة يمثل السرية (Confidentiality)."
+ },
+ "5898": {
+  "o": [
+   "Witness the signature on the current form and notify the surgeon later.",
+   "Inform the client that the gallbladder removal is implied in an exploratory procedure.",
+   "Contact the surgeon to revise the consent form to include a cholecystectomy.",
+   "Explain the risks and benefits of gallbladder removal to the client yourself."
+  ],
+  "x": "Consent must specifically list every planned procedure, so the surgeon must add the possible cholecystectomy before the nurse witnesses; explaining surgical risks is the surgeon's job.",
+  "xa": "الموافقة يجب أن تشمل كل الإجراءات المحتملة، فنتواصل مع الجراح لتعديلها."
+ }
+}
