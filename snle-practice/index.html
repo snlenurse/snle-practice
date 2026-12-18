@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNLE Practice · تجميعات اختبار الهيئة</title>
+<meta name="description" content="موقع مجاني لتجميعات اختبار الهيئة السعودية للتخصصات الصحية (تمريض) - SNLE Practice">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🩺</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#111827,#f3f4f6);--mut:light-dark(#4b5563,#a1a1aa);--line:light-dark(#e5e7eb,#2a2e36);--card:light-dark(#f3f4f6,#1b1e25)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:clip}
+.ar{font-family:'IBM Plex Sans Arabic',sans-serif;direction:rtl;unicode-bidi:isolate}
+button,input{font:inherit}
+button{cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#app{max-width:560px;margin:0 auto;padding:18px 18px 40px;display:flex;flex-direction:column;gap:16px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.brand b{display:block;font-size:22px;font-weight:800;letter-spacing:-.4px}
+.sub{font-size:13px;color:var(--mut)}
+.gift{font-size:13px;color:#15803d;font-weight:600}
+.btn{min-height:50px;border-radius:16px;border:0;background:#1d4ed8;color:#fff;font-weight:800;font-size:16px;padding:0 18px}
+.ghost{white-space:nowrap;min-height:44px;border-radius:14px;border:2px solid var(--line);background:transparent;color:var(--ink);font-weight:700;padding:0 14px}
+.link{background:none;border:0;color:var(--ink);font-weight:700;min-height:44px;padding:0;font-size:15px}
+.note{font-size:12px;color:var(--mut);text-align:center}
+h2{margin:4px 0 0;font-size:18px;font-weight:800}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sec{border:0;text-align:left;color:#fff;border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:6px;min-height:150px}
+.sec .e{font-size:30px}.sec b{font-size:18px;line-height:1.15}.sec .m{font-size:12px;font-weight:700;margin-top:auto}
+.row{border:0;width:100%;text-align:left;color:#111827;border-radius:22px;padding:16px 18px;display:flex;align-items:center;gap:14px}
+.row .e{font-size:32px}.row b{display:block;font-size:17px}.row span.ar{font-size:12px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-weight:800;font-size:15px}
+.field input{min-height:50px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:0 14px;font-size:16px}
+.warn{background:#fef3c7;color:#78350f;border-radius:14px;padding:12px 14px;font-size:14px}
+.err{color:#b91c1c;font-weight:700;font-size:14px;margin:0}
+.choice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.choice button{min-height:54px;border-radius:16px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-weight:800}
+.choice button[aria-pressed=true]{border-color:#1d4ed8;background:#dbeafe;color:#111827}
+.streak{background:#fef3c7;color:#111827;border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;text-align:center;font-size:12px;font-weight:700;color:#78350f}
+.week i{display:flex;width:38px;height:38px;margin:0 auto 3px;border-radius:19px;align-items:center;justify-content:center;font-style:normal;background:#fffbeb}
+.week i.on{background:#fde68a}
+.hero{color:#fff;border-radius:24px;padding:18px;display:flex;flex-direction:column;gap:2px}
+.hero b{font-size:26px;line-height:1.1}
+.plant{background:#f0fdf4;color:#14532d;border-radius:24px;padding:16px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.bar{width:100%;height:12px;border-radius:99px;background:#dcfce7;overflow:hidden}.bar i{display:block;height:100%;background:#16a34a}
+.path{display:flex;flex-direction:column;gap:12px}
+.step{display:flex;padding:0 40px}
+.step button{width:72px;height:68px;border-radius:36px;border:4px solid;font-size:22px;font-weight:800}
+.step small{display:block;text-align:center;font-size:13px;font-weight:700;color:var(--mut);margin-top:3px}
+.cheer{align-self:center;background:#fff7ed;color:#7c2d12;border:2px dashed #fdba74;padding:10px 16px;border-radius:16px;font-size:15px;font-weight:600;text-align:center}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.save{min-width:44px;height:44px;border-radius:22px;border:2px solid var(--line);background:var(--bg);font-size:20px}
+.save[aria-pressed=true]{border-color:#16a34a;background:#dcfce7}
+.prog{height:10px;border-radius:99px;overflow:hidden}.prog i{display:block;height:100%}
+.tags{display:flex;gap:8px;flex-wrap:wrap}.tag{font-size:13px;font-weight:700;padding:6px 10px;border-radius:99px;background:var(--card)}
+.tag.rep{background:#fef9c3;color:#854d0e}
+.qtext{font-size:20px;font-weight:800;line-height:1.4}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{min-height:56px;width:100%;text-align:left;display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:16px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-weight:700;font-size:16px}
+.opt .l{min-width:32px;height:32px;border-radius:10px;background:var(--card);display:flex;align-items:center;justify-content:center;font-weight:800}
+.opt.ok{border-color:#16a34a;background:#dcfce7;color:#111827}.opt.ok .l{background:#16a34a;color:#fff}
+.opt.no{border-color:#dc2626;background:#fee2e2;color:#111827}.opt.no .l{background:#dc2626;color:#fff}
+.opt.pick{border-color:#1d4ed8;background:#dbeafe;color:#111827}
+.why{background:#f0fdf4;color:#14532d;border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.nav{display:flex;gap:10px}.nav .btn{flex:2}.nav .ghost{flex:1;min-height:50px}
+.big{font-size:52px;font-weight:800;text-align:center;line-height:1}
+.list{display:flex;flex-direction:column;gap:10px}
+.item{border:2px solid var(--line);border-radius:16px;padding:12px 14px;display:flex;gap:10px;align-items:flex-start}
+.item p{margin:0;flex:1;font-weight:700;font-size:15px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{min-height:44px;border-radius:99px;border:2px solid;padding:0 14px;font-weight:800;background:var(--bg)}
+.timer{font-weight:800;font-size:15px;background:#ede9fe;color:#4c1d95;padding:6px 12px;border-radius:99px}
+.sync{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;font-size:13px;padding:6px 12px;border-radius:99px;opacity:0;transition:opacity .3s;pointer-events:none}
+.sync.show{opacity:.9}
+</style>
+</head>
+<body>
+<main id="app"><p class="ar" style="text-align:center">جاري التحميل… ⏳</p></main>
+<div class="sync ar" id="sync"></div>
+
+<script>
+{
+/* ---------- settings ---------- */
+const SEC = [
+  { en: 'Nursing Fundamentals', ar: '(أساسيات التمريض)', e: '📘', c: '#1D4ED8', soft: '#DBEAFE', w: 20 },
+  { en: 'Adult Nursing', ar: '(تمريض البالغين)', e: '🫀', c: '#C2410C', soft: '#FFEDD5', w: 40 },
+  { en: 'Maternal-Child Nursing', ar: '(تمريض الأم والطفل)', e: '🤱', c: '#BE185D', soft: '#FCE7F3', w: 30 },
+  { en: 'Management & Leadership', ar: '(الإدارة والقيادة)', e: '🧭', c: '#15803D', soft: '#DCFCE7', w: 10 }
+];
+const PER = 40;                       // أسئلة كل اختبار
+const EMAIL_DOMAIN = 'users.snle-practice.com'; // داخلي فقط، ما ينرسل له أي إيميل
+const app = document.getElementById('app');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+const cfg = window.SNLE_CONFIG || {};
+if (!window.supabase || !cfg.SUPABASE_URL || cfg.SUPABASE_URL.startsWith('PASTE')) {
+  app.innerHTML = '<div class="warn ar">⚠️ الموقع يحتاج إعداد: افتح ملف <b>config.js</b> والصق رابط Supabase والمفتاح.</div>';
+  throw new Error('Missing Supabase config');
+}
+const db = window.supabase.createClient(cfg.SUPABASE_URL, cfg.SUPABASE_KEY);
+
+let Q = [], byId = new Map(), SECQ = [[], [], [], []], TESTS = [0, 0, 0, 0];
+let U = null, uid = null, view = { name: 'auth', mode: 'signup' }, quiz = null, timerId = null, saveT = null;
+
+const dayKey = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const today = () => dayKey(new Date());
+const F = () => (U?.gender ?? 'female') === 'female';
+const nm = () => U?.display_name || U?.username || '';
+
+/* ---------- cloud save ---------- */
+function toast(t) { const el = document.getElementById('sync'); el.textContent = t; el.classList.add('show'); clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove('show'), 1800); }
+function saveUser() {
+  clearTimeout(saveT);
+  saveT = setTimeout(async () => {
+    const { error } = await db.from('progress').update({ done: U.done, saved: U.saved, days: U.days, updated_at: new Date().toISOString() }).eq('user_id', uid);
+    toast(error ? '⚠️ ما انحفظ التقدم، تأكد من الإنترنت' : '✓ انحفظ تقدمك');
+  }, 600);
+}
+async function loadUser(user) {
+  uid = user.id;
+  let { data, error } = await db.from('progress').select('*').eq('user_id', uid).maybeSingle();
+  if (error) throw error;
+  if (!data) {
+    const m = user.user_metadata || {};
+    const row = { user_id: uid, username: m.username || user.email.split('@')[0], display_name: m.display_name || null, gender: m.gender || 'female', email: m.contact_email || null };
+    const r = await db.from('progress').insert(row).select().single();
+    if (r.error) throw r.error;
+    data = r.data;
+  }
+  U = data; U.done = U.done || {}; U.saved = U.saved || []; U.days = U.days || [];
+}
+
+function streakInfo(u) {
+  const days = new Set(u.days || []); let n = 0; const d = new Date();
+  if (!days.has(today())) d.setDate(d.getDate() - 1);
+  while (days.has(dayKey(d))) { n++; d.setDate(d.getDate() - 1); }
+  const week = []; const s = new Date(); s.setDate(s.getDate() - s.getDay());
+  for (let i = 0; i < 7; i++) { const x = new Date(s); x.setDate(s.getDate() + i); week.push({ d: 'SMTWTFS'[i], on: days.has(dayKey(x)) }); }
+  return { n, week };
+}
+const testsDone = s => Object.keys(U.done[s] || {}).length;
+const totalDone = () => SEC.reduce((a, _, i) => a + testsDone(i), 0);
+
+/* ---------- views ---------- */
+function render() {
+  clearInterval(timerId);
+  const v = view.name;
+  if (v === 'auth') return authView();
+  if (v === 'home') return homeView();
+  if (v === 'section') return sectionView();
+  if (v === 'quiz') return quizView();
+  if (v === 'result') return resultView();
+  if (v === 'simintro') return simIntro();
+  if (v === 'endless') return endlessPick();
+  if (v === 'saved') return savedView();
+}
+function go(name, extra) { view = Object.assign({ name }, extra || {}); render(); scrollTo(0, 0); }
+
+function header(right) {
+  return `<div class="top"><div class="brand"><b>SNLE Practice 🩺</b><div class="sub ar" style="text-align:left">(تجميعات اختبار الهيئة)</div><div class="gift ar" style="text-align:left">موقع مجاني لوجه الله، ولا تنسوني من دعواتكم 🤍</div></div>${right || ''}</div>`;
+}
+
+function authView() {
+  const up = view.mode === 'signup', g = view.g || 'female';
+  app.innerHTML = header() + `
+  <div><h2 style="font-size:22px">${up ? 'Create your account' : 'Log in'}</h2><div class="sub ar" style="text-align:left">${up ? '(بس عشان نحفظ تقدمك، بدون أي شروط)' : '(ادخل باسم المستخدم وكلمة المرور)'}</div></div>
+  <form id="f" style="display:flex;flex-direction:column;gap:14px" novalidate>
+    <div class="field"><label for="u">Username <span class="ar sub">(اسم المستخدم)</span></label><input id="u" autocomplete="username" autocapitalize="none" spellcheck="false" required></div>
+    ${up ? `<div class="field"><label for="n">Display name <span class="ar sub">(الاسم اللي يطلع لك في التحفيز)</span></label><input id="n" class="ar" style="text-align:right" maxlength="30"></div>` : ''}
+    <div class="field"><label for="p">Password <span class="ar sub">(كلمة المرور)</span></label><input id="p" type="password" autocomplete="${up ? 'new-password' : 'current-password'}" required></div>
+    ${up ? `<div class="field"><span style="font-weight:800">I am <span class="ar sub">(عشان نخاطبك صح)</span></span>
+      <div class="choice"><button type="button" data-g="female" aria-pressed="${g === 'female'}">👩 Female · أنثى</button><button type="button" data-g="male" aria-pressed="${g === 'male'}">👨 Male · ذكر</button></div></div>
+    <div class="field"><label for="e">Email · optional <span class="ar sub">(اختياري، عشان تسترجع حسابك)</span></label><input id="e" type="email" autocomplete="email" placeholder="you@example.com"></div>
+    <div class="warn ar">⚠️ احفظ كلمة المرور عندك. إذا ما حطيت إيميل، ما نقدر نسترجع حسابك لو نسيتها.</div>` : ''}
+    <p class="err" id="err" role="alert"></p>
+    <button class="btn" type="submit" id="go">${up ? 'Create account · <span class="ar">ابدأ</span>' : 'Log in · <span class="ar">دخول</span>'}</button>
+  </form>
+  <button class="link" id="sw" style="text-align:center">${up ? 'Already have an account? Log in' : 'New here? Create an account'}</button>`;
+  app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => { view.g = b.dataset.g; app.querySelectorAll('[data-g]').forEach(x => x.setAttribute('aria-pressed', x === b)); });
+  document.getElementById('sw').onclick = () => go('auth', { mode: up ? 'login' : 'signup' });
+  document.getElementById('f').onsubmit = async ev => {
+    ev.preventDefault();
+    const u = document.getElementById('u').value.trim().toLowerCase(), p = document.getElementById('p').value, err = document.getElementById('err'), btn = document.getElementById('go');
+    if (!/^[a-z0-9_.]{3,20}$/.test(u)) { err.textContent = 'Username: 3–20 English letters, numbers, _ or . (حروف إنجليزية وأرقام)'; return; }
+    if (p.length < 6) { err.textContent = 'Password: at least 6 characters (6 خانات على الأقل)'; return; }
+    const email = u + '@' + EMAIL_DOMAIN;
+    btn.disabled = true; err.textContent = '';
+    try {
+      let res;
+      if (up) {
+        const contact = document.getElementById('e').value.trim();
+        res = await db.auth.signUp({ email, password: p, options: { data: { username: u, display_name: document.getElementById('n').value.trim() || u, gender: view.g || 'female', contact_email: contact || null } } });
+        if (res.error) {
+          const m = (res.error.message || '').toLowerCase();
+          err.textContent = m.includes('registered') || m.includes('exists') ? 'This username is taken (اسم المستخدم مأخوذ)' : m.includes('rate') ? 'Too many tries, wait a bit (محاولات كثيرة، انتظر شوي)' : 'Error: ' + res.error.message;
+          btn.disabled = false; return;
+        }
+        if (!res.data.session) { err.textContent = 'Email confirmation is on in Supabase (لازم نطفي تأكيد الإيميل في Supabase)'; btn.disabled = false; return; }
+      } else {
+        res = await db.auth.signInWithPassword({ email, password: p });
+        if (res.error) { err.textContent = 'Wrong username or password (البيانات غلط)'; btn.disabled = false; return; }
+      }
+      await loadUser(res.data.user);
+      go('home');
+    } catch (e) { err.textContent = 'Connection problem, try again (مشكلة اتصال، جرب مرة ثانية)'; btn.disabled = false; console.error(e); }
+  };
+}
+
+function homeView() {
+  const st = streakInfo(U), f = F(), td = totalDone(), all = TESTS.reduce((a, b) => a + b, 0);
+  const greet = st.n ? `هلا ${esc(nm())}! ${f ? 'مكمّلة' : 'مكمّل'} ${st.n} ${st.n === 1 ? 'يوم' : 'أيام'} ورا بعض 👏` : `هلا ${esc(nm())}! ${f ? 'خلّصي' : 'خلّص'} اختبار اليوم وابدأ الستريك 🔥`;
+  app.innerHTML = header(`<button class="ghost" id="out">Log out</button>`) + `
+  <section class="streak"><div style="display:flex;gap:12px;align-items:center"><span style="font-size:34px">🔥</span><div><div class="ar" style="font-size:17px;font-weight:600;color:#78350f;text-align:left">${greet}</div><b style="font-size:14px">${st.n}-day streak · daily goal 1 test</b></div></div>
+  <div class="week">${st.week.map(d => `<div><i class="${d.on ? 'on' : ''}">${d.on ? '🔥' : '·'}</i>${d.d}</div>`).join('')}</div>
+  <div class="ar" style="font-size:13px;color:#78350f;text-align:left">(${f ? 'خلّصتي' : 'خلّصت'} ${td} اختبار من ${all})</div></section>
+  <h2>Sections</h2>
+  <div class="grid2">${SEC.map((s, i) => `<button class="sec" data-s="${i}" style="background:${s.c}"><span class="e">${s.e}</span><b>${s.en}</b><span class="ar" style="font-size:12px;text-align:left">${s.ar}</span><span class="m">${s.w}% · ${testsDone(i)} / ${TESTS[i]} tests</span></button>`).join('')}</div>
+  <button class="row" id="sim" style="background:#ede9fe"><span class="e">⏱️</span><span style="flex:1"><b>SNLE Simulation</b><span class="ar" style="color:#4c1d95">(محاكاة الاختبار: 200 سؤال، جزئين × 120 دقيقة)</span></span>›</button>
+  <button class="row" id="end" style="background:#cffafe"><span class="e">♾️</span><span style="flex:1"><b>Endless Practice</b><span class="ar" style="color:#164e63">(أسئلة مستمرة، أنت تختار الأقسام)</span></span>›</button>
+  <button class="row" id="rep" style="background:#fef9c3"><span class="e">⭐</span><span style="flex:1"><b>Most Repeated</b><span class="ar" style="color:#713f12">(الأسئلة اللي تتكرر كثير في الاختبار)</span></span>›</button>
+  <button class="row" id="sav" style="background:#dcfce7"><span class="e">🔖</span><span style="flex:1"><b>Saved Questions · ${U.saved.length}</b><span class="ar" style="color:#14532d">(الأسئلة اللي حفظتها من كل الأقسام)</span></span>›</button>
+  <p class="note">${Q.length.toLocaleString('en')} questions · Explanations and Arabic translation are coming soon <span class="ar">(الشرح والترجمة قريبًا)</span></p>`;
+  app.querySelectorAll('[data-s]').forEach(b => b.onclick = () => go('section', { s: +b.dataset.s }));
+  document.getElementById('out').onclick = async () => { await db.auth.signOut(); U = null; uid = null; go('auth', { mode: 'login' }); };
+  document.getElementById('sim').onclick = () => go('simintro');
+  document.getElementById('end').onclick = () => go('endless');
+  document.getElementById('rep').onclick = () => startQuiz({ kind: 'repeated', qs: shuffle(Q.filter(q => q.r)).slice(0, 40), title: '⭐ Most Repeated' });
+  document.getElementById('sav').onclick = () => go('saved');
+}
+
+function plantSVG(lvl) {
+  const o = k => (lvl >= k ? 1 : 0);
+  return `<svg width="200" height="210" viewBox="0 0 220 230" role="img" aria-label="Your plant">
+  <ellipse cx="110" cy="214" rx="78" ry="10" fill="#BBF7D0"/>
+  <g opacity="${lvl === 0 ? 1 : 0}"><ellipse cx="110" cy="160" rx="9" ry="6" fill="#92400E"/></g>
+  <g opacity="${o(1)}"><path d="M110 168 C110 140 110 120 110 96" stroke="#15803D" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M110 132 C92 128 82 116 80 104 C96 104 108 114 110 132 Z" fill="#22C55E"/><path d="M110 120 C128 116 138 104 140 92 C124 92 112 102 110 120 Z" fill="#16A34A"/></g>
+  <g opacity="${o(2)}"><path d="M110 96 C110 80 110 66 110 50" stroke="#15803D" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M110 92 C88 90 74 76 70 60 C92 60 106 72 110 92 Z" fill="#4ADE80"/><path d="M110 78 C132 76 146 62 150 46 C128 46 114 58 110 78 Z" fill="#22C55E"/></g>
+  <g opacity="${o(3)}"><path d="M110 104 C80 108 58 96 46 80 C72 72 98 82 110 104 Z" fill="#16A34A"/><path d="M110 70 C140 74 162 62 174 46 C148 38 122 48 110 70 Z" fill="#15803D"/><path d="M110 56 C100 40 100 26 110 14 C120 26 120 40 110 56 Z" fill="#4ADE80"/></g>
+  <g opacity="${o(4)}"><circle cx="110" cy="14" r="13" fill="#F472B6"/><circle cx="110" cy="14" r="5" fill="#FDE047"/><circle cx="56" cy="78" r="10" fill="#FB923C"/><circle cx="56" cy="78" r="4" fill="#FDE047"/><circle cx="168" cy="46" r="10" fill="#A78BFA"/><circle cx="168" cy="46" r="4" fill="#FDE047"/></g>
+  <path d="M62 166 L158 166 L146 216 L74 216 Z" fill="#C2410C"/><rect x="56" y="156" width="108" height="16" rx="6" fill="#9A3412"/></svg>`;
+}
+
+function sectionView() {
+  const s = view.s, S = SEC[s], f = F(), n = esc(nm()), total = TESTS[s];
+  const done = U.done[s] || {}, dn = Object.keys(done).length;
+  const pct = Math.round(dn / total * 100);
+  const lvl = pct >= 100 ? 4 : pct >= 60 ? 3 : pct >= 30 ? 2 : pct > 0 ? 1 : 0;
+  const names = ['Seed planted 🌰', 'Sprout 🌱', 'Growing plant 🌿', 'Leafy plant 🪴', 'In full bloom 🌸'];
+  const cheers = [`كفو يا ${n}! 💪 ${f ? 'كمّلي' : 'كمّل'} على نفس المستوى`, `${f ? 'قربتِ توصلين' : 'قربت توصل'} للزهرة 🌸`, `${n}، كل سؤال يقربك من رخصتك 🩺`, `${f ? 'ما شاء الله عليك' : 'ما شاء الله عليك'} يا ${n}، استمر${f ? 'ي' : ''} ✨`];
+  let next = 0; while (String(next) in done) next++;
+  const sides = ['flex-start', 'center', 'flex-end', 'center'];
+  let rows = '';
+  for (let i = 0; i < total; i++) {
+    const t = i + 1, isDone = String(i) in done, now = i === next;
+    const bg = isDone ? S.c : now ? S.soft : 'var(--card)', fg = isDone ? '#fff' : now ? S.c : 'var(--mut)', edge = isDone || now ? S.c : 'var(--line)';
+    rows += `<div class="step" style="justify-content:${sides[i % 4]}"${now ? ' id="now"' : ''}><div><button data-t="${i}" aria-label="Test ${t}${isDone ? ', done ' + done[i] + '%' : ''}" style="background:${bg};color:${fg};border-color:${edge}">${isDone ? '✓' : now ? '▶' : t}</button><small>Test ${t}${isDone ? ' · ' + done[i] + '%' : ''}</small></div></div>`;
+    if (i === 0 && dn >= 1) rows += `<div class="cheer ar">${(done[0] ?? 0) >= 70 ? cheers[0] : `ولا يهمك يا ${n}، كل محاولة تعلّمك شي جديد 🌱`}</div>`;
+    else if (t % 5 === 0 && t < total) rows += `<div class="cheer ar">${cheers[(t / 5) % cheers.length]}</div>`;
+  }
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Sections</button><span class="sub">👤 ${n}</span></div>
+  <div class="hero" style="background:${S.c}"><span style="font-size:13px;font-weight:700">${S.e} ${S.w}% of the exam · ${SECQ[s].length.toLocaleString('en')} questions</span><b>${S.en}</b><span class="ar" style="font-size:13px;text-align:left">${S.ar}</span></div>
+  <div class="plant">${plantSVG(lvl)}<b style="font-size:18px">${names[lvl]}${lvl === 4 ? ' · Section complete!' : ''}</b><span class="ar" style="font-size:13px">(نبتتك تكبر مع كل اختبار ${f ? 'تخلّصينه' : 'تخلّصه'}، وتزهر لما ${f ? 'تختمين' : 'تختم'} القسم)</span>
+  <div class="bar"><i style="width:${pct}%"></i></div><b style="font-size:14px">${dn} of ${total} tests · ${pct}%</b></div>
+  ${dn ? `<button class="ghost" id="jump" style="min-height:48px">Go to my next test ▶ <span class="ar">(روح لاختباري الجاي)</span></button>` : ''}
+  <h2>Your path</h2><div class="path">${rows}</div>`;
+  document.getElementById('bk').onclick = () => go('home');
+  const j = document.getElementById('jump'); if (j) j.onclick = () => document.getElementById('now')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { const t = +b.dataset.t; startQuiz({ kind: 'test', s, t, qs: SECQ[s].slice(t * PER, t * PER + PER), title: `${S.en} · Test ${t + 1}` }); });
+}
+
+function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function startQuiz(c) {
+  if (!c.qs.length) return;
+  quiz = Object.assign({ i: 0, ans: {}, sim: false }, c);
+  if (quiz.sim) quiz.end = Date.now() + quiz.mins * 60000;
+  go('quiz');
+}
+
+function quizView() {
+  const z = quiz, q = z.qs[z.i], S = SEC[q.s], picked = z.ans[z.i], shown = picked !== undefined && !z.sim;
+  const saved = U.saved.includes(q.id), right = Object.keys(z.ans).filter(k => z.ans[k] === z.qs[k].a).length;
+  const opts = q.o.map((t, k) => { let c = ''; if (shown) { if (k === q.a) c = 'ok'; else if (k === picked) c = 'no'; } else if (z.sim && k === picked) c = 'pick'; return `<button class="opt ${c}" data-k="${k}"><span class="l">${'ABCD'[k]}</span><span style="flex:1">${esc(t)}</span>${c === 'ok' ? '✓' : c === 'no' ? '✗' : ''}</button>`; }).join('');
+  const last = z.i === z.qs.length - 1 || (z.full && z.part === 1 && z.i === 99);
+  app.innerHTML = `<div class="qtop"><button class="link" id="bk">‹ ${esc(z.title)}</button>${z.sim ? `<span class="timer" id="tm"></span>` : ''}<button class="save" id="sv" aria-pressed="${saved}" aria-label="${saved ? 'Remove from saved questions' : 'Save this question'}">🔖</button></div>
+  <div><div style="display:flex;justify-content:space-between;font-size:13px;font-weight:800"><span style="color:${S.c}">Question ${z.i + 1} of ${z.qs.length}</span>${z.sim ? '' : `<span class="sub">${right} ✓ · ${Object.keys(z.ans).length - right} ✗</span>`}</div>
+  <div class="prog" style="background:${S.soft}"><i style="width:${(z.i + 1) / z.qs.length * 100}%;background:${S.c}"></i></div></div>
+  <div class="tags">${q.r ? '<span class="tag rep">⭐ Repeated question</span>' : ''}<span class="tag">${esc(q.t)}</span></div>
+  ${saved ? '<div class="ar" style="font-size:13px;color:#166534;background:#dcfce7;padding:8px 12px;border-radius:12px;text-align:left">🔖 انحفظ في قسم المحفوظات</div>' : ''}
+  <div class="qtext">${esc(q.q)}</div>
+  ${q.qa ? `<div class="ar" style="font-size:15px">${esc(q.qa)}</div>` : '<div class="ar sub" style="text-align:left">(الترجمة العربية قيد الإضافة)</div>'}
+  <div class="opts">${opts}</div>
+  ${shown ? `<div class="why"><b>${picked === q.a ? '✓ Correct! <span class="ar">(إجابة صحيحة)</span>' : `✗ The answer is ${'ABCD'[q.a]} <span class="ar">(هذي الإجابة الصحيحة)</span>`}</b>${q.x ? `<span>${esc(q.x)}</span>` : ''}${q.xa ? `<span class="ar" style="font-size:14px">${esc(q.xa)}</span>` : (q.x ? '' : '<span class="ar" style="font-size:14px;text-align:left">(الشرح قيد الإضافة)</span>')}</div>` : ''}
+  <div class="nav"><button class="ghost" id="pv" ${z.i && !(z.full && z.i === 100) ? '' : 'disabled'}>‹ Back</button><button class="btn" id="nx" style="background:${S.c}">${last ? (z.kind === 'endless' ? 'More questions ›' : 'Finish ✓') : 'Next ›'}</button></div>`;
+  document.getElementById('bk').onclick = () => { if (z.sim && !confirm('Leave the simulation? Your answers will be lost. (تبي تطلع؟ إجاباتك بتروح)')) return; go(z.kind === 'test' ? 'section' : 'home', z.kind === 'test' ? { s: z.s } : {}); };
+  document.getElementById('sv').onclick = () => { U.saved = U.saved.includes(q.id) ? U.saved.filter(x => x !== q.id) : U.saved.concat(q.id); saveUser(); render(); };
+  app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { if (!z.sim && z.ans[z.i] !== undefined) return; z.ans[z.i] = +b.dataset.k; render(); });
+  document.getElementById('pv').onclick = () => { z.i--; render(); };
+  document.getElementById('nx').onclick = () => {
+    if (!last) { z.i++; render(); scrollTo(0, 0); return; }
+    if (z.full && z.part === 1) { toBreak(); return; }
+    if (z.kind === 'endless') { z.qs = z.qs.concat(shuffle(z.pool).slice(0, 20)); z.i++; render(); return; }
+    finish();
+  };
+  if (z.sim) { const tick = () => { const left = Math.max(0, z.end - Date.now()), el = document.getElementById('tm'); if (el) el.textContent = '⏱ ' + Math.floor(left / 60000) + ':' + String(Math.floor(left / 1000) % 60).padStart(2, '0'); if (!left) { if (z.full && z.part === 1) toBreak(); else finish(); } }; tick(); timerId = setInterval(tick, 1000); }
+}
+
+function toBreak() {
+  clearInterval(timerId); const z = quiz; z.i = 100; z.part = 2; view = { name: 'break' };
+  const until = Date.now() + 30 * 60000;
+  app.innerHTML = `<div class="hero" style="background:#5b21b6"><span style="font-size:30px">☕</span><b>Part 1 done · break time</b><span class="ar" style="font-size:13px;text-align:left">(خلص الجزء الأول، خذ استراحة)</span></div>
+  <div class="big" id="bt">30:00</div><p style="text-align:center;margin:0" class="sub">Break up to 30 minutes. Part 2 has 100 questions and 120 minutes. You can't go back to part 1.</p>
+  <button class="btn" id="p2" style="background:#5b21b6">Start part 2 <span class="ar">(ابدأ الجزء الثاني)</span></button>`;
+  const go2 = () => { clearInterval(timerId); z.title = 'Simulation · Part 2'; z.end = Date.now() + 120 * 60000; view = { name: 'quiz' }; quizView(); scrollTo(0, 0); };
+  document.getElementById('p2').onclick = go2;
+  timerId = setInterval(() => { const l = Math.max(0, until - Date.now()), el = document.getElementById('bt'); if (el) el.textContent = Math.floor(l / 60000) + ':' + String(Math.floor(l / 1000) % 60).padStart(2, '0'); if (!l) go2(); }, 1000);
+}
+function finish() {
+  const z = quiz, right = z.qs.filter((q, k) => z.ans[k] === q.a).length, pct = Math.round(right / z.qs.length * 100);
+  U.days = Array.from(new Set(U.days.concat(today())));
+  if (z.kind === 'test') { U.done[z.s] = U.done[z.s] || {}; U.done[z.s][z.t] = Math.max(pct, U.done[z.s][z.t] || 0); }
+  saveUser(); z.right = right; z.pct = pct; go('result');
+}
+function resultView() {
+  const z = quiz, f = F(), n = esc(nm()), good = z.pct >= 70;
+  const msg = good ? `كفو يا ${n}! 🎉 أداء يرفع الراس` : `ولا يهمك يا ${n}، ${f ? 'راجعي' : 'راجع'} الأخطاء ${f ? 'وجربي' : 'وجرب'} مرة ثانية 💪`;
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ ${z.kind === 'test' ? 'Back to section' : 'Home'}</button></div>
+  <div class="big">${z.pct}%</div><p style="text-align:center;margin:0;font-weight:700">${z.right} of ${z.qs.length} correct</p>
+  <div class="cheer ar">${msg}</div>
+  ${z.sim ? `<p class="sub" style="text-align:center">The real SNLE gives a scaled score from 200 to 800 (pass is 500). This simulation shows a simple percentage.</p>` : ''}
+  ${z.full ? `<p class="sub" style="text-align:center">By section: ${SEC.map((S, i) => { const k = z.qs.map((q, j) => [q, j]).filter(([q]) => q.s === i); const r = k.filter(([q, j]) => z.ans[j] === q.a).length; return S.e + ' ' + Math.round(r / Math.max(1, k.length) * 100) + '%'; }).join(' · ')}</p>` : ''}
+  <h2>Review</h2><div class="list">${z.qs.map((q, k) => `<div class="item"><span>${z.ans[k] === q.a ? '✅' : '❌'}</span><p>${esc(q.q)}<br><span class="sub" style="font-weight:600">Answer: ${'ABCD'[q.a]}. ${esc(q.o[q.a])}</span></p></div>`).join('')}</div>`;
+  document.getElementById('bk').onclick = () => go(z.kind === 'test' ? 'section' : 'home', z.kind === 'test' ? { s: z.s } : {});
+}
+
+function simIntro() {
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:#5b21b6"><span style="font-size:30px">⏱️</span><b>SNLE Simulation</b><span class="ar" style="font-size:13px;text-align:left">(محاكاة اختبار الهيئة)</span></div>
+  <h2>How the real exam works</h2>
+  <div class="list">
+    <div class="item"><span>📝</span><p>200 multiple-choice questions, each with 4 options and one best answer<br><span class="ar sub">(200 سؤال، كل سؤال 4 خيارات)</span></p></div>
+    <div class="item"><span>⏳</span><p>2 parts × 100 questions, 120 minutes each, with a 30-minute break<br><span class="ar sub">(جزئين، كل جزء ساعتين، وبينهم استراحة نص ساعة)</span></p></div>
+    <div class="item"><span>📊</span><p>Fundamentals 20% · Adult 40% · Maternal-Child 30% · Management 10%<br><span class="ar sub">(نسب الأقسام حسب دليل الهيئة)</span></p></div>
+    <div class="item"><span>🔕</span><p>No answers are shown until you finish, like the real exam<br><span class="ar sub">(ما تطلع الإجابات إلا بعد ما تخلص)</span></p></div>
+  </div>
+  <button class="btn" id="full" style="background:#5b21b6">Full simulation · 200 questions <span class="ar">(كاملة)</span></button>
+  <button class="ghost" id="go" style="min-height:50px">Quick try · 20 questions, 24 min <span class="ar">(تجربة سريعة)</span></button>
+  <p class="note">Questions are picked by the official section percentages. The real exam may also include unscored trial questions.</p>`;
+  document.getElementById('bk').onclick = () => go('home');
+  const pick = mix => mix.flatMap((m, s) => shuffle(SECQ[s]).slice(0, m));
+  document.getElementById('go').onclick = () => startQuiz({ kind: 'sim', sim: true, mins: 24, qs: shuffle(pick([4, 8, 6, 2])), title: 'Quick simulation' });
+  document.getElementById('full').onclick = () => startQuiz({ kind: 'sim', sim: true, full: true, mins: 120, part: 1, qs: shuffle(pick([40, 80, 60, 20])), title: 'Simulation · Part 1' });
+}
+
+function endlessPick() {
+  const on = view.on || [1, 1, 1, 1];
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:#0e7490"><span style="font-size:30px">♾️</span><b>Endless Practice</b><span class="ar" style="font-size:13px;text-align:left">(أسئلة ما توقف، تختار الأقسام اللي تبيها)</span></div>
+  <h2>Choose sections</h2>
+  <div class="chips">${SEC.map((s, i) => `<button data-i="${i}" aria-pressed="${!!on[i]}" style="border-color:${s.c};color:${on[i] ? '#fff' : s.c};background:${on[i] ? s.c : 'var(--bg)'}">${s.e} ${s.en}</button>`).join('')}</div>
+  <button class="btn" id="go" style="background:#0e7490">Start</button>`;
+  document.getElementById('bk').onclick = () => go('home');
+  app.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { on[+b.dataset.i] = on[+b.dataset.i] ? 0 : 1; go('endless', { on }); });
+  document.getElementById('go').onclick = () => { const pool = Q.filter(q => on[q.s]); if (!pool.length) return; startQuiz({ kind: 'endless', pool, qs: shuffle(pool).slice(0, 20), title: '♾️ Endless' }); };
+}
+
+function savedView() {
+  const qs = U.saved.map(id => byId.get(id)).filter(Boolean);
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:#15803d"><span style="font-size:30px">🔖</span><b>Saved Questions</b><span class="ar" style="font-size:13px;text-align:left">(الأسئلة اللي حفظتها)</span></div>
+  ${qs.length ? `<button class="btn" id="go" style="background:#15803d">Practice all ${qs.length} saved questions</button><div class="list">${qs.map(q => `<div class="item"><span>${SEC[q.s].e}</span><p>${esc(q.q)}</p></div>`).join('')}</div>`
+    : `<p class="ar" style="text-align:center">ما حفظت أي سؤال للحين. اضغط 🔖 فوق أي سؤال عشان ينحفظ هنا.</p>`}`;
+  document.getElementById('bk').onclick = () => go('home');
+  const g = document.getElementById('go'); if (g) g.onclick = () => startQuiz({ kind: 'saved', qs, title: '🔖 Saved' });
+}
+
+/* ---------- boot ---------- */
+(async () => {
+  try {
+    const d = await (await fetch('questions.json')).json();
+    Q = d; Q.forEach(q => { byId.set(q.id, q); SECQ[q.s].push(q); });
+    TESTS = SECQ.map(a => Math.ceil(a.length / PER));
+  } catch (e) { app.innerHTML = '<p class="ar">ما قدرنا نحمّل الأسئلة. حدّث الصفحة.</p>'; return; }
+  try {
+    const { data } = await db.auth.getSession();
+    if (data.session) { await loadUser(data.session.user); return go('home'); }
+  } catch (e) { console.error(e); }
+  go('auth', { mode: 'signup' });
+})();
+}
+</script>
+</body>
+</html>
