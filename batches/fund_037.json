@@ -1,0 +1,373 @@
+{
+ "4099": {
+  "x": "Digoxin is usually held when the apical pulse is below 60 beats/min in adults because it slows the heart further; 72-96 are normal rates.",
+  "xa": "نوقف الديجوكسين (Digoxin) إذا النبض أقل من 60 في الدقيقة."
+ },
+ "4100": {
+  "x": "Headache is a recognized, usually mild side effect of digoxin; toxicity is suggested more by nausea, vomiting, visual changes, confusion or bradycardia.",
+  "xa": "الصداع عرض جانبي شائع للديجوكسين، أما السمية فتظهر بالغثيان وتغير الرؤية وبطء النبض."
+ },
+ "4101": {
+  "x": "The therapeutic digoxin range is about 0.5-2 ng/mL, so 2.6 ng/mL indicates toxicity; the nurse holds the drug and notifies the provider rather than giving more or waiting.",
+  "xa": "مستوى الديجوكسين 2.6 يعني سمية، نوقف الجرعة ونبلغ الطبيب."
+ },
+ "4102": {
+  "x": "Yellow-green visual halos plus anorexia, nausea and vomiting are classic early signs of digoxin toxicity and must be reported right away.",
+  "xa": "تغير الرؤية للأصفر/الأخضر مع غثيان وترجيع علامة سمية الديجوكسين ويجب الإبلاغ فوراً."
+ },
+ "4103": {
+  "x": "A diuretic taken at night causes nocturia, so keeping a bedside commode or urinal nearby limits trips to the bathroom and lowers fall risk; fluid restriction or forbidding ambulation is not appropriate.",
+  "xa": "مع مدر البول بالليل نوفر مبولة أو كرسي حمام جنب السرير لتقليل خطر السقوط."
+ },
+ "4104": {
+  "x": "Furosemide is a potassium-wasting loop diuretic, so muscle weakness and dizziness point to hypokalemia.",
+  "xa": "اللازكس (Furosemide) يطرد البوتاسيوم، فضعف العضلات يدل على نقص البوتاسيوم (Hypokalemia)."
+ },
+ "4105": {
+  "x": "Furosemide should increase urine output; a drop in output may signal dehydration, hypovolemia or renal impairment and must be reported.",
+  "xa": "قلة البول مع اللازكس مضاعفة لازم نبلغ عنها لأن المفروض الدواء يزيد البول."
+ },
+ "4106": {
+  "x": "Isoniazid depletes vitamin B6 (pyridoxine) and commonly causes peripheral neuropathy, so pyridoxine is often given with it; hepatotoxicity is its other major concern.",
+  "xa": "دواء INH للسل يسبب التهاب الأعصاب الطرفية (Peripheral neuropathy) ونعطي معه فيتامين B6."
+ },
+ "4107": {
+  "x": "Taking an oral medication with food usually reduces gastric irritation and nausea; the child should not stop or change the drug without the prescriber.",
+  "xa": "إذا الدواء يسبب غثيان، ننصح الأم تعطيه للطفل مع الأكل.",
+  "q": "A child taking a medication always experiences nausea. What should the nurse tell the mother?"
+ },
+ "4109": {
+  "x": "Naloxone is an opioid antagonist that rapidly reverses morphine-induced respiratory depression; the other analgesics do nothing for it.",
+  "xa": "النالوكسون (Naloxone) هو مضاد المورفين لعلاج تثبيط التنفس.",
+  "o": [
+   "Ibuprofen",
+   "Acetaminophen",
+   "Naloxone",
+   "Aspirin"
+  ],
+  "a": 2
+ },
+ "4110": {
+  "x": "Nitroglycerin dilates cerebral vessels, so headache is a common, expected side effect; the patient should not stop the drug and can use a mild analgesic.",
+  "xa": "الصداع عرض جانبي شائع للنيتروجليسرين (Nitroglycerin) ولا يستدعي إيقافه."
+ },
+ "4111": {
+  "x": "Headache from vasodilation is an expected effect of nitroglycerin and is not an allergy; the nurse reassures the patient and may give a mild analgesic as ordered.",
+  "xa": "صداع النيتروجليسرين متوقع بسبب توسع الأوعية، نطمئن المريض."
+ },
+ "4112": {
+  "x": "Headache after nitroglycerin results from vasodilation and is a common side effect, so the nurse reassures the patient; no antidote or emergency call is needed.",
+  "xa": "صداع النيتروجليسرين عرض جانبي معروف، نطمئن المريض."
+ },
+ "4113": {
+  "x": "Visual problems in MS can come from the disease itself (e.g., optic neuritis) or from drugs such as fingolimod (macular edema), so both causes must be considered.",
+  "xa": "مشاكل العين في التصلب المتعدد (MS) ممكن من المرض نفسه أو من الأدوية."
+ },
+ "4114": {
+  "x": "Vitamin K reverses warfarin by restoring synthesis of clotting factors; protamine reverses heparin, naloxone opioids and acetylcysteine acetaminophen.",
+  "xa": "مضاد الوارفارين (Warfarin) هو فيتامين K."
+ },
+ "4115": {
+  "x": "Warfarin impairs clotting, so a fall puts the patient at major risk of bleeding, especially intracranial hemorrhage.",
+  "xa": "المريض على الوارفارين إذا طاح نخاف من النزيف خصوصاً في الدماغ."
+ },
+ "4116": {
+  "x": "An INR of 8 with active bleeding is warfarin overdose, which is reversed with vitamin K (phytonadione); protamine is for heparin.",
+  "xa": "نزيف مع INR عالي من الوارفارين نعالجه بفيتامين K."
+ },
+ "4117": {
+  "x": "Warfarin effect is measured by PT/INR, which must be checked before surgery to ensure clotting is safe; aPTT monitors heparin.",
+  "xa": "قبل العملية لمريض الوارفارين نفحص INR."
+ },
+ "4118": {
+  "x": "Warfarin therapy is monitored with the INR (PT); aPTT is used for unfractionated heparin.",
+  "xa": "فحص متابعة الوارفارين هو INR."
+ },
+ "4119": {
+  "x": "AI tools can give inaccurate advice, so the patient should take only the prescribed dose and discuss any change with the prescriber or pharmacist; the nurse cannot change doses independently.",
+  "xa": "المريض ياخذ الجرعة الموصوفة فقط وأي تغيير يكون مع الطبيب أو الصيدلي مو من الذكاء الاصطناعي."
+ },
+ "4121": {
+  "x": "A suspected overdose must be reported immediately so the physician can order assessment and treatment; the nurse cannot give antidotes, lavage or enemas without an order.",
+  "xa": "إذا المريض أخذ شريط دواء كامل نبلغ فوراً (المشرف/الطبيب) ولا نعطي علاج بدون أمر."
+ },
+ "4122": {
+  "x": "N-acetylcysteine is the antidote for acetaminophen overdose and protects the liver; naloxone, flumazenil and vitamin K reverse other drugs.",
+  "xa": "مضاد البنادول (Acetaminophen) هو N-acetylcysteine."
+ },
+ "4123": {
+  "x": "Shallow, slow breathing with falling oxygen saturation after opioid use indicates opioid-induced respiratory depression.",
+  "xa": "تنفس بطيء وسطحي بعد المورفين يعني تثبيط تنفس من الأفيونات."
+ },
+ "4124": {
+  "x": "Methadone, a long-acting opioid agonist, is commonly used for detoxification and long-term maintenance therapy in opioid dependence.",
+  "xa": "الميثادون (Methadone) يستخدم لعلاج إدمان الأفيونات على المدى الطويل."
+ },
+ "4125": {
+  "x": "AI output must be verified with a healthcare professional because it can be wrong; it should neither be accepted blindly nor replace the physician.",
+  "xa": "معلومات الذكاء الاصطناعي عن الدواء لازم نتأكد من صحتها."
+ },
+ "4126": {
+  "x": "AI medication tools mainly help with reminders and tracking, improving adherence and reducing errors; they do not replace providers or prescriptions.",
+  "xa": "فائدة تطبيقات الذكاء الاصطناعي للأدوية: تحسين الالتزام وتقليل الأخطاء."
+ },
+ "4127": {
+  "x": "Using leftover antibiotics without advice shows a lack of understanding of safe medication use, so Deficient knowledge is the best diagnosis.",
+  "xa": "استخدام بقايا المضاد الحيوي بدون استشارة يدل على نقص المعرفة (Deficient knowledge)."
+ },
+ "4128": {
+  "x": "AI dosing results can be wrong, so calculations should always be double-checked and confirmed with a professional rather than trusted fully.",
+  "xa": "حسابات الجرعة من الذكاء الاصطناعي لازم تنراجع وتتأكد منها."
+ },
+ "4129": {
+  "x": "Heat (fever, heating pad, hot bath) increases skin blood flow and speeds fentanyl absorption from the patch, which can cause toxicity.",
+  "xa": "الحرارة فوق لصقة الفنتانيل (Fentanyl) تزيد امتصاص الدواء وتسبب سمية."
+ },
+ "4130": {
+  "x": "Heat over a transdermal patch dilates skin vessels and increases drug absorption, leading to toxicity; cold slows absorption.",
+  "xa": "الحرارة تزيد امتصاص اللصقة الجلدية وتسبب سمية."
+ },
+ "4131": {
+  "x": "Paracetamol is an over-the-counter analgesic for mild pain; morphine, heparin and lithium need a prescription.",
+  "xa": "البنادول (Paracetamol) يُصرف بدون وصفة للصداع الخفيف."
+ },
+ "4132": {
+  "x": "Medication doses must follow the provider's prescription; the nurse explains this and encourages the patient to discuss concerns with the provider rather than follow a chatbot.",
+  "xa": "تغيير جرعة الدواء يكون بأمر الطبيب مو من الشات بوت."
+ },
+ "4133": {
+  "x": "Long-term benzodiazepines must be tapered gradually under a physician's order because abrupt stopping can cause withdrawal and seizures.",
+  "xa": "إيقاف البنزوديازيبين (Benzodiazepine) يكون تدريجياً بأمر الطبيب لتجنب التشنجات."
+ },
+ "4134": {
+  "x": "The nurse teaches that AI advice may be inaccurate and that nitroglycerin should be used exactly as prescribed.",
+  "xa": "نعلم المريض إن الذكاء الاصطناعي مو دايم صحيح ويتبع وصفة الطبيب."
+ },
+ "4136": {
+  "x": "The goal of a sleep aid is already met, so the nurse holds the dose and documents it; waking the patient or doubling a dose later is unsafe.",
+  "xa": "إذا المريض نايم ما نصحيه لدواء النوم، نأجله ونوثق."
+ },
+ "4138": {
+  "x": "Dose = 0.1 mg/kg x 70 kg = 7 mg.",
+  "xa": "الجرعة = 0.1 × 70 = 7 ملغ.",
+  "q": "A patient weighing 70 kg is prescribed a medication at a dosage of 0.1 mg/kg. What is the total dose the nurse must administer?",
+  "o": [
+   "0.7 mg",
+   "7 mg",
+   "70 mg",
+   "700 mg"
+  ],
+  "a": 1
+ },
+ "4139": {
+  "x": "30 mg/kg x 67 kg = 2010 mg per 24 hours, which is about 2 g.",
+  "xa": "30 × 67 = 2010 ملغ ≈ 2 غرام في اليوم.",
+  "o": [
+   "1 g",
+   "1.5 g",
+   "2 g",
+   "2.5 g"
+  ],
+  "a": 2
+ },
+ "4141": {
+  "x": "10 mg/kg x 67 kg = 670 mg, and 670 mg / 1000 = 0.67 g.",
+  "xa": "10 × 67 = 670 ملغ = 0.67 غرام.",
+  "o": [
+   "0.067 g",
+   "6.7 g",
+   "67 g",
+   "0.67 g"
+  ],
+  "a": 3
+ },
+ "4144": {
+  "x": "Morphine dose = 0.1 mg/kg x 70 kg = 7 mg.",
+  "xa": "جرعة المورفين = 0.1 × 70 = 7 ملغ."
+ },
+ "4145": {
+  "x": "Dose = 20 x 75 = 1500 units/hr; concentration = 25,000/500 = 50 units/mL; rate = 1500/50 = 30 mL/hr.",
+  "xa": "1500 وحدة/ساعة ÷ 50 وحدة/مل = 30 مل/ساعة."
+ },
+ "4146": {
+  "x": "Excess cortisol redistributes fat, producing moon face and buffalo hump; bronze skin is Addison's, and exophthalmos and weight loss with heat intolerance are hyperthyroidism.",
+  "xa": "وجه القمر وحدبة الجاموس من علامات كوشينغ (Cushing's)."
+ },
+ "4147": {
+  "x": "Respiratory rate of 7 with pinpoint pupils after morphine indicates opioid overdose, reversed by naloxone; flumazenil reverses benzodiazepines.",
+  "xa": "تنفس بطيء وحدقة دبوسية بعد المورفين نجهز النالوكسون (Naloxone)."
+ },
+ "4148": {
+  "x": "Sedation with respiratory rate of 8 after morphine is opioid toxicity, treated with naloxone.",
+  "xa": "نعاس شديد وتنفس 8 بعد المورفين علاجه النالوكسون (Naloxone).",
+  "o": [
+   "Flumazenil",
+   "Atropine",
+   "Naloxone",
+   "Vitamin K"
+  ]
+ },
+ "4149": {
+  "x": "Severe pain unrelieved by opioids and worsened by passive stretch after casting is the hallmark of acute compartment syndrome, an emergency.",
+  "xa": "ألم شديد ما يخف بالمورفين ويزيد مع شد الأصابع = متلازمة الحيز (Compartment syndrome)."
+ },
+ "4150": {
+  "x": "Flumazenil reverses benzodiazepines and can precipitate withdrawal seizures, especially in long-term users, so seizures must be monitored.",
+  "xa": "الفلومازينيل (Flumazenil) ممكن يسبب تشنجات (Seizures)."
+ },
+ "4151": {
+  "x": "Muscle twitching and seizures shortly after surgery suggest an electrolyte imbalance such as hypocalcemia, which increases neuromuscular excitability.",
+  "xa": "رجفة العضلات والتشنجات بعد العملية تدل على نقص الكالسيوم (Hypocalcemia)."
+ },
+ "4152": {
+  "x": "Warfarin dosing is adjusted by the INR, so regular INR monitoring is essential after switching from heparin.",
+  "xa": "بعد التحويل للوارفارين لازم متابعة INR بانتظام."
+ },
+ "4153": {
+  "x": "Fludrocortisone is a mineralocorticoid that replaces aldosterone, retaining sodium and water and excreting potassium to keep fluid and electrolyte balance.",
+  "xa": "الفلودروكورتيزون (Fludrocortisone) يحافظ على توازن السوائل والأملاح في أديسون."
+ },
+ "4154": {
+  "x": "Hiding medication in food without authorization or consent is covert medication and is unethical; reapproaching calmly and documenting refusal are appropriate.",
+  "xa": "إخفاء الدواء في الأكل بدون إذن تصرف غير مقبول."
+ },
+ "4155": {
+  "x": "Severe diarrhea in a Crohn's flare causes fluid and electrolyte losses, so assessing for fluid volume deficit is the priority; high-fiber foods worsen a flare.",
+  "xa": "في نوبة كرون (Crohn's) الأولوية تقييم نقص السوائل والأملاح."
+ },
+ "4156": {
+  "x": "Corticosteroids are taken in the morning to mimic the body's natural cortisol peak and reduce adrenal suppression and insomnia.",
+  "xa": "الكورتيزون يؤخذ في الصباح."
+ },
+ "4157": {
+  "x": "Regular (short-acting) insulin is the only type given IV and is used in DKA; NPH, Lente and Ultralente are intermediate or long-acting.",
+  "xa": "في الحماض الكيتوني (DKA) نعطي إنسولين Regular بالوريد."
+ },
+ "4158": {
+  "x": "Insulin lowers blood glucose by moving glucose into cells, keeping levels in the normal range.",
+  "xa": "هدف الإنسولين خفض السكر والمحافظة عليه طبيعي."
+ },
+ "4159": {
+  "x": "Vancomycin is nephrotoxic; a significant rise in creatinine means the dose should be held and the provider notified.",
+  "xa": "الفانكومايسين (Vancomycin) يضر الكلى، إذا ارتفع الكرياتينين نوقفه ونبلغ الطبيب."
+ },
+ "4160": {
+  "x": "Improvement in OCD is maintained by continuing the combined therapy; stopping early raises the risk of relapse.",
+  "xa": "مريض الوسواس القهري (OCD) إذا تحسن يكمل العلاج الدوائي والسلوكي."
+ },
+ "4161": {
+  "x": "Improvement in OCD shows the combined plan works, so medication and behavioral therapy should continue to prevent relapse; stopping treatment abruptly is wrong.",
+  "xa": "تحسن الوسواس القهري يعني نكمل العلاج ولا نوقفه.",
+  "o": [
+   "Continue medication and behavioral therapy",
+   "Stop medication and continue behavioral therapy",
+   "Increase medication",
+   "Refer to psychiatrist"
+  ],
+  "a": 0
+ },
+ "4162": {
+  "x": "Combined oral contraceptives are first-line in PCOS to regulate cycles and lower androgen effects like acne and hirsutism.",
+  "xa": "حبوب منع الحمل علاج شائع لتكيس المبايض (PCOS)."
+ },
+ "4163": {
+  "x": "A sudden dose change in Parkinson's therapy can cause acute akinesia (freezing, inability to move), a parkinsonian emergency.",
+  "xa": "تغيير جرعة دواء باركنسون فجأة ممكن يسبب تجمد الحركة (Acute akinesia)."
+ },
+ "4164": {
+  "x": "Abrupt reduction of antiparkinsonian drugs can trigger a parkinsonian crisis with severe rigidity and immobility.",
+  "xa": "تقليل دواء باركنسون فجأة يسبب أزمة باركنسون (Parkinsonian crisis)."
+ },
+ "4165": {
+  "x": "Repeated transfusions in thalassemia cause iron overload, which is treated with the iron chelator deferoxamine (Desferal).",
+  "xa": "مريض الثلاسيميا ياخذ ديسفيرال (Desferal) لإزالة الحديد الزائد."
+ },
+ "4166": {
+  "x": "Strenuous exercise lowers blood glucose, so extra carbohydrates before activity help prevent hypoglycemia; skipping food or doubling insulin is dangerous.",
+  "xa": "قبل الرياضة الشاقة مريض السكري النوع الأول ياكل نشويات إضافية."
+ },
+ "4167": {
+  "x": "Positive leukocytes and nitrites indicate a bacterial UTI, treated with antibacterial drugs.",
+  "xa": "وجود النيتريت وكريات الدم البيضاء يعني التهاب بكتيري ونعطي مضاد بكتيري."
+ },
+ "4169": {
+  "x": "Antibiotics in rheumatic fever eradicate group A strep and, as long-term prophylaxis, prevent recurrent infections that worsen heart damage.",
+  "xa": "المضاد الحيوي في الحمى الروماتيزمية يمنع تكرار عدوى البكتيريا العقدية (Strep)."
+ },
+ "4170": {
+  "x": "Mannitol is an osmotic diuretic that draws fluid out of brain tissue to lower ICP; hypotonic fluids like 0.45% NaCl and D5W can worsen cerebral edema.",
+  "xa": "المانيتول (Mannitol) يقلل ضغط الدماغ.",
+  "o": [
+   "0.45% sodium chloride (hypotonic)",
+   "Dextrose 5% in water",
+   "Mannitol",
+   "Morphine"
+  ]
+ },
+ "4171": {
+  "x": "For a verbal or phone order, the nurse writes it down and reads it back to the prescriber, ideally with a second RN witnessing, to confirm accuracy before giving the drug.",
+  "xa": "الأمر الشفهي نكتبه ونعيد قراءته للطبيب بحضور ممرضة ثانية."
+ },
+ "4172": {
+  "x": "Neurological deficits after stroke plus polypharmacy (dizziness, hypotension, sedation) put the patient at high Risk for injury, especially falls.",
+  "xa": "مريض الجلطة مع أدوية كثيرة معرض لخطر الإصابة والسقوط (Risk for injury)."
+ },
+ "4173": {
+  "x": "Infection followed nonadherence, so the key teaching is to complete the full antibiotic course to clear infection and prevent resistance.",
+  "xa": "أهم تعليم: إكمال كورس المضاد الحيوي كامل."
+ },
+ "4174": {
+  "x": "Mannitol, an osmotic diuretic, reduces cerebral edema and ICP in traumatic brain injury; morphine can depress breathing and raise CO2.",
+  "xa": "في إصابة الدماغ وارتفاع الضغط نتوقع إعطاء المانيتول (Mannitol)."
+ },
+ "4175": {
+  "x": "The nurse assesses the type and severity of the previous reaction to penicillin, documents it, and informs the prescriber; reassurance without assessment is unsafe.",
+  "xa": "إذا المريضة عندها حساسية بنسلين نسأل عن نوع التفاعل السابق.",
+  "q": "A patient reports an allergy to penicillin. What should the nurse do?"
+ },
+ "4176": {
+  "x": "Nitroglycerin dilates veins (and coronary arteries), reducing preload and myocardial oxygen demand to relieve ischemic pain; it does not dissolve clots.",
+  "xa": "النيتروجليسرين يقلل الحمل على القلب (Preload) واحتياجه للأكسجين."
+ },
+ "4177": {
+  "x": "Penicillin is the standard antibiotic in rheumatic fever, and long-acting benzathine penicillin IM is used to eradicate strep and prevent recurrence.",
+  "xa": "العلاج الأساسي للحمى الروماتيزمية هو البنسلين طويل المفعول (Benzathine penicillin)."
+ },
+ "4178": {
+  "x": "Vitamin K is needed for the liver to synthesize prothrombin and factors VII, IX and X, which is impaired in liver disease.",
+  "xa": "فيتامين K يساعد الكبد على تصنيع عوامل التجلط."
+ },
+ "4179": {
+  "x": "The Z-track IM technique seals the drug in the muscle and prevents leakage and skin staining, as with iron injections for anemia.",
+  "xa": "طريقة Z-track تمنع تسرب الإبرة العضلية مثل حقن الحديد."
+ },
+ "4180": {
+  "x": "The order specifies every 5 minutes, so the nurse should not give it sooner; she checks the order and policy and assesses the patient rather than deviating from the prescription.",
+  "xa": "النيتروجليسرين يعطى كل 5 دقائق حسب الأمر، ما نعطيه أبكر بدون مراجعة الأمر والسياسة."
+ },
+ "4181": {
+  "x": "Chest pain unrelieved after three nitroglycerin doses suggests myocardial infarction, so the nurse notifies the doctor and activates emergency care.",
+  "xa": "إذا ما خف الألم بعد 3 حبات نيتروجليسرين نطلب الطوارئ فوراً."
+ },
+ "4182": {
+  "x": "Nitroglycerin causes vasodilation, which lowers blood pressure and leads to dizziness; patients should sit or lie down when taking it.",
+  "xa": "النيتروجليسرين يوسع الأوعية فيسبب هبوط الضغط والدوخة."
+ },
+ "4183": {
+  "x": "Current guidelines say emergency services should be called if chest pain is not improved 5 minutes after the first nitroglycerin dose, so pain persisting after a second dose requires calling emergency immediately.",
+  "xa": "إذا استمر ألم الصدر بعد حبة النيتروجليسرين نتصل بالإسعاف فوراً.",
+  "a": 2
+ },
+ "4184": {
+  "x": "Valve disease raises the risk of bacteria settling on damaged valves, so prophylactic antibiotics aim to prevent infective endocarditis.",
+  "xa": "المضاد الوقائي لمريض الصمامات يمنع التهاب بطانة القلب (Infective endocarditis)."
+ },
+ "4185": {
+  "x": "Severe pain (8/10) needs a strong opioid such as morphine; NSAIDs may mask signs or raise bleeding risk before surgery.",
+  "xa": "الألم الشديد 8/10 نعالجه بالمورفين."
+ },
+ "4186": {
+  "x": "Corticosteroids control asthma by reducing airway inflammation and swelling; they are not quick bronchodilators like salbutamol.",
+  "xa": "الكورتيزون في الربو يقلل التهاب وتورم مجرى الهواء."
+ }
+}

@@ -1,0 +1,376 @@
+{
+ "3832": {
+  "x": "Respiratory difficulty with bradycardia shortly after morphine suggests opioid-induced respiratory depression, so the antidote naloxone reverses the cause directly; oxygen and vital signs support but do not reverse it.",
+  "xa": "صعوبة التنفس وبطء القلب بعد المورفين تعني تثبيط تنفسي، والعلاج هو المضاد Naloxone."
+ },
+ "3833": {
+  "x": "NSAIDs such as ibuprofen relieve joint pain and inflammation; digoxin, warfarin and insulin have no analgesic role.",
+  "xa": "مسكنات NSAIDs مثل Ibuprofen تخفف ألم والتهاب المفاصل."
+ },
+ "3834": {
+  "x": "AI tools cannot safely set doses for an individual; the nurse should tell the patient not to rely on AI and to follow the prescriber's order, since a wrong nitroglycerin dose can cause severe hypotension.",
+  "xa": "لا يُعتمد على الذكاء الاصطناعي في تحديد جرعة الدواء، يجب اتباع وصفة الطبيب.",
+  "a": 1
+ },
+ "3835": {
+  "x": "Conflicting allergy information must be checked (ask the patient about past reactions, review records) and then clarified with the physician before giving the drug; ignoring the alert or acting alone is unsafe.",
+  "xa": "عند تعارض معلومات الحساسية: تحقّق أولاً ثم وضّح الأمر مع الطبيب قبل إعطاء الدواء."
+ },
+ "3836": {
+  "x": "Prolonged antibiotic use kills the protective normal flora, allowing resistant organisms or fungi to overgrow and cause a superinfection (e.g., C. difficile, candidiasis).",
+  "xa": "المضادات الحيوية لفترة طويلة تقتل البكتيريا النافعة فتحدث عدوى ثانوية (superinfection)."
+ },
+ "3837": {
+  "x": "With a severe adverse drug reaction the nurse first stops the drug, assesses the patient (ABCs, vitals) and notifies the physician; documentation comes afterward.",
+  "xa": "عند حدوث تفاعل دوائي شديد: أوقف الدواء، قيّم المريض، وأبلغ الطبيب."
+ },
+ "3838": {
+  "x": "A stooped, flexed posture with shuffling gait is typical of Parkinson disease, which can also be drug-induced (e.g., by antipsychotics such as haloperidol); this is the classic medication-related cause.",
+  "xa": "الانحناء في القامة مع الأدوية يرتبط بمرض باركنسون (Parkinson) الناتج عن بعض الأدوية مثل مضادات الذهان.",
+  "o": [
+   "Osteoporosis",
+   "Parkinson disease",
+   "Arthritis",
+   "Muscle weakness"
+  ]
+ },
+ "3839": {
+  "x": "When adverse effects (e.g., tachycardia, tremor) occur with salbutamol, the nurse holds the dose and assesses the patient before contacting the prescriber; doubling or permanently stopping all drugs is inappropriate.",
+  "xa": "عند ظهور أعراض جانبية من Ventolin: أوقف الجرعة وقيّم المريض."
+ },
+ "3840": {
+  "x": "Mannitol is an osmotic diuretic that pulls fluid out of brain tissue and lowers intracranial pressure in cerebral edema.",
+  "xa": "Mannitol مدر بولي أسموزي يقلل ضغط الدماغ (ICP) في وذمة الدماغ."
+ },
+ "3841": {
+  "x": "Itching after a new drug indicates a mild allergic (histamine) reaction, which is treated with an antihistamine such as diphenhydramine.",
+  "xa": "الحكة بعد دواء جديد حساسية بسيطة وعلاجها مضاد الهيستامين (Antihistamine)."
+ },
+ "3842": {
+  "x": "With lithium toxicity the first action is to hold the drug and notify the provider, then check serum lithium level and support hydration.",
+  "xa": "عند تسمم الليثيوم: أوقف الدواء أولاً وأبلغ الطبيب."
+ },
+ "3843": {
+  "x": "Naloxone is an opioid antagonist that reverses opioid toxicity, especially respiratory depression.",
+  "xa": "مضاد تسمم الأفيونات هو Naloxone."
+ },
+ "3844": {
+  "x": "Naloxone reverses morphine-induced respiratory depression; flumazenil reverses benzodiazepines, atropine treats bradycardia and vitamin K reverses warfarin.",
+  "xa": "مضاد المورفين هو Naloxone، أما Flumazenil فهو مضاد البنزوديازيبين."
+ },
+ "3846": {
+  "x": "Respiratory distress after penicillin suggests anaphylaxis, a life-threatening emergency that needs immediate medical intervention (stop the drug, call the physician/rapid response); monitoring or documenting alone is unsafe.",
+  "xa": "ضيق التنفس بعد البنسلين علامة صدمة تحسسية (anaphylaxis) وتحتاج تدخل طبي فوري."
+ },
+ "3847": {
+  "x": "Severe dyspnea after penicillin indicates anaphylaxis: stop the drug, support the airway with oxygen and prepare epinephrine, the first-line treatment.",
+  "xa": "في الصدمة التحسسية: أوقف الدواء، أعطِ أكسجين، وجهّز Epinephrine."
+ },
+ "3849": {
+  "x": "Atropine is the first-line drug for symptomatic bradycardia because it blocks vagal effect and increases heart rate; dopamine or epinephrine are used if atropine fails.",
+  "xa": "العلاج الأول لبطء القلب مع أعراض هو Atropine."
+ },
+ "3850": {
+  "x": "Tetany from hypocalcemia is treated with IV calcium gluconate to restore serum calcium.",
+  "xa": "تشنجات نقص الكالسيوم (tetany) تعالج بـ Calcium gluconate."
+ },
+ "3851": {
+  "x": "Short-acting beta-2 agonists like albuterol relax bronchial smooth muscle within minutes and are the rescue therapy for bronchospasm in COPD exacerbation.",
+  "xa": "موسّع الشعب السريع مثل Albuterol (SABA) هو علاج الإنقاذ لضيق الشعب."
+ },
+ "3852": {
+  "x": "After antibiotics and fluid resuscitation in sepsis, the nurse monitors vital signs and urine output to judge perfusion and response to treatment.",
+  "xa": "بعد السوائل والمضادات في التسمم الدموي (sepsis): راقب العلامات الحيوية وكمية البول.",
+  "q": "A patient diagnosed with sepsis received antibiotics and IV fluids. What should the nurse do next?",
+  "o": [
+   "Give blood",
+   "Stop the IV fluids",
+   "Encourage ambulation",
+   "Monitor vital signs and urinary output"
+  ]
+ },
+ "3854": {
+  "x": "Critical illness raises stress hormones (cortisol, catecholamines) causing stress hyperglycemia even without diabetes; insulin keeps glucose controlled to reduce complications.",
+  "xa": "ارتفاع السكر في المرض الحرج سببه الإجهاد (stress hyperglycemia) وليس السكري، والإنسولين لضبطه."
+ },
+ "3855": {
+  "x": "Tannins in tea bind iron and reduce its absorption, so the patient should avoid tea around iron doses; taking iron with vitamin C improves absorption.",
+  "xa": "الشاي يقلل امتصاص الحديد، لذلك لا يؤخذ معه."
+ },
+ "3856": {
+  "x": "The nurse should explain the safe protocol (one sublingual tablet every 5 minutes up to 3) and that chatbots do not replace medical orders; taking three at once risks severe hypotension.",
+  "xa": "النيتروجليسرين قرص واحد كل 5 دقائق (حتى 3)، ونصيحة الذكاء الاصطناعي لا تلغي أمر الطبيب.",
+  "q": "A patient experiencing acute substernal chest discomfort declines the prescribed sublingual nitroglycerin every-5-minutes protocol, stating that an artificial intelligence chatbot suggested taking three tablets simultaneously. How should the nurse address this situation?"
+ },
+ "3857": {
+  "x": "The nurse follows the prescriber's order and explains that AI advice may be inaccurate; a higher nitroglycerin dose may cause dangerous hypotension.",
+  "xa": "يتبع الممرض أمر الطبيب ويشرح للمريض خطورة الاعتماد على الذكاء الاصطناعي."
+ },
+ "3858": {
+  "x": "Warfarin (anticoagulant) combined with diclofenac (NSAID) greatly increases bleeding risk after a fall, including hidden intracranial bleeding, so bleeding is the most concerning finding.",
+  "xa": "Warfarin مع Diclofenac يزيد خطر النزيف بعد السقوط، فالنزيف هو الأخطر."
+ },
+ "3859": {
+  "x": "The nurse educates the patient that medication decisions must be made with a physician because AI advice can be inaccurate or unsafe.",
+  "xa": "ثقّف المريض بضرورة استشارة الطبيب قبل أي تغيير في الدواء."
+ },
+ "3860": {
+  "x": "A rise in blood pressure after giving an antihypertensive is a paradoxical response (paradoxical hypertension), the opposite of the expected effect; it is not caused by acid-base changes.",
+  "xa": "ارتفاع الضغط بعد دواء خافض للضغط يسمى ارتفاع ضغط عكسي (paradoxical hypertension).",
+  "o": [
+   "Allergic reaction",
+   "Paradoxical hypertension",
+   "Acidemia",
+   "Alkalemia"
+  ]
+ },
+ "3861": {
+  "x": "pH 7.0 with HCO3 9 mEq/L is severe metabolic acidosis, which may be treated with IV sodium bicarbonate to raise the pH.",
+  "xa": "الحموضة الأيضية الشديدة (pH 7.0) تعالج بـ Sodium bicarbonate."
+ },
+ "3862": {
+  "x": "An unclear order must be clarified with the prescriber before administration; guessing or letting another nurse decide violates safe practice.",
+  "xa": "أي أمر دوائي غير واضح يجب توضيحه مع الطبيب قبل الإعطاء."
+ },
+ "3863": {
+  "x": "Acetazolamide, used for glaucoma, is a sulfonamide derivative and can cause cross-reactions in sulfa-allergic patients; timolol, latanoprost and artificial tears are not sulfa drugs.",
+  "xa": "Acetazolamide من مشتقات السلفا ويُتجنب عند حساسية السلفا."
+ },
+ "3864": {
+  "x": "Drip rate = (250 mL x 15 gtt/mL) / 480 min = 7.8, about 8 gtt/min; the 200 mg of drug does not affect the volume calculation.",
+  "xa": "معدل التنقيط = (250 × 15) ÷ 480 دقيقة ≈ 8 نقاط/دقيقة.",
+  "o": [
+   "8 gtt/min",
+   "52 gtt/min",
+   "25 gtt/min",
+   "31 gtt/min"
+  ],
+  "a": 0
+ },
+ "3865": {
+  "x": "Rate = 250 mL / 8 hr = 31.25, about 31 mL/hr; the amount of drug (200 mg) does not change the volume per hour.",
+  "xa": "المعدل = 250 مل ÷ 8 ساعات ≈ 31 مل/ساعة.",
+  "o": [
+   "20 mL/hr",
+   "25 mL/hr",
+   "31 mL/hr",
+   "40 mL/hr"
+  ],
+  "a": 2
+ },
+ "3867": {
+  "x": "gtt/min = (volume x drop factor) / time in minutes = (250 x 15) / 480 = 7.8, rounded to 8 gtt/min.",
+  "xa": "(250 × 15) ÷ 480 = 8 نقاط في الدقيقة تقريباً.",
+  "q": "A patient has an order to receive 250 mL of IV fluid with a drop factor of 15 gtt/mL over 8 hours. What is the IV flow rate in drops per minute (gtt/min)?"
+ },
+ "3868": {
+  "x": "A small amount of fruit juice masks taste and is a common vehicle for crushed or powdered drugs; milk binds many drugs (e.g., tetracyclines, iron) and reduces absorption.",
+  "xa": "العصير وسيلة مناسبة لإعطاء الدواء المسحوق، أما الحليب فقد يقلل امتصاص بعض الأدوية."
+ },
+ "3869": {
+  "x": "Long-term benzodiazepines must be tapered gradually under medical supervision, because abrupt stopping can cause withdrawal including seizures.",
+  "xa": "لا يوقف البنزوديازيبين فجأة بعد استخدام طويل، بل يُخفض تدريجياً تحت إشراف الطبيب."
+ },
+ "3870": {
+  "x": "Calcium competes with iron and decreases its absorption, so the two supplements should be taken at least 2 hours apart.",
+  "xa": "الكالسيوم يقلل امتصاص الحديد، لذا يفصل بينهما ساعتان على الأقل."
+ },
+ "3871": {
+  "x": "Digoxin slows the heart rate, so it is held (usually if apical pulse is below 60 in adults) and the physician is notified.",
+  "xa": "إذا كان النبض بطيئاً (أقل من 60) لا يُعطى Digoxin ويُبلغ الطبيب."
+ },
+ "3872": {
+  "x": "Drugs cleared by the kidneys can accumulate to toxic levels when urine output is low, so renal function (creatinine, BUN) and intake/output are assessed first.",
+  "xa": "قبل إعطاء دواء يُطرح عن طريق الكلى مع قلة البول: قيّم وظائف الكلى والسوائل الداخلة والخارجة."
+ },
+ "3874": {
+  "x": "Furosemide, a loop diuretic, increases renal potassium excretion and lowers serum potassium; insulin alone without glucose risks hypoglycemia.",
+  "xa": "Lasix يزيد إخراج البوتاسيوم في البول فيخفض ارتفاعه."
+ },
+ "3875": {
+  "x": "Digoxin further slows the heart rate, so with bradycardia it is held and the physician informed.",
+  "xa": "مع بطء القلب يُوقف Digoxin."
+ },
+ "3876": {
+  "x": "Before any dose change, the nurse assesses the cause of opioid tolerance, including substance use history; the nurse cannot independently increase or change the opioid.",
+  "xa": "عند عدم استجابة الألم للمورفين: قيّم أولاً تاريخ تعاطي المواد قبل أي تغيير في الجرعة.",
+  "a": 1
+ },
+ "3877": {
+  "x": "Sodium polystyrene sulfonate (Kayexalate) exchanges sodium for potassium in the bowel and removes excess potassium; potassium chloride and spironolactone would raise potassium.",
+  "xa": "Kayexalate يخلّص الجسم من البوتاسيوم الزائد عن طريق الأمعاء."
+ },
+ "3878": {
+  "x": "IV calcium gluconate stabilizes the cardiac cell membrane and protects against arrhythmias in severe hyperkalemia, though it does not lower potassium.",
+  "xa": "Calcium gluconate يحمي عضلة القلب في ارتفاع البوتاسيوم الشديد."
+ },
+ "3879": {
+  "x": "Diphenhydramine is an antihistamine that relieves severe itching (pruritus).",
+  "xa": "الحكة الشديدة تعالج بمضاد الهيستامين Diphenhydramine."
+ },
+ "3880": {
+  "x": "A patient who cannot keep oral drugs down needs the parenteral route (IV, IM, SC) for reliable absorption.",
+  "xa": "إذا لم يتحمل المريض الأدوية الفموية تُعطى بالحقن (parenteral)."
+ },
+ "3881": {
+  "x": "Pharmacokinetics covers absorption, distribution, metabolism and excretion, so liver damage altering metabolism affects pharmacokinetics; pharmacodynamics is the drug's effect on the body.",
+  "xa": "الكبد مسؤول عن استقلاب الدواء، وهذا جزء من الحرائك الدوائية (Pharmacokinetics)."
+ },
+ "3882": {
+  "x": "Atropine is the first drug for symptomatic bradycardia; adenosine is for SVT and digoxin slows the heart further.",
+  "xa": "بطء القلب مع أعراض: جهّز Atropine."
+ },
+ "3883": {
+  "x": "Respiratory distress threatens the airway and breathing and is the priority in overdose (ABCs).",
+  "xa": "في الجرعة الزائدة الأولوية للتنفس (ABCs)، لذا ضيق التنفس هو الأخطر."
+ },
+ "3884": {
+  "x": "Naloxone is the opioid antagonist that reverses opioid effects.",
+  "xa": "Naloxone يعكس تأثير الأفيونات."
+ },
+ "3885": {
+  "x": "Chest pain unrelieved by three nitroglycerin doses suggests myocardial infarction, so emergency care is needed immediately.",
+  "xa": "إذا لم يزل ألم الصدر بعد 3 جرعات نيتروجليسرين يجب طلب الطوارئ فوراً."
+ },
+ "3886": {
+  "x": "Unfractionated heparin for DVT is dosed by body weight (units/kg), so the nurse obtains an accurate weight before starting.",
+  "xa": "جرعة Heparin تُحسب حسب الوزن، لذا يُوزن المريض قبل البدء."
+ },
+ "3887": {
+  "x": "With glucose near 1000 mg/dL in DKA, controlling glucose (with fluids and insulin) is life-saving; teaching diet, foot care or exercise waits until the patient is stable.",
+  "xa": "في الحماض الكيتوني السكري (DKA) الأولوية لضبط السكر، والتثقيف يأتي لاحقاً.",
+  "q": "A patient in DKA has a blood glucose of about 1000 mg/dL. What is the priority nursing action?"
+ },
+ "3888": {
+  "x": "A sedative or anxiolytic (e.g., lorazepam) calms acute agitation to keep the patient and staff safe, after non-drug measures are tried.",
+  "xa": "المريض الهائج يُعطى مهدئ (Sedative)."
+ },
+ "3889": {
+  "x": "The nurse explains that doses follow the physician's order, not AI advice, and may contact the physician if pain remains uncontrolled.",
+  "xa": "الممرض يعطي الجرعة حسب أمر الطبيب وليس حسب الذكاء الاصطناعي."
+ },
+ "3890": {
+  "x": "Patients have the right to refuse treatment; the nurse documents the refusal, explores the reason, offers non-drug pain relief and informs the physician.",
+  "xa": "للمريض حق رفض الدواء: وثّق الرفض وقدّم بدائل غير دوائية."
+ },
+ "3891": {
+  "x": "Magnesium depresses cardiac conduction, so high levels from infusion prolong the PR interval and widen the QRS complex; peaked T waves are linked to hyperkalemia.",
+  "xa": "المغنيسيوم المرتفع يسبب إطالة QRS وPR في تخطيط القلب."
+ },
+ "3892": {
+  "x": "Nitroglycerin is taken every 5 minutes up to 3 doses as prescribed; the nurse educates the patient to follow the physician's instructions rather than social media.",
+  "xa": "ثقّف المريض باتباع تعليمات الطبيب في النيتروجليسرين وليس وسائل التواصل."
+ },
+ "3893": {
+  "x": "RR 8 and SpO2 86% after morphine is opioid respiratory depression, reversed by naloxone; flumazenil reverses benzodiazepines and midazolam would worsen breathing.",
+  "xa": "تنفس 8 وتشبع 86% بعد المورفين: أعطِ Naloxone فوراً."
+ },
+ "3894": {
+  "x": "Medication teaching is a nursing duty, so the nurse explains the drug's purpose, dosing and how to take it.",
+  "xa": "تثقيف المريض عن دوائه من مسؤولية الممرض."
+ },
+ "3895": {
+  "x": "The nurse gives only the prescribed dose, verifies with the provider if there is a concern, and uses clinical judgment; AI suggestions are not orders.",
+  "xa": "توصية الذكاء الاصطناعي ليست أمراً طبياً؛ تحقق مع الطبيب واتبع الوصفة."
+ },
+ "3896": {
+  "x": "AI chatbots can give inaccurate advice; the patient should follow the prescribed frequency, as extra doses may cause toxicity.",
+  "xa": "معلومات الذكاء الاصطناعي قد تكون خاطئة، اتبع خطة الطبيب."
+ },
+ "3897": {
+  "x": "Falling BP, rising heart rate and decreasing urine output early after surgery are signs of hypovolemic shock, most likely from hemorrhage.",
+  "xa": "هبوط الضغط وتسارع النبض وقلة البول بعد العملية تدل على نزيف."
+ },
+ "3898": {
+  "x": "Low magnesium increases the risk of digoxin toxicity and the heart rate is abnormal, so the nurse informs the physician before giving the drug.",
+  "xa": "نقص المغنيسيوم يزيد خطر تسمم Digoxin، لذا يُبلغ الطبيب."
+ },
+ "3899": {
+  "x": "After a medication error the first priority is patient safety: assess and monitor the patient, then notify the physician; the incident report follows.",
+  "xa": "عند خطأ دوائي: قيّم المريض أولاً ثم أبلغ الطبيب، وبعدها اكتب تقرير الحادث."
+ },
+ "3900": {
+  "x": "When the patient denies allergies but records show one, the nurse first investigates (asks about past reactions, checks the source) and then calls the physician for clarification; premedicating or giving the drug is unsafe.",
+  "xa": "عند تعارض معلومات الحساسية: تحقّق أولاً ثم اتصل بالطبيب للتوضيح.",
+  "a": 2
+ },
+ "3901": {
+  "x": "Initial DKA fluid replacement uses isotonic 0.9% sodium chloride to correct dehydration; dextrose is added later when glucose falls to about 250 mg/dL.",
+  "xa": "أول محلول في DKA هو المحلول الملحي 0.9% NaCl.",
+  "q": "A patient is admitted with diabetic ketoacidosis (DKA) exhibiting deep, rapid Kussmaul respirations and a blood glucose of 480 mg/dL. Which initial IV crystalloid solution is indicated?",
+  "o": [
+   "0.45% Sodium Chloride",
+   "0.9% Sodium Chloride",
+   "5% Dextrose in Water",
+   "10% Dextrose in 0.9% Sodium Chloride"
+  ]
+ },
+ "3903": {
+  "x": "Low-dose heparin (or LMWH such as enoxaparin) is the standard anticoagulant prophylaxis for DVT.",
+  "xa": "للوقاية من الجلطات الوريدية (DVT) يُعطى Heparin."
+ },
+ "3905": {
+  "x": "Vancomycin is the drug of choice for MRSA, which is resistant to beta-lactams like amoxicillin.",
+  "xa": "علاج MRSA هو Vancomycin."
+ },
+ "3906": {
+  "x": "Type 1 diabetes results from autoimmune destruction of pancreatic beta cells, causing absolute insulin deficiency; insulin resistance describes type 2.",
+  "xa": "السكري النوع الأول سببه تدمير مناعي لخلايا بيتا في البنكرياس."
+ },
+ "3907": {
+  "x": "Anticoagulants such as heparin prevent clot extension and new clots, which is the main treatment of DVT.",
+  "xa": "علاج DVT الأساسي مضادات التخثر مثل Heparin."
+ },
+ "3908": {
+  "x": "Isoniazid, used for TB, is a classic cause of drug-induced hepatitis, so liver enzymes are monitored during therapy.",
+  "xa": "Isoniazid (علاج السل) من أشهر الأدوية المسببة لالتهاب الكبد الدوائي."
+ },
+ "3909": {
+  "x": "Antithyroid drugs such as methimazole or propylthiouracil reduce thyroid hormone production in hyperthyroidism.",
+  "xa": "فرط الغدة الدرقية يعالج بأدوية مضادة للغدة (Antithyroid) مثل Methimazole."
+ },
+ "3910": {
+  "x": "Rheumatic fever follows group A streptococcal infection, so penicillin is used to eradicate the organism and prevent recurrence.",
+  "xa": "الحمى الروماتيزمية تعالج بالبنسلين (Penicillin)."
+ },
+ "3911": {
+  "x": "Lorazepam is a benzodiazepine that relieves anxiety, agitation and insomnia.",
+  "xa": "Lorazepam مهدئ يعالج الهياج والأرق."
+ },
+ "3912": {
+  "x": "Methadone is a long-acting opioid agonist used to manage withdrawal and maintenance therapy; naloxone would trigger acute withdrawal.",
+  "xa": "Methadone يستخدم لعلاج انسحاب الأفيونات، أما Naloxone فيسبب انسحاباً حاداً."
+ },
+ "3913": {
+  "x": "Ventricular fibrillation is a pulseless lethal rhythm, and immediate defibrillation is the priority; atropine and heparin do not treat it.",
+  "xa": "الرجفان البطيني (VF) يحتاج صدمة كهربائية فورية (defibrillation)."
+ },
+ "3914": {
+  "x": "After toxic gas inhalation, removing the patient from exposure and giving oxygen is the first treatment to correct hypoxia.",
+  "xa": "بعد استنشاق غاز سام: أول علاج هو الأكسجين."
+ },
+ "3915": {
+  "x": "To calculate a heparin infusion rate the nurse needs the prescribed dose (units/hr) and the solution concentration (units/mL); aPTT guides dose adjustment, not the math.",
+  "xa": "لحساب معدل Heparin تحتاج الجرعة الموصوفة وتركيز المحلول."
+ },
+ "3917": {
+  "x": "gtt/min = (300 mL x 20) / 300 min = 20 gtt/min.",
+  "xa": "(300 × 20) ÷ 300 دقيقة = 20 نقطة/دقيقة."
+ },
+ "3918": {
+  "x": "500 mL / 5 hr = 100 mL/hr.",
+  "xa": "500 مل ÷ 5 ساعات = 100 مل/ساعة."
+ },
+ "3919": {
+  "x": "gtt/min = (400 mL x 15) / 240 min = 25 gtt/min (equal to 1500 drops per hour).",
+  "xa": "(400 × 15) ÷ 240 دقيقة = 25 نقطة/دقيقة.",
+  "q": "A patient is ordered a dopamine infusion of 400 mL to be given over 4 hours using tubing with a drop factor of 15 gtt/mL. What is the flow rate in drops per minute?",
+  "o": [
+   "25 gtt/min",
+   "100 gtt/min",
+   "150 gtt/min",
+   "200 gtt/min"
+  ],
+  "a": 0
+ }
+}

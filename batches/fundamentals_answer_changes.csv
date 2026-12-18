@@ -125,3 +125,15 @@ ID,Old answer,New answer,Question
 3737,C,B,A nurse is preparing to administer a medication that requires dose calculation. The order is 0.01 mg/kg for a patient weighing 70 kg. The nurse performs the calculation to ensure safety before administration. What is the correct dose?
 3787,C,B,A nurse receives an order for a medication dose of 0.01 mg/kg for a patient weighing 70 kg. What dose should be administered?
 3821,D,A,"A patient arrives with chest pain. According to physician orders, which medication is given first based on MONA protocol?"
+3834,A,B,"A patient consults an AI bot that prescribes a specific dose of nitroglycerin, and the patient insists on taking it. What should the nurse tell the patient?"
+3864,D,A,"A patient has an order for 250 mL IV fluid with 200 mg medication over 8 hours, drop factor 15 gtt/mL. What is the rate?"
+3865,B,C,A patient has an order to receive 250 mL IV fluid containing 200 mg medication over 8 hours. What is the IV rate?
+3876,A,B,A patient has morphine resistance and pain is not relieved. What should the nurse do first?
+3900,B,C,"A patient is admitted and denies any known drug allergies (NKDA). A prescription for Gentamicin is sent to the pharmacy, which reports a known allergy in their record. Which is the best action for the nurse to take?"
+3919,C,A,A patient is ordered a dopamine infusion of 400 mL to be given over 4 hours using tubing with a drop factor of 15 gtt/mL. What is the flow rate in drops per minute?
+3986,A,B,"A patient is taking the anticoagulant warfarin, and recent lab tests (e.g., INR) are significantly elevated. Which medication is the most appropriate antidote to reverse the anticoagulant effect?"
+3999,A,D,"A patient on digoxin therapy presents with nausea, visual disturbances, and bradycardia, indicating toxicity. What is the first action?"
+4029,D,B,A patient received regular insulin at 06:00. At what time should the nurse begin monitoring most closely for hypoglycemia (the start of the peak action)?
+4066,B,C,A patient refuses to take a prescribed medication. What is the nurse’s FIRST action?
+4079,B,C,A patient says ChatGPT advised nitroglycerin every 3 minutes instead of hospital protocol. What should the nurse do?
+4183,B,C,"A patient with angina took one dose of nitroglycerin. After 5 minutes, pain persists and a second dose is taken. What should be done next?"

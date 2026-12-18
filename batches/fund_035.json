@@ -1,0 +1,341 @@
+{
+ "3920": {
+  "x": "Drops/min = (600 mL x 15 gtt/mL) / 600 min = 15 gtt/min.",
+  "xa": "معدل التنقيط = (600 × 15) ÷ 600 دقيقة = 15 قطرة/دقيقة.",
+  "q": "A patient is ordered to receive 600 mL of IV fluid over 10 hours. The IV tubing has a drop factor of 15 gtt/mL. What is the flow rate in drops per minute (gtt/min)?"
+ },
+ "3921": {
+  "x": "1 g equals 1000 mg; 1000 mg / 250 mg per tablet = 4 tablets.",
+  "xa": "1 جرام = 1000 ملجم، و1000 ÷ 250 = 4 حبات."
+ },
+ "3922": {
+  "x": "Hourly rate = total volume / hours = 1000 mL / 8 h = 125 mL/hr.",
+  "xa": "المعدل بالساعة = 1000 ÷ 8 = 125 مل/ساعة."
+ },
+ "3923": {
+  "x": "(1400 mL x 20 gtt/mL) / 1440 min = 19.4, rounded to 19 gtt/min.",
+  "xa": "(1400 × 20) ÷ 1440 دقيقة = 19 قطرة/دقيقة تقريباً."
+ },
+ "3925": {
+  "x": "(250 mL x 60 gtt/mL) / 480 min = 31.25, so about 31 gtt/min.",
+  "xa": "(250 × 60) ÷ 480 دقيقة = 31 قطرة/دقيقة تقريباً."
+ },
+ "3926": {
+  "x": "Atorvastatin is a statin that inhibits HMG-CoA reductase to lower LDL cholesterol; it does not treat diabetes, infection, or pain.",
+  "xa": "الأتورفاستاتين (Atorvastatin) دواء من الستاتينات يخفض الكوليسترول."
+ },
+ "3927": {
+  "x": "Digoxin is held only for bradycardia (apical pulse below 60 in adults); a fast rate such as 118 is often the reason it is given (e.g. atrial fibrillation), so it is administered as prescribed.",
+  "xa": "الديجوكسين (Digoxin) يُوقف إذا النبض أقل من 60، أما النبض السريع فيُعطى الدواء كالمعتاد."
+ },
+ "3929": {
+  "x": "Doxylamine is a sedating antihistamine; combined with a benzodiazepine it causes additive CNS depression and excessive sedation. The other drugs are not sedating.",
+  "xa": "الدوكسيلامين (Doxylamine) مضاد هستامين منوّم، ومع البنزوديازيبين يزيد تثبيط الجهاز العصبي."
+ },
+ "3930": {
+  "x": "Beta-blockers slow the heart and lower blood pressure, so apical pulse and BP must be checked first and the dose held if they are too low.",
+  "xa": "قبل إعطاء حاصرات بيتا (beta-blockers) لازم نقيس النبض والضغط."
+ },
+ "3931": {
+  "x": "Concentration = 25,000 units / 250 mL = 100 units/mL; 1500 units/hr / 100 units/mL = 15 mL/hr.",
+  "xa": "التركيز 100 وحدة/مل، إذن 1500 ÷ 100 = 15 مل/ساعة."
+ },
+ "3932": {
+  "x": "QID means four times a day: 50 mg x 4 = 200 mg per day.",
+  "xa": "QID يعني 4 مرات يومياً: 50 × 4 = 200 ملجم."
+ },
+ "3933": {
+  "x": "Teaching the patient about the drug, its purpose, and how it is given supports safety and informed participation; skipping assessment or explanation and delegating to family are unsafe.",
+  "xa": "أهم شيء تثقيف المريض عن الدواء وطريقة إعطائه."
+ },
+ "3934": {
+  "x": "Calcium in milk binds some drugs (e.g. tetracyclines, iron) and forms insoluble complexes, reducing absorption.",
+  "xa": "الحليب يقلل امتصاص بعض الأدوية لأن الكالسيوم يرتبط بها."
+ },
+ "3935": {
+  "x": "10 mg/kg/day x 20 kg = 200 mg per day.",
+  "xa": "10 ملجم × 20 كجم = 200 ملجم في اليوم."
+ },
+ "3936": {
+  "x": "Drugs that chelate with calcium lose absorption when taken with dairy, so dairy (and calcium-containing antacids) should be avoided around the dose.",
+  "xa": "الأدوية التي تتفاعل مع الكالسيوم لازم نتجنب معها منتجات الألبان."
+ },
+ "3938": {
+  "x": "For photosensitizing or heat-sensitive drugs, the key teaching is to avoid sun exposure and overheating (use sunscreen, protective clothing, stay hydrated).",
+  "xa": "بعض الأدوية تسبب حساسية للشمس، فنعلم المريض يتجنب الشمس والحرارة."
+ },
+ "3939": {
+  "x": "Antifibrinolytic/hemostatic drugs (e.g. tranexamic acid) promote clotting, so they are contraindicated in active thrombosis such as DVT; hemophilia is actually an indication.",
+  "xa": "أدوية وقف النزيف (مثل tranexamic acid) ممنوعة مع جلطة الأوردة العميقة DVT."
+ },
+ "3940": {
+  "x": "Informed, safe medication use requires the nurse to explain the drug's risks, side effects, and possible interactions, not just its benefits.",
+  "xa": "الممرض لازم يشرح للمريض مخاطر الدواء وأعراضه الجانبية.",
+  "q": "A patient is prescribed a medication with potential adverse interactions. The nurse must explain the dangers. What is the key action?"
+ },
+ "3941": {
+  "x": "ACE inhibitors raise bradykinin, causing a dry persistent cough, and reduce aldosterone, causing potassium retention (hyperkalemia).",
+  "xa": "مثبطات ACE تسبب كحة جافة وارتفاع البوتاسيوم (hyperkalemia)."
+ },
+ "3942": {
+  "x": "Antiepileptics stabilize neuronal membranes to reduce abnormal firing and prevent seizures; they control but do not cure epilepsy.",
+  "xa": "أدوية الصرع تثبت نشاط الأعصاب وتمنع النوبات لكنها لا تشفي المرض."
+ },
+ "3943": {
+  "x": "Giving antihypertensives at bedtime lets drowsiness and dizziness from hypotension occur during sleep and helps control early-morning BP surges (diuretics are the exception and are given in the morning).",
+  "xa": "أدوية الضغط تُعطى غالباً وقت النوم لتقليل الدوخة والنعاس خلال النهار."
+ },
+ "3944": {
+  "x": "Natural cortisol peaks in the early morning, so giving corticosteroids then mimics the circadian rhythm and reduces adrenal suppression and insomnia.",
+  "xa": "الكورتيزون يُعطى الصبح بدري لأنه يحاكي إفراز الجسم الطبيعي."
+ },
+ "3945": {
+  "x": "Hypomagnesemia increases the risk of digoxin toxicity and arrhythmias, so the dose should be withheld and the physician informed.",
+  "xa": "نقص المغنيسيوم يزيد خطر تسمم الديجوكسين، فنوقف الجرعة ونبلغ الطبيب."
+ },
+ "3946": {
+  "x": "An adult apical pulse below 60 bpm is the standard parameter to hold digoxin and notify the physician; doses are never halved by the nurse.",
+  "xa": "إذا النبض أقل من 60 نوقف الديجوكسين ونبلغ الطبيب."
+ },
+ "3947": {
+  "x": "A pulse of 50 bpm is below 60, so digoxin is held (and the physician informed) because it further slows the heart.",
+  "xa": "النبض 50 أقل من 60، فلازم نوقف الديجوكسين."
+ },
+ "3948": {
+  "x": "Digoxin slows AV conduction and heart rate, so bradycardia is a common effect to monitor; it tends to cause hypokalemia-related toxicity, not hyperkalemia.",
+  "xa": "الديجوكسين يبطئ القلب، فنراقب بطء النبض (bradycardia)."
+ },
+ "3949": {
+  "x": "Digoxin has a narrow therapeutic range, so toxicity is the main concern, especially with hypokalemia, renal impairment, or elderly patients.",
+  "xa": "الديجوكسين هامش الأمان فيه ضيق، فأخطر شيء هو التسمم (digoxin toxicity)."
+ },
+ "3950": {
+  "x": "Classic digoxin toxicity: bradycardia/arrhythmias, GI upset (nausea, vomiting, anorexia), and visual changes such as yellow-green halos.",
+  "xa": "علامات تسمم الديجوكسين: بطء النبض، غثيان، واضطراب الرؤية (هالات صفراء/خضراء)."
+ },
+ "3951": {
+  "x": "Dopamine is a high-alert drug dosed in mcg/kg/min, so accurate dosage calculation is the critical skill; the other options are unrelated procedures.",
+  "xa": "الدوبامين (Dopamine) يعتمد على الوزن، فأهم مهارة هي حساب الجرعة بدقة."
+ },
+ "3953": {
+  "x": "Metformin mainly decreases hepatic glucose production and improves insulin sensitivity; it does not stimulate insulin release and rarely causes hypoglycemia alone.",
+  "xa": "الميتفورمين (Metformin) يقلل إنتاج الكبد للسكر."
+ },
+ "3954": {
+  "x": "Metoprolol is a beta-blocker that slows the heart, so heart rate (apical pulse) is assessed first and the dose held if it is too low.",
+  "xa": "الميتوبرولول (Metoprolol) يبطئ القلب، فنقيس النبض قبل إعطائه."
+ },
+ "3957": {
+  "x": "Vitamin C in orange juice enhances iron absorption, while tea, coffee, and milk reduce it.",
+  "xa": "فيتامين C في عصير البرتقال يزيد امتصاص الحديد، أما الشاي والقهوة والحليب فتقلله."
+ },
+ "3958": {
+  "x": "Quinidine can cause cinchonism, whose hallmark is tinnitus, along with headache, vertigo, and blurred vision.",
+  "xa": "الكينيدين (Quinidine) يسبب طنين الأذن (tinnitus)."
+ },
+ "3959": {
+  "x": "Calcium in milk and dairy binds tetracycline and blocks its absorption, so it should be taken 1-2 hours apart from dairy.",
+  "xa": "التتراسيكلين (Tetracycline) لا يؤخذ مع الحليب أو منتجات الألبان."
+ },
+ "3960": {
+  "x": "Tetracycline chelates with calcium, forming an insoluble complex that markedly decreases drug absorption.",
+  "xa": "الكالسيوم يرتبط بالتتراسيكلين ويقلل امتصاصه."
+ },
+ "3961": {
+  "x": "Fluid leaking into tissue produces a pale, cool, swollen site and a slowed infusion, which is infiltration; phlebitis and cellulitis cause redness and warmth.",
+  "xa": "المكان الشاحب البارد المتورم مع بطء المحلول يعني تسرب (infiltration)."
+ },
+ "3962": {
+  "x": "Isoniazid causes pyridoxine (B6) deficiency leading to peripheral neuritis, which is why vitamin B6 is given with it; blindness/visual changes relate to ethambutol.",
+  "xa": "الآيزونيازيد (INH) يسبب التهاب الأعصاب الطرفية، ونعطي معه فيتامين B6."
+ },
+ "3963": {
+  "x": "To prevent precipitation from incompatible drugs, the nurse pauses the infusion and flushes the line before and after giving the medication.",
+  "xa": "إذا الدواء غير متوافق مع المحلول نوقف المحلول ونغسل الخط (flush) قبل الإعطاء."
+ },
+ "3964": {
+  "x": "Low magnesium predisposes to digoxin toxicity and dysrhythmias, so the priority is to hold the dose and notify the physician.",
+  "xa": "مع نقص المغنيسيوم نوقف الديجوكسين ونبلغ الطبيب."
+ },
+ "3965": {
+  "x": "Furosemide is a loop diuretic that causes loss of potassium in the urine, so hypokalemia is the main imbalance to monitor.",
+  "xa": "الفوروسيمايد (Lasix) يسبب نقص البوتاسيوم (hypokalemia)."
+ },
+ "3966": {
+  "x": "Unfractionated heparin is monitored with PTT/aPTT; PT/INR is used for warfarin.",
+  "xa": "الهيبارين (Heparin) نراقبه بتحليل PTT، أما الوارفارين فبـ INR."
+ },
+ "3967": {
+  "x": "Magnesium sulfate is a CNS depressant; toxicity causes loss of reflexes and respiratory depression, so respiratory rate is closely monitored.",
+  "xa": "أخطر مضاعفة لسلفات المغنيسيوم هي تثبيط التنفس."
+ },
+ "3968": {
+  "x": "Magnesium is excreted by the kidneys; 100 mL in 4 hours (25 mL/hr) is below 30 mL/hr and risks magnesium toxicity, needing immediate action. Reflexes +2 are normal.",
+  "xa": "البول أقل من 30 مل/ساعة مع سلفات المغنيسيوم خطر لأن المغنيسيوم يتراكم."
+ },
+ "3969": {
+  "x": "New dyspnea and cough after starting a drug suggest an adverse/allergic reaction, so the first step is to stop the infusion, then assess and notify; lying flat worsens breathing.",
+  "xa": "إذا ظهر ضيق تنفس بعد النيتروجليسرين نوقف المحلول أولاً."
+ },
+ "3970": {
+  "x": "Quinidine toxicity (cinchonism) commonly presents with tinnitus, headache, and visual disturbance.",
+  "xa": "تسمم الكينيدين يظهر بطنين الأذن (tinnitus)."
+ },
+ "3971": {
+  "x": "Drug screening requires the patient's informed consent according to policy before collecting the specimen; the other actions are not indicated.",
+  "xa": "قبل فحص المخدرات لازم نأخذ موافقة المريض (informed consent)."
+ },
+ "3972": {
+  "x": "Chest pain may signal myocardial ischemia and is an urgent, potentially life-threatening problem, while surgery in 50 minutes allows time.",
+  "xa": "مريض ألم الصدر أولوية لأنه قد يكون جلطة قلبية."
+ },
+ "3973": {
+  "x": "Warfarin increases bleeding risk during surgery and is usually stopped several days beforehand as directed by the surgeon.",
+  "xa": "الوارفارين (Warfarin) يُوقف قبل العملية لتجنب النزيف."
+ },
+ "3974": {
+  "x": "Warfarin must be held before surgery to reduce bleeding risk (ideally about 5 days earlier), so the nurse stops it and informs the surgeon rather than continuing or increasing it.",
+  "xa": "الوارفارين يُوقف قبل العملية ونبلغ الجراح."
+ },
+ "3975": {
+  "x": "Prophylactic antibiotics should be infused within 60 minutes before incision so tissue levels are adequate, so incision waits until the infusion is complete.",
+  "xa": "المضاد الحيوي الوقائي لازم يكتمل قبل الجرح الجراحي."
+ },
+ "3976": {
+  "x": "Warfarin is an anticoagulant that raises bleeding risk with surgery and is the drug to stop; the others do not affect clotting.",
+  "xa": "الوارفارين هو الدواء الذي يُوقف قبل العملية لأنه يمنع التجلط."
+ },
+ "3977": {
+  "x": "Corticosteroids (especially high dose) suppress immunity, so live vaccines can cause infection; they are a contraindication.",
+  "xa": "الكورتيزون يضعف المناعة، فهو موانع للقاحات الحية (live vaccines)."
+ },
+ "3978": {
+  "x": "Subcutaneous insulin is given at 90 degrees when enough fatty tissue can be pinched (obese patients) and at 45 degrees in thin patients; 15 and 50 degrees are not standard.",
+  "xa": "الأنسولين بزاوية 90 درجة للشخص السمين و45 درجة للنحيف.",
+  "o": [
+   "If thin, give insulin at a 30-degree angle.",
+   "If thin, give insulin at a 15-degree angle.",
+   "If fat, give insulin at a 50-degree angle.",
+   "If fat, give insulin at a 90-degree angle."
+  ]
+ },
+ "3979": {
+  "x": "Acetaminophen is commonly taken every 4-6 hours (up to about 5-6 doses daily within the 4 g limit), more often than ibuprofen, aspirin, or once-daily warfarin.",
+  "xa": "الباراسيتامول (Acetaminophen) يؤخذ كل 4-6 ساعات، فهو الأكثر تكراراً."
+ },
+ "3980": {
+  "x": "A falling WBC count toward normal shows the infection is resolving and the antibiotic is working.",
+  "xa": "انخفاض كريات الدم البيضاء (WBC) يدل أن المضاد الحيوي فعال.",
+  "q": "A patient is taking an antibiotic for a bacterial infection. What laboratory test best indicates that the treatment is effective?"
+ },
+ "3982": {
+  "x": "Alprazolam with an opioid such as oxycodone causes additive CNS and respiratory depression, which can be fatal.",
+  "xa": "الألبرازولام مع الأوكسيكودون خطر لأنه يثبط التنفس."
+ },
+ "3984": {
+  "x": "Oral tablets should be swallowed with a full glass of water to aid passage and dissolution and prevent esophageal irritation; chewing or rules about milk depend on the drug.",
+  "xa": "الحبوب تؤخذ مع كوب ماء كامل."
+ },
+ "3985": {
+  "x": "Milk's calcium binds tetracycline and reduces absorption, so milk should be avoided.",
+  "xa": "مع التتراسيكلين نتجنب الحليب."
+ },
+ "3986": {
+  "x": "Vitamin K (phytonadione) restores synthesis of clotting factors II, VII, IX, X and reverses warfarin; protamine reverses heparin.",
+  "xa": "مضاد الوارفارين هو فيتامين K، أما البروتامين فهو مضاد الهيبارين.",
+  "q": "A patient is taking the anticoagulant warfarin, and recent lab tests (e.g., INR) are significantly elevated. Which medication is the most appropriate antidote to reverse the anticoagulant effect?",
+  "o": [
+   "Protamine sulfate",
+   "Vitamin K (phytonadione)",
+   "Heparin",
+   "Calcium chloride"
+  ],
+  "a": 1
+ },
+ "3988": {
+  "x": "1000 mL / 8 h = 125 mL/hr.",
+  "xa": "1000 ÷ 8 = 125 مل/ساعة."
+ },
+ "3989": {
+  "x": "1500 mL / 12 h = 125 mL/hr.",
+  "xa": "1500 ÷ 12 = 125 مل/ساعة."
+ },
+ "3990": {
+  "x": "(400 mL x 60 gtt/mL) / 240 min = 100 gtt/min.",
+  "xa": "(400 × 60) ÷ 240 دقيقة = 100 قطرة/دقيقة."
+ },
+ "3991": {
+  "x": "Naloxone is an opioid antagonist that reverses opioid-induced sedation and respiratory depression; flumazenil reverses benzodiazepines.",
+  "xa": "مضاد الأفيونات هو النالوكسون (Naloxone)."
+ },
+ "3992": {
+  "x": "The nurse should educate the patient on the dangers of self-prescribing from apps and the need for professional consultation, rather than ignoring or simply reporting it.",
+  "xa": "نثقف المريض عن خطر وصف الأدوية لنفسه بالتطبيقات وأهمية استشارة الطبيب."
+ },
+ "3993": {
+  "x": "OTC (over-the-counter) drugs can be bought without a prescription, so reassuring the patient that it is easily replaced addresses her concern.",
+  "xa": "أدوية OTC تُشترى بدون وصفة، فنطمن المريض."
+ },
+ "3995": {
+  "x": "500 mL / 5 h = 100 mL/hr.",
+  "xa": "500 ÷ 5 = 100 مل/ساعة."
+ },
+ "3996": {
+  "x": "Captopril, an ACE inhibitor, can cause marked first-dose and postural hypotension, so the patient should rise slowly.",
+  "xa": "الكابتوبريل (Captopril) يسبب هبوط الضغط عند الوقوف، فنعلم المريض يقوم ببطء."
+ },
+ "3997": {
+  "x": "With any allergic reaction, the causative drug is stopped immediately to prevent progression to anaphylaxis, then the patient is assessed and the physician notified.",
+  "xa": "عند الحساسية من الدواء نوقفه فوراً."
+ },
+ "3998": {
+  "x": "Dizziness on standing with an ACE inhibitor reflects orthostatic (postural) hypotension from vasodilation.",
+  "xa": "الدوخة عند الوقوف مع الكابتوبريل تعني هبوط الضغط الانتصابي (orthostatic hypotension)."
+ },
+ "3999": {
+  "x": "When signs of digoxin toxicity appear, the first action is to withhold the drug to stop further accumulation, then notify the physician, check levels/potassium, and prepare Digibind if ordered.",
+  "xa": "عند علامات تسمم الديجوكسين أول شيء نوقف الدواء ثم نبلغ الطبيب.",
+  "a": 3
+ },
+ "4000": {
+  "x": "Furosemide, a loop diuretic, causes potassium loss leading to hypokalemic ECG changes (flat T waves, U waves); spironolactone and ACE inhibitors raise potassium.",
+  "xa": "الفوروسيمايد يسبب نقص البوتاسيوم وتغيرات في تخطيط القلب."
+ },
+ "4001": {
+  "x": "Excess diuresis with thirst indicates fluid volume deficit (dehydration) from furosemide.",
+  "xa": "كثرة التبول مع العطش من الفوروسيمايد تعني جفاف (dehydration)."
+ },
+ "4002": {
+  "x": "Typical (first-generation) antipsychotics like haloperidol carry the highest risk of extrapyramidal effects and tardive dyskinesia with long-term use; atypicals carry lower risk.",
+  "xa": "الهالوبيريدول (Haloperidol) يسبب حركات لا إرادية (tardive dyskinesia)."
+ },
+ "4003": {
+  "x": "Naloxone reverses opioid-induced respiratory depression from morphine.",
+  "xa": "النالوكسون يعالج تثبيط التنفس من المورفين."
+ },
+ "4004": {
+  "x": "An INR of 7.5 with bleeding requires vitamin K to reverse warfarin's effect; protamine reverses heparin and naloxone reverses opioids.",
+  "xa": "ارتفاع INR مع نزيف من الوارفارين نعالجه بفيتامين K.",
+  "q": "A patient on therapeutic oral warfarin presents with epistaxis, microscopic hematuria, and an INR of 7.5. Which medication should the nurse anticipate administering to reverse this coagulopathy?"
+ },
+ "4005": {
+  "x": "Vitamin K is the antidote for warfarin because warfarin blocks vitamin K-dependent clotting factors.",
+  "xa": "مضاد الوارفارين هو فيتامين K."
+ },
+ "4006": {
+  "x": "Warfarin therapy is monitored with PT/INR (usual target 2-3); aPTT is for heparin.",
+  "xa": "الوارفارين نراقبه بتحليل INR."
+ },
+ "4007": {
+  "x": "Vitamin K reverses warfarin-induced bleeding; protamine is for heparin, naloxone for opioids, atropine for bradycardia.",
+  "xa": "عند نزيف الوارفارين نعطي فيتامين K."
+ },
+ "4008": {
+  "x": "Naloxone is the opioid antagonist used for morphine overdose.",
+  "xa": "مضاد جرعة المورفين الزائدة هو النالوكسون."
+ },
+ "4009": {
+  "x": "Vitamin K is the antidote for warfarin overdose; protamine is for heparin.",
+  "xa": "مضاد الوارفارين هو فيتامين K، والبروتامين للهيبارين."
+ }
+}

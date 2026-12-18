@@ -1,0 +1,363 @@
+{
+ "4010": {
+  "x": "Culturally sensitive care means respecting the patient's beliefs and combining safe traditional practices with the prescribed treatment, rather than forcing, ignoring, or abandoning either.",
+  "xa": "احترم ثقافة المريض وادمج الممارسات التقليدية الآمنة مع العلاج الطبي."
+ },
+ "4011": {
+  "x": "Sublingual nitroglycerin is placed under the tongue and left to dissolve so it is absorbed quickly into the bloodstream; swallowing or chewing destroys the rapid effect.",
+  "xa": "النيتروجليسرين تحت اللسان (sublingual) يُترك يذوب ولا يُبلع ولا يُمضغ."
+ },
+ "4012": {
+  "x": "In acute spinal cord injury, high-dose corticosteroids (e.g., methylprednisolone) may be given early to reduce cord swelling and secondary damage; the other drugs do not treat the injury itself.",
+  "xa": "في إصابة الحبل الشوكي الحادة تُعطى الكورتيزونات (corticosteroids) لتقليل التورم."
+ },
+ "4013": {
+  "q": "A patient presents to the ER with severe abdominal pain. What is the nurse's priority triage action?",
+  "o": [
+   "Perform a rapid assessment (ABCs, vital signs, pain)",
+   "Give pain medication",
+   "Obtain past medical history",
+   "Document only"
+  ],
+  "x": "Triage begins with a rapid assessment of airway, breathing, circulation, vital signs and pain to determine urgency; medication, history and documentation come after.",
+  "xa": "أول خطوة في الفرز (triage) هي التقييم السريع: ABCs والعلامات الحيوية."
+ },
+ "4014": {
+  "x": "Hypotension after nitroglycerin is a contraindication to further doses, so the nurse stops nitro and supports perfusion and oxygenation with oxygen and IV fluids, then notifies the provider.",
+  "xa": "إذا انخفض الضغط بعد النيتروجليسرين نوقفه ونعطي أكسجين وسوائل وريدية."
+ },
+ "4015": {
+  "x": "Atropine is the first-line drug for symptomatic bradycardia because it blocks vagal effects and increases heart rate; dopamine and epinephrine are second-line infusions.",
+  "xa": "أول دواء لبطء القلب المصحوب بأعراض هو الأتروبين (Atropine)."
+ },
+ "4017": {
+  "x": "Hallucinations and severe systemic symptoms reflect serious CNS involvement, so the toxicity is classified as severe; chronic refers to duration, not severity.",
+  "xa": "وجود هلوسة وأعراض شديدة يعني تسمم شديد (Severe)."
+ },
+ "4018": {
+  "x": "Fruity (acetone) breath, Kussmaul respirations, abdominal pain and hyperglycemia are classic signs of DKA; HHS has much higher glucose without significant ketosis.",
+  "xa": "رائحة الفم الفاكهية وتنفس كوسماول وارتفاع السكر = DKA."
+ },
+ "4019": {
+  "x": "For symptomatic bradycardia, atropine is given first; dopamine or epinephrine are used if atropine fails, and digoxin would slow the heart further.",
+  "xa": "بطء القلب مع أعراض: نبدأ بالأتروبين (Atropine)."
+ },
+ "4020": {
+  "x": "Most UTIs are caused by bacteria (commonly E. coli), so antibiotics are the appropriate treatment.",
+  "xa": "التهاب المسالك البولية (UTI) بكتيري ويُعالج بالمضاد الحيوي."
+ },
+ "4021": {
+  "x": "An active tonic-clonic seizure is stopped first with a fast-acting benzodiazepine such as diazepam (or lorazepam); phenytoin, carbamazepine and valproate are used for maintenance or as second-line.",
+  "xa": "لإيقاف نوبة الصرع النشطة نعطي بنزوديازيبين مثل Diazepam."
+ },
+ "4022": {
+  "x": "Wheezing, chest tightness and dyspnea indicate bronchospasm, so a short-acting bronchodilator (e.g., salbutamol) is first-line for quick relief; steroids act more slowly.",
+  "xa": "الصفير وضيق الصدر يُعالج أولاً بموسع الشعب (Bronchodilator) مثل الفنتولين."
+ },
+ "4023": {
+  "o": [
+   "Speed up infusion",
+   "Stop infusion",
+   "Continue the infusion and send the patient to the OR as scheduled",
+   "Give IV push"
+  ],
+  "x": "Prophylactic antibiotics should be given within 60 minutes before incision, so a dose started 5 minutes ago is correctly timed and the patient can go to surgery with it running; rushing, stopping or pushing it is unsafe.",
+  "xa": "المضاد الحيوي الوقائي يُعطى خلال 60 دقيقة قبل الجرح، فيكمل المريض للعمليات."
+ },
+ "4024": {
+  "x": "A reversal agent works when sedation lifts, shown by improved level of consciousness; worsening sedation, respiratory depression or hypotension indicate failure.",
+  "xa": "نجاح الدواء المعاكس يظهر بتحسن مستوى الوعي (LOC)."
+ },
+ "4025": {
+  "x": "Furosemide is a potent loop diuretic, so overdose causes fluid volume deficit (dehydration, hypotension) and potassium loss (hypokalemia).",
+  "xa": "جرعة زائدة من اللازكس تسبب جفاف وهبوط ضغط ونقص بوتاسيوم (hypokalemia)."
+ },
+ "4026": {
+  "x": "Regular (short-acting) insulin begins to act about 30–60 minutes after injection, so a 6:00 AM dose starts working by about 7:00 AM.",
+  "xa": "الإنسولين العادي يبدأ مفعوله بعد 30–60 دقيقة تقريباً."
+ },
+ "4027": {
+  "x": "Rash and dyspnea during an IV antibiotic suggest an allergic/anaphylactic reaction, so the nurse stops the infusion immediately (keeping the line open) and notifies the doctor.",
+  "xa": "عند ظهور حساسية أثناء المضاد الوريدي نوقف المحلول فوراً ونبلغ الطبيب."
+ },
+ "4028": {
+  "x": "Naloxone (Narcan) is the opioid antagonist that reverses morphine overdose; flumazenil reverses benzodiazepines and vitamin K reverses warfarin.",
+  "xa": "مضاد المورفين هو النالوكسون (Naloxone)."
+ },
+ "4029": {
+  "a": 1,
+  "o": [
+   "07:00",
+   "08:00",
+   "10:00",
+   "12:00"
+  ],
+  "x": "Regular insulin peaks about 2–4 hours after injection, so after a 06:00 dose the peak (highest hypoglycemia risk) begins around 08:00.",
+  "xa": "ذروة الإنسولين العادي بعد 2–4 ساعات، فالأعطاء 6 صباحاً ذروته تبدأ 8 صباحاً."
+ },
+ "4030": {
+  "x": "A respiratory rate of 11/min is below normal but not yet critical, so the nurse holds further morphine and closely assesses breathing and sedation; naloxone is reserved for severe depression.",
+  "xa": "تنفس 11 بعد المورفين: أوقف الجرعة التالية وقيّم التنفس."
+ },
+ "4032": {
+  "x": "Respiratory distress, shallow breathing and decreased consciousness after morphine indicate opioid toxicity, which is reversed with naloxone.",
+  "xa": "تسمم المورفين يُعالج بالنالوكسون (Naloxone)."
+ },
+ "4033": {
+  "x": "A respiratory rate of 8/min after morphine signals respiratory depression, so the nurse first stops the opioid and assesses the patient (airway, sedation, SpO2) before further steps like naloxone.",
+  "xa": "إذا نزل التنفس إلى 8 بعد المورفين نوقف الدواء ونقيّم المريض فوراً."
+ },
+ "4034": {
+  "x": "Shortness of breath after morphine may indicate respiratory depression or an allergic reaction, so the medication is stopped and the physician notified.",
+  "xa": "ضيق التنفس بعد المورفين: أوقف الدواء وأبلغ الطبيب."
+ },
+ "4036": {
+  "x": "Digoxin slows the heart rate, so it is withheld when the apical pulse is below 60 beats/min in adults and the physician is notified.",
+  "xa": "لا نعطي الديجوكسين إذا النبض أقل من 60 ونبلغ الطبيب."
+ },
+ "4037": {
+  "x": "For hospitalized patients, a target blood glucose of about 140–180 mg/dL is recommended, so 150 mg/dL is appropriate; tighter control risks hypoglycemia and higher levels are hyperglycemic.",
+  "xa": "السكر المستهدف للمريض المنوّم تقريباً 140–180، فالأنسب 150."
+ },
+ "4038": {
+  "x": "With signs of an allergic reaction, the priority is to stop the infusion to prevent further exposure and notify the physician; antihistamines are given only on order after stopping the drug.",
+  "xa": "عند الحساسية من المضاد الحيوي: أوقف المحلول وأبلغ الطبيب."
+ },
+ "4039": {
+  "x": "Isoniazid depletes vitamin B6 (pyridoxine), causing peripheral neuropathy, so B6 is often given; it is also hepatotoxic. Retinopathy/optic neuritis relates to ethambutol.",
+  "xa": "الأيزونيازيد (INH) يسبب اعتلال الأعصاب الطرفية ويُعطى معه فيتامين B6."
+ },
+ "4041": {
+  "x": "Drowsiness with SpO2 dropping to 88% suggests opioid-induced respiratory depression, so further morphine is held and breathing supported; increasing the dose or lying flat worsens it.",
+  "xa": "نعاس ونزول الأكسجين مع المورفين: أوقف المورفين فوراً."
+ },
+ "4042": {
+  "x": "Nausea and visual disturbances (yellow-green halos) are early signs of digoxin toxicity, so the drug is held and the provider notified to check the level.",
+  "xa": "الغثيان واضطراب الرؤية علامات تسمم الديجوكسين، فنوقف الدواء."
+ },
+ "4043": {
+  "x": "Electrolyte imbalances, especially low magnesium, increase the risk of digoxin-related dysrhythmias, so the dose is withheld and the provider informed.",
+  "xa": "مع اضطراب الأملاح (خاصة نقص المغنيسيوم) نوقف الديجوكسين ونبلغ الطبيب."
+ },
+ "4044": {
+  "x": "Low potassium increases digoxin binding to heart muscle, raising the risk of digoxin toxicity and dangerous dysrhythmias.",
+  "xa": "نقص البوتاسيوم يزيد خطر تسمم الديجوكسين واضطراب نظم القلب."
+ },
+ "4045": {
+  "x": "Furosemide causes potassium loss in the urine, and hypokalemia classically presents with muscle weakness and cramps.",
+  "xa": "اللازكس يسبب نقص البوتاسيوم ويظهر بضعف العضلات."
+ },
+ "4046": {
+  "x": "The patient manages his own insulin, so teaching is directed to the patient, including caregivers when appropriate.",
+  "xa": "التثقيف يكون للمريض نفسه، ومعه الأهل عند الحاجة."
+ },
+ "4047": {
+  "x": "Respiratory depression (RR below 12) in a patient on magnesium sulfate is a sign of magnesium toxicity.",
+  "xa": "نقص التنفس مع سلفات المغنيسيوم يدل على تسمم المغنيسيوم."
+ },
+ "4048": {
+  "x": "Loss of deep tendon reflexes followed by respiratory depression are classic signs of magnesium toxicity.",
+  "xa": "غياب ردود الفعل الوترية ونقص التنفس = تسمم المغنيسيوم."
+ },
+ "4049": {
+  "x": "Calcium gluconate is the antidote for magnesium sulfate toxicity; protamine reverses heparin, vitamin K reverses warfarin and naloxone reverses opioids.",
+  "xa": "مضاد سلفات المغنيسيوم هو Calcium gluconate."
+ },
+ "4050": {
+  "x": "Absent deep tendon reflexes indicate magnesium toxicity, so the infusion is stopped; hyperreflexia and high BP reflect worsening preeclampsia, not toxicity.",
+  "xa": "غياب ردود الفعل الوترية يعني تسمم مغنيسيوم فنوقف الدواء."
+ },
+ "4051": {
+  "x": "Magnesium toxicity is detected by monitoring deep tendon reflexes, respiratory rate and urine output (magnesium is excreted by the kidneys).",
+  "xa": "مع سلفات المغنيسيوم نراقب ردود الفعل الوترية والتنفس وكمية البول."
+ },
+ "4052": {
+  "x": "Marked drowsiness and RR 8/min after morphine indicate opioid-induced respiratory depression, treated with naloxone.",
+  "xa": "تثبيط التنفس من المورفين يُعالج بالنالوكسون (Naloxone)."
+ },
+ "4053": {
+  "x": "Respiratory depression with pinpoint pupils is the classic picture of opioid overdose, so naloxone is given as prescribed.",
+  "xa": "تثبيط التنفس مع حدقة دبوسية = تسمم أفيونات ← نعطي Naloxone."
+ },
+ "4054": {
+  "x": "With RR 8/min the first step is to stop the morphine to prevent further depression and notify the physician, while supporting breathing and preparing naloxone.",
+  "xa": "تنفس 8 مع المورفين: أوقف المورفين أولاً وأبلغ الطبيب."
+ },
+ "4055": {
+  "o": [
+   "Increase the morphine dose",
+   "Stop the medication and notify the physician",
+   "Continue monitoring without intervention",
+   "Give supplemental oxygen only"
+  ],
+  "x": "An SpO2 of 80% on morphine indicates serious respiratory depression, so the opioid must be stopped and the physician notified urgently; oxygen alone does not remove the cause.",
+  "xa": "نزول الأكسجين إلى 80% مع المورفين: أوقف الدواء وأبلغ الطبيب فوراً."
+ },
+ "4056": {
+  "x": "Nitroglycerin is a vasodilator, so dizziness and lightheadedness usually reflect hypotension (especially orthostatic).",
+  "xa": "الدوخة مع النيتروجليسرين سببها هبوط الضغط بسبب توسع الأوعية."
+ },
+ "4058": {
+  "x": "Ondansetron can prolong the QT interval and trigger dangerous arrhythmias, which is the most serious effect; dry mouth, constipation and drowsiness are minor.",
+  "xa": "أخطر أثر جانبي للزوفران هو إطالة QT واضطراب النظم."
+ },
+ "4059": {
+  "x": "Agranulocytosis is most associated with clozapine, an atypical antipsychotic, which requires regular WBC/ANC monitoring.",
+  "xa": "نقص الخلايا المحببة (agranulocytosis) يرتبط بالكلوزابين وهو مضاد ذهان غير نمطي."
+ },
+ "4060": {
+  "x": "Patients have the right to refuse; the nurse should not force or secretly give the drug but should document the refusal and report it to the charge nurse/provider.",
+  "xa": "إذا رفض المريض الدواء نوثّق الرفض ونبلغ المسؤول."
+ },
+ "4061": {
+  "x": "Respecting autonomy means accepting the patient's decision after informing him of the risks; hiding or forcing medication is unethical.",
+  "xa": "نحترم قرار المريض ونوضح له مخاطر رفض الدواء."
+ },
+ "4062": {
+  "x": "Refusal based on misinformation is best addressed by educating the patient with accurate information so he can make an informed decision.",
+  "xa": "إذا اعتمد المريض على معلومات خاطئة نثقفه ونصحح المعلومة."
+ },
+ "4063": {
+  "x": "The nurse should respectfully educate the patient about risks and provide correct information rather than ignoring or arguing.",
+  "xa": "نثقف المريض ونعطيه المعلومة الصحيحة بدل الجدال."
+ },
+ "4064": {
+  "x": "The nurse first explores the patient's preference and reasons for non-pharmacological methods, respecting autonomy, before documenting or involving the physician.",
+  "xa": "نستكشف سبب تفضيل المريض للطرق غير الدوائية ونحترم رغبته."
+ },
+ "4065": {
+  "x": "Doses must follow the provider's prescription; the nurse explains this and communicates the patient's concerns to the provider instead of following AI advice or changing the dose.",
+  "xa": "الجرعة حسب وصفة الطبيب، ونناقش مخاوف المريض مع الطبيب."
+ },
+ "4066": {
+  "a": 2,
+  "x": "The first step when a patient refuses medication is to explore the reason and educate him about the drug; if he still refuses, the nurse documents and notifies the physician.",
+  "xa": "أول خطوة عند الرفض: نثقف المريض عن الدواء، ثم نبلغ الطبيب إذا استمر الرفض."
+ },
+ "4067": {
+  "x": "The nurse explains the purpose and importance of nitroglycerin while respecting the patient's right to decide; forcing or calling security is inappropriate.",
+  "xa": "نثقف المريض عن النيتروجليسرين ونحترم حقه في القرار."
+ },
+ "4068": {
+  "x": "Exploring the reason for refusal and providing education addresses fears or misunderstandings; force and restraint violate patient rights.",
+  "xa": "أولاً نسأل عن سبب الرفض ونثقف المريض."
+ },
+ "4069": {
+  "x": "Assertive communication is honest and direct while respectful: explaining benefits and risks yet respecting the patient's decision.",
+  "xa": "التواصل الحازم (assertive) يعني نوضح الفوائد والمخاطر ونحترم قرار المريض."
+ },
+ "4070": {
+  "x": "Needing a higher dose to get the same pain relief is tolerance; addiction involves compulsive use and dependence involves withdrawal on stopping.",
+  "xa": "الحاجة لجرعة أعلى لنفس المفعول = تحمّل (Tolerance)."
+ },
+ "4071": {
+  "x": "Vitamin B12 deficiency causes peripheral neuropathy with numbness and tingling in the hands and feet, so B12 is the related supplement.",
+  "xa": "تنميل اليدين يرتبط بنقص فيتامين B12."
+ },
+ "4072": {
+  "x": "For mild pain without inflammation, paracetamol is the safest first choice; NSAIDs target inflammation, and morphine or diazepam are inappropriate.",
+  "xa": "للألم الخفيف بدون التهاب نعطي باراسيتامول."
+ },
+ "4073": {
+  "x": "Pain must be assessed first (location, intensity, character) before giving the ordered analgesic, so the right drug and dose are chosen.",
+  "xa": "نقيّم الألم أولاً ثم نعطي الدواء حسب أمر الطبيب."
+ },
+ "4074": {
+  "x": "Missing antihypertensive doses can cause rebound severe hypertension; headache and blurred vision suggest hypertensive crisis.",
+  "xa": "صداع شديد وزغللة بعد ترك أدوية الضغط = أزمة ارتفاع ضغط."
+ },
+ "4075": {
+  "x": "The nurse educates the patient that doses must follow the prescriber's order, not AI applications, and refers concerns to the provider.",
+  "xa": "نثقف المريض أن يلتزم بالجرعة الموصوفة وليس نصيحة الذكاء الاصطناعي."
+ },
+ "4076": {
+  "x": "Requiring a larger dose to achieve the same effect defines tolerance.",
+  "xa": "زيادة الجرعة لنفس التأثير = تحمّل (Tolerance)."
+ },
+ "4077": {
+  "x": "Medications are prioritized by clinical urgency (e.g., life-threatening needs and time-critical drugs first), not by preference or alphabet.",
+  "xa": "ترتيب إعطاء الأدوية حسب الأولوية وخطورة الحالة."
+ },
+ "4078": {
+  "x": "Cardiac tamponade after CABG is suggested by a sudden drop in chest tube drainage (clot blocking outflow) with hypotension and muffled heart sounds (Beck's triad).",
+  "xa": "توقف نزول الدرنقة فجأة مع هبوط الضغط وخفوت أصوات القلب = Cardiac tamponade."
+ },
+ "4079": {
+  "a": 2,
+  "x": "The nurse should educate the patient and follow hospital protocol (NTG every 5 minutes up to 3 doses); ignoring the patient or following ChatGPT is unsafe.",
+  "xa": "نثقف المريض ونتبع بروتوكول المستشفى (النيترو كل 5 دقائق حتى 3 جرعات)."
+ },
+ "4080": {
+  "x": "Stopping antibiotics early can cause relapse and resistance, so the nurse must correct this immediately and teach the patient to finish the full course.",
+  "xa": "يجب إكمال كورس المضاد الحيوي حتى لو اختفت الأعراض."
+ },
+ "4083": {
+  "q": "A patient scheduled for surgery asks about preoperative medications. Which medication should be stopped before surgery?",
+  "x": "Warfarin increases surgical bleeding risk and is usually stopped several days before surgery as directed by the provider; insulin and potassium are adjusted rather than stopped.",
+  "xa": "الوارفارين يُوقف قبل العملية لتجنب النزيف."
+ },
+ "4084": {
+  "x": "Prophylactic antibiotics are timed to finish within 60 minutes before incision, so an infusion completed 5 minutes ago means the patient can proceed with surgery.",
+  "xa": "المضاد الوقائي انتهى قبل 5 دقائق، فنكمل العملية مباشرة."
+ },
+ "4085": {
+  "o": [
+   "Agree with the AI recommendation",
+   "Ignore the patient concern",
+   "Explain that the dose should follow the prescription and discuss the concern with the provider",
+   "Immediately increase the medication dose"
+  ],
+  "x": "The nurse should acknowledge the concern, explain that dose changes must come from the prescriber, and involve the provider rather than following AI advice.",
+  "xa": "نوضح أن تغيير الجرعة من الطبيب فقط ونناقش القلق معه."
+ },
+ "4086": {
+  "x": "A patient's comment that a drug looks different is a safety warning, so the nurse should hold it and verify the order before administration.",
+  "xa": "إذا قال المريض الدواء شكله مختلف نتحقق من الأمر قبل إعطائه."
+ },
+ "4087": {
+  "x": "Vitamin K (phytonadione) reverses warfarin by restoring vitamin K-dependent clotting factors.",
+  "xa": "مضاد الوارفارين هو فيتامين K."
+ },
+ "4089": {
+  "x": "Headache is a common, expected side effect of nitroglycerin due to cerebral vasodilation and usually responds to a mild analgesic.",
+  "xa": "الصداع عرض جانبي شائع وطبيعي للنيتروجليسرين."
+ },
+ "4090": {
+  "x": "Levothyroxine excess mimics hyperthyroidism, causing tachycardia; bradycardia, weight gain and cold intolerance are signs of hypothyroidism.",
+  "xa": "الليفوثيروكسين قد يسبب تسارع القلب (Tachycardia)."
+ },
+ "4091": {
+  "x": "Bleeding with a high INR on warfarin is treated with phytonadione (vitamin K); protamine reverses heparin.",
+  "xa": "نزيف مع ارتفاع INR على الوارفارين ← نعطي فيتامين K."
+ },
+ "4092": {
+  "x": "Vitamin K counteracts warfarin, so intake of vitamin K-rich foods should be kept consistent to keep the INR stable.",
+  "xa": "مع الوارفارين نحافظ على كمية ثابتة من فيتامين K في الأكل."
+ },
+ "4093": {
+  "o": [
+   "Stop it today",
+   "The doctor will taper the dose slowly for safe discontinuation",
+   "Double the dose first",
+   "Switch to sleeping pills"
+  ],
+  "x": "Stopping benzodiazepines abruptly can cause severe withdrawal and seizures, so the dose must be tapered gradually under medical supervision.",
+  "xa": "البنزوديازيبين لا يُوقف فجأة، بل يُخفض تدريجياً بإشراف الطبيب."
+ },
+ "4094": {
+  "x": "Anticonvulsants must be taken exactly as prescribed; abrupt stopping or skipping doses can trigger status epilepticus.",
+  "xa": "أدوية الصرع تؤخذ بانتظام ولا تُوقف فجأة."
+ },
+ "4095": {
+  "x": "Abrupt benzodiazepine withdrawal can cause rebound anxiety and seizures, so the nurse advises against stopping and informs the doctor to taper.",
+  "xa": "لا توقف البنزوديازيبين فجأة؛ أبلغ الطبيب لتخفيض الجرعة تدريجياً."
+ },
+ "4097": {
+  "x": "Sudden muscle pain on a statin may indicate myopathy or rhabdomyolysis, so the drug should be stopped and the patient evaluated urgently.",
+  "xa": "ألم العضلات المفاجئ مع أدوية الكوليسترول (statins) قد يكون انحلال عضلات، فنوقف الدواء ونراجع الطوارئ."
+ },
+ "4098": {
+  "x": "Clozapine can cause agranulocytosis; an ANC below 500/mcL is severe neutropenia requiring immediate discontinuation, while the other values are normal or near normal.",
+  "xa": "الكلوزابين يُوقف فوراً إذا ANC أقل من 500."
+ }
+}
