@@ -1,0 +1,406 @@
+{
+ "4367": {
+  "x": "Rate = volume ÷ time = 250 mL ÷ 8 h = 31.25, about 31 mL/hr.",
+  "xa": "المعدل = الحجم ÷ الوقت = 250 ÷ 8 ≈ 31 مل/ساعة.",
+  "o": [
+   "20 mL/hr",
+   "25 mL/hr",
+   "31 mL/hr",
+   "40 mL/hr"
+  ]
+ },
+ "4368": {
+  "x": "In DKA, the first step is to correct severe dehydration with an isotonic 0.9% normal saline bolus; dextrose is added only once glucose falls to about 250 mg/dL.",
+  "xa": "في الـ DKA نبدأ بمحلول ملحي 0.9% (Normal Saline) لتعويض الجفاف.",
+  "q": "An adult client diagnosed with Type 1 Diabetes Mellitus presents with blood glucose 540 mg/dL, positive serum ketones, and arterial blood pH 7.20. Which initial IV fluid bolus is indicated?",
+  "o": [
+   "0.9% Normal Saline",
+   "5% Dextrose in Water (D5W)",
+   "0.45% Normal Saline with potassium",
+   "10% Dextrose in 0.9% Normal Saline"
+  ]
+ },
+ "4369": {
+  "x": "A platelet drop of more than 50% within days of starting heparin suggests heparin-induced thrombocytopenia (HIT), an immune reaction that requires stopping all heparin.",
+  "xa": "نزول الصفائح بأكثر من النصف مع الهيبارين يدل على HIT."
+ },
+ "4370": {
+  "x": "An aPTT of 115 seconds is well above the therapeutic range (about 1.5–2.5 times control), putting the patient at risk of bleeding, so the nurse stops the infusion and notifies the provider.",
+  "xa": "aPTT عالي جداً = خطر نزيف، أوقف الهيبارين وبلّغ الطبيب.",
+  "q": "An adult patient receiving therapeutic IV heparin has an activated partial thromboplastin time (aPTT) of 115 seconds. What is the priority nursing intervention?"
+ },
+ "4371": {
+  "x": "Sexual dysfunction (low libido, delayed orgasm) is one of the most common and distressing adverse effects of SSRIs and a frequent reason patients stop them.",
+  "xa": "أشهر عرض جانبي مزعج لأدوية SSRIs هو الضعف الجنسي (sexual dysfunction)."
+ },
+ "4372": {
+  "x": "Involving family members provides reminders and support, improving adherence; ignoring, stopping, or changing doses without assessment is unsafe.",
+  "xa": "إشراك العائلة يساعد كبير السن على الالتزام بأدويته."
+ },
+ "4374": {
+  "x": "With visual and educational limits, a caregiver or family member can receive the teaching and help her take the medication correctly; printed or verbal instructions alone may not be understood.",
+  "xa": "مع ضعف النظر والتعليم، أشرك مقدم الرعاية أو أحد الأهل."
+ },
+ "4375": {
+  "x": "A competent patient has the right to autonomy, so the nurse involves him in decisions and educates him rather than forcing help or ignoring the risk.",
+  "xa": "احترم استقلالية المريض: أشركه في القرار وثقّفه."
+ },
+ "4376": {
+  "x": "Home visits and telephone follow-up respect the patient's wish to stay home while monitoring adherence and attendance.",
+  "xa": "الزيارات المنزلية والمتابعة بالهاتف هي الحل الأنسب."
+ },
+ "4377": {
+  "x": "Many drugs (sedatives, antihypertensives, hypnotics) cause dizziness or drowsiness in older adults, so reviewing the medication list is a key fall-prevention step.",
+  "xa": "راجع أدويته التي تسبب دوخة أو نعاس لتقليل خطر السقوط."
+ },
+ "4378": {
+  "x": "After a fall, the priority is to make the patient safe and assess for injury; the incident report is completed afterward.",
+  "xa": "بعد السقوط: أمّن المريض وقيّم الإصابات أولاً، والتقرير بعدين."
+ },
+ "4379": {
+  "x": "Warfarin is an anticoagulant and older adults are at high risk of bleeding, which is the most dangerous potential problem; metformin alone rarely causes hypoglycemia.",
+  "xa": "الوارفارين (warfarin) يسبب نزيف، فالأولوية مراقبة النزيف."
+ },
+ "4380": {
+  "x": "Digoxin is usually held if the apical pulse is below 60 bpm in adults, because it slows the heart rate.",
+  "xa": "نوقف الديجوكسين إذا النبض أقل من 60."
+ },
+ "4381": {
+  "x": "The nurse should safely dispose of expired drugs and teach the caregiver about adherence and checking expiry dates, since the dementia patient cannot manage this alone.",
+  "xa": "ثقّف مقدم الرعاية عن الالتزام بالأدوية وتواريخ الانتهاء."
+ },
+ "4382": {
+  "x": "Taking insulin without eating lowers blood glucose, causing hypoglycemia with dizziness, sweating, and shakiness.",
+  "xa": "إنسولين بدون أكل = هبوط سكر (hypoglycemia)."
+ },
+ "4384": {
+  "x": "A glucose of 30 mg/dL right after a meal is unlikely and may be a technique error, but because it could be dangerous the nurse should immediately recheck it personally before acting.",
+  "xa": "النتيجة غير منطقية بعد الأكل، فالممرض يعيد القياس بنفسه فوراً."
+ },
+ "4385": {
+  "x": "A reading of 30 mg/dL after lunch is likely an error, so the nurse quickly rechecks it herself to confirm before treating or calling the doctor.",
+  "xa": "أعد قياس السكر بنفسك للتأكد من النتيجة.",
+  "o": [
+   "Inform the doctor",
+   "Recheck the blood glucose yourself",
+   "Ask the intern to recheck",
+   "Give glucose immediately"
+  ]
+ },
+ "4386": {
+  "x": "A value of 30 mg/dL after eating is inconsistent with the situation, so the measurement is repeated to confirm before giving treatment or notifying the physician.",
+  "xa": "النتيجة غريبة بعد الأكل، فنعيد القياس أولاً."
+ },
+ "4387": {
+  "x": "1,000 mL ÷ 8 h = 125 mL/hr, and 125 ÷ 60 min ≈ 2.08 mL/min.",
+  "xa": "1000 ÷ 8 = 125 مل/ساعة ÷ 60 = 2.08 مل/دقيقة.",
+  "q": "An intravenous infusion of 1,000 mL of normal saline is prescribed to run continuously over 8 hours. What is the required infusion rate in mL/min?",
+  "o": [
+   "1.25 mL/min",
+   "2.08 mL/min",
+   "2.00 mL/min",
+   "125 mL/min"
+  ]
+ },
+ "4388": {
+  "x": "Antihypertensives commonly cause orthostatic hypotension and dizziness in older adults, raising fall risk.",
+  "xa": "أدوية الضغط تسبب دوخة (orthostatic hypotension) عند كبار السن."
+ },
+ "4389": {
+  "x": "Antacids can interact with many drugs by reducing their absorption, so the nurse teaches correct use, timing, and possible interactions.",
+  "xa": "علّم المريض الاستخدام الصحيح لمضادات الحموضة وتداخلاتها مع الأدوية."
+ },
+ "4391": {
+  "x": "Sudden slurred speech and one-sided weakness suggest stroke; a stat CT scan is needed first to rule out hemorrhage before any thrombolytic therapy.",
+  "xa": "أعراض جلطة دماغية: الأولوية عمل أشعة CT فوراً.",
+  "o": [
+   "Administer prescribed medication",
+   "Obtain a stat CT scan",
+   "Continue neurological monitoring",
+   "Allow the patient to rest"
+  ]
+ },
+ "4392": {
+  "x": "Because both the patient and the elderly spouse cannot reliably manage medications, assigning a caregiver ensures safe, correct administration.",
+  "xa": "عيّن مقدم رعاية يساعد في إعطاء الأدوية بأمان."
+ },
+ "4393": {
+  "x": "When medications are taken correctly but BP is still high, the community nurse addresses lifestyle factors (salt, diet, exercise, weight) with the family, and reports to the physician as needed.",
+  "xa": "ثقّف العائلة عن تعديل نمط الحياة (أكل، ملح، رياضة)."
+ },
+ "4394": {
+  "x": "gtt/min = (900 mL × 20 gtt/mL) ÷ 360 min = 50 gtt/min.",
+  "xa": "(900 × 20) ÷ 360 = 50 نقطة/دقيقة."
+ },
+ "4395": {
+  "x": "1,000 mL ÷ 6 h = 166.7, about 167 mL/hr.",
+  "xa": "1000 ÷ 6 ≈ 167 مل/ساعة."
+ },
+ "4396": {
+  "x": "Pinpoint pupils and severe respiratory depression indicate opioid overdose; naloxone is the opioid antagonist. Flumazenil reverses benzodiazepines.",
+  "xa": "علاج جرعة زائدة من الأفيون (heroin) هو Naloxone."
+ },
+ "4397": {
+  "x": "Nitroglycerin dilates blood vessels, reducing cardiac workload and relieving anginal chest pain.",
+  "xa": "علاج الذبحة الصدرية (angina) هو Nitroglycerin."
+ },
+ "4398": {
+  "x": "Headache is a common, expected side effect of nitroglycerin due to vasodilation and usually lessens with continued use; the patient should not stop the drug.",
+  "xa": "الصداع عرض شائع ومتوقع للنيتروجلسرين."
+ },
+ "4399": {
+  "x": "Ondansetron, a 5-HT3 antagonist, is highly effective for nausea and vomiting with few sedating or extrapyramidal effects compared to the others.",
+  "xa": "Ondansetron هو الأفضل لعلاج الغثيان والقيء."
+ },
+ "4400": {
+  "x": "Evidence on chronotherapy shows bedtime dosing of antihypertensives improves night-time BP control and lowers cardiovascular events, and dizziness is less of a problem while lying down.",
+  "xa": "أدوية الضغط يُفضَّل أخذها قبل النوم لتحكم أفضل بالضغط ليلاً."
+ },
+ "4401": {
+  "x": "In a severe asthma attack the patient uses the rescue (short-acting bronchodilator) inhaler and seeks emergency care; waiting or increasing maintenance medication is unsafe.",
+  "xa": "في نوبة الربو الشديدة: استخدم البخاخ السريع واذهب للطوارئ."
+ },
+ "4402": {
+  "x": "Documenting before giving a drug is a documentation error; the nurse must report it and correct the record according to policy, never delete it secretly or leave it.",
+  "xa": "بلّغ عن خطأ التوثيق فوراً وصحّحه حسب سياسة المستشفى."
+ },
+ "4404": {
+  "x": "Digoxin slows the heart, so the apical pulse is counted for a full minute before each dose and the dose held if below 60 in adults.",
+  "xa": "قبل الديجوكسين: قِس النبض القمي (apical pulse) لمدة دقيقة كاملة."
+ },
+ "4405": {
+  "x": "Furosemide causes fluid and potassium loss, so potassium, renal function (BUN), and blood pressure are checked before giving it.",
+  "xa": "قبل الفوروسيمايد (Lasix): افحص البوتاسيوم والـ BUN والضغط."
+ },
+ "4406": {
+  "x": "Magnesium sulfate toxicity depresses respirations and reflexes, so respiratory rate (at least 12/min) is checked before and during administration.",
+  "xa": "قبل المغنيسيوم سلفات: افحص معدل التنفس."
+ },
+ "4408": {
+  "x": "Barcode medication administration requires scanning the patient's wristband (and the medication) to confirm the right patient.",
+  "xa": "في نظام الباركود: امسح سوار المريض (wristband)."
+ },
+ "4409": {
+  "x": "Tube placement must be verified before giving anything via NG tube to prevent aspiration into the lungs.",
+  "xa": "قبل إعطاء الدواء عن طريق NGT: تأكد من مكان الأنبوب."
+ },
+ "4410": {
+  "x": "Using two identifiers, such as asking the patient's name and comparing it with the ID band, is the safest way to confirm identity; room numbers are never used.",
+  "xa": "تأكد من هوية المريض بسؤال اسمه ومقارنته بالسوار."
+ },
+ "4411": {
+  "x": "Morphine depresses respirations, and a rate below 12/min is a warning sign, so the nurse holds the dose and assesses further.",
+  "xa": "التنفس أقل من 12: أوقف المورفين وقيّم المريض."
+ },
+ "4412": {
+  "x": "Benzodiazepines are CNS depressants that can cause respiratory depression, so respiratory rate is assessed before giving them.",
+  "xa": "البنزوديازيبينات تثبط التنفس، فافحص معدل التنفس قبلها."
+ },
+ "4413": {
+  "x": "Because benzodiazepines can depress breathing, especially with other sedatives, the nurse checks the respiratory rate first.",
+  "xa": "قبل البنزوديازيبين: افحص معدل التنفس."
+ },
+ "4414": {
+  "x": "Digoxin is held when the adult apical pulse is under 60 bpm, so 54 bpm requires holding the dose.",
+  "xa": "النبض 54 أقل من 60، فنوقف الديجوكسين."
+ },
+ "4415": {
+  "x": "Confirming feeding-tube placement is the first step to avoid giving medication into the lungs; drugs should not be crushed together and the patient should not lie flat.",
+  "xa": "أول خطوة: تأكد من مكان أنبوب التغذية."
+ },
+ "4416": {
+  "x": "The nurse confirms identity by checking the ID band against the medication order, using two identifiers.",
+  "xa": "طابق سوار المريض مع أمر الدواء."
+ },
+ "4417": {
+  "x": "Morphine can cause respiratory depression, so respiratory status is the key assessment before giving it.",
+  "xa": "قبل المورفين: قيّم التنفس."
+ },
+ "4418": {
+  "x": "Cultures (wound or blood) are collected before the first antibiotic dose so the results are not altered and the right drug can be chosen.",
+  "xa": "خذ المزرعة (culture) قبل بدء المضاد الحيوي.",
+  "q": "Before starting antibiotics, what should the nurse do?"
+ },
+ "4419": {
+  "x": "Stopping benzodiazepines suddenly can cause severe withdrawal, including seizures, so the dose must be tapered gradually under supervision.",
+  "xa": "لا توقف البنزوديازيبين فجأة؛ يُنقص تدريجياً (taper)."
+ },
+ "4420": {
+  "x": "Around-the-clock dosing keeps a steady drug level and prevents pain from returning, which is best for continuous pain; PRN dosing lets pain peak first.",
+  "xa": "للألم المستمر: أعطِ المسكن على مدار الساعة (ATC)."
+ },
+ "4425": {
+  "x": "Daily dose = 10 mg × 15 kg = 150 mg/day; concentration 50 mg/5 mL = 10 mg/mL, so 150 ÷ 10 = 15 mL/day (5 mL per dose).",
+  "xa": "150 ملغ ÷ 10 ملغ/مل = 15 مل في اليوم.",
+  "a": 1
+ },
+ "4427": {
+  "x": "gtt/min = (400 mL × 15) ÷ 240 min = 25 drops/min.",
+  "xa": "(400 × 15) ÷ 240 = 25 نقطة/دقيقة."
+ },
+ "4428": {
+  "x": "Dose = 20 × 75 = 1,500 units/hr; concentration = 25,000 ÷ 500 = 50 units/mL; rate = 1,500 ÷ 50 = 30 mL/hr.",
+  "xa": "1500 وحدة ÷ 50 وحدة/مل = 30 مل/ساعة."
+ },
+ "4430": {
+  "x": "STAT means the order must be carried out immediately, usually as a one-time urgent order.",
+  "xa": "STAT تعني فوراً.",
+  "q": "The healthcare provider orders a blood transfusion for a trauma patient \"STAT\". What does the term STAT mean in the context of medication and treatment orders?"
+ },
+ "4431": {
+  "x": "Concentration = 500 mg ÷ 250 mL = 2 mg/mL; rate = 20 mg/hr ÷ 2 mg/mL = 10 mL/hr.",
+  "xa": "التركيز 2 ملغ/مل، فالمعدل 20 ÷ 2 = 10 مل/ساعة.",
+  "q": "A patient is ordered a medication at 20 mg/hour. The available IV bag contains 500 mg in 250 mL. At what rate should the nurse set the infusion pump?"
+ },
+ "4434": {
+  "x": "A digoxin level of 2.6 ng/mL is above the therapeutic range (about 0.5–2.0), indicating toxicity, so the nurse holds the drug and notifies the physician.",
+  "xa": "مستوى الديجوكسين 2.6 سام: أوقف الدواء وبلّغ الطبيب.",
+  "q": "A patient has a Digoxin level of 2.6 ng/mL. What is the nurse's priority action?"
+ },
+ "4435": {
+  "x": "Buccal administration means placing the drug between the gum and the cheek, where it dissolves and is absorbed through the mucosa.",
+  "xa": "الإعطاء الشدقي (buccal) يكون بين اللثة والخد."
+ },
+ "4436": {
+  "x": "An IV drip rate cannot be calculated without the volume, infusion time, and drop factor, so the nurse needs those values before calculating drops per minute.",
+  "xa": "لا يمكن حساب النقاط/دقيقة بدون الحجم والوقت وعامل التنقيط (drop factor)."
+ },
+ "4437": {
+  "x": "If a child arrests while receiving high-dose morphine, the nurse's first action is to stop (hold) the morphine to remove the cause, while resuscitation proceeds and the doctor is called; documentation comes later.",
+  "xa": "أوقف المورفين فوراً لأنه سبب المشكلة، والتوثيق بعدين.",
+  "a": 1
+ },
+ "4438": {
+  "x": "Antibiotic choice should be guided by the likely or confirmed causative organism (culture and sensitivity), and many childhood respiratory infections are viral and need no antibiotic.",
+  "xa": "اختيار المضاد الحيوي يعتمد على نوع الميكروب المسبب.",
+  "a": 3
+ },
+ "4439": {
+  "x": "3 mg/min × 60 = 180 mg/hr; concentration = 2,000 mg ÷ 500 mL = 4 mg/mL; 180 ÷ 4 = 45 mL/hr.",
+  "xa": "180 ملغ/ساعة ÷ 4 ملغ/مل = 45 مل/ساعة."
+ },
+ "4440": {
+  "x": "Volume = (300 mg ÷ 900 mg) × 6 mL = 2 mL.",
+  "xa": "(300 ÷ 900) × 6 = 2 مل."
+ },
+ "4441": {
+  "x": "A CDSS supports clinical decisions by giving alerts for drug allergies, interactions, and dosing errors, improving patient safety.",
+  "xa": "نظام CDSS ينبّه عن الحساسية وأخطاء الجرعات."
+ },
+ "4442": {
+  "x": "A missed dose is a medication error that may harm the patient, so it must be reported to the supervisor according to policy.",
+  "xa": "بلّغ المشرف عن الجرعة الفائتة."
+ },
+ "4443": {
+  "x": "Furosemide is a loop diuretic that wastes potassium, causing hypokalemia with muscle cramps and weakness.",
+  "xa": "الفوروسيمايد يسبب نقص البوتاسيوم (hypokalemia) وتشنج العضلات."
+ },
+ "4444": {
+  "x": "As a strong diuretic, furosemide increases urine output and can cause dizziness from fluid loss and low blood pressure.",
+  "xa": "الفوروسيمايد يسبب كثرة التبول ودوخة."
+ },
+ "4445": {
+  "x": "A confused patient cannot self-medicate safely, so the nurse administers medications while involving the family in the plan.",
+  "xa": "الممرض يعطي الأدوية للمريض المشوش مع إشراك العائلة."
+ },
+ "4446": {
+  "x": "The nurse teaches a responsible family member to give the medications and supervises to ensure safety.",
+  "xa": "علّم أحد أفراد العائلة المسؤولين وراقب إعطاء الدواء."
+ },
+ "4447": {
+  "x": "High-dose steroids suppress immunity, so live vaccines are contraindicated and response to other vaccines may be reduced.",
+  "xa": "الكورتيزون (steroids) يمنع إعطاء اللقاحات الحية."
+ },
+ "4449": {
+  "x": "Regular (short-acting) insulin starts working in about 30–60 minutes and peaks in about 2–4 hours; onset of 2 hours fits intermediate-acting NPH.",
+  "xa": "الإنسولين العادي: يبدأ خلال 30–60 دقيقة وذروته 2–4 ساعات.",
+  "a": 0,
+  "o": [
+   "Onset 30–60 minutes, peak 2–4 hours",
+   "Onset 2 hr, peak 4 hr",
+   "Onset 30 min, peak 1 hr",
+   "Onset 4 hr, peak 6 hr"
+  ]
+ },
+ "4450": {
+  "x": "DKA treatment priorities are IV fluids to correct dehydration and IV insulin to lower glucose and stop ketone production, with potassium monitoring.",
+  "xa": "علاج DKA: سوائل وريدية وإنسولين."
+ },
+ "4451": {
+  "x": "A digoxin level of 2.6 is toxic, so the dose is held and the doctor informed immediately.",
+  "xa": "مستوى ديجوكسين سام: أوقف الجرعة وبلّغ الطبيب فوراً."
+ },
+ "4452": {
+  "x": "A level above 2.0 ng/mL indicates digoxin toxicity, so the nurse holds the drug and notifies the physician.",
+  "xa": "الديجوكسين فوق 2 سام، بلّغ الطبيب."
+ },
+ "4454": {
+  "x": "Volume = (250 mg ÷ 100 mg) × 5 mL = 12.5 mL.",
+  "xa": "(250 ÷ 100) × 5 = 12.5 مل.",
+  "q": "Doctor ordered 250 mg. Available: 100 mg/5 mL. How many mL should be given?",
+  "o": [
+   "10 mL",
+   "12.5 mL",
+   "15 mL",
+   "20 mL"
+  ]
+ },
+ "4455": {
+  "x": "Volume = (30 mg ÷ 15 mg) × 5 mL = 10 mL.",
+  "xa": "(30 ÷ 15) × 5 = 10 مل.",
+  "o": [
+   "5 mL",
+   "10 mL",
+   "15 mL",
+   "20 mL"
+  ]
+ },
+ "4456": {
+  "x": "gtt/min = (900 mL × 20) ÷ 360 min = 50 gtt/min.",
+  "xa": "(900 × 20) ÷ 360 = 50 نقطة/دقيقة.",
+  "o": [
+   "30 gtt/min",
+   "50 gtt/min",
+   "60 gtt/min",
+   "100 gtt/min"
+  ]
+ },
+ "4457": {
+  "x": "Volume = 6,000 units ÷ 4,000 units/mL = 1.5 mL.",
+  "xa": "6000 ÷ 4000 = 1.5 مل.",
+  "o": [
+   "1 mL",
+   "1.5 mL",
+   "2 mL",
+   "2.5 mL"
+  ]
+ },
+ "4458": {
+  "x": "0.2 g = 200 mg; (200 ÷ 400) × 10 mL = 5 mL.",
+  "xa": "0.2 غ = 200 ملغ، فالجرعة 5 مل.",
+  "o": [
+   "0.5 mL",
+   "5 mL",
+   "2 mL",
+   "4 mL"
+  ]
+ },
+ "4460": {
+  "x": "Tablets = 15 mg ÷ 10 mg = 1.5 tablets (using scored tablets).",
+  "xa": "15 ÷ 10 = 1.5 حبة.",
+  "o": [
+   "1 tablet",
+   "2 tablets",
+   "1.5 tablets",
+   "0.5 tablet"
+  ]
+ },
+ "4465": {
+  "x": "Charting a drug before it is given is a medication/documentation error because the record may be false if the dose is not given.",
+  "xa": "التوثيق قبل إعطاء الدواء يعتبر خطأ دوائي."
+ },
+ "4466": {
+  "x": "The nurse is responsible for double-checking the calculation and giving the infusion as ordered, not changing it independently.",
+  "xa": "الممرض مسؤول عن التحقق من الحساب وإعطاء الدواء حسب الأمر."
+ }
+}

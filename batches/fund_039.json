@@ -1,0 +1,432 @@
+{
+ "4275": {
+  "x": "30 mg/kg x 65 kg = 1,950 mg, which equals 1.95 g (divide mg by 1,000).",
+  "xa": "الجرعة = 30 × 65 = 1950 mg = 1.95 جرام.",
+  "o": [
+   "1.95 grams",
+   "5 grams",
+   "19.5 grams",
+   "195 grams"
+  ]
+ },
+ "4276": {
+  "x": "Desired/available = 500 mg / 250 mg = 2 tablets.",
+  "xa": "500 ÷ 250 = 2 حبة."
+ },
+ "4277": {
+  "x": "The stock strength is 150 mg/mL (900/6), so 600 mg / 150 mg/mL = 4 mL.",
+  "xa": "التركيز 150 mg لكل 1 mL، إذن 600 ÷ 150 = 4 mL."
+ },
+ "4278": {
+  "x": "1 g = 1,000 mg; at 250 mg/mL the volume is 1,000/250 = 4 mL (two reconstituted vials are needed).",
+  "xa": "1 g = 1000 mg، و 1000 ÷ 250 = 4 mL."
+ },
+ "4279": {
+  "x": "0.01 g/mL equals 10 mg/mL, so a 1 mg dose needs 1/10 = 0.1 mL.",
+  "xa": "التركيز 10 mg/mL، إذن 1 mg يحتاج 0.1 mL.",
+  "q": "A physician orders morphine 1 mg. The available concentration is 0.01 g/mL. How many mL should the nurse administer?",
+  "o": [
+   "1 mL",
+   "10 mL",
+   "0.1 mL",
+   "100 mL"
+  ]
+ },
+ "4280": {
+  "x": "0.01 mg/kg x 70 kg = 0.7 mg; the other values misplace the decimal point.",
+  "xa": "0.01 × 70 = 0.7 mg، انتبه للفاصلة العشرية.",
+  "o": [
+   "0.07 mg",
+   "7 mg",
+   "0.7 mg",
+   "70 mg"
+  ]
+ },
+ "4282": {
+  "x": "With 40 mg in 5 mL, a 20 mg dose is (20/40) x 5 = 2.5 mL.",
+  "xa": "(20 ÷ 40) × 5 = 2.5 mL لكل جرعة.",
+  "q": "A physician orders amoxicillin 20 mg twice daily. The pharmacy supplies 40 mg/5 mL. How much should be administered per dose?",
+  "o": [
+   "2.5 mL",
+   "5 mL",
+   "1 mL",
+   "2 mL"
+  ],
+  "a": 0
+ },
+ "4283": {
+  "x": "The new order replaces the old one, so the pump is set to the newly ordered 300 mL/hr.",
+  "xa": "المعدل الجديد هو المكتوب في الأمر الجديد: 300 mL/hr.",
+  "a": 3
+ },
+ "4284": {
+  "x": "10 mg in 5 mL means each mg is contained in 5/10 = 0.5 mL.",
+  "xa": "كل 1 mg موجود في 0.5 mL (5 ÷ 10).",
+  "o": [
+   "0.5 mL per mg",
+   "1 mL per mg",
+   "2 mL per mg",
+   "5 mL per mg"
+  ],
+  "a": 0
+ },
+ "4286": {
+  "x": "0.1 mg/kg x 77 kg = 7.7 mg; other choices shift the decimal place.",
+  "xa": "0.1 × 77 = 7.7 mg.",
+  "o": [
+   "0.77 mg",
+   "7.7 mg",
+   "77 mg",
+   "770 mg"
+  ]
+ },
+ "4287": {
+  "x": "0.5 g = 500 mg, and 500/250 = 2 tablets.",
+  "xa": "0.5 g = 500 mg، إذن حبتين."
+ },
+ "4288": {
+  "x": "Hourly rate = total volume / hours = 1,500 / 12 = 125 mL/hr.",
+  "xa": "1500 ÷ 12 = 125 mL/hr."
+ },
+ "4289": {
+  "x": "(750 mg / 250 mg) x 5 mL = 15 mL.",
+  "xa": "(750 ÷ 250) × 5 = 15 mL.",
+  "q": "A physician prescribes 750 mg of an oral antibiotic suspension. The medication container is labeled 250 mg per 5 mL. What volume should the nurse administer?"
+ },
+ "4290": {
+  "x": "Nitroglycerin is normally ordered in fractions of a milligram (e.g., 0.4 mg SL), so 50 mg is unsafe; the nurse holds it and contacts the prescriber.",
+  "xa": "جرعة Nitroglycerin هذه عالية جداً، أوقفها وبلغ الطبيب."
+ },
+ "4291": {
+  "x": "A placebo is an inactive substance given for its psychological effect, not for any pharmacological action.",
+  "xa": "الدواء بدون مفعول دوائي يسمى Placebo."
+ },
+ "4292": {
+  "x": "A questionable high-alert dose must be clarified with the prescriber before giving it; holding silently or delaying verification is unsafe.",
+  "xa": "إذا كانت جرعة المورفين عالية، تواصل مع الطبيب قبل الإعطاء."
+ },
+ "4293": {
+  "x": "An unusually high opioid dose must be clarified with the prescriber; the nurse may not change the dose alone or simply document concerns.",
+  "xa": "لا تعطي ولا تغيّر الجرعة بنفسك، تواصل مع الطبيب للتوضيح.",
+  "o": [
+   "Administer the dose as ordered",
+   "Contact the prescribing physician",
+   "Reduce the dose by half",
+   "Document concerns in the chart only"
+  ]
+ },
+ "4294": {
+  "x": "The first step for any dose that looks unsafe is to clarify it with the prescriber before administration.",
+  "xa": "أي جرعة غير طبيعية: وضّحها مع الطبيب أولاً."
+ },
+ "4295": {
+  "x": "0.1 mg = 100 mcg, so 150 mcg / 100 mcg = 1.5 tablets.",
+  "xa": "0.1 mg = 100 mcg، إذن 150 ÷ 100 = 1.5 حبة.",
+  "o": [
+   "1 tablet",
+   "0.5 tablet",
+   "2 tablets",
+   "1.5 tablets"
+  ]
+ },
+ "4296": {
+  "x": "0.01 mg/kg x 2.5 kg = 0.025 mg; at 1 mg/mL that is 0.025 mL.",
+  "xa": "0.01 × 2.5 = 0.025 mg = 0.025 mL.",
+  "o": [
+   "0.1 mL",
+   "0.25 mL",
+   "0.5 mL",
+   "0.025 mL"
+  ]
+ },
+ "4297": {
+  "x": "0.1 mg/kg x 77 kg = 7.7 mg IV.",
+  "xa": "0.1 × 77 = 7.7 mg.",
+  "o": [
+   "0.77 mg",
+   "3 mg",
+   "4 mg",
+   "7.7 mg"
+  ]
+ },
+ "4298": {
+  "x": "The nurse cannot round a dose on their own; the prescriber must revise the order to match what can be safely delivered.",
+  "xa": "لا تقرّب الجرعة بنفسك، اطلب من الطبيب تعديل الوصفة."
+ },
+ "4299": {
+  "x": "Sublingual nitroglycerin is absorbed through the mucosa under the tongue; it must not be swallowed, chewed, or snorted.",
+  "xa": "حبة Nitroglycerin توضع تحت اللسان حتى تذوب كاملاً."
+ },
+ "4300": {
+  "x": "0.2 g = 200 mg, and 200/100 = 2 capsules per dose.",
+  "xa": "0.2 g = 200 mg، إذن كبسولتين."
+ },
+ "4301": {
+  "x": "If the prescriber insists on an order the nurse believes is unsafe, the nurse withholds it and escalates through the chain of command.",
+  "xa": "إذا أصر الطبيب على أمر غير آمن، صعّد الأمر حسب التسلسل الإداري (chain of command)."
+ },
+ "4303": {
+  "x": "The standard dosage formula is Desired/Have x Quantity; BSA, Parkland, and GCS serve other purposes.",
+  "xa": "معادلة الجرعة: المطلوب ÷ المتوفر × الكمية (D/H × Q)."
+ },
+ "4304": {
+  "x": "An unclear order is never followed or ignored; it is clarified with the prescriber per policy before acting.",
+  "xa": "الأمر غير الواضح لازم يتوضح مع الطبيب قبل التنفيذ."
+ },
+ "4306": {
+  "x": "Opioids depress the brainstem respiratory center, so new dyspnea after recent opioid doses suggests respiratory depression.",
+  "xa": "المسكنات الأفيونية (opioids) تسبب ضعف التنفس."
+ },
+ "4307": {
+  "x": "RR 8 and SpO2 86% after morphine indicate opioid respiratory depression; naloxone reverses opioids (flumazenil reverses benzodiazepines).",
+  "xa": "مضاد المورفين هو Naloxone."
+ },
+ "4308": {
+  "x": "Low-dose heparin (or LMWH) is standard postoperative DVT prophylaxis; the other drugs do not prevent clots.",
+  "xa": "Heparin يُعطى للوقاية من جلطة الساق DVT بعد العملية."
+ },
+ "4309": {
+  "x": "Morphine, an opioid, depresses breathing; paracetamol, ondansetron, and ibuprofen do not.",
+  "xa": "Morphine يسبب هبوط التنفس (respiratory depression)."
+ },
+ "4310": {
+  "x": "Warfarin is an anticoagulant, so the main concern is bleeding (monitor INR and signs of bleeding).",
+  "xa": "أهم أثر جانبي لـ Warfarin هو النزيف."
+ },
+ "4311": {
+  "x": "Falling BP, rising HR and RR, and dropping urine output without fever point to hypovolemic shock from bleeding; septic shock would usually show fever.",
+  "xa": "هبوط الضغط وزيادة النبض وقلة البول بعد العملية = صدمة نزيف (hypovolemic shock)."
+ },
+ "4312": {
+  "x": "IV antihypertensives can drop BP quickly, so close vital sign monitoring is the priority; stopping or slowing without a reason is not indicated.",
+  "xa": "مع أدوية الضغط الوريدية راقب العلامات الحيوية عن قرب."
+ },
+ "4313": {
+  "x": "Enoxaparin (a LMWH) is the usual agent for postpartum DVT prophylaxis because it is effective, safe in breastfeeding, and needs little monitoring.",
+  "xa": "Enoxaparin هو الدواء المعتاد للوقاية من DVT بعد الولادة."
+ },
+ "4314": {
+  "x": "Reflexes +2 are normal and 100 mL in 3 hours (about 33 mL/hr) exceeds the 30 mL/hr minimum, so there are no toxicity signs and the infusion continues.",
+  "xa": "المنعكسات طبيعية والبول كافي (أكثر من 30 mL/hr)، فنستمر في magnesium sulfate.",
+  "a": 0
+ },
+ "4315": {
+  "x": "Magnesium sulfate is the drug of choice to prevent eclamptic seizures.",
+  "xa": "Magnesium sulfate يمنع التشنجات في تسمم الحمل."
+ },
+ "4316": {
+  "x": "Infections in pregnancy should be treated, but with antibiotics known to be safe for the fetus (e.g., penicillins, cephalosporins).",
+  "xa": "عالج الالتهاب بمضاد حيوي آمن للحامل."
+ },
+ "4317": {
+  "x": "Genital herpes is viral and is treated with the antiviral acyclovir; the other drugs target bacteria or fungi.",
+  "xa": "الهربس التناسلي يُعالج بـ Acyclovir."
+ },
+ "4318": {
+  "x": "In preeclampsia, magnesium sulfate is given mainly to prevent seizures (eclampsia).",
+  "xa": "الهدف من magnesium sulfate منع التشنجات."
+ },
+ "4319": {
+  "x": "Some antibiotics (notably rifampin) can reduce the effectiveness of oral contraceptives, so backup contraception may be advised.",
+  "xa": "بعض المضادات الحيوية تقلل فعالية حبوب منع الحمل.",
+  "q": "A woman taking an antibiotic asks if it will interfere with her birth control pills. What is the nurse's most appropriate response?"
+ },
+ "4320": {
+  "x": "20 mg / 5 mg/mL = 4 mL.",
+  "xa": "20 ÷ 5 = 4 mL."
+ },
+ "4321": {
+  "x": "Indomethacin (a prostaglandin inhibitor) promotes closure of a patent ductus arteriosus in preterm infants.",
+  "xa": "Indomethacin يساعد على إغلاق PDA."
+ },
+ "4323": {
+  "x": "1,000 mg / 200 mg = 5 tablets per day.",
+  "xa": "1000 ÷ 200 = 5 حبات."
+ },
+ "4324": {
+  "x": "(20 mg / 40 mg) x 5 mL = 2.5 mL per dose.",
+  "xa": "(20 ÷ 40) × 5 = 2.5 mL.",
+  "o": [
+   "2.5 mL",
+   "2 mL",
+   "0.5 mL",
+   "5 mL"
+  ],
+  "a": 0
+ },
+ "4325": {
+  "x": "Mood stabilizers such as lithium and valproate are well known to cause hair thinning/loss; they tend to increase appetite and weight, and sexual dysfunction is more typical of SSRIs.",
+  "xa": "أدوية ثنائي القطب مثل lithium و valproate قد تسبب تساقط الشعر.",
+  "a": 0
+ },
+ "4327": {
+  "x": "Flumazenil can trigger seizures, especially in chronic benzodiazepine users or mixed overdoses, so seizure risk is checked before giving it.",
+  "xa": "Flumazenil ممكن يسبب تشنجات (seizures).",
+  "q": "A psychiatric patient received an overdose of a benzodiazepine. The doctor prescribed an antidote. Which adverse effect of flumazenil should you check for before administration?",
+  "o": [
+   "Anxiety",
+   "Seizure",
+   "Shivering",
+   "Chest pain"
+  ]
+ },
+ "4328": {
+  "x": "Calmly exploring the patient's feelings builds trust and addresses the paranoid belief; forcing medication or NG insertion violates rights.",
+  "xa": "استكشف مشاعر المريض بهدوء ولا تجبره على الدواء."
+ },
+ "4329": {
+  "x": "Having a second nurse verify the medication openly can reassure a suspicious patient, unlike arguing, ignoring, or stopping treatment.",
+  "xa": "تحقق من الدواء مع ممرضة ثانية أمام المريض لطمأنته."
+ },
+ "4330": {
+  "x": "Among the choices, inviting the patient to describe the belief explores their perceptions; arguing, swapping nurses, or forced NG are not therapeutic.",
+  "xa": "خلي المريض يعبّر عن سبب اعتقاده بدل الجدال معه."
+ },
+ "4331": {
+  "x": "Sexual dysfunction (low libido, delayed orgasm) is one of the most common SSRI side effects, including citalopram.",
+  "xa": "من أشهر أعراض SSRIs الجانبية ضعف الوظيفة الجنسية."
+ },
+ "4332": {
+  "x": "When interruptions are the root cause, the fix should target them directly, such as a no-interruption zone during medication rounds.",
+  "xa": "الحل هو منع المقاطعة أثناء إعطاء الأدوية (no-interruption)."
+ },
+ "4333": {
+  "x": "A no-interruption policy directly removes the identified root cause; education or more paperwork does not.",
+  "xa": "طبّق سياسة عدم المقاطعة أثناء إعطاء الأدوية."
+ },
+ "4334": {
+  "x": "A sentinel event is an unexpected event causing death or serious harm, such as a harmful overdose; near misses do not reach the patient.",
+  "xa": "الحدث الجسيم (sentinel event) هو خطأ سبب ضرر شديد أو وفاة."
+ },
+ "4335": {
+  "x": "Nerve agents inhibit acetylcholinesterase, so atropine (with pralidoxime) is given first; nitrite and thiosulfate treat cyanide.",
+  "xa": "علاج غاز الأعصاب هو Atropine.",
+  "o": [
+   "Adrenaline",
+   "Sodium nitrite",
+   "Atropine",
+   "Sodium thiosulfate"
+  ]
+ },
+ "4336": {
+  "x": "Atropine blocks the excess cholinergic effects of nerve agents and must be readily available.",
+  "xa": "Atropine هو المضاد لغازات الأعصاب."
+ },
+ "4338": {
+  "x": "A value of 30 mg/dL after a meal is unexpected and reported by a student, so the nurse verifies it by rechecking (while observing the patient) before acting.",
+  "xa": "تأكد من القراءة بإعادة القياس أولاً."
+ },
+ "4339": {
+  "x": "An RCT randomly assigns participants to drug or placebo and gives the strongest evidence of the options listed.",
+  "xa": "أقوى دليل هنا هو RCT."
+ },
+ "4340": {
+  "x": "The independent variable is the presumed cause (hours of sleep); medication errors are the dependent outcome.",
+  "xa": "المتغير المستقل هو السبب: ساعات النوم."
+ },
+ "4341": {
+  "x": "Timing of antibiotic administration measures whether a care step was done, which is a process indicator.",
+  "xa": "قياس إعطاء المضاد قبل العملية في وقته = مؤشر عملية (process)."
+ },
+ "4342": {
+  "x": "Mannitol, an osmotic diuretic, draws fluid out of brain tissue and is the classic drug to lower ICP.",
+  "xa": "Mannitol يُعطى لتقليل ضغط الدماغ ICP."
+ },
+ "4343": {
+  "x": "During tocolysis the nurse keeps the woman positioned (side-lying) and continues monitoring contractions and fetal status.",
+  "xa": "مع أدوية وقف الطلق نراقب الانقباضات وحالة الجنين."
+ },
+ "4345": {
+  "x": "Irregular breakthrough bleeding (spotting) is the most common side effect of progestin-only pills.",
+  "xa": "أشهر عرض لحبوب البروجستين فقط هو التنقيط (spotting)."
+ },
+ "4346": {
+  "x": "Methylergonovine causes vasoconstriction and raises BP, so it is contraindicated with preeclampsia/hypertension.",
+  "xa": "Methergine ممنوع مع ارتفاع الضغط وتسمم الحمل."
+ },
+ "4347": {
+  "x": "Allergic rhinitis symptoms are histamine-mediated and relieved by antihistamines.",
+  "xa": "الحساسية تعالج بـ Antihistamine."
+ },
+ "4348": {
+  "x": "After placenta delivery, anti-insulin placental hormones disappear, so insulin needs drop sharply.",
+  "xa": "بعد الولادة تقل حاجة الأم للإنسولين."
+ },
+ "4349": {
+  "x": "Removal of the placenta removes insulin-resistant hormones, so the dose is reduced, but type 1 diabetes still requires insulin.",
+  "xa": "بعد الولادة نقلل جرعة الإنسولين لكن لا نوقفه في السكري النوع الأول."
+ },
+ "4350": {
+  "x": "Acidosis is a pH below 7.35; 7.10 is the only acidic value (7.35-7.45 is normal and 7.50 is alkalosis).",
+  "xa": "الحموضة تعني pH أقل من 7.35، مثل 7.10.",
+  "q": "Which arterial blood pH value is consistent with respiratory acidosis?",
+  "o": [
+   "7.50",
+   "7.10",
+   "7.35",
+   "7.45"
+  ]
+ },
+ "4351": {
+  "x": "WHO recommends 1 mg vitamin K IM for term newborns (0.5 mg is used for very small preterm infants).",
+  "xa": "جرعة فيتامين K لحديث الولادة 1 mg في العضل.",
+  "o": [
+   "1 mg",
+   "2 mg",
+   "0.5 mg",
+   "0.1 mg"
+  ],
+  "a": 0
+ },
+ "4352": {
+  "x": "Giving the wrong dose is a medication error; a near miss does not reach the patient and an ADR occurs at correct doses.",
+  "xa": "إعطاء جرعة خاطئة = خطأ دوائي (medication error).",
+  "q": "Administering a wrong dose of medication is classified as what type of error?"
+ },
+ "4354": {
+  "x": "Regular insulin starts working in about 30-60 minutes, so a meal should follow within that window to avoid hypoglycemia.",
+  "xa": "بعد Regular insulin يأكل المريض خلال 30–60 دقيقة."
+ },
+ "4355": {
+  "x": "Mannitol is the osmotic agent commonly used after craniotomy to reduce cerebral edema.",
+  "xa": "Mannitol يقلل وذمة الدماغ بعد العملية."
+ },
+ "4356": {
+  "x": "Oxytocin contracts the uterus after delivery and is first-line to prevent postpartum hemorrhage.",
+  "xa": "Oxytocin يمنع نزيف ما بعد الولادة."
+ },
+ "4357": {
+  "x": "Correct patient identification with two identifiers is the first step of safe medication administration.",
+  "xa": "أول خطوة: التأكد من هوية المريض."
+ },
+ "4360": {
+  "x": "Saxenda (liraglutide) for weight management is approved only from age 12, so it should be stopped and the prescriber informed.",
+  "xa": "Saxenda غير مسموح تحت عمر 12 سنة، يتم إيقافه."
+ },
+ "4362": {
+  "x": "Rheumatic fever follows group A strep infection, and penicillin eradicates the organism and is used for prophylaxis.",
+  "xa": "الحمى الروماتيزمية تُعالج بـ Penicillin."
+ },
+ "4363": {
+  "x": "A caregiver who supervises medications ensures adherence and safety when the patient and elderly spouse cannot manage reliably.",
+  "xa": "وفّر مرافق يساعد في الأدوية والسلامة."
+ },
+ "4364": {
+  "x": "500 mL / 5 hr = 100 mL/hr; (100 x 15) / 60 = 25 gtt/min.",
+  "xa": "100 mL/hr، و (100 × 15) ÷ 60 = 25 نقطة/دقيقة.",
+  "o": [
+   "50 mL/hr, 13 gtt/min",
+   "100 mL/hr, 25 gtt/min",
+   "150 mL/hr, 38 gtt/min",
+   "125 mL/hr, 31 gtt/min"
+  ]
+ },
+ "4365": {
+  "x": "1,000 mL / 6 hr = 166.7, rounded to 167 mL/hr.",
+  "xa": "1000 ÷ 6 = 167 mL/hr تقريباً."
+ },
+ "4366": {
+  "x": "1,000/8 = 125 mL/hr; (125 x 15)/60 = 31.25, about 31 gtts/min.",
+  "xa": "(125 × 15) ÷ 60 = 31 نقطة/دقيقة."
+ }
+}

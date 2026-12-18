@@ -1,0 +1,500 @@
+{
+ "4467": {
+  "x": "Volume per hour = dose ÷ concentration. 400 mg/250 mL = 1.6 mg/mL, so 8.4 mg/hr ÷ 1.6 mg/mL = 5.25 mL/hr.",
+  "xa": "التركيز 1.6 mg/mL، فنقسم 8.4 على 1.6 = 5.25 mL/hr.",
+  "o": [
+   "2.1 mL/hr",
+   "2.5 mL/hr",
+   "5.25 mL/hr",
+   "10.5 mL/hr"
+  ]
+ },
+ "4468": {
+  "x": "Tidal volume = weight × mL/kg, so 70 kg × 8 mL/kg = 560 mL.",
+  "xa": "حجم النفس (tidal volume) = 70 × 8 = 560 mL.",
+  "q": "A mechanically ventilated patient weighs 70 kg. Using 8 mL/kg, what tidal volume should be set?"
+ },
+ "4471": {
+  "x": "Daily dose = 10 mg/kg × 15 kg = 150 mg; at 125 mg/5 mL (25 mg/mL) that is 6 mL/day, given as 3 mL twice daily (BID).",
+  "xa": "الجرعة اليومية 150 mg = 6 mL، تنقسم على جرعتين: 3 mL مرتين يوميًا (BID).",
+  "q": "Doctor ordered 10 mg/kg/day for a child weighing 15 kg. Available: 125 mg/5 mL. How should the nurse schedule the doses?",
+  "o": [
+   "2 mL QID",
+   "3 mL BID (6 mL/day)",
+   "5 mL OD",
+   "6 mL PRN"
+  ]
+ },
+ "4472": {
+  "x": "Drops/min = (volume × drop factor) ÷ minutes = (600 × 15) ÷ 600 = 15 gtt/min.",
+  "xa": "معدل التنقيط = (600 × 15) ÷ 600 دقيقة = 15 قطرة/دقيقة.",
+  "q": "600 mL is to be infused over 10 hours using a set with a drop factor of 15 gtt/mL. What is the flow rate in gtt/min?",
+  "o": [
+   "15 gtt/min",
+   "20 gtt/min",
+   "25 gtt/min",
+   "30 gtt/min"
+  ]
+ },
+ "4474": {
+  "x": "Each dose needs 250 ÷ 125 = 2 tablets; every 6 hours means 4 doses a day, so 2 × 4 = 8 tablets/day.",
+  "xa": "كل جرعة حبتين، و4 جرعات في اليوم = 8 حبات.",
+  "q": "A physician orders paracetamol 250 mg every 6 hours. Available tablets are 125 mg each. How many tablets will the patient take per day?"
+ },
+ "4475": {
+  "x": "Daily dose = 12 × 25 = 300 mg; 125 mg/5 mL = 25 mg/mL, so 12 mL/day, which equals 4 mL three times daily (TDS).",
+  "xa": "300 mg يوميًا = 12 mL، يعني 4 mL ثلاث مرات (TDS).",
+  "q": "A child weighs 25 kg. Prescription: 12 mg/kg/day. Available concentration: 125 mg/5 mL. Which order is correct?"
+ },
+ "4477": {
+  "x": "Dose = weight × mg/kg = 10 kg × 22 mg/kg = 220 mg.",
+  "xa": "الجرعة = 10 × 22 = 220 mg."
+ },
+ "4482": {
+  "x": "Tolerance means the body adapts so a higher dose is needed to get the same effect; dependence, withdrawal and addiction are different concepts.",
+  "xa": "التحمل (tolerance) يعني المريض يحتاج جرعة أعلى لنفس التأثير."
+ },
+ "4483": {
+  "x": "Most hospital policies allow scheduled medications to be given within 30 minutes before or after the ordered time.",
+  "xa": "الوقت المسموح لإعطاء الدواء هو 30 دقيقة قبل أو بعد الموعد."
+ },
+ "4484": {
+  "x": "In DKA, dextrose (e.g., D5) is added to IV fluids when glucose falls to about 250 mg/dL so insulin can continue clearing ketones without causing hypoglycemia.",
+  "xa": "في DKA نضيف الجلوكوز (dextrose) للمحلول لما يوصل السكر حوالي 250 mg/dL.",
+  "q": "During IV insulin therapy for diabetic ketoacidosis, at what blood glucose level should dextrose be added to IV fluids?"
+ },
+ "4485": {
+  "x": "The Situation part of SBAR states the current problem clearly and briefly, which here is the missing morphine ampule; the other statements do not describe the problem.",
+  "xa": "في SBAR جزء Situation يوضح المشكلة الحالية: فقدان أمبولة المورفين."
+ },
+ "4486": {
+  "x": "Expired medications are an immediate threat to the couple's health, so replacing them comes first; cleaning and contacting a distant relative matter but are less urgent.",
+  "xa": "الأولوية سلامة المريض: استبدال الأدوية المنتهية أولًا.",
+  "a": 2,
+  "o": [
+   "Document the findings and revisit next month",
+   "Clean their home immediately",
+   "Replace expired medications",
+   "Contact their daughter who lives far away"
+  ]
+ },
+ "4487": {
+  "x": "A nurse cannot give a controlled drug without a valid prescription and proper assessment; sending the doctor to the ER gets him properly assessed and treated.",
+  "xa": "ما نعطي مورفين بدون وصفة وتقييم، نحوله للطوارئ (ER).",
+  "o": [
+   "Administer the morphine immediately",
+   "Refer him to the Emergency Room",
+   "Give him morphine from ward stock as a favor",
+   "Ask him to write a prescription first"
+  ]
+ },
+ "4488": {
+  "x": "Flushing and rash on the upper body during fast vancomycin infusion is red man syndrome; stop or slow the infusion and inform the physician (antihistamines may be ordered).",
+  "xa": "احمرار الوجه والرقبة مع vancomycin السريع = Red man syndrome، نوقف أو نبطئ ونبلغ الطبيب."
+ },
+ "4489": {
+  "x": "A D-dimer below about 0.5 mcg/mL is within the normal range, so 0.3 mcg/mL is normal and argues against active clot formation.",
+  "xa": "D-dimer أقل من 0.5 mcg/mL طبيعي، فـ 0.3 طبيعي.",
+  "a": 0
+ },
+ "4490": {
+  "x": "Near misses must be reported through the incident/near-miss system so the cause can be fixed before harm happens.",
+  "xa": "الخطأ الوشيك (near miss) لازم ينكتب له تقرير لمنع تكراره."
+ },
+ "4491": {
+  "x": "Severe post-operative pain that cannot be assessed remotely may signal a complication, so the patient should go to the emergency department now.",
+  "xa": "ألم شديد بعد العملية بدون فحص = يروح الطوارئ فورًا."
+ },
+ "4492": {
+  "x": "For verbal orders in emergencies, the nurse uses read-back: repeat the order to the prescriber and get confirmation before giving the drug.",
+  "xa": "في الأوامر الشفهية نعيد الأمر للطبيب للتأكيد (read-back)."
+ },
+ "4493": {
+  "x": "A found tablet is not given or reused; discard it, inform the physician of the missed dose, and file an incident report (not kept in the medical record).",
+  "xa": "نتخلص من الحبة، نبلغ الطبيب، ونكتب incident report (ما يوضع في ملف المريض)."
+ },
+ "4494": {
+  "x": "Any narcotic count discrepancy must be documented and reported immediately per policy; ignoring, replacing or delaying it is unsafe and illegal.",
+  "xa": "نقص المورفين يجب توثيقه وكتابة تقرير حادث فورًا."
+ },
+ "4495": {
+  "x": "ST elevation means STEMI, which needs urgent reperfusion with thrombolytics or primary PCI (aspirin is also given early).",
+  "xa": "ارتفاع ST يعني STEMI ويحتاج فتح الشريان: thrombolytics أو PCI.",
+  "o": [
+   "Diuretics",
+   "Thrombolytics (tPA) or prepare for PCI",
+   "Antibiotics",
+   "Antiemetics"
+  ]
+ },
+ "4496": {
+  "x": "Loop and thiazide diuretics waste potassium and can cause hypokalemia with flat T waves and U waves; ACE inhibitors tend to raise potassium.",
+  "xa": "مدرات البول مثل furosemide تسبب نقص البوتاسيوم (hypokalemia).",
+  "o": [
+   "ACE inhibitor",
+   "Beta blocker",
+   "Loop diuretic (furosemide)",
+   "Calcium channel blocker"
+  ]
+ },
+ "4497": {
+  "x": "An elderly patient without support needs follow-up such as home care visits or regular phone calls to help with medication adherence.",
+  "xa": "المسن بدون أهل نرتب له رعاية منزلية أو اتصالات متابعة."
+ },
+ "4498": {
+  "x": "Dose = 0.01 mg/kg × 2.5 kg = 0.025 mg; at 1 mg/mL that is 0.025 mL.",
+  "xa": "الجرعة 0.025 mg = 0.025 mL.",
+  "a": 3,
+  "o": [
+   "0.1 mL",
+   "0.25 mL",
+   "0.5 mL",
+   "0.025 mL"
+  ]
+ },
+ "4499": {
+  "x": "0.01 mg/kg × 2.5 kg = 0.025 mg; with 1 mg/mL epinephrine the volume is 0.025 mL.",
+  "xa": "الجرعة = 0.01 × 2.5 = 0.025 mL.",
+  "q": "Epinephrine pediatric dose is 0.01 mg/kg (available 1 mg/mL). For an infant weighing 2.5 kg, how many mL should be administered?",
+  "o": [
+   "0.1 mL",
+   "0.5 mL",
+   "0.01 mL",
+   "0.025 mL"
+  ]
+ },
+ "4500": {
+  "x": "Competent patients have autonomy to refuse treatment; the nurse respects the choice, educates, and helps arrange an acceptable alternative with the prescriber.",
+  "xa": "نحترم قرار المريض (autonomy) ونعرض بديل."
+ },
+ "4502": {
+  "x": "Antipsychotics, especially first-generation ones like haloperidol, block dopamine and commonly cause extrapyramidal symptoms.",
+  "xa": "الأعراض خارج الهرمية (EPS) تأتي غالبًا من مضادات الذهان (antipsychotics)."
+ },
+ "4504": {
+  "x": "In asystole, epinephrine 1 mg is given IV/IO using the 1:10,000 (0.1 mg/mL) concentration; 1:1000 is for IM use in anaphylaxis.",
+  "xa": "في asystole نعطي epinephrine وريدي بتركيز 1:10000."
+ },
+ "4505": {
+  "x": "Applying a warm compress is a non-drug pain relief measure; narcotics are pharmacologic, and IV fluids or blood do not treat pain.",
+  "xa": "الكمادات الدافئة طريقة غير دوائية لتخفيف الألم.",
+  "q": "Which nursing intervention reduces pain non-pharmacologically?",
+  "o": [
+   "Administer narcotics",
+   "Give IV fluids",
+   "Blood transfusion",
+   "Apply warm compress"
+  ]
+ },
+ "4506": {
+  "x": "gtt/min = (mL/hr × drop factor) ÷ 60 = (100 × 15) ÷ 60 = 25 gtt/min.",
+  "xa": "(100 × 15) ÷ 60 = 25 قطرة/دقيقة.",
+  "a": 1,
+  "q": "IV flow rate is 100 mL/hr with a drop factor of 15 gtt/mL. What is the rate in gtt/min?",
+  "o": [
+   "13 gtt/min",
+   "25 gtt/min",
+   "50 gtt/min",
+   "100 gtt/min"
+  ]
+ },
+ "4507": {
+  "x": "Numbness, Chvostek/Trousseau signs and stridor after thyroidectomy indicate hypocalcemia from parathyroid injury; IV 10% calcium gluconate is the emergency treatment.",
+  "xa": "بعد استئصال الغدة الدرقية، علامات نقص الكالسيوم تعالج بـ calcium gluconate 10% وريدي."
+ },
+ "4508": {
+  "x": "Stopping prescribed medications by choice because of a false belief is noncompliance with the treatment plan.",
+  "xa": "إيقاف الأدوية بقرار المريض = عدم الالتزام (Noncompliance)."
+ },
+ "4509": {
+  "x": "With a microdrip set (60 gtt/mL), gtt/min equals mL/hr: 250 mL ÷ 8 hr ≈ 31, so about 30 gtt/min.",
+  "xa": "في microdrip القطرات/دقيقة = mL/hr، يعني 250 ÷ 8 ≈ 30.",
+  "q": "An IV infusion of 250 mL is to run over 8 hours using a microdrip set (60 gtt/mL). What is the approximate flow rate?"
+ },
+ "4510": {
+  "x": "Diuretics such as furosemide reduce the fluid overload/edema of nephrotic syndrome (steroids treat the underlying disease).",
+  "xa": "مدرات البول (furosemide) تقلل الوذمة في nephrotic syndrome."
+ },
+ "4511": {
+  "x": "Sodium bicarbonate is key in salicylate overdose: it corrects acidosis and alkalinizes urine to speed aspirin excretion.",
+  "xa": "في تسمم الأسبرين نجهز sodium bicarbonate.",
+  "a": 3
+ },
+ "4512": {
+  "x": "Touching or treating a patient without consent, such as forcing medication, is battery.",
+  "xa": "إعطاء الدواء بالقوة بدون موافقة = Battery.",
+  "q": "A nurse forcibly administers medication to a patient who refuses. Which legal violation occurred?"
+ },
+ "4513": {
+  "x": "(40 mg ÷ 20 mg) × 2 mL = 4 mL.",
+  "xa": "(40 ÷ 20) × 2 = 4 mL."
+ },
+ "4514": {
+  "x": "Furosemide is a loop diuretic that causes potassium loss, so potassium must be monitored to prevent hypokalemia.",
+  "xa": "furosemide يسبب نقص البوتاسيوم، نراقب K."
+ },
+ "4519": {
+  "x": "Loss of deep tendon (patellar) reflexes is the earliest sign of magnesium toxicity, so reflexes are checked regularly along with respirations.",
+  "xa": "أول علامة لتسمم المغنيسيوم اختفاء المنعكسات (patellar reflex).",
+  "o": [
+   "Check blood pressure",
+   "Check blood glucose",
+   "Deep tendon reflexes (e.g., patellar reflex)",
+   "Respiratory rate"
+  ]
+ },
+ "4520": {
+  "x": "Strict aseptic technique and hand hygiene are the main ways to prevent MRSA surgical-site infections; routine vancomycin promotes resistance.",
+  "xa": "منع MRSA في القيصرية يكون بالتعقيم (aseptic technique)."
+ },
+ "4521": {
+  "x": "In DKA, regular insulin is given as a continuous IV infusion for rapid, adjustable control.",
+  "xa": "في DKA الإنسولين regular يعطى بالوريد تسريب مستمر."
+ },
+ "4522": {
+  "x": "Scheduled medications are generally acceptable within 30 minutes of the ordered time.",
+  "xa": "الوقت المسموح 30 دقيقة قبل أو بعد."
+ },
+ "4524": {
+  "x": "Rotating injection sites in a planned pattern prevents lipodystrophy, which would otherwise affect insulin absorption and dose accuracy.",
+  "xa": "تدوير أماكن الحقن يمنع تليف الجلد ويحافظ على امتصاص الإنسولين.",
+  "o": [
+   "Always use the same site",
+   "Rotate injection sites systematically",
+   "Inject into bruised areas",
+   "Use only the abdomen"
+  ]
+ },
+ "4525": {
+  "x": "Adolescents can manage their own insulin; teach with age-appropriate explanation, demonstrate the technique and let them practice (return demonstration).",
+  "xa": "المراهق نعلمه بأسلوب مناسب لعمره ونطبق أمامه ونخليه يجرب.",
+  "o": [
+   "Ask parents to administer all doses",
+   "Demonstrate the technique with age-appropriate teaching and allow practice",
+   "Give written instructions only",
+   "Wait for parent approval"
+  ]
+ },
+ "4526": {
+  "x": "Insulin is routinely injected subcutaneously; it is destroyed if taken orally and IV is reserved for regular insulin in emergencies.",
+  "xa": "الإنسولين يعطى تحت الجلد (subcutaneous)."
+ },
+ "4528": {
+  "x": "Antithyroid drugs such as methimazole or PTU reduce thyroid hormone production; levothyroxine is for hypothyroidism.",
+  "xa": "فرط الغدة الدرقية نعالجه بـ methimazole أو PTU."
+ },
+ "4529": {
+  "x": "Thiamazole (methimazole) blocks thyroid hormone synthesis; propranolol only controls symptoms and levothyroxine would worsen the condition.",
+  "xa": "علاج فرط الدرقية: methimazole (thiamazole)."
+ },
+ "4531": {
+  "x": "Mannitol, an osmotic diuretic, draws fluid out of brain tissue and is the main drug for lowering raised intracranial pressure.",
+  "xa": "لخفض ضغط الدماغ (ICP) نستخدم mannitol."
+ },
+ "4532": {
+  "x": "(900 mL × 20 gtt/mL) ÷ 360 min = 50 gtt/min.",
+  "xa": "(900 × 20) ÷ 360 = 50 قطرة/دقيقة.",
+  "q": "900 mL of IV fluid is to be infused over 6 hours. The IV set has a drop factor of 20 gtt/mL. What is the drip rate in drops per minute?"
+ },
+ "4533": {
+  "x": "30 mL in 15 minutes is 30 × 4 = 120 mL per hour.",
+  "xa": "30 mL في ربع ساعة = 120 mL/hr."
+ },
+ "4534": {
+  "x": "(2000 mL × 10) ÷ 720 min ≈ 27.8, rounded to 28 gtt/min.",
+  "xa": "(2000 × 10) ÷ 720 ≈ 28 قطرة/دقيقة.",
+  "q": "IV calculation: 2 L to infuse over 12 hours, drop factor 10 gtt/mL. What is the flow rate?"
+ },
+ "4536": {
+  "x": "(400 mL × 60) ÷ 240 min = 100 gtt/min; with a 60 gtt/mL set, gtt/min equals mL/hr (400 ÷ 4 = 100).",
+  "xa": "(400 × 60) ÷ 240 = 100 قطرة/دقيقة.",
+  "a": 2
+ },
+ "4537": {
+  "x": "(100 mL/hr × 15) ÷ 60 = 25 gtt/min.",
+  "xa": "(100 × 15) ÷ 60 = 25 قطرة/دقيقة.",
+  "q": "IV order: 100 mL/hr, drop factor 15 gtt/mL. What is the flow rate?",
+  "o": [
+   "5 gtt/min",
+   "13 gtt/min",
+   "25 gtt/min",
+   "20 gtt/min"
+  ]
+ },
+ "4538": {
+  "x": "3000 mL ÷ 24 hr = 125 mL/hr (which with a 20 gtt/mL set is about 42 gtt/min).",
+  "xa": "3000 ÷ 24 = 125 mL/hr.",
+  "q": "IV order: 3000 mL over 24 hours (drop factor 20 gtt/mL). What is the hourly infusion rate?",
+  "o": [
+   "100 mL/hr",
+   "125 mL/hr",
+   "150 mL/hr",
+   "42 mL/hr"
+  ]
+ },
+ "4539": {
+  "x": "Chills and fatigue during transfusion may signal a transfusion reaction, so the nurse stops the transfusion first, keeps the IV open with saline, and notifies the physician.",
+  "xa": "أي أعراض (برودة/رعشة) أثناء نقل الدم نوقف النقل فورًا.",
+  "q": "Two blood bags are being transfused and the patient becomes cold and tired. What should the nurse do?"
+ },
+ "4540": {
+  "x": "400 mg per dose ÷ 400 mg tablet = 1 tablet; twice daily gives 2 tablets per day.",
+  "xa": "حبة كل جرعة × مرتين = حبتين يوميًا.",
+  "q": "Ibuprofen 400 mg twice daily is ordered. Available tablets are 400 mg. How many tablets will the patient take per day?"
+ },
+ "4542": {
+  "x": "After a wrong-medication error, the first priority is patient safety: assess the patient and notify the physician; the incident report comes after.",
+  "xa": "بعد خطأ الدواء: نقيم المريض ونبلغ الطبيب أولًا، بعدين التقرير.",
+  "o": [
+   "Complete the incident report first",
+   "Assess the patient and notify the physician",
+   "Wait to see if adverse effects occur",
+   "Administer the correct medication"
+  ]
+ },
+ "4543": {
+  "x": "Cramping during iron infusion is often rate-related, so the nurse slows the infusion and monitors for a reaction.",
+  "xa": "تقلصات أثناء تسريب الحديد = نبطئ التسريب."
+ },
+ "4545": {
+  "x": "Opioids like morphine can depress breathing, especially in children, so respiratory rate and oxygenation must be monitored.",
+  "xa": "بعد المورفين للطفل نراقب التنفس.",
+  "q": "After giving a child morphine, what should the nurse do?"
+ },
+ "4547": {
+  "x": "When one nurse gives total care (assessment, medications, teaching) to a group of patients, this is primary nursing; team nursing divides care among a team led by an RN.",
+  "xa": "ممرضة وحدة تقدم كل الرعاية لمجموعة مرضى = Primary nursing.",
+  "a": 2
+ },
+ "4548": {
+  "x": "Nitroglycerin-induced hypotension is managed by elevating the legs, giving oxygen and IV fluids, and holding further nitrates.",
+  "xa": "هبوط الضغط بعد النيترو: نرفع الرجلين ونعطي أكسجين وسوائل."
+ },
+ "4549": {
+  "x": "Sodium bicarbonate is the key antidote-type therapy in salicylate overdose, correcting acidosis and enhancing urinary excretion of salicylate.",
+  "xa": "في تسمم الساليسيلات نجهز sodium bicarbonate.",
+  "a": 3,
+  "o": [
+   "Vitamin K",
+   "Atropine sulfate",
+   "Dextrose 50%",
+   "Sodium bicarbonate"
+  ]
+ },
+ "4550": {
+  "x": "\"hs\" (hora somni) means at bedtime, before sleep.",
+  "xa": "hs يعني وقت النوم."
+ },
+ "4551": {
+  "x": "Magnesium is held when toxicity appears: loss of reflexes or other neurologic depression, RR below 12, or urine below 100 mL in 4 hours; RR 16 and mild nausea are acceptable.",
+  "xa": "نوقف المغنيسيوم إذا ظهرت أعراض عصبية أو قلت المنعكسات.",
+  "o": [
+   "RR 16/min",
+   "Urine 200 mL/4 h",
+   "Neurologic symptoms (e.g., absent reflexes, confusion)",
+   "Mild nausea"
+  ]
+ },
+ "4553": {
+  "x": "0.01 mg/kg × 2.5 kg = 0.025 mg; at 1 mg/mL the volume is 0.025 mL.",
+  "xa": "الجرعة = 0.025 mL.",
+  "o": [
+   "0.025 mL",
+   "0.25 mL",
+   "0.5 mL",
+   "1 mL"
+  ]
+ },
+ "4554": {
+  "x": "Insulin dose is always calculated from the exact ordered dose and the vial concentration, never by giving the whole vial.",
+  "xa": "نحسب جرعة الإنسولين حسب الأمر الطبي بالضبط.",
+  "q": "An insulin vial contains 1000 units. The doctor orders a specific dose. What should the nurse do?"
+ },
+ "4556": {
+  "x": "Insulin is routinely given subcutaneously for steady absorption.",
+  "xa": "الإنسولين يعطى تحت الجلد (subcutaneous)."
+ },
+ "4557": {
+  "x": "Levothyroxine is taken on an empty stomach in the morning, 30-60 minutes before breakfast, for best absorption.",
+  "xa": "levothyroxine يؤخذ الصبح على معدة فاضية قبل الفطور."
+ },
+ "4559": {
+  "x": "Stopping long-term benzodiazepines abruptly can cause severe withdrawal and seizures, so the dose is tapered gradually under supervision.",
+  "xa": "البنزوديازيبين نوقفه تدريجيًا (taper) لتجنب الانسحاب والتشنجات.",
+  "q": "A patient has been taking benzodiazepines for several months and states, “I want to quit; this medication controls my life.” What is the most appropriate nursing intervention?"
+ },
+ "4563": {
+  "x": "Magnesium sulfate in pregnancy is mainly used to prevent and treat eclamptic seizures, not to lower blood pressure.",
+  "xa": "المغنيسيوم في الحمل لمنع تشنجات تسمم الحمل (eclampsia)."
+ },
+ "4565": {
+  "x": "Magnesium sulfate is the drug of choice for preventing seizures in preeclampsia/eclampsia.",
+  "xa": "المغنيسيوم يستخدم لمنع تشنجات eclampsia."
+ },
+ "4567": {
+  "x": "The nurse's priority is health teaching: provide smoking cessation education and support resources.",
+  "xa": "نعطي المدخن توعية وموارد للإقلاع عن التدخين.",
+  "q": "A man smokes many cigarettes daily. What is the priority nursing intervention?",
+  "o": [
+   "Ignore behavior",
+   "Provide smoking cessation education and resources",
+   "Prescribe medication only",
+   "Restrict activities"
+  ]
+ },
+ "4572": {
+  "x": "(375 mg ÷ 500 mg) × 2 mL = 1.5 mL.",
+  "xa": "(375 ÷ 500) × 2 = 1.5 mL.",
+  "q": "The doctor orders 375 mg of a medication. The vial contains 500 mg, reconstituted with 2 mL of normal saline. How many mL should the nurse draw to give the correct dose?",
+  "o": [
+   "0.75 mL",
+   "1.5 mL",
+   "2.5 mL",
+   "2 mL"
+  ]
+ },
+ "4576": {
+  "x": "Verbal explanation and discussion lets the nurse check understanding and answer questions; written material can support but not replace it.",
+  "xa": "نشرح الأعراض الجانبية للمريض ونناقشها معه.",
+  "q": "A patient asks about medication side effects. What is the best nursing action?"
+ },
+ "4578": {
+  "x": "(250 mg ÷ 100 mg) × 5 mL = 12.5 mL.",
+  "xa": "(250 ÷ 100) × 5 = 12.5 mL.",
+  "q": "Order: 250 mg. Available: 100 mg per 5 mL. Using Desired ÷ Available × Volume, how many mL should be given?",
+  "o": [
+   "10 mL",
+   "12.5 mL",
+   "15 mL",
+   "20 mL"
+  ]
+ },
+ "4579": {
+  "x": "0.15 mg ÷ 0.5 mg/mL = 0.3 mL.",
+  "xa": "0.15 ÷ 0.5 = 0.3 mL.",
+  "q": "0.15 mg is needed. The concentration is 0.5 mg/mL. How many mL should be given?",
+  "o": [
+   "1.5 mL",
+   "0.3 mL",
+   "0.25 mL",
+   "0.5 mL"
+  ]
+ },
+ "4580": {
+  "x": "(30 mg ÷ 15 mg) × 5 mL = 10 mL.",
+  "xa": "(30 ÷ 15) × 5 = 10 mL.",
+  "q": "30 mg ordered, available 15 mg/5 mL. How many mL?"
+ },
+ "4585": {
+  "x": "After an insulin overdose error, report to the charge nurse and physician right away and monitor glucose closely for hypoglycemia.",
+  "xa": "خطأ جرعة إنسولين زائدة: نبلغ المسؤولة والطبيب ونراقب السكر."
+ },
+ "4586": {
+  "x": "Error reporting is non-punitive and aims to find system causes, prevent recurrence and protect patients.",
+  "xa": "الهدف من تقرير الخطأ منع تكراره وسلامة المريض، مو العقاب."
+ },
+ "4588": {
+  "x": "If the dispensed drug does not match the order, the nurse withholds it and clarifies with the pharmacy/prescriber before giving anything.",
+  "xa": "إذا الدواء مختلف عن الأمر نوقف ونتأكد (clarify) قبل الإعطاء."
+ }
+}

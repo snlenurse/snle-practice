@@ -1,0 +1,410 @@
+{
+ "4188": {
+  "x": "A heart rate of 140/min is marked tachycardia, and beta-agonist bronchodilators raise heart rate further, so the dose should be held and the physician notified. Doubling the dose or giving a beta-blocker (which can trigger bronchospasm) is unsafe.",
+  "xa": "موسّع الشعب (bronchodilator) يرفع النبض، فإذا النبض 140 نوقف الجرعة ونبلغ الطبيب."
+ },
+ "4189": {
+  "x": "Repeated transfusions in thalassemia major cause iron overload, so lifelong iron chelation (deferasirox or deferoxamine) is essential to protect the heart and liver. Erythropoietin and hydroxyurea are not the standard long-term therapy.",
+  "xa": "مريض الثلاسيميا الكبرى يحتاج دواء طرد الحديد (iron chelation) مدى الحياة."
+ },
+ "4190": {
+  "x": "Deferoxamine is an iron-chelating agent that binds excess iron from repeated transfusions so it can be excreted in urine. Folic acid, erythropoietin and vitamin B12 do not remove iron.",
+  "xa": "دواء Deferoxamine يرتبط بالحديد الزائد ويطرده من الجسم."
+ },
+ "4191": {
+  "x": "Mood stabilizers in bipolar disorder are maintenance therapy; feeling better means the drug is working, and stopping it risks relapse. Stopping or taking it only when symptoms return is incorrect.",
+  "xa": "دواء ثنائي القطب (bipolar) يمنع الانتكاس، فلا يُوقف عند التحسن."
+ },
+ "4192": {
+  "x": "Continuing medication maintains mood stability and prevents relapse, which commonly follows abrupt discontinuation. The patient should never stop or change the dose without the psychiatrist.",
+  "xa": "الاستمرار على الدواء يحافظ على الاستقرار ويمنع رجوع الأعراض."
+ },
+ "4193": {
+  "x": "Atropine is the first-line drug for symptomatic bradycardia because it blocks vagal effects and increases heart rate. Epinephrine or dopamine are used if atropine fails; metoprolol would slow the heart further.",
+  "xa": "أول دواء لبطء القلب مع أعراض هو Atropine."
+ },
+ "4194": {
+  "x": "A respiratory rate of 10/min after repeated morphine indicates opioid-induced respiratory depression, so naloxone (an opioid antagonist) is given. More morphine would worsen depression, and monitoring alone is inadequate.",
+  "xa": "هبوط التنفس بسبب المورفين يُعالج بـ Naloxone."
+ },
+ "4195": {
+  "x": "The nurse administers medications only according to the prescriber's order and should explain that AI app advice may be inaccurate or unsafe. Concerns can be passed to the physician, but the AI dose should not be given.",
+  "xa": "نلتزم بأمر الطبيب ونشرح للمريض أن نصائح الذكاء الاصطناعي (AI) قد تكون خاطئة."
+ },
+ "4196": {
+  "o": [
+   "4.5 mEq/L",
+   "3.8 mEq/L",
+   "3.2 mEq/L",
+   "2.2 mEq/L"
+  ],
+  "a": 3,
+  "x": "Normal potassium is 3.5-5.0 mEq/L, and a level below 2.5 mEq/L is severe hypokalemia with risk of dangerous dysrhythmias. Furosemide causes potassium loss, explaining the cramps, weakness and palpitations.",
+  "xa": "البوتاسيوم أقل من 2.5 يعتبر نقص شديد (severe hypokalemia)، والـ Lasix يسبب فقده."
+ },
+ "4197": {
+  "q": "A patient with chronic kidney disease receives hemodialysis weekly. The nurse notices that the arteriovenous fistula is red. Lab results (normal values): WBC 12.0 (4-10.5 x10^9/L), glucose 5.3 (3.5-6.5 mmol/L), HCT 0.38 (0.41-0.50), iron 10.7 (11.7-31.8 umol/L), phosphorus 1.4 (2.5 mg/dL). Which nursing diagnosis takes priority?",
+  "o": [
+   "Activity intolerance related to generalized weakness secondary to anemia",
+   "Impaired skin integrity related to dry skin secondary to hypophosphatemia",
+   "Constipation related to changes in iron level secondary to hemodialysis",
+   "Risk for infection related to invasive vascular access (AV fistula)"
+  ],
+  "x": "A red fistula plus elevated WBC suggests infection at the invasive dialysis access, which can lead to sepsis and loss of the access, so it takes priority. The other diagnoses are less urgent.",
+  "xa": "احمرار الفستيولا (AV fistula) مع ارتفاع WBC يعني خطر عدوى، وهذه الأولوية."
+ },
+ "4198": {
+  "x": "Lactulose acidifies the colon, trapping ammonia as ammonium and drawing it out in the stool, which lowers serum ammonia. Neomycin reduces ammonia-producing bacteria, while diuretics do not remove ammonia.",
+  "xa": "Lactulose يطرد الأمونيا (ammonia) مع البراز."
+ },
+ "4199": {
+  "x": "Naloxone is the antidote that reverses opioid toxicity such as respiratory depression and sedation. Giving more morphine or diazepam would worsen CNS depression.",
+  "xa": "علاج تسمم الأفيونات (opioid toxicity) هو Naloxone."
+ },
+ "4201": {
+  "x": "Furosemide is a loop diuretic that causes significant potassium loss, so potassium must be monitored to prevent hypokalemia and dysrhythmias. Sodium and magnesium may also drop, but potassium is the priority.",
+  "xa": "مع Lasix نراقب البوتاسيوم (K) لأنه ينزل."
+ },
+ "4203": {
+  "x": "Exercise increases glucose uptake and can cause hypoglycemia, so eating a carbohydrate snack before playing is recommended. Skipping insulin, avoiding fluids or increasing insulin are unsafe.",
+  "xa": "مريض السكري ياكل نشويات قبل الرياضة عشان ما يصير عنده هبوط سكر."
+ },
+ "4204": {
+  "x": "Repeated injections into the same site cause lipodystrophy (lipohypertrophy), which also impairs insulin absorption, so sites should be rotated. The other options are unrelated to insulin injection.",
+  "xa": "تكرار حقن الإنسولين بنفس المكان يسبب lipohypertrophy، لذلك نغيّر المكان."
+ },
+ "4205": {
+  "x": "Magnesium sulfate is the drug of choice to prevent and treat eclamptic seizures. Diazepam and phenytoin are less effective for eclampsia.",
+  "xa": "دواء منع تشنجات تسمم الحمل (eclampsia) هو Magnesium sulfate."
+ },
+ "4206": {
+  "x": "Tall, tented T waves indicate hyperkalemia; IV calcium gluconate is given first to stabilize the cardiac membrane and prevent dysrhythmias. Insulin with dextrose, Kayexalate and diuretics lower potassium but act later.",
+  "xa": "مع ارتفاع البوتاسيوم وتغيّر ECG نعطي calcium gluconate أولاً لحماية القلب."
+ },
+ "4207": {
+  "o": [
+   "Increase the rate of the next bag to catch up",
+   "Stop the solution and start the next bottle at 17:00",
+   "Administer a new Normal Saline bag now",
+   "Call the physician for a new order"
+  ],
+  "a": 3,
+  "x": "500 mL at 125 mL/hr should last 4 hours (until 17:00), so finishing in 2 hours means the patient received fluid too fast; the nurse should assess for fluid overload and notify the physician for further orders. Starting another bag or speeding up is unsafe without an order.",
+  "xa": "إذا خلص المحلول قبل وقته فالمريض أخذ سوائل بسرعة، نقيّمه ونبلغ الطبيب."
+ },
+ "4208": {
+  "a": 3,
+  "x": "The bag should have lasted 4 hours, so emptying after 2 hours is an infusion error; the nurse assesses the patient for fluid overload and notifies the doctor. Simply waiting until 17:00 or hanging a new bag ignores the possible harm.",
+  "xa": "انتهاء المحلول بنصف الوقت خطأ في التسريب، نقيّم المريض ونبلغ الطبيب."
+ },
+ "4210": {
+  "x": "IV furosemide causes large potassium losses, and hypokalemia can cause fatal dysrhythmias, especially in heart failure patients. Hyperkalemia, hypercalcemia and hypernatremia are not typical effects.",
+  "xa": "أهم مضاعفة لـ furosemide هي نقص البوتاسيوم (hypokalemia)."
+ },
+ "4211": {
+  "x": "Digoxin is a positive inotrope that strengthens contraction and slows heart rate, increasing cardiac output in heart failure. It has no effect on glucose, temperature or infection.",
+  "xa": "Digoxin يقوي انقباض القلب ويزيد cardiac output."
+ },
+ "4214": {
+  "q": "A patient with hepatic encephalopathy due to cirrhosis starts to become confused and lethargic. Which medication should the nurse expect in the care plan?",
+  "x": "Confusion in cirrhosis reflects rising ammonia, and lactulose lowers ammonia by promoting its excretion in stool. Insulin, furosemide and digoxin do not treat encephalopathy.",
+  "xa": "اعتلال الدماغ الكبدي (hepatic encephalopathy) يُعالج بـ Lactulose."
+ },
+ "4215": {
+  "x": "Lactulose is continued as maintenance therapy to prevent recurrence of hepatic encephalopathy even after ammonia normalizes. The other drugs have no role.",
+  "xa": "نستمر على Lactulose لمنع رجوع ارتفاع الأمونيا."
+ },
+ "4216": {
+  "x": "Lactulose is continued, typically titrated to 2-3 soft stools daily, to keep ammonia low while neurological recovery continues. Sodium bicarbonate, acetylcysteine and potassium do not treat encephalopathy.",
+  "xa": "نكمل Lactulose بهدف 2-3 مرات براز يومياً."
+ },
+ "4217": {
+  "x": "Corticosteroids have mineralocorticoid effects that cause sodium retention and potassium excretion, worsening hypokalemia. Beta blockers and ACE inhibitors tend to raise potassium.",
+  "xa": "الكورتيزون (corticosteroids) يزيد فقد البوتاسيوم."
+ },
+ "4218": {
+  "x": "Levothyroxine is best absorbed on an empty stomach, so it should be taken 30-60 minutes before breakfast with water, at the same time daily. Food reduces its absorption.",
+  "xa": "Levothyroxine يؤخذ على معدة فاضية قبل الفطور بـ 30-60 دقيقة."
+ },
+ "4219": {
+  "x": "Straining (Valsalva) raises intracranial pressure, so a laxative or stool softener such as bisacodyl is given to prevent straining. Mannitol and furosemide reduce ICP directly but do not prevent straining.",
+  "xa": "نعطي ملين (laxative) لمريض ارتفاع ضغط الدماغ عشان ما يحزق."
+ },
+ "4220": {
+  "x": "Phenytoin is commonly used for seizure prophylaxis in patients with increased ICP or brain injury. Morphine, atropine and nitroglycerin have no anticonvulsant effect.",
+  "xa": "Phenytoin يُعطى للوقاية من التشنجات."
+ },
+ "4221": {
+  "x": "Corticosteroids such as dexamethasone reduce vasogenic cerebral edema around tumors and after neurosurgery. Antibiotics and anticoagulants do not reduce edema.",
+  "xa": "الكورتيزون (dexamethasone) يقلل تورم الدماغ (cerebral edema)."
+ },
+ "4222": {
+  "x": "Patients with meningococcal meningitis are considered non-infectious after 24 hours of effective antibiotic therapy, so droplet precautions can then be discontinued.",
+  "xa": "مريض السحايا البكتيرية يبطل معدي بعد 24 ساعة من المضاد الحيوي."
+ },
+ "4223": {
+  "x": "Paracetamol is a safe, simple analgesic for a mild headache. Morphine and sedatives are excessive, and antibiotics do not relieve pain.",
+  "xa": "الصداع البسيط يُعالج بـ Paracetamol."
+ },
+ "4224": {
+  "x": "Pill organizers, reminders and family involvement support adherence while preserving the patient's independence. Stopping medications or immediate nursing home admission is inappropriate.",
+  "xa": "مريض الخرف البسيط نستخدم له علبة أدوية (pill organizer) وتذكير ونشرك الأهل."
+ },
+ "4225": {
+  "x": "The nurse respects the patient's concern but explains that AI advice may be inaccurate and encourages following the prescribed dose, consulting the physician if needed. Giving the AI dose or ignoring the patient is unsafe.",
+  "xa": "نشرح أن الذكاء الاصطناعي ممكن يغلط، ونلتزم بالجرعة الموصوفة."
+ },
+ "4226": {
+  "o": [
+   "Cyclophosphamide",
+   "Nifedipine",
+   "Prednisone",
+   "Furosemide"
+  ],
+  "q": "A patient with nephrotic syndrome has generalized edema. Which medication is appropriate?",
+  "x": "Corticosteroids (prednisone) are first-line therapy for nephrotic syndrome; they reduce proteinuria, which resolves the edema. Diuretics may be added for severe edema, and cyclophosphamide is reserved for resistant cases.",
+  "xa": "العلاج الأساسي للمتلازمة الكلوية (nephrotic syndrome) هو Prednisone."
+ },
+ "4227": {
+  "x": "Hypertension is a chronic condition, and antihypertensives are usually continued because normal readings reflect drug control. Stopping causes blood pressure to rise again.",
+  "xa": "دواء الضغط يستمر حتى لو صار الضغط طبيعي."
+ },
+ "4228": {
+  "x": "Acetaminophen is the recommended first-line analgesic for mild-to-moderate osteoarthritis pain because of its safety profile. NSAIDs are alternatives, morphine is excessive, and antibiotics are irrelevant.",
+  "xa": "أول علاج لألم خشونة المفاصل (osteoarthritis) هو Acetaminophen."
+ },
+ "4229": {
+  "x": "When the patient declines admission, the nurse supports home management by teaching correct use of prescribed antacids and ulcer drugs. Stopping medications or delaying treatment risks bleeding or perforation.",
+  "xa": "نعلّم المريض يستخدم أدوية القرحة الموصوفة بانتظام في البيت."
+ },
+ "4230": {
+  "x": "Calcium gluconate is the antidote for magnesium sulfate toxicity and must be at the bedside. Naloxone reverses opioids and vitamin K reverses warfarin.",
+  "xa": "ترياق Magnesium sulfate هو calcium gluconate."
+ },
+ "4231": {
+  "x": "Furosemide causes potassium loss, so the nurse monitors for hypokalemia (weakness, cramps, dysrhythmias). It does not cause hyperkalemia or hypercalcemia.",
+  "xa": "Furosemide يسبب hypokalemia."
+ },
+ "4232": {
+  "o": [
+   "Benzathine penicillin G",
+   "Amoxicillin",
+   "Erythromycin",
+   "Cephalexin"
+  ],
+  "x": "Penicillin, typically benzathine penicillin G IM, is the drug of choice to eradicate group A streptococcus and prevent recurrence of rheumatic fever. Erythromycin is used only for penicillin allergy.",
+  "xa": "علاج الحمى الروماتيزمية هو Penicillin (benzathine penicillin G)."
+ },
+ "4233": {
+  "x": "NSAIDs such as ibuprofen are commonly used to relieve pain and inflammation in rheumatoid arthritis. Paracetamol lacks anti-inflammatory effect; insulin and heparin are unrelated.",
+  "xa": "Ibuprofen يخفف ألم والتهاب الروماتويد."
+ },
+ "4234": {
+  "x": "Muscle weakness, paresthesias, flattened T waves and U waves are classic signs of hypokalemia, a common result of high-dose loop diuretics.",
+  "xa": "ظهور U wave وتسطّح T wave يدل على نقص البوتاسيوم."
+ },
+ "4235": {
+  "x": "Morphine is a strong opioid that provides effective relief of severe pain and is supported by pain management protocols. It does have side effects, and cost or speed is not the rationale.",
+  "xa": "المورفين يُستخدم للألم الشديد لأنه فعّال وحسب سياسة المستشفى."
+ },
+ "4237": {
+  "x": "In severe vomiting the oral and sublingual routes are unreliable, so the rectal route (or parenteral) is appropriate. Intradermal is used for testing, not treatment.",
+  "xa": "مع الترجيع الشديد نعطي الدواء عن طريق الشرج (rectal)."
+ },
+ "4238": {
+  "x": "High-dose methylprednisolone may be given early after acute spinal cord injury to reduce cord inflammation and edema. Heparin and furosemide are not initial therapy.",
+  "xa": "Methylprednisolone يُعطى مبكراً لتقليل تورم الحبل الشوكي."
+ },
+ "4239": {
+  "x": "Headache is an expected effect of nitroglycerin, but before repeating the dose the nurse must check vital signs, especially blood pressure, for hypotension. Half doses or patches are not appropriate.",
+  "xa": "قبل تكرار nitroglycerin نقيس العلامات الحيوية خاصة الضغط."
+ },
+ "4240": {
+  "x": "Thalassemia causes severe anemia, so the main expected order is packed red blood cell transfusion. Iron supplements are contraindicated due to iron overload.",
+  "xa": "مريض الثلاسيميا يحتاج نقل دم (blood transfusion)، وممنوع حبوب الحديد."
+ },
+ "4241": {
+  "x": "Treatment of thalassemia (transfusions, chelation, folic acid) aims to manage symptoms and prevent complications such as iron overload; only stem cell transplant can cure. Increasing iron is harmful.",
+  "xa": "هدف علاج الثلاسيميا التحكم بالأعراض ومنع المضاعفات."
+ },
+ "4242": {
+  "x": "Deferoxamine chelates the excess iron accumulated from frequent transfusions, preventing organ damage. Heparin, insulin and digoxin have no role.",
+  "xa": "Deferoxamine يمنع تراكم الحديد من نقل الدم المتكرر."
+ },
+ "4243": {
+  "x": "High ferritin confirms iron overload, which is treated with the chelator deferoxamine. Folic acid, B12 and erythropoietin do not lower iron.",
+  "xa": "ارتفاع ferritin يعني زيادة حديد ويُعالج بـ Deferoxamine."
+ },
+ "4244": {
+  "x": "Deferoxamine binds free iron for excretion and is the standard drug for transfusion-related iron overload.",
+  "xa": "دواء زيادة الحديد في الثلاسيميا هو Deferoxamine."
+ },
+ "4245": {
+  "x": "TB patients usually become non-infectious after a period of effective treatment (about 2-3 weeks) with clinical improvement and negative sputum smears. One dose or diagnosis alone is not enough, and full completion is not required to stop spread.",
+  "xa": "مريض السل يبطل معدي بعد العلاج الفعّال وسلبية البلغم (sputum)."
+ },
+ "4246": {
+  "x": "Furosemide, like thiazides, can cause hyperglycemia, so glucose should be monitored in diabetics. Insulin and metformin lower glucose, and MAOIs tend to lower it.",
+  "xa": "Lasix ممكن يرفع السكر في الدم."
+ },
+ "4247": {
+  "x": "Symptomatic bradycardia (HR 42, dizziness, hypotension) is treated with atropine. Adenosine, metoprolol and digoxin would slow the heart further.",
+  "xa": "بطء القلب مع هبوط ضغط ودوخة نجهز Atropine."
+ },
+ "4248": {
+  "x": "Hypotension, tachycardia, low urine output, concentrated urine and elevated hematocrit indicate hemoconcentration from fluid volume deficit (hypovolemia). Diabetes insipidus produces dilute urine.",
+  "xa": "هبوط الضغط وسرعة النبض وقلة البول المركّز تدل على نقص سوائل (hypovolemia)."
+ },
+ "4250": {
+  "x": "Magnesium 2.9 mg/dL is above the normal range of 1.5-2.5 mg/dL, while the other values are normal. Hypermagnesemia can depress reflexes, respiration and cardiac conduction.",
+  "xa": "المغنيسيوم 2.9 أعلى من الطبيعي، وهو النتيجة المقلقة."
+ },
+ "4251": {
+  "x": "Hypophosphatemia is most often caused by malnutrition (including alcoholism and refeeding syndrome). Renal failure, hypoparathyroidism and tumor lysis cause high phosphorus instead.",
+  "xa": "سوء التغذية الشديد هو أشهر سبب لنقص الفوسفات."
+ },
+ "4252": {
+  "q": "A pediatric client's laboratory results reveal a serum potassium level of 6.5 mEq/L. Which medication should the nurse anticipate administering to help decrease the potassium level through gastrointestinal exchange?",
+  "o": [
+   "Calcium Gluconate",
+   "Sodium Polystyrene Sulfonate",
+   "Regular Insulin",
+   "Spironolactone"
+  ],
+  "x": "Sodium polystyrene sulfonate (Kayexalate) exchanges sodium for potassium in the intestine, removing potassium in stool. Calcium protects the heart, insulin shifts potassium into cells, and spironolactone raises potassium.",
+  "xa": "Kayexalate يبادل الصوديوم بالبوتاسيوم في الأمعاء ويطرده مع البراز."
+ },
+ "4253": {
+  "x": "By the Holliday-Segar rule, the first 10 kg need 4 mL/kg/hr, so 8 kg x 4 = 32 mL/hr.",
+  "xa": "أول 10 كجم = 4 مل/كجم/ساعة، يعني 8 × 4 = 32 مل/ساعة."
+ },
+ "4254": {
+  "x": "The nurse should select the option that matches both the correct calculated value and the correct unit, converting between mg and g as needed. Choosing by size or adult norms risks error.",
+  "xa": "نختار الجواب اللي يطابق الحساب والوحدة (mg أو g) الصحيحة."
+ },
+ "4255": {
+  "o": [
+   "0.047 g",
+   "0.47 g",
+   "4.7 g",
+   "1.4 g"
+  ],
+  "a": 1,
+  "x": "Daily dose = 28 kg x 50 mg = 1400 mg; divided every 8 hours (3 doses) gives about 467 mg, or 0.47 g per dose. 1.4 g is the total daily dose.",
+  "xa": "28 × 50 = 1400 ملجم يومياً ÷ 3 = تقريباً 0.47 جرام للجرعة."
+ },
+ "4256": {
+  "o": [
+   "1.8 mL",
+   "3 mL",
+   "4.5 mL",
+   "5 mL"
+  ],
+  "x": "Dose = 15 kg x 3 mg = 45 mg; volume = 45 / 125 x 5 mL = 1.8 mL.",
+  "xa": "15 × 3 = 45 ملجم، و 45 ÷ 125 × 5 = 1.8 مل."
+ },
+ "4257": {
+  "x": "A dose that differs from the prescriber's order must be clarified with the physician before administration. The nurse should not give it as received or adjust it independently.",
+  "xa": "إذا الصيدلي غيّر الجرعة نتواصل مع الطبيب قبل الإعطاء."
+ },
+ "4258": {
+  "x": "A documented allergy is a serious safety issue; the nurse holds the drug and contacts the physician to change the medication. Ignoring the pharmacist or continuing the drug could cause anaphylaxis.",
+  "xa": "إذا عند المريض حساسية للدواء نوقفه ونبلغ الطبيب يغيّره."
+ },
+ "4259": {
+  "x": "Controlled drugs like morphine require a valid documented order; the nurse should refuse to administer and request a written order. Giving it or changing the dose without an order is illegal and unsafe.",
+  "xa": "ما نعطي المورفين بدون أمر مكتوب (written order)."
+ },
+ "4260": {
+  "x": "The nurse should not break sterile technique, so asking the charge nurse to take the physician's call ensures the order is received promptly and safely. Ignoring the call or giving drugs without communication is unsafe.",
+  "xa": "إذا الممرضة مشغولة بإجراء معقم، تطلب من الممرضة المسؤولة (charge nurse) تكلم الطبيب."
+ },
+ "4261": {
+  "x": "The primary nurse responsible for the patient should take the order so that it is received by the person who knows the patient and will carry it out. Transferring to the patient's room or simply administering is inappropriate.",
+  "xa": "نوصل الطبيب بالممرضة المسؤولة عن المريض لتأخذ الأمر."
+ },
+ "4262": {
+  "x": "If a physician denies writing an order, the medication is held and the discrepancy is reported to the supervisor for follow-up. Administering or ignoring it is unsafe.",
+  "xa": "إذا الطبيب أنكر الأمر نوقف الدواء ونبلغ المشرف (supervisor)."
+ },
+ "4263": {
+  "x": "The nurse is responsible for questioning an incorrect order and must clarify it with the prescriber before giving the drug. Giving it as written makes the nurse liable for the error.",
+  "xa": "إذا الجرعة غلط نتأكد ونوضح مع الطبيب قبل الإعطاء."
+ },
+ "4264": {
+  "x": "In an emergency, the nurse repeats back (closed-loop communication) the verbal order to confirm drug, dose and route before giving it. Giving without checking or delaying is unsafe.",
+  "xa": "في الطوارئ نعيد الأمر للطبيب (repeat back) للتأكد."
+ },
+ "4265": {
+  "x": "Safe telephone orders require writing the complete order, reading it back verbatim and getting confirmation from the prescriber. Memorizing or using unlicensed staff is unsafe.",
+  "xa": "الأمر التلفوني: نكتب ثم نقرأ (read back) ونأخذ تأكيد الطبيب."
+ },
+ "4266": {
+  "a": 1,
+  "x": "The infusion ran twice as fast as ordered, so the priority is patient safety: assess vital signs for fluid overload and notify the physician. Checking the pump comes after the patient, and documenting alone is insufficient.",
+  "xa": "إذا المحلول خلص قبل وقته نقيس العلامات الحيوية ونبلغ الطبيب."
+ },
+ "4267": {
+  "o": [
+   "0.5",
+   "1",
+   "1.5",
+   "2"
+  ],
+  "x": "1 g = 1000 mg; 1000 mg / 500 mg per tablet = 2 tablets per dose.",
+  "xa": "1 جرام = 1000 ملجم، يعني حبتين من 500."
+ },
+ "4268": {
+  "x": "A 1 g dose would need four 250 mg tablets, so the nurse should coordinate with pharmacy for the correct equivalent dose or strength rather than giving one tablet, omitting the dose or changing the frequency.",
+  "xa": "نطلب من الصيدلية الجرعة المكافئة الصحيحة بدل ما نغيّر بأنفسنا."
+ },
+ "4269": {
+  "q": "A physician orders 100 mg of hydrocortisone IV stat. The available vial contains 200 mg reconstituted in 5 mL of sterile water. How many milliliters should the nurse administer?",
+  "o": [
+   "1.5 mL",
+   "2 mL",
+   "3 mL",
+   "2.5 mL"
+  ],
+  "x": "Volume = 100 mg / 200 mg x 5 mL = 2.5 mL.",
+  "xa": "100 ÷ 200 × 5 = 2.5 مل."
+ },
+ "4270": {
+  "o": [
+   "0.5 mL",
+   "1 mL",
+   "1.5 mL",
+   "2 mL"
+  ],
+  "x": "The concentration is 1000 IU/mL, so 1000 IU = 1 mL.",
+  "xa": "2000 وحدة في 2 مل يعني 1000 وحدة = 1 مل."
+ },
+ "4271": {
+  "o": [
+   "0.5 mL",
+   "1 mL",
+   "2 mL",
+   "5 mL"
+  ],
+  "x": "5000 units/5 mL equals 1000 units/mL, so 1000 units = 1 mL.",
+  "xa": "5000 وحدة في 5 مل يعني 1000 وحدة = 1 مل."
+ },
+ "4272": {
+  "x": "2 g = 2000 mg; 2000 / 500 x 10 mL = 40 mL per dose.",
+  "xa": "2000 ÷ 500 × 10 = 40 مل."
+ },
+ "4273": {
+  "o": [
+   "16 gtt/min",
+   "6 gtt/min",
+   "4 gtt/min",
+   "63 gtt/min"
+  ],
+  "x": "Drop rate = (250 mL x 15 gtt/mL) / 240 min = 15.6, rounded to 16 gtt/min.",
+  "xa": "(250 × 15) ÷ 240 دقيقة = تقريباً 16 نقطة/دقيقة."
+ },
+ "4274": {
+  "x": "Volume = 30 mg / 15 mg x 5 mL = 10 mL.",
+  "xa": "30 ÷ 15 × 5 = 10 مل."
+ }
+}

@@ -137,3 +137,27 @@ ID,Old answer,New answer,Question
 4066,B,C,A patient refuses to take a prescribed medication. What is the nurse’s FIRST action?
 4079,B,C,A patient says ChatGPT advised nitroglycerin every 3 minutes instead of hospital protocol. What should the nurse do?
 4183,B,C,"A patient with angina took one dose of nitroglycerin. After 5 minutes, pain persists and a second dose is taken. What should be done next?"
+4196,C,D,"A patient with chronic heart failure who takes daily furosemide reports muscle weakness, cramps, and palpitations. Which serum potassium level indicates severe hypokalemia?"
+4207,A,D,"A patient with gastroenteritis is on an IV infusion of 500 mL of Normal Saline. The doctor ordered a rate of 125 mL/hr, starting at 13:00. The nurse checks the solution after 2 hours and finds the bottle is empty. What should the nurse do?"
+4208,B,D,"A patient with gastroenteritis is receiving IV normal saline 500 ml at 125 ml/hr, starting at 13:00. After 2 hours, the nurse checks and finds the bottle empty earlier than expected. What should the nurse do?"
+4255,C,B,A pediatric patient weighing 28 kg is prescribed 50 mg/kg/day of a medication divided into doses every 8 hours. The nurse calculates the correct single dose before administration. What is the correct dose per administration?
+4266,A,B,A physician ordered 125 mL/hr normal saline to run over 4 hours. The nurse checked on the patient after 2 hours and found the infusion had finished. What is the correct action?
+4282,B,A,A physician orders amoxicillin 20 mg twice daily. The pharmacy supplies 40 mg/5 mL. How much should be administered per dose?
+4283,C,D,"A physician orders an IV infusion at 200 mL/hour. Later, the order is changed to 300 mL/hour. What is the new infusion rate in mL/hour?"
+4284,D,A,A physician orders morphine 0.1 mg/kg. The available concentration is 10 mg in 5 mL. What is the correct volume per mg?
+4314,B,A,A preeclampsia patient receiving magnesium sulfate shows knee jerks +2 and urine output 100 mL/3 hours. What should the nurse do?
+4324,D,A,A provider orders a medication 20 mg BID. The available concentration is 40 mg/5 mL. How many milliliters should the nurse administer per dose?
+4325,B,A,A psychiatric nurse is reviewing medications for a client with bipolar disorder. The client reports a concerning side effect. Which side effect is commonly associated with bipolar medications?
+4351,C,A,"According to World Health Organization (WHO) guidelines, a newborn is scheduled to receive vitamin K prophylaxis. What is the recommended intramuscular dose?"
+4425,C,B,Calculate the daily oral antibiotic dose for a child weighing 15 kg. The order is 10 mg/kg/day divided into 3 doses. How many ml/day if concentration is 50 mg/5ml?
+4437,A,B,"Child code in ICU, high morphine: nurse action"
+4438,B,D,Child with fever (and possible respiratory infection). Which antibiotic:
+4449,B,A,"DKA patient on regular insulin, check every 4 hours. Blood glucose 250, give 8 units. Onset and peak of regular insulin:"
+4486,A,C,"During a home visit, a nurse finds elderly spouses living alone with expired medications and poor home conditions. What is the priority intervention?"
+4489,B,A,"During a routine lab review, a patient’s results include a D-dimer level of 0.3 mcg/mL. The nurse recognizes this as:"
+4498,B,D,Epinephrine is available at 1 mg/mL. A 2.5 kg neonate requires a dose of 0.01 mg/kg .How many mL will the nurse administer?
+4506,A,B,IV flow rate is 100 mL/hr with a drop factor of 15 gtt/mL. What is the rate in gtt/min?
+4511,C,D,"For salicylate overdose, which medication should be available?"
+4536,B,C,"IV infusion: 400 mL over 4 hours, drop factor 60 gtt/mL. What is the flow rate?"
+4547,B,C,"In a busy medical unit, one nurse is assigned to provide all aspects of care for a group of patients, from assessment to medication administration and education. What type of nursing care model is this?"
+4549,A,D,"In anticipation of emergency treatment for a client with salicylate overdose, which medication should the nurse have available?"
