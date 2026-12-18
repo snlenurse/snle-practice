@@ -1,0 +1,370 @@
+{
+ "14380": {
+  "x": "After vulvar surgery the woman is kept in low (semi-) Fowler's position to reduce tension on the perineal suture line and aid comfort; high Fowler's increases pressure on the wound.",
+  "xa": "بعد عملية الفرج (vulvectomy) نخلي المريضة بوضعية low/semi-Fowler's لتخفيف الشد على الجرح.",
+  "o": [
+   "Supine flat",
+   "Low (semi-) Fowler's position",
+   "Prone",
+   "Trendelenburg"
+  ]
+ },
+ "14381": {
+  "x": "Small simple ovarian cysts (under about 5 cm) are usually functional and resolve on their own, so observation with follow-up ultrasound is appropriate.",
+  "xa": "الكيس المبيضي الصغير (أقل من 5 سم) غالبا يختفي لحاله، فنكتفي بالمتابعة."
+ },
+ "14383": {
+  "x": "Long-term combined oral contraceptive use is linked to a slightly higher risk of breast (and cervical) cancer, while it lowers ovarian and endometrial cancer risk.",
+  "xa": "الاستخدام الطويل لحبوب منع الحمل يرفع شوي خطر سرطان الثدي (breast cancer)."
+ },
+ "14384": {
+  "x": "Douching and perfumed sprays wash away protective vaginal lactobacilli and raise infection risk, so a woman who plans to use them needs more teaching; cotton underwear, front-to-back wiping and condoms are correct.",
+  "xa": "الدش المهبلي والبخاخات المعطرة تقتل البكتيريا النافعة، فاستخدامها يعني تحتاج تثقيف.",
+  "q": "A woman with recurrent vaginal infections asks how to prevent them. Which statement indicates she needs further teaching because it kills the protective (good) vaginal bacteria?",
+  "o": [
+   "Wear cotton underwear",
+   "Wipe front to back after toilet",
+   "Wear condom to prevent infection",
+   "Use vaginal douching and perfumed sprays regularly"
+  ]
+ },
+ "14385": {
+  "x": "Regular exercise improves pelvic blood flow and releases endorphins, which reduces menstrual cramps; bed rest and immobility do not help.",
+  "xa": "الرياضة تخفف آلام الدورة لأنها تحسن الدورة الدموية وتفرز الإندورفين."
+ },
+ "14386": {
+  "x": "Absence of periods for several months in a woman who previously menstruated is secondary amenorrhea; restrictive dieting and low body fat are a common cause.",
+  "xa": "انقطاع الدورة عند امرأة كانت تحيض سابقا = secondary amenorrhea، والرجيم القاسي من أسبابه."
+ },
+ "14387": {
+  "x": "Cessation of menses for 3–6 months or more in a woman who previously menstruated is secondary amenorrhea; primary means menses never started.",
+  "xa": "انقطاع الدورة 6 شهور بعد ما كانت تجي = secondary amenorrhea."
+ },
+ "14388": {
+  "x": "Heavy menstrual blood loss depletes iron and causes anemia, seen as pallor, fatigue and dizziness.",
+  "xa": "النزيف الشديد في الدورة يسبب أنيميا (anemia) مع شحوب ودوخة."
+ },
+ "14389": {
+  "x": "The copper IUD is hormone-free, so its main side effects are heavier, longer periods and more cramping, which can lead to anemia; weight gain, DVT risk and amenorrhea relate to hormonal methods.",
+  "xa": "اللولب النحاسي يزيد كمية ومدة الدورة والمغص وقد يسبب أنيميا."
+ },
+ "14390": {
+  "x": "About 95% of ectopic pregnancies implant in the fallopian tube, most often the ampulla.",
+  "xa": "أشهر مكان للحمل خارج الرحم هو قناة فالوب (fallopian tube)."
+ },
+ "14391": {
+  "x": "Screening tests such as mammogram and Pap smear aim to detect disease early and avoid illness, which is health protection (illness prevention) behavior.",
+  "xa": "فحص الماموجرام والمسحة (Pap smear) يعتبر health protection لاكتشاف المرض مبكرا.",
+  "o": [
+   "Health promotion",
+   "Health protection",
+   "Disease prevention",
+   "Health maintenance"
+  ]
+ },
+ "14392": {
+  "x": "Lochia rubra (bright red blood) is expected for the first 3 days after birth, followed by serosa (days 4–10) and alba.",
+  "xa": "في أول 3 أيام بعد الولادة يكون الإفراز أحمر = lochia rubra."
+ },
+ "14393": {
+  "x": "Oral contraceptives mainly suppress ovulation by inhibiting FSH/LH and also thicken cervical mucus to block sperm.",
+  "xa": "حبوب منع الحمل تمنع الإباضة وتثخن مخاط عنق الرحم."
+ },
+ "14394": {
+  "x": "Estrogen-containing pills raise blood pressure and thrombosis risk, so hypertension is a contraindication.",
+  "xa": "ارتفاع الضغط (hypertension) مانع لاستخدام حبوب منع الحمل."
+ },
+ "14395": {
+  "x": "Some antibiotics (especially rifampin) can reduce pill effectiveness, so a backup method such as condoms is advised during the course and for 7 days after.",
+  "xa": "مع المضادات الحيوية تستخدم وسيلة إضافية مثل الواقي."
+ },
+ "14396": {
+  "x": "The progestin in hormonal pills, with estrogen, suppresses the LH surge and so prevents ovulation.",
+  "xa": "هرمون البروجستيرون في الحبوب يمنع الإباضة."
+ },
+ "14397": {
+  "x": "The etonogestrel implant may be less effective in heavier women (especially later in use), so higher body weight is the listed factor that can reduce efficacy.",
+  "xa": "زيادة الوزن (أكثر من 80 كجم) ممكن تقلل فعالية الغرسة (implant)."
+ },
+ "14398": {
+  "x": "Days 1–3 postpartum the lochia is dark/bright red and may contain small clots; this is lochia rubra. Serosa is pinkish-brown and alba is whitish.",
+  "xa": "الإفراز الأحمر مع جلطات صغيرة في اليوم الثالث = lochia rubra وهو طبيعي.",
+  "a": 1
+ },
+ "14399": {
+  "x": "Red lochia on day 2 is normal lochia rubra, which lasts about 3 days.",
+  "xa": "الإفراز الأحمر في اليوم الثاني بعد الولادة = lochia rubra."
+ },
+ "14400": {
+  "x": "Cyclic pelvic pain, dysmenorrhea and heavy bleeding that worsen with menses are classic for endometriosis, where ectopic endometrial tissue bleeds each cycle.",
+  "xa": "ألم الحوض الدوري مع دورة مؤلمة وغزيرة = بطانة الرحم المهاجرة (endometriosis).",
+  "a": 3
+ },
+ "14402": {
+  "x": "Chronic heavy menstrual blood loss depletes iron stores, causing iron deficiency anemia with pallor and fatigue.",
+  "xa": "غزارة الدورة تسبب أنيميا نقص الحديد (iron deficiency anemia)."
+ },
+ "14403": {
+  "x": "Postmenopausal bleeding is endometrial (uterine) cancer until proven otherwise and needs evaluation.",
+  "xa": "النزيف بعد سن اليأس أهم سبب له سرطان الرحم (endometrial cancer)."
+ },
+ "14404": {
+  "x": "In any woman of reproductive age with secondary amenorrhea, pregnancy must be ruled out first before hormonal tests like FSH or thyroid.",
+  "xa": "أول فحص في انقطاع الدورة هو اختبار الحمل (pregnancy test)."
+ },
+ "14405": {
+  "x": "Trichomoniasis causes a frothy yellow-green, foul-smelling discharge with itching; candidiasis is thick white and BV is thin gray with fishy odor.",
+  "xa": "الإفراز الرغوي الأصفر المخضر بريحة كريهة = trichomoniasis."
+ },
+ "14406": {
+  "x": "With infrequent intercourse, a barrier method like the condom is used only when needed and avoids continuous hormone exposure.",
+  "xa": "إذا الجماع قليل، الأنسب الواقي (condom) لأنه يستخدم عند الحاجة فقط."
+ },
+ "14407": {
+  "x": "Thick white, curd-like discharge with itching is typical of vaginal candidiasis (yeast infection).",
+  "xa": "الإفراز الأبيض الشبيه بالجبن مع حكة = فطريات (candidiasis)."
+ },
+ "14408": {
+  "x": "History of thrombophlebitis is an absolute contraindication to estrogen-containing pills because estrogen increases clotting risk.",
+  "xa": "تاريخ الجلطات (thrombophlebitis) يمنع استخدام حبوب الإستروجين."
+ },
+ "14409": {
+  "x": "Bleeding from 24 hours up to 6–12 weeks after birth is late (secondary) postpartum hemorrhage; early/primary occurs within 24 hours.",
+  "xa": "النزيف بعد 24 ساعة من الولادة = late postpartum hemorrhage."
+ },
+ "14410": {
+  "x": "Possible pregnancy must be excluded before surgery and anesthesia, so the nurse holds the surgery and reports for reassessment and a pregnancy test.",
+  "xa": "تأخر الدورة قبل العملية يعني نوقف العملية ونتأكد من الحمل."
+ },
+ "14411": {
+  "x": "Irregular or delayed bleeding is a known side effect of oral contraceptives, so her statement shows understanding.",
+  "xa": "عدم انتظام الدورة عرض جانبي معروف للحبوب، وكلامها يدل على الفهم."
+ },
+ "14412": {
+  "x": "An inconclusive or mildly abnormal Pap result is usually followed by repeat cytology in about 6 months (or sooner if unsatisfactory), rather than waiting a full year.",
+  "xa": "إذا نتيجة المسحة غير واضحة نعيدها بعد 6 شهور تقريبا."
+ },
+ "14414": {
+  "x": "Progestins (progesterone) are the key ovulation-suppressing hormone in all hormonal contraceptives, including progestin-only methods.",
+  "xa": "البروجستيرون (progesterone) هو الهرمون الأساسي اللي يمنع الإباضة في وسائل منع الحمل."
+ },
+ "14415": {
+  "x": "Fear of infertility is a misconception, so the nurse focuses on education to correct understanding: most methods are reversible and fertility returns after stopping.",
+  "xa": "الخوف من العقم يحتاج تثقيف صحي لأن الوسائل قابلة للرجوع."
+ },
+ "14416": {
+  "x": "After a molar pregnancy, hCG is monitored for about a year to detect choriocarcinoma, so pregnancy should be avoided for 1 year (reliable contraception, usually pills).",
+  "xa": "بعد الحمل العنقودي (molar pregnancy) تتجنب الحمل سنة لمتابعة hCG."
+ },
+ "14417": {
+  "x": "For very infrequent intercourse, condoms are used only when needed and avoid unnecessary continuous hormones; injections every 3 months would be wasted between visits.",
+  "xa": "إذا الزوج يجي كل 4 شهور، الأنسب الواقي (condom).",
+  "a": 2
+ },
+ "14418": {
+  "x": "With infrequent intercourse a barrier method (condom) is most suitable because it is used only when needed, without continuous hormone exposure.",
+  "xa": "الجماع المتباعد يناسبه الواقي (condom).",
+  "a": 3
+ },
+ "14419": {
+  "x": "After an abnormal Pap smear, screening is repeated more often, commonly every 6 months until results normalize.",
+  "xa": "بعد مسحة غير طبيعية تعاد كل 6 شهور."
+ },
+ "14420": {
+  "x": "The copper IUD has no hormones, so it does not worsen hypertension or mood like estrogen- or progestin-based methods.",
+  "xa": "اللولب النحاسي بدون هرمونات فهو الأنسب مع الضغط والاكتئاب."
+ },
+ "14422": {
+  "x": "Genital warts are caused by HPV, which raises cervical cancer risk, so more frequent Pap smears (every 6 months) are advised.",
+  "xa": "الثآليل التناسلية (HPV) تحتاج مسحة كل 6 شهور."
+ },
+ "14423": {
+  "x": "Primary amenorrhea is the absence of menarche by age 15 (with secondary sex characteristics) or never having menstruated.",
+  "xa": "البنت اللي ما جاتها الدورة أبدا = primary amenorrhea."
+ },
+ "14425": {
+  "x": "The fallopian tube (mainly the ampulla) is the site of about 95% of ectopic pregnancies.",
+  "xa": "أكثر مكان للحمل خارج الرحم قناة فالوب."
+ },
+ "14426": {
+  "x": "Most ectopic pregnancies (about 95%) implant in the fallopian tube.",
+  "xa": "الحمل خارج الرحم غالبا في قناة فالوب (fallopian tube)."
+ },
+ "14427": {
+  "x": "The fallopian tube is by far the most common site of ectopic implantation; ovary, cervix and abdomen are rare.",
+  "xa": "الحمل خارج الرحم أغلبه في قناة فالوب."
+ },
+ "14428": {
+  "x": "For average-risk women, routine screening mammography commonly begins at age 40.",
+  "xa": "الماموجرام الروتيني يبدأ من عمر 40 سنة."
+ },
+ "14429": {
+  "x": "The contraceptive implant is the most effective reversible single method (failure under 0.1%), slightly better than the copper IUD and far better than pills or condoms.",
+  "xa": "الغرسة (implant) أكثر وسيلة فعالة لمنع الحمل.",
+  "a": 3,
+  "q": "Which single contraceptive method is the most effective?"
+ },
+ "14430": {
+  "x": "DVT and depression make hormonal methods unsuitable (estrogen raises clot risk, hormones may worsen mood), so the hormone-free copper IUD is best.",
+  "xa": "مع الجلطات والاكتئاب الأفضل اللولب النحاسي لأنه بدون هرمونات."
+ },
+ "14431": {
+  "x": "The IUD is highly effective (over 99%), long-acting and not user-dependent, making it the best overall among these options.",
+  "xa": "اللولب (IUD) من أفضل الوسائل لأنه فعال وطويل المدى."
+ },
+ "14432": {
+  "x": "Breastfeeding lowers the mother's lifetime risk of breast (and ovarian) cancer.",
+  "xa": "الرضاعة الطبيعية تقلل خطر سرطان الثدي عند الأم.",
+  "q": "A new mother asks how breastfeeding benefits her own health. Breastfeeding reduces the mother's risk of which disease?"
+ },
+ "14433": {
+  "x": "Untreated chlamydia ascends to cause pelvic inflammatory disease, which then leads to tubal scarring, infertility and ectopic pregnancy.",
+  "xa": "الكلاميديا بدون علاج تسبب التهاب الحوض (PID).",
+  "a": 1
+ },
+ "14435": {
+  "x": "Pills must be taken daily regardless of sexual activity to keep ovulation suppressed, so saying pills can be skipped needs more teaching.",
+  "xa": "حبوب منع الحمل تؤخذ يوميا حتى بدون جماع.",
+  "o": [
+   "Take pill daily at same time",
+   "Can skip pills if not sexually active",
+   "Use backup if missed dose",
+   "Follow instructions"
+  ]
+ },
+ "14437": {
+  "x": "Hypertension, smoking (especially over 35) and age over 35 with risk factors all increase cardiovascular and clot risk with estrogen pills, so all are contraindications.",
+  "xa": "الضغط والتدخين والعمر فوق 35 كلها موانع للحبوب الهرمونية.",
+  "a": 3
+ },
+ "14438": {
+  "x": "A history of blood clots contraindicates estrogen methods (pill, patch), so the non-hormonal copper IUD is safest.",
+  "xa": "مع تاريخ الجلطات أأمن وسيلة اللولب النحاسي."
+ },
+ "14440": {
+  "x": "Dark red lochia in the first 3 days postpartum is lochia rubra.",
+  "xa": "الإفراز الأحمر الداكن بعد الولادة = lochia rubra."
+ },
+ "14441": {
+  "x": "In hepatic coma the liver cannot convert ammonia from protein breakdown into urea, so increased protein intake raises blood ammonia and worsens encephalopathy.",
+  "xa": "في غيبوبة الكبد البروتين يزيد الأمونيا (ammonia) وهي الضارة.",
+  "q": "A 60-year-old patient is admitted to the ICU with hepatic coma, and the physician orders a protein-restricted diet. Which substance most likely causes harmful effects when the patient increases protein intake?"
+ },
+ "14442": {
+  "x": "hCG is produced by the trophoblast cells of the placenta and maintains the corpus luteum in early pregnancy.",
+  "xa": "هرمون الحمل hCG يفرز من المشيمة (placenta).",
+  "a": 1
+ },
+ "14443": {
+  "x": "Caffeine can worsen cramps, breast tenderness and irritability, so it should be limited during menstruation; iron, fruits and protein are encouraged.",
+  "xa": "أثناء الدورة يقلل الكافيين لأنه يزيد الأعراض.",
+  "a": 2
+ },
+ "14444": {
+  "x": "The fallopian tube is the most common site of ectopic pregnancy.",
+  "xa": "الحمل خارج الرحم غالبا في قناة فالوب."
+ },
+ "14446": {
+  "x": "Endometriosis is endometrial tissue growing outside the uterus; endometritis is infection of the lining and adenomyosis is tissue within the uterine muscle.",
+  "xa": "وجود بطانة الرحم خارج الرحم = endometriosis."
+ },
+ "14447": {
+  "x": "Endometriosis is defined by endometrial-like tissue implanted outside the uterine cavity, e.g., on ovaries and pelvic peritoneum.",
+  "xa": "endometriosis هو نمو أنسجة بطانة الرحم خارج الرحم."
+ },
+ "14448": {
+  "x": "The copper IUD provides the longest reversible protection, up to 10 years, without hormones.",
+  "xa": "اللولب النحاسي وسيلة طويلة المدى تصل إلى 10 سنوات."
+ },
+ "14450": {
+  "x": "Molar pregnancy can progress to gestational trophoblastic neoplasia, mainly choriocarcinoma, so serial hCG levels are monitored after evacuation.",
+  "xa": "بعد الحمل العنقودي نراقب خطر choriocarcinoma بمتابعة hCG.",
+  "q": "After molar pregnancy evacuation, which complication should the nurse monitor for?"
+ },
+ "14451": {
+  "x": "After a molar pregnancy, pregnancy is avoided for at least one year so rising hCG from choriocarcinoma is not confused with a new pregnancy.",
+  "xa": "بعد الحمل العنقودي تتجنب الحمل سنة على الأقل."
+ },
+ "14452": {
+  "x": "Variable decelerations are a non-reassuring feature even with moderate variability, so the tracing is classified non-reassuring and needs close monitoring and position change.",
+  "xa": "وجود variable decelerations في CTG يعتبر non-reassuring.",
+  "q": "A labor and delivery nurse is monitoring a primiparous client in active labor. The fetal heart rate tracing shows variable decelerations with moderate variability and occasional accelerations. How should the nurse classify this cardiotocography (CTG) tracing?"
+ },
+ "14454": {
+  "x": "Combined pills work mainly by suppressing ovulation (via FSH/LH inhibition), with secondary effects on cervical mucus and endometrium.",
+  "xa": "الحبوب المركبة تعمل أساسا بمنع الإباضة.",
+  "o": [
+   "Prevent ovulation",
+   "Block sperm penetration",
+   "Alter cervical mucus",
+   "Prevent implantation"
+  ]
+ },
+ "14455": {
+  "x": "Combined pills prevent ovulation, thicken cervical mucus and thin the endometrium together; the other options list only one partial effect.",
+  "xa": "الحبوب المركبة تمنع الإباضة وتثخن المخاط وترقق بطانة الرحم."
+ },
+ "14456": {
+  "x": "The primary action of combined estrogen-progestin pills is prevention of ovulation; mucus and lining changes are secondary.",
+  "xa": "الإستروجين والبروجستيرون معا يمنعان الإباضة."
+ },
+ "14457": {
+  "x": "Healthy women aged 21–65 with normal results need a Pap smear every 3 years (or co-testing every 5 years from age 30).",
+  "xa": "المسحة (Pap smear) للمرأة السليمة كل 3 سنوات."
+ },
+ "14459": {
+  "x": "Guidelines recommend cytology every 3 years for women 21–65 with normal results.",
+  "xa": "Pap smear كل 3 سنوات من عمر 21 إلى 65."
+ },
+ "14462": {
+  "x": "A Pap smear is a screening test for early detection of disease, which fits health protection (illness prevention), not promotion of general wellness.",
+  "xa": "المسحة فحص للكشف المبكر فهي health protection.",
+  "a": 1,
+  "q": "A woman has a Pap smear screening test. Which type of health practice is this?"
+ },
+ "14463": {
+  "x": "Ectopic pregnancy images most commonly show the gestation in the fallopian tube.",
+  "xa": "مكان الحمل خارج الرحم في الصورة غالبا قناة فالوب."
+ },
+ "14464": {
+  "x": "Underuse means a needed, effective service is not provided to people who would benefit, such as low Pap smear uptake.",
+  "xa": "قلة استخدام فحص المسحة رغم فائدته = underuse."
+ },
+ "14465": {
+  "x": "Ovulation occurs about 14 days before the next period, so in a 28-day cycle it is around day 14.",
+  "xa": "في دورة 28 يوم الإباضة تقريبا في اليوم 14."
+ },
+ "14466": {
+  "x": "In IVF, eggs are fertilized with sperm in the laboratory and the resulting embryo is transferred into the uterus.",
+  "xa": "أطفال الأنابيب (IVF) تلقيح خارج الجسم ثم نقل الجنين للرحم."
+ },
+ "14468": {
+  "x": "Infertility is diagnosed after 12 months of regular unprotected intercourse without conception (6 months if the woman is over 35).",
+  "xa": "العقم يشخص بعد سنة (12 شهر) بدون حمل."
+ },
+ "14469": {
+  "x": "Female infertility teaching focuses on female factors such as ovulation disorders, tubal blockage and uterine problems.",
+  "xa": "تثقيف العقم عند المرأة يشمل مشاكل الإباضة."
+ },
+ "14470": {
+  "x": "Breastfeeding alone is not considered a reliable contraceptive because ovulation can return before the first period; another method should be used.",
+  "xa": "الرضاعة وحدها ليست وسيلة موثوقة لمنع الحمل."
+ },
+ "14471": {
+  "x": "By Naegele's rule (LMP + 7 days − 3 months + 1 year), 17 Dec 2024 gives 24 Sep 2025.",
+  "xa": "قاعدة Naegele: نضيف 7 أيام ونطرح 3 شهور ونضيف سنة = 24 سبتمبر 2025."
+ },
+ "14473": {
+  "x": "Low Pap smear coverage means an effective, needed service is underused.",
+  "xa": "التغطية القليلة لفحص المسحة = underuse."
+ },
+ "14474": {
+  "x": "Male infertility can result from structural defects (hypospadias), mumps orchitis, varicocele and low sperm count, so all apply.",
+  "xa": "عقم الرجل أسبابه كثيرة: النكاف والدوالي وقلة الحيوانات المنوية.",
+  "a": 3
+ },
+ "14479": {
+  "x": "No method is 100% effective; failure mostly occurs with incorrect use or missed doses.",
+  "xa": "وسائل منع الحمل تفشل إذا استخدمت غلط أو نسيت الجرعة."
+ }
+}

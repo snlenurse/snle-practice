@@ -1,0 +1,353 @@
+{
+ "14288": {
+  "q": "A couple in which the woman uses an IUD (intrauterine device) and the man uses condoms is an example of what?",
+  "x": "When each partner uses a method at the same time (e.g., IUD plus condom), it is dual contraception, which raises protection against pregnancy and condoms add STI protection. An IUD alone is neither a barrier nor a natural method.",
+  "xa": "استخدام الزوجين لوسيلتين معاً (IUD + condom) يسمى منع حمل مزدوج."
+ },
+ "14289": {
+  "x": "An ectopic pregnancy is implanted outside the uterine cavity, most often in the fallopian tube, and cannot continue normally. IVF slightly increases this risk.",
+  "xa": "الحمل خارج الرحم (ectopic) يكون غالباً في قناة فالوب."
+ },
+ "14290": {
+  "x": "Infertility is diagnosed after 12 months of regular unprotected intercourse without conception (6 months if the woman is 35 or older).",
+  "xa": "العقم يُشخَّص بعد سنة (12 شهر) من المحاولة بدون حمل."
+ },
+ "14291": {
+  "x": "Ionizing radiation exposure (as in an X-ray department without proper protection) can damage the testes and reduce sperm production, causing male infertility.",
+  "xa": "التعرض للإشعاع (radiation) يضر الحيوانات المنوية ويسبب العقم."
+ },
+ "14292": {
+  "x": "The standard definition of infertility is failure to conceive after 12 months of regular unprotected intercourse.",
+  "xa": "مدة تعريف العقم 12 شهر."
+ },
+ "14293": {
+  "a": 1,
+  "x": "Hormonal imbalance causing ovulatory dysfunction (e.g., PCOS, thyroid or prolactin problems) is one of the most common causes of infertility. Medication for the female is a treatment, not a cause.",
+  "xa": "اضطراب الهرمونات (hormones) وعدم التبويض من أشهر أسباب العقم."
+ },
+ "14294": {
+  "x": "Infertility is diagnosed after 12 months of regular unprotected intercourse without pregnancy.",
+  "xa": "العقم بعد 12 شهر من المحاولة بدون حمل."
+ },
+ "14295": {
+  "x": "In IVF, eggs and sperm are fertilized in a laboratory dish and the resulting embryo is transferred into the uterus. GIFT places gametes in the tube, and artificial insemination places sperm in the uterus.",
+  "xa": "التلقيح في المختبر ثم نقل الجنين للرحم هو IVF (أطفال الأنابيب)."
+ },
+ "14296": {
+  "x": "Semen analysis is done first because it is simple, cheap and non-invasive, and male factors contribute to many infertility cases. Invasive female tests such as HSG come later.",
+  "xa": "أول فحص للعقم هو تحليل السائل المنوي (semen analysis)."
+ },
+ "14297": {
+  "x": "Semen analysis is the basic first test for the male partner, assessing sperm count, motility and morphology.",
+  "xa": "أول فحص للرجل هو semen analysis."
+ },
+ "14299": {
+  "x": "BSE is best done a few days after menstruation ends, when hormonal swelling and tenderness are lowest. Before or during the period, breasts are lumpy and tender.",
+  "xa": "فحص الثدي الذاتي (BSE) يكون بعد انتهاء الدورة بأيام."
+ },
+ "14300": {
+  "x": "Chronic heavy menstrual blood loss depletes iron stores and causes iron deficiency anemia, which presents with pallor and fatigue.",
+  "xa": "النزيف الشهري الغزير لفترة طويلة يسبب فقر الدم بنقص الحديد (iron deficiency anemia)."
+ },
+ "14301": {
+  "x": "An ovarian cyst can be pedunculated (on a stalk) attached to the ovary and may twist (torsion). Fibroids and polyps arise from the uterus, and endometriosis is not a stalked growth.",
+  "xa": "الكتلة المعلقة بساق على المبيض غالباً كيس مبيض (ovarian cyst)."
+ },
+ "14302": {
+  "x": "Fibroids typically cause menorrhagia (heavy, prolonged periods), pelvic pressure and pain. Amenorrhea and weight loss are not typical.",
+  "xa": "أشهر أعراض الألياف الرحمية (fibroids) هو النزيف الغزير (menorrhagia)."
+ },
+ "14303": {
+  "x": "If she prefers a hormonal method, hormonal contraceptives are appropriate; progestin-only options are preferred if she is breastfeeding. Sterilization is not needed for a woman who may want more children.",
+  "xa": "إذا تفضّل الهرمونات تُعطى موانع حمل هرمونية (progestin-only لو مرضعة)."
+ },
+ "14304": {
+  "q": "A mother brings her daughter to the clinic. The daughter had regular menstrual periods which suddenly stopped for 5 months (secondary amenorrhea). What is the most common cause?",
+  "x": "Absence of periods after previously regular cycles is secondary amenorrhea, and pregnancy is its most common cause, so it must be ruled out first.",
+  "xa": "أشهر سبب لانقطاع الدورة بعد انتظامها هو الحمل (pregnancy)."
+ },
+ "14305": {
+  "q": "A mother reports her daughter's menstruation stopped for 5 months. If pregnancy is ruled out, the cause of this amenorrhea is most likely:",
+  "x": "After pregnancy is excluded, hormonal disorders (hypothalamic, pituitary, thyroid, PCOS) are the main cause of amenorrhea. Note that periods stopping after starting is secondary, not primary, amenorrhea.",
+  "xa": "بعد استبعاد الحمل، السبب غالباً اضطرابات هرمونية (hormonal disorders)."
+ },
+ "14306": {
+  "x": "She may breastfeed from the unaffected breast as long as she is not receiving chemotherapy or other drugs that pass into milk. Chemotherapy is a contraindication to breastfeeding.",
+  "xa": "تقدر ترضع من الثدي السليم إذا ما تأخذ علاج كيماوي (chemotherapy)."
+ },
+ "14307": {
+  "x": "A steady trickle of bright red blood with a firm, contracted fundus points to a laceration of the cervix, vagina or perineum. Atony gives a boggy uterus, and a hematoma causes pain and swelling.",
+  "xa": "نزيف أحمر مستمر مع رحم صلب (firm) يدل على تمزق (laceration)."
+ },
+ "14308": {
+  "x": "Failing to provide a needed, beneficial service such as Pap smear teaching is underuse. Overuse is giving unneeded care, and misuse is giving care wrongly.",
+  "xa": "عدم تقديم خدمة مفيدة ومطلوبة يسمى underuse."
+ },
+ "14310": {
+  "x": "Naegele's rule: LMP minus 3 months plus 7 days. June 10 minus 3 months is March 10, plus 7 days gives March 17.",
+  "xa": "قاعدة Naegele: ناقص 3 شهور وزائد 7 أيام، فيكون 17 مارس."
+ },
+ "14311": {
+  "o": [
+   "Prepare the client for an immediate hysterectomy.",
+   "Administer blood transfusion as ordered.",
+   "Place the patient in the Trendelenburg position.",
+   "Assist the healthcare provider with uterine packing."
+  ],
+  "x": "A uterus displaced to the right usually means a full bladder, so emptying the bladder would be first if offered. Among these options, assisting with uterine packing is the next step to control bleeding before transfusion or hysterectomy.",
+  "xa": "الرحم المائل لليمين يعني مثانة ممتلئة؛ وإذا ما فيه خيار تفريغ المثانة نختار uterine packing."
+ },
+ "14312": {
+  "x": "Pelvic inflammatory disease and salpingitis scar and block the fallopian tubes, a common cause of female infertility. Mumps orchitis affects men, and male infertility is often treatable.",
+  "xa": "التهاب الحوض (PID) والتهاب قناة فالوب (salpingitis) يسببان العقم عند المرأة."
+ },
+ "14313": {
+  "x": "Combined oral contraceptives are among the most widely used reversible methods. They usually make periods lighter and less painful, have side effects, and do not prevent STIs.",
+  "xa": "حبوب منع الحمل من أكثر الوسائل استخداماً، ولا تحمي من الأمراض الجنسية."
+ },
+ "14314": {
+  "x": "Combined pills mainly work by suppressing FSH and LH so ovulation does not occur; they also thicken cervical mucus.",
+  "xa": "حبوب منع الحمل المركبة تمنع التبويض (inhibit ovulation)."
+ },
+ "14315": {
+  "x": "A molar pregnancy (hydatidiform mole) is abnormal growth of trophoblastic tissue inside the uterus.",
+  "xa": "الحمل العنقودي (molar pregnancy) يكون داخل الرحم."
+ },
+ "14316": {
+  "x": "Pap smear and mammogram are screening tests whose goal is early detection of abnormal or precancerous changes, not treatment or full prevention.",
+  "xa": "هدف Pap smear و mammogram هو الاكتشاف المبكر."
+ },
+ "14317": {
+  "x": "A Pap smear is a screening test for early detection of cervical cancer and precancerous cell changes; it does not treat or definitively diagnose.",
+  "xa": "مسحة عنق الرحم (Pap smear) للكشف المبكر عن السرطان."
+ },
+ "14319": {
+  "x": "Current guidelines recommend average-risk women begin routine screening mammography at age 40, repeated every 1 to 2 years.",
+  "xa": "الماموجرام الروتيني يبدأ من عمر 40 سنة."
+ },
+ "14321": {
+  "x": "Progestin-only pills have a short duration of action, so taking them at the same time daily keeps hormone levels steady; a delay of more than 3 hours lowers effectiveness.",
+  "xa": "حبوب البروجستين فقط (mini-pill) لازم بنفس الوقت يومياً حتى تبقى فعالة."
+ },
+ "14322": {
+  "x": "Naegele's rule estimates the due date from the first day of the LMP (minus 3 months, plus 7 days, plus 1 year). Bishop score, APGAR and Leopold maneuvers serve other purposes.",
+  "xa": "حساب موعد الولادة يكون بقاعدة Naegele."
+ },
+ "14323": {
+  "x": "Mood changes and irritability are common, expected premenstrual and menstrual symptoms. Fever, paralysis and vision loss are not normal.",
+  "xa": "تقلب المزاج (mood changes) عرض طبيعي مع الدورة."
+ },
+ "14324": {
+  "x": "In a missed abortion the fetus has died but is retained, often with brownish discharge and no tissue passed. Threatened abortion shows bright red spotting, and incomplete abortion involves passing tissue.",
+  "xa": "إفرازات بنية بدون نزول أنسجة تدل على الإجهاض الفائت (missed abortion)."
+ },
+ "14325": {
+  "x": "Prolonged labor with membranes ruptured for over 24 hours allows bacteria to ascend, putting her at high risk for uterine infection (endometritis) after delivery. Chorioamnionitis is also a risk, but the word 'only' makes that option wrong.",
+  "xa": "الولادة الطويلة مع تمزق الأغشية أكثر من 24 ساعة تزيد خطر التهاب بطانة الرحم (endometritis)."
+ },
+ "14326": {
+  "x": "Benign fibroids that cause no symptoms are usually just monitored; treatment or surgery is reserved for bleeding, pain, or rapid growth.",
+  "xa": "الألياف الحميدة بدون أعراض لا تحتاج علاج، فقط متابعة."
+ },
+ "14327": {
+  "x": "Combined oral contraceptives are first-line for PCOS to regulate cycles and reduce androgen effects such as acne and hirsutism, together with weight loss and exercise.",
+  "xa": "حبوب منع الحمل تُستخدم لتنظيم الدورة في متلازمة تكيس المبايض (PCOS)."
+ },
+ "14328": {
+  "x": "Endometriosis is endometrial-like tissue outside the uterus, and an ovarian endometrioma ('chocolate cyst') is one form. Adenomyosis is inside the uterine muscle, and endometritis is infection.",
+  "xa": "وجود نسيج بطانة الرحم خارج الرحم يسمى endometriosis."
+ },
+ "14329": {
+  "x": "Clomiphene can trigger release of more than one egg, so multiple pregnancy (twins) is a well-known complication, along with ovarian hyperstimulation.",
+  "xa": "دواء Clomid يزيد احتمال الحمل بتوائم (multiple pregnancy)."
+ },
+ "14330": {
+  "x": "Any site or label discrepancy must be reported to the surgeon at once so it can be resolved during the time-out; the nurse should not relabel or delay clarification.",
+  "xa": "عند وجود خطأ في جهة العملية أو الملصق، بلّغ الجراح فوراً."
+ },
+ "14331": {
+  "x": "For one missed combined pill, she should take it as soon as she remembers, even if that means two pills in one day, then continue as usual.",
+  "xa": "إذا نسيت حبة وحدة تأخذها أول ما تتذكر حتى لو أخذت حبتين باليوم."
+ },
+ "14333": {
+  "x": "Trichomoniasis causes foul-smelling, frothy greenish-yellow discharge with itching. Candida gives thick white odorless discharge, and gonorrhea or chlamydia are often silent.",
+  "xa": "إفرازات كريهة الرائحة مع حكة تدل على trichomoniasis."
+ },
+ "14334": {
+  "x": "Yellow-green frothy discharge is the classic sign of trichomoniasis. BV is thin gray with a fishy odor, and candidiasis is thick white like cottage cheese.",
+  "xa": "إفرازات صفراء رغوية (frothy) علامة trichomoniasis."
+ },
+ "14335": {
+  "x": "Cessation of periods for 3 months or more in a woman who previously menstruated is secondary amenorrhea; poor intake or weight loss is a known cause.",
+  "xa": "انقطاع الدورة بعد ما كانت تجي يسمى secondary amenorrhea."
+ },
+ "14336": {
+  "x": "Antibiotics are traditionally taught to possibly reduce oral contraceptive effectiveness, so a backup method such as condoms is advised during the course.",
+  "xa": "مع المضاد الحيوي استخدمي وسيلة إضافية مثل الواقي."
+ },
+ "14338": {
+  "a": 1,
+  "x": "Oral contraceptive pills are reliable, regulate irregular cycles, and require no procedure. An IUD and an implant need insertion, so they are not non-invasive.",
+  "xa": "حبوب منع الحمل فعالة وتنظم الدورة وبدون تدخل (non-invasive)."
+ },
+ "14339": {
+  "x": "She should return if signs of infection such as fever, redness or discharge appear. Heavy lifting and tub baths are avoided early, and follow-up is required.",
+  "xa": "ترجع للمستشفى إذا ظهرت حرارة أو علامات التهاب."
+ },
+ "14340": {
+  "x": "Women with risk factors such as recurrent vaginal infections are usually advised to have yearly Pap smears instead of the routine interval.",
+  "xa": "مع الالتهابات المتكررة يُنصح بـ Pap smear كل سنة."
+ },
+ "14341": {
+  "x": "About 95% of ectopic pregnancies implant in the fallopian tube, most often the ampulla.",
+  "xa": "أغلب الحمل خارج الرحم يكون في قناة فالوب (fallopian tube)."
+ },
+ "14343": {
+  "x": "Any postmenopausal bleeding must be investigated for endometrial cancer first, since it is the classic early sign of this cancer.",
+  "xa": "النزيف بعد سن اليأس يُشتبه فيه بسرطان بطانة الرحم (endometrial cancer)."
+ },
+ "14344": {
+  "x": "Lochia rubra (red) lasts about days 1 to 3, serosa (pink-brown) days 4 to 10, and alba (white-yellow) from about day 10 on.",
+  "xa": "في اليوم الثاني بعد الولادة تكون lochia rubra (حمراء)."
+ },
+ "14345": {
+  "x": "Applying an ice pack in the first 24 hours reduces swelling and pain from a small vulvar hematoma or edema; warm sitz baths are used after 24 hours.",
+  "xa": "تورم الفرج بعد الولادة يُعالج أولاً بالكمادات الباردة (ice pack)."
+ },
+ "14346": {
+  "x": "When the uterus stays boggy after massage, uterine packing by the provider (with uterotonics) is used to control bleeding before considering hysterectomy. Trendelenburg is not recommended.",
+  "xa": "إذا الرحم ما انقبض بعد التدليك يُعمل uterine packing."
+ },
+ "14347": {
+  "o": [
+   "Uterine atony (postpartum hemorrhage)",
+   "Normal involution",
+   "Cervical cancer",
+   "Infection"
+  ],
+  "x": "A soft, non-contracted uterus with heavy bleeding indicates uterine atony, the leading cause of postpartum hemorrhage. Normal involution gives a firm uterus.",
+  "xa": "رحم رخو مع نزيف غزير يدل على ارتخاء الرحم (uterine atony)."
+ },
+ "14348": {
+  "x": "Red lochia in the first 3 days after delivery is lochia rubra. 'Lochia' alone is the general term, not a specific stage.",
+  "xa": "الإفرازات الحمراء أول 3 أيام تسمى lochia rubra."
+ },
+ "14349": {
+  "x": "Mastitis is a breast infection, usually in one breast, causing redness, pain, swelling and fever. Engorgement affects both breasts with little or no fever.",
+  "xa": "ثدي أحمر مؤلم مع حرارة يدل على التهاب الثدي (mastitis)."
+ },
+ "14350": {
+  "x": "Fever of 38 C or higher after delivery with foul-smelling lochia indicates puerperal sepsis (genital tract infection).",
+  "xa": "حرارة وإفرازات كريهة بعد الولادة تدل على puerperal sepsis."
+ },
+ "14351": {
+  "x": "Oral pills are non-invasive and help regulate irregular cycles (progestin-only if breastfeeding). An IUD, implant and sterilization all need a procedure.",
+  "xa": "حبوب منع الحمل وسيلة غير تدخلية وتنظم الدورة."
+ },
+ "14352": {
+  "x": "A missed abortion is fetal death with retained products, showing dark brown discharge, falling hCG, and loss of pregnancy signs, with a closed cervix.",
+  "xa": "إفرازات داكنة مع انخفاض هرمون الحمل تدل على missed abortion."
+ },
+ "14353": {
+  "x": "Painful bleeding or abdominal pain in the third trimester suggests placental abruption, a serious emergency. Ectopic pregnancy occurs in early pregnancy.",
+  "xa": "ألم بطن في الشهور الأخيرة يدل غالباً على انفصال المشيمة (placental abruption)."
+ },
+ "14354": {
+  "x": "Women must never check their own cervical dilation at home because it risks infection and stimulation of labor. Counting fetal movement and monitoring contractions and discharge are correct teaching.",
+  "xa": "فحص اتساع عنق الرحم في البيت خطأ ويحتاج تثقيف."
+ },
+ "14355": {
+  "x": "Most vaginal infections are treated and vaginal delivery remains preferred; cesarean is reserved for specific cases such as active genital herpes.",
+  "xa": "مع التهاب مهبلي تكون الولادة طبيعية غالباً."
+ },
+ "14356": {
+  "x": "In any pregnant woman with a new problem, fetal well-being is assessed first by checking fetal heart rate.",
+  "xa": "الأولوية فحص نبض الجنين (FHR)."
+ },
+ "14357": {
+  "o": [
+   "Placenta previa",
+   "Placental abruption",
+   "Chorioamnionitis",
+   "Preterm labor"
+  ],
+  "x": "Severe abdominal pain with bleeding and a closed cervix in the third trimester indicates placental abruption. Placenta previa causes painless bright red bleeding.",
+  "xa": "نزيف مع ألم شديد في الثلث الأخير يدل على placental abruption."
+ },
+ "14358": {
+  "o": [
+   "May 17 next year",
+   "May 20 next year",
+   "May 23 next year",
+   "May 10 next year"
+  ],
+  "x": "Naegele's rule: August 10 minus 3 months is May 10, plus 7 days gives May 17 of the next year.",
+  "xa": "حسب Naegele يكون موعد الولادة 17 مايو."
+ },
+ "14359": {
+  "x": "Gonorrhea does not require cesarean; the mother is treated with antibiotics and delivers vaginally, and the newborn receives erythromycin eye ointment to prevent ophthalmia neonatorum.",
+  "xa": "مع السيلان (gonorrhea) ولادة طبيعية مع مضاد حيوي ومرهم erythromycin لعين المولود."
+ },
+ "14360": {
+  "a": 0,
+  "x": "Naegele's rule: 18 September 2023 minus 3 months is 18 June, plus 7 days is 25 June, plus 1 year gives 25 June 2024.",
+  "xa": "حسب Naegele يكون الموعد 25 يونيو 2024."
+ },
+ "14361": {
+  "x": "Naegele's rule uses the first day of the LMP: April 8 minus 3 months is January 8, plus 7 days gives January 15, 2006.",
+  "xa": "نحسب من أول يوم بالدورة، فيكون 15 يناير 2006."
+ },
+ "14362": {
+  "a": 0,
+  "x": "Naegele's rule: 18 June 2023 minus 3 months is 18 March, plus 7 days is 25 March, plus 1 year gives 25 March 2024.",
+  "xa": "حسب Naegele يكون الموعد 25 مارس 2024."
+ },
+ "14363": {
+  "x": "Naegele's rule: September 18 minus 3 months is June 18, plus 7 days gives June 25.",
+  "xa": "حسب Naegele يكون الموعد 25 يونيو."
+ },
+ "14366": {
+  "x": "A specimen label discrepancy must be reported to the surgeon and lab immediately so it can be corrected safely; the nurse never relabels, sends, or discards it alone.",
+  "xa": "عند خطأ في ملصق العينة بلّغ الجراح والمختبر فوراً."
+ },
+ "14367": {
+  "x": "Normal lochia has a fleshy, non-offensive smell; foul-smelling discharge suggests postpartum infection such as endometritis.",
+  "xa": "إفرازات كريهة الرائحة بعد الولادة تدل على التهاب (infection)."
+ },
+ "14368": {
+  "x": "A Pap smear collects cervical cells to screen for cervical cancer and precancerous changes.",
+  "xa": "Pap smear للكشف عن سرطان عنق الرحم."
+ },
+ "14369": {
+  "x": "For women 21 to 29, Pap smear screening is recommended every 3 years if results are normal; from 30 to 65, co-testing with HPV every 5 years is also acceptable.",
+  "xa": "مسحة عنق الرحم كل 3 سنوات إذا النتائج طبيعية."
+ },
+ "14370": {
+  "x": "Oral contraceptives mainly prevent pregnancy by suppressing ovulation, and they also thicken cervical mucus; they do not kill sperm or dissolve the ovum.",
+  "xa": "حبوب منع الحمل تمنع التبويض (prevent ovulation)."
+ },
+ "14371": {
+  "x": "Routine Pap smear screening starts at age 21, regardless of when sexual activity begins.",
+  "xa": "فحص Pap smear يبدأ من عمر 21 سنة."
+ },
+ "14372": {
+  "x": "At 39 weeks she is at term, so the most relevant teaching is labor preparation and recognizing true signs of labor.",
+  "xa": "في الأسبوع 39 نعلّمها علامات الولادة والاستعداد لها."
+ },
+ "14375": {
+  "x": "During antibiotic treatment she should use a backup method (e.g., condoms plus her usual method); condoms also prevent reinfection, and partners should be treated too.",
+  "xa": "أثناء المضاد الحيوي تستخدم وسيلتين لمنع الحمل."
+ },
+ "14376": {
+  "x": "Untreated chlamydia ascends to the upper genital tract and causes pelvic inflammatory disease, which can later lead to infertility and ectopic pregnancy.",
+  "xa": "الكلاميديا بدون علاج تسبب التهاب الحوض (PID)."
+ },
+ "14377": {
+  "x": "A semi-Fowler position with knees slightly flexed relaxes the abdominal muscles and eases menstrual cramps and flow; lying flat increases discomfort.",
+  "xa": "وضعية semi-Fowler تريح عضلات البطن وقت الدورة."
+ },
+ "14378": {
+  "x": "Premenstrual discomfort is managed with prescribed pain relief (e.g., NSAIDs), heat and regular exercise; complete bed rest and fluid restriction are not advised.",
+  "xa": "ألم ما قبل الدورة يُخفف بالمسكنات الموصوفة والرياضة."
+ }
+}

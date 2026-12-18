@@ -1,0 +1,404 @@
+{
+ "14481": {
+  "x": "Estrogen in combined pills raises blood pressure and thrombosis risk, so hypertension is a contraindication; asthma, migraine without aura and controlled diabetes are not absolute contraindications.",
+  "xa": "حبوب منع الحمل ممنوعة مع ارتفاع ضغط الدم (Hypertension)."
+ },
+ "14482": {
+  "x": "Of the choices, only thickening of cervical mucus is a true contraceptive action of the pill; it blocks sperm entry, while the other options would promote pregnancy.",
+  "xa": "الحبوب تزيد سماكة مخاط عنق الرحم (cervical mucus) فتمنع دخول الحيوانات المنوية."
+ },
+ "14483": {
+  "x": "Combined oral contraceptives mainly suppress ovulation and also thicken cervical mucus; they are not spermicidal.",
+  "xa": "الحبوب تمنع الإباضة (ovulation) وتزيد سماكة مخاط عنق الرحم."
+ },
+ "14484": {
+  "x": "A small (<5 cm) cyst in a young woman is usually functional and resolves on its own, so re-examination after the next menstrual cycle is appropriate before any intervention.",
+  "xa": "الكيس الصغير غالباً وظيفي ويختفي، فنعيد الفحص بعد الدورة القادمة."
+ },
+ "14485": {
+  "x": "Oxytocin is synthesized in the hypothalamus and stored and released by the posterior pituitary.",
+  "xa": "الأوكسيتوسين (Oxytocin) يُفرز من الغدة النخامية الخلفية (posterior pituitary)."
+ },
+ "14491": {
+  "x": "Endometriosis is endometrial tissue outside the uterus, causing heavy periods, pelvic pain and dysmenorrhea; fibroids are inside the uterine wall.",
+  "xa": "بطانة الرحم المهاجرة (Endometriosis) نسيج رحمي خارج الرحم يسبب ألم ونزيف."
+ },
+ "14492": {
+  "x": "Progestin-only methods do not reduce milk supply, so they are preferred for breastfeeding mothers; estrogen-containing pills can decrease lactation.",
+  "xa": "المرضعة تستخدم حبوب البروجستيرون فقط (progestin-only) لأنها لا تقلل الحليب."
+ },
+ "14494": {
+  "a": 0,
+  "x": "By Naegele's rule, add 7 days to the LMP and subtract 3 months: 10 August + 7 days = 17 August, minus 3 months = 17 May.",
+  "xa": "قاعدة Naegele: أول يوم بالدورة + 7 أيام − 3 أشهر = 17 مايو."
+ },
+ "14495": {
+  "q": "A patient has undergone tonsillectomy. Which action indicates a common post-operative concern?",
+  "x": "Frequent swallowing after tonsillectomy suggests blood trickling down the throat, an early sign of hemorrhage; coughing and lying flat should be avoided but are not the sign.",
+  "xa": "البلع المتكرر بعد استئصال اللوزتين علامة نزيف (bleeding)."
+ },
+ "14496": {
+  "x": "Mammogram screening detects existing disease early in asymptomatic people, which is secondary prevention; primary prevention stops disease from occurring.",
+  "xa": "الكشف المبكر مثل الماموجرام = وقاية ثانوية (Secondary prevention)."
+ },
+ "14497": {
+  "x": "Progestin-only methods mainly thicken cervical mucus to block sperm and may also suppress ovulation in some women.",
+  "xa": "حبوب البروجستيرون تزيد سماكة مخاط عنق الرحم."
+ },
+ "14498": {
+  "o": [
+   "Decrease risk factors",
+   "Decrease drug interactions",
+   "Maintain hormonal level",
+   "Reduce side effects"
+  ],
+  "x": "Progestin-only pills have a short duration of action, so they must be taken daily at the same time to keep a steady hormone level; a delay of over 3 hours reduces protection.",
+  "xa": "حبوب البروجستيرون تؤخذ يومياً بنفس الوقت للحفاظ على مستوى الهرمون."
+ },
+ "14499": {
+  "q": "The nurse knows that the greatest risk for a patient with a ruptured ectopic pregnancy is:",
+  "x": "Rupture of the tube causes massive intra-abdominal bleeding that can quickly lead to hypovolemic shock, the immediate life threat; the other options are long-term issues.",
+  "xa": "أخطر شيء في انفجار الحمل خارج الرحم هو النزيف والصدمة (hypovolemic shock)."
+ },
+ "14502": {
+  "x": "Secondary infertility is the inability to conceive after a previous pregnancy; never having conceived is primary infertility.",
+  "xa": "العقم الثانوي: عدم الحمل بعد حمل سابق."
+ },
+ "14503": {
+  "a": 0,
+  "x": "High hCG levels in early pregnancy are linked to nausea and vomiting, which lead to loss of appetite (anorexia); the other options are not hCG effects.",
+  "xa": "ارتفاع هرمون الحمل (hCG) يسبب غثيان وفقدان شهية (anorexia)."
+ },
+ "14504": {
+  "a": 1,
+  "x": "hCG is produced by the trophoblast (chorion) of the developing placenta; it then maintains the corpus luteum, which is not its source.",
+  "xa": "هرمون hCG تفرزه المشيمة (placenta) أو خلايا trophoblast."
+ },
+ "14505": {
+  "x": "The Pap smear collects cells from the cervix to detect cervical cancer and precancerous changes.",
+  "xa": "مسحة عنق الرحم (Pap smear) للكشف عن سرطان عنق الرحم."
+ },
+ "14507": {
+  "a": 2,
+  "x": "Teaching women to have regular Pap smears supports routine screening behaviour, which falls under health maintenance; it is not about coping or a prescribed treatment regimen.",
+  "xa": "تشجيع الفحص الدوري مثل Pap smear يندرج تحت الحفاظ على الصحة (Health maintenance)."
+ },
+ "14511": {
+  "x": "About 95% of ectopic pregnancies implant in the fallopian tube, mostly in the ampulla.",
+  "xa": "أشهر مكان للحمل خارج الرحم هو قناة فالوب (Fallopian tube)."
+ },
+ "14512": {
+  "x": "Combined pills mainly prevent ovulation by suppressing FSH and LH; mucus thickening and endometrial thinning are secondary effects.",
+  "xa": "الحبوب المركبة تمنع الإباضة بالدرجة الأولى."
+ },
+ "14513": {
+  "a": 3,
+  "x": "The Pap smear screens for cervical cancer and precancerous cell changes; it does not diagnose fibroids, ovarian cysts or most STDs.",
+  "xa": "Pap smear للكشف عن سرطان عنق الرحم والتغيرات قبل السرطانية."
+ },
+ "14515": {
+  "x": "The fertilized ovum (blastocyst) normally implants in the endometrium of the uterus, usually in the upper posterior wall.",
+  "xa": "البويضة المخصبة تنغرس طبيعياً في الرحم (Uterus)."
+ },
+ "14516": {
+  "q": "Best contraceptive for protection from STIs:",
+  "x": "Condoms are the only listed method that forms a barrier against body fluids and so protects against STIs; IUDs, implants and pills do not.",
+  "xa": "الواقي الذكري (Condom) هو الوحيد الذي يحمي من الأمراض الجنسية."
+ },
+ "14517": {
+  "x": "Bright red discharge in the first 3 days after birth is lochia rubra; serosa (pink-brown) follows, then alba (white-yellow).",
+  "xa": "الدم الأحمر في أول 3 أيام بعد الولادة = Lochia rubra."
+ },
+ "14518": {
+  "a": 2,
+  "o": [
+   "Lochia alba",
+   "Lochia rubra",
+   "Lochia serosa",
+   "No discharge"
+  ],
+  "x": "Lochia rubra lasts about days 1–3; from around day 4 to day 10 the discharge becomes pinkish-brown lochia serosa, followed by lochia alba.",
+  "xa": "من اليوم الرابع إلى العاشر تقريباً تكون Lochia serosa (وردي بني)."
+ },
+ "14519": {
+  "x": "Frothy, green-yellow, foul-smelling discharge is typical of Trichomonas; candidiasis is white and curdy, and bacterial vaginosis is thin gray with fishy odor.",
+  "xa": "الإفرازات الرغوية الخضراء = داء المشعرات (Trichomoniasis)."
+ },
+ "14520": {
+  "a": 3,
+  "x": "Untreated chlamydia can ascend to cause PID, which scars the tubes and leads to infertility and ectopic pregnancy, so all are complications.",
+  "xa": "الكلاميديا تسبب التهاب الحوض والعقم والحمل خارج الرحم (كل ما سبق)."
+ },
+ "14521": {
+  "x": "Ovulation-inducing drugs can overstimulate the ovaries, causing ovarian hyperstimulation syndrome with enlarged ovaries and fluid shifts; multiple pregnancy is another risk.",
+  "xa": "منشطات التبويض قد تسبب متلازمة فرط تنبيه المبيض (OHSS)."
+ },
+ "14522": {
+  "x": "Turner syndrome (45,X) causes ovarian failure, so menstruation never starts; pregnancy, menopause and stress cause secondary amenorrhea.",
+  "xa": "متلازمة تيرنر (Turner syndrome) سبب لانقطاع الطمث الأولي."
+ },
+ "14523": {
+  "q": "Which patient statement about oral contraceptive use is incorrect?",
+  "x": "After missing two pills, a woman should take two pills as soon as she remembers and two the next day, then continue, plus use backup contraception; taking extra doses randomly over several days is incorrect.",
+  "xa": "نسيان حبتين يحتاج طريقة صحيحة وواقي احتياطي، والخلط العشوائي بالجرعات خطأ."
+ },
+ "14524": {
+  "o": [
+   "Deep vein thrombosis (DVT)",
+   "Diabetes mellitus",
+   "Osteoporosis",
+   "Anemia"
+  ],
+  "x": "Estrogen increases clotting factors, so combined pills raise the risk of deep vein thrombosis; they do not cause osteoporosis or anemia (they often reduce menstrual blood loss).",
+  "xa": "الحبوب المركبة تزيد خطر جلطات الأوردة العميقة (DVT)."
+ },
+ "14526": {
+  "x": "Hypertension is a common contraindication because estrogen raises blood pressure and cardiovascular risk; acne and regular cycles are not contraindications.",
+  "xa": "ارتفاع الضغط من موانع استخدام حبوب منع الحمل."
+ },
+ "14529": {
+  "x": "Fibroids enlarge the uterus and cause a feeling of pelvic pressure or heaviness, along with heavy menstrual bleeding.",
+  "xa": "الألياف الرحمية (Fibroids) تسبب إحساس بالضغط في الحوض ونزيف غزير."
+ },
+ "14533": {
+  "x": "Secondary infertility means being unable to conceive after at least one previous pregnancy; never conceiving is primary infertility.",
+  "xa": "العقم الثانوي: عدم القدرة على الحمل بعد حمل سابق."
+ },
+ "14534": {
+  "x": "LARC methods such as IUDs and implants have failure rates below 1% because they do not depend on user action, unlike condoms, calendar method or diaphragm.",
+  "xa": "اللولب والغرسة (LARC) هي الأكثر فعالية لمنع الحمل."
+ },
+ "14535": {
+  "x": "Routine screening mammography is generally recommended to start at age 40 for average-risk women.",
+  "xa": "الماموجرام يبدأ عادة من عمر 40 سنة."
+ },
+ "14536": {
+  "a": 3,
+  "x": "Combined estrogen-progestin pills are associated with increased risk of DVT, stroke and a slight increase in breast cancer risk, so all are complications.",
+  "xa": "مضاعفات الحبوب المركبة: جلطات (DVT) وسكتة دماغية وسرطان الثدي."
+ },
+ "14537": {
+  "x": "IVF begins with hormonal ovarian stimulation to mature several eggs, followed by egg retrieval, lab fertilization and embryo transfer.",
+  "xa": "أول خطوة في أطفال الأنابيب (IVF) تنشيط المبايض بالهرمونات."
+ },
+ "14538": {
+  "x": "Combined pills work mainly by inhibiting ovulation through suppression of FSH and LH; they do not kill sperm or block tubes.",
+  "xa": "الحبوب المركبة تمنع الإباضة (Inhibit ovulation)."
+ },
+ "14539": {
+  "o": [
+   "Inhibiting ovulation",
+   "Blocking estrogen receptors",
+   "Preventing implantation",
+   "Thickening cervical mucus only"
+  ],
+  "x": "The main action of combined pills is inhibiting ovulation via negative feedback on FSH/LH; mucus thickening is an additional, not sole, effect.",
+  "xa": "آلية الحبوب المركبة الأساسية هي منع الإباضة."
+ },
+ "14540": {
+  "x": "Estrogen and progestin give negative feedback to the hypothalamus and pituitary, suppressing FSH and LH and thereby preventing ovulation.",
+  "xa": "الحبوب تثبط هرموني FSH و LH فتمنع الإباضة."
+ },
+ "14541": {
+  "x": "Oral contraceptives inhibit ovulation, thicken cervical mucus and make the endometrium unfavourable for implantation, so all are correct.",
+  "xa": "الحبوب تعمل بمنع الإباضة وتغيير مخاط عنق الرحم وبطانة الرحم (كل ما سبق)."
+ },
+ "14542": {
+  "a": 3,
+  "x": "Combined contraceptives prevent ovulation (main effect), thicken cervical mucus and thin the endometrium, so all choices are correct.",
+  "xa": "الحبوب المركبة: تمنع الإباضة وتزيد سماكة المخاط وترقق البطانة (كل ما سبق)."
+ },
+ "14545": {
+  "a": 1,
+  "o": [
+   "To prevent uterine contractions during threatened abortion.",
+   "To stimulate the maturation and release of an ovum (egg) from the ovary.",
+   "To treat postpartum hemorrhage by contracting the uterus.",
+   "To inhibit the production of prolactin."
+  ],
+  "x": "Clomiphene blocks estrogen feedback at the hypothalamus, increasing FSH and LH to induce ovulation; it is not a tocolytic, uterotonic or prolactin inhibitor.",
+  "xa": "دواء Clomid يحفز نضج وخروج البويضة (induce ovulation)."
+ },
+ "14547": {
+  "x": "COCs suppress ovulation by negative feedback on the hypothalamus and pituitary, reducing FSH and LH release.",
+  "xa": "الحبوب المركبة تمنع الإباضة عن طريق تثبيط FSH و LH."
+ },
+ "14549": {
+  "x": "A Pap smear samples cervical cells to detect cervical cancer and precancerous changes early.",
+  "xa": "الهدف من Pap smear كشف سرطان عنق الرحم."
+ },
+ "14550": {
+  "x": "When active genital lesions are present at delivery, cesarean section is chosen to reduce direct contact of the baby with infectious lesions; forceps and vacuum add trauma.",
+  "xa": "وجود قرح نشطة عند الولادة يستدعي الولادة القيصرية (C-section)."
+ },
+ "14551": {
+  "o": [
+   "Take daily at the same time",
+   "Taking many herbs/natural supplements is fine",
+   "Use backup if a dose is missed",
+   "Follow instructions"
+  ],
+  "x": "Some herbs (e.g. St John's wort) induce liver enzymes and reduce pill effectiveness, so saying supplements are fine is incorrect.",
+  "xa": "بعض الأعشاب تقلل فعالية حبوب منع الحمل، فقول إنها آمنة خطأ."
+ },
+ "14553": {
+  "x": "The Pap smear is the screening test for cervical cancer; mammogram is for breast and colonoscopy for colon cancer.",
+  "xa": "فحص سرطان عنق الرحم هو Pap smear."
+ },
+ "14555": {
+  "x": "The blastocyst normally implants into the endometrium of the uterine body, usually the upper posterior wall.",
+  "xa": "الانغراس الطبيعي يكون في بطانة الرحم (Endometrium)."
+ },
+ "14556": {
+  "x": "Most ectopic pregnancies occur in the fallopian tube, particularly the ampulla.",
+  "xa": "الحمل خارج الرحم غالباً في قناة فالوب."
+ },
+ "14557": {
+  "x": "Fundal height in centimetres roughly equals gestational weeks from 20–36 weeks and is used to monitor fetal growth.",
+  "xa": "قياس ارتفاع قاع الرحم (Fundal height) لتقييم نمو الجنين."
+ },
+ "14560": {
+  "x": "Active thrombophlebitis, past DVT and uncontrolled hypertension are absolute contraindications because estrogen increases clotting and cardiovascular risk.",
+  "xa": "تاريخ الجلطات أو الضغط غير المنضبط مانع مطلق للحبوب المركبة."
+ },
+ "14561": {
+  "x": "Estrogen increases clotting factors, so thrombophlebitis and thromboembolism are recognized complications of oral contraceptives.",
+  "xa": "من مضاعفات حبوب منع الحمل التهاب الوريد والجلطات (Thrombophlebitis)."
+ },
+ "14562": {
+  "x": "Hypertension contraindicates combined pills because estrogen can raise blood pressure and increase stroke and heart attack risk.",
+  "xa": "ارتفاع الضغط مانع لاستخدام الحبوب المركبة."
+ },
+ "14563": {
+  "x": "Progestin-only pills do not suppress milk production and are safe in breastfeeding, while estrogen can reduce milk supply.",
+  "xa": "حبوب البروجستيرون فقط مناسبة للمرضعة."
+ },
+ "14564": {
+  "a": 2,
+  "o": [
+   "Coitus interruptus",
+   "Intrauterine device",
+   "Male condom",
+   "Oral contraceptive"
+  ],
+  "x": "Only condoms provide a physical barrier against STIs; withdrawal, IUDs and pills offer no STI protection.",
+  "xa": "الواقي الذكري (Condom) يحمي من الأمراض المنقولة جنسياً."
+ },
+ "14566": {
+  "x": "In IVF, eggs are fertilized by sperm in a laboratory and the resulting embryo is transferred to the uterus; inserting sperm into the uterus is IUI.",
+  "xa": "أطفال الأنابيب: تلقيح البويضة في المختبر ثم نقل الجنين للرحم."
+ },
+ "14567": {
+  "x": "Higher body weight (around 80 kg or more) is associated with lower hormone levels and possibly reduced contraceptive effectiveness; common antibiotics and diarrhea do not affect implants.",
+  "xa": "الوزن العالي (80 كجم أو أكثر) قد يقلل فعالية الغرسة."
+ },
+ "14568": {
+  "x": "The contraceptive patch is less effective in women weighing more than about 90 kg (198 lb), so weight over 80 kg is the concerning factor here.",
+  "xa": "الوزن الزائد يقلل فعالية لصقة منع الحمل."
+ },
+ "14571": {
+  "x": "Common side effects of oral contraceptives include nausea, breast tenderness and weight gain from hormonal effects.",
+  "xa": "من الآثار الجانبية للحبوب: غثيان وزيادة الوزن."
+ },
+ "14572": {
+  "x": "Hypertension is a contraindication to combined pills because estrogen raises blood pressure and cardiovascular risk.",
+  "xa": "الضغط المرتفع مانع للحبوب المركبة."
+ },
+ "14573": {
+  "x": "Oral contraceptive use increases clotting tendency, making thrombophlebitis a key associated risk.",
+  "xa": "حبوب منع الحمل تزيد خطر التهاب الوريد والجلطات."
+ },
+ "14574": {
+  "q": "Which of the following is considered the main maternal complication of postpartum hemorrhage?",
+  "o": [
+   "Hypovolemic shock",
+   "Candidiasis",
+   "Cervical cancer",
+   "Uterine prolapse"
+  ],
+  "x": "Excessive blood loss after delivery reduces circulating volume and can lead to hypovolemic shock, the main life-threatening complication; the other options are unrelated.",
+  "xa": "أهم مضاعفات نزيف ما بعد الولادة هي الصدمة النزفية (Hypovolemic shock)."
+ },
+ "14575": {
+  "x": "A history of thromboembolism is an absolute contraindication to combined pills because estrogen increases clotting risk.",
+  "xa": "تاريخ الجلطات يمنع استخدام الحبوب المركبة."
+ },
+ "14576": {
+  "x": "Pap smear screening starts at age 21 regardless of sexual activity, so a prepubertal girl should not be screened.",
+  "xa": "البنت قبل البلوغ لا تحتاج Pap smear؛ الفحص يبدأ من عمر 21."
+ },
+ "14577": {
+  "o": [
+   "A 20-year-old newly married woman",
+   "A 40-year-old whose last Pap smear was 6 years ago",
+   "Elderly patient diagnosed with cervical cancer 40 years ago",
+   "All need screening equally"
+  ],
+  "x": "Women 30–65 should be screened every 3–5 years, so a woman whose last Pap was 6 years ago is overdue and needs it most.",
+  "xa": "المرأة التي آخر فحص لها قبل 6 سنوات متأخرة وتحتاج Pap smear."
+ },
+ "14578": {
+  "x": "The Pap smear screens for cervical cancer; VDRL and RPR screen for syphilis.",
+  "xa": "فحص سرطان عنق الرحم أثناء الحمل هو Pap smear، و VDRL للزهري."
+ },
+ "14579": {
+  "o": [
+   "Organic infertility is primary infertility",
+   "Mumps orchitis after puberty can cause male infertility",
+   "Age does not affect male fertility",
+   "Stress is the leading cause of infertility"
+  ],
+  "x": "Mumps orchitis after puberty can damage the testes and reduce sperm production; male fertility also declines with age, and stress is not the leading cause.",
+  "xa": "النكاف (Mumps) بعد البلوغ قد يسبب عقم عند الرجل."
+ },
+ "14580": {
+  "x": "IVF means fertilizing the egg with sperm in a laboratory and transferring the embryo to the uterus.",
+  "xa": "IVF: تخصيب البويضة في المختبر ثم وضع الجنين في الرحم."
+ },
+ "14581": {
+  "x": "Chlamydia can cause PID and tubal scarring, a common cause of female infertility; mumps can affect male fertility, and many causes are treatable.",
+  "xa": "عدوى الكلاميديا عند المرأة قد تسبب العقم."
+ },
+ "14582": {
+  "x": "Doubling pills again the following day beyond the catch-up dose is incorrect and needs more teaching; daily timing, backup after missed doses and continuing pills during the period are correct.",
+  "xa": "أخذ جرعات مضاعفة بشكل خاطئ بعد نسيان الحبوب يعني حاجة لتثقيف أكثر."
+ },
+ "14583": {
+  "x": "hCG is secreted by the trophoblast cells of the developing placenta and maintains the corpus luteum in early pregnancy.",
+  "xa": "هرمون hCG تفرزه خلايا trophoblast (المشيمة)."
+ },
+ "14584": {
+  "x": "For women 30–65, screening is due every 3–5 years, so the 40-year-old last screened 6 years ago is overdue; the 30-year-old is not yet due and the 66-year-old with no history can stop.",
+  "xa": "السيدة ذات 40 سنة وآخر فحص قبل 6 سنوات تحتاج Pap smear الآن."
+ },
+ "14585": {
+  "o": [
+   "A 20-year-old with no risk factors",
+   "A 40-year-old who had her last Pap smear 6 years ago",
+   "A 35-year-old screened last year",
+   "A 19-year-old who is sexually inactive"
+  ],
+  "x": "A woman whose last Pap smear was 6 years ago is overdue (interval is 3–5 years) and should be screened now.",
+  "xa": "من آخر فحص لها قبل 6 سنوات تحتاج Pap smear."
+ },
+ "14587": {
+  "x": "Hormonal contraceptives can cause side effects such as clotting, hypertension, nausea and mood changes, so they are not suitable for every woman.",
+  "xa": "الحبوب الهرمونية لها آثار جانبية فلا تناسب كل النساء."
+ },
+ "14588": {
+  "x": "Contraceptive hormones can cause side effects and are contraindicated in some conditions (e.g. DVT, hypertension), so they are not suitable for all women.",
+  "xa": "وسائل منع الحمل الهرمونية لها آثار جانبية هرمونية."
+ },
+ "14589": {
+  "x": "The weekly patch suits women who have difficulty remembering a daily pill; weight over 80–90 kg actually reduces its effectiveness.",
+  "xa": "اللصقة مناسبة لمن تنسى أخذ الحبة اليومية."
+ },
+ "14590": {
+  "x": "Taking pills consistently keeps blood hormone levels steady so ovulation stays suppressed; missed doses allow ovulation.",
+  "xa": "الالتزام بالحبوب يحافظ على مستوى الهرمون ويمنع الإباضة."
+ },
+ "14591": {
+  "x": "After hysterectomy the uterus is removed, so pregnancy is impossible; the woman needs emotional counseling about loss of fertility.",
+  "xa": "بعد استئصال الرحم لا يمكن الحمل، وتحتاج دعم نفسي (counseling)."
+ }
+}

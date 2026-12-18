@@ -1,0 +1,423 @@
+{
+ "14149": {
+  "x": "Trichomoniasis causes a yellow-green, frothy, foul-smelling discharge; candidiasis gives thick white curd-like discharge and bacterial vaginosis a thin grey fishy discharge.",
+  "xa": "الإفرازات الصفراء الرغوية الكريهة تدل على داء المشعرات (Trichomoniasis)."
+ },
+ "14150": {
+  "x": "Hypertension is a contraindication to combined oral contraceptives because estrogen raises blood pressure and increases stroke and heart attack risk.",
+  "xa": "ارتفاع ضغط الدم (Hypertension) يمنع استخدام حبوب منع الحمل المركبة."
+ },
+ "14153": {
+  "x": "Semen analysis is the first infertility test because it is simple, cheap and non-invasive, and male factors cause a large share of infertility.",
+  "xa": "أول فحص للعقم هو تحليل السائل المنوي (Semen analysis) لأنه سهل وغير مؤلم.",
+  "o": [
+   "Hysterosalpingogram",
+   "Serum progesterone",
+   "Semen analysis",
+   "Endometrial biopsy"
+  ]
+ },
+ "14154": {
+  "x": "About 95% of ectopic pregnancies implant in the fallopian tube, usually the ampulla.",
+  "xa": "أغلب الحمل خارج الرحم (Ectopic) يكون في قناة فالوب (Fallopian tube).",
+  "q": "Implantation in an ectopic pregnancy most commonly occurs in the:"
+ },
+ "14156": {
+  "x": "A small (under 5 cm) cyst in a young woman is usually functional and resolves on its own, so the ovary is re-examined after the next menstrual cycle before any intervention.",
+  "xa": "الكيس الصغير غالباً وظيفي ويختفي وحده، فنعيد الفحص بعد الدورة القادمة.",
+  "q": "A 29-year-old woman has been diagnosed with a 3 cm ovarian cyst. Which of the following is the appropriate step in management?"
+ },
+ "14157": {
+  "x": "A vaginal-rectal swab at 35-37 weeks screens for group B streptococcus so that intrapartum antibiotics can protect the newborn from GBS sepsis.",
+  "xa": "مسحة المهبل والشرج في آخر الحمل للكشف عن بكتيريا GBS (Group B Strep).",
+  "q": "What is the purpose of a late vaginal-rectal culture during antenatal screening?"
+ },
+ "14158": {
+  "x": "A distended bladder pushes the uterus up and aside and prevents it from contracting firmly, causing atony and bleeding; tears bleed with a firm uterus.",
+  "xa": "المثانة الممتلئة (Urine retention) تمنع انقباض الرحم وتسبب نزيف بعد الولادة."
+ },
+ "14160": {
+  "x": "BSE is best done about 7 days after the period starts, when hormonal breast swelling and tenderness are lowest.",
+  "xa": "أفضل وقت لفحص الثدي الذاتي بعد حوالي 7 أيام من بداية الدورة.",
+  "q": "A woman has a family history of breast cancer. The nurse reviews the procedure for breast self-examination (BSE) and tells her that the best time to perform BSE is:"
+ },
+ "14161": {
+  "x": "For women 21-65 with normal results, a Pap smear alone is repeated every 3 years (or every 5 years if combined with HPV testing).",
+  "xa": "مسحة عنق الرحم (Pap smear) تُعاد كل 3 سنوات إذا كانت النتائج طبيعية.",
+  "q": "How often should a woman get a Pap smear test?"
+ },
+ "14162": {
+  "x": "Low calcium and magnesium with high phosphate (suggesting hypoparathyroidism) cause cramps and twitching; lifelong calcium and vitamin D supplementation corrects the deficit.",
+  "xa": "نقص الكالسيوم يسبب تقلصات العضلات، والعلاج زيادة الكالسيوم وفيتامين D.",
+  "q": "A 40-year-old woman presents with painful leg cramps and muscle twitching that wake her at night. Her menstrual cycles are irregular with painful cramping, and her hair, skin and nails are dry and brittle. Labs: calcium 2.09 mmol/L (normal 2.15-2.62), inorganic phosphate 1.69 mmol/L (0.82-1.51), magnesium 0.55 mmol/L (0.7-1.0). What type of lifelong diet would be most beneficial?"
+ },
+ "14164": {
+  "x": "Gestational trophoblastic disease produces very high hCG levels, so serum hCG is used to diagnose it and to follow treatment.",
+  "xa": "مرض الحمل العنقودي يُشخص بارتفاع هرمون الحمل (Serum hCG).",
+  "q": "A woman was diagnosed with gestational trophoblastic disease. Which lab investigation was done to diagnose the condition?"
+ },
+ "14165": {
+  "x": "Steady bright red bleeding with a firm, contracted fundus points to a genital tract laceration; atony gives a boggy uterus and hematoma gives severe perineal pain.",
+  "xa": "نزيف أحمر مستمر مع رحم صلب يدل على تمزق في الجهاز التناسلي (Laceration)."
+ },
+ "14168": {
+  "x": "Long-term combined pill use is linked to a small increase in breast cancer risk, while it lowers the risk of ovarian and endometrial cancer.",
+  "xa": "الاستخدام الطويل لحبوب منع الحمل يزيد قليلاً خطر سرطان الثدي (Breast cancer).",
+  "q": "Long-term use of oral contraceptives increases the risk of which cancer?"
+ },
+ "14169": {
+  "x": "Intercourse can usually resume once lochia has stopped and the perineum has healed (around 4-6 weeks), which lowers the risk of infection and pain.",
+  "xa": "يمكن الرجوع للجماع بعد توقف دم النفاس (Lochia) والتئام الجرح.",
+  "q": "A postpartum mother asks the nurse when she can resume sexual intercourse. What should the nurse respond?"
+ },
+ "14170": {
+  "x": "Mammograms and Pap smears are screening tests whose main goal is early detection of cancer and other problems, not primary prevention.",
+  "xa": "الماموجرام ومسحة عنق الرحم هدفها الاكتشاف المبكر (Early detection).",
+  "o": [
+   "Disease prevention.",
+   "Increased healthy living.",
+   "Early detection of related issues.",
+   "Strengthened marital relationship."
+  ]
+ },
+ "14171": {
+  "x": "Douching washes away protective lactobacilli and upsets vaginal pH, increasing infections, so a plan to douche daily shows she needs more teaching; the other statements are correct.",
+  "xa": "الدش المهبلي (Douching) يقتل البكتيريا النافعة ويزيد الالتهابات.",
+  "a": 3,
+  "q": "A woman with recurrent vaginal infections is taught how to prevent them. Which statement indicates she needs further instruction because it would kill the normal protective bacteria?",
+  "o": [
+   "I will wear loose cotton underwear.",
+   "I will wipe from front to back after using the toilet.",
+   "I will use condoms to prevent infection.",
+   "I will douche every day to keep the vagina clean."
+  ]
+ },
+ "14172": {
+  "x": "Fever, foul vaginal discharge, tachycardia, hypotension and high WBC ten days after delivery indicate puerperal sepsis (postpartum genital tract infection).",
+  "xa": "الحرارة والإفرازات وارتفاع كريات الدم البيضاء بعد الولادة تعني حمى النفاس (Puerperal sepsis).",
+  "q": "A 17-year-old mother presents to the primary health center ten days after delivery with fatigue, anemia, fever and vaginal discharge. BP 80/50 mmHg, HR 112/min, RR 35/min, Temp 39.6 C. Labs: RBC 4 x10^12/L, Hb 90 g/L, HCT 0.29 (all low), WBC 12.8 x10^9/L (high). What is the best diagnosis?",
+  "o": [
+   "Severe urinary tract infection",
+   "Vesicovaginal fistula",
+   "Puerperal sepsis",
+   "Postpartum hemorrhage"
+  ]
+ },
+ "14173": {
+  "x": "In hydatidiform mole the uterus grows faster than expected for dates; other signs include high hCG, severe vomiting, early preeclampsia and painless dark bleeding.",
+  "xa": "في الحمل العنقودي (Hydatidiform mole) يكبر الرحم أسرع من عمر الحمل."
+ },
+ "14174": {
+  "x": "Frothy, yellow-green, malodorous discharge is classic for trichomoniasis, treated with metronidazole for both partners.",
+  "xa": "الإفرازات الرغوية الصفراء الكريهة = داء المشعرات (Trichomoniasis)."
+ },
+ "14175": {
+  "x": "By suppressing ovulation and endometrial growth, oral contraceptives reduce the risk and symptoms of endometriosis; they do not raise PID risk or worsen acne.",
+  "xa": "حبوب منع الحمل تقلل خطر بطانة الرحم المهاجرة (Endometriosis).",
+  "q": "A nurse plans to teach a group of 20- to 25-year-old women about oral contraceptives. The nurse should instruct that oral contraceptives may:"
+ },
+ "14176": {
+  "x": "Fever, foul lochia, tachycardia, hypotension and leukocytosis after delivery are typical of puerperal sepsis.",
+  "xa": "حرارة مع إفرازات كريهة بعد الولادة = حمى النفاس (Puerperal sepsis)."
+ },
+ "14178": {
+  "x": "Pregnancy at the extreme of age (50 and above) carries the highest risk of complications such as preeclampsia, diabetes, abnormal labor and hemorrhage.",
+  "xa": "الحمل في سن متقدم جداً (50 فأكثر) يزيد مضاعفات الولادة.",
+  "q": "Which maternal age factor most negatively affects labor and causes severe complications?"
+ },
+ "14179": {
+  "x": "Prolonged labor with membranes ruptured for 24 hours lets bacteria ascend into the uterus, so the nurse watches for endometritis (fever, uterine tenderness, foul lochia).",
+  "xa": "الولادة الطويلة مع انفجار الكيس لفترة طويلة تزيد خطر التهاب بطانة الرحم (Endometritis).",
+  "o": [
+   "Endometritis",
+   "Endometriosis",
+   "Salpingitis",
+   "Pelvic thrombophlebitis"
+  ]
+ },
+ "14180": {
+  "x": "Fibroids typically cause heavy menstrual bleeding and a feeling of pelvic pressure from the enlarged uterus; many are asymptomatic.",
+  "xa": "الألياف الرحمية (Fibroids) تسبب نزيف دورة غزير وضغط في الحوض.",
+  "a": 2,
+  "q": "What are the expected symptoms of a uterine fibroid?",
+  "o": [
+   "Irregular menstruation",
+   "Back pain",
+   "Pelvic pressure and heavy menstrual bleeding",
+   "Vaginal itching"
+  ]
+ },
+ "14181": {
+  "x": "Infertility is defined as no pregnancy after 12 months of regular unprotected intercourse (6 months if the woman is over 35).",
+  "xa": "العقم = عدم الحمل بعد سنة من الجماع المنتظم بدون موانع."
+ },
+ "14182": {
+  "x": "BSE is done 7-10 days after the period starts, when the breasts are least swollen and tender; before or during menses the breasts are lumpy.",
+  "xa": "فحص الثدي الذاتي بعد 7-10 أيام من بداية الدورة.",
+  "a": 2
+ },
+ "14183": {
+  "x": "Oxytocin is made in the hypothalamus and then stored and released by the posterior pituitary.",
+  "xa": "هرمون الأوكسيتوسين (Oxytocin) يُصنع في الهايبوثالامس ويُفرز من الغدة النخامية الخلفية.",
+  "q": "Where is oxytocin produced?"
+ },
+ "14186": {
+  "x": "Progestin-only pills do not reduce milk supply, whereas estrogen-containing methods can decrease lactation.",
+  "xa": "حبوب البروجستيرون فقط (Mini pill) هي الأفضل للمرضع."
+ },
+ "14187": {
+  "x": "Loose cotton underwear keeps the area dry and ventilated, reducing yeast and bacterial overgrowth; wiping back to front spreads bowel bacteria.",
+  "xa": "لبس ملابس داخلية قطنية يقلل التهابات المهبل.",
+  "a": 1,
+  "q": "A woman has recurrent vaginal infections after treatment and asks the nurse how she can prevent them. Which is the most appropriate advice?",
+  "o": [
+   "Follow up",
+   "Wear cotton underwear",
+   "Wash from back to front",
+   "Wear condom to prevent infection"
+  ]
+ },
+ "14190": {
+  "x": "Brown discharge with falling hCG and no expulsion of tissue suggests a missed abortion, where the fetus has died but remains in the uterus.",
+  "xa": "الإجهاض المنسي (Missed abortion): الجنين ميت ويبقى في الرحم مع نزول هرمون الحمل."
+ },
+ "14197": {
+  "x": "The most common side effect of the copper IUD is heavier, longer, more painful periods; expulsion and perforation are less common.",
+  "xa": "أشهر عرض جانبي للولب (IUD) هو زيادة دم الدورة."
+ },
+ "14205": {
+  "x": "Believing she miscarried after a hysterectomy shows she does not understand the surgery, so knowledge deficit is the priority diagnosis.",
+  "xa": "اعتقادها بالإجهاض بعد استئصال الرحم يدل على نقص المعرفة (Knowledge deficit).",
+  "q": "A woman after total hysterectomy believes she had a miscarriage. What is the priority nursing diagnosis?",
+  "o": [
+   "Knowledge deficit",
+   "Grieving",
+   "Anxiety",
+   "Ineffective coping"
+  ]
+ },
+ "14214": {
+  "x": "Combined pills suppress FSH and LH, which inhibits ovulation; they also thicken cervical mucus and thin the endometrium.",
+  "xa": "الحبوب المركبة تمنع الحمل عن طريق منع التبويض (Inhibiting ovulation)."
+ },
+ "14220": {
+  "x": "Yellow-green, frothy, foul-smelling discharge is characteristic of trichomoniasis.",
+  "xa": "الإفرازات الرغوية الصفراء الكريهة = Trichomoniasis.",
+  "q": "Yellowish, frothy, foul-smelling vaginal discharge is most likely caused by:"
+ },
+ "14230": {
+  "x": "Most ectopic pregnancies (about 95%) occur in the fallopian tube.",
+  "xa": "أكثر مكان للحمل خارج الرحم هو قناة فالوب."
+ },
+ "14231": {
+  "x": "Estrogen raises clotting risk, so a history of thrombophlebitis or blood clots contraindicates oral contraceptives; dysmenorrhea and menorrhagia are actually treated by them.",
+  "xa": "تاريخ الجلطات (Thrombophlebitis) يمنع استخدام حبوب منع الحمل."
+ },
+ "14233": {
+  "x": "Orchitis (often a complication of mumps after puberty) can damage the testes and cause male infertility.",
+  "xa": "التهاب الخصية (Orchitis) قد يسبب عقم الرجال."
+ },
+ "14235": {
+  "x": "Turner syndrome (45,X) causes ovarian failure and is a classic cause of primary amenorrhea; PCOS usually causes secondary amenorrhea.",
+  "xa": "متلازمة تيرنر (Turner syndrome) سبب شائع لعدم نزول الدورة أبداً."
+ },
+ "14241": {
+  "x": "Anovulatory means no ovum is released from the ovary during the cycle, which often causes irregular periods.",
+  "xa": "Anovulatory يعني لا توجد إباضة (لا تخرج بويضة).",
+  "q": "A 21-year-old female experiences irregular menstruation characterized by anovulatory cycles. What does the term 'anovulatory' mean?",
+  "o": [
+   "One ovum released from the ovary",
+   "Two ova released from the ovary",
+   "No ovum released from the ovary",
+   "Ovulation occurs regularly"
+  ]
+ },
+ "14245": {
+  "x": "Fever, vaginal discharge, tachycardia and hypotension ten days after delivery indicate puerperal sepsis.",
+  "xa": "الحرارة والإفرازات بعد الولادة بعشرة أيام = حمى النفاس (Puerperal sepsis).",
+  "q": "A 17-year-old mother presents to the primary health center ten days after delivery with fatigue, anemia, fever and vaginal discharge. BP 80/50 mmHg, HR 112/min, RR 35/min, Temp 39.6 C. What is the best diagnosis?",
+  "o": [
+   "Severe urinary tract infection",
+   "Vesicovaginal fistula",
+   "Puerperal sepsis",
+   "Postpartum hemorrhage"
+  ]
+ },
+ "14246": {
+  "x": "Postpartum fever, discharge, signs of shock and high WBC point to puerperal sepsis.",
+  "xa": "علامات العدوى بعد الولادة = حمى النفاس (Puerperal sepsis)."
+ },
+ "14247": {
+  "x": "Oral contraceptives stop ovulation and reduce prostaglandins, easing primary dysmenorrhea.",
+  "xa": "حبوب منع الحمل تخفف آلام الدورة (Dysmenorrhea)."
+ },
+ "14248": {
+  "x": "For women 21-29 with normal results, Pap cytology is repeated every 3 years.",
+  "xa": "مسحة عنق الرحم كل 3 سنوات للمرأة من 21 إلى 29 سنة."
+ },
+ "14249": {
+  "x": "The IUD is a long-acting reversible method with over 99% effectiveness because it does not depend on daily user action, unlike pills or condoms.",
+  "xa": "اللولب (IUD) هو الأكثر فعالية على المدى الطويل لأنه لا يعتمد على تذكر المستخدمة.",
+  "a": 2
+ },
+ "14251": {
+  "x": "Positive hCG with sudden unilateral pain, spotting and shoulder-tip pain (from blood irritating the diaphragm) indicates a ruptured ectopic pregnancy.",
+  "xa": "ألم مفاجئ في جهة واحدة مع ألم الكتف وفحص حمل إيجابي = حمل خارج الرحم منفجر."
+ },
+ "14252": {
+  "x": "Fibroids and prolonged labor both stop the uterus from contracting well, so uterine atony and postpartum hemorrhage are the main risk.",
+  "xa": "الألياف والولادة الطويلة تزيد خطر نزيف ما بعد الولادة (PPH)."
+ },
+ "14253": {
+  "x": "Dark brown discharge and falling hCG without tissue passage suggest a missed abortion.",
+  "xa": "إفرازات بنية ونزول هرمون الحمل = إجهاض منسي (Missed abortion)."
+ },
+ "14254": {
+  "x": "Simple cysts under 5 cm are usually functional and resolve, so a repeat ultrasound after the next cycle is appropriate.",
+  "xa": "الكيس البسيط الصغير نعيد له السونار بعد الدورة القادمة."
+ },
+ "14255": {
+  "x": "Abdominal pain and vaginal bleeding with an ultrasound showing a gestational sac outside the uterus indicate ectopic pregnancy.",
+  "xa": "ألم وبطن ونزيف مع كيس حمل خارج الرحم = حمل خارج الرحم (Ectopic).",
+  "o": [
+   "Endometriosis",
+   "Abortion (spontaneous)",
+   "Ovarian torsion",
+   "Ectopic pregnancy"
+  ]
+ },
+ "14256": {
+  "x": "Secondary infertility is failure to conceive after 12 months of trying in a woman who has had a previous pregnancy.",
+  "xa": "العقم الثانوي: عدم الحمل بعد سنة عند امرأة سبق لها الحمل.",
+  "o": [
+   "Inability to conceive after 6 months of unprotected intercourse",
+   "Absence of menstruation for 3 years",
+   "Inability to carry pregnancy to term after conception",
+   "Inability to conceive after 12 months of unprotected intercourse in a woman who has had a previous pregnancy"
+  ]
+ },
+ "14257": {
+  "x": "An asymptomatic simple 3 cm cyst is likely functional, so the first step is a repeat ultrasound after the next period rather than surgery.",
+  "xa": "الكيس البسيط بدون أعراض نراقبه بسونار بعد الدورة."
+ },
+ "14258": {
+  "x": "Loss of periods for 3 months or more in a woman who previously menstruated is secondary amenorrhea; strict dieting suppresses the hypothalamus.",
+  "xa": "انقطاع الدورة بعد أن كانت تنزل = انقطاع ثانوي (Secondary amenorrhea)."
+ },
+ "14259": {
+  "x": "Absence of menses for 6 months in a woman who used to menstruate is secondary amenorrhea.",
+  "xa": "انقطاع الدورة 6 أشهر = Secondary amenorrhea."
+ },
+ "14260": {
+  "x": "Pregnancy is the most common cause of secondary amenorrhea, so a pregnancy test is always done first before FSH or other tests.",
+  "xa": "أول فحص في انقطاع الدورة هو فحص الحمل (Pregnancy test)."
+ },
+ "14261": {
+  "x": "Ovulation-stimulating drugs such as clomiphene are used for female infertility due to anovulation.",
+  "xa": "أدوية تحفيز التبويض تعالج عقم المرأة بسبب عدم الإباضة."
+ },
+ "14262": {
+  "x": "Estrogen in combined pills can raise blood pressure, so BP must be monitored regularly.",
+  "xa": "الحبوب المركبة قد ترفع الضغط (Hypertension) فيجب مراقبته."
+ },
+ "14263": {
+  "x": "Frothy, yellow, foul-smelling discharge is typical of trichomoniasis.",
+  "xa": "إفرازات رغوية صفراء كريهة = Trichomoniasis."
+ },
+ "14264": {
+  "x": "IVF bypasses the fallopian tubes, so tubal blockage is the main indication; the other situations are treated first with simpler methods.",
+  "xa": "أطفال الأنابيب (IVF) هو العلاج الأساسي لانسداد قناتي فالوب."
+ },
+ "14265": {
+  "x": "Hypertension is a contraindication to combined pills because estrogen worsens blood pressure and raises cardiovascular risk.",
+  "xa": "ارتفاع الضغط يمنع الحبوب المركبة."
+ },
+ "14266": {
+  "x": "Postmenopausal bleeding is abnormal and must be investigated for gynecologic cancer (endometrial or cervical); among the options cervical cancer is the serious cause.",
+  "xa": "أي نزيف بعد سن اليأس غير طبيعي ويحتاج فحص للسرطان.",
+  "q": "A postmenopausal woman presents with vaginal bleeding. The nurse recognizes this requires immediate investigation because it may indicate:"
+ },
+ "14267": {
+  "x": "A small asymptomatic fibroid is usually managed by watchful waiting with repeat ultrasound; surgery is for large or symptomatic fibroids and chemotherapy is not used.",
+  "xa": "الألياف الصغيرة تُراقب بالسونار بدون تدخل فوري."
+ },
+ "14268": {
+  "x": "Uterine fibroids are common in women around 40 and cause abnormal bleeding/spotting and pelvic pain or pressure.",
+  "xa": "الألياف الرحمية شائعة عند سن 40 وتسبب نزيف وألم بالحوض."
+ },
+ "14269": {
+  "x": "Women aged 30-65 with normal results repeat Pap cytology every 3 years (or co-testing every 5).",
+  "xa": "مسحة عنق الرحم كل 3 سنوات حتى عمر 65."
+ },
+ "14270": {
+  "x": "Low estrogen after menopause causes atrophy, so the endometrium becomes thin and secretions decrease.",
+  "xa": "بعد سن اليأس تصبح بطانة الرحم رقيقة (Thinning endometrium).",
+  "a": 2
+ },
+ "14271": {
+  "x": "Bleeding after menopause is endometrial cancer until proven otherwise and needs prompt evaluation.",
+  "xa": "النزيف بعد سن اليأس نشك أولاً في سرطان بطانة الرحم (Endometrial cancer)."
+ },
+ "14272": {
+  "x": "Progestin-only methods do not reduce milk supply and are preferred during breastfeeding.",
+  "xa": "وسائل البروجستيرون فقط هي الأنسب للمرضع."
+ },
+ "14273": {
+  "x": "Estrogen in combined pills can reduce milk production, which is why progestin-only methods are preferred while breastfeeding.",
+  "xa": "الحبوب المركبة (فيها estrogen) قد تقلل الحليب.",
+  "q": "A breastfeeding mother asks about contraception while continuing to breastfeed. Which statement is correct?"
+ },
+ "14274": {
+  "x": "Progesterone-only contraceptives are safe for breastfeeding because they do not affect milk supply.",
+  "xa": "البروجستيرون فقط هو الأكثر أماناً أثناء الرضاعة."
+ },
+ "14275": {
+  "x": "She should switch to progestin-only pills, which prevent pregnancy without reducing milk supply.",
+  "xa": "المرضع تستخدم حبوب البروجستيرون فقط (Progestin-only pills)."
+ },
+ "14276": {
+  "x": "Progestin-only pills are the most appropriate oral method while breastfeeding; combined pills may decrease milk supply.",
+  "xa": "حبوب البروجستيرون فقط هي الأنسب للمرضع."
+ },
+ "14277": {
+  "x": "The progesterone-only pill does not interfere with milk production, unlike estrogen-containing options.",
+  "xa": "حبوب البروجستيرون فقط لا تؤثر على الحليب."
+ },
+ "14278": {
+  "x": "Progesterone-only contraception is preferred during lactation because estrogen can reduce milk supply.",
+  "xa": "وسائل البروجستيرون فقط مفضلة أثناء الرضاعة."
+ },
+ "14279": {
+  "x": "Breastfeeding only protects reliably under strict LAM conditions (exclusive feeding, no periods, under 6 months), so extra contraception is advised.",
+  "xa": "الرضاعة تقلل الخصوبة لكنها ليست مضمونة، ويُنصح بوسيلة إضافية."
+ },
+ "14280": {
+  "x": "The latex condom is a barrier method that both prevents pregnancy and reduces STI transmission; the other options do not protect against STIs.",
+  "xa": "الواقي الذكري (Condom) يمنع الحمل والأمراض الجنسية معاً."
+ },
+ "14281": {
+  "x": "Uterine rupture is a life-threatening emergency that needs immediate surgery (laparotomy, often hysterectomy) to stop bleeding and deliver the fetus.",
+  "xa": "تمزق الرحم حالة طارئة تحتاج جراحة فورية."
+ },
+ "14282": {
+  "x": "By Naegele's rule: Sept 18 + 7 days = Sept 25, minus 3 months = June 25, 2025.",
+  "xa": "قاعدة نيجل: آخر دورة + 7 أيام - 3 أشهر = 25 يونيو 2025.",
+  "q": "A client's last menstrual period was September 18, 2024. Using Naegele's rule (LMP + 7 days - 3 months), what is the estimated date of delivery?"
+ },
+ "14284": {
+  "x": "Continued bleeding with a firm fundus after the placenta is out suggests a laceration; atony would give a soft, boggy uterus.",
+  "xa": "نزيف مع رحم صلب = تمزق (Laceration) وليس ارتخاء الرحم."
+ },
+ "14285": {
+  "x": "Women under 35 are evaluated after 12 months of trying; over 35 after 6 months.",
+  "xa": "تحت 35 سنة يبدأ فحص العقم بعد 12 شهر من المحاولة."
+ },
+ "14286": {
+  "x": "Chlamydia can cause PID and tubal scarring, a common cause of female infertility; the other statements are false.",
+  "xa": "الكلاميديا (Chlamydia) قد تسبب العقم عند المرأة بانسداد القنوات."
+ },
+ "14287": {
+  "x": "A history of DVT contraindicates estrogen-containing methods (pill, patch, ring); the hormone-free copper IUD is safest.",
+  "xa": "مع تاريخ الجلطات (DVT) نستخدم اللولب النحاسي (Copper IUD)."
+ }
+}
