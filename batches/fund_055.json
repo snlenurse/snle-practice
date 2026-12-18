@@ -1,0 +1,365 @@
+{
+ "6101": {
+  "x": "An LPN may contribute observations and suggest interventions such as humidifying oxygen to the RN, but in-depth admission assessment, initiating the care plan and evaluating patient teaching belong to the RN.",
+  "xa": "الممرض العملي LPN يقدر يقترح ترطيب الأكسجين، لكن التقييم الكامل وخطة الرعاية والتقييم من مسؤولية الـ RN.",
+  "q": "An experienced LPN, under the supervision of the team leader RN, is providing nursing care for a patient with a respiratory problem. Which action is appropriate to the scope of practice of an experienced LPN?"
+ },
+ "6102": {
+  "x": "Authority is the legitimate right to act and to give directions; it comes with the position and allows the nurse to delegate.",
+  "xa": "السلطة (Authority) هي الحق المشروع للتصرف وإعطاء التوجيهات."
+ },
+ "6103": {
+  "x": "Autonomy and confidentiality are rights that belong to the patient, and respecting and protecting them is also a professional obligation of every nurse.",
+  "xa": "الاستقلالية والسرية حق للمريض وواجب على الممرض في نفس الوقت.",
+  "q": "Respecting a patient's autonomy and confidentiality is considered:"
+ },
+ "6105": {
+  "x": "Reporting a confidentiality problem through the proper channel (the charge nurse) shows professional accountability; it is not a breach because the information goes to an appropriate person to fix the problem.",
+  "xa": "إبلاغ رئيسة الوردية عن مشكلة سرية يعتبر مسؤولية مهنية (Accountability) وليس إفشاء للسر.",
+  "a": 2
+ },
+ "6111": {
+  "x": "Discussing a patient's information privately, away from others who have no need to know, keeps that information confidential.",
+  "xa": "الكلام مع المريض عن معلوماته على انفراد يحافظ على السرية (Confidentiality)."
+ },
+ "6112": {
+  "x": "Working jointly with biomedical engineers, lab staff and other disciplines to solve a shared problem is collaboration.",
+  "xa": "العمل مع فريق متعدد التخصصات لحل مشكلة هو التعاون (Collaboration)."
+ },
+ "6113": {
+  "x": "Justice means allocating scarce resources fairly using objective criteria, not social status or personal connections.",
+  "xa": "توزيع الموارد بعدل حسب معايير طبية واضحة هو مبدأ العدالة (Justice)."
+ },
+ "6114": {
+  "x": "Talking about a patient's diagnosis where others can overhear violates confidentiality, the duty to protect the patient's private health information.",
+  "xa": "مناقشة تشخيص المريض في مكان عام تخالف السرية (Confidentiality)."
+ },
+ "6116": {
+  "x": "Involving the family in planning care for a terminally ill patient aims to do good for the patient by giving holistic support and comfort, which reflects beneficence; advocacy is a nursing role rather than a core ethical principle.",
+  "xa": "إشراك الأسرة في خطة رعاية مريض السرطان المتقدم يحقق مصلحة المريض، وهذا مبدأ عمل الخير (Beneficence).",
+  "a": 1
+ },
+ "6117": {
+  "x": "Recognizing that a low WBC makes chemotherapy unsafe and holding the dose until the provider is notified is an example of sound professional (clinical) judgment that protects the patient.",
+  "xa": "إيقاف الكيماوي بسبب انخفاض كريات الدم البيضاء يدل على الحكم المهني (Professional judgment)."
+ },
+ "6118": {
+  "x": "When the prescribed analgesic does not match the patient's severe pain, contacting the prescriber to get adequate pain relief is acting as the patient's advocate.",
+  "xa": "لما الممرض يطالب بجرعة مسكن تناسب ألم المريض فهو يدافع عنه (Advocacy)."
+ },
+ "6119": {
+  "x": "Slander is spoken false statements that damage a person's reputation; libel is the written form, and assault and battery involve threat or touch.",
+  "xa": "الكلام الشفهي المسيء لسمعة شخص يسمى قذف شفهي (Slander)، والمكتوب يسمى (Libel)."
+ },
+ "6121": {
+  "x": "Altruism is selfless concern for the welfare of others; beneficence is the duty to do good, veracity is truthfulness and justice is fairness.",
+  "xa": "الاهتمام بمصلحة الآخرين بدون أنانية يسمى الإيثار (Altruism)."
+ },
+ "6122": {
+  "x": "Discussing a patient's diagnosis in a corridor where visitors can hear exposes private information and violates confidentiality.",
+  "xa": "الحديث عن حالة المريض في الممر أمام الزوار يخالف السرية (Confidentiality)."
+ },
+ "6123": {
+  "x": "Talking loudly about a patient in an elevator lets unauthorized people hear private information, violating confidentiality.",
+  "xa": "الكلام عن المريض في المصعد بصوت عالي يخالف السرية (Confidentiality)."
+ },
+ "6124": {
+  "x": "The nurses are disclosing health information they hold in trust to people with no need to know, which is a breach of confidentiality.",
+  "xa": "مناقشة حالة المريض في مكان عام تعتبر خرق للسرية (Confidentiality)."
+ },
+ "6125": {
+  "x": "Conflict between two or more people, such as two nurses disagreeing over assignments, is interpersonal; intrapersonal conflict occurs within one person.",
+  "xa": "الخلاف بين ممرضتين هو صراع بين الأشخاص (Interpersonal conflict)."
+ },
+ "6126": {
+  "x": "High-fidelity simulation uses advanced manikins and settings that closely mimic real clinical situations so learners can practice safely.",
+  "xa": "المحاكاة عالية الدقة (High-fidelity) تحاكي المواقف السريرية الحقيقية بشكل واقعي."
+ },
+ "6127": {
+  "x": "Maleficence means intentionally causing harm; it is the opposite of nonmaleficence (do no harm).",
+  "xa": "الإيذاء المتعمد يسمى (Maleficence) وهو عكس عدم الإيذاء (Nonmaleficence)."
+ },
+ "6129": {
+  "x": "Beneficence is the ethical duty to do good and act in the patient's best interest.",
+  "xa": "عمل الخير للمريض هو مبدأ (Beneficence)."
+ },
+ "6130": {
+  "x": "A code of ethics is a set of professional standards and values that guide nurses' conduct and decision-making.",
+  "xa": "ميثاق الأخلاقيات (Code of ethics) هو معايير مهنية توجه ممارسة التمريض."
+ },
+ "6131": {
+  "x": "Lifelong learning is continuous education throughout a nurse's career to keep knowledge and skills current, not a one-time or minimum requirement.",
+  "xa": "التعلم مدى الحياة (Lifelong learning) يعني التعليم المستمر طوال الحياة المهنية."
+ },
+ "6132": {
+  "x": "Malpractice is professional negligence in which a professional breaches the duty of care owed to a patient; duty, causation and damages are other elements needed to prove it.",
+  "xa": "سوء الممارسة (Malpractice) هو إخلال المهني بواجب الرعاية تجاه المريض."
+ },
+ "6133": {
+  "x": "Autonomy, the right of a person to make independent decisions, is the principle that empowers nurses and patients in decision-making.",
+  "xa": "مبدأ الاستقلالية (Autonomy) هو الذي يمكّن الممرض من اتخاذ القرار."
+ },
+ "6136": {
+  "x": "Reporting near misses promotes a culture of safety and professional accountability by identifying system weaknesses before harm occurs; it is not meant to punish staff.",
+  "xa": "الإبلاغ عن الخطأ الوشيك (Near miss) يعزز المسؤولية ويمنع الأخطاء قبل حدوث الضرر."
+ },
+ "6140": {
+  "x": "A choice between two difficult options, such as a needed but high-risk surgery, where no option is clearly right is an ethical dilemma.",
+  "xa": "الاختيار بين بديلين صعبين مثل عملية ضرورية لكن خطيرة يسمى معضلة أخلاقية (Ethical dilemma)."
+ },
+ "6141": {
+  "x": "When the only treatment carries high risk, the patient and team face conflicting values about benefit and harm, which is an ethical dilemma.",
+  "xa": "العملية الوحيدة المتاحة مع خطورة عالية تشكل معضلة أخلاقية (Ethical dilemma)."
+ },
+ "6142": {
+  "x": "Committing to lifelong learning shows ongoing professional development; doing only the minimum or rare training does not.",
+  "xa": "الالتزام بالتعلم المستمر (Lifelong learning) يدل على التطوير المهني."
+ },
+ "6143": {
+  "x": "Autonomy means respecting a competent, informed patient's right to make decisions, including refusing medication.",
+  "xa": "احترام رفض المريض الواعي للعلاج يمثل مبدأ الاستقلالية (Autonomy)."
+ },
+ "6144": {
+  "x": "Beneficence involves acting for the patient's good, which includes weighing benefits against risks to achieve the best outcome.",
+  "xa": "موازنة الفائدة مقابل الخطر لتحقيق الخير هو مبدأ (Beneficence)."
+ },
+ "6145": {
+  "x": "Nonmaleficence means 'do no harm'; justice is fairness, beneficence is doing good and autonomy is self-determination.",
+  "xa": "مبدأ عدم الإيذاء (Nonmaleficence) يعني لا تسبب ضرر.",
+  "a": 3
+ },
+ "6146": {
+  "x": "Autonomy is respected when the nurse supports the patient's right to choose or refuse treatment after being informed.",
+  "xa": "احترام حق المريض في اختيار علاجه هو مبدأ الاستقلالية (Autonomy)."
+ },
+ "6148": {
+  "x": "Applying ethical principles consistently in every situation is the foundation of professionalism; uniform, timely charting and meetings are important but secondary.",
+  "xa": "تطبيق المبادئ الأخلاقية في كل المواقف هو أهم عنصر في المهنية."
+ },
+ "6149": {
+  "x": "Valid informed consent requires a patient who is competent, understands the information and can make a voluntary decision.",
+  "xa": "الموافقة المستنيرة تحتاج مريض فاهم وقادر على اتخاذ القرار."
+ },
+ "6150": {
+  "x": "Malpractice is a professional's failure to meet the accepted standard of care, resulting in harm to the patient.",
+  "xa": "عدم الالتزام بمعايير الرعاية المهنية هو سوء ممارسة (Malpractice)."
+ },
+ "6151": {
+  "x": "Accountability means accepting responsibility for one's own professional actions and their outcomes.",
+  "xa": "تحمل مسؤولية أفعالك المهنية ونتائجها يسمى (Accountability)."
+ },
+ "6152": {
+  "x": "Preparing the wrong leg is a failure to use the care a reasonable nurse would use (not verifying the site), which is negligence; it is an unintentional error, not assault or violence.",
+  "xa": "تجهيز الرجل الخطأ للعملية هو إهمال (Negligence) لعدم التحقق من الموقع."
+ },
+ "6153": {
+  "x": "Revealing a named patient's HIV status and psychiatric history in a public corridor violates confidentiality and privacy.",
+  "xa": "كشف معلومات المريض (HIV والتاريخ النفسي) أمام الناس يخالف السرية (Confidentiality)."
+ },
+ "6154": {
+  "x": "The physician who performs the procedure is legally responsible for explaining its nature, risks, benefits and alternatives; the nurse may witness the signature.",
+  "xa": "الطبيب هو المسؤول قانونياً عن شرح الموافقة المستنيرة، والممرض يشهد التوقيع فقط."
+ },
+ "6155": {
+  "x": "Obtaining informed consent is the responsibility of the physician performing the procedure; the nurse's role is to witness and confirm understanding.",
+  "xa": "الطبيب الذي سيجري الإجراء هو المسؤول عن أخذ الموافقة المستنيرة."
+ },
+ "6156": {
+  "x": "The surgeon (physician) explains the hysterectomy, its risks and alternatives and obtains consent; nurses and other staff cannot take this responsibility.",
+  "xa": "الطبيب هو اللي يشرح الموافقة لعملية استئصال الرحم."
+ },
+ "6157": {
+  "x": "Seizure safety teaching focuses on preventing injury by removing dangerous objects; the child should never be restrained or have anything placed in his mouth during a seizure.",
+  "xa": "علّمي الأم إزالة الأشياء الخطرة من البيت، ولا تقيّد الطفل ولا تحط شيء في فمه أثناء التشنج.",
+  "q": "A mother has a son with epilepsy. What should the nurse teach her before discharge?"
+ },
+ "6158": {
+  "x": "Autonomy, the right to make independent decisions, is considered the first principle that empowers nurses' decision-making.",
+  "xa": "مبدأ الاستقلالية (Autonomy) هو أول مبدأ يمكّن الممرض من اتخاذ القرار.",
+  "q": "What is the first principle that empowers nurses' decision-making?"
+ },
+ "6159": {
+  "x": "Path-Goal theory says the leader clarifies the path to goals and motivates staff with rewards, so recognizing staff who go beyond expectations fits this theory; threats and sanctions do not.",
+  "xa": "نظرية المسار والهدف (Path-Goal) تعتمد على توضيح الطريق ومكافأة الموظفين المتميزين.",
+  "q": "A nurse manager reads about Path-Goal theory. Which of the following behaviors is shown by a leader who uses this theory?"
+ },
+ "6160": {
+  "x": "Laissez-faire management gives minimal direction and lets staff make their own decisions; autocratic controls decisions and democratic shares them.",
+  "xa": "الإدارة المتساهلة (Laissez-faire) تعطي الموظفين حرية كاملة مع أقل إشراف.",
+  "q": "A nursing director provides minimal direct supervision, giving the nursing staff complete autonomy to make independent decisions on the floor. This approach indicates which management style?"
+ },
+ "6161": {
+  "x": "A crude rate is calculated for the whole population without adjustment for age or other factors, e.g. the crude death rate = total deaths from all causes per population per unit of time; new cases is incidence and existing cases is prevalence.",
+  "xa": "المعدل الخام (Crude rate) يُحسب لكل السكان بدون تعديل، مثل إجمالي الوفيات من كل الأسباب لكل عدد سكان في فترة زمنية.",
+  "q": "What is the definition of \"crude rate\" in epidemiology?"
+ },
+ "6162": {
+  "x": "A patient with unstable vital signs who needs immediate life-saving intervention is in an emergency (critical) condition.",
+  "xa": "المريض غير المستقر ويحتاج تدخل فوري لإنقاذ حياته حالته طارئة حرجة (Emergency).",
+  "q": "A patient is rapidly admitted to the cardiac intensive care unit with an unstable condition and irregular vital signs that need immediate life-saving intervention. How is this level of acuity classified?"
+ },
+ "6163": {
+  "x": "A bar chart is best for comparing the frequency of separate categories such as different types of medication errors; a pie chart shows parts of a whole, a histogram is for continuous data and a flowchart shows a process.",
+  "xa": "الرسم البياني بالأعمدة (Bar chart) هو الأفضل لمقارنة تكرار أنواع أخطاء الأدوية.",
+  "a": 1,
+  "q": "Which tool is best to display the frequency of different medication errors visually?"
+ },
+ "6164": {
+  "x": "The patient has the right to keep her health information private, so respecting her wish not to tell the family is maintaining confidentiality.",
+  "xa": "احترام طلب المريضة بعدم إخبار أهلها عن العملية هو حفظ السرية (Confidentiality).",
+  "q": "A female patient will undergo breast implant surgery and tells the nurse not to inform her family about it. What is the nature of this action?"
+ },
+ "6165": {
+  "x": "TPN is a highly concentrated glucose solution, so it is started slowly and increased gradually to let the pancreas adjust and prevent hyperglycemia.",
+  "xa": "نبدأ التغذية الوريدية (TPN) تدريجياً لتجنب ارتفاع السكر (Hyperglycemia).",
+  "q": "A patient will start total parenteral nutrition (TPN). It should be started gradually to avoid which complication?"
+ },
+ "6166": {
+  "x": "In a head injury from a car accident, a cervical spine injury must be assumed, so the spine is stabilized first and kept immobilized while the airway is opened with a jaw thrust.",
+  "xa": "في إصابة الرأس من حادث سيارة نثبت الرقبة (C-spine) أولاً مع فتح مجرى الهواء.",
+  "q": "A patient with a head injury from a car accident is brought to the emergency department. What is the priority nursing action?"
+ },
+ "6167": {
+  "x": "(Image not available.) A Stage 2 pressure ulcer is partial-thickness skin loss that looks like a shallow open crater, abrasion or blister; Stage 3 shows fat, and Stage 4 exposes muscle or bone.",
+  "xa": "قرحة الفراش المرحلة الثانية (Stage II) تكون فقدان جزئي للجلد مثل فقاعة أو حفرة سطحية.",
+  "q": "An image of a pressure ulcer was shown. What stage is it?"
+ },
+ "6168": {
+  "x": "The nurse's priority is to treat the patient's injuries and document all findings carefully, since this record may be used as legal evidence; reporting follows policy and the patient's wishes.",
+  "xa": "الأولوية علاج المصاب وتوثيق كل الإصابات بدقة لأنها دليل قانوني.",
+  "q": "A patient arrives at the emergency department with signs of physical assault. What is the priority nursing action?"
+ },
+ "6169": {
+  "x": "Keeping the patient's surgery private from her family, as she requested, is respecting confidentiality.",
+  "xa": "عدم إخبار الأهل بعملية المريضة حسب طلبها هو حفظ السرية (Confidentiality).",
+  "q": "A female patient tells the nurse that she is having breast implant surgery and asks the nurse not to tell her family about it. What is the nature of this action?"
+ },
+ "6170": {
+  "x": "Autonomy, the freedom to make independent decisions, is the first principle that empowers nurses' decision-making.",
+  "xa": "مبدأ الاستقلالية (Autonomy) هو أول مبدأ يمكّن الممرض من اتخاذ القرار.",
+  "q": "What is the first principle that empowers nurses' decision-making?"
+ },
+ "6171": {
+  "x": "Giving patient information to a family member without the patient's consent breaches confidentiality; documenting, reviewing results and discussing with the care team are legitimate uses.",
+  "xa": "إعطاء معلومات المريض لأحد أفراد أسرته بدون موافقته خرق للسرية.",
+  "q": "A nurse accesses a patient's medical records. Which behavior shows that patient confidentiality has been breached?"
+ },
+ "6173": {
+  "x": "Staying away from the colleague and the issue instead of dealing with it is the avoiding strategy.",
+  "xa": "تجنب الزميلة بعد الخلاف هو أسلوب التجنب (Avoiding).",
+  "q": "A nurse had a disagreement with a colleague at work, and afterward she started avoiding her. Which conflict management strategy is the nurse using?"
+ },
+ "6182": {
+  "x": "Reviewing patients' records after discharge is a retrospective audit; a concurrent audit is done while the patient is still receiving care.",
+  "xa": "مراجعة بيانات المريض بعد خروجه تسمى مراجعة بأثر رجعي (Retrospective audit)."
+ },
+ "6184": {
+  "x": "Once the patient is back in bed and assessed as stable, the nurse first protects him from falling again, e.g. by setting the bed alarm, then completes the incident report and notifies the appropriate people.",
+  "xa": "بعد إرجاع المريض للسرير وتقييمه، أول شيء نشغّل جرس السرير (Bed alarm) لمنع سقوط ثاني، بعدين التقرير.",
+  "q": "The nurse found the patient on the floor. After helping the patient back to bed, she assessed him and he is fine. What is the next action?",
+  "o": [
+   "Write an incident report",
+   "Set the bed alarm",
+   "Call a witness to stay beside the patient",
+   "Inform the manager"
+  ]
+ },
+ "6186": {
+  "x": "A patient fall is an unexpected event that is documented on an incident report for risk management, along with the objective assessment in the patient's chart.",
+  "xa": "سقوط المريض يُوثق في تقرير الحوادث (Incident report).",
+  "q": "The nurse found the patient on the floor beside the bed. Where should the nurse document the event?"
+ },
+ "6187": {
+  "x": "Any unexpected event such as a broken vial should be reported to the supervisor and recorded per policy so it can be handled safely; it should never be hidden.",
+  "xa": "أي حادث مثل كسر قارورة دواء يُبلغ عنه للمشرف أو بتقرير حوادث."
+ },
+ "6189": {
+  "x": "Touching a non-sterile surface contaminates sterile gloves, so the physician must change to a new pair before continuing; alcohol does not restore sterility.",
+  "xa": "إذا لمس الطبيب سطح غير معقم لازم يغير القفاز المعقم فوراً."
+ },
+ "6191": {
+  "x": "Regular (hourly) rounding meets patients' needs before they get up alone, which improves safety and reduces falls.",
+  "xa": "الجولات المنتظمة (Rounding) تحسن سلامة المرضى وتقلل السقوط."
+ },
+ "6192": {
+  "x": "Using non-sterile gloves for a sterile procedure endangers the patient, so the nurse must speak up immediately as the patient's advocate.",
+  "xa": "الممرض يدافع عن سلامة المريض (Advocacy) وينبه الطبيب فوراً."
+ },
+ "6193": {
+  "x": "Information needed by the next shift is passed on through the shift (handover) report; the incident report is a confidential document for risk management and is not used for handover.",
+  "xa": "المعلومات للوردية التالية تُنقل بتقرير التسليم (Shift report)، أما تقرير الحوادث فهو للإدارة.",
+  "a": 1
+ },
+ "6194": {
+  "x": "Every patient fall must be reported on an incident report, even if no injury occurred.",
+  "xa": "أي سقوط للمريض يحتاج تقرير حوادث (Incident report) حتى لو بدون إصابة."
+ },
+ "6195": {
+  "x": "The priority after a fall is to assess the patient for injury and check vital signs; documentation and reports come after the patient is safe.",
+  "xa": "بعد السقوط الأولوية تقييم المريض والعلامات الحيوية، والتوثيق بعدين."
+ },
+ "6196": {
+  "x": "After the patient is safe and assessed, the nurse completes an incident report according to policy, even if there is no injury.",
+  "xa": "بعد تأمين المريض وتقييمه نكتب تقرير الحوادث حسب السياسة."
+ },
+ "6197": {
+  "x": "The shift (handover) report is used at the end of the shift to tell the next shift about the patient's condition, including the fall; the incident report goes to risk management and is not a handover tool.",
+  "xa": "للتواصل مع الوردية التالية نستخدم تقرير التسليم (Shift report).",
+  "a": 2
+ },
+ "6199": {
+  "x": "Hand hygiene is the single most effective way to reduce hospital-acquired infections; routine prophylactic antibiotics and isolating everyone are not appropriate.",
+  "xa": "غسل اليدين هو أهم طريقة لتقليل العدوى المكتسبة من المستشفى."
+ },
+ "6200": {
+  "x": "Malaria is spread by Anopheles mosquitoes, so the key environmental control is eliminating stagnant water where they breed.",
+  "xa": "أفضل وقاية بيئية من الملاريا هي التخلص من المياه الراكدة اللي يتكاثر فيها البعوض.",
+  "q": "What is the best malaria prevention method involving environmental control?",
+  "o": [
+   "Use antibiotics",
+   "Eliminate stagnant water (mosquito breeding sites)",
+   "Avoid sunlight",
+   "Use air conditioning"
+  ]
+ },
+ "6202": {
+  "x": "A missing sponge must be treated as a possible retained surgical item: the nurse should not accept an incorrect count and should get an intraoperative X-ray and follow protocol before the patient leaves the OR.",
+  "xa": "إذا نقص شاش في العد لازم نسوي أشعة داخل العمليات ونتبع البروتوكول قبل نقل المريض."
+ },
+ "6203": {
+  "x": "The manager should analyze the fall incidents and start a fall prevention program with staff education; blaming staff or restraining patients does not improve safety.",
+  "xa": "المدير يراجع حوادث السقوط ويبدأ برنامج وقاية مع تثقيف الموظفين."
+ },
+ "6204": {
+  "x": "After a wrong-patient medication error, the nurse first checks the patient's vital signs, notifies the physician, monitors closely and then documents and files an incident report.",
+  "xa": "عند إعطاء دواء للمريض الخطأ: نقيس العلامات الحيوية، نبلغ الطبيب، نراقب، ثم نوثق.",
+  "q": "A nurse gave an antihypertensive drug to the wrong patient, and the patient's BP drops. What is the correct sequence of actions?",
+  "o": [
+   "Document the event, then notify the physician only if BP keeps dropping",
+   "Check vital signs, notify the physician, monitor the patient, then document",
+   "Check vital signs and notify the physician only if BP drops further",
+   "Check vital signs, induce vomiting, give an antidote, then monitor"
+  ]
+ },
+ "6205": {
+  "x": "Documentation is an essential nursing responsibility that supports patient safety, continuity of care and legal protection.",
+  "xa": "التوثيق جزء أساسي من مسؤولية الممرض لسلامة المريض واستمرارية الرعاية."
+ },
+ "6208": {
+  "x": "The shift (handover) report communicates the patient's condition and events to the next shift; an incident report is for risk management, not handover.",
+  "xa": "تقرير التسليم (Shift report) هو اللي ينقل معلومات المريض للوردية التالية.",
+  "a": 2,
+  "q": "A patient fell in the bathroom and fractured his leg. Which documentation should the nurse use at the end of the shift to communicate information about the patient to the next shift?",
+  "o": [
+   "Kardex record",
+   "Assignment record",
+   "Shift report",
+   "Incident report"
+  ]
+ },
+ "6210": {
+  "x": "The incident report should include everyone involved, so both the assistant nurse who was giving care and the supervising RN take part.",
+  "xa": "تقرير الحوادث يشمل الممرض المسؤول والمساعد اللي كان يقدم الرعاية.",
+  "q": "A patient falls during care by an assistant nurse. Who should the incident report involve?"
+ }
+}

@@ -1,0 +1,371 @@
+{
+ "5996": {
+  "x": "Teaching a patient to give his own insulin builds his knowledge and control over his health, which is empowerment. Delegation is assigning tasks to staff, and advocacy is speaking up for the patient.",
+  "xa": "تعليم المريض يعطي نفسه الإنسولين يمكّنه من رعاية نفسه وهذا اسمه Empowerment."
+ },
+ "5997": {
+  "x": "Sharing a diagnosis with a neighbor without the patient's permission is an unauthorized disclosure of protected health information.",
+  "xa": "إعطاء معلومات المريض لأي شخص بدون إذنه يعتبر إفشاء غير مصرح به (Unauthorized disclosure)."
+ },
+ "5998": {
+  "x": "Telling friends details about a patient breaks the duty to keep patient information private, which is confidentiality.",
+  "xa": "الحديث عن المريض مع الأصدقاء يخالف مبدأ السرية (Confidentiality)."
+ },
+ "5999": {
+  "x": "Giving a relative the patient's personal information without consent violates confidentiality; the patient decides who receives his information.",
+  "xa": "إعطاء معلومات المريض لأقاربه بدون إذنه يخالف السرية (Confidentiality).",
+  "o": [
+   "Autonomy",
+   "Justice",
+   "Beneficence",
+   "Confidentiality"
+  ]
+ },
+ "6000": {
+  "x": "A stable patient has the right to decide about procedures; doing a CT scan without informed consent ignores his self-determination, which is autonomy.",
+  "xa": "عمل أشعة بدون موافقة المريض يخالف حقه في اتخاذ القرار (Autonomy)."
+ },
+ "6001": {
+  "x": "Checking the home for hazards to prevent falls and injury is avoiding harm, which is nonmaleficence. Justice is fairness, fidelity is keeping promises, veracity is truth-telling.",
+  "xa": "فحص البيت من المخاطر لمنع الإصابة يعني منع الضرر (Nonmaleficence)."
+ },
+ "6002": {
+  "x": "Admitting her own mistake and accepting responsibility for it shows accountability. The disposal itself was unsafe, but the admission is the professional behavior asked about.",
+  "xa": "الاعتراف بالخطأ وتحمل مسؤوليته اسمه Accountability."
+ },
+ "6003": {
+  "x": "Discussing patient information where others can hear exposes private data and violates confidentiality.",
+  "xa": "الكلام عن معلومات المريض في مكان عام يخالف السرية (Confidentiality)."
+ },
+ "6005": {
+  "x": "Posting a patient's diagnosis and room number on social media discloses private information and violates confidentiality.",
+  "xa": "نشر تشخيص المريض في وسائل التواصل يخالف السرية (Confidentiality)."
+ },
+ "6006": {
+  "x": "The first duty is to treat the patient's injuries and document findings accurately and objectively, since this record may be used as legal evidence. Reporting follows policy, but care comes first.",
+  "xa": "أول شيء نعالج المريض ونوثق كل الإصابات بدقة لأنها دليل قانوني."
+ },
+ "6007": {
+  "x": "Keeping the diagnosis private and sharing it only with the person the patient allows is confidentiality.",
+  "xa": "المريضة تحدد مين يعرف تشخيصها، وهذا مبدأ السرية (Confidentiality)."
+ },
+ "6009": {
+  "x": "When the ventilated patient cannot speak for himself, his autonomy is respected by discussing options with his family or surrogate, who express his wishes. Removing it immediately or following orders without discussion ignores his rights.",
+  "xa": "المريض على جهاز التنفس ما يقدر يقرر، فنحترم استقلاليته (Autonomy) بمناقشة الخيارات مع أهله."
+ },
+ "6010": {
+  "x": "Documenting the wrong side is a failure to meet the standard of care that can lead to wrong-site surgery, so it is negligence/malpractice, not accurate documentation.",
+  "xa": "توثيق الجهة الغلط في العملية يعتبر إهمال مهني (Negligence / Malpractice)."
+ },
+ "6011": {
+  "x": "The surgeon performing the procedure is legally responsible for explaining it, its risks, benefits and alternatives; the nurse only witnesses the signature and checks understanding.",
+  "xa": "الجراح هو المسؤول قانونياً عن شرح العملية للمريض، والممرضة تشهد على التوقيع فقط.",
+  "q": "A patient is scheduled for elective surgery under general anesthesia. The nurse checks the patient's record to ensure informed consent has been obtained. Who holds the ultimate legal responsibility for explaining the surgical procedure, its risks, benefits, and alternatives to the patient?"
+ },
+ "6012": {
+  "x": "Preparing the wrong leg is a professional failing to meet the standard of care by a licensed nurse, which is malpractice (professional negligence).",
+  "xa": "تجهيز الرجل الغلط خطأ مهني من شخص مرخص، وهذا Malpractice."
+ },
+ "6013": {
+  "x": "Following transfer policies, with identity and consent verified and information handed over, ensures care continues safely without gaps, which is continuity of care.",
+  "xa": "اتباع سياسة نقل المريض يضمن استمرار الرعاية بدون انقطاع (Continuity of care).",
+  "a": 0
+ },
+ "6014": {
+  "x": "Consent is only valid if the patient understands; the nurse should stop, make sure the procedure is explained (by the surgeon if needed), and confirm understanding before signing.",
+  "xa": "ما يوقع المريض إلا بعد ما يفهم العملية ونتأكد من فهمه."
+ },
+ "6016": {
+  "x": "Preparing the wrong knee is a professional deviation from the standard of care, so it is malpractice.",
+  "xa": "تجهيز الركبة الغلط خطأ مهني (Malpractice)."
+ },
+ "6017": {
+  "x": "Giving an injection after the patient refused is unwanted physical contact, which is battery. Assault is only the threat without touch.",
+  "xa": "إعطاء إبرة رغم رفض المريض فيه لمس بدون موافقة، وهذا Battery."
+ },
+ "6018": {
+  "x": "Respecting an informed patient's decision to refuse a procedure upholds his right to self-determination, which is autonomy.",
+  "xa": "احترام قرار المريض برفض الإجراء هو Autonomy."
+ },
+ "6020": {
+  "x": "A patient may withdraw consent at any time, even after signing; this is his right to self-determination (autonomy).",
+  "xa": "المريض يقدر يسحب موافقته في أي وقت وهذا حقه (Autonomy)."
+ },
+ "6021": {
+  "x": "Preparing the wrong knee is a professional error below the standard of care, which is malpractice.",
+  "xa": "تجهيز الركبة الخطأ يعتبر Malpractice."
+ },
+ "6023": {
+  "x": "A professional medical interpreter ensures accurate, unbiased translation so consent is truly informed; family translators may omit or alter information.",
+  "xa": "لازم نستخدم مترجم طبي معتمد مو الأهل عشان تكون الموافقة صحيحة."
+ },
+ "6024": {
+  "x": "A qualified medical interpreter is required to give information accurately and confidentially so the patient can give valid informed consent.",
+  "xa": "نستخدم مترجم طبي مؤهل لأخذ موافقة المريض اللي يتكلم لغة ثانية."
+ },
+ "6025": {
+  "x": "A hearing-impaired adult can consent for himself; the nurse uses suitable methods such as a sign language interpreter or written material and confirms understanding.",
+  "xa": "المريض ضعيف السمع يوقع بنفسه بعد ما نشرح له بطريقة مناسبة مثل لغة الإشارة أو الكتابة."
+ },
+ "6026": {
+  "x": "Yelling or threatening that causes fear of harm without touching is assault; battery requires physical contact.",
+  "xa": "التهديد أو الصراخ بدون لمس اسمه Assault، واللمس اسمه Battery."
+ },
+ "6027": {
+  "x": "The only treatment carries high risk, so doing good conflicts with avoiding harm and there is no clearly right choice, which is an ethical dilemma.",
+  "xa": "العملية خطيرة لكنها الحل الوحيد، فهذا تعارض بين مبادئ اسمه معضلة أخلاقية (Ethical dilemma)."
+ },
+ "6028": {
+  "x": "Operating without signed consent takes away the patient's right to decide about his own body, violating autonomy.",
+  "xa": "العملية بدون موافقة موقعة تخالف حق المريض في القرار (Autonomy)."
+ },
+ "6029": {
+  "x": "Forcing the patient to walk against his wishes overrides his right to make decisions about his care, violating autonomy; the nurse should instead explain the benefits and negotiate.",
+  "xa": "إجبار المريض على المشي ضد رغبته يخالف Autonomy، والصح نشرح له الفائدة.",
+  "o": [
+   "Autonomy",
+   "Beneficence",
+   "Non-maleficence",
+   "Justice"
+  ]
+ },
+ "6030": {
+  "x": "Giving scheduled subcutaneous insulin to a stable patient is within LPN scope. Initial assessment, care planning, and titrating drips for unstable patients are RN responsibilities.",
+  "xa": "الممرض العملي (LPN) يقدر يعطي إنسولين لمريض مستقر، أما التقييم الأولي والخطة والمريض غير المستقر فهي للـ RN."
+ },
+ "6031": {
+  "x": "Failing to use two patient identifiers is a breach of the professional standard of care that caused harm, so it is malpractice (professional negligence).",
+  "xa": "عدم التأكد من هوية المريض بمعرّفين وتسبب ضرر يعتبر Malpractice."
+ },
+ "6032": {
+  "x": "Asking someone to do a task outside her role or scope is improper delegation; tasks must match the person's scope and competence.",
+  "xa": "تكليف شخص بمهمة خارج دوره خطأ في التفويض (Delegation error)."
+ },
+ "6033": {
+  "x": "Accessing and sharing a patient's phone number without authorization breaches privacy and confidentiality of patient data.",
+  "xa": "مشاركة رقم جوال المريض بدون إذن تخالف الخصوصية والسرية."
+ },
+ "6035": {
+  "x": "Reporting her own error immediately and owning it is accountability.",
+  "xa": "الإبلاغ عن الخطأ مباشرة يعني Accountability."
+ },
+ "6036": {
+  "x": "A competent patient's clear wish not to be resuscitated must be respected even if the family disagrees; this is autonomy.",
+  "xa": "قرار المريض بعدم الإنعاش (DNR) يُحترم حتى لو الأهل رافضين، وهذا Autonomy."
+ },
+ "6037": {
+  "x": "Keeping her diagnosis private and sharing it only with whom she allows (her husband) is confidentiality.",
+  "xa": "المريضة ما تبي أحد يعرف إلا زوجها، وهذا مبدأ السرية (Confidentiality)."
+ },
+ "6038": {
+  "x": "The ethical response is to give accurate information about risks and alternatives and refer appropriately; nurses do not perform terminations, and simply refusing abandons the patient.",
+  "xa": "الممرضة تشرح المخاطر والبدائل، وما تسوي الإجراء بنفسها.",
+  "a": 1
+ },
+ "6039": {
+  "x": "Admitting the needle disposal mistake and accepting its consequences is accountability; responsibility is the duty itself, accountability is answering for one's actions.",
+  "xa": "الاعتراف بالخطأ وتحمّل نتيجته اسمه Accountability.",
+  "q": "A newly graduated nurse threw a needle in the waste bin instead of the sharps container, then admitted the mistake. Which professional act describes this?"
+ },
+ "6040": {
+  "x": "An adult (18 years) signing his own consent reflects his right to decide for himself, which is autonomy.",
+  "xa": "توقيع المريض البالغ على موافقته بنفسه يمثل Autonomy.",
+  "q": "An 18-year-old patient is asked to sign consent before a procedure. This reflects which ethical principle?"
+ },
+ "6041": {
+  "x": "Supporting a competent patient's choice to refuse chemotherapy respects his self-determination, which is autonomy.",
+  "xa": "دعم قرار المريض برفض العلاج الكيماوي هو احترام لـ Autonomy."
+ },
+ "6044": {
+  "x": "Going beyond the required care to check the patient's safety and home environment is actively doing good for the patient, which is beneficence.",
+  "xa": "الممرضة تسوي الخير للمريض وتتأكد من سلامة بيته، وهذا Beneficence."
+ },
+ "6045": {
+  "x": "Photographing a patient and posting it publicly with the hospital identifiable violates patient privacy and confidentiality.",
+  "xa": "تصوير المريض ونشره في وسائل التواصل يخالف الخصوصية والسرية."
+ },
+ "6046": {
+  "x": "Discussing a child's condition with another family discloses private information, violating confidentiality.",
+  "xa": "الكلام عن حالة طفل مع عائلة مريض ثاني يخالف السرية (Confidentiality)."
+ },
+ "6047": {
+  "x": "Supporting and helping managers carry out their work is the subordinate (follower) role.",
+  "xa": "مساعدة المدير في أداء عمله هو دور التابع (Subordinate role)."
+ },
+ "6049": {
+  "x": "Choosing actions whose benefits outweigh the risks is doing good for the patient, which is beneficence.",
+  "xa": "اختيار ما فائدته أكثر من ضرره هو Beneficence.",
+  "q": "Which ethical principle involves ensuring the benefits outweigh the risks?"
+ },
+ "6050": {
+  "x": "Performing CPR on a patient with a valid DNR order is touching without consent, which is battery, even if it succeeded.",
+  "xa": "عمل إنعاش لمريض عنده DNR يعتبر Battery لأنه لمس بدون موافقة.",
+  "q": "A client has a DNR order. The nurse performs CPR successfully. What is the legal issue?"
+ },
+ "6051": {
+  "x": "Nurses delegate according to the scope of practice and competence of the person receiving the task, not preference or demand.",
+  "xa": "التفويض يكون حسب نطاق الممارسة (Scope of practice)."
+ },
+ "6052": {
+  "x": "Democratic leaders involve staff in decisions through group participation; strict control is autocratic and no leadership is laissez-faire.",
+  "xa": "القيادة الديمقراطية تعتمد على مشاركة الفريق في القرار."
+ },
+ "6053": {
+  "x": "Refusing to insert the NGT because the patient refused protects the patient's rights and wishes, which is advocacy; the nurse should inform the physician.",
+  "xa": "رفض الممرضة تركيب الأنبوب لأن المريض رافض يعتبر دفاع عن المريض (Advocacy).",
+  "q": "The doctor orders an NGT, the patient refuses, and the nurse refuses to insert it. This is:"
+ },
+ "6054": {
+  "x": "Discussing the case with relatives without permission violates privacy and confidentiality.",
+  "xa": "مناقشة حالة المريض مع أهله بدون إذنه تخالف السرية."
+ },
+ "6055": {
+  "x": "Assigning tasks and supervising staff during an emergency is delegation and coordination.",
+  "xa": "توزيع المهام والإشراف على الفريق هو التفويض والتنسيق (Delegation and coordination)."
+ },
+ "6056": {
+  "x": "The issue is controlling who receives the diagnosis information, which falls under confidentiality.",
+  "xa": "الموضوع يخص مين يعرف التشخيص، وهذا مبدأ السرية (Confidentiality)."
+ },
+ "6058": {
+  "x": "Keeping the patient's surgery information private as she requested is confidentiality.",
+  "xa": "طلب المريضة إخفاء معلومات عمليتها يندرج تحت السرية (Confidentiality).",
+  "q": "A female patient requests that information about her surgery be kept confidential. Which principle applies?"
+ },
+ "6060": {
+  "x": "Research ethics require that participants know the study details before giving informed consent, and participation must be voluntary, so mandatory participation is wrong.",
+  "xa": "في البحث لازم الممرضات يعرفون التفاصيل قبل الموافقة والمشاركة اختيارية.",
+  "q": "A head nurse plans a burnout study among staff during work hours. What should be guaranteed?"
+ },
+ "6061": {
+  "x": "Performing a procedure such as inserting a cannula without a license is practice outside legal scope and is treated as malpractice.",
+  "xa": "تركيب الكانيولا من شخص غير مرخص يعتبر Malpractice.",
+  "q": "An unregistered nurse inserts a cannula for a patient. This is considered:"
+ },
+ "6062": {
+  "x": "Informed consent rests on the patient's right to make informed decisions about his own care, which is autonomy.",
+  "xa": "الموافقة المستنيرة مبنية على مبدأ Autonomy.",
+  "o": [
+   "Autonomy",
+   "Beneficence",
+   "Non-maleficence",
+   "Justice"
+  ]
+ },
+ "6064": {
+  "x": "An advisory position like a patient educator that works with, but does not directly report to, the head nurse is shown by a dotted line (staff relationship). Solid lines show direct line authority.",
+  "xa": "العلاقة الاستشارية في الهيكل التنظيمي تُرسم بخط منقط (Dotted line).",
+  "q": "Managers create a new position, a patient educator, who works with the head nurse. What organizational relationship is this?",
+  "o": [
+   "Square",
+   "Solid line",
+   "Matrix",
+   "Dotted line"
+  ]
+ },
+ "6066": {
+  "x": "A nurse moved temporarily to another unit to cover staffing needs is a float nurse.",
+  "xa": "الممرضة اللي تنتقل لقسم ثاني بسبب نقص الطاقم اسمها Float nurse.",
+  "q": "Because of a staffing shortage, the nursing supervisor assigns a nurse from the surgical unit to work on the medical unit for today's shift. What is this nurse called?"
+ },
+ "6067": {
+  "x": "In the forming stage members are polite, unsure of roles, and depend on the leader; storming involves conflict, norming cohesion, performing productivity.",
+  "xa": "مرحلة Forming: الأعضاء مؤدبين وغير متأكدين من أدوارهم ويعتمدون على القائد.",
+  "q": "Members of a newly formed team are polite, unsure of their roles, and depend on the leader for direction. Which stage of team development is this?"
+ },
+ "6069": {
+  "x": "Lifelong learning means continuous professional development throughout the nursing career, not stopping after school or orientation.",
+  "xa": "التعلم مدى الحياة يعني التطوير المهني المستمر."
+ },
+ "6070": {
+  "x": "Ongoing learning keeps knowledge and skills current, promoting professional competence.",
+  "xa": "التعلم المستمر يحافظ على الكفاءة المهنية (Professional competence)."
+ },
+ "6071": {
+  "x": "Lifelong learning is the continuous updating of knowledge and skills after graduation.",
+  "xa": "التعلم مدى الحياة هو تحديث المعرفة باستمرار."
+ },
+ "6073": {
+  "x": "A manager who develops staff through lectures and motivation is promoting lifelong learning; autocratic, transactional and laissez-faire styles do not focus on staff growth.",
+  "xa": "المدير اللي يطور الموظفين بالمحاضرات والتحفيز يشجع التعلم المستمر (Lifelong learning).",
+  "q": "A manager develops staff and encourages lectures and motivation. This reflects:"
+ },
+ "6074": {
+  "x": "Leaving a laptop open allows others to see patient records, breaching privacy and confidentiality.",
+  "xa": "ترك اللابتوب مفتوح يكشف بيانات المرضى ويخالف الخصوصية والسرية.",
+  "q": "A new ICU nurse does not close the laptop after use. What is breached?"
+ },
+ "6079": {
+  "x": "Failing to raise side rails, leading to a fall and fracture, is failure to provide the expected standard of care, which is negligence; breach of duty is only one element of it.",
+  "xa": "عدم رفع حواجز السرير وسقوط المريض يعتبر إهمال (Negligence).",
+  "a": 0,
+  "q": "A nurse did not raise the side rails, and the patient fell and fractured a hip. This is:"
+ },
+ "6080": {
+  "x": "Documenting care that was not given is falsification and a failure to be answerable for one's actions, an accountability issue.",
+  "xa": "توثيق رعاية ما تمت يعتبر مشكلة في المساءلة (Accountability) وتزوير.",
+  "q": "A nurse documented care that was not done. What is this?"
+ },
+ "6081": {
+  "x": "Encouraging continued education reflects lifelong learning.",
+  "xa": "تشجيع الممرضة على مواصلة التعليم هو Lifelong learning.",
+  "q": "A nurse manager encourages a new nurse to continue her education. Which concept is this?"
+ },
+ "6085": {
+  "x": "Talking about a client in an elevator lets others overhear, violating confidentiality.",
+  "xa": "الكلام عن المريض في المصعد يخالف السرية."
+ },
+ "6086": {
+  "x": "Discussing a patient in the hallway where others can hear is a confidentiality breach.",
+  "xa": "مناقشة حالة المريض في الممر خرق للسرية."
+ },
+ "6087": {
+  "x": "A public hallway conversation about a patient exposes private information to visitors, a breach of confidentiality.",
+  "xa": "الكلام عن المريض في ممر عام قدام الزوار خرق للسرية (Confidentiality)."
+ },
+ "6088": {
+  "x": "Discussing patient condition where others may overhear violates confidentiality.",
+  "xa": "مناقشة حالة المريض في مكان ممكن أحد يسمع يخالف السرية."
+ },
+ "6089": {
+  "x": "Loudly discussing patient information in public exposes it to others, violating confidentiality.",
+  "xa": "الحديث بصوت عالي عن المريض في مكان عام يخالف السرية."
+ },
+ "6090": {
+  "x": "Loud talk about a patient in a hallway allows others to hear private information, violating confidentiality.",
+  "xa": "الكلام بصوت عالي عن المريض في الممر يخالف السرية."
+ },
+ "6091": {
+  "x": "Patient information should be discussed only in private, appropriate places; talking outside the room violates confidentiality.",
+  "xa": "مناقشة حالات المرضى خارج الغرفة يخالف السرية."
+ },
+ "6092": {
+  "x": "Taking and posting photos inside the hospital risks exposing patients and their information and is unprofessional conduct, violating confidentiality and professionalism.",
+  "xa": "التصوير داخل المستشفى ونشره يخالف السرية والمهنية."
+ },
+ "6093": {
+  "x": "Giving equal quality care regardless of nationality, income or status is fairness, which is justice.",
+  "xa": "تقديم نفس الرعاية لكل المرضى بدون تمييز هو العدالة (Justice).",
+  "q": "A nurse provides the same quality of care to all her patients, regardless of their nationality, income, or social status. Which ethical principle is she applying?"
+ },
+ "6094": {
+  "x": "Restraints limit freedom, so the main ethical consideration is the patient's rights: restraints are a last resort, need an order, and the least restrictive alternatives must be tried first.",
+  "xa": "قبل تقييد المريض لازم نراعي حقوقه، والتقييد آخر حل.",
+  "a": 0,
+  "q": "An older patient is agitated at night, and the nurse plans to apply restraints. What is the main ethical consideration?"
+ },
+ "6095": {
+  "x": "Because the surgery is postponed and the situation changed, a new informed consent should be obtained closer to the procedure; the patient himself signs, not a spouse.",
+  "xa": "إذا تأجلت العملية وتغيرت الحالة لازم ناخذ موافقة جديدة من المريض."
+ },
+ "6096": {
+  "x": "Giving medication after refusal involves touching without consent, which is battery.",
+  "xa": "إعطاء دواء رغم رفض المريض يعتبر Battery.",
+  "q": "A patient refuses medication, but the nurse gives it anyway. This is:"
+ },
+ "6099": {
+  "x": "Family members disagreeing over a DNR decision with no option satisfying everyone is an ethical dilemma.",
+  "xa": "اختلاف الأبناء على قرار DNR يعتبر معضلة أخلاقية (Ethical dilemma).",
+  "q": "A patient has a DNR order; two sons agree but the daughter disagrees. What is this?"
+ }
+}
