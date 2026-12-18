@@ -1,0 +1,451 @@
+{
+ "4736": {
+  "x": "Airway and breathing come first: the client is increasingly dyspneic, so oxygen via a non-rebreather mask is started before specimens, IV fluids, or the antiviral.",
+  "xa": "الأولوية للتنفس: ابدأ الأكسجين (non-rebreather) أولاً.",
+  "q": "A newly admitted client is suspected to have avian influenza (“bird flu”) due to increasing dyspnea and dehydration. Which of these prescribed actions will the nurse implement first?"
+ },
+ "4737": {
+  "x": "1000 mcg/mL equals 1 mg/mL, so 2.5 mg ÷ 1 mg/mL = 2.5 mL.",
+  "xa": "1000 mcg = 1 mg، إذن 2.5 mg تساوي 2.5 mL.",
+  "o": [
+   "0.25 mL",
+   "1 mL",
+   "5 mL",
+   "2.5 mL"
+  ],
+  "q": "A patient is to receive 2.5mg of morphine sulfate. The ampoule contains l000mcg/mL. How much morphine should the nurse administer?"
+ },
+ "4738": {
+  "x": "Never give a drug from an unclear label or relabel it yourself; return it to the pharmacy for a properly labeled bottle.",
+  "xa": "إذا كان الملصق غير واضح، اطلب من الصيدلية استبدال العبوة ولا تكتب ملصقاً بنفسك.",
+  "q": "While preparing the midday medications, the nurse finds difficulty reading the label on a medicine bottle. The best action by the nurse is to:"
+ },
+ "4739": {
+  "x": "Concentration is 40,000 U/1000 mL = 40 U/mL; 1000 U/hr ÷ 40 U/mL = 25 mL/hr.",
+  "xa": "التركيز 40 U/mL، إذن 1000 ÷ 40 = 25 mL/hr.",
+  "o": [
+   "250 mL/hr",
+   "2.5 mL/hr",
+   "0.25 mL/hr",
+   "25 mL/hr"
+  ],
+  "q": "The physician orders heparin 40 000 U in 1 liter of D5W IV to infuse at 1000 U/hr. What is the flow rate in milliliters per hour?"
+ },
+ "4740": {
+  "x": "A nurse gives only medications she personally prepared, because she is accountable for what she administers and cannot verify a drug drawn up by someone else.",
+  "xa": "الممرضة تعطي فقط الدواء الذي حضّرته بنفسها.",
+  "q": "The nurse manager has just prepared a medication for a patient and she asked you to give the medication. Which of the following is the best response to the nurse manager's request?"
+ },
+ "4741": {
+  "x": "50 mL in 30 minutes equals 100 mL in 60 minutes, so the pump is set at 100 mL/hr.",
+  "xa": "50 mL في نصف ساعة = 100 mL في الساعة.",
+  "q": "A patient is to receive 50mL of fluid in 1/2 hour (30 min). The infusion pump should be set to deliver how many milliters per hour?"
+ },
+ "4742": {
+  "x": "Codeine 45 mg ÷ 15 mg = 3 tablets; aspirin 650 mg ÷ 325 mg = 2 tablets.",
+  "xa": "الكودايين 45÷15 = 3 حبات، والأسبرين 650÷325 = حبتين.",
+  "q": "A patient complains of pain in his right arm. The physician orders codeine 45 mg and aspirin 650 mgs every 4 hours PRN. Each codeine tablet contains 15mg of codeine and each aspirin tablet contains 325mg of aspirin. What should the nurse administer?"
+ },
+ "4743": {
+  "x": "A STAT order is given immediately as a single dose; this patient is admitted in hypertensive crisis, so the condition is already met and the dose is given once without repeating.",
+  "xa": "أمر STAT يعني جرعة واحدة فوراً.",
+  "q": "A patient admitted to the hospital in hypertensive crisis is ordered to receive hydralazine (Apresoline) 20mg IV stat for blood pressure greater than 190/100 mmHg. The best response of the nurse to this order is to:"
+ },
+ "4744": {
+  "x": "Minimum acceptable urine output is about 0.5 mL/kg/hr, so a 60 kg patient needs at least 30 mL/hr.",
+  "xa": "أقل كمية بول مقبولة 0.5 mL/kg/hr، أي 30 mL/hr لوزن 60 كغ.",
+  "q": "The minimal amount of urine that a post-operative patient weighing 60 kgs should pass is?"
+ },
+ "4745": {
+  "x": "20 mcg = 0.02 mg; 0.02 mg ÷ 0.05 mg/mL = 0.4 mL per dose.",
+  "xa": "20 mcg = 0.02 mg، وبالقسمة على 0.05 mg/mL تكون الجرعة 0.4 mL.",
+  "o": [
+   "0.1 mL",
+   "0.2 mL",
+   "0.4 mL",
+   "0.8 mL"
+  ],
+  "q": "A newborn is diagnosed with ventricular septal defect. The baby is discharged with a prescription for digoxin syrup 20 micrograms bid. The bottle of digoxin is labeled as 0.05 mg/ml. The nurse should teach the mother to administer on each dose:"
+ },
+ "4746": {
+  "x": "Tetracyclines bind to calcium in developing teeth and bone, causing permanent tooth discoloration, so they are avoided in children under about 8-12 years.",
+  "xa": "التتراسيكلين يسبب تصبغ الأسنان عند الأطفال (tooth staining).",
+  "q": "The nurse should be aware that tetracycline is contraindicated in children under 12 years of age because:"
+ },
+ "4747": {
+  "x": "OS (oculus sinister) means the left eye; OD is the right eye and OU is both eyes.",
+  "xa": "OS = العين اليسرى، OD = اليمنى، OU = الاثنتين.",
+  "q": "When preparing an eye medication, the nurse reads the order \"OS\". Medication is given into:"
+ },
+ "4748": {
+  "x": "Aging slows gastrointestinal motility and blood flow, which changes the rate of drug absorption; the other options are not pharmacokinetic absorption factors.",
+  "xa": "في كبار السن بطء حركة الجهاز الهضمي يؤثر على امتصاص الدواء.",
+  "q": "One factor affecting the pharmokinetics of older patients' drug absorption is:"
+ },
+ "4749": {
+  "x": "DKA is treated with a continuous IV infusion of regular (short-acting) insulin, the only insulin type suitable for IV use.",
+  "xa": "علاج DKA هو Regular insulin بالوريد IV.",
+  "q": "A patient is diagnosed with diabetic ketoacidosis. The nurse would expect the physician to prescribe:"
+ },
+ "4750": {
+  "x": "U-100 insulin has 100 units per mL, so 20 units ÷ 100 units/mL = 0.2 mL.",
+  "xa": "U-100 يعني 100 وحدة في 1 mL، إذن 20 وحدة = 0.2 mL.",
+  "o": [
+   "0.02 mL",
+   "2 mL",
+   "1 mL",
+   "0.2 mL"
+  ],
+  "q": "The physician orders 20 u of U-100 regular insulin. The only syringe on hand is a 1 ml tuberculin syringe. How many milliliters should be administered?"
+ },
+ "4751": {
+  "x": "Dose = (8 mg ÷ 10 mg) × 2 mL = 1.6 mL.",
+  "xa": "(8 ÷ 10) × 2 = 1.6 mL.",
+  "q": "Order: Compazine 8 mg IM stat. Drug available: 10 mg/2 mL in vial. How many mL would you give?",
+  "o": [
+   "0.6 mL",
+   "1.2 mL",
+   "2.6 mL",
+   "1.6 mL"
+  ]
+ },
+ "4752": {
+  "x": "Any questionable order must be clarified directly with the prescriber who wrote it before giving the drug.",
+  "xa": "إذا شككت في الجرعة اتصل بالطبيب الذي كتب الأمر.",
+  "q": "A medication was ordered by a physician. The nurse believes the medication dose is incorrect. What should the nurse do next?"
+ },
+ "4753": {
+  "x": "Micro-drip delivers 60 gtt/mL, so gtt/min equals mL/hr: 1000 mL ÷ 12 hr ≈ 83 mL/hr = 83 gtt/min.",
+  "xa": "في الـ micro drip عدد النقاط/دقيقة = mL/hr، أي 1000÷12 ≈ 83.",
+  "q": "Order: 1000 ml of D5W to run for 12 hours. Using a micro drip set calculate the drops per minute (gtts/min):"
+ },
+ "4754": {
+  "x": "With a 60 gtt/mL micro-drip set, drops per minute equal mL per hour, so 100 mL/hr = 100 gtt/min.",
+  "xa": "في الـ micro drip: 100 mL/hr = 100 نقطة/دقيقة.",
+  "q": "The patient is to receive 100 ml/hr of D5W through a micro drip. How many drops per minute should the patient receive?"
+ },
+ "4755": {
+  "x": "Respiratory distress and bronchospasm after penicillin signal anaphylaxis, an emergency requiring immediate medical intervention (epinephrine); the other options delay treatment.",
+  "xa": "ضيق تنفس بعد البنسلين = حساسية شديدة (anaphylaxis)، اطلب الطبيب فوراً.",
+  "q": "After administration of penicillin, a patient develops respiratory distress and severebronchospasm. The nurse should:"
+ },
+ "4756": {
+  "x": "Unused controlled drugs must be wasted in front of a second nurse who witnesses and co-signs; they are never saved, reused, or discarded alone.",
+  "xa": "بقايا المخدرات تُتلف بحضور ممرضة شاهدة وتوقع معك.",
+  "q": "A patient is ordered 75mg of pethidine which comes in an ampoule of 100mg/2ml. What would the nurse do with the remaining pethidine after drawing up the required dose?"
+ },
+ "4757": {
+  "x": "500 mg ÷ 1000 mL = 0.5 mg per mL.",
+  "xa": "500 ÷ 1000 = 0.5 mg/mL.",
+  "o": [
+   "25 mg/mL",
+   "0.5 mg/mL",
+   "1 mg/mL",
+   "2 mg/mL"
+  ],
+  "q": "A patient is to receive 25mg/hr of an aminophylline infusion. The solution prepared by the pharmacy contains 500mg of aminophylline in 1000ml of D5W. How many milligrams are available per ml?"
+ },
+ "4758": {
+  "x": "Pain assessment focuses on the patient's own report of location, intensity, and duration plus timing of the last analgesic dose.",
+  "xa": "تقييم الألم: المكان، الشدة، المدة، وآخر جرعة مسكن.",
+  "q": "A patient arrived to the Post Anesthesia Care Unit (PACU) complaining of pain after undergoing a right total hip arthroplasty. Which of the following should the nurse do to assess the patient's level of pain?"
+ },
+ "4759": {
+  "x": "A refused opioid cannot be returned or saved; it is wasted with a witness and both the refusal and waste are documented.",
+  "xa": "المخدر المرفوض يُتلف أمام شاهد ويُوثق.",
+  "q": "A nurse prepares a narcotic analgesic for administration, but the patient refuses to take it. Which of the following actions by the nurse is most appropriate?"
+ },
+ "4760": {
+  "x": "Postoperative insulin needs change with NPO status and surgical stress, so the nurse must clarify the order with the physician rather than guess a dose.",
+  "xa": "لا تخمّن جرعة الإنسولين بعد العملية، اتصل بالطبيب للتوضيح.",
+  "q": "The nurse notes that there are no physician's orders regarding Fatima's post operative daily insulin dose. The most appropriate action by the nurse is to:"
+ },
+ "4761": {
+  "x": "The patient has the right to refuse medication; the nurse honors the request for juice and addresses his concern by updating him on the attempt to reach the physician. Hiding drugs in food is unethical.",
+  "xa": "احترم رفض المريض للدواء وطمئنه أن الطبيب يتم التواصل معه، ولا تخفِ الدواء في العصير.",
+  "q": "A patient becomes angry and threatens to leave the hospital unless the physician reviews the reason for the patient's delay in discharge. The patient has a medication order for agitation available p.r.n. but refuses the medication and requests a drink of orange juice instead. What should the nurse do?"
+ },
+ "4762": {
+  "x": "Collecting a wound culture during a dressing change is a standard skill within LPN/LVN scope; assessment, care planning, and teaching remain RN responsibilities.",
+  "xa": "أخذ مزرعة الجرح (wound culture) يمكن تفويضه للـ LPN، أما التقييم والتعليم فللممرضة المسجلة RN.",
+  "q": "The nurse is caring for a client with a leg ulcer that is infected with vancomycin-resistant S. aureus (VRSA). Which of the following nursing actions can a nurse assign to an LPN/LVN?"
+ },
+ "4763": {
+  "x": "C. difficile with frequent diarrhea spreads hardy spores that heavily contaminate the environment, so this client has the greatest need for a private room; toxic shock syndrome is not transmitted person to person, and contained MRSA/VRE can be managed with contact precautions.",
+  "xa": "مريض C. difficile مع إسهال هو الأولى بالغرفة الخاصة لأن الجراثيم تنتشر بسهولة في البيئة.",
+  "q": "There are four clients with infections in the ED and only one private room is available. Which client is the most appropriate to occupy the private room?",
+  "o": [
+   "A client with a methicillin-resistant Staphylococcus aureus (MRSA) urinary tract infection and an indwelling catheter",
+   "A client with toxic shock syndrome and a temperature of 102.4°F (39.1°C)",
+   "A client with Clostridium difficile infection who has frequent diarrhea",
+   "A client with a wound infected with vancomycin-resistant enterococci (VRE) that is covered with a dressing"
+  ],
+  "a": 2
+ },
+ "4764": {
+  "x": "A respiratory rate of 8-10/min after an opioid indicates respiratory depression and must be reported at once; the other findings are expected or harmless.",
+  "xa": "تنفس 8-10 بعد الأوكسيكودون = هبوط تنفسي، يُبلّغ فوراً.",
+  "q": "Two student nurses are assigned to a client with lung cancer who has received oxycodone (Roxicodone) 10 mg orally for pain. During the assessment, which finding should the student nurses report immediately?"
+ },
+ "4765": {
+  "x": "Morphine, heparin, and warfarin are all standard therapy for pulmonary embolism, but an oral antibiotic has no clear indication here and should be clarified before giving it.",
+  "xa": "المضاد الحيوي Cephalexin ليس له سبب واضح في الجلطة الرئوية فيجب استيضاحه.",
+  "q": "Which of these medication orders for a patient with a pulmonary embolism is most important to clarify with the prescribing physician before administration?",
+  "o": [
+   "Warfarin (Coumadin) 1 mg PO",
+   "Morphine sulfate 2 to 4 mg IV",
+   "Cephalexin (Keflex) 250 mg PO",
+   "Heparin infusion at 900 units/hr"
+  ],
+  "a": 2
+ },
+ "4766": {
+  "x": "In emphysema, high-flow oxygen can blunt the hypoxic drive and cause CO2 retention; a respiratory rate of 8/min signals respiratory depression. Crackles, tripod position, and barrel chest are common in COPD.",
+  "xa": "تنفس 8 في مريض الانتفاخ الرئوي على أكسجين عالي = خطر احتباس CO2.",
+  "q": "You are evaluating and assessing a patient with a diagnosis of chronic emphysema. The patient is receiving oxygen at a flow rate of 5 L/min by nasal cannula. Which finding concerns you immediately?"
+ },
+ "4767": {
+  "x": "New confusion in a patient on an anticoagulant suggests intracranial bleeding and must be reported urgently; leg aching, warmth, and minor bruising are expected with DVT or enoxaparin.",
+  "xa": "التشوش الذهني مع مميع الدم (enoxaparin) قد يعني نزيف بالمخ، أبلغ الطبيب.",
+  "q": "You are making a home visit to a 50-year-old patient who was recently hospitalized with a right leg deep vein thrombosis and a pulmonary embolism. The patient's only medication is enoxaparin (Lovenox) subcutaneously. Which assessment information will you need to communicate to the physician?"
+ },
+ "4768": {
+  "x": "1000 mL ÷ 6 hr = 166.7, rounded to 167 mL/hr.",
+  "xa": "1000 ÷ 6 ≈ 167 mL/hr.",
+  "q": "A 56-year-old man needs an IV infusion of 1000 mL of saline over six hours. What is the hourly infusion rate in mL/hour?",
+  "o": [
+   "150 mL/hr",
+   "167 mL/hr",
+   "175 mL/hr",
+   "200 mL/hr"
+  ]
+ },
+ "4769": {
+  "x": "A STAT order must be given immediately, ahead of routine daily, bedtime, or PRN medications.",
+  "xa": "أمر STAT يُعطى أولاً وفوراً.",
+  "q": "A nurse must administer several medications. Which medication should be given first?",
+  "o": [
+   "Lisinopril 10 mg daily",
+   "Ibuprofen 200 mg every 6 hours PRN",
+   "Furosemide 40 mg STAT",
+   "Atorvastatin 20 mg at bedtime"
+  ]
+ },
+ "4770": {
+  "x": "Morphine is usually withheld and the prescriber notified when the respiratory rate falls below about 10 breaths/min, indicating respiratory depression.",
+  "xa": "يُوقف المورفين إذا كان التنفس أقل من 10 في الدقيقة.",
+  "q": "Respiratory rate threshold for withholding morphine:"
+ },
+ "4772": {
+  "x": "Right dose, right drug, and right route are all among the rights of medication administration.",
+  "xa": "الدواء الصحيح والجرعة الصحيحة والطريق الصحيح كلها من حقوق إعطاء الدواء."
+ },
+ "4774": {
+  "x": "Post-lumbar puncture headache from CSF leakage is the classic complication; lying flat and hydration help prevent it.",
+  "xa": "الصداع هو أشهر مضاعفة بعد البزل القطني (lumbar puncture).",
+  "q": "Side effect after lumbar puncture?"
+ },
+ "4775": {
+  "x": "BCG commonly causes a local papule or small ulcer that heals with a scar, sometimes with mild fever; serious reactions are rare.",
+  "xa": "لقاح BCG يسبب تفاعلاً موضعياً (ندبة) وأحياناً حرارة خفيفة."
+ },
+ "4776": {
+  "x": "Mannitol is an osmotic diuretic, so its main effect is marked diuresis (increased urine output), which can lead to dehydration and electrolyte imbalance.",
+  "xa": "المانيتول (Mannitol) مدر للبول فيزيد كمية البول.",
+  "a": 0
+ },
+ "4777": {
+  "x": "The measles vaccine typically causes a mild low-grade fever and soreness or swelling at the injection site.",
+  "xa": "لقاح الحصبة يسبب حرارة خفيفة وتورماً مكان الإبرة.",
+  "q": "Side effect of measles vaccine?"
+ },
+ "4783": {
+  "x": "Total dose = number of tablets × strength per tablet = 2 × 100 mg = 200 mg.",
+  "xa": "حبتين × 100 mg = 200 mg.",
+  "q": "Each tablet contains 100 mg of a drug. The nurse gives the patient 2 tablets. What total dose did the patient receive?"
+ },
+ "4785": {
+  "x": "Calcium in milk and dairy products chelates tetracycline and markedly reduces its absorption.",
+  "xa": "الحليب ومشتقاته تقلل امتصاص التتراسيكلين."
+ },
+ "4786": {
+  "x": "Tetracycline binds calcium in dairy products, forming insoluble complexes, so it is taken with water away from milk.",
+  "xa": "لا تعطِ التتراسيكلين مع الحليب، أعطه مع الماء."
+ },
+ "4787": {
+  "x": "Milk's calcium binds tetracycline and prevents absorption, so the drug should be taken with a full glass of water instead.",
+  "xa": "التتراسيكلين لا يؤخذ مع الحليب (Milk).",
+  "o": [
+   "Water",
+   "Food",
+   "Milk",
+   "Juice"
+  ]
+ },
+ "4788": {
+  "x": "PRN (pro re nata) means the drug is given as needed according to the patient's condition.",
+  "xa": "PRN تعني عند الحاجة.",
+  "o": [
+   "Every hour",
+   "As needed",
+   "Daily",
+   "Immediately"
+  ]
+ },
+ "4789": {
+  "x": "IV vancomycin is the standard drug for serious MRSA infections because MRSA resists penicillins and cephalosporins.",
+  "xa": "علاج MRSA الشديد هو Vancomycin."
+ },
+ "4790": {
+  "x": "MRSA is resistant to beta-lactams such as penicillins and cephalosporins, so vancomycin is the drug of choice.",
+  "xa": "المضاد المفضل لـ MRSA هو Vancomycin."
+ },
+ "4792": {
+  "x": "Refusing to give an unsafe or incorrect dose protects the patient from harm, which is patient advocacy.",
+  "xa": "رفض إعطاء جرعة خاطئة لحماية المريض = دفاع عن المريض (advocacy)."
+ },
+ "4793": {
+  "x": "The pump must be reprogrammed to match the new order exactly, which is 30.",
+  "xa": "اضبط المضخة حسب الأمر الجديد: 30."
+ },
+ "4795": {
+  "x": "600 mg ÷ 150 mg per tablet = 4 tablets.",
+  "xa": "600 ÷ 150 = 4 حبات."
+ },
+ "4797": {
+  "x": "The nurse gives the ordered dose (0.3 mg), never an incorrect pump-calculated dose, and documents and reports the device error.",
+  "xa": "أعطِ الجرعة المطلوبة 0.3 ووثّق خطأ الجهاز."
+ },
+ "4798": {
+  "x": "1000 mg ÷ 500 mg per tablet = 2 tablets.",
+  "xa": "1000 ÷ 500 = حبتين."
+ },
+ "4799": {
+  "x": "When a new order may interact with a current drug, the nurse holds it and informs the prescriber for review.",
+  "xa": "عند وجود تداخل دوائي أبلغ الطبيب قبل الإعطاء."
+ },
+ "4800": {
+  "x": "The nurse should try to obtain the ordered drug (from another unit or pharmacy) so treatment is not delayed; substituting without an order is never acceptable.",
+  "xa": "إذا الدواء غير متوفر ابحث عنه في الأقسام الأخرى أو الصيدلية، ولا تعطِ بديلاً بدون أمر."
+ },
+ "4802": {
+  "x": "An order that leaves the route open is incomplete; the nurse must ask the prescriber to specify PO or IV rather than choosing herself.",
+  "xa": "إذا الأمر لا يحدد الطريق (PO أو IV) اطلب من الطبيب التوضيح."
+ },
+ "4803": {
+  "x": "30 mg/kg/day × 67 kg = 2010 mg, which is about 2 g in 24 hours.",
+  "xa": "30 × 67 = 2010 mg ≈ 2 g في اليوم.",
+  "o": [
+   "0.5 g",
+   "1.5 g",
+   "2 g",
+   "2.5 g"
+  ]
+ },
+ "4804": {
+  "x": "A rash after a correctly given drug is an unintended harmful response to the medication, i.e., an adverse drug reaction, not malpractice.",
+  "xa": "الطفح الجلدي بعد المضاد الحيوي = تفاعل دوائي ضار (adverse reaction).",
+  "q": "Hospital policy introduced a new antibiotic to improve care. The nurse gave the patient this antibiotic, and the patient developed a skin rash. What is this called?"
+ },
+ "4805": {
+  "x": "Atropine blocks vagal stimulation and is the first-line drug for symptomatic bradycardia.",
+  "xa": "علاج بطء القلب مع أعراض هو Atropine."
+ },
+ "4806": {
+  "x": "TID means three times a day, so 4 tablets × 3 = 12 tablets per day.",
+  "xa": "TID = 3 مرات يومياً، 4 × 3 = 12 حبة."
+ },
+ "4807": {
+  "x": "Buccal administration means placing the tablet between the cheek and gum to dissolve; under the tongue is sublingual.",
+  "xa": "Buccal = بين الخد واللثة، أما تحت اللسان فهو sublingual."
+ },
+ "4808": {
+  "x": "Rotating insulin injection sites prevents lipodystrophy and keeps absorption consistent; insulin is given subcutaneously, not IM, and must not be stopped without advice.",
+  "xa": "غيّر مكان حقنة الإنسولين كل مرة لتجنب تليف الجلد (lipodystrophy)."
+ },
+ "4810": {
+  "x": "Otic refers to the ear; ophthalmic is the eye and nasal is the nose.",
+  "xa": "Otic = الأذن."
+ },
+ "4811": {
+  "x": "If the prescriber denies writing the order, the drug must not be given and the issue is escalated through the chain of command.",
+  "xa": "إذا أنكر الطبيب الأمر لا تعطِ الدواء وبلّغ المسؤول الأعلى."
+ },
+ "4812": {
+  "x": "A missing controlled drug must be documented in the narcotic record and reported immediately to the charge nurse for investigation.",
+  "xa": "فقدان أمبولة مورفين يُوثق في سجل المخدرات ويُبلغ فوراً لرئيسة القسم."
+ },
+ "4815": {
+  "x": "(2000 mL × 10 gtt/mL) ÷ 720 min = 27.8, about 28 gtt/min.",
+  "xa": "(2000 × 10) ÷ 720 ≈ 28 نقطة/دقيقة.",
+  "q": "The nurse is administering 2000 mL of IV fluid over 12 hours. The drop factor is 10 gtt/mL. What is the flow rate in drops per minute?"
+ },
+ "4816": {
+  "x": "Flumazenil can precipitate seizures, especially in long-term benzodiazepine users or mixed overdoses, so seizure precautions are needed.",
+  "xa": "الفلومازينيل (flumazenil) قد يسبب تشنجات (seizures)."
+ },
+ "4817": {
+  "x": "Dairy calcium binds tetracycline and reduces absorption, so the client should avoid milk products around doses.",
+  "xa": "تجنب الحليب مع التتراسيكلين."
+ },
+ "4818": {
+  "x": "Falling asleep mid-conversation means excessive opioid sedation (POSS level 3), which precedes respiratory depression; the priority is close monitoring of respirations and sedation level with dose reduction as ordered, while naloxone is reserved for actual respiratory depression.",
+  "xa": "النعاس أثناء الكلام بعد المخدر علامة خطر، راقب التنفس ودرجة التخدير عن قرب."
+ },
+ "4820": {
+  "x": "0.1 mg/kg × 20 kg = 2 mg.",
+  "xa": "0.1 × 20 = 2 mg.",
+  "q": "Morphine 0.1 mg/kg IV is ordered for a child who weighs 20 kg. What dose should the nurse give?",
+  "o": [
+   "0.5 mg",
+   "1 mg",
+   "2 mg",
+   "5 mg"
+  ]
+ },
+ "4821": {
+  "x": "(500 mL × 20 gtt/mL) ÷ 240 min = 41.7, about 42 gtt/min.",
+  "xa": "(500 × 20) ÷ 240 ≈ 42 نقطة/دقيقة."
+ },
+ "4822": {
+  "x": "Accurate dosage calculation is the skill that directly prevents medication errors when preparing drugs and IV fluids; communication and delegation do not ensure correct doses.",
+  "xa": "الحساب الدقيق للجرعات هو الأساس لسلامة المريض في الأدوية والسوائل.",
+  "a": 1
+ },
+ "4823": {
+  "x": "Respiratory depression is the most dangerous side effect of morphine; morphine also causes constipation and urinary retention, not diarrhea or diuresis.",
+  "xa": "أخطر أثر جانبي للمورفين هو هبوط التنفس."
+ },
+ "4825": {
+  "x": "Before calling the physician or giving more drug, the nurse reassesses the pain and the client to identify the cause, such as complications.",
+  "xa": "أولاً أعد تقييم المريض والألم قبل أي إجراء آخر."
+ },
+ "4826": {
+  "x": "A PCA patient who drifts off while being spoken to is over-sedated and at risk for respiratory depression, so the prescriber must be informed promptly to adjust the opioid; this is not normal and the dose must not be increased.",
+  "xa": "مريض PCA ينام أثناء الكلام = تخدير زائد، أبلغ الطبيب فوراً."
+ },
+ "4827": {
+  "x": "1 g = 1000 mg, so 5 g = 5000 mg.",
+  "xa": "1 g = 1000 mg، إذن 5 g = 5000 mg."
+ },
+ "4828": {
+  "x": "The ID band compared with the medication sheet and file is the reliable identifier; room numbers and family statements are not.",
+  "xa": "تحقق من سوار المريض (ID band) مع ورقة الدواء والملف."
+ },
+ "4829": {
+  "x": "The apical pulse (point of maximal impulse) is heard at the 5th intercostal space, left midclavicular line, counted for a full minute before digoxin.",
+  "xa": "النبض القمي (apical pulse) في المسافة الضلعية الخامسة على خط منتصف الترقوة الأيسر."
+ },
+ "4830": {
+  "x": "Swelling, coolness, tenderness, and a slowed rate mean IV fluid has leaked into tissue (infiltration); phlebitis causes warmth and redness, and extravasation involves a vesicant drug.",
+  "xa": "تورم وبرودة وبطء المحلول = تسرب السائل (infiltration)."
+ },
+ "4831": {
+  "x": "Controlled drugs require independent verification and co-signature by a second nurse; documentation is done after administration, not before.",
+  "xa": "المخدرات تحتاج تحقق وتوقيع ممرضة ثانية."
+ },
+ "4832": {
+  "x": "hs (hora somni) means at bedtime; prn is as needed, ac before meals, qd daily.",
+  "xa": "hs تعني عند النوم."
+ }
+}

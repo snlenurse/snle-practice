@@ -1,0 +1,388 @@
+{
+ "4950": {
+  "x": "Furosemide is a potent loop diuretic that can cause hypotension, dehydration and hypokalemia, so BP, BUN (renal/fluid status) and potassium are checked before giving it.",
+  "xa": "قبل إعطاء الفوروسيميد (Lasix) نقيس الضغط ونفحص BUN والبوتاسيوم لأنه يسبب نقص البوتاسيوم وهبوط الضغط."
+ },
+ "4951": {
+  "x": "Heparin's main risk is bleeding, so the nurse monitors hematocrit (and aPTT and platelets) to detect blood loss; electrolytes, glucose and urine output are not specific to heparin.",
+  "xa": "الهيبارين (Heparin) خطره النزيف، لذلك نراقب الهيماتوكريت (Hematocrit) مع aPTT."
+ },
+ "4954": {
+  "q": "In which phase of the therapeutic nurse-patient relationship does the nurse explain medications and their side effects?",
+  "x": "In Peplau's working (exploitation) phase the patient actively uses the nurse's help, so this is when the nurse teaches about medications and side effects; orientation is for building trust and termination for ending the relationship.",
+  "xa": "شرح الأدوية وآثارها الجانبية يكون في مرحلة العمل (Exploitation/Working phase) من العلاقة العلاجية."
+ },
+ "4955": {
+  "x": "Before starting antiretroviral therapy, a baseline CD4 count and viral load are needed to stage the disease and later judge treatment response; the other tests alone are insufficient.",
+  "xa": "قبل بدء علاج الإيدز (HIV) نفحص CD4 count والحمل الفيروسي (Viral load)."
+ },
+ "4957": {
+  "x": "Scanning the bar code on the patient's wristband and the medication matches the right patient with the right drug and is a proven way to reduce administration errors.",
+  "xa": "مسح الباركود (Bar code) قبل إعطاء الدواء يقلل أخطاء الأدوية."
+ },
+ "4958": {
+  "x": "In adults the ear canal curves upward, so pulling the pinna up and back straightens it; down and back is used for children under 3.",
+  "xa": "عند الكبار نسحب صيوان الأذن للأعلى وللخلف (Up and back)، وعند الأطفال للأسفل وللخلف."
+ },
+ "4959": {
+  "x": "Drops are placed in the lower conjunctival sac rather than directly on the cornea because the cornea is very sensitive and can be irritated or injured.",
+  "xa": "نضع قطرة العين في الكيس الملتحمي السفلي (Conjunctival sac) حتى لا نؤذي القرنية (Cornea)."
+ },
+ "4960": {
+  "a": 1,
+  "x": "Morphine is an opioid that depresses the respiratory center, so respiratory rate is the key parameter to monitor; temperature is not significantly affected.",
+  "xa": "المورفين (Morphine) يثبط التنفس، لذلك أهم شيء نراقبه هو معدل التنفس (Respiratory rate)."
+ },
+ "4961": {
+  "x": "Respiratory depression is the most dangerous adverse effect of morphine, so respiratory rate is the priority; withhold the dose if it is below about 12 breaths/min.",
+  "xa": "الأولوية مع المورفين مراقبة التنفس، ونوقف الجرعة إذا كان التنفس أقل من 12 في الدقيقة."
+ },
+ "4963": {
+  "o": [
+   "At bedtime with a snack",
+   "In the morning before breakfast",
+   "With lunch for better absorption",
+   "In the evening after dinner"
+  ],
+  "x": "Levothyroxine is best absorbed on an empty stomach, so it is taken in the morning 30–60 minutes before breakfast; food and bedtime dosing reduce absorption or may cause insomnia.",
+  "xa": "دواء الغدة الدرقية (Levothyroxine) يؤخذ صباحاً على معدة فارغة قبل الفطور."
+ },
+ "4964": {
+  "a": 0,
+  "x": "Antihypertensives (especially diuretics) are usually taught to be taken in the morning, at the same time daily, to cover daytime blood pressure peaks and avoid night-time diuresis and nocturnal hypotension.",
+  "xa": "أدوية الضغط تؤخذ عادة في الصباح وبنفس الوقت يومياً، خصوصاً المدرات (Diuretics) لتجنب التبول الليلي."
+ },
+ "4965": {
+  "x": "Thyroid hormone replacement should be taken in the morning on an empty stomach for best absorption and to avoid insomnia from evening doses.",
+  "xa": "دواء الغدة الدرقية يؤخذ في الصباح على معدة فارغة."
+ },
+ "4967": {
+  "x": "Return demonstration lets the nurse confirm the client can actually perform the insulin injection correctly; written, video or one-time verbal teaching does not verify skill.",
+  "xa": "أفضل طريقة لتعليم حقن الإنسولين هي أن يعيد المريض الحقن أمام الممرض (Return demonstration)."
+ },
+ "4969": {
+  "o": [
+   "Asking another nurse",
+   "Following the five rights",
+   "Giving quickly",
+   "Skipping documentation"
+  ],
+  "x": "Following the rights of medication administration (right patient, drug, dose, route, time) is the basic safeguard against medication errors.",
+  "xa": "إعطاء الدواء بأمان يكون باتباع الحقوق الخمسة (Five rights)."
+ },
+ "4972": {
+  "x": "MRSA is resistant to penicillins and cephalosporins, so IV vancomycin is the first-line drug for serious MRSA infections.",
+  "xa": "علاج عدوى MRSA الأساسي هو الفانكومايسين (Vancomycin)."
+ },
+ "4973": {
+  "x": "Ceftriaxone, a third-generation cephalosporin, penetrates the CSF and covers the common meningitis organisms; metronidazole, nitrofurantoin and fluconazole are not used for this.",
+  "xa": "السيفترياكسون (Ceftriaxone) هو المضاد الحيوي المستخدم لالتهاب السحايا البكتيري."
+ },
+ "4974": {
+  "x": "Streptomycin is an aminoglycoside and is ototoxic, causing tinnitus and hearing loss; isoniazid causes neuropathy/hepatitis, rifampin orange secretions, and ethambutol visual problems.",
+  "xa": "الستربتومايسين (Streptomycin) يسبب طنين وفقدان السمع (Ototoxicity)."
+ },
+ "4975": {
+  "x": "A bar chart is best for comparing values across separate categories such as types of medication errors; line charts show trends over time and pie charts show parts of a whole.",
+  "xa": "لمقارنة فئات مختلفة مثل أنواع أخطاء الأدوية نستخدم الرسم بالأعمدة (Bar chart)."
+ },
+ "4976": {
+  "x": "Antipsychotics, especially typical ones like haloperidol, block dopamine and commonly cause extrapyramidal symptoms such as dystonia, akathisia and parkinsonism.",
+  "xa": "مضادات الذهان (Antipsychotics) هي أكثر أدوية تسبب الأعراض خارج الهرمية (EPS)."
+ },
+ "4977": {
+  "x": "Calcium in milk binds tetracycline and greatly reduces its absorption, so milk and dairy should be avoided around the dose.",
+  "xa": "التتراسايكلين (Tetracycline) لا يؤخذ مع الحليب لأن الكالسيوم يقلل امتصاصه."
+ },
+ "4979": {
+  "x": "Mannitol is an osmotic diuretic that draws fluid out of brain tissue and is the classic drug to lower increased ICP.",
+  "xa": "المانيتول (Mannitol) يستخدم لخفض ضغط الدماغ (ICP)."
+ },
+ "4981": {
+  "x": "Magnesium sulfate is the drug of choice to prevent and treat eclamptic seizures; the nurse monitors reflexes, respirations and urine output for toxicity.",
+  "xa": "كبريتات المغنيسيوم (Magnesium sulfate) هي علاج منع التشنجات في تسمم الحمل (Eclampsia)."
+ },
+ "4983": {
+  "x": "Insulin and rehydration shift potassium into cells, causing a drop in serum potassium, so potassium chloride is added once urine output is confirmed.",
+  "xa": "في الحماض الكيتوني (DKA) نعطي البوتاسيوم (KCl) بعد السوائل والإنسولين لأن الإنسولين يخفض البوتاسيوم."
+ },
+ "4984": {
+  "o": [
+   "Grapefruit",
+   "Milk",
+   "Orange juice",
+   "Water"
+  ],
+  "x": "Milk and dairy products contain calcium that chelates tetracycline and decreases its absorption; water is the preferred fluid to take it with.",
+  "xa": "الحليب يقلل امتصاص التتراسايكلين، ويُفضّل أخذه مع الماء."
+ },
+ "4986": {
+  "x": "Milk's calcium binds antibiotics such as tetracyclines and fluoroquinolones, reducing their absorption; bread, rice and fruit do not have this effect.",
+  "xa": "الحليب يقلل امتصاص بعض المضادات الحيوية مثل Tetracycline وCiprofloxacin."
+ },
+ "4988": {
+  "x": "Grapefruit inhibits the CYP3A4 liver enzyme, changing blood levels of many drugs (e.g. some macrolides, statins, calcium-channel blockers).",
+  "xa": "الجريب فروت (Grapefruit) يتداخل مع استقلاب كثير من الأدوية."
+ },
+ "4989": {
+  "x": "Grapefruit juice blocks the CYP3A4 enzyme, which can raise drug levels to toxic amounts or alter effectiveness; apple, banana and orange do not do this significantly.",
+  "xa": "الجريب فروت يثبط إنزيم CYP3A4 فقد يرفع مستوى الدواء ويسبب سمية."
+ },
+ "4991": {
+  "x": "Furosemide causes potassium loss, so clients are taught to eat potassium-rich foods (bananas, oranges, potatoes) and to take it in the morning, not at bedtime.",
+  "xa": "مع الفوروسيميد نزيد الأطعمة الغنية بالبوتاسيوم مثل الموز والبرتقال."
+ },
+ "4992": {
+  "x": "Diabetic ketoacidosis causes severe acidosis, dehydration and electrolyte imbalance and can be rapidly fatal; the other complications are chronic, not immediately life-threatening.",
+  "xa": "الحماض الكيتوني السكري (DKA) مضاعفة خطيرة تهدد الحياة في السكري النوع الأول."
+ },
+ "4993": {
+  "x": "Computerized alerts at the point of administration catch dose, allergy and interaction errors in real time, which is more effective than meetings, verbal reminders or paper systems.",
+  "xa": "التنبيهات الإلكترونية (Computerized alerts) أثناء إعطاء الدواء هي الأكثر فعالية في تقليل الأخطاء."
+ },
+ "4994": {
+  "x": "Adenosine briefly blocks AV conduction and commonly causes transient chest discomfort, flushing and dyspnea; its effects last only seconds, so prolonged bradycardia is not expected.",
+  "xa": "الأدينوسين (Adenosine) يسبب غالباً ألم أو انزعاج مؤقت في الصدر واحمرار."
+ },
+ "4995": {
+  "x": "Benzodiazepines depress the CNS, so drowsiness and sedation are their most common side effects; they treat insomnia rather than cause it.",
+  "xa": "أشهر عرض جانبي للبنزوديازيبينات (Benzodiazepines) هو النعاس (Drowsiness)."
+ },
+ "4996": {
+  "x": "Prednisone increases appetite and causes fluid retention and fat redistribution, leading to weight gain; it also raises, not lowers, blood glucose.",
+  "xa": "البريدنيزون (Prednisone) يسبب زيادة الوزن وارتفاع السكر."
+ },
+ "4997": {
+  "x": "High-dose corticosteroids suppress the immune system, so live vaccines are contraindicated because they could cause actual infection.",
+  "xa": "الكورتيزون (Corticosteroids) بجرعات عالية يمنع إعطاء اللقاحات الحية (Live vaccines)."
+ },
+ "4998": {
+  "x": "Common NSAIDs like ibuprofen are sold over the counter, while antibiotics, antipsychotics and insulin require a prescription.",
+  "xa": "مسكنات NSAIDs مثل Ibuprofen تُصرف من الصيدلية بدون وصفة."
+ },
+ "4999": {
+  "x": "Hypertonic saline creates an osmotic gradient that pulls water out of brain tissue to lower ICP; D5W is hypotonic and would worsen cerebral edema.",
+  "xa": "المحلول الملحي عالي التركيز (Hypertonic saline) يخفض ضغط الدماغ، أما D5W فيزيد الوذمة."
+ },
+ "5000": {
+  "x": "Corticosteroids suppress the immune response, which can reduce antibody production after vaccination.",
+  "xa": "الكورتيزون يضعف المناعة فيقلل فعالية اللقاحات."
+ },
+ "5001": {
+  "x": "NSAIDs such as ibuprofen are typically available over the counter; antibiotics, antipsychotics and (in many settings) hormonal contraceptives require a prescription.",
+  "xa": "مسكنات NSAIDs متوفرة بدون وصفة طبية."
+ },
+ "5002": {
+  "x": "Diuretics increase sodium and water excretion by the kidneys, reducing edema from fluid overload.",
+  "xa": "المدرات (Diuretics) تستخدم لتقليل الوذمة الناتجة عن زيادة السوائل."
+ },
+ "5003": {
+  "x": "Benzodiazepines cause sedation, dizziness and impaired balance and are strongly linked to falls in older adults (Beers criteria).",
+  "xa": "البنزوديازيبينات تزيد خطر السقوط عند كبار السن."
+ },
+ "5004": {
+  "x": "Over-the-counter medications can be bought without any prescription, whereas narcotics, antibiotics and chemotherapy need a prescriber's order each time.",
+  "xa": "الأدوية التي تُصرف بدون وصفة (OTC) لا تحتاج وصفة جديدة كل مرة."
+ },
+ "5005": {
+  "x": "Benzodiazepines cause drowsiness, confusion and poor coordination, increasing fall risk.",
+  "xa": "البنزوديازيبينات تسبب نعاس ودوخة فتزيد خطر السقوط."
+ },
+ "5006": {
+  "x": "Sedating drugs like benzodiazepines impair alertness and balance in the elderly, making falls more likely.",
+  "xa": "البنزوديازيبينات من أهم الأدوية التي تزيد السقوط عند المسنين."
+ },
+ "5007": {
+  "x": "Long-term corticosteroids reduce bone formation and calcium absorption, making them the leading drug cause of osteoporosis; calcium, vitamin D and estrogen protect bone.",
+  "xa": "استخدام الكورتيزون لفترة طويلة يسبب هشاشة العظام (Osteoporosis)."
+ },
+ "5008": {
+  "x": "Vitamin K is the antidote to warfarin and reverses its anticoagulant effect, so vitamin K supplements or large changes in vitamin K intake interfere with therapy.",
+  "xa": "فيتامين ك (Vitamin K) يعاكس مفعول الوارفارين (Warfarin)."
+ },
+ "5009": {
+  "x": "Albuterol (salbutamol) is a short-acting beta-2 agonist used as a rescue inhaler; salmeterol is long-acting, ipratropium is an anticholinergic and montelukast a leukotriene blocker.",
+  "xa": "الألبوتيرول (Albuterol/Salbutamol) موسع قصبات سريع المفعول (SABA)."
+ },
+ "5010": {
+  "x": "Acetazolamide is a sulfonamide derivative, so it is used cautiously or avoided in patients with sulfa allergy.",
+  "xa": "الأسيتازولاميد (Acetazolamide) من مشتقات السلفا، فينتبه له عند حساسية السلفا."
+ },
+ "5011": {
+  "x": "Ibuprofen is available without a prescription, while digoxin, insulin and morphine require one.",
+  "xa": "الإيبوبروفين (Ibuprofen) يُصرف بدون وصفة."
+ },
+ "5012": {
+  "x": "Beta-blockers lower heart rate and contractility, reducing myocardial oxygen demand, so they are used as anti-anginal drugs.",
+  "xa": "حاصرات بيتا (Beta-blockers) تستخدم لعلاج الذبحة الصدرية لأنها تقلل حاجة القلب للأكسجين."
+ },
+ "5013": {
+  "x": "Paracetamol (acetaminophen) is a common OTC analgesic; insulin, morphine and heparin are prescription drugs.",
+  "xa": "الباراسيتامول (Paracetamol) دواء بدون وصفة."
+ },
+ "5014": {
+  "x": "Midazolam is a benzodiazepine used to stop acute seizures; paracetamol, insulin and aspirin have no anticonvulsant effect.",
+  "xa": "الميدازولام (Midazolam) يستخدم لإيقاف التشنجات."
+ },
+ "5015": {
+  "o": [
+   "Morphine sulfate",
+   "Potassium chloride",
+   "Bumetanide (loop diuretic)",
+   "Magnesium sulfate"
+  ],
+  "x": "Diuretics such as bumetanide (a loop diuretic) reduce fluid volume and can help lower ICP, usually alongside mannitol; morphine, KCl and magnesium sulfate do not reduce ICP.",
+  "xa": "المدرات مثل Bumetanide تساعد في خفض ضغط الدماغ."
+ },
+ "5016": {
+  "x": "Postpartum women are hypercoagulable, and low-dose heparin (e.g. enoxaparin) is used to prevent deep vein thrombosis.",
+  "xa": "الهيبارين يستخدم للوقاية من الجلطات (DVT) بعد الولادة."
+ },
+ "5017": {
+  "x": "Mannitol is an osmotic diuretic that reduces cerebral edema and ICP; morphine, epinephrine and atropine do not.",
+  "xa": "المانيتول يخفض ضغط الدماغ."
+ },
+ "5019": {
+  "x": "Atropine blocks vagal stimulation and increases heart rate, making it the first-line drug for symptomatic bradycardia; adenosine, metoprolol and digoxin slow the heart.",
+  "xa": "الأتروبين (Atropine) هو علاج بطء القلب المصحوب بأعراض."
+ },
+ "5020": {
+  "x": "Mannitol pulls fluid from brain tissue to lower ICP; D5W can worsen cerebral edema, and nitroglycerin and hydralazine are vasodilators that may raise ICP.",
+  "xa": "المانيتول هو الدواء لخفض ضغط الدماغ، وD5W ممنوع لأنه يزيد الوذمة."
+ },
+ "5021": {
+  "x": "Childhood nephrotic syndrome (usually minimal change disease) responds to corticosteroids, so prednisolone is the main treatment.",
+  "xa": "العلاج الأساسي للمتلازمة الكلوية (Nephrotic syndrome) عند الأطفال هو البريدنيزولون (Prednisolone)."
+ },
+ "5022": {
+  "x": "Magnesium sulfate is the first-line drug to prevent eclamptic seizures and is more effective than diazepam or phenytoin.",
+  "xa": "كبريتات المغنيسيوم تمنع التشنجات في تسمم الحمل."
+ },
+ "5023": {
+  "x": "Mannitol, an osmotic diuretic, is the standard drug to reduce ICP; bisacodyl is a laxative.",
+  "xa": "المانيتول هو الدواء المستخدم لخفض ضغط الدماغ."
+ },
+ "5024": {
+  "o": [
+   "Antiviral",
+   "Antifungal",
+   "Antibacterial",
+   "Antihistamine"
+  ],
+  "x": "Most UTIs are caused by bacteria such as E. coli, so they are treated with antibacterial drugs (antibiotics).",
+  "xa": "التهاب المسالك البولية (UTI) يعالج بالمضادات البكتيرية (Antibiotics)."
+ },
+ "5025": {
+  "x": "Corticosteroids suppress immune function, which can reduce the response to vaccines and increase infection risk.",
+  "xa": "الكورتيزون (Steroids) يثبط المناعة ويقلل فعالية اللقاحات."
+ },
+ "5026": {
+  "x": "Opioids are the drugs most associated with respiratory depression, and naloxone is their antidote; flumazenil reverses benzodiazepines.",
+  "xa": "الأفيونات (Opioids) تسبب تثبيط التنفس وعلاجها النالوكسون (Naloxone)."
+ },
+ "5027": {
+  "x": "Some antibiotics (especially rifampin) can reduce the effectiveness of oral contraceptives, so a backup contraceptive method is advised.",
+  "xa": "بعض المضادات الحيوية مثل Rifampin تقلل فعالية حبوب منع الحمل."
+ },
+ "5028": {
+  "x": "Lithium levels rise with dehydration and low sodium, so patients must keep adequate fluid (2–3 L/day) and normal salt intake to avoid toxicity.",
+  "xa": "مع الليثيوم (Lithium) نشرب سوائل كافية لتجنب التسمم."
+ },
+ "5029": {
+  "x": "Sweating and dehydration in hot weather raise lithium levels, so patients should avoid excessive heat and drink enough fluids.",
+  "xa": "مريض الليثيوم يتجنب الحرارة الزائدة ويشرب سوائل كافية لأن الجفاف يرفع مستوى الدواء."
+ },
+ "5030": {
+  "a": 1,
+  "o": [
+   "Paracetamol",
+   "Tetracycline or iron",
+   "Ibuprofen",
+   "Amoxicillin"
+  ],
+  "x": "Calcium in milk binds tetracycline and iron, reducing their absorption; paracetamol, ibuprofen and amoxicillin can be taken with milk.",
+  "xa": "التتراسايكلين والحديد (Iron) لا يؤخذان مع الحليب."
+ },
+ "5032": {
+  "x": "Mannitol is the osmotic diuretic expected to be ordered to reduce ICP; protamine reverses heparin and KCl replaces potassium.",
+  "xa": "الطبيب يصف المانيتول لخفض ضغط الدماغ."
+ },
+ "5034": {
+  "o": [
+   "Administer narcotics",
+   "Apply heat or cold compresses",
+   "Flush IV line",
+   "Call physician"
+  ],
+  "x": "Applying heat or cold is an independent, non-pharmacological pain-relief measure; narcotics are drugs and the other options do not relieve pain.",
+  "xa": "الكمادات الحارة أو الباردة طريقة لتخفيف الألم بدون دواء."
+ },
+ "5037": {
+  "x": "Captopril, an ACE inhibitor, causes vasodilation and can lead to hypotension, especially orthostatic or first-dose hypotension; it is also known for dry cough and hyperkalemia.",
+  "xa": "الكابتوبريل (Captopril) قد يسبب هبوط الضغط عند الوقوف (Orthostatic hypotension)."
+ },
+ "5038": {
+  "x": "Taking a health history and performing an assessment are within the nurse's own scope and need no order; giving IV antibiotics, ordering X-rays and changing doses require a prescriber.",
+  "xa": "أخذ التاريخ المرضي والتقييم عمل تمريضي مستقل (Independent)."
+ },
+ "5039": {
+  "x": "The five rights are right patient, drug, dose, route and time; insurance, diagnosis and family are not part of them.",
+  "xa": "من الحقوق الخمسة لإعطاء الدواء: المريض الصحيح (Right patient)."
+ },
+ "5040": {
+  "a": 2,
+  "o": [
+   "Blood pressure",
+   "Heart rate",
+   "Respiratory rate",
+   "Temperature"
+  ],
+  "x": "Morphine depresses the CNS and can cause respiratory depression, so respiratory rate is the most important vital sign to check before giving it.",
+  "xa": "أهم علامة حيوية قبل إعطاء المورفين هي معدل التنفس."
+ },
+ "5043": {
+  "a": 1,
+  "o": [
+   "Oral paracetamol",
+   "Pethidine (Meperidine) IV",
+   "Lidocaine patch",
+   "Oral ibuprofen"
+  ],
+  "x": "An IV opioid such as pethidine acts within minutes and is often given PRN for severe pain; oral drugs and topical lidocaine patches act more slowly.",
+  "xa": "المسكن الأفيوني الوريدي مثل Pethidine IV هو الأسرع في تخفيف الألم."
+ },
+ "5044": {
+  "x": "NSAIDs cause sodium and water retention and blunt antihypertensive drugs, raising blood pressure, so hypertensive patients should usually avoid them; acetaminophen is preferred.",
+  "xa": "مريض الضغط يتجنب مسكنات NSAIDs لأنها ترفع الضغط."
+ },
+ "5046": {
+  "x": "Ibuprofen commonly causes dizziness and headache along with GI upset; paracetamol is generally well tolerated.",
+  "xa": "الإيبوبروفين قد يسبب دوخة وصداع كأعراض جانبية."
+ },
+ "5049": {
+  "x": "Digoxin toxicity typically causes bradycardia, nausea/anorexia and visual changes such as yellow-green halos; hold the dose if the apical pulse is below 60.",
+  "xa": "تسمم الديجوكسين (Digoxin) يسبب بطء القلب واضطراب الرؤية (هالات صفراء خضراء)."
+ },
+ "5050": {
+  "x": "Antidepressants usually take 2–6 weeks to show full effect, so this statement shows understanding; stopping early, mixing with alcohol or doubling doses are unsafe.",
+  "xa": "مضادات الاكتئاب تحتاج عدة أسابيع حتى يظهر مفعولها."
+ },
+ "5051": {
+  "x": "Completing the full prescribed course (e.g. of antibiotics) prevents relapse and resistance; stopping or skipping doses is incorrect.",
+  "xa": "يجب إكمال الكورس العلاجي كاملاً حتى لو تحسن المريض."
+ },
+ "5052": {
+  "o": [
+   "“I will keep it in its original container.”",
+   "“I will take it when chest pain occurs.”",
+   "“I will swallow the tablet whole with water.”",
+   "“I will seek help if pain persists after recommended doses.”"
+  ],
+  "x": "Sublingual nitroglycerin must dissolve under the tongue to be absorbed quickly; swallowing it whole shows a need for more teaching, while the other statements are correct.",
+  "xa": "حبة النيتروجلسرين (Nitroglycerin) توضع تحت اللسان ولا تُبلع."
+ },
+ "5053": {
+  "x": "Levodopa commonly causes dyskinesias (involuntary movements); it should not be taken with high-protein meals, should not be stopped abruptly, and does not cure Parkinson's disease.",
+  "xa": "الليفودوبا (Levodopa) قد يسبب حركات لا إرادية، ولا يؤخذ مع وجبات عالية البروتين."
+ }
+}

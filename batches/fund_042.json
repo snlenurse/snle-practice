@@ -1,0 +1,501 @@
+{
+ "4589": {
+  "x": "If the dispensed drug does not match the order, the nurse must not give it; hold it and verify with the pharmacist/physician before administration.",
+  "xa": "إذا الدواء من الصيدلية يختلف عن أمر الطبيب لا تعطيه، أوقفه وتأكد من الطبيب/الصيدلي.",
+  "o": [
+   "Give pharmacy medication",
+   "Hold the medication and verify the order with the pharmacist/physician",
+   "Give half dose",
+   "Skip the dose"
+  ]
+ },
+ "4590": {
+  "x": "Desired/Have x Volume = 1000/5000 x 5 mL = 1 mL.",
+  "xa": "الحساب: 1000 ÷ 5000 × 5 = 1 mL.",
+  "o": [
+   "0.5 mL",
+   "1 mL",
+   "2 mL",
+   "5 mL"
+  ]
+ },
+ "4592": {
+  "x": "A STAT order means the drug is given immediately, one time only; PRN means as needed.",
+  "xa": "أمر STAT يعني أعط الدواء فوراً ولمرة واحدة.",
+  "q": "Medication ordered “STAT” means?",
+  "o": [
+   "Immediately (one time only)",
+   "Frequently",
+   "As needed",
+   "Once daily"
+  ]
+ },
+ "4593": {
+  "x": "Safe medication practice means following hospital policy and the rights of medication administration; guessing, ignoring or delegating is unsafe.",
+  "xa": "التزم بسياسة المستشفى وقواعد إعطاء الدواء (Rights of medication) دائماً.",
+  "q": "When administering medications, the nurse should:",
+  "o": [
+   "Follow hospital policy and the rights of medication administration",
+   "Ignore the policy",
+   "Guess when unsure",
+   "Delegate to unlicensed staff"
+  ]
+ },
+ "4595": {
+  "x": "Concentration = 1000 mg/500 mL = 2 mg/mL; 30 mg/hr ÷ 2 mg/mL = 15 mL/hr.",
+  "xa": "التركيز 2 mg/mL، إذن 30 ÷ 2 = 15 mL/hr.",
+  "q": "A medication is 1 g in 500 mL running at 54 mL/hr. The new order is 30 mg/hr. At how many mL/hr should the infusion be set?"
+ },
+ "4596": {
+  "x": "Cortisol peaks in the early morning, so corticosteroids are given in the morning to mimic the natural rhythm and reduce adrenal suppression.",
+  "xa": "الكورتيزون يُعطى الصباح لأن الكورتيزول في أعلى مستواه صباحاً.",
+  "q": "A corticosteroid is given at the time when cortisol is at its highest peak during the day. When should it be given?",
+  "o": [
+   "Morning (around 8 AM)",
+   "Afternoon 12 pm",
+   "Sleeping hour",
+   "Midnight"
+  ]
+ },
+ "4597": {
+  "x": "Rash, itching and hives are mild allergic reactions; wheezing indicates a severe reaction (possible anaphylaxis).",
+  "xa": "الحكة والطفح الجلدي (rash) حساسية خفيفة، أما الصفير (wheezing) فخطير.",
+  "q": "Which of the following is a mild allergic reaction to antibiotic therapy?",
+  "o": [
+   "Skin rash and itching (urticaria)",
+   "Pain",
+   "Wheezing",
+   "Discharge"
+  ]
+ },
+ "4598": {
+  "x": "Hypotension and bradycardia after morphine suggest opioid overdose, which is reversed by naloxone; flumazenil reverses benzodiazepines.",
+  "xa": "علاج جرعة المورفين الزائدة هو Naloxone."
+ },
+ "4599": {
+  "x": "Naloxone is the opioid antagonist that reverses morphine-induced respiratory depression; naltrexone is for long-term maintenance, not emergencies.",
+  "xa": "ترياق المورفين هو Naloxone (Narcan)."
+ },
+ "4600": {
+  "x": "Opioids are held when respiratory rate is below 12; with RR 8 the nurse withholds the dose and notifies the physician.",
+  "xa": "إذا التنفس أقل من 12 لا تعطِ المورفين وبلّغ الطبيب."
+ },
+ "4601": {
+  "x": "Abstinence is the only 100% effective way to prevent STIs; oral contraceptives prevent pregnancy but give no STI protection.",
+  "xa": "الامتناع (Abstinence) هو أكثر طريقة فعّالة لمنع الأمراض الجنسية.",
+  "a": 2,
+  "q": "Most effective way for a woman to prevent sexually transmitted infections (STIs):",
+  "o": [
+   "Male condom use",
+   "Oral contraceptives",
+   "Abstinence",
+   "Spermicides"
+  ]
+ },
+ "4602": {
+  "x": "Respect the mother's beliefs while protecting the child by checking with the doctor about safety and drug interactions.",
+  "xa": "احترم رغبة الأم وتأكد من الطبيب عن أمان الدواء العشبي."
+ },
+ "4603": {
+  "x": "Milk and tea can interfere with absorption of many drugs (e.g., tetracyclines, iron), so this statement needs correction.",
+  "xa": "الحليب والشاي قد يمنعان امتصاص بعض الأدوية، فهذه العبارة خاطئة.",
+  "o": [
+   "Take with water",
+   "Can give with milk or tea",
+   "Take as prescribed",
+   "Store properly"
+  ]
+ },
+ "4604": {
+  "x": "Tachycardia is an early compensatory sign of hypovolemia from fluid loss with diuretics; BP falls later.",
+  "xa": "تسارع النبض (Tachycardia) علامة مبكرة للصدمة بسبب نقص السوائل."
+ },
+ "4606": {
+  "x": "NPH is intermediate-acting with peak about 4-12 hours (commonly 6-8 h), so a 6 AM dose most likely causes hypoglycemia in the early afternoon (~2 PM).",
+  "xa": "إنسولين NPH ذروته بعد 6-8 ساعات تقريباً، فانخفاض السكر يكون حوالي 2 الظهر.",
+  "a": 2
+ },
+ "4608": {
+  "x": "Naloxone reverses opioid (narcotic) overdose; flumazenil is for benzodiazepines, vitamin K for warfarin, and N-acetylcysteine for acetaminophen.",
+  "xa": "Naloxone ترياق للأدوية الأفيونية (Opioids).",
+  "o": [
+   "Opioid (narcotic) overdose",
+   "Benzodiazepine overdose",
+   "Warfarin overdose",
+   "Acetaminophen overdose"
+  ]
+ },
+ "4611": {
+  "x": "Sublingual nitroglycerin is taken one tablet every 5 minutes up to 3 doses, seeking emergency help if pain persists; it is not taken as a daily or double dose.",
+  "xa": "حبة النيتروجلسرين تحت اللسان كل 5 دقائق حتى 3 حبات، وإذا استمر الألم اطلب الإسعاف.",
+  "q": "Nitroglycerin teaching for a 54-year-old patient with angina. Which statement shows correct understanding?",
+  "o": [
+   "I will put one tablet under my tongue every 5 minutes, up to 3 doses, and call for help if pain continues",
+   "Take one tablet daily to prevent attack",
+   "Take two tablets together at once",
+   "It regulates my heartbeat"
+  ]
+ },
+ "4612": {
+  "x": "Nitroglycerin for acute angina is given sublingually or as a spray for rapid absorption, bypassing first-pass liver metabolism.",
+  "xa": "النيتروجلسرين يُعطى تحت اللسان (sublingual) أو بخاخ."
+ },
+ "4615": {
+  "x": "Nitroglycerin is a nitrate vasodilator used as an antianginal to reduce myocardial oxygen demand.",
+  "xa": "النيتروجلسرين موسّع للأوعية (Vasodilator) لعلاج الذبحة."
+ },
+ "4616": {
+  "x": "Vasodilation causes headache, hypotension, dizziness and flushing; reflex tachycardia rather than bradycardia may occur.",
+  "xa": "أعراضه الجانبية: صداع، هبوط ضغط، دوخة."
+ },
+ "4620": {
+  "x": "Documenting a dose not given is a medication error; report it per policy, notify the physician and monitor the patient.",
+  "xa": "توثيق دواء لم يُعطَ خطأ دوائي، بلّغ عنه وراقب المريض."
+ },
+ "4621": {
+  "x": "An unclear previous reaction should be clarified by obtaining the old records rather than guessing allergy or no allergy.",
+  "xa": "تواصل مع المستشفى السابق لمعرفة سبب الحكة بدل التخمين.",
+  "q": "During the pre-surgery checklist, a patient says she had itching after waking from a previous surgery but does not know the cause. What should the nurse do?"
+ },
+ "4624": {
+  "x": "After a medication error, assess the patient, notify the physician, document the facts in the chart and complete an incident (OVR) report.",
+  "xa": "عند الخطأ الدوائي اكتب تقرير حادثة (OVR) ووثّق وبلّغ الطبيب."
+ },
+ "4625": {
+  "x": "Dose and drip-rate calculations must be double-checked (independently verified for high-alert drugs) before giving; random dosing or patient preference is unsafe.",
+  "xa": "راجع الحساب مرتين دائماً قبل إعطاء الدواء.",
+  "o": [
+   "Double-check the calculation (independent double check for high-alert drugs)",
+   "Give dose randomly",
+   "Ask patient preference",
+   "Use the oral route only"
+  ]
+ },
+ "4628": {
+  "x": "If the dispensed medication differs from what was ordered, the pharmacist is contacted to clarify and correct the dispensing.",
+  "xa": "إذا الدواء المستلم مختلف عن المطلوب تواصل مع الصيدلي.",
+  "q": "Nurse receives medications from the pharmacy that differ from what was ordered. Who should be notified?",
+  "o": [
+   "Physician",
+   "Pharmacist",
+   "Supervisor",
+   "Patient"
+  ]
+ },
+ "4629": {
+  "x": "IV vancomycin is time-critical: it needs a long infusion and is scheduled around trough levels, so it is prioritized over routine oral drugs.",
+  "xa": "ابدأ بالفانكومايسين لأنه مضاد حيوي وريدي مرتبط بالوقت ومستوى الدواء."
+ },
+ "4630": {
+  "x": "Documenting before giving a medication violates policy and patient safety, so it should be reported to the supervisor.",
+  "xa": "التوثيق قبل إعطاء الدواء مخالفة، بلّغ المشرف."
+ },
+ "4631": {
+  "x": "Green leafy vegetables are high in vitamin K, which counteracts warfarin; intake should be kept consistent and not increased suddenly.",
+  "xa": "الخضار الورقية فيها فيتامين K يقلل مفعول الوارفارين."
+ },
+ "4632": {
+  "x": "Charting before administration is unsafe; the first step is to remind colleagues of the policy (document only after giving), escalating if it continues.",
+  "xa": "ذكّر الزملاء بالسياسة: التوثيق بعد إعطاء الدواء فقط."
+ },
+ "4635": {
+  "x": "2 mcg x 70 kg = 140 mcg/min = 8.4 mg/hr; concentration 400 mg/250 mL = 1.6 mg/mL; 8.4 ÷ 1.6 = 5.25 mL/hr.",
+  "xa": "8.4 ÷ 1.6 = 5.25 mL/hr.",
+  "q": "A patient weighing 70 kg is ordered a medication at 2 mcg/kg/min. The available solution is 400 mg in 250 mL. The nurse calculated the dose as 8.4 mg/hr. At how many mL/hr should the infusion pump be set?",
+  "o": [
+   "52.5 mL/hr",
+   "5.25 mL/hr",
+   "0.4 mL/hr",
+   "4.2 mL/hr"
+  ]
+ },
+ "4637": {
+  "x": "Opioids depress the brainstem respiratory center, so respiratory depression is their most serious effect.",
+  "xa": "المورفين وأمثاله يثبطون التنفس (Respiratory depression)."
+ },
+ "4638": {
+  "x": "1 g = 1000 mg; 1000 ÷ 250 = 4 tablets.",
+  "xa": "1 g = 1000 mg، إذن 1000 ÷ 250 = 4 حبات.",
+  "o": [
+   "2 tablets",
+   "4 tablets",
+   "6 tablets",
+   "8 tablets"
+  ]
+ },
+ "4639": {
+  "x": "40 mg ÷ 20 mg x 2 mL = 4 mL.",
+  "xa": "40 ÷ 20 × 2 = 4 mL."
+ },
+ "4640": {
+  "x": "Regulators such as SFDA and MOH set standards to ensure quality and safety of healthcare, not profit or marketing.",
+  "xa": "هيئة الغذاء والدواء ووزارة الصحة هدفهم جودة وسلامة الخدمات الصحية."
+ },
+ "4643": {
+  "x": "1 g = 1000 mg; 1000 ÷ 250 = 4 tablets.",
+  "xa": "1000 ÷ 250 = 4 حبات.",
+  "o": [
+   "Give 1 tablet",
+   "Give 4 tablets",
+   "Give 2 tablets",
+   "Call pharmacy"
+  ]
+ },
+ "4647": {
+  "x": "NSAIDs and aspirin irritate the stomach and can reactivate peptic ulcers; acetaminophen relieves joint pain without GI bleeding risk.",
+  "xa": "مريض القرحة يُعطى Paracetamol وليس الأسبرين أو NSAIDs."
+ },
+ "4648": {
+  "x": "Explaining side effects directly allows the nurse to check understanding and answer questions; written material supports but does not replace teaching.",
+  "xa": "اشرح الأعراض الجانبية للمريض شفهياً وتأكد من فهمه.",
+  "o": [
+   "Give written instructions only",
+   "Refer patient to leaflet",
+   "Discuss and explain verbally, supported by written information",
+   "Ask patient to search online"
+  ]
+ },
+ "4650": {
+  "x": "Abrupt benzodiazepine withdrawal can cause seizures, so the nurse supports the decision and plans a gradual medically supervised taper.",
+  "xa": "لا يوقف البنزوديازيبين فجأة، يكون التوقيف تدريجياً مع الطبيب."
+ },
+ "4651": {
+  "x": "RR 8 indicates respiratory depression; morphine is held and the physician notified (naloxone may be needed).",
+  "xa": "التنفس 8 = لا تعطِ المورفين وبلّغ الطبيب."
+ },
+ "4656": {
+  "x": "For a routine (non-time-critical) dose, letting a sleep-deprived patient rest and giving the medication shortly after is acceptable within policy.",
+  "xa": "إذا الدواء غير مستعجل خلِّ المريض ينام وأعطه الدواء لاحقاً."
+ },
+ "4657": {
+  "x": "Discarding all prescribed medications after discharge is medication non-adherence (non-compliance), not self-neglect.",
+  "xa": "رمي الأدوية وعدم أخذها يسمى عدم الالتزام بالعلاج (Non-adherence).",
+  "a": 0,
+  "o": [
+   "Medication non-adherence (non-compliance)",
+   "Self-neglect",
+   "Drug allergy",
+   "Substance dependence"
+  ]
+ },
+ "4658": {
+  "x": "Vitamin B12 deficiency causes peripheral neuropathy with numbness and tingling, so B12 is given; folic acid does not correct nerve damage.",
+  "xa": "تنميل اليدين من نقص فيتامين B12."
+ },
+ "4660": {
+  "x": "Magnesium sulfate is the drug of choice to prevent and control seizures in pre-eclampsia/eclampsia.",
+  "xa": "المغنيسيوم سلفات لمنع التشنجات في تسمم الحمل (Eclampsia)."
+ },
+ "4663": {
+  "x": "Before any NGT medication, confirm tube placement; then crush suitable tablets, dissolve and flush.",
+  "xa": "تأكد من مكان أنبوب الأنف المعدي (NGT) قبل إعطاء الدواء."
+ },
+ "4664": {
+  "x": "Taking the antihypertensive at bedtime lessens the effect of postural drops during the day; also advise rising slowly.",
+  "xa": "خذ دواء الضغط قبل النوم وقم ببطء لتجنب الدوخة."
+ },
+ "4665": {
+  "x": "Respiratory depression is the most dangerous effect of morphine, so respiratory rate is monitored first.",
+  "xa": "مع المورفين راقب معدل التنفس أولاً."
+ },
+ "4673": {
+  "x": "Digoxin is held if the apical pulse is below 60 in adults, and the physician is notified.",
+  "xa": "إذا النبض أقل من 60 لا تعطِ الديجوكسين."
+ },
+ "4674": {
+  "x": "Morphine causes vasodilation and orthostatic hypotension, so dizziness should prompt a blood pressure check.",
+  "xa": "الدوخة بعد المورفين تعني افحص ضغط الدم."
+ },
+ "4675": {
+  "x": "Dyspnea after penicillin suggests anaphylaxis; the nurse calls for immediate medical help since epinephrine is needed, while supporting the airway.",
+  "xa": "ضيق التنفس بعد البنسلين علامة حساسية شديدة، بلّغ الطبيب فوراً."
+ },
+ "4676": {
+  "x": "With an allergic reaction to an IV drug, stop the infusion immediately, keep the line open with saline, and notify the physician.",
+  "xa": "عند الحساسية من دواء وريدي أوقفه فوراً."
+ },
+ "4677": {
+  "x": "Tachycardia with hypomagnesemia raises the risk of digoxin toxicity and arrhythmias, so the physician must be informed before proceeding.",
+  "xa": "نقص المغنيسيوم يزيد سمية الديجوكسين، بلّغ الطبيب.",
+  "o": [
+   "Give digoxin",
+   "Withhold digoxin",
+   "Inform the physician",
+   "Increase digoxin dose"
+  ]
+ },
+ "4678": {
+  "x": "Heparin is monitored with aPTT; PT/INR monitors warfarin.",
+  "xa": "الهيبارين يُراقب بـ aPTT، والوارفارين بـ PT/INR."
+ },
+ "4680": {
+  "x": "Cultures are obtained before the first antibiotic dose so the results are not falsified by the drug.",
+  "xa": "خذ عينة المزرعة (culture) قبل إعطاء المضاد الحيوي."
+ },
+ "4681": {
+  "x": "Antimalarials such as hydroxychloroquine/quinine can cause tinnitus and ototoxicity (cinchonism), which should be reported.",
+  "xa": "أدوية الملاريا قد تسبب طنين الأذن (Tinnitus).",
+  "q": "Patient takes an antimalarial medication (e.g., hydroxychloroquine) for a rheumatic disease. What should the nurse note?"
+ },
+ "4683": {
+  "x": "Self-treating with antibiotics reflects a lack of knowledge about proper antibiotic use and resistance.",
+  "xa": "استخدام المضاد الحيوي بدون وصفة = نقص المعرفة (Knowledge deficit)."
+ },
+ "4684": {
+  "x": "Headache is a common expected side effect of nitroglycerin from cerebral vasodilation, not an allergy.",
+  "xa": "الصداع عرض جانبي شائع للنيتروجلسرين."
+ },
+ "4685": {
+  "x": "Itching after an antibiotic is an immune-mediated hypersensitivity (allergic) reaction.",
+  "xa": "الحكة بعد المضاد الحيوي حساسية (Allergy)."
+ },
+ "4687": {
+  "x": "Safe range = 6-7 mg/kg/day x 24 kg = 144-168 mg/day; divided every 8 hours = 48-56 mg per dose, so 50 mg is appropriate.",
+  "xa": "24 × 6-7 = 144-168 mg باليوم ÷ 3 = تقريباً 50 mg للجرعة.",
+  "q": "A child weighs 24 kg. The safe dose of a drug is 6-7 mg/kg/day divided every 8 hours. Which dose is appropriate?",
+  "o": [
+   "0.5 g",
+   "50 mg",
+   "0.4 mg",
+   "5 mg"
+  ]
+ },
+ "4690": {
+  "x": "A confused patient cannot be forced or argued with, as this increases agitation; the nurse respects the refusal, documents it, informs the physician and may reapproach later.",
+  "xa": "لا تجبر مريض الزهايمر، وثّق الرفض وبلّغ الطبيب وحاول لاحقاً.",
+  "a": 2
+ },
+ "4691": {
+  "x": "The first priority in DKA is fluid replacement with IV 0.9% saline, followed by insulin and potassium according to levels.",
+  "xa": "أول تدخل في DKA هو السوائل الوريدية (Normal saline).",
+  "q": "Patient with DKA – first nursing intervention?",
+  "o": [
+   "Start IV fluids (0.9% normal saline)",
+   "Give insulin first",
+   "Monitor glucose",
+   "Start potassium"
+  ]
+ },
+ "4693": {
+  "x": "The nurse explains that medications need professional assessment and prescription, and AI advice is not a substitute for medical care.",
+  "xa": "اشرح للمريض أن الدواء يحتاج طبيب ولا يعتمد على الذكاء الاصطناعي."
+ },
+ "4695": {
+  "x": "Atropine is the first-line drug for symptomatic bradycardia; adenosine treats SVT.",
+  "xa": "علاج بطء القلب (Bradycardia) هو Atropine."
+ },
+ "4697": {
+  "x": "Cystic fibrosis blocks pancreatic enzyme release, so pancreatic enzymes are given with every meal and snack to aid digestion.",
+  "xa": "مريض التليف الكيسي يأخذ إنزيمات البنكرياس مع كل وجبة.",
+  "q": "Patient with cystic fibrosis – correct intervention:",
+  "o": [
+   "Administer pancreatic enzymes with each meal and snack",
+   "Give antidiarrheal medications",
+   "Reduce calcium",
+   "Restrict fluids"
+  ]
+ },
+ "4701": {
+  "x": "After a first antibiotic dose, the patient is observed about 30 minutes for allergic reaction before leaving.",
+  "xa": "راقب المريض 30 دقيقة بعد المضاد الحيوي قبل الخروج."
+ },
+ "4707": {
+  "x": "25 kg x 12 = 300 mg/day; TID = 100 mg/dose; 100 ÷ 125 x 5 = 4 mL TID.",
+  "xa": "300 ÷ 3 = 100 mg = 4 mL ثلاث مرات يومياً."
+ },
+ "4708": {
+  "x": "15 kg x 10 = 150 mg/day; BID = 75 mg/dose; 75 ÷ 125 x 5 = 3 mL BID.",
+  "xa": "150 ÷ 2 = 75 mg = 3 mL مرتين يومياً."
+ },
+ "4709": {
+  "x": "25 x 12 = 300 mg/day ÷ 3 = 100 mg/dose = 4 mL of 125 mg/5 mL, given TID.",
+  "xa": "الجرعة 4 mL ثلاث مرات يومياً."
+ },
+ "4711": {
+  "x": "Pharmacodynamics is what the drug does to the body (mechanism and effects); pharmacokinetics is what the body does to the drug.",
+  "xa": "Pharmacodynamics = تأثير الدواء على الجسم."
+ },
+ "4713": {
+  "x": "3 mg x 13 kg = 39 mg; 50 mg/2 mL = 25 mg/mL; 39 ÷ 25 = 1.56 mL per dose.",
+  "xa": "39 ÷ 25 = 1.56 mL للجرعة.",
+  "o": [
+   "1.2 mL",
+   "1.56 mL",
+   "2 mL",
+   "5 mL"
+  ]
+ },
+ "4716": {
+  "x": "Complex pain with opioid tolerance needs a coordinated, multidisciplinary individualized plan rather than a single intervention.",
+  "xa": "اجمع الفريق الصحي لعمل خطة ألم خاصة بالمريض."
+ },
+ "4721": {
+  "x": "After a tocolytic, placing the woman on her left side improves uteroplacental blood flow and helps reduce uterine activity, alongside ongoing monitoring.",
+  "xa": "بعد دواء إيقاف الطلق (Tocolytic) نوّمها على جنبها الأيسر.",
+  "q": "What is the next step after giving a tocolytic drug (to stop contractions)?"
+ },
+ "4725": {
+  "x": "Normal 2-hour postprandial glucose is below 140 mg/dL; below 70 mg/dL is hypoglycemia.",
+  "xa": "السكر الطبيعي بعد الأكل بساعتين أقل من 140 mg/dL.",
+  "q": "What is the normal range for adult blood glucose (non-fasting)?"
+ },
+ "4726": {
+  "x": "Acute MI care focuses on reducing myocardial oxygen demand (oxygen if hypoxic, nitrates, aspirin, morphine) and rapid reperfusion; delaying treatment loses myocardium.",
+  "xa": "في الجلطة القلبية أعطِ MONA وجهّز لفتح الشريان بسرعة.",
+  "q": "What is the primary nursing intervention for a patient with acute myocardial infarction (MI)?"
+ },
+ "4727": {
+  "x": "DKA is treated with IV fluids and IV regular insulin infusion, with potassium monitoring.",
+  "xa": "علاج DKA: سوائل وريدية وإنسولين وريدي.",
+  "q": "What is the primary nursing intervention for a patient with diabetic ketoacidosis (DKA)?"
+ },
+ "4728": {
+  "x": "Dehydration from gastroenteritis is corrected with fluid replacement; IV fluids for significant dehydration, while antidiarrheals may retain pathogens.",
+  "xa": "علاج الجفاف من النزلة المعوية هو السوائل الوريدية.",
+  "q": "What is the primary nursing intervention for a patient with acute gastroenteritis and dehydration?"
+ },
+ "4729": {
+  "x": "Normal adult total serum calcium is about 8.5-10.5 mg/dL.",
+  "xa": "الكالسيوم الطبيعي 8.5-10.5 mg/dL.",
+  "a": 1,
+  "q": "What is the normal range for adult serum calcium levels?",
+  "o": [
+   "6.0-7.5 mg/dL",
+   "8.5-10.5 mg/dL",
+   "11.0-13.0 mg/dL",
+   "12.0-14.0 mg/dL"
+  ]
+ },
+ "4730": {
+  "x": "A dry, persistent cough (from bradykinin build-up) is the most common ACE inhibitor side effect; angioedema is rare but serious.",
+  "xa": "أشهر عرض جانبي لـ ACE inhibitors هو الكحة الجافة.",
+  "q": "What is the most common adverse effect of ACE inhibitors (e.g., Lisinopril)?"
+ },
+ "4731": {
+  "x": "Normal adult serum creatinine is about 0.6-1.2 mg/dL; higher values suggest impaired kidney function.",
+  "xa": "الكرياتينين الطبيعي 0.6-1.2 mg/dL.",
+  "q": "What is the normal range for adult serum creatinine?",
+  "o": [
+   "0.1-0.4 mg/dL",
+   "0.6-1.2 mg/dL",
+   "2.0-3.0 mg/dL",
+   "Above 3.0 mg/dL"
+  ]
+ },
+ "4734": {
+  "x": "Type 1 DM is autoimmune beta-cell destruction requiring insulin, while Type 2 is insulin resistance with progressive deficiency, linked to lifestyle.",
+  "xa": "السكري النوع الأول مناعي (تدمير خلايا بيتا)، والنوع الثاني مقاومة للإنسولين.",
+  "q": "What is the main difference between Type 1 and Type 2 Diabetes Mellitus?"
+ },
+ "4735": {
+  "x": "Frequent watery stools in an elderly patient on prolonged antibiotics suggest C. difficile; the first action is contact precautions to prevent spread, then notify the physician and send a stool specimen.",
+  "xa": "الإسهال مع المضاد الحيوي قد يكون C. diff، أول شيء عزل تلامسي (Contact precautions).",
+  "q": "A 90-year-old client has been confined to the unit for two weeks and receiving antibiotics for more than a week. He reports frequent watery stools. Which action will you take first?",
+  "o": [
+   "Place the client on contact precautions",
+   "Educate the client about correct hand washing",
+   "Notify the physician about the loose stools",
+   "Get stool specimens for culture"
+  ]
+ }
+}

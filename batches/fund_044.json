@@ -1,0 +1,415 @@
+{
+ "4834": {
+  "a": 0,
+  "o": [
+   "High-alert (high-risk) medications",
+   "Alerting medications",
+   "Critical medications",
+   "Controlled substances"
+  ],
+  "x": "High-alert (high-risk) medications such as insulin, heparin, opioids and concentrated potassium carry a heightened risk of serious harm when misused, so they need extra checks and monitoring. Controlled substances is a legal category about abuse potential, not error risk.",
+  "xa": "الأدوية التي تحتاج انتباه ومراقبة خاصة اسمها High-alert medications مثل الإنسولين والهيبارين."
+ },
+ "4835": {
+  "x": "Injecting insulin repeatedly into the same spot damages fatty tissue (lipohypertrophy or lipoatrophy), which also makes absorption unpredictable; rotating sites prevents this.",
+  "xa": "تغيير مكان حقنة الإنسولين يمنع تلف الدهون تحت الجلد (Lipodystrophy)."
+ },
+ "4836": {
+  "x": "Eye drops go into the lower conjunctival sac with the lower lid gently pulled down; dropping onto the cornea causes discomfort and blinking, and the inner canthus is pressed afterward, not dropped into.",
+  "xa": "قطرة العين توضع في الكيس الملتحمي السفلي (Conjunctival sac) وليس على القرنية."
+ },
+ "4837": {
+  "x": "Regular (short-acting) insulin begins to act in about 30-60 minutes, peaks in 2-4 hours and lasts 6-8 hours; a 15-minute onset belongs to rapid-acting insulins like lispro.",
+  "xa": "الإنسولين العادي (Regular) يبدأ مفعوله خلال 30-60 دقيقة تقريباً."
+ },
+ "4838": {
+  "x": "Naloxone reverses opioids, and fentanyl is the only opioid listed; acetaminophen is reversed by acetylcysteine, diazepam by flumazenil and digoxin by Digibind.",
+  "xa": "النالوكسون (Naloxone) ترياق للأفيونات مثل الفنتانيل."
+ },
+ "4839": {
+  "x": "In burns, urine output should be at least 0.5 mL/kg/hr (about 30-50 mL/hr in adults); 20 mL/hr signals inadequate fluid resuscitation with hypovolemia and poor renal perfusion.",
+  "xa": "بول 20 مل/ساعة عند مريض الحروق يدل على جفاف ونقص حجم الدم ويحتاج سوائل أكثر."
+ },
+ "4841": {
+  "x": "TPN must never be sped up to catch up because the high glucose load can cause hyperglycemia and fluid overload; keep the prescribed rate, document, and notify the provider if needed.",
+  "xa": "لا نسرّع محلول TPN لتعويض التأخير؛ نكمل بنفس السرعة ونوثق ونبلغ الطبيب."
+ },
+ "4842": {
+  "x": "Flushing the line with normal saline before and after the IV push clears the incompatible primary solution from the tubing so the drug never mixes with it; sterile water is not used for flushing.",
+  "xa": "إذا الدواء غير متوافق مع المحلول نغسل الخط بمحلول ملحي (Normal saline) قبل وبعد الحقنة."
+ },
+ "4844": {
+  "x": "On an allergy alert the nurse first holds the drug and verifies the allergy in the patient's record and per protocol, then contacts the prescriber for an alternative; giving it slowly is never acceptable.",
+  "xa": "عند تنبيه حساسية نوقف الدواء ونتحقق من سجل المريض والبروتوكول أولاً ثم نبلغ الطبيب."
+ },
+ "4845": {
+  "x": "The first step is to hold the antibiotic and confirm the allergy by checking the record and allergy protocol, then notify the prescriber; giving a known allergen, even slowly, risks anaphylaxis.",
+  "xa": "أول خطوة عند تنبيه الحساسية: نتحقق من سجل المريض ولا نعطي الدواء."
+ },
+ "4846": {
+  "x": "A respiratory rate of 8/min after morphine indicates opioid-induced respiratory depression, which is reversed by naloxone; flumazenil reverses benzodiazepines, and midazolam would worsen depression.",
+  "xa": "هبوط التنفس بعد المورفين علاجه النالوكسون (Narcan)."
+ },
+ "4847": {
+  "x": "Albuterol is a beta-2 agonist that also stimulates beta-1 receptors, commonly causing tremors, nervousness and tachycardia rather than bradycardia or hypotension.",
+  "xa": "الألبوتيرول (Albuterol) يسبب رجفة وتسارع ضربات القلب."
+ },
+ "4848": {
+  "x": "Morphine depresses respiration and releases histamine, which can trigger bronchospasm, so it is avoided in asthma; it is commonly used for MI pain and renal colic.",
+  "xa": "نتجنب المورفين في مريض الربو لأنه يثبط التنفس ويسبب تضيق الشعب."
+ },
+ "4849": {
+  "x": "Digoxin slows the heart, so the apical pulse is counted for a full minute and the dose is held if it is below 60 beats/min in an adult.",
+  "xa": "نوقف الديجوكسين إذا النبض أقل من 60 عند البالغ."
+ },
+ "4850": {
+  "x": "Unfractionated heparin is monitored with the aPTT (target about 1.5-2.5 times control); PT/INR is used for warfarin, and platelets are checked for HIT but are not the main dosing lab.",
+  "xa": "الهيبارين نراقب له تحليل aPTT، والوارفارين نراقب له INR."
+ },
+ "4851": {
+  "x": "Adults under 65 with chronic illnesses (e.g., heart, lung disease, diabetes) or smoking are advised to receive a pneumococcal vaccine dose; influenza is given yearly, not as a single dose.",
+  "xa": "لقاح المكورات الرئوية (Pneumococcal) يُعطى جرعة واحدة قبل 65 لمن عنده أمراض مزمنة."
+ },
+ "4853": {
+  "x": "Rate = (1,000 mL x 20 gtt/mL) / 600 min = 33.3, so about 33 gtt/min.",
+  "xa": "1000 × 20 ÷ 600 دقيقة = 33 نقطة/دقيقة."
+ },
+ "4854": {
+  "x": "(40 mg / 20 mg) x 2 mL = 4 mL.",
+  "xa": "40 ÷ 20 × 2 = 4 مل."
+ },
+ "4855": {
+  "x": "(750 mg / 250 mg) x 5 mL = 15 mL.",
+  "xa": "750 ÷ 250 × 5 = 15 مل."
+ },
+ "4856": {
+  "o": [
+   "0.25 mL",
+   "0.5 mL",
+   "1 mL",
+   "2 mL"
+  ],
+  "x": "(5,000 units / 10,000 units) x 1 mL = 0.5 mL, which suits a subcutaneous injection volume.",
+  "xa": "5000 ÷ 10000 × 1 = 0.5 مل."
+ },
+ "4857": {
+  "x": "1 g equals 1,000 mg, and 1,000 mg / 500 mg per tablet = 2 tablets.",
+  "xa": "1 جرام = 1000 ملجم ÷ 500 = حبتين."
+ },
+ "4858": {
+  "x": "(400 mg / 500 mg) x 5 mL = 4 mL.",
+  "xa": "400 ÷ 500 × 5 = 4 مل."
+ },
+ "4859": {
+  "x": "Pain felt in the missing limb after amputation is phantom limb pain, a real neurological sensation; the nurse explains it and teaches coping strategies rather than dismissing it or prescribing, which is outside the nursing role.",
+  "xa": "الألم في الطرف المبتور اسمه ألم الطرف الوهمي (Phantom pain) ونشرحه للمريض ونعلمه التعامل معه."
+ },
+ "4864": {
+  "x": "A pharmacy warning must be taken seriously: the nurse holds the dose and verifies the allergy history with the patient and records before giving it, then clarifies with the prescriber if needed.",
+  "xa": "إذا الصيدلية نبهت عن حساسية نتحقق من تاريخ الحساسية قبل إعطاء الدواء."
+ },
+ "4865": {
+  "a": 0,
+  "x": "0.125 mg / 0.5 mg = 0.25, so the patient receives one quarter of a tablet.",
+  "xa": "0.125 ÷ 0.5 = ربع حبة."
+ },
+ "4866": {
+  "a": 0,
+  "o": [
+   "Give 4 tablets (1 g) per dose",
+   "Give 250 mg four times daily (QID)",
+   "Give 500 mg twice daily",
+   "Wait for the correct strength"
+  ],
+  "x": "1 g = 1,000 mg, and 1,000 / 250 = 4 tablets given together as one dose; the nurse cannot change the dose or frequency (e.g., 250 mg QID) without a new order.",
+  "xa": "1 جرام ÷ 250 ملجم = 4 حبات في الجرعة الواحدة، ولا نغير توقيت الجرعة بدون أمر."
+ },
+ "4867": {
+  "o": [
+   "10 gtt/min",
+   "16 gtt/min",
+   "20 gtt/min",
+   "31 gtt/min"
+  ],
+  "x": "(250 mL x 15 gtt/mL) / 240 min = 15.6, rounded to 16 gtt/min.",
+  "xa": "250 × 15 ÷ 240 دقيقة = 16 نقطة/دقيقة تقريباً."
+ },
+ "4868": {
+  "a": 3,
+  "x": "(400 mL x 15 gtt/mL) / 240 min = 6,000 / 240 = 25 gtt/min.",
+  "xa": "400 × 15 ÷ 240 = 25 نقطة/دقيقة."
+ },
+ "4869": {
+  "o": [
+   "0.77 mg",
+   "7.7 mg",
+   "77 mg",
+   "770 mg"
+  ],
+  "x": "0.1 mg/kg x 77 kg = 7.7 mg.",
+  "xa": "0.1 × 77 = 7.7 ملجم."
+ },
+ "4870": {
+  "x": "Working out how much of an available drug concentration delivers an ordered dose is a dosage (drug dose/volume) calculation; the other options are unrelated physiological measurements.",
+  "xa": "حساب كمية الدواء من التركيز المتوفر اسمه حساب الجرعة (Dosage calculation)."
+ },
+ "4871": {
+  "o": [
+   "2.5 mL",
+   "5 mL",
+   "10 mL",
+   "20 mL"
+  ],
+  "x": "(250 mg / 125 mg) x 5 mL = 10 mL.",
+  "xa": "250 ÷ 125 × 5 = 10 مل."
+ },
+ "4872": {
+  "o": [
+   "0.15 g",
+   "1.5 g",
+   "15 g",
+   "150 g"
+  ],
+  "x": "Divide milligrams by 1,000 to get grams: 1,500 mg = 1.5 g.",
+  "xa": "1500 ملجم ÷ 1000 = 1.5 جرام."
+ },
+ "4873": {
+  "x": "(40 mg / 10 mg) x 1 mL = 4 mL, and a STAT order means it is given immediately.",
+  "xa": "40 ÷ 10 = 4 مل وتعطى فوراً لأن الأمر STAT."
+ },
+ "4875": {
+  "x": "1 g = 1,000 mg, so 1,000 / 500 = 2 tablets per dose, given twice daily.",
+  "xa": "1 جرام ÷ 500 ملجم = حبتين في كل جرعة."
+ },
+ "4877": {
+  "x": "Albuterol is a short-acting beta-2 agonist that opens the airways within minutes, making it the rescue inhaler; budesonide, salmeterol and montelukast are long-term controllers.",
+  "xa": "بخاخ الإنقاذ (Rescue) في الربو هو الألبوتيرول (Albuterol)."
+ },
+ "4878": {
+  "x": "Measles-containing vaccines commonly cause mild fever and local soreness or swelling, sometimes a mild rash a week or so later; very high fever and severe immediate rash are not typical.",
+  "xa": "الآثار الشائعة للقاح الحصبة: حرارة خفيفة وتورم مكان الإبرة."
+ },
+ "4879": {
+  "o": [
+   "0.1 mg",
+   "1 mg",
+   "5 mg",
+   "10 mg"
+  ],
+  "x": "Term newborns routinely receive 1 mg of vitamin K IM to prevent vitamin K deficiency bleeding; preterm infants may get 0.5 mg.",
+  "xa": "جرعة فيتامين K للمولود 1 ملجم عضل."
+ },
+ "4880": {
+  "q": "A child weighing 15 kg is ordered amoxicillin 40 mg/kg/day, divided every 8 hours. How many mg should the child receive per dose?",
+  "x": "Daily dose = 40 x 15 = 600 mg; every 8 hours means 3 doses, so 600 / 3 = 200 mg per dose.",
+  "xa": "40 × 15 = 600 ملجم يومياً ÷ 3 جرعات = 200 ملجم للجرعة."
+ },
+ "4883": {
+  "x": "When information conflicts, the nurse holds the medication, clarifies the allergy history with the patient, documents it, and resolves it with the prescriber before giving anything.",
+  "xa": "عند اختلاف الأطباء عن الحساسية نسأل المريض ونوثق ثم نوضح مع الطبيب قبل إعطاء الدواء."
+ },
+ "4884": {
+  "x": "The drop factor (gtt/mL) of the tubing converts an ordered volume per time into drops per minute for gravity infusions.",
+  "xa": "معامل التنقيط (Drop factor) يستخدم لحساب سرعة المحلول بالنقطة/دقيقة."
+ },
+ "4887": {
+  "x": "A CDSS supports, but does not replace, clinical judgment by giving alerts for allergies, interactions and dosing errors at the point of care.",
+  "xa": "نظام دعم القرار (CDSS) ينبه عن الحساسية وأخطاء الأدوية ولا يلغي حكم الممرضة."
+ },
+ "4888": {
+  "x": "The formula (desired dose / dose on hand) x volume gives the amount to give; the question omits the actual figures, and the keyed answer is 10 mL (e.g., 500 mg ordered of 250 mg/5 mL).",
+  "xa": "قانون الجرعة: المطلوب ÷ المتوفر × الحجم."
+ },
+ "4890": {
+  "q": "A male patient's digoxin level is 2.6 ng/mL (normal 0.8-2 ng/mL). Which nursing action is most important?",
+  "o": [
+   "Notify the physician",
+   "Check previous vital signs of the patient",
+   "Withhold the next dose",
+   "Administer the scheduled dose of medication"
+  ],
+  "x": "A level of 2.6 ng/mL is in the toxic range, so the priority is to withhold the next dose to prevent further toxicity, then assess the apical pulse and notify the physician.",
+  "xa": "مستوى الديجوكسين 2.6 سام، فأهم إجراء إيقاف الجرعة القادمة ثم إبلاغ الطبيب."
+ },
+ "4891": {
+  "x": "Warfarin therapy is monitored with the INR (usual target 2-3); PTT is for heparin.",
+  "xa": "الوارفارين نراقب له INR."
+ },
+ "4892": {
+  "x": "Warfarin blocks vitamin K-dependent clotting factors, so vitamin K reverses it; protamine sulfate reverses heparin.",
+  "xa": "ترياق الوارفارين فيتامين K، وترياق الهيبارين Protamine."
+ },
+ "4893": {
+  "x": "Calcium in milk and dairy binds antibiotics such as tetracyclines and fluoroquinolones, reducing their absorption; they should be taken apart from dairy.",
+  "xa": "الحليب يقلل امتصاص بعض المضادات مثل Tetracycline."
+ },
+ "4895": {
+  "x": "Digoxin slows conduction, and toxicity causes bradycardia and arrhythmias such as heart block, plus nausea and visual changes; hypokalemia, not hyperkalemia, increases the risk.",
+  "xa": "من مضاعفات الديجوكسين بطء القلب واضطراب النظم."
+ },
+ "4896": {
+  "x": "A black box (boxed) warning is the strongest FDA warning, alerting prescribers to serious or life-threatening adverse reactions.",
+  "xa": "تحذير الصندوق الأسود (Black box) ينبه عن آثار جانبية خطيرة."
+ },
+ "4897": {
+  "x": "HS stands for hora somni, meaning at bedtime (hour of sleep).",
+  "xa": "HS تعني وقت النوم."
+ },
+ "4904": {
+  "x": "Flumazenil reverses benzodiazepines abruptly and can precipitate seizures, especially in long-term benzodiazepine users or after mixed overdoses.",
+  "xa": "الفلومازينيل (Flumazenil) ممكن يسبب تشنجات."
+ },
+ "4905": {
+  "x": "Quinidine toxicity (cinchonism) commonly begins with tinnitus, along with headache, vertigo and blurred vision.",
+  "xa": "أول علامة لتسمم الكينيدين طنين الأذن (Tinnitus)."
+ },
+ "4906": {
+  "x": "Routine scheduled medications are generally considered on time if given within 30 minutes before or after the scheduled time, per most hospital policies.",
+  "xa": "الوقت المسموح لإعطاء الدواء 30 دقيقة قبل أو بعد الموعد."
+ },
+ "4907": {
+  "x": "There is no specific antidote for salicylates; sodium bicarbonate alkalinizes the blood and urine to speed aspirin excretion and correct acidosis.",
+  "xa": "علاج تسمم الأسبرين بيكربونات الصوديوم (Sodium bicarbonate)."
+ },
+ "4908": {
+  "x": "Phentolamine, an alpha-blocker, is infiltrated into the site to reverse the intense vasoconstriction from norepinephrine extravasation and prevent tissue necrosis.",
+  "xa": "ترياق تسرب النورأدرينالين هو Phentolamine."
+ },
+ "4909": {
+  "x": "Naloxone is an opioid antagonist that reverses opioid effects such as respiratory depression; flumazenil is for benzodiazepines.",
+  "xa": "ترياق الأفيونات هو النالوكسون (Naloxone)."
+ },
+ "4911": {
+  "x": "Insulin is routinely given subcutaneously for steady absorption; IV is reserved for regular insulin in emergencies, and oral insulin is destroyed by digestion.",
+  "xa": "الإنسولين يعطى تحت الجلد (Subcutaneous)."
+ },
+ "4912": {
+  "x": "Psychomotor skills are best learned through direct hands-on teaching followed by return demonstration, which confirms the patient can perform the injection correctly.",
+  "xa": "أفضل طريقة لتعليم حقن الإنسولين: تطبيق عملي مع إعادة العرض من المريض (Return demonstration)."
+ },
+ "4916": {
+  "x": "Newborns receive 1 mg vitamin K IM in the vastus lateralis, the preferred infant IM site because the deltoid is underdeveloped.",
+  "xa": "فيتامين K للمولود 1 ملجم في عضلة الفخذ (Vastus lateralis)."
+ },
+ "4917": {
+  "x": "Sublingual nitroglycerin is absorbed rapidly through the oral mucosa and bypasses first-pass liver metabolism, relieving chest pain within minutes.",
+  "xa": "النيتروجلسرين في ألم الصدر يعطى تحت اللسان (Sublingual)."
+ },
+ "4918": {
+  "x": "Insulin is normally injected into subcutaneous fat for predictable absorption; IM and intradermal routes are not used routinely.",
+  "xa": "طريق الإنسولين المعتاد تحت الجلد (SC)."
+ },
+ "4919": {
+  "x": "MRSA resists beta-lactams such as penicillin and amoxicillin, so IV vancomycin is the drug of choice for serious infections.",
+  "xa": "علاج MRSA هو الفانكومايسين (Vancomycin)."
+ },
+ "4920": {
+  "x": "Tinnitus is the earliest sign of quinidine toxicity (cinchonism), often with headache and dizziness.",
+  "xa": "أول علامة لتسمم الكينيدين طنين الأذن."
+ },
+ "4921": {
+  "x": "Repeated transfusions in thalassemia major cause iron overload, so adherence to iron chelation therapy (e.g., deferoxamine, deferasirox) is the key teaching point.",
+  "xa": "مريض الثلاسيميا الكبرى يحتاج الالتزام بعلاج إزالة الحديد (Iron chelation)."
+ },
+ "4922": {
+  "a": 1,
+  "q": "After severe hypoglycemia is treated with IV dextrose, a maintenance dextrose infusion is continued to keep blood glucose at about which level?",
+  "x": "After the IV dextrose bolus, a maintenance dextrose infusion aims to keep blood glucose around 100 mg/dL or higher to prevent a repeat drop; 200-300 mg/dL would be unnecessary hyperglycemia.",
+  "xa": "بعد علاج هبوط السكر نحافظ على السكر حوالي 100 ملجم/دل بمحلول جلوكوز."
+ },
+ "4923": {
+  "x": "Nitroglycerin dilates veins and coronary arteries, lowering myocardial oxygen demand and relieving angina quickly.",
+  "xa": "علاج الذبحة الصدرية النيتروجلسرين (Nitroglycerin)."
+ },
+ "4924": {
+  "x": "Vancomycin remains the drug of choice for MRSA, which resists penicillin and amoxicillin.",
+  "xa": "دواء MRSA هو Vancomycin."
+ },
+ "4925": {
+  "x": "Penicillin G (benzathine penicillin IM) is the treatment of choice for all stages of syphilis.",
+  "xa": "علاج الزهري البنسلين (Penicillin)."
+ },
+ "4932": {
+  "o": [
+   "Urine output",
+   "Blood pressure every 4 hours",
+   "Heart rate (apical pulse)",
+   "Cold hands"
+  ],
+  "x": "Before digoxin the apical pulse is counted for one full minute, and the dose is held if it is below 60 in adults because digoxin slows the heart.",
+  "xa": "قبل الديجوكسين نقيس النبض القمي دقيقة كاملة."
+ },
+ "4933": {
+  "o": [
+   "Sublingual",
+   "Oral",
+   "Intramuscular",
+   "Intravenous"
+  ],
+  "x": "Sublingual nitroglycerin acts within minutes and avoids first-pass metabolism, making it the preferred route for acute angina.",
+  "xa": "الطريق المفضل للنيتروجلسرين تحت اللسان."
+ },
+ "4934": {
+  "x": "Nitroglycerin is a vasodilator that reduces preload and dilates coronary vessels, decreasing cardiac workload and relieving angina.",
+  "xa": "النيتروجلسرين يوسع الأوعية الدموية ويخفف ألم الذبحة."
+ },
+ "4935": {
+  "q": "What is the primary role of the nurse in medication administration?",
+  "o": [
+   "Check the order and concentration",
+   "Prescribe medications",
+   "Perform surgery",
+   "Diagnose disease"
+  ],
+  "x": "In medication administration the nurse verifies the order and checks the drug, dose and concentration (the rights of medication administration); prescribing, surgery and diagnosis belong to physicians.",
+  "xa": "دور الممرضة في إعطاء الدواء التأكد من الأمر والتركيز والجرعة."
+ },
+ "4937": {
+  "x": "A black box warning is the FDA's strongest label warning, alerting clinicians to serious or life-threatening adverse reactions.",
+  "xa": "الغرض من Black box warning التنبيه عن آثار خطيرة."
+ },
+ "4938": {
+  "o": [
+   "0.1 mg",
+   "0.5 mg",
+   "1 mg",
+   "5 mg"
+  ],
+  "x": "A healthy term newborn routinely receives 1 mg vitamin K IM after birth; 0.5 mg is reserved for preterm or low-birth-weight infants.",
+  "xa": "المولود السليم يأخذ 1 ملجم فيتامين K."
+ },
+ "4941": {
+  "x": "MAOIs block tyramine breakdown, so tyramine-rich foods (aged cheese, cured meats) can trigger a hypertensive crisis.",
+  "xa": "التيرامين مع أدوية MAOI يسبب ارتفاع ضغط شديد."
+ },
+ "4942": {
+  "o": [
+   "0.1 mg",
+   "1 mg",
+   "2 mg",
+   "5 mg"
+  ],
+  "x": "The standard newborn dose is 1 mg vitamin K IM into the vastus lateralis to prevent vitamin K deficiency bleeding.",
+  "xa": "الجرعة العضلية لفيتامين K للمولود 1 ملجم."
+ },
+ "4943": {
+  "x": "Deferoxamine is an iron-chelating agent that binds excess iron from repeated transfusions; ferrous sulfate would worsen overload.",
+  "xa": "علاج زيادة الحديد في الثلاسيميا Deferoxamine."
+ },
+ "4945": {
+  "x": "Regular blood transfusion is the mainstay of beta-thalassemia major treatment to correct anemia, supported by iron chelation and folic acid.",
+  "xa": "العلاج الأساسي للثلاسيميا بيتا نقل الدم المنتظم."
+ },
+ "4946": {
+  "x": "Long-term prophylactic penicillin (e.g., monthly benzathine penicillin) prevents recurrent streptococcal infection and repeat attacks of rheumatic fever.",
+  "xa": "نمنع رجوع الحمى الروماتيزمية بالبنسلين الوقائي."
+ },
+ "4948": {
+  "x": "Calcium gluconate is the antidote for magnesium toxicity (loss of reflexes, respiratory depression) and must be at the bedside.",
+  "xa": "ترياق المغنيسيوم هو Calcium gluconate."
+ },
+ "4949": {
+  "x": "Folic acid supports increased red cell production in thalassemia; iron supplements are avoided because patients already have iron overload.",
+  "xa": "مريض الثلاسيميا يأخذ حمض الفوليك ولا يأخذ حديد."
+ }
+}
