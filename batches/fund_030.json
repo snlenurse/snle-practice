@@ -1,0 +1,434 @@
+{
+ "3429": {
+  "x": "When a prescriber denies writing a questionable order and no supervisor is available, the nurse must not give it but should escalate through the chain of command (charge nurse, pharmacy) to prevent an error. Giving it, ignoring it, or waiting delays safe care.",
+  "xa": "إذا الطلب الدوائي غلط والطبيب ينكره، لا تعطي الدواء وارفعي الأمر لسلسلة المسؤولية (charge nurse / pharmacy).",
+  "q": "A nurse notes an incorrect medication order and calls the prescribing physician, who denies writing the order. There is no supervisor available. What is the nurse's next step to prevent medication error?"
+ },
+ "3430": {
+  "x": "Taking an antihypertensive at bedtime means the peak blood-pressure drop occurs while the patient is lying down, reducing dizziness from orthostatic hypotension. The drug should never be stopped or doubled without the prescriber.",
+  "xa": "خافض الضغط يؤخذ قبل النوم عشان يقل الدوخة من هبوط الضغط الوضعي (orthostatic hypotension).",
+  "q": "A patient on antihypertensive medication is experiencing orthostatic hypotension. What should the nurse advise the patient regarding their medication schedule to mitigate this side effect?"
+ },
+ "3431": {
+  "x": "Salicylate (aspirin) toxicity classically causes tinnitus, especially with frequent high doses; other NSAIDs rarely do so to the same degree.",
+  "xa": "طنين الأذن (tinnitus) علامة كلاسيكية لتسمم الأسبرين (salicylate toxicity).",
+  "q": "A patient reports taking an analgesic 4-5 times a day and is experiencing ringing (tinnitus) in her ear. Which over-the-counter (OTC) medication is a common cause of tinnitus in high doses?"
+ },
+ "3432": {
+  "x": "A STAT order must be given immediately, so furosemide comes first; scheduled antibiotics follow their timing and PRN drugs are given only when needed.",
+  "xa": "الطلب STAT يُعطى فورًا قبل أي دواء مجدول أو PRN.",
+  "q": "The nurse receives the following medication orders. Which one should the nurse give first?"
+ },
+ "3437": {
+  "x": "Itching after an antibiotic may be the start of an allergic reaction that can progress to anaphylaxis, so this patient is seen first; the other complaints are not immediately life-threatening.",
+  "xa": "الحكة بعد المضاد الحيوي ممكن تكون بداية حساسية (anaphylaxis)، فنشوفه أول.",
+  "q": "A nurse starts her shift. Which patient should be seen first?"
+ },
+ "3442": {
+  "x": "2,000 mL over 720 minutes × 10 gtt/mL = 20,000 ÷ 720 ≈ 27.8, rounded to 28 gtt/min.",
+  "xa": "(2000 × 10) ÷ 720 ≈ 28 نقطة/دقيقة."
+ },
+ "3443": {
+  "x": "Newborns receive a single prophylactic dose of vitamin K (phytonadione) 0.5–1 mg IM, usually 1 mg, soon after birth to prevent vitamin K deficiency bleeding.",
+  "xa": "المولود ياخذ فيتامين K بجرعة 1 mg عضل (IM) بعد الولادة لمنع النزيف.",
+  "q": "What is the typical Vitamin K dose for a newborn?"
+ },
+ "3449": {
+  "x": "A 12-year-old is developmentally able to learn self-injection, so the best action is to teach the child, promoting independence and long-term self-management.",
+  "xa": "طفل 12 سنة يقدر يتعلم؛ علّميه يعطي الأنسولين بنفسه."
+ },
+ "3450": {
+  "x": "Drip rate = (volume ordered × drop factor) ÷ time in minutes = (200 × 60) ÷ (8 × 60) = 25 gtt/min; the bag size (250 mL) is irrelevant.",
+  "xa": "المعادلة: (الحجم المطلوب × drop factor) ÷ الوقت بالدقائق، وحجم الكيس ما يهم."
+ },
+ "3451": {
+  "x": "Teaching an adolescent to self-administer insulin is empowerment: it gives the patient knowledge and control over his own health. Enabling and restricting independence are counterproductive.",
+  "xa": "تعليم المراهق يعطي نفسه الأنسولين يسمى تمكين (empowerment)."
+ },
+ "3452": {
+  "x": "A 15-year-old can master insulin self-injection, so the nurse should teach her directly; type 1 diabetes cannot be managed with oral drugs.",
+  "xa": "بنت 15 سنة نعلمها تعطي الأنسولين بنفسها."
+ },
+ "3453": {
+  "x": "Dose = 15 mg × 12 kg = 180 mg; volume = 180 ÷ 120 × 5 = 7.5 mL.",
+  "xa": "الجرعة 180 mg ÷ 120 × 5 = 7.5 مل.",
+  "o": [
+   "1.5 mL",
+   "3 mL",
+   "7.5 mL",
+   "30 mL"
+  ]
+ },
+ "3454": {
+  "x": "Cranberry juice contains proanthocyanidins that reduce bacterial adherence to the bladder wall and may help prevent recurrent UTIs.",
+  "xa": "عصير التوت البري (cranberry) يساعد في الوقاية من التهاب المسالك المتكرر."
+ },
+ "3455": {
+  "x": "Vitamin C in citrus juice increases iron absorption; milk, dairy, and tea reduce it, so they should not be given with iron.",
+  "xa": "الحديد يُعطى مع عصير البرتقال (vitamin C)، مو مع الحليب أو الشاي."
+ },
+ "3456": {
+  "x": "TBSA by rule of nines: both whole legs 18% + 18%, front of right arm 4.5%, anterior trunk 18% = 58.5%. Parkland: 4 × 63 × 58.5 = 14,742 mL; half (7,371 mL) in the first 8 h = about 921 mL/hr.",
+  "xa": "النسبة 58.5%، المجموع 14,742 مل، نصفه في أول 8 ساعات = تقريبًا 921 مل/ساعة.",
+  "a": 0,
+  "q": "A 30-year-old female patient has deep partial-thickness burns on the front and back of the right and left legs, the front of the right arm, and the anterior trunk. The patient weighs 63 kg. Using the Parkland formula, what is the flow rate during the FIRST 8 hours (mL/hr)?",
+  "o": [
+   "921 mL/hr",
+   "7,938 mL/hr",
+   "1,583 mL/hr",
+   "7,371 mL/hr"
+  ]
+ },
+ "3457": {
+  "x": "Atropine is the first-line drug for symptomatic bradycardia because it blocks vagal effects and raises the heart rate; digoxin and calcium channel blockers slow the rate further.",
+  "xa": "علاج بطء القلب مع أعراض (symptomatic bradycardia) هو Atropine."
+ },
+ "3458": {
+  "x": "Adenosine briefly blocks AV-node conduction and commonly causes a short period of asystole, so the nurse must monitor the ECG closely.",
+  "xa": "Adenosine ممكن يسبب توقف قلب مؤقت (asystole)، فلازم مراقبة."
+ },
+ "3459": {
+  "x": "150 mg ÷ 125 mg × 5 mL = 6 mL per day.",
+  "xa": "150 ÷ 125 × 5 = 6 مل في اليوم."
+ },
+ "3460": {
+  "x": "Daily dose = 10 × 15 = 150 mg; 150 ÷ 125 × 5 = 6 mL/day.",
+  "xa": "الجرعة اليومية 150 mg = 6 مل/يوم.",
+  "q": "A 4-year-old child weighing 15 kg is prescribed a medication at a dosage of 10 mg/kg/day. The available oral suspension contains 125 mg in 5 mL. What total daily volume in milliliters should be administered?",
+  "o": [
+   "3 mL/day",
+   "5 mL/day",
+   "6 mL/day",
+   "12 mL/day"
+  ]
+ },
+ "3461": {
+  "x": "Daily dose = 150 mg = 6 mL; 3 mL BID gives exactly 6 mL/day. 2 mL QID = 8 mL, 5 mL OD = 5 mL, and PRN is not appropriate for a scheduled daily dose.",
+  "xa": "6 مل باليوم = 3 مل مرتين (BID).",
+  "a": 1
+ },
+ "3464": {
+  "x": "Daily 150 mg divided BID = 75 mg per dose; 75 ÷ 125 × 5 = 3 mL per dose.",
+  "xa": "75 mg لكل جرعة = 3 مل.",
+  "q": "A 4-year-old patient was prescribed a medication with a dosage of 150 mg per day for one week. The medication is available in a concentration of 125 mg/5 mL. How many milliliters (mL) should be given per dose if the doctor ordered the medication to be given BID (twice a day)?",
+  "o": [
+   "3 mL",
+   "6 mL",
+   "1.5 mL",
+   "12 mL"
+  ]
+ },
+ "3465": {
+  "x": "10 mg × 15 kg = 150 mg/day; 150 ÷ 125 × 5 = 6 mL/day.",
+  "xa": "150 mg باليوم = 6 مل."
+ },
+ "3466": {
+  "x": "IV regular insulin with dextrose (D50W) quickly shifts potassium into the cells in acute hyperkalemia; dextrose prevents hypoglycemia.",
+  "xa": "Insulin مع Dextrose يدخل البوتاسيوم للخلايا بسرعة في hyperkalemia."
+ },
+ "3467": {
+  "x": "Mannitol, an osmotic diuretic, pulls fluid from brain tissue and lowers intracranial pressure, treating or preventing cerebral edema after craniotomy.",
+  "xa": "Mannitol يقلل وذمة الدماغ (cerebral edema) بعد العملية."
+ },
+ "3468": {
+  "x": "A sleeping patient no longer needs the hypnotic, so the nurse holds it, documents the reason, and reports it; meds are never left at the bedside or forced on a sleeping patient.",
+  "xa": "إذا المريض نايم، لا تعطي منوّم: أوقفي، سجّلي، وبلّغي (hold, record, report)."
+ },
+ "3469": {
+  "x": "Vancomycin is a glycopeptide, not a beta-lactam, so there is no cross-sensitivity with penicillin and it is a standard choice for penicillin-allergic patients; cephalosporins carry cross-reactivity risk.",
+  "xa": "Vancomycin مو من عائلة البنسلين، فيُعطى بأمان لمريض حساسية البنسلين."
+ },
+ "3470": {
+  "x": "Ondansetron is a 5-HT3 antagonist antiemetic used for postoperative nausea and vomiting; it has no analgesic or urinary effect.",
+  "xa": "Ondansetron (Zofran) لعلاج الغثيان والترجيع."
+ },
+ "3471": {
+  "x": "Pinpoint pupils, RR 7 and low SpO2 indicate opioid overdose; naloxone reverses opioid respiratory depression. Flumazenil reverses benzodiazepines.",
+  "xa": "تثبيط التنفس من المورفين علاجه Naloxone (Narcan)."
+ },
+ "3472": {
+  "x": "Acetaminophen relieves fever and throat pain; antibiotics treat the cause, not the symptoms, and decongestants or steroids are not indicated.",
+  "xa": "لتخفيف الحرارة والألم نعطي Acetaminophen (Paracetamol)."
+ },
+ "3473": {
+  "x": "A competent adult has the right to refuse treatment, so the nurse respects autonomy while explaining risks and educating; hiding drugs in food is unethical and illegal.",
+  "xa": "المريض الواعي له حق الرفض؛ احترمي قراره (autonomy) وعلّميه أهمية العلاج."
+ },
+ "3475": {
+  "x": "Tuckman's stages are Forming, Storming, Norming, Performing, then Adjourning.",
+  "xa": "مراحل Tuckman: Forming ثم Storming ثم Norming ثم Performing ثم Adjourning.",
+  "q": "A team goes through five stages of development according to Tuckman. What is the correct order?"
+ },
+ "3476": {
+  "x": "Bright red drainage with clots after TURP means bleeding; increasing CBI flow dilutes the blood and prevents clots from blocking the catheter (notify the surgeon if it persists). Stopping irrigation or removing the catheter risks obstruction.",
+  "xa": "بعد TURP إذا الدم أحمر فاتح مع جلطات نزيد سرعة الغسيل (CBI)."
+ },
+ "3477": {
+  "x": "Acetaminophen gives symptomatic relief of fever and sore throat while waiting for culture; antibiotics are started once strep is confirmed.",
+  "xa": "لتخفيف الأعراض قبل نتيجة المزرعة نعطي Acetaminophen."
+ },
+ "3478": {
+  "x": "5 mcg × 70 kg = 350 mcg/min = 21 mg/hr; concentration 400 mg/250 mL = 1.6 mg/mL; 21 ÷ 1.6 ≈ 13 mL/hr.",
+  "xa": "21 mg/ساعة ÷ 1.6 mg/مل ≈ 13 مل/ساعة.",
+  "o": [
+   "5 mL/hr",
+   "13 mL/hr",
+   "15 mL/hr",
+   "20 mL/hr"
+  ]
+ },
+ "3479": {
+  "x": "Vitamin K (phytonadione) is the antidote for warfarin; protamine reverses heparin, idarucizumab reverses dabigatran, and flumazenil reverses benzodiazepines.",
+  "xa": "مضاد الوارفارين (warfarin) هو فيتامين K."
+ },
+ "3480": {
+  "x": "The wife is the available caregiver, so the nurse should educate her on timely medication use and supply renewal; reporting to social services or acting without consultation is inappropriate.",
+  "xa": "علّمي الزوجة (caregiver) أهمية أخذ الدواء بوقته وتجديده."
+ },
+ "3481": {
+  "x": "Involving the available caregiver (wife) to supervise medications is the most practical way to ensure adherence in a forgetful patient with dementia.",
+  "xa": "مريض الخرف ننشرك زوجته في إعطاء الأدوية."
+ },
+ "3482": {
+  "x": "Warfarin increases bleeding risk, so any active bleeding after a fall is the most concerning finding (it may signal internal or intracranial hemorrhage).",
+  "xa": "مريض الوارفارين بعد السقوط أخطر شي النزيف (bleeding)."
+ },
+ "3483": {
+  "x": "Warfarin, plus diclofenac which adds to bleeding risk, makes intracranial (subdural) hemorrhage the key complication to anticipate after a fall in an elderly patient.",
+  "xa": "Warfarin مع diclofenac يزيد خطر نزيف الدماغ (subdural hematoma) بعد السقوط."
+ },
+ "3484": {
+  "x": "His readings show orthostatic hypotension; sitting at the edge of the bed for a few minutes and rising slowly lets blood pressure adjust. Fluid restriction and bed rest worsen the problem.",
+  "xa": "في هبوط الضغط الوضعي: اجلس على طرف السرير شوي ثم قم ببطء."
+ },
+ "3485": {
+  "x": "Type 1 diabetes requires lifelong insulin as prescribed with regular glucose monitoring; insulin must never be stopped when feeling well.",
+  "xa": "السكري النوع الأول: الأنسولين حسب الوصفة مع قياس السكر باستمرار."
+ },
+ "3486": {
+  "x": "CDSS supports but does not replace clinical judgment; the nurse verifies the recommendation against patient data and clarifies with the prescriber if needed.",
+  "xa": "نظام CDSS مساعد فقط؛ تحققي من التوصية بحكمك السريري."
+ },
+ "3487": {
+  "x": "CDSS alerts for drug interactions are designed to catch problems before administration and prevent medication errors.",
+  "xa": "هدف تنبيهات CDSS منع أخطاء الأدوية.",
+  "q": "A Clinical Decision Support System (CDSS) alerts the nurse about a dangerous drug interaction before medication administration. What is the main purpose of this alert system?"
+ },
+ "3488": {
+  "x": "Direct (conjugated) bilirubin is normally very low, about 0.1–0.3 (up to 0.4) mg/dL, so a low value like this is within or near the normal range, not jaundice or liver failure.",
+  "xa": "قيمة البيليروبين المباشر (direct bilirubin) المنخفضة هذي طبيعية."
+ },
+ "3490": {
+  "x": "Digoxin is held in adults when the apical pulse is below 60 bpm; 119 bpm does not meet the hold criterion, so the dose is given as ordered (digoxin is often used to slow a fast rate).",
+  "xa": "الديجوكسين يُوقف إذا النبض أقل من 60 عند الكبار؛ 119 نعطيه.",
+  "a": 0
+ },
+ "3491": {
+  "x": "Measuring vital signs of a stable patient is a routine, standardized task that can be delegated to a nursing assistant; assessment, insulin administration, and teaching require an RN.",
+  "xa": "نفوّض للمساعد المهام الروتينية مثل العلامات الحيوية للمريض المستقر، مو التقييم أو التعليم.",
+  "o": [
+   "Assessing a post-operative patient for complications",
+   "Administering insulin to a diabetic patient",
+   "Measuring vital signs of a stable patient",
+   "Teaching a patient about discharge medications"
+  ]
+ },
+ "3492": {
+  "x": "Missing controlled substances must be reported immediately to the supervisor according to policy; accusing others or concealing it is unacceptable.",
+  "xa": "نقص المورفين (controlled drug) يُبلّغ للمشرف فورًا."
+ },
+ "3493": {
+  "x": "Thalassemia major is managed with regular blood transfusions plus iron chelation (deferoxamine) to prevent iron overload; insulin and heparin are not treatments.",
+  "xa": "علاج الثلاسيميا: نقل دم منتظم مع طرد الحديد (deferoxamine).",
+  "o": [
+   "Penicillin",
+   "Deferoxamine (iron chelation) with regular blood transfusions",
+   "Insulin",
+   "Heparin"
+  ]
+ },
+ "3494": {
+  "x": "Anticonvulsants have narrow therapeutic ranges, so serum drug levels are monitored to keep them effective and non-toxic; they must never be stopped suddenly or taken only during seizures.",
+  "xa": "أدوية الصرع لازم نراقب مستواها في الدم (serum level) وما نوقفها فجأة."
+ },
+ "3495": {
+  "x": "Sodium polystyrene sulfonate (Kayexalate) exchanges sodium for potassium in the gut and removes potassium from the body; calcium gluconate only protects the heart and does not lower potassium.",
+  "xa": "Kayexalate يطلع البوتاسيوم من الجسم عن طريق الأمعاء.",
+  "o": [
+   "Insulin + glucose",
+   "Calcium gluconate",
+   "Sodium polystyrene sulfonate (Kayexalate)",
+   "Potassium chloride"
+  ]
+ },
+ "3496": {
+  "x": "Penicillin is the drug of choice to eradicate group A streptococcus in rheumatic fever and for long-term prophylaxis.",
+  "xa": "علاج الحمى الروماتيزمية (rheumatic fever) هو Penicillin."
+ },
+ "3497": {
+  "x": "A child newly started on insulin and the family need teaching on injection technique, dosing, and site rotation before discharge.",
+  "xa": "طفل بدأ أنسولين: الأولوية تعليم طريقة الإعطاء."
+ },
+ "3498": {
+  "x": "20 mg ÷ 40 mg × 5 mL = 2.5 mL; the paracetamol order is not part of this calculation.",
+  "xa": "20 ÷ 40 × 5 = 2.5 مل.",
+  "o": [
+   "25 mL",
+   "5 mL",
+   "2.5 mL",
+   "10 mL"
+  ]
+ },
+ "3499": {
+  "x": "10 mg × 15 kg = 150 mg/day; 150 ÷ 125 × 5 = 6 mL/day.",
+  "xa": "150 mg = 6 مل باليوم."
+ },
+ "3500": {
+  "x": "Respiratory depression is the most dangerous adverse effect of morphine, so respiratory rate must be monitored closely in children.",
+  "xa": "مع المورفين أهم شي مراقبة التنفس (respiratory rate)."
+ },
+ "3501": {
+  "x": "Diphenhydramine is an antihistamine that relieves generalized itching; zinc oxide is only a local barrier cream.",
+  "xa": "للحكة العامة نعطي مضاد هستامين مثل Diphenhydramine."
+ },
+ "3502": {
+  "x": "Rash with itching is usually histamine-mediated, so an antihistamine is most appropriate.",
+  "xa": "الطفح مع الحكة علاجه مضاد هستامين (antihistamine)."
+ },
+ "3503": {
+  "x": "15 mg × 20 kg = 300 mg; 300 ÷ 120 × 5 = 12.5 mL.",
+  "xa": "300 mg ÷ 120 × 5 = 12.5 مل.",
+  "o": [
+   "10 mL",
+   "12.5 mL",
+   "15 mL",
+   "25 mL"
+  ]
+ },
+ "3504": {
+  "x": "15 mg × 20 kg = 300 mg per dose.",
+  "xa": "15 × 20 = 300 mg."
+ },
+ "3505": {
+  "x": "50 mg × 28 kg = 1,400 mg/day (about 467 mg per dose every 8 hours).",
+  "xa": "50 × 28 = 1400 mg باليوم.",
+  "o": [
+   "1400 mg/day",
+   "467 mg/day",
+   "700 mg/day",
+   "2800 mg/day"
+  ]
+ },
+ "3506": {
+  "x": "0.1 mg × 20 kg = 2 mg; 2 mg ÷ 10 mg/mL = 0.2 mL.",
+  "xa": "الجرعة 2 mg ÷ 10 = 0.2 مل.",
+  "o": [
+   "0.02 mL",
+   "2 mL",
+   "0.2 mL",
+   "20 mL"
+  ]
+ },
+ "3507": {
+  "x": "0.1 mg × 20 kg = 2 mg; 2 ÷ 10 mg/mL = 0.2 mL.",
+  "xa": "2 mg ÷ 10 = 0.2 مل.",
+  "o": [
+   "0.1 mL",
+   "2 mL",
+   "0.2 mL",
+   "20 mL"
+  ]
+ },
+ "3508": {
+  "x": "0.1 mg × 20 kg = 2 mg; 2 ÷ 10 mg/mL = 0.2 mL.",
+  "xa": "2 mg ÷ 10 = 0.2 مل.",
+  "o": [
+   "0.1 mL",
+   "2 mL",
+   "1 mL",
+   "0.2 mL"
+  ]
+ },
+ "3509": {
+  "x": "0.5 mg × 22 kg = 11 mg.",
+  "xa": "0.5 × 22 = 11 mg."
+ },
+ "3510": {
+  "x": "10 mg × 22 kg = 220 mg.",
+  "xa": "10 × 22 = 220 mg."
+ },
+ "3511": {
+  "x": "The order is a fixed dose of 50 mg every 8 hours, not per kg, so each dose is 50 mg.",
+  "xa": "الطلب 50 mg ثابت، مو لكل كيلو، فالجرعة 50 mg."
+ },
+ "3512": {
+  "x": "50 mg × 28 kg = 1,400 mg/day, divided into three doses of about 467 mg.",
+  "xa": "50 × 28 = 1400 mg باليوم."
+ },
+ "3514": {
+  "x": "Deferoxamine is an iron chelator that binds the excess iron from repeated transfusions so it can be excreted, preventing iron overload damage to the heart and liver.",
+  "xa": "Deferoxamine يطرد الحديد الزائد من نقل الدم المتكرر."
+ },
+ "3515": {
+  "x": "When the child is away from home at school, involving the school nurse ensures insulin is given correctly and on time.",
+  "xa": "الطفل السكري في المدرسة نشرك ممرضة المدرسة."
+ },
+ "3516": {
+  "x": "Exercise lowers blood glucose, so a carbohydrate snack before activity prevents hypoglycemia; insulin should not be skipped or doubled.",
+  "xa": "قبل الرياضة ياكل سناك كربوهيدرات عشان ما يهبط السكر."
+ },
+ "3517": {
+  "x": "Insulin drives potassium into cells during DKA treatment, so a level of 3.0 mEq/L requires potassium replacement to prevent dysrhythmias.",
+  "xa": "في DKA إذا البوتاسيوم نزل نعطي تعويض بوتاسيوم."
+ },
+ "3518": {
+  "x": "Digoxin is held in children when the heart rate is below about 70 bpm (below 90–110 in infants); 120 bpm is acceptable, so the dose is given.",
+  "xa": "الأطفال: الديجوكسين يُوقف إذا النبض أقل من 70؛ 120 نعطيه."
+ },
+ "3519": {
+  "x": "Corticosteroids (prednisolone) are the main treatment for nephrotic syndrome; they induce remission, stop protein loss, and the edema resolves.",
+  "xa": "علاج nephrotic syndrome الأساسي هو الستيرويد (prednisolone)."
+ },
+ "3521": {
+  "x": "Over-the-counter medications are those that can be bought without a prescription.",
+  "xa": "أدوية OTC هي أدوية بدون وصفة طبية.",
+  "q": "A client asks what over-the-counter (OTC) medications are. How should the nurse respond?"
+ },
+ "3522": {
+  "x": "Loss of patellar (deep tendon) reflexes is an early sign of magnesium toxicity, before respiratory depression; normal urine output and FHR are expected findings.",
+  "xa": "أول علامة لتسمم المغنيسيوم اختفاء منعكس الركبة (DTR).",
+  "q": "A client at 34 weeks of gestation diagnosed with severe preeclampsia is receiving an intravenous magnesium sulfate infusion. Which clinical finding signifies early magnesium toxicity?",
+  "o": [
+   "Hyperactive patellar reflexes (+4)",
+   "Absence of patellar deep tendon reflexes",
+   "Urine output of 60 mL/hr",
+   "Fetal heart rate of 140 beats/min"
+  ]
+ },
+ "3523": {
+  "x": "NSAIDs such as ibuprofen (like aspirin) can cause tinnitus, especially at high doses; acetaminophen, amoxicillin, and metformin do not typically cause it.",
+  "xa": "من بين الخيارات، Ibuprofen (NSAID) ممكن يسبب طنين الأذن."
+ },
+ "3524": {
+  "x": "250 mg ÷ 125 mg × 5 mL = 10 mL per dose.",
+  "xa": "250 ÷ 125 × 5 = 10 مل.",
+  "o": [
+   "5 mL",
+   "2.5 mL",
+   "10 mL",
+   "20 mL"
+  ]
+ },
+ "3525": {
+  "x": "Sodium polystyrene sulfonate (Kayexalate) actually removes potassium from the body; calcium gluconate only stabilizes the heart and insulin shifts potassium temporarily.",
+  "xa": "Kayexalate يطلع البوتاسيوم الزائد من الجسم."
+ },
+ "3526": {
+  "x": "Calcium gluconate antagonizes magnesium at the neuromuscular junction and is the antidote for hypermagnesemia.",
+  "xa": "مضاد المغنيسيوم الزائد هو Calcium gluconate."
+ },
+ "3527": {
+  "x": "IV morphine peaks around 15–20 minutes, so the nurse first reassesses pain before deciding to notify the physician; another dose now would exceed the order.",
+  "xa": "بعد المورفين بربع ساعة نعيد تقييم الألم (reassess) أول."
+ }
+}

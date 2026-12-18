@@ -1,0 +1,377 @@
+{
+ "3616": {
+  "x": "Dose = 5 mg/kg x 20 kg = 100 mg.",
+  "xa": "الجرعة = 5 × 20 = 100 mg."
+ },
+ "3617": {
+  "a": 1,
+  "o": [
+   "0.07 mg",
+   "0.7 mg",
+   "7 mg",
+   "70 mg"
+  ],
+  "x": "Dose = 0.01 mg/kg x 70 kg = 0.7 mg; the other values misplace the decimal point.",
+  "xa": "الجرعة = 0.01 × 70 = 0.7 mg."
+ },
+ "3618": {
+  "o": [
+   "1 tablet",
+   "1.5 tablets",
+   "2 tablets",
+   "2.5 tablets"
+  ],
+  "x": "Tablets = desired / available = 500 mg / 200 mg = 2.5 tablets per dose.",
+  "xa": "عدد الحبوب = 500 ÷ 200 = 2.5 حبة."
+ },
+ "3619": {
+  "o": [
+   "0.25 mL",
+   "0.5 mL",
+   "1 mL",
+   "2.5 mL"
+  ],
+  "x": "Volume = 10,000 units / 40,000 units per mL = 0.25 mL.",
+  "xa": "الكمية = 10,000 ÷ 40,000 = 0.25 mL."
+ },
+ "3620": {
+  "x": "Tablets = 500 mg / 100 mg per tablet = 5 tablets.",
+  "xa": "عدد الحبوب = 500 ÷ 100 = 5."
+ },
+ "3621": {
+  "x": "BID (bis in die) means twice a day, so the nurse gives the ordered dose two times daily.",
+  "xa": "BID يعني مرتين في اليوم."
+ },
+ "3622": {
+  "a": 2,
+  "q": "A nurse manager encourages staff participation and shared opinions in decision-making. Which leadership style is most consistent with this approach?",
+  "x": "A leader who invites staff input and shares decision-making uses a collaborative (participative/democratic) style; autocratic decides alone, laissez-faire gives no direction, and bureaucratic follows rules rigidly.",
+  "xa": "إشراك الموظفين في القرار = قيادة تشاركية (Collaborative/Democratic)."
+ },
+ "3623": {
+  "x": "Some antibiotics (especially rifampin) can reduce the effectiveness of oral contraceptives, so the client should be told an interaction is possible and advised to use a backup method.",
+  "xa": "بعض المضادات الحيوية تقلل فعالية حبوب منع الحمل، فيُنصح بوسيلة إضافية."
+ },
+ "3624": {
+  "x": "Severe fear (needle phobia) preventing essential treatment needs referral to a mental health specialist; forcing, ignoring, or permanently delaying treatment is unsafe and unethical.",
+  "xa": "الخوف الشديد من الإبرة يحتاج تحويل لأخصائي الصحة النفسية، ولا يجوز الإجبار."
+ },
+ "3627": {
+  "x": "Furosemide is a loop diuretic that causes loss of potassium (and sodium), so hypokalemia is the main electrolyte concern.",
+  "xa": "الفوروسيمايد (Lasix) يسبب نقص البوتاسيوم (Hypokalemia)."
+ },
+ "3628": {
+  "x": "An independent double-check by a second nurse for high-alert drugs catches errors that systems alone may miss; rushing or skipping documentation increases errors.",
+  "xa": "التحقق المزدوج من ممرضة ثانية للأدوية عالية الخطورة يمنع الأخطاء."
+ },
+ "3629": {
+  "x": "Morphine can depress a newborn's breathing, so the priority is close monitoring of respiratory status and vital signs and reporting/documenting the event, giving naloxone only if respiratory depression occurs as ordered.",
+  "xa": "بعد إعطاء المورفين للمولود: راقب التنفس والعلامات الحيوية ووثّق الحدث."
+ },
+ "3630": {
+  "x": "Every newborn receives a single IM dose of vitamin K (phytonadione) to prevent vitamin K deficiency bleeding; the usual dose is 1 mg IM (smaller doses may be used for very low birth weight infants).",
+  "xa": "كل مولود يأخذ فيتامين K بالعضل (IM) لمنع النزيف."
+ },
+ "3632": {
+  "o": [
+   "0.01 mg",
+   "0.02 mg",
+   "0.025 mg",
+   "0.03 mg"
+  ],
+  "x": "Dose = 0.01 mg/kg x 2.5 kg = 0.025 mg.",
+  "xa": "الجرعة = 0.01 × 2.5 = 0.025 mg."
+ },
+ "3633": {
+  "o": [
+   "0.01 mg",
+   "0.02 mg",
+   "0.025 mg",
+   "0.03 mg"
+  ],
+  "x": "Multiply weight by dose: 2.5 kg x 0.01 mg/kg = 0.025 mg.",
+  "xa": "الجرعة = 2.5 × 0.01 = 0.025 mg."
+ },
+ "3634": {
+  "x": "A tenfold opioid overdose can cause respiratory depression, so the physician must be notified immediately (while assessing the patient) so naloxone and monitoring can be ordered; waiting or only documenting is unsafe.",
+  "xa": "جرعة مورفين زائدة: أبلغ الطبيب فوراً مع تقييم المريض لاحتمال إعطاء Naloxone."
+ },
+ "3635": {
+  "x": "After a wrong-patient error the nurse must monitor the patient (blood pressure can drop), inform the physician, and document/report the incident; the other options delay care or skip key steps.",
+  "xa": "عند إعطاء دواء لمريض خطأ: راقب المريض، أبلغ الطبيب، ووثّق الحادثة."
+ },
+ "3636": {
+  "x": "Charting a drug before giving it is a documentation error that must be corrected and reported according to policy; records must never be erased, and the patient should still receive the ordered dose.",
+  "xa": "التوثيق قبل إعطاء الدواء خطأ يجب تصحيحه والإبلاغ عنه حسب السياسة، بدون مسح."
+ },
+ "3637": {
+  "x": "Wasted controlled substances such as morphine must be reported and documented immediately with a witness according to controlled-drug policy; unrecorded disposal or false charting is illegal.",
+  "xa": "كسر أمبولة مورفين يجب توثيقه والإبلاغ عنه بحضور شاهد."
+ },
+ "3638": {
+  "x": "Naloxone (Narcan) is the opioid antagonist that reverses morphine-induced respiratory depression; flumazenil reverses benzodiazepines.",
+  "xa": "مضاد المورفين هو Naloxone (Narcan)."
+ },
+ "3639": {
+  "x": "Giving a contraindicated drug and failing to inform the surgical team is a breach of the standard of care through poor communication, i.e., negligence.",
+  "xa": "عدم إبلاغ الفريق الجراحي بالخطأ يعتبر إهمال (Negligence) في التواصل."
+ },
+ "3640": {
+  "o": [
+   "1 tablet",
+   "0.5 tablet",
+   "2 tablets",
+   "0.25 tablet"
+  ],
+  "x": "1 g = 1000 mg; 1000 mg / 500 mg per tablet = 2 tablets.",
+  "xa": "1 جرام = 1000 mg، إذن 1000 ÷ 500 = حبتين."
+ },
+ "3641": {
+  "x": "Antimalarials such as hydroxychloroquine/chloroquine can cause retinal toxicity, so visual changes must be monitored and reported.",
+  "xa": "أدوية الملاريا (Hydroxychloroquine) قد تسبب مشاكل في النظر، فراقب الرؤية."
+ },
+ "3642": {
+  "x": "RR 8 and SpO2 86% after morphine indicate opioid-induced respiratory depression, which is reversed by naloxone.",
+  "xa": "تثبيط التنفس بعد المورفين يعالج بـ Naloxone."
+ },
+ "3643": {
+  "x": "Patient safety comes first: assess the patient and notify the physician, then complete the incident report; hiding an error is never acceptable.",
+  "xa": "عند خطأ دوائي: قيّم المريض وأبلغ الطبيب أولاً، ثم اكتب تقرير الحادثة."
+ },
+ "3644": {
+  "x": "Of the choices, reporting the error with an incident report and documenting is the only appropriate response; in practice the nurse also assesses the patient and notifies the physician.",
+  "xa": "الخطأ الدوائي لازم يُوثّق ويُكتب له تقرير حادثة (Incident report)، ولا يُتجاهل."
+ },
+ "3645": {
+  "x": "The order belongs to another nurse's patient, so the physician should speak directly with the responsible nurse to avoid miscommunication; orders are never carried out without verification.",
+  "xa": "إذا رديت على تلفون زميلتك، اطلب من الطبيب يتواصل مباشرة مع الممرضة المسؤولة."
+ },
+ "3646": {
+  "x": "A broken narcotic ampule must be reported and documented according to controlled-substance policy, usually with a witness.",
+  "xa": "كسر أمبولة مورفين: بلّغ ووثّق حسب السياسة."
+ },
+ "3647": {
+  "x": "Heparin effect is monitored with aPTT; PT/INR is used for warfarin.",
+  "xa": "الهيبارين يُراقب بـ aPTT."
+ },
+ "3649": {
+  "q": "A nurse calculates an IV infusion of 120 mL/hr using tubing with a drop factor of 15 gtt/mL. What is the correct flow rate?",
+  "x": "Drops/min = (mL/hr x drop factor) / 60 = (120 x 15) / 60 = 30 gtt/min.",
+  "xa": "معدل النقط = (120 × 15) ÷ 60 = 30 نقطة/دقيقة."
+ },
+ "3650": {
+  "x": "An infusion rate is total volume divided by time (e.g., mL/hr).",
+  "xa": "معدل التسريب = الحجم ÷ الوقت."
+ },
+ "3651": {
+  "x": "Pediatric doses are weight-based, so an accurate weight in kilograms is the first step before calculating any dose.",
+  "xa": "جرعات الأطفال تعتمد على الوزن بالكيلوجرام، فتأكد منه أولاً."
+ },
+ "3652": {
+  "x": "Drops/min = (250 mL x 60) / (8 x 60 min) = 15,000 / 480 = about 31 gtt/min.",
+  "xa": "معدل النقط = (250 × 60) ÷ 480 ≈ 31 نقطة/دقيقة."
+ },
+ "3653": {
+  "x": "Telephone orders must be countersigned by the prescriber within 24 hours according to common hospital policy.",
+  "xa": "الأوامر الهاتفية يوقعها الطبيب خلال 24 ساعة."
+ },
+ "3654": {
+  "x": "Verbal/telephone orders are read back, documented, and must be signed by the physician within 24 hours.",
+  "xa": "توقيع الطبيب على الأمر الهاتفي خلال 24 ساعة."
+ },
+ "3655": {
+  "x": "Telephone orders are reserved for urgent or emergency situations when the prescriber cannot write the order, not for convenience.",
+  "xa": "الأوامر الهاتفية مسموحة فقط في الحالات الطارئة."
+ },
+ "3656": {
+  "x": "An error caught before it reaches the patient is a near miss (close call); an adverse event causes harm, and a sentinel event causes death or serious harm.",
+  "xa": "الخطأ اللي انكشف قبل ما يوصل للمريض اسمه Near miss."
+ },
+ "3658": {
+  "x": "A glucose of 30 mg/dL after a meal is unexpected, so it should be rechecked immediately to confirm while preparing to treat hypoglycemia; waiting or ignoring it is dangerous.",
+  "xa": "قراءة سكر 30 غير متوقعة: أعد الفحص فوراً واستعد لعلاج الهبوط."
+ },
+ "3659": {
+  "x": "Ibuprofen is available over the counter, so it does not require a prescription; antibiotics, opioids, and antidepressants do.",
+  "xa": "الإيبوبروفين دواء بدون وصفة (OTC)."
+ },
+ "3660": {
+  "x": "Falsely documenting a medication is a serious safety and legal issue that must be reported to the supervisor; the nurse should not alter another nurse's record or confront them in front of the patient.",
+  "xa": "إذا زميلتك وثقت دواء ما أعطته، بلّغي المشرفة."
+ },
+ "3661": {
+  "x": "The first priority after a wrong-patient error is to assess the patient for adverse effects; notifying, documenting, and incident reporting follow.",
+  "xa": "أول شيء بعد إعطاء دواء لمريض خطأ: قيّم حالة المريض."
+ },
+ "3662": {
+  "x": "The nurse should assess the patient and notify the charge nurse (and physician) so treatment can be started; giving an antidote without an order or ignoring the error is unsafe.",
+  "xa": "اكتشاف خطأ من الشفت السابق: قيّم المريض وبلّغ المسؤولة."
+ },
+ "3663": {
+  "x": "Documentation errors are corrected per policy with a dated correction or late-entry note, never by deleting the original entry.",
+  "xa": "تصحيح التوثيق يكون بملاحظة تصحيح أو late entry، بدون حذف."
+ },
+ "3665": {
+  "x": "HS (hora somni) means at bedtime; AC is before meals and PC is after meals.",
+  "xa": "HS يعني وقت النوم."
+ },
+ "3666": {
+  "x": "Signing the medication record before giving the drug is unsafe practice that must be reported; records must reflect only care actually given.",
+  "xa": "التوقيع قبل إعطاء الدواء ممارسة غير آمنة لازم تُبلّغ."
+ },
+ "3668": {
+  "x": "SBAR starts with the Situation, a clear statement of what happened (the ampoule was dropped), followed by Background, Assessment, and Recommendation.",
+  "xa": "SBAR يبدأ بالموقف (Situation): وش اللي صار."
+ },
+ "3669": {
+  "x": "Drip rates, pulse pressure, and weight-based dosing are routine nursing calculations, not advanced mathematics.",
+  "xa": "حساب النقط وضغط النبض والجرعة حسب الوزن حسابات تمريضية أساسية."
+ },
+ "3670": {
+  "x": "Patients must be identified with two identifiers (e.g., full name and medical record number or date of birth); room numbers are never an identifier.",
+  "xa": "تحقق من هوية المريض بمعرّفين اثنين (Two identifiers)، مو رقم الغرفة."
+ },
+ "3673": {
+  "x": "After a needlestick, wash the site immediately with soap and water and report it promptly so post-exposure evaluation and prophylaxis can begin.",
+  "xa": "وخز الإبرة: اغسل بالماء والصابون وبلّغ فوراً."
+ },
+ "3674": {
+  "x": "An unexplained medication with a look-alike name requires checking the order before anything else to prevent a wrong-drug error.",
+  "xa": "دواء مشابه بالاسم: راجع أمر الطبيب أولاً."
+ },
+ "3675": {
+  "x": "A missed entry should be documented as soon as possible with the actual time and dose given (as a late entry per policy).",
+  "xa": "إذا نسيت التوثيق: وثّق فوراً بالوقت والجرعة الصحيحة."
+ },
+ "3676": {
+  "x": "Before acting on an unattended medication, the nurse verifies whose it is and checks the medication record; giving or discarding it blindly is unsafe.",
+  "xa": "دواء متروك على الطاولة: تحقق من المريض وسجل الأدوية أولاً."
+ },
+ "3677": {
+  "x": "Rapid morphine can cause respiratory depression in a newborn; naloxone is the opioid antagonist used to reverse it.",
+  "xa": "مضاد المورفين للمولود هو Naloxone."
+ },
+ "3678": {
+  "x": "Any narcotic dosing error must be reported to the head nurse and documented per policy; not reporting is unethical and unsafe.",
+  "xa": "خطأ جرعة مخدر لازم يُبلّغ لرئيسة التمريض."
+ },
+ "3679": {
+  "x": "Used sharps are placed directly, uncapped, into a puncture-resistant container with a lid; recapping or bending needles increases needlestick risk.",
+  "xa": "الإبر المستعملة تُرمى مباشرة بدون تغطية في حاوية مقاومة للثقب (Sharps container)."
+ },
+ "3680": {
+  "x": "A placebo is an inactive substance given with the suggestion that it will help; any effect comes from expectation.",
+  "xa": "الحقنة بدون دواء فعّال اسمها Placebo."
+ },
+ "3681": {
+  "x": "A caught error (near miss) is still documented and reported per policy so system causes can be fixed.",
+  "xa": "حتى الخطأ اللي ما وصل للمريض يُوثّق ويُبلّغ."
+ },
+ "3682": {
+  "x": "If the prescriber cannot be reached to clarify an unclear order, the nurse escalates up the chain of command (supervisor) rather than giving the drug.",
+  "xa": "إذا الطبيب ما رد على استفسار الأمر، تصعّد للمستوى الأعلى (Chain of command)."
+ },
+ "3683": {
+  "x": "The nurse must not give a clearly unsafe dose even if the physician insists; withhold it, document, and escalate through the chain of command.",
+  "xa": "جرعة خطيرة والطبيب مصرّ: لا تعطيها وصعّد عبر التسلسل الإداري."
+ },
+ "3685": {
+  "a": 1,
+  "x": "An order missing the dose is incomplete, so the nurse must contact the prescriber for clarification; guessing or asking another nurse is unsafe.",
+  "xa": "أمر بدون جرعة: تواصل مع الطبيب للتوضيح."
+ },
+ "3688": {
+  "x": "Drops/min = (1000 mL x 15) / 480 min = 31.25, about 31 gtt/min.",
+  "xa": "معدل النقط = (1000 × 15) ÷ 480 ≈ 31 نقطة/دقيقة."
+ },
+ "3689": {
+  "x": "Some IM drugs (e.g., Z-track iron) must not be massaged because it can force medication into tissue and cause irritation; the site is not heated or exercised vigorously.",
+  "xa": "بعض حقن العضل (مثل Z-track) لا يُدلّك مكانها."
+ },
+ "3691": {
+  "a": 2,
+  "o": [
+   "Write a brief note and complete full documentation later",
+   "Tell the patient to wait 10 minutes while finishing current task",
+   "Leave current patient to immediately assess the patient in pain",
+   "Ignore the call until the end of the shift"
+  ],
+  "x": "Severe pain needs prompt assessment, so after making the current patient safe the nurse goes to assess the patient in pain and documents afterward.",
+  "xa": "ألم شديد عند مريض آخر: أمّن المريض الحالي ثم قيّم مريض الألم فوراً."
+ },
+ "3693": {
+  "x": "Severe pain requires prompt assessment, so the nurse assesses the patient first and completes documentation afterward.",
+  "xa": "قيّم المريض المتألم أولاً ووثّق بعدين."
+ },
+ "3695": {
+  "x": "Otic refers to the ear; ophthalmic is the eye and nasal the nose.",
+  "xa": "Otic يعني الأذن."
+ },
+ "3696": {
+  "x": "Eye drops go into the lower conjunctival sac, not directly on the sensitive cornea.",
+  "xa": "قطرة العين توضع في الكيس الملتحمي السفلي (Conjunctival sac)."
+ },
+ "3697": {
+  "x": "Regular (short-acting) insulin begins working in about 30-60 minutes; rapid-acting insulin (lispro) starts in 10-15 minutes.",
+  "xa": "الأنسولين العادي (Regular) يبدأ مفعوله خلال 30-60 دقيقة."
+ },
+ "3698": {
+  "x": "Antihistamines block histamine, the main mediator of itching.",
+  "xa": "الحكة تُعالج بمضادات الهيستامين (Antihistamines)."
+ },
+ "3699": {
+  "q": "A nurse is assessing a client 12 hours after a total thyroidectomy. The patient reports tingling sensations around the mouth (perioral paresthesia) and muscle twitches in the fingers. Which emergency IV medication should the nurse anticipate?",
+  "x": "Perioral tingling and twitching after thyroidectomy suggest hypocalcemia from parathyroid injury, treated with IV calcium gluconate.",
+  "xa": "تنميل حول الفم بعد استئصال الغدة الدرقية = نقص كالسيوم، يعالج بـ Calcium gluconate."
+ },
+ "3701": {
+  "x": "BID means twice daily, so the daily dose (600 mg) is split into two doses of 300 mg.",
+  "xa": "BID يعني مرتين يومياً."
+ },
+ "3702": {
+  "x": "Rate = 500 mL / 20 hr = 25 mL/hr.",
+  "xa": "المعدل = 500 ÷ 20 = 25 mL/hr."
+ },
+ "3705": {
+  "x": "Indomethacin (an NSAID prostaglandin inhibitor) promotes closure of a patent ductus arteriosus.",
+  "xa": "Indomethacin يساعد على إغلاق القناة الشريانية (PDA)."
+ },
+ "3706": {
+  "x": "Warfarin therapy is monitored with PT/INR; aPTT is used for heparin.",
+  "xa": "الوارفارين يُراقب بـ PT/INR."
+ },
+ "3707": {
+  "x": "Opioids can depress breathing, so after surgery the respiratory rate (airway/breathing) is assessed first.",
+  "xa": "بعد العملية مع المورفين: افحص معدل التنفس أولاً."
+ },
+ "3710": {
+  "x": "Magnesium toxicity causes respiratory depression, loss of deep tendon reflexes, and decreased urine output; calcium gluconate is the antidote.",
+  "xa": "تسمم المغنيسيوم: تثبيط التنفس وقلة البول وغياب المنعكسات."
+ },
+ "3711": {
+  "o": [
+   "Take up to 3 doses 5 minutes apart and seek emergency help if pain persists",
+   "Swallow the tablet whole with water",
+   "Take one dose and wait 30 minutes before taking another",
+   "Store the medication in a warm, bright location"
+  ],
+  "x": "Sublingual nitroglycerin is taken one tablet every 5 minutes up to 3 doses, and emergency help is sought if pain is not relieved; it is not swallowed and is stored in a dark, cool container.",
+  "xa": "النيتروجليسرين تحت اللسان: حبة كل 5 دقائق حتى 3 حبات، واطلب الإسعاف إذا استمر الألم."
+ },
+ "3712": {
+  "x": "Decreased responsiveness after an analgesic may signal opioid toxicity, so the nurse immediately assesses level of consciousness and airway (ABCs); giving more analgesic is dangerous.",
+  "xa": "نقص الوعي بعد المسكن: قيّم الوعي (GCS) والمجرى الهوائي فوراً."
+ },
+ "3713": {
+  "x": "The EHR is the official, legal record that allows accurate continuity of care between shifts; personal notes and verbal reports alone are not sufficient.",
+  "xa": "معلومات المرضى توثق في السجل الصحي الإلكتروني (EHR)."
+ },
+ "3714": {
+  "x": "Diazepam is a controlled substance (benzodiazepine) with strict limits on refills, so a new prescription is often required; digoxin, ibuprofen, and tetracycline are not controlled.",
+  "xa": "الديازيبام دواء مراقب (Controlled) وله قيود على إعادة الصرف."
+ },
+ "3719": {
+  "x": "Warfarin increases bleeding risk, so reporting unusual bleeding or bruising shows understanding; aspirin, stopping INR tests, or doubling doses are unsafe.",
+  "xa": "مريض الوارفارين يبلغ عن أي نزيف أو كدمات غير طبيعية."
+ }
+}

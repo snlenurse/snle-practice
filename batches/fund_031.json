@@ -1,0 +1,373 @@
+{
+ "3528": {
+  "x": "Calcium in dairy products binds tetracycline (chelation) and sharply reduces its absorption, so it should be taken 1 hour before or 2 hours after milk products. Toast, coffee and juice do not chelate the drug in the same way.",
+  "xa": "التتراسايكلين (tetracycline) لا يؤخذ مع الحليب ومشتقاته لأن الكالسيوم يمنع امتصاصه."
+ },
+ "3529": {
+  "x": "Mannitol is an osmotic diuretic that pulls fluid out of brain tissue and causes heavy diuresis, so dehydration and electrolyte loss (Na, K) are the main concerns. It lowers, not raises, blood pressure from volume loss.",
+  "xa": "المانيتول (mannitol) مدر قوي، راقب الجفاف واختلال الأملاح."
+ },
+ "3530": {
+  "x": "Loss of deep tendon (patellar) reflexes is an early sign of magnesium toxicity, appearing before respiratory depression. Therapeutic levels keep reflexes present though possibly diminished.",
+  "xa": "غياب منعكس الركبة مع المغنيسيوم علامة تسمم (magnesium toxicity)."
+ },
+ "3531": {
+  "x": "Deep tendon reflexes are the key bedside check during magnesium sulfate therapy because their loss is the first sign of toxicity; respirations, urine output and BP are also monitored, so 'only' options are wrong.",
+  "xa": "مع المغنيسيوم لازم نفحص المنعكسات (DTRs) باستمرار."
+ },
+ "3532": {
+  "x": "Opioids such as morphine depress the brainstem respiratory center, so respiratory depression is the priority adverse effect. Morphine tends to cause hypotension, urinary retention and bradycardia rather than the other options.",
+  "xa": "أهم أثر جانبي للمورفين هو تثبيط التنفس (respiratory depression)."
+ },
+ "3533": {
+  "x": "Vitamin K reverses warfarin by restoring synthesis of clotting factors II, VII, IX and X. Protamine reverses heparin, naloxone reverses opioids, and flumazenil reverses benzodiazepines.",
+  "xa": "ترياق الوارفارين (warfarin) هو فيتامين K."
+ },
+ "3534": {
+  "x": "When the drug is known and a specific antidote exists, giving that antidote is the priority after airway support. Induced vomiting is no longer recommended, charcoal alone may be insufficient, and waiting delays treatment.",
+  "xa": "عند التسمم بدواء معروف نعطي الترياق الخاص (antidote) فوراً."
+ },
+ "3535": {
+  "x": "A complete handoff report on transfer keeps care uninterrupted and safe across settings, which is continuity of care. It is not about patient autonomy, delegation of tasks or grouping infected patients.",
+  "xa": "التسليم الكامل عند نقل المريض يحقق استمرارية الرعاية (continuity of care)."
+ },
+ "3536": {
+  "x": "An INR of 8.2 with hematuria means warfarin over-anticoagulation with bleeding, which is reversed with vitamin K (phytonadione). Protamine is for heparin; calcium gluconate and flumazenil are unrelated antidotes.",
+  "xa": "نزيف مع INR مرتفع بسبب الوارفارين يعالج بفيتامين K."
+ },
+ "3537": {
+  "x": "Naloxone is an opioid antagonist that rapidly reverses morphine-induced respiratory depression. Flumazenil is for benzodiazepines, atropine for bradycardia/organophosphates, protamine for heparin.",
+  "xa": "ترياق المورفين هو النالوكسون (Naloxone/Narcan)."
+ },
+ "3538": {
+  "x": "A very high aPTT with active bleeding on unfractionated heparin calls for protamine sulfate, which neutralizes heparin. Vitamin K reverses warfarin and idarucizumab reverses dabigatran.",
+  "xa": "ترياق الهيبارين (heparin) هو البروتامين (protamine sulfate)."
+ },
+ "3539": {
+  "x": "Unfractionated heparin is titrated using the aPTT, usually kept at 1.5–2.5 times control. PT/INR is used for warfarin, and bleeding time reflects platelet function.",
+  "xa": "جرعة الهيبارين الوريدي تُضبط حسب تحليل aPTT."
+ },
+ "3540": {
+  "x": "Severe burning during IV potassium may mean the infusion is too concentrated or fast, or that infiltration/phlebitis has occurred, so the nurse stops it and assesses the site first. Speeding up or continuing could cause tissue damage.",
+  "xa": "ألم حارق مع البوتاسيوم الوريدي: أوقف المحلول فوراً وافحص مكان الكانيولا."
+ },
+ "3541": {
+  "x": "Warfarin toxicity (INR 7.2) with active bleeding is reversed with vitamin K (phytonadione), sometimes with prothrombin complex concentrate. Protamine is for heparin, naloxone for opioids, flumazenil for benzodiazepines.",
+  "xa": "نزيف مع الوارفارين يعالج بفيتامين K."
+ },
+ "3542": {
+  "x": "Naloxone reverses opioid effects, restoring breathing and consciousness after morphine overdose. The other agents reverse benzodiazepines, heparin or warfarin.",
+  "xa": "تثبيط التنفس من المورفين يعالج بالنالوكسون (Naloxone)."
+ },
+ "3543": {
+  "x": "Heparin increases bleeding risk, so the key teaching is to avoid injury-prone activities and report bleeding signs promptly. Aspirin adds bleeding risk, doses are never doubled, and leafy greens matter for warfarin, not heparin.",
+  "xa": "مع الهيبارين: تجنب الإصابات وبلّغ فوراً عن أي نزيف."
+ },
+ "3544": {
+  "x": "Leafy green vegetables are rich in vitamin K, which counteracts warfarin; intake should be kept consistent rather than suddenly increased. Citrus, milk and fish do not significantly affect warfarin.",
+  "xa": "مريض الوارفارين يتجنب الإكثار من الخضار الورقية لأنها غنية بفيتامين K."
+ },
+ "3545": {
+  "x": "Nitroglycerin dosing must follow the prescriber's order, so the nurse explains proper use and the risks of self-medicating from AI advice and refers the client to the physician. Giving the dose or ignoring the concern is unsafe.",
+  "xa": "لا تعطِ دواء بناءً على نصيحة الذكاء الاصطناعي (AI)؛ اشرح الخطورة وارجع للطبيب."
+ },
+ "3546": {
+  "x": "Dizziness on standing in a client on antihypertensives is typical of orthostatic (postural) hypotension caused by vasodilation and reduced BP. A hypertensive crisis would present with very high BP and headache.",
+  "xa": "الدوخة عند الوقوف مع أدوية الضغط سببها هبوط الضغط الوضعي (orthostatic hypotension)."
+ },
+ "3547": {
+  "x": "The client exceeded the prescribed nitroglycerin dose based on AI advice, so the nurse should teach the danger of self-adjusting doses from AI and reinforce following the prescription (while assessing for hypotension). Doing nothing or changing the order is inappropriate.",
+  "xa": "علّم المريض خطورة تغيير جرعة الدواء حسب الذكاء الاصطناعي والتزامه بوصفة الطبيب."
+ },
+ "3548": {
+  "x": "Corticosteroids such as dexamethasone reduce vasogenic edema around brain tumors. Antibiotics do not treat edema, and anticonvulsants prevent seizures rather than reduce swelling.",
+  "xa": "تورم الدماغ حول الورم يعالج بالكورتيزون (corticosteroids) مثل dexamethasone."
+ },
+ "3549": {
+  "x": "A history of severe IgE-mediated penicillin anaphylaxis raises concern about cross-reactivity with cephalosporins, so the nurse holds the drug and clarifies with the prescriber. Giving a partial dose or acetaminophen does not prevent anaphylaxis.",
+  "xa": "حساسية شديدة للبنسلين: أوقف السيفالوسبورين وراجع الطبيب بسبب التحسس المتصالب (cross-reactivity)."
+ },
+ "3550": {
+  "x": "Isoniazid depletes pyridoxine (vitamin B6), commonly causing peripheral neuropathy, so B6 is often co-prescribed. Ototoxicity is linked to streptomycin and optic neuritis to ethambutol.",
+  "xa": "الآيزونيازيد (isoniazid) يسبب تنميل الأطراف، ونعطي فيتامين B6 للوقاية."
+ },
+ "3551": {
+  "x": "Mydriatics and cycloplegics such as atropine dilate the pupil and further block aqueous outflow, worsening angle closure. Beta-blockers, carbonic anhydrase inhibitors and miotics are used to treat glaucoma.",
+  "xa": "في الجلوكوما مغلقة الزاوية يُمنع الأتروبين وموسعات الحدقة (mydriatics)."
+ },
+ "3552": {
+  "x": "High-dose systemic steroids for several weeks cause immunosuppression, so live vaccines such as varicella or MMR are contraindicated. Inactivated, recombinant and polysaccharide vaccines are safe.",
+  "xa": "مع جرعات الكورتيزون العالية تُمنع اللقاحات الحية مثل MMR والجدري المائي.",
+  "o": [
+   "Inactivated quadrivalent influenza vaccine",
+   "Live attenuated varicella or MMR vaccine",
+   "Recombinant hepatitis B vaccine",
+   "23-valent pneumococcal polysaccharide vaccine"
+  ]
+ },
+ "3553": {
+  "x": "ACE inhibitors increase bradykinin, which commonly causes a persistent dry cough. They tend to cause hyperkalemia, not hypokalemia, and are not linked to weight gain or constipation.",
+  "xa": "الكحة الجافة أثر شائع لأدوية ACE inhibitors مثل captopril."
+ },
+ "3554": {
+  "x": "Regular (short-acting) insulin peaks about 2–4 hours after subcutaneous injection, so a 07:30 dose peaks around 09:30–11:30 AM, when hypoglycemia is most likely.",
+  "xa": "الإنسولين العادي (Regular) يبلغ ذروته بعد 2-4 ساعات.",
+  "o": [
+   "08:00 AM",
+   "09:30 AM to 11:30 AM",
+   "01:30 PM to 03:30 PM",
+   "07:00 PM"
+  ]
+ },
+ "3555": {
+  "x": "Over-the-counter remedies for ear complaints often contain antihistamines or similar agents that can cause dizziness and drowsiness, so these are the likely cause. Simple analgesics are less likely to produce dizziness.",
+  "xa": "الدوخة بعد دواء من الصيدلية غالباً بسبب مضادات الهيستامين (antihistamine)."
+ },
+ "3556": {
+  "x": "OCD responds best to combined medication (e.g., SSRIs) and cognitive-behavioral therapy, and stopping either early raises relapse risk. Improvement is a reason to continue, not to stop.",
+  "xa": "مريض الوسواس القهري (OCD) يستمر على الدواء والعلاج النفسي معاً حتى بعد التحسن."
+ },
+ "3557": {
+  "x": "If buprenorphine fails to control severe opioid withdrawal, methadone, a full opioid agonist, can be used. Naloxone would precipitate withdrawal and flumazenil is for benzodiazepines.",
+  "xa": "إذا لم يكفِ buprenorphine لأعراض انسحاب الأفيون نستخدم الميثادون (Methadone)."
+ },
+ "3558": {
+  "x": "Paracetamol relieves pain without irritating the gastric mucosa, whereas NSAIDs such as ibuprofen, aspirin and diclofenac inhibit protective prostaglandins and can worsen ulcers or cause bleeding.",
+  "xa": "مريض قرحة المعدة يأخذ باراسيتامول، وتُمنع مضادات الالتهاب NSAIDs."
+ },
+ "3559": {
+  "x": "Paracetamol is the safest analgesic for peptic ulcer because it lacks the gastric toxicity of NSAIDs. Ibuprofen, aspirin and diclofenac increase ulcer and bleeding risk.",
+  "xa": "الباراسيتامول آمن لمريض القرحة بعكس الأسبرين والبروفين."
+ },
+ "3560": {
+  "x": "Levothyroxine is absorbed best on an empty stomach with water 30–60 minutes before breakfast. Food, dairy, calcium and iron all reduce its absorption.",
+  "xa": "الليفوثيروكسين (levothyroxine) يؤخذ على الريق صباحاً قبل الفطور بنصف ساعة إلى ساعة."
+ },
+ "3561": {
+  "x": "Respiratory depression, absent reflexes and oliguria indicate magnesium toxicity, so the infusion is stopped and calcium gluconate given as the antidote. Slowing the rate is insufficient and hydralazine or furosemide do not reverse toxicity.",
+  "xa": "تسمم المغنيسيوم: أوقف المحلول وأعطِ calcium gluconate."
+ },
+ "3562": {
+  "x": "Carbamazepine can cause bone marrow suppression, including agranulocytosis and aplastic anemia, so CBCs are monitored and sore throat or fever reported. Blindness and false pregnancy tests are not typical effects.",
+  "xa": "الكاربامازيبين (carbamazepine) قد يسبب نقص كريات الدم البيضاء (agranulocytosis).",
+  "a": 2
+ },
+ "3563": {
+  "x": "A computer warning that appears when a high-risk drug is ordered is an alert (reminder) function; it warns but still lets the user proceed. A forcing function physically prevents the error from being made at all.",
+  "xa": "التنبيه الذي يظهر عند طلب دواء خطير يسمى تنبيه (alert)، وليس forcing function.",
+  "a": 0
+ },
+ "3564": {
+  "x": "Many drugs are cleared by the kidneys, so a fall in GFR can cause accumulation and toxicity, requiring dose adjustment. GFR is not primarily used to guide oxygen or diet.",
+  "xa": "انخفاض GFR يعني ضعف الكلى ويحتاج تعديل جرعات الأدوية."
+ },
+ "3565": {
+  "x": "Barcode scanners read the patient wristband and medication barcode to confirm the right patient and drug before administration. ECG, pulse oximeter and glucometer measure physiological data, not identity.",
+  "xa": "جهاز قراءة الباركود (barcode scanner) يتحقق من هوية المريض والدواء قبل الإعطاء.",
+  "a": 2
+ },
+ "3566": {
+  "x": "Refusal based on a misconception calls for patient education about why the medications are needed and the risks of stopping them, while still respecting the final informed choice. Ignoring or discharging the patient is inappropriate.",
+  "xa": "إذا رفض المريض الدواء لعدم قناعته نثقفه عن أهميته."
+ },
+ "3568": {
+  "x": "Shifting away from the patient's concern to the nurse's own agenda is the barrier of changing the subject, which blocks communication. No advice, reassurance or defending is being given.",
+  "xa": "تغيير الموضوع عند سؤال المريض عائق في التواصل (changing the subject)."
+ },
+ "3570": {
+  "x": "Metformin is commonly held before surgery because of the risk of lactic acidosis, especially with contrast or reduced renal perfusion. Vitamin C, acetaminophen and iron are not oral antidiabetics.",
+  "xa": "يُوقف الميتفورمين (metformin) قبل العملية لخطر الحماض اللبني."
+ },
+ "3571": {
+  "x": "For a diabetic patient, metformin is typically withheld before surgery to reduce the risk of lactic acidosis. Levothyroxine is usually continued, and aspirin decisions depend on cardiac indication.",
+  "xa": "مريض السكري قبل العملية يوقف الميتفورمين عادة."
+ },
+ "3572": {
+  "x": "Stopping prescribed diabetic medication for herbs risks hyperglycemia and complications, so the nurse educates about adherence and potential risks. Encouraging herbs or ignoring the behavior is unsafe.",
+  "xa": "ثقّف المريض عن أهمية الالتزام بالدواء وخطورة الاعتماد على الأعشاب فقط."
+ },
+ "3574": {
+  "x": "The nurse respects the patient's autonomy while giving evidence-based information about the risks of replacing medication with herbs so the choice is informed. Supporting herbs or immediately dismissing the patient damages trust.",
+  "xa": "احترم قرار المريض وقدّم له معلومات علمية (evidence-based) عن الدواء والأعشاب."
+ },
+ "3576": {
+  "x": "A glucose of 30 mmol/L (about 540 mg/dL) is severe hyperglycemia that may signal DKA or HHS, so the physician must be notified promptly. Juice and food would raise glucose further and waiting is unsafe.",
+  "xa": "سكر 30 mmol/L ارتفاع خطير يتطلب إبلاغ الطبيب فوراً."
+ },
+ "3578": {
+  "x": "A physician asking for morphine for his own pain is still a patient who needs assessment and a proper order, so the nurse refers him to the emergency department. Giving a controlled drug without an order is illegal.",
+  "xa": "إذا طلب طبيب مورفين لنفسه نحوله للطوارئ (ER) ولا نعطيه بدون تقييم ووصفة."
+ },
+ "3579": {
+  "x": "Nurses cannot independently prescribe controlled drugs like morphine, so the request is handled by referral and institutional policy. Giving it would violate scope of practice and ignoring the request is unprofessional.",
+  "xa": "الممرض لا يصرف المورفين بدون وصفة؛ اتبع سياسة المستشفى."
+ },
+ "3580": {
+  "x": "After giving a drug to the wrong patient, the first priority is patient safety: assess the patient, including vital signs, for adverse effects. The physician and charge nurse are then notified and an incident report completed.",
+  "xa": "عند إعطاء دواء لمريض خطأ: أولاً قيّم المريض وعلاماته الحيوية ثم أبلغ الطبيب.",
+  "a": 1,
+  "q": "A doctor ordered a medication for a patient. After the nurse gave the medication, she realized it was given to the wrong patient. What is the nurse's first action?"
+ },
+ "3582": {
+  "x": "Dose = (0.125 mg ÷ 0.5 mg) × 2 mL = 0.5 mL.",
+  "xa": "الحساب: 0.125 ÷ 0.5 × 2 = 0.5 مل.",
+  "a": 1,
+  "o": [
+   "0.25 mL",
+   "0.5 mL",
+   "1 mL",
+   "2 mL"
+  ]
+ },
+ "3583": {
+  "x": "1 g = 1000 mg, and 1000 mg ÷ 250 mg per tablet = 4 tablets per dose; QID describes frequency, not the per-dose amount.",
+  "xa": "1 جرام = 1000 ملجم ÷ 250 = 4 حبات للجرعة."
+ },
+ "3584": {
+  "x": "Convert 1 g to 1000 mg, then 1000 ÷ 250 = 4 tablets for each dose; twice daily does not change the per-dose count.",
+  "xa": "كل جرعة 1000 ملجم ÷ 250 = 4 حبات."
+ },
+ "3585": {
+  "x": "Total dose = 22 mg × 10 = 220 mg.",
+  "xa": "الجرعة الكلية 22 × 10 = 220 ملجم."
+ },
+ "3586": {
+  "x": "PRN (pro re nata) means the drug is given only when the patient needs it, within the ordered parameters such as minimum interval and indication. It is not a fixed schedule, a one-time dose or a bedtime dose.",
+  "xa": "PRN تعني يعطى عند الحاجة فقط حسب شروط الطلب.",
+  "a": 1
+ },
+ "3587": {
+  "x": "Rounded to the nearest whole milliliter, 31.25 mL becomes 31 mL because the decimal is below 0.5. 25 mL would be a major underdose.",
+  "xa": "31.25 مل تقرب إلى 31 مل.",
+  "a": 1,
+  "q": "A dosage calculation results in 31.25 mL. When rounded to the nearest whole milliliter, what is the correct volume?"
+ },
+ "3588": {
+  "x": "Organophosphates inhibit acetylcholinesterase causing cholinergic excess (salivation, lacrimation, bradycardia); atropine blocks muscarinic receptors and is first-line, often with pralidoxime. Charcoal and fluids are supportive only.",
+  "xa": "ترياق التسمم بالمبيدات العضوية الفوسفورية (organophosphate) هو الأتروبين."
+ },
+ "3589": {
+  "x": "An IV running at the wrong rate should be corrected to the prescribed rate, the patient assessed, and the patient taught not to adjust the device. Removing or stopping the IV permanently is unnecessary.",
+  "xa": "إذا كان معدل المحلول خطأ نعدله حسب طلب الطبيب ونثقف المريض."
+ },
+ "3590": {
+  "x": "Progestin-only pills commonly cause irregular bleeding and intermenstrual spotting because they lack estrogen to stabilize the endometrium. Weight loss and worsening endometriosis are not expected.",
+  "xa": "حبوب البروجستين فقط تسبب نزيف متقطع بين الدورات (spotting)."
+ },
+ "3591": {
+  "x": "Weighing a surgery's risks against its benefits to choose the best option is ethical decision-making (beneficence and non-maleficence). No error, negligence or malpractice is described.",
+  "xa": "الموازنة بين فوائد ومخاطر العملية تسمى اتخاذ القرار الأخلاقي (ethical decision-making)."
+ },
+ "3592": {
+  "x": "gtt/min = (1000 mL × 15) ÷ 480 min = 31.25, rounded to 31 gtt/min.",
+  "xa": "الحساب: 1000 × 15 ÷ 480 = 31 نقطة/دقيقة."
+ },
+ "3593": {
+  "x": "The standard prophylactic dose of vitamin K (phytonadione) for a term newborn is 1 mg IM (0.5 mg for preterm infants) to prevent vitamin K deficiency bleeding.",
+  "xa": "المولود يأخذ 1 ملجم فيتامين K عضلي بعد الولادة.",
+  "a": 2,
+  "o": [
+   "0.1 mg IM",
+   "0.5 mg IM",
+   "1 mg IM",
+   "5 mg IM"
+  ]
+ },
+ "3594": {
+  "x": "Aspirin, vitamin E and many herbal supplements can impair clotting, so coagulation studies (PT/INR) are the most relevant before surgery. PSA, glucose and CPK do not reflect bleeding risk.",
+  "xa": "الأسبرين وفيتامين E والأعشاب تزيد النزيف، لذلك نفحص PT/INR قبل العملية."
+ },
+ "3595": {
+  "x": "The lesions healed, but pain only fell from 7 to 6 and remains moderate, so the outcome is only partially met; an expected pain outcome would be a much lower, tolerable level.",
+  "xa": "التئام الجلد تحقق لكن الألم ما زال 6/10، فالهدف تحقق جزئياً.",
+  "a": 1,
+  "q": "A home care nurse makes a follow-up visit to a patient who had shingles. A month since the onset, the patient's pain level is six on a scale of one to ten, where one is no pain and ten is greatest pain. Two weeks ago, the pain level was seven. The patient is treated with pain medication as needed, and skin vesicles are completely resolved without any scarring. The patient's condition has which of the following?",
+  "o": [
+   "Met the expected outcome",
+   "Partially met the expected outcome",
+   "Not improved",
+   "Worsened"
+  ]
+ },
+ "3596": {
+  "x": "A forgetful elderly patient with expired medications is at immediate risk of missed or unsafe doses, so ensuring a responsible caregiver supervises medications is the priority safety step. Specialist referral and education can follow.",
+  "xa": "المسن كثير النسيان يحتاج شخصاً مسؤولاً عن أدويته لضمان السلامة.",
+  "q": "A home health nurse visits an elderly patient with mild dementia and hypertension. The daughter informs the nurse that her father frequently forgets to take his medications. During the assessment, the nurse discovers that the medications available in the home are expired. What is the priority nursing action?"
+ },
+ "3597": {
+  "x": "AI suggestions are decision-support tools; the nurse must still follow the hospital's medication administration protocol, including the rights of medication and verification. Blind trust, ignoring the system or delegating judgment are unsafe.",
+  "xa": "اقتراحات الذكاء الاصطناعي (AI) مساعدة فقط، والممرض يتبع بروتوكول وسياسة المستشفى."
+ },
+ "3598": {
+  "x": "A Clinical Decision Support System checks orders against allergies, dose limits and interactions to prevent errors. PACS stores images, and thermometers and oximeters measure vital signs.",
+  "xa": "النظام الذي يفحص الحساسية والجرعات والتداخلات هو CDSS."
+ },
+ "3599": {
+  "x": "Scanning the medication barcode confirms it matches the ordered drug, dose and patient before administration, reducing errors. Cost, documentation and discharge are not its purpose.",
+  "xa": "الهدف من مسح باركود الدواء التأكد من الدواء الصحيح قبل الإعطاء."
+ },
+ "3600": {
+  "x": "Midazolam is a short-acting benzodiazepine used for sedation and amnesia before procedures. It is not an NSAID, opioid or antipyretic.",
+  "xa": "الميدازولام (midazolam) من البنزوديازيبينات (benzodiazepine)."
+ },
+ "3602": {
+  "x": "Taking an antihypertensive that causes orthostatic hypotension at bedtime lets the peak effect occur while lying down, reducing falls from dizziness. Taking it only when BP is high is unsafe.",
+  "xa": "دواء الضغط المسبب لهبوط وضعي يفضل أخذه قبل النوم."
+ },
+ "3603": {
+  "x": "Analgesia is ideally given once labor is established in the active phase; giving it in early latent labor may slow progress, and after delivery is too late for labor pain.",
+  "xa": "مسكن الولادة يعطى عند الانتقال للمرحلة النشطة (active phase)."
+ },
+ "3604": {
+  "x": "Calcium gluconate antagonizes magnesium at the neuromuscular junction and reverses magnesium sulfate toxicity. Protamine, vitamin K and naloxone reverse other drugs.",
+  "xa": "ترياق المغنيسيوم هو calcium gluconate."
+ },
+ "3605": {
+  "x": "Evidence-based practice combines research, clinical expertise and patient preference; relying only on routine while ignoring evidence is not EBP. The other options are EBP actions.",
+  "xa": "تجاهل الأدلة والاعتماد على الروتين فقط ليس ممارسة مبنية على الدليل (EBP).",
+  "q": "A nurse is reviewing evidence-based practice (EBP). Which action is NOT considered evidence-based?"
+ },
+ "3606": {
+  "x": "After a medication error the nurse first assesses the patient for harm and informs the physician so treatment can begin, then documents per policy. Hiding or ignoring errors is unethical.",
+  "xa": "عند خطأ دوائي: قيّم المريض وأبلغ الطبيب أولاً."
+ },
+ "3607": {
+  "x": "Medication errors must be reported according to hospital policy (after ensuring patient safety) so they can be managed and prevented. Hiding or ignoring them is unethical and unsafe.",
+  "xa": "الخطأ الدوائي يجب الإبلاغ عنه حسب سياسة المستشفى."
+ },
+ "3608": {
+  "x": "An error caught before it reaches the patient is a near miss. Adverse and sentinel events involve actual harm, and never events are specific serious preventable incidents.",
+  "xa": "الخطأ الذي اكتُشف قبل وصوله للمريض يسمى near miss."
+ },
+ "3609": {
+  "x": "Alcohol interacts dangerously with many drugs (CNS depressants, metronidazole, anticoagulants, hypoglycemics), so clients are routinely warned against it.",
+  "xa": "الكحول له تداخلات خطيرة مع كثير من الأدوية."
+ },
+ "3610": {
+  "x": "The sciatic nerve runs down the posterior thigh, so IM injections there risk nerve injury; the vastus lateralis on the anterolateral thigh is the safe thigh site.",
+  "xa": "الحقن في خلف الفخذ يهدد العصب الوركي (sciatic nerve)."
+ },
+ "3611": {
+  "x": "PRN (pro re nata) means 'as needed'. Daily, twice daily (BID) and at bedtime (HS) are different abbreviations.",
+  "xa": "PRN تعني عند الحاجة."
+ },
+ "3613": {
+  "x": "Dose = 0.01 mg/kg × 2.5 kg = 0.025 mg; at 1 mg/mL this equals 0.025 mL.",
+  "xa": "الجرعة 0.01 × 2.5 = 0.025 ملجم = 0.025 مل.",
+  "o": [
+   "0.25 mL",
+   "0.1 mL",
+   "2.5 mL",
+   "0.025 mL"
+  ]
+ },
+ "3614": {
+  "x": "A dose that seems wrong is clarified with the prescribing physician before giving it, since only the prescriber can change the order. The pharmacist or supervisor may be consulted if the prescriber is unavailable.",
+  "xa": "إذا كانت الجرعة تبدو خطأ نتواصل مع الطبيب الواصف قبل الإعطاء."
+ },
+ "3615": {
+  "x": "Each 1 g dose = 1000 mg ÷ 500 mg × 5 mL = 10 mL; BID gives 2 doses, so 20 mL per day.",
+  "xa": "كل جرعة 10 مل × مرتين = 20 مل يومياً.",
+  "a": 0
+ }
+}

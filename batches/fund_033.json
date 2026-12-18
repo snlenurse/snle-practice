@@ -1,0 +1,373 @@
+{
+"3720": {
+"x": "Warfarin effect is monitored with the PT/INR (usual target about 2-3); hemoglobin, WBC and platelets do not measure its anticoagulant effect.",
+"xa": "فعالية الوارفارين (warfarin) تُقاس بفحص INR."
+},
+"3723": {
+"a": 0,
+"x": "Root cause analysis maps the sequence of events with flow charts (and fishbone diagrams) to find system causes of errors; the Delphi technique is a consensus method among experts, not an error investigation tool.",
+"xa": "تحليل السبب الجذري (root cause) يستخدم المخططات الانسيابية (flow chart) لتتبع خطوات الخطأ."
+},
+"3729": {
+"x": "Rate = volume ÷ time = 1000 mL ÷ 8 h = 125 mL/hr.",
+"xa": "1000 ÷ 8 = 125 مل/ساعة."
+},
+"3730": {
+"q": "A nurse is preparing an order of diphenhydramine (Amydramine) 30 mg PO twice daily. The available solution is labeled 15 mg/5 mL. What volume should the nurse administer per dose?",
+"x": "Dose ÷ concentration × volume = 30 mg ÷ 15 mg × 5 mL = 10 mL.",
+"xa": "(30 ÷ 15) × 5 = 10 مل."
+},
+"3731": {
+"x": "1 gram equals 1000 milligrams, so 1 g = 1000 mg.",
+"xa": "1 جرام = 1000 ملغ."
+},
+"3732": {
+"x": "1 g = 1000 mg, and 1000 ÷ 250 = 4 tablets; the order is a standard safe dose, so giving four tablets is correct and there is no need to delay or call.",
+"xa": "1 جرام = 4 حبات من 250 ملغ، فيعطيها الممرض مباشرة."
+},
+"3733": {
+"x": "The ordered 1 g equals four 250 mg tablets, which is a normal paracetamol dose, so the nurse simply gives four tablets on time.",
+"xa": "الجرعة صحيحة وتساوي 4 حبات × 250 ملغ."
+},
+"3734": {
+"x": "Four 250 mg tablets provide the ordered 1 g; the dose is within the safe range, so holding, calling, or waiting for a new tablet strength only delays care.",
+"xa": "يعطي 4 حبات 250 ملغ لأنها تساوي 1 جرام."
+},
+"3735": {
+"x": "Vancomycin is nephrotoxic, so a rising creatinine means the dose should be held and the provider notified for dose adjustment and drug level checks.",
+"xa": "الفانكومايسين (vancomycin) يضر الكلى، فإذا ارتفع الكرياتينين نوقف الجرعة ونبلغ الطبيب."
+},
+"3736": {
+"x": "1 g = 1000 mg; 1000 mg ÷ 500 mg per tablet = 2 tablets.",
+"xa": "1000 ÷ 500 = حبتين."
+},
+"3737": {
+"a": 1,
+"o": [
+"0.07 mg",
+"0.7 mg",
+"7 mg",
+"70 mg"
+],
+"x": "Dose = 0.01 mg/kg × 70 kg = 0.7 mg.",
+"xa": "0.01 × 70 = 0.7 ملغ."
+},
+"3738": {
+"x": "Corticosteroids like dexamethasone are given in the early morning to match the body's natural cortisol peak and reduce adrenal suppression and insomnia.",
+"xa": "الكورتيزون (dexamethasone) يُعطى صباحاً لأنه يوافق ذروة الكورتيزول الطبيعية."
+},
+"3740": {
+"x": "The abdomen is the preferred insulin site because it has the fastest and most consistent absorption; arm, thigh and buttock absorb more slowly.",
+"xa": "أفضل مكان للإنسولين هو البطن (abdomen) لأن الامتصاص أسرع وأثبت."
+},
+"3741": {
+"x": "Tube placement must be confirmed per policy (e.g., pH aspirate or X-ray) before giving anything through an NGT to prevent aspiration; drugs are not mixed with formula and the tube is not removed.",
+"xa": "قبل إعطاء الدواء من أنبوب الأنف المعدي (NGT) نتأكد من مكانه."
+},
+"3742": {
+"x": "1000 mL ÷ 6 h = 166.7 mL/hr, rounded to 167 mL/hr.",
+"xa": "1000 ÷ 6 ≈ 167 مل/ساعة."
+},
+"3743": {
+"o": [
+"\"Taking the pill at the same time helps you remember to take it daily.\"",
+"\"It prevents gastrointestinal upset and nausea associated with the medication.\"",
+"\"It maintains a consistent hormone level in your body to ensure effectiveness.\"",
+"\"Taking it consistently prevents the development of blood clots (thrombosis).\""
+],
+"x": "Daily same-time dosing keeps hormone levels steady so ovulation stays suppressed; it does not prevent nausea or clots, and remembering is only a secondary benefit.",
+"xa": "أخذ حبوب منع الحمل بنفس الوقت يحافظ على مستوى ثابت للهرمون فتبقى فعالة."
+},
+"3747": {
+"q": "A nurse is solving a simple dosage calculation. The order is 500 mg, and the available tablets are 500 mg each. How many tablets should the nurse give?",
+"x": "Desired ÷ have = 500 mg ÷ 500 mg = 1 tablet.",
+"xa": "500 ÷ 500 = حبة واحدة."
+},
+"3748": {
+"x": "Anticonvulsants need steady blood levels, so they are given at the same time daily and never stopped suddenly, which can trigger status epilepticus.",
+"xa": "دواء الصرع يُعطى بنفس الوقت يومياً ولا يُوقف فجأة."
+},
+"3749": {
+"x": "Routine home insulin is injected subcutaneously into fatty tissue for steady absorption; IV is only for regular insulin in hospital, and IM/ID are not used.",
+"xa": "الإنسولين في البيت يُعطى تحت الجلد (SC)."
+},
+"3750": {
+"x": "Benzodiazepines are CNS depressants (anxiolytic, sedative) with essentially no stimulant effect, unlike some antidepressants that can cause activation.",
+"xa": "البنزوديازيبينات (benzodiazepines) مهدئة وليس لها تأثير منبه."
+},
+"3751": {
+"x": "Correct MDI use: shake, exhale fully, seal lips on the mouthpiece, press the canister while inhaling slowly and deeply, then hold the breath about 10 seconds.",
+"xa": "البخاخ (MDI): رجّه، أخرج النفس، ثم اضغط مع شهيق بطيء."
+},
+"3753": {
+"x": "Documenting before giving a drug is unsafe and inaccurate; the first step is to address it privately with the colleague, escalating if it continues.",
+"xa": "نتكلم مع الزميل على انفراد عن خطأ التوثيق قبل إعطاء الدواء."
+},
+"3754": {
+"x": "AI tools may support decisions but every medication order must be verified by a qualified professional; the nurse ensures verification rather than ignoring or blindly encouraging it.",
+"xa": "أي اقتراح من الذكاء الاصطناعي (AI) يجب التحقق منه قبل استخدامه."
+},
+"3756": {
+"x": "Repeated unsafe medication practice after guidance threatens patient safety, so it must be reported to the supervisor through the chain of command.",
+"xa": "تكرار الخطأ رغم التوجيه يُبلّغ للمشرف حسب التسلسل الإداري."
+},
+"3757": {
+"x": "Patient safety comes first: assess the patient for effects, then report the error to the charge nurse so it can be managed and documented.",
+"xa": "عند خطأ دوائي: نفحص المريض أولاً ثم نبلّغ رئيسة التمريض."
+},
+"3758": {
+"x": "A cracked ampule may be contaminated or contain glass and is not sterile, so it is discarded per policy and a new one obtained.",
+"xa": "الأمبولة المكسورة تُرمى حسب السياسة ولا تُستخدم."
+},
+"3759": {
+"x": "Giving a drug without checking the order is a serious safety breach that has already reached the patient, so it should be reported to the person in charge of the unit.",
+"xa": "إعطاء دواء بدون التحقق من الأمر يُبلّغ لمسؤول القسم."
+},
+"3760": {
+"x": "When an error is in progress, the priority is to stop it immediately by speaking to the colleague directly, then report and document as policy requires.",
+"xa": "إذا رأيت خطأ قبل أن يصل للمريض، أوقفه فوراً بالكلام مع الزميل."
+},
+"3761": {
+"x": "Documenting a drug that was never given is falsification of records, so it is reported through the chain of command per policy, not ignored or confronted publicly.",
+"xa": "تزوير التوثيق يُبلّغ حسب التسلسل الإداري والسياسة."
+},
+"3762": {
+"x": "False documentation is a serious legal and safety issue and should be reported through the formal incident reporting system.",
+"xa": "التوثيق الكاذب يُبلّغ عن طريق نظام تقارير الحوادث (incident report)."
+},
+"3765": {
+"x": "Increasing agitation, pacing and repeated questioning are early warning signs of escalating behavior that may lead to violence.",
+"xa": "الهياج والمشي المتكرر علامات مبكرة للعنف."
+},
+"3766": {
+"x": "The nurse first corrects the technique and re-teaches the patient so self-administration becomes safe; taking insulin away or only reporting does not solve the problem.",
+"xa": "نصحح طريقة المريض ونعلّمه حقن الإنسولين بشكل صحيح."
+},
+"3767": {
+"x": "Pocketing a narcotic breaks controlled-drug policy and may indicate diversion, so it must be reported to the supervisor per policy.",
+"xa": "وضع المخدر في الجيب مخالفة تُبلّغ للمشرف."
+},
+"3768": {
+"x": "Before harm occurs, the first step is to speak privately with the nurse so the drug is checked against the chart; escalate if unsafe practice continues.",
+"xa": "نكلم الممرض على انفراد ليتحقق من الدواء قبل إعطائه."
+},
+"3769": {
+"x": "Unsafe practice that persists after education and counseling must be escalated to the supervisor according to policy.",
+"xa": "الخطأ المتكرر بعد التوجيه يُرفع للمشرف."
+},
+"3770": {
+"x": "A confused patient cannot reliably state identity, so scanning the ID band and medication barcode (BCMA) is the most accurate check; room numbers and pill appearance are not valid identifiers.",
+"xa": "مع المريض المشوش نستخدم مسح الباركود (BCMA) للسوار والدواء."
+},
+"3771": {
+"x": "Giving a drug to anyone other than the right patient, or bypassing identity checks, is a medication error.",
+"xa": "إعطاء الدواء قبل التأكد من المريض الصحيح خطأ دوائي."
+},
+"3772": {
+"q": "A nurse prepares to administer 0.3 g of IV clindamycin phosphate. The stock medication is labeled 900 mg in 6 mL. How many milliliters should the nurse prepare?",
+"x": "0.3 g = 300 mg; 300 mg ÷ 900 mg × 6 mL = 2 mL.",
+"xa": "0.3 جرام = 300 ملغ، و(300 ÷ 900) × 6 = 2 مل."
+},
+"3773": {
+"x": "Medications are documented only after they are actually given, so the record reflects what really happened.",
+"xa": "التوثيق يكون بعد إعطاء الدواء وليس قبله."
+},
+"3774": {
+"x": "Intramuscular injections are given at 90 degrees to reach muscle; 45 degrees is subcutaneous and 10-15 degrees is intradermal.",
+"xa": "الحقن العضلي (IM) بزاوية 90 درجة."
+},
+"3775": {
+"x": "Healthy term newborns receive a single IM dose of vitamin K 1 mg (0.5-1 mg) in the vastus lateralis to prevent hemorrhagic disease.",
+"xa": "جرعة فيتامين K لحديث الولادة 1 ملغ عضلي."
+},
+"3776": {
+"x": "Inject air into NPH (cloudy) first, then into regular (clear), and draw up regular before NPH so the cloudy insulin does not contaminate the clear vial (clear before cloudy).",
+"xa": "نسحب الإنسولين الصافي (regular) قبل العكر (NPH)."
+},
+"3777": {
+"x": "Questioning an order that could harm the patient protects the patient's safety and interests, which is advocacy.",
+"xa": "سؤال الطبيب عن أمر قد يضر المريض هو دفاع عن المريض (advocacy)."
+},
+"3778": {
+"x": "A black box warning is the strongest FDA warning, indicating serious or life-threatening risks.",
+"xa": "تحذير الصندوق الأسود (black box) يعني خطر شديد أو مهدد للحياة."
+},
+"3780": {
+"x": "After a medication error the first action is to assess the patient for adverse effects; reporting and incident forms follow.",
+"xa": "أول خطوة بعد الخطأ الدوائي فحص حالة المريض."
+},
+"3781": {
+"x": "Patient safety is the priority, so the nurse assesses the patient first, then notifies the provider/manager and completes the incident report.",
+"xa": "نقيّم المريض أولاً ثم نبلّغ ونكتب تقرير الحادث."
+},
+"3783": {
+"x": "Any mismatch between the dose and pump setting must be double-checked against the order and corrected per protocol before infusing.",
+"xa": "إذا اختلفت الجرعة عن ضبط المضخة نتحقق ونتبع البروتوكول."
+},
+"3784": {
+"x": "A questionable order is held, documented, and clarified with the prescriber before giving; giving it, ignoring it, or relying on another nurse is unsafe.",
+"xa": "الأمر المشكوك فيه: أوقفه، وثّقه، وبلّغ الطبيب."
+},
+"3785": {
+"x": "If the prescriber insists on an unsafe dose, the nurse withholds it and escalates through the chain of command (supervisor); the nurse should not give it or abandon the patient.",
+"xa": "إذا أصر الطبيب على جرعة خطيرة نرفع الأمر للمشرف حسب التسلسل."
+},
+"3786": {
+"x": "Telephone orders require write-down and read-back to the prescriber with confirmation to prevent communication errors.",
+"xa": "الأمر الهاتفي: اكتبه ثم أعد قراءته للطبيب (read-back) ليؤكده."
+},
+"3787": {
+"a": 1,
+"o": [
+"0.07 mg",
+"0.7 mg",
+"7 mg",
+"70 mg"
+],
+"x": "0.01 mg/kg × 70 kg = 0.7 mg.",
+"xa": "0.01 × 70 = 0.7 ملغ."
+},
+"3788": {
+"x": "AI suggestions do not replace a valid prescriber order; the nurse follows the physician's order (clarifying with the physician if a real concern exists), not the AI or patient preference.",
+"xa": "الأمر المعتمد هو أمر الطبيب وليس اقتراح الذكاء الاصطناعي."
+},
+"3789": {
+"x": "A dispensed drug that differs from the order must not be given; the nurse reports it to the pharmacy/physician to correct it.",
+"xa": "إذا وصل دواء مختلف عن الموصوف لا نعطيه ونبلّغ الصيدلية أو الطبيب."
+},
+"3792": {
+"x": "SBAR (Situation, Background, Assessment, Recommendation) is a structured tool for clear, concise communication of issues like a missing vial.",
+"xa": "SBAR أداة تواصل منظمة."
+},
+"3793": {
+"x": "Barcode medication administration verifies the right patient and right drug at the bedside to reduce errors; it does not replace judgment or documentation.",
+"xa": "الباركود يؤكد المريض الصحيح والدواء الصحيح."
+},
+"3794": {
+"x": "Failing to report a known error to protect a friend shows a lack of moral courage, the willingness to do the right thing despite personal risk.",
+"xa": "عدم التبليغ عن خطأ لحماية صديق يعني نقص الشجاعة الأخلاقية (moral courage)."
+},
+"3798": {
+"x": "Teaching and demonstrating insulin self-injection gives the teen knowledge and skills to manage their own care, which is empowerment.",
+"xa": "تعليم المراهق حقن الإنسولين بنفسه يمكّنه (empowerment)."
+},
+"3799": {
+"x": "A missing controlled drug must be reported promptly; the SBAR situation clearly states that one morphine ampule is missing, while ignoring, replacing or delaying are unacceptable.",
+"xa": "فقدان أمبولة مورفين يُبلّغ فوراً باستخدام SBAR."
+},
+"3800": {
+"q": "A patient is prescribed 1,000 mL of D5W to infuse at 125 mL/hr. How many total hours will it take for this infusion to complete?",
+"x": "Time = volume ÷ rate = 1000 mL ÷ 125 mL/hr = 8 hours.",
+"xa": "1000 ÷ 125 = 8 ساعات."
+},
+"3801": {
+"q": "A patient is prescribed 400,000 units of penicillin G benzathine IM. The available 10-mL vial is labeled 300,000 units/mL. How many milliliters should the nurse draw up?",
+"o": [
+"0.75 mL",
+"1.33 mL",
+"1.25 mL",
+"1.00 mL"
+],
+"x": "400,000 ÷ 300,000 units/mL = 1.33 mL; note penicillin G benzathine is given deep IM only, never IV.",
+"xa": "400,000 ÷ 300,000 = 1.33 مل، والبنسلين البنزاثين عضلي فقط."
+},
+"3802": {
+"q": "A patient is prescribed an intravenous fluid infusion of 1,000 mL to be infused over 4 hours. What is the required rate setting on the electronic infusion pump in mL/hr?",
+"x": "1000 mL ÷ 4 h = 250 mL/hr.",
+"xa": "1000 ÷ 4 = 250 مل/ساعة."
+},
+"3803": {
+"q": "A patient receives a prescription for paracetamol 500 mg PO QID. How many times each day should the nurse administer this medication?",
+"x": "QID means four times a day; BID is twice and TID three times.",
+"xa": "QID تعني أربع مرات يومياً."
+},
+"3804": {
+"q": "A patient requires 100 mL of IV antibiotic to infuse over 30 minutes. The drop factor of the manual tubing is 10 gtt/mL. What is the flow rate in drops per minute?",
+"o": [
+"15 gtt/min",
+"25 gtt/min",
+"33 gtt/min",
+"50 gtt/min"
+],
+"x": "gtt/min = (100 mL × 10 gtt/mL) ÷ 30 min = 33.3, about 33 gtt/min.",
+"xa": "(100 × 10) ÷ 30 ≈ 33 نقطة/دقيقة."
+},
+"3805": {
+"q": "A patient taking oral digoxin has a serum digoxin level reported at 2.8 ng/mL. The patient complains of nausea and visual halos around lights. What is the priority nursing action?",
+"x": "Therapeutic digoxin is about 0.5-2 ng/mL; 2.8 with nausea and halos indicates toxicity, so hold the dose and notify the provider.",
+"xa": "الغثيان ورؤية هالات مع مستوى عالٍ تعني تسمم الديجوكسين، فنوقف الجرعة ونبلغ الطبيب."
+},
+"3806": {
+"q": "A patient with a complete spinal cord injury at the C6 level suddenly reports a severe throbbing headache and nasal congestion. The blood pressure is 210/105 mmHg, and heart rate is 46 beats/min. What is the nurse's first action?",
+"o": [
+"Place the client in a flat supine position",
+"Raise the head of the bed to a high-Fowler's position (90 degrees)",
+"Administer an intramuscular dose of morphine",
+"Increase the IV infusion rate"
+],
+"x": "These are signs of autonomic dysreflexia; sitting the patient upright lowers BP immediately, then the nurse finds the trigger (bladder, bowel, skin). Lying flat worsens hypertension.",
+"xa": "خلل الانعكاس اللاإرادي (autonomic dysreflexia): نجلس المريض فوراً ثم نبحث عن السبب كالمثانة."
+},
+"3807": {
+"q": "A patient with osteomyelitis has a baseline serum creatinine of 0.9 mg/dL that rises to 2.4 mg/dL after 5 days of IV vancomycin therapy. What should the nurse do prior to hanging the scheduled dose?",
+"x": "A sharp creatinine rise suggests vancomycin nephrotoxicity, so the dose is held and the prescriber notified for trough levels and renal evaluation.",
+"xa": "ارتفاع الكرياتينين مع الفانكومايسين: نوقف الجرعة ونبلغ الطبيب لفحص المستوى ووظائف الكلى."
+},
+"3808": {
+"x": "K 6.8 is hyperkalemia; sodium polystyrene sulfonate (Kayexalate) removes potassium via the gut, whereas potassium chloride would worsen it and naloxone/hydralazine are irrelevant.",
+"xa": "ارتفاع البوتاسيوم يُعالج بـ Kayexalate (sodium polystyrene sulfonate)."
+},
+"3812": {
+"x": "Receiving more drug than prescribed is an overdose; side effects and adverse reactions occur at normal doses and allergy is immune-mediated.",
+"xa": "أخذ جرعة أكبر من الموصوفة يسمى جرعة زائدة (overdose)."
+},
+"3813": {
+"x": "Vitamin K reverses warfarin; protamine reverses heparin, atropine treats bradycardia/organophosphates, and naloxone reverses opioids.",
+"xa": "ترياق الوارفارين هو فيتامين K."
+},
+"3814": {
+"x": "Taking an extra dose beyond what was prescribed is documented as an overdose.",
+"xa": "الجرعة الإضافية تُوثّق كجرعة زائدة (overdose)."
+},
+"3815": {
+"x": "Initial chest pain care follows MONA (morphine, oxygen, nitrates, aspirin) to relieve pain and improve myocardial oxygenation; antibiotics, insulin and fluids do not treat ischemia.",
+"xa": "ألم الصدر يُعالج بـ MONA: مورفين، أكسجين، نيتروجليسرين، أسبرين."
+},
+"3816": {
+"x": "Organophosphates cause cholinergic crisis, and atropine blocks the excess acetylcholine effects (with pralidoxime as an adjunct).",
+"xa": "تسمم المبيدات (organophosphate) ترياقه الأتروبين (atropine)."
+},
+"3817": {
+"x": "DKA is marked by severe hyperglycemia, usually above 250 mg/dL, with ketones and acidosis; the other values are low or normal.",
+"xa": "في DKA يكون السكر مرتفع جداً (مثل 550)."
+},
+"3818": {
+"x": "Nitroglycerin is a vasodilator that can cause hypotension, so blood pressure is checked first (withhold if systolic below about 90); asking about PDE5 inhibitors is also important but follows the BP check.",
+"xa": "قبل النيتروجليسرين نقيس ضغط الدم أولاً."
+},
+"3820": {
+"x": "Identity must be confirmed with two approved identifiers (e.g., full name and date of birth/MRN) and an ID band applied; room numbers or another nurse's recognition are not acceptable.",
+"xa": "نتأكد من هوية المريض بمعرّفين معتمدين (الاسم وتاريخ الميلاد) وليس رقم الغرفة."
+},
+"3821": {
+"a": 0,
+"x": "Although the mnemonic is MONA, the order of initial care is oxygen first, then nitroglycerin, aspirin and morphine (ONAM); morphine is reserved for pain not relieved by nitrates.",
+"xa": "في ألم الصدر نبدأ بالأكسجين أولاً، والمورفين يأتي آخراً."
+},
+"3822": {
+"x": "Sublingual drugs absorb directly into the rich blood supply under the tongue, acting quickly and bypassing stomach breakdown and first-pass liver metabolism.",
+"xa": "الدواء تحت اللسان يُمتص بسرعة ويتجنب تكسيره في المعدة."
+},
+"3823": {
+"x": "An unexplained dose change should be clarified with the prescriber before giving it, which also answers the patient's valid concern.",
+"xa": "إذا تغيرت الجرعة بدون سبب واضح نتحقق من الطبيب."
+},
+"3825": {
+"x": "For a paranoid patient, calmly exploring their concerns builds trust without arguing or reinforcing the delusion; skipping meds or switching nurses avoids the issue.",
+"xa": "مع المريض الذي يظن أنه يُسمَّم نستكشف مخاوفه بهدوء دون جدال."
+},
+"3829": {
+"x": "Low BP on antihypertensives may mean over-treatment or another problem, so the patient should come in for assessment; reassurance alone or self-skipping doses is unsafe.",
+"xa": "ضغط 90/50 مع أدوية الضغط يحتاج حضور المريض للتقييم."
+}
+}
