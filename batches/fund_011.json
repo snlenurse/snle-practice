@@ -1,0 +1,349 @@
+{
+ "1221": {
+  "x": "Semi-Fowler's position lets fluid collect in the lower abdomen and reduces tension on the incision, making breathing easier.",
+  "xa": "بعد عملية الزائدة = نص جلسة (Semi-Fowler)."
+ },
+ "1222": {
+  "x": "Open appendectomy is done through a right lower abdominal incision, so the patient lies supine.",
+  "xa": "عملية الزائدة = على الظهر (Supine)."
+ },
+ "1224": {
+  "x": "Head-down with a left tilt lets the bowel fall away from the right lower quadrant, giving a clear view of the appendix.",
+  "xa": "المنظار للزائدة = على الظهر مع Trendelenburg وميلان لليسار."
+ },
+ "1225": {
+  "x": "TPN carries a heavy glucose load, so the rate is increased slowly to give the body time to make enough insulin and avoid hyperglycemia.",
+  "xa": "نبدأ التغذية الوريدية بالتدريج عشان ما يرتفع السكر (Hyperglycemia)."
+ },
+ "1226": {
+  "x": "Starting TPN gradually prevents a sudden glucose surge that the pancreas cannot handle, which would cause hyperglycemia.",
+  "xa": "التدرج في TPN يمنع ارتفاع السكر (Hyperglycemia)."
+ },
+ "1227": {
+  "x": "TB spreads through small airborne particles, so airborne precautions are needed.",
+  "xa": "السل = عزل هوائي (Airborne)."
+ },
+ "1229": {
+  "x": "Growing Mycobacterium tuberculosis in a sputum culture confirms the diagnosis; X-ray and skin tests only suggest it.",
+  "xa": "تأكيد السل = زراعة البلغم (Sputum culture)."
+ },
+ "1230": {
+  "x": "Repeated GCS scores allow the nurse to compare consciousness level over time and spot deterioration early.",
+  "xa": "تكرار GCS لمقارنة الحالة العصبية مع الوقت."
+ },
+ "1231": {
+  "o": [
+   "15:2",
+   "30:2",
+   "5:1",
+   "3:1"
+  ],
+  "x": "Adult CPR uses 30 compressions to 2 breaths, whether there are one or two rescuers.",
+  "xa": "الإنعاش للكبار = 30 ضغطة مقابل 2 نفس (30:2)."
+ },
+ "1232": {
+  "x": "Airway comes first: opening the airway (head tilt-chin lift) lets air flow before any other step.",
+  "xa": "أول شي نفتح مجرى الهواء (Airway)."
+ },
+ "1233": {
+  "x": "A gait or safety belt gives the nurse a secure hold to steady the patient while walking. Restraints are not a fall-prevention tool.",
+  "xa": "مريض غير متوازن = حزام أمان للمشي (Gait belt)."
+ },
+ "1234": {
+  "o": [
+   "Imbalanced nutrition: less than body requirements",
+   "Anxiety related to confirmed HIV diagnosis",
+   "Pain related to abdominal cramps",
+   "Impaired physical mobility"
+  ],
+  "x": "Weight loss, gum disease and dehydration point to poor intake, so imbalanced nutrition: less than body requirements is the best diagnosis.",
+  "xa": "نقص وزن والتهاب لثة = تغذية أقل من احتياج الجسم."
+ },
+ "1235": {
+  "a": 1,
+  "x": "Vitamin B12 comes mainly from animal foods, so people on plant-based diets are at risk of B12 deficiency.",
+  "xa": "النباتيين معرضين لنقص فيتامين B12."
+ },
+ "1236": {
+  "x": "Immunosuppressed patients can quickly develop active TB, so airborne precautions and prompt evaluation are needed.",
+  "xa": "مريض مناعته ضعيفة وتعرض للسل = عزل هوائي وتقييم سريع."
+ },
+ "1237": {
+  "o": [
+   "Vitamin B6 (pyridoxine)",
+   "Vitamin B12",
+   "Folic acid",
+   "Vitamin D"
+  ],
+  "x": "Isoniazid depletes vitamin B6 (pyridoxine), causing nerve damage, so B6 is given with it.",
+  "xa": "الأيزونيازيد مع فيتامين B6 لمنع التهاب الأعصاب."
+ },
+ "1238": {
+  "x": "Raising the head of the bed lets the diaphragm move down and improves lung expansion while reducing aspiration risk.",
+  "xa": "لتحسين الأكسجين مع جهاز التنفس = رفع الرأس (Semi-Fowler)."
+ },
+ "1240": {
+  "x": "After craniectomy the head is kept elevated to help venous drainage and lower intracranial pressure; high Fowler's is the only head-up option here.",
+  "xa": "بعد عملية الجمجمة نرفع الرأس عشان يقل ضغط الدماغ."
+ },
+ "1241": {
+  "x": "Without a gallbladder, bile release is less controlled, so a low-fat diet reduces diarrhea and discomfort.",
+  "xa": "بعد إزالة المرارة = أكل قليل الدهون (Low-fat)."
+ },
+ "1242": {
+  "a": 2,
+  "x": "Side-lying lets blood and secretions drain from the mouth and keeps the airway clear while the patient recovers from anesthesia.",
+  "xa": "بعد عملية الحلق = على الجنب عشان تنزل الإفرازات (Lateral)."
+ },
+ "1244": {
+  "o": [
+   "Prone",
+   "Supine",
+   "Supine with knees drawn up to the abdomen",
+   "Side-lying"
+  ],
+  "x": "Drawing the knees toward the abdomen relaxes the abdominal muscles and eases pain.",
+  "xa": "ألم البطن = نثني الركب على البطن عشان ترتخي العضلات."
+ },
+ "1245": {
+  "x": "Distension, pain and no bowel sounds suggest the bowel is blocked and has stopped moving, as in intestinal obstruction.",
+  "xa": "انتفاخ وألم بدون أصوات أمعاء = انسداد الأمعاء (Obstruction)."
+ },
+ "1246": {
+  "x": "No gas, no stool and an empty rectum with pain mean nothing is passing through the bowel, which points to obstruction.",
+  "xa": "لا غازات ولا براز = انسداد الأمعاء (Intestinal obstruction)."
+ },
+ "1247": {
+  "x": "SpO2 of 84% with frothy sputum is a severe, life-threatening hypoxia, so high-flow oxygen by non-rebreather is given first, then titrated with close monitoring.",
+  "xa": "تشبع 84% مع بلغم رغوي = أكسجين عالي بالقناع غير المرتد، مع مراقبة."
+ },
+ "1248": {
+  "x": "COPD traps air and CO2, so carbon dioxide builds up and causes respiratory acidosis.",
+  "xa": "الانسداد الرئوي المزمن يحبس CO2 = حماض تنفسي (Respiratory acidosis)."
+ },
+ "1249": {
+  "x": "Vital signs give a quick picture of how stable the patient is, guiding urgent care for chest pain and breathlessness.",
+  "xa": "ألم صدر وضيق نفس = نقيس العلامات الحيوية أول."
+ },
+ "1250": {
+  "x": "Chest pain with sweating may signal MI, so oxygen is given first to improve oxygen supply to the heart muscle.",
+  "xa": "ألم صدر وتعرق = أكسجين أول (Oxygen)."
+ },
+ "1255": {
+  "x": "Crackles from fluid in the alveoli with productive sputum are typical of pneumonia.",
+  "xa": "خرخرة مع بلغم = التهاب رئوي (Pneumonia)."
+ },
+ "1256": {
+  "x": "Blood glucose must be measured first to confirm the level and guide insulin dosing; insulin is not given blindly.",
+  "xa": "السكري الكيتوني: نقيس السكر قبل الإنسولين."
+ },
+ "1257": {
+  "x": "RR 32 and SpO2 88% need more oxygen than a nasal cannula usually gives, so a face mask is appropriate.",
+  "xa": "تشبع 88% وتنفس سريع = قناع وجه (Face mask)."
+ },
+ "1258": {
+  "x": "Very deep pitting that persists over a minute, with widespread swelling, is graded 4+.",
+  "xa": "وذمة عميقة تبقى أكثر من دقيقة = +4."
+ },
+ "1259": {
+  "x": "Fever, cough and coughing blood suggest TB, which requires airborne isolation.",
+  "xa": "حرارة وكحة ودم = اشتباه سل = عزل هوائي."
+ },
+ "1261": {
+  "x": "Low oxygen saturation threatens tissue oxygen supply, so oxygen is given right away.",
+  "xa": "تشبع منخفض = نعطي أكسجين فورا."
+ },
+ "1262": {
+  "x": "Chronic productive cough with weight loss is a classic picture of pulmonary TB.",
+  "xa": "كحة مزمنة ونقص وزن = سل (TB)."
+ },
+ "1263": {
+  "x": "Intact skin with redness and no blisters is stage 1. A blister or shallow open area is stage 2.",
+  "xa": "احمرار بدون فقاعات = المرحلة الأولى (Stage 1)."
+ },
+ "1265": {
+  "x": "Vomiting causes fluid loss, and confusion may be an early sign, so dehydration is the main risk.",
+  "xa": "استفراغ = خطر الجفاف (Dehydration)."
+ },
+ "1266": {
+  "x": "The TB skin test is read 48-72 hours after injection, when induration peaks.",
+  "xa": "فحص السل يقرأ بعد 48-72 ساعة."
+ },
+ "1267": {
+  "x": "Starting TPN slowly and increasing the rate gradually lets insulin output keep up with the glucose load.",
+  "xa": "نبدأ TPN ببطء ونزيد بالتدريج."
+ },
+ "1269": {
+  "x": "Pain during an enema means the fluid is flowing too fast; lowering the container slows it.",
+  "xa": "ألم أثناء الحقنة = ننزل الكيس لتخفيف التدفق."
+ },
+ "1271": {
+  "x": "Redness from the tubing is early pressure injury; padding under the tubing relieves pressure while oxygen continues.",
+  "xa": "احمرار خلف الأذن من الأنبوب = نحط شاش تحته."
+ },
+ "1273": {
+  "x": "The nurse explains that care is given based on need and priority, so unnecessary dressing changes are avoided.",
+  "xa": "نشرح للمريض إن الرعاية حسب الأولوية والحاجة."
+ },
+ "1276": {
+  "x": "Encouraging social and recreational activity reduces isolation and improves mood.",
+  "xa": "الحزن والعزلة = نشجعه يشارك في الأنشطة."
+ },
+ "1278": {
+  "x": "For feeding longer than about 4-6 weeks, a gastrostomy tube is more comfortable and safer than a nasal tube.",
+  "xa": "تغذية طويلة المدى = أنبوب المعدة (Gastrostomy)."
+ },
+ "1281": {
+  "x": "The bladder is sterile, so urinary catheter insertion needs surgical (sterile) asepsis.",
+  "xa": "تركيب القسطرة البولية = تعقيم كامل (Surgical asepsis)."
+ },
+ "1282": {
+  "x": "Negative pressure pulls air into the room and keeps infectious particles from escaping into the hallway.",
+  "xa": "العزل الهوائي = غرفة ضغط سلبي (Negative pressure)."
+ },
+ "1283": {
+  "x": "In the first hours after surgery bleeding is the main danger; infection, dehiscence and pneumonia appear days later.",
+  "xa": "أول ساعات بعد العملية = خطر النزيف (Hemorrhage)."
+ },
+ "1285": {
+  "x": "Vital signs, pain and neurovascular checks are frequent after arthroscopy, but urine output is not measured every 15 minutes.",
+  "xa": "بعد منظار الركبة ما نقيس البول كل 15 دقيقة."
+ },
+ "1286": {
+  "x": "High Fowler's position reduces tension on the incision and abdominal organs and helps fluid drain to the pelvis.",
+  "xa": "بعد الزائدة = جلسة عالية (High Fowler's) تخفف الشد على الجرح."
+ },
+ "1288": {
+  "x": "The subclavian vein lies close to the lung apex, so sudden breathlessness and tachycardia after insertion suggest pneumothorax.",
+  "xa": "بعد قسطرة تحت الترقوة وضيق نفس = استرواح صدري (Pneumothorax)."
+ },
+ "1289": {
+  "x": "Isoniazid can cause peripheral neuropathy, felt as numbness and tingling in hands and feet.",
+  "xa": "تنميل اليدين والرجلين مع الأيزونيازيد = اعتلال الأعصاب الطرفية."
+ },
+ "1290": {
+  "x": "Lithium levels rise when sodium falls, so sodium and fluid intake should stay steady.",
+  "xa": "الليثيوم = ملح ثابت بدون زيادة أو نقص."
+ },
+ "1291": {
+  "x": "PCNL uses a scope through a small back incision to break stones and remove fragments, often leaving a nephrostomy tube.",
+  "xa": "تفتيت وإخراج الحصى بمنظار من الظهر = PCNL."
+ },
+ "1292": {
+  "x": "Neck swelling with breathing trouble may mean bleeding or a hematoma pressing on the airway and needs immediate action.",
+  "xa": "تورم الرقبة بعد الغدة الدرقية مع ضيق نفس = طارئ."
+ },
+ "1293": {
+  "x": "Side-lying lets blood and secretions drain from the mouth and prevents aspiration.",
+  "xa": "بعد اللوزتين = على الجنب (Side-lying)."
+ },
+ "1294": {
+  "x": "Moving and walking early prevents clots, pneumonia and constipation linked to bed rest.",
+  "xa": "الحركة المبكرة تمنع مضاعفات قلة الحركة (Early ambulation)."
+ },
+ "1295": {
+  "x": "If the patient cannot sit up, they lie on the unaffected side with the bed raised 30-45 degrees so the affected side is accessible.",
+  "xa": "البزل الصدري بدون جلوس = على الجنب السليم مع رفع الرأس."
+ },
+ "1296": {
+  "x": "Semi-Fowler's with the head supported eases breathing, reduces swelling and avoids strain on the neck incision.",
+  "xa": "بعد الغدة الدرقية = نص جلسة والرأس مسنود."
+ },
+ "1297": {
+  "x": "Absent breath sounds on one side with no blood return suggest the lung was punctured, causing pneumothorax.",
+  "xa": "غياب صوت التنفس بجهة واحدة = استرواح صدري (Pneumothorax)."
+ },
+ "1298": {
+  "x": "After femoral catheterization the patient lies flat with the leg straight to prevent bleeding at the puncture site.",
+  "xa": "بعد قسطرة القلب = على الظهر والرجل مستقيمة."
+ },
+ "1299": {
+  "x": "After cataract surgery, eye pain, redness or vision change may signal infection or high eye pressure and must be checked.",
+  "xa": "بعد عملية الماء الأبيض نراقب ألم واحمرار ونظر العين."
+ },
+ "1300": {
+  "x": "Healing after liver transplant needs a balanced diet with enough protein and calories.",
+  "xa": "بعد زراعة الكبد = أكل متوازن غني بالبروتين."
+ },
+ "1301": {
+  "x": "After gastrectomy NG drainage is bloody at first, darkens within a day, then becomes greenish-yellow as bile returns; green drainage is the expected ongoing finding.",
+  "xa": "بعد استئصال المعدة: الإفرازات دموية أول، بعدين تصير خضراء (Green)."
+ },
+ "1302": {
+  "x": "A small drop to 92% after extubation is managed with supplemental oxygen by nasal cannula and monitoring.",
+  "xa": "بعد نزع الأنبوب وتشبع 92% = أكسجين بالأنف (Nasal cannula)."
+ },
+ "1303": {
+  "x": "Mask pressure on the nose bridge is relieved by padding or switching to a nasal cannula while oxygen continues.",
+  "xa": "احمرار الأنف من القناع = نخفف الضغط أو نغير لأنبوب الأنف."
+ },
+ "1305": {
+  "x": "Fever, fast pulse and low blood pressure after surgery point to infection; among the choices, risk for infection fits best.",
+  "xa": "حرارة ونبض سريع وضغط منخفض بعد العملية = عدوى."
+ },
+ "1306": {
+  "a": 2,
+  "x": "A drowsy patient after tonsillectomy is placed on the side so blood and secretions drain out and are not aspirated.",
+  "xa": "بعد اللوزتين والمريض نعسان = على الجنب (Lateral)."
+ },
+ "1307": {
+  "x": "Recovery after liver transplant needs extra protein and calories in a balanced diet.",
+  "xa": "بعد زراعة الكبد = بروتين وسعرات عالية."
+ },
+ "1309": {
+  "x": "Making the room safer (clear paths, low bed, good lighting) lowers fall risk without restraints.",
+  "xa": "مريض الزهايمر = نعدل البيئة عشان تكون آمنة."
+ },
+ "1311": {
+  "x": "COPD patients rely on low oxygen to drive breathing, so low-flow oxygen (2 L) is given to avoid CO2 retention.",
+  "xa": "مريض COPD = أكسجين قليل (2 لتر)."
+ },
+ "1312": {
+  "x": "COPD often causes CO2 retention, which leads to dizziness, fatigue and confusion, so CO2 level is most important.",
+  "xa": "COPD مع دوخة وتعب = نشيك على CO2."
+ },
+ "1314": {
+  "x": "For COPD, oxygen is given at low flow (about 2 L/min) to raise saturation without suppressing the breathing drive.",
+  "xa": "COPD = أكسجين 2 لتر بالأنف."
+ },
+ "1317": {
+  "x": "In COPD the target saturation is 88-92% to correct hypoxia without causing CO2 buildup.",
+  "xa": "هدف التشبع في COPD = 88-92%."
+ },
+ "1318": {
+  "x": "High Fowler's lets the diaphragm drop and the lungs expand, easing breathlessness.",
+  "xa": "COPD مع ضيق نفس = جلسة عالية (High Fowler's)."
+ },
+ "1321": {
+  "x": "Sitting upright eases the work of breathing for COPD patients.",
+  "xa": "مريض COPD = جلسة عالية (High Fowler's)."
+ },
+ "1323": {
+  "x": "The nurse supports the grieving patient emotionally but must keep isolation in place to prevent spread.",
+  "xa": "ندعم المريض نفسيا مع الالتزام بالعزل."
+ },
+ "1324": {
+  "x": "A negative-pressure room is used for airborne isolation, as with aerosol risk in COVID-19.",
+  "xa": "غرفة ضغط سلبي = عزل هوائي (Airborne)."
+ },
+ "1325": {
+  "x": "COVID-19 spreads mainly by respiratory droplets and contaminated surfaces, so droplet and contact precautions are used.",
+  "xa": "كورونا = عزل رذاذي وتلامسي."
+ },
+ "1326": {
+  "x": "Oxygen therapy can create aerosols, so the nurse wears an N95 with full PPE.",
+  "xa": "كورونا مع أكسجين = N95 مع لبس وقاية كامل."
+ },
+ "1328": {
+  "x": "A bed alarm alerts staff when the patient gets up, helping prevent falls. Rugs increase trip risk.",
+  "xa": "منع السقوط = جرس السرير (Bed alarm)."
+ },
+ "1330": {
+  "x": "Dry mucosa, gum inflammation and poor intake show the body is not getting enough nutrients.",
+  "xa": "التهاب لثة وقلة أكل = تغذية أقل من الاحتياج."
+ },
+ "1331": {
+  "x": "HIV spreads through blood and body fluids, not by air or casual contact, so standard precautions are enough.",
+  "xa": "الإيدز = احتياطات قياسية (Standard)."
+ }
+}

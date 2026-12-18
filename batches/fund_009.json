@@ -1,0 +1,329 @@
+{
+ "1043": {
+  "x": "Latent TB is commonly treated for 6–9 months with isoniazid (shorter 3–4 month regimens also exist), long enough to clear dormant bacilli.",
+  "xa": "علاج السل الكامن (Latent TB) عادة 6–9 أشهر."
+ },
+ "1044": {
+  "x": "Measles virus stays suspended in the air, so airborne precautions with a negative-pressure room and N95 are needed.",
+  "xa": "الحصبة (Measles) = عزل هوائي (Airborne)."
+ },
+ "1047": {
+  "x": "Pulmonary TB is airborne, so staff wear an N95 respirator. A surgical mask does not filter the tiny particles.",
+  "xa": "السل الرئوي = كمام N95 (احتياطات هوائية)."
+ },
+ "1048": {
+  "x": "Reactivation TB typically causes cavities in the upper lobes, where oxygen levels favor the bacteria.",
+  "xa": "السل النشط في الأشعة = تجاويف في الفصوص العلوية (Cavitary lesions)."
+ },
+ "1050": {
+  "o": [
+   "Contact",
+   "Airborne",
+   "Droplet",
+   "Protective"
+  ],
+  "x": "TB spreads by airborne droplet nuclei, so the patient needs airborne isolation in a negative-pressure room.",
+  "xa": "السل (TB) = عزل هوائي (Airborne)."
+ },
+ "1051": {
+  "x": "Left-sided weakness after stroke limits movement and raises risk of falls, pressure injury and DVT, so impaired physical mobility is the priority.",
+  "xa": "ضعف جانب بعد الجلطة = ضعف الحركة (Impaired physical mobility)."
+ },
+ "1052": {
+  "x": "Active bleeding is the immediate threat, so direct pressure to control it comes first.",
+  "xa": "كسر الأنف مع نزيف = نضغط ونوقف النزيف أولًا."
+ },
+ "1053": {
+  "x": "Controlling the bleeding protects the airway and circulation; the deformity is managed after.",
+  "xa": "إصابة الأنف مع نزيف = إيقاف النزيف أولًا."
+ },
+ "1054": {
+  "x": "A shortened, externally rotated leg that cannot be moved after a fall is the classic sign of hip fracture.",
+  "xa": "قِصَر الرجل مع دورانها للخارج = كسر الورك (Hip fracture)."
+ },
+ "1055": {
+  "x": "The nurse first assesses the patient where they lie for injury before moving them, then gets help and documents.",
+  "xa": "سقوط المريض = نقيّمه على الأرض قبل تحريكه."
+ },
+ "1056": {
+  "x": "The nurse in charge is accountable for unit safety and must ensure the fall is assessed, reported and prevented in future.",
+  "xa": "سقوط المريض = مسؤولية الممرضة المسؤولة (Nurse in charge)."
+ },
+ "1058": {
+  "x": "A bedside commode reduces the distance walked to toilet, cutting fall risk without restraining the patient or limiting fluids.",
+  "xa": "كثرة الذهاب للحمام = كرسي حمام بجانب السرير (Commode)."
+ },
+ "1059": {
+  "x": "Coughing and repeated swallowing while eating suggest food is entering the airway, so risk for aspiration is the priority.",
+  "xa": "كحة أثناء الأكل = خطر الشفط (Risk for aspiration)."
+ },
+ "1061": {
+  "x": "Difficulty passing urine after catheter removal means the bladder is not emptying, which is urinary retention.",
+  "xa": "صعوبة التبول بعد إزالة القسطرة = احتباس البول (Retention)."
+ },
+ "1062": {
+  "x": "Mild incision pain is expected, and a family member can photograph the wound so the nurse can still check it remotely.",
+  "xa": "المريض ما يقدر يصور الجرح = أحد أفراد الأسرة يصوره."
+ },
+ "1063": {
+  "x": "Refusal often comes from not understanding the risk, so the nurse first explains how early walking prevents DVT and pneumonia (and offers pain relief).",
+  "xa": "رفض المشي بعد العملية = نشرح أهمية المشي المبكر لمنع المضاعفات."
+ },
+ "1064": {
+  "x": "Raising the head of bed helps breathing, reduces aspiration risk with the NG tube and eases abdominal tension.",
+  "xa": "بعد استئصال المرارة مع أنبوب معدة = رفع الرأس (Fowler's)."
+ },
+ "1065": {
+  "x": "Left mastectomy affects the left arm only; the right arm keeps full range of motion.",
+  "xa": "استئصال الثدي الأيسر = اليد اليمنى غير متأثرة."
+ },
+ "1066": {
+  "x": "This key uses raised side rails per policy as the fall-prevention step; rails remind the patient to call for help before getting up.",
+  "xa": "منع السقوط حسب هذا السؤال = رفع حواجز السرير."
+ },
+ "1067": {
+  "x": "An open MRSA wound is dressed with sterile technique plus contact precautions (gown and gloves).",
+  "xa": "تغيير ضماد جرح MRSA = تقنية معقمة مع احتياطات تلامس."
+ },
+ "1069": {
+  "x": "An active infected wound needs prescribed antibiotics (such as vancomycin) to treat the MRSA; dressing care supports this.",
+  "xa": "جرح ملتهب بـ MRSA = إعطاء المضاد الحيوي حسب الوصفة."
+ },
+ "1070": {
+  "x": "Hand hygiene is the single most effective way to stop MRSA from spreading to other patients.",
+  "xa": "أهم شيء مع MRSA = غسل اليدين."
+ },
+ "1071": {
+  "x": "A GCS of 10 shows moderately impaired consciousness, so frequent (hourly) neuro checks are needed to catch deterioration early.",
+  "xa": "غلاسكو 10 = تقييم عصبي كل ساعة."
+ },
+ "1072": {
+  "x": "An alert patient who walks benefits from non-slip footwear to prevent slipping. Restraints increase injury risk.",
+  "xa": "مريض واعي = حذاء مانع للانزلاق لمنع السقوط."
+ },
+ "1073": {
+  "x": "Stage IV is full-thickness loss with exposed muscle, tendon or bone.",
+  "xa": "المرحلة الرابعة = عضلة أو عظم ظاهر (Stage IV)."
+ },
+ "1074": {
+  "x": "An induration of 5 mm or more can be positive in high-risk people, so 6.5 mm is treated as suspected positive and needs follow-up (chest X-ray, sputum).",
+  "xa": "تحليل السل 6.5 ملم = إيجابي محتمل يحتاج متابعة."
+ },
+ "1075": {
+  "x": "Blood disorders that cause petechiae and bleeding often come with low white cells, so protective isolation shields the patient from infection.",
+  "xa": "اضطراب دم مع نزيف ونقص مناعة = عزل وقائي (Reverse isolation)."
+ },
+ "1076": {
+  "x": "A cast can compress swelling tissue, so circulation, sensation and movement (neurovascular status) are checked first.",
+  "xa": "الجبس = نقيّم الدورة الدموية والأعصاب أولًا."
+ },
+ "1077": {
+  "x": "Elevating the limb above the heart helps venous and lymph return and reduces swelling.",
+  "xa": "تقليل التورم = رفع اليد فوق مستوى القلب."
+ },
+ "1078": {
+  "x": "Supine or slight Trendelenburg raises venous pressure in the neck, so air is less likely to be drawn into the line.",
+  "xa": "القسطرة المركزية = وضعية ترندلنبرغ خفيفة لمنع دخول الهواء."
+ },
+ "1079": {
+  "x": "300 mL in 3 hours (about 100 mL/h) is excessive and may signal bleeding, so the nurse keeps assessing and notifies the provider. Clamping is unsafe.",
+  "xa": "نزول كمية كبيرة من أنبوب الصدر = نبلغ الطبيب ونستمر بالتقييم."
+ },
+ "1080": {
+  "x": "A chest tube is an invasive opening into the pleural space, which creates a risk for infection.",
+  "xa": "أنبوب الصدر = خطر العدوى (Risk for infection)."
+ },
+ "1081": {
+  "x": "Gravity flow requires the IV bag to hang above the patient's heart level.",
+  "xa": "كيس المغذي يكون أعلى من مستوى القلب."
+ },
+ "1082": {
+  "x": "Local pain, swelling and redness at the site are the expected findings of a fracture in a stable patient.",
+  "xa": "كسر الفخذ = ألم وتورم في مكان الكسر."
+ },
+ "1084": {
+  "x": "With the jaw wired shut, the patient can only take liquids that pass between the teeth, so a full liquid diet is used.",
+  "xa": "فك مربوط بالأسلاك = غذاء سائل كامل."
+ },
+ "1085": {
+  "x": "Low output with distention usually means the tube is blocked or kinked, so patency is checked first.",
+  "xa": "قلة نزول أنبوب المعدة = نتأكد من انسداده أو انثنائه أولًا."
+ },
+ "1086": {
+  "x": "A nephrostomy tube is a direct opening into the kidney, so risk for infection is the main concern.",
+  "xa": "أنبوب الكلية (Nephrostomy) = خطر العدوى."
+ },
+ "1087": {
+  "x": "Pressure injury reaching bone is full-thickness loss, Stage 4.",
+  "xa": "وصول القرحة للعظم = المرحلة الرابعة."
+ },
+ "1088": {
+  "x": "Protein is needed to build new tissue, so a high-protein diet promotes pressure ulcer healing.",
+  "xa": "قرحة الفراش = غذاء غني بالبروتين للالتئام."
+ },
+ "1089": {
+  "a": 2,
+  "x": "Stage II is partial-thickness skin loss (shallow open area or blister). Full-thickness loss and slough indicate Stage III or worse.",
+  "xa": "المرحلة الثانية = فقدان جزئي لسماكة الجلد."
+ },
+ "1090": {
+  "x": "A fresh specimen is taken from the sampling port, ideally the first morning urine, which is more concentrated. Bag urine is stagnant and unreliable.",
+  "xa": "عينة البول من القسطرة = من فتحة السحب، والأفضل صباحًا."
+ },
+ "1091": {
+  "x": "Cloudy, foul-smelling urine suggests a catheter-associated UTI, so the physician is informed for testing and treatment.",
+  "xa": "بول عكر وريحته كريهة = نبلغ الطبيب لاحتمال التهاب."
+ },
+ "1092": {
+  "x": "With suspected obstruction, the NG tube removes gas and fluid to decompress the stomach and relieve distention.",
+  "xa": "انتفاخ وانسداد = أنبوب المعدة لتفريغها (Decompression)."
+ },
+ "1093": {
+  "x": "Slowly adding fiber with plenty of fluid regulates stool consistency in alternating diarrhea and constipation.",
+  "xa": "إسهال وإمساك متناوب = زيادة الألياف تدريجيًا مع السوائل."
+ },
+ "1094": {
+  "x": "An SpO2 of 91% is below the normal 95–100%, so oxygen is given to correct hypoxemia.",
+  "xa": "تشبع 91% = نعطي أكسجين."
+ },
+ "1095": {
+  "x": "When a private room is not available, patients with the same infection can be cohorted together under droplet precautions.",
+  "xa": "التهاب السحايا = عزل المرضى بنفس التشخيص مع بعض (Cohorting)."
+ },
+ "1096": {
+  "x": "Barbiturates depress the respiratory center, so breathing is assessed first.",
+  "xa": "تسمم الباربيتورات = تقييم التنفس أولًا."
+ },
+ "1097": {
+  "x": "Missing documentation of an existing ulcer is a care gap, so the nurse reports it to the charge nurse for follow-up while assessing the wound.",
+  "xa": "قرحة بدون توثيق = نبلغ الممرضة المسؤولة."
+ },
+ "1098": {
+  "x": "High pH with high HCO3 is metabolic alkalosis from losing stomach acid; the raised PaCO2 is respiratory compensation.",
+  "xa": "شفط المعدة + pH و HCO3 مرتفعين = قلوية أيضية (Metabolic alkalosis)."
+ },
+ "1099": {
+  "x": "A central line used for high-glucose TPN is a major source of bloodstream infection, so the site is watched closely (glucose is also monitored).",
+  "xa": "TPN عن طريق قسطرة مركزية = مراقبة علامات العدوى في مكانها."
+ },
+ "1101": {
+  "x": "Frequent watery stools are diarrhea; bloating often accompanies it.",
+  "xa": "براز مائي = إسهال (Diarrhea)."
+ },
+ "1102": {
+  "x": "Large burns destroy the skin barrier, so protective isolation shields the patient from infection.",
+  "xa": "حروق كبيرة = عزل وقائي (Protective isolation)."
+ },
+ "1103": {
+  "x": "Facial and chest burns can cause airway swelling, so the airway is assessed first.",
+  "xa": "حروق الوجه والصدر = تقييم مجرى الهواء أولًا."
+ },
+ "1104": {
+  "x": "Exposed muscle and bone is full-thickness loss, Stage 4.",
+  "xa": "عضلة وعظم ظاهر = المرحلة الرابعة."
+ },
+ "1105": {
+  "x": "Sitting fully upright at 90 degrees helps food go down the esophagus and lowers aspiration risk.",
+  "xa": "صعوبة البلع = جلوس مستقيم (Upright 90°) أثناء الأكل."
+ },
+ "1106": {
+  "x": "Purines break down into uric acid, so gout patients choose low-purine foods like vegetables and low-fat dairy.",
+  "xa": "النقرس = أكل قليل البيورين (Low purine)."
+ },
+ "1107": {
+  "x": "Growing TB bacteria in a sputum AFB culture confirms the diagnosis. Skin tests and X-rays only suggest it.",
+  "xa": "تأكيد السل = زراعة البلغم (AFB culture)."
+ },
+ "1108": {
+  "x": "Bananas and orange juice are rich in potassium and help correct hypokalemia.",
+  "xa": "نقص البوتاسيوم = موز وعصير برتقال."
+ },
+ "1109": {
+  "x": "Hypotension with tachycardia shows the heart is failing to maintain perfusion, which fits decreased cardiac output.",
+  "xa": "ضغط منخفض ونبض سريع = نقص النتاج القلبي (Cardiac output)."
+ },
+ "1110": {
+  "x": "JVD suggests fluid overload or heart failure, so semi-Fowler's eases breathing and venous return. Lying flat or legs up worsens congestion.",
+  "xa": "انتفاخ وريد الرقبة = وضعية نصف جلوس (Semi-Fowler's)."
+ },
+ "1111": {
+  "x": "JVD is measured with the head raised 30–45 degrees. Lying flat fills neck veins normally and sitting upright hides distention.",
+  "xa": "قياس انتفاخ وريد الرقبة = رفع الرأس 30–45 درجة."
+ },
+ "1112": {
+  "x": "Anesthesia can depress breathing and obstruct the airway, so airway and breathing are checked first in PACU.",
+  "xa": "في الإفاقة = مجرى الهواء والتنفس أولًا."
+ },
+ "1113": {
+  "x": "Blood can pool at the back of the neck after thyroidectomy, so the nurse checks the dressing and behind the neck. Excess talking strains the voice.",
+  "xa": "بعد الغدة الدرقية = نفحص الضماد وخلف الرقبة للنزيف."
+ },
+ "1114": {
+  "x": "Semi-Fowler's eases breathing and reduces tension on the abdominal incision after appendectomy.",
+  "xa": "بعد الزائدة = وضعية نصف جلوس (Semi-Fowler's)."
+ },
+ "1115": {
+  "x": "Semi-Fowler's with head and neck supported reduces swelling and avoids strain on the incision.",
+  "xa": "بعد الغدة الدرقية = نصف جلوس مع دعم الرأس والرقبة."
+ },
+ "1116": {
+  "x": "After the line is placed and secured, semi-Fowler's supports breathing and comfort while the site is monitored.",
+  "xa": "بعد تركيب قسطرة الرقبة = وضعية نصف جلوس."
+ },
+ "1117": {
+  "x": "Bananas and oranges supply potassium to treat low potassium levels.",
+  "xa": "نقص البوتاسيوم = موز وبرتقال."
+ },
+ "1118": {
+  "x": "Exposed bone means full-thickness destruction, Stage 4.",
+  "xa": "عظم ظاهر = المرحلة الرابعة."
+ },
+ "1119": {
+  "x": "Pain on quick release of pressure (rebound tenderness) indicates inflamed peritoneum, as in appendicitis.",
+  "xa": "ألم عند رفع اليد (Rebound) = التهاب البريتون."
+ },
+ "1120": {
+  "x": "Repositioning at least every 2 hours relieves pressure on bony areas in a paralyzed patient.",
+  "xa": "شلل = تغيير وضعية المريض بانتظام لمنع قرحة الفراش."
+ },
+ "1121": {
+  "x": "Trendelenburg lets gravity shift the fetus off the prolapsed cord to restore blood flow.",
+  "xa": "هبوط الحبل السري = وضعية ترندلنبرغ."
+ },
+ "1122": {
+  "x": "Semi-Fowler's reduces incision strain and helps any peritoneal fluid collect in the pelvis.",
+  "xa": "بعد الزائدة = نصف جلوس (Semi-Fowler's)."
+ },
+ "1123": {
+  "x": "Semi-Fowler's promotes comfort and breathing and keeps any infection localized to the lower abdomen.",
+  "xa": "بعد الزائدة = نصف جلوس."
+ },
+ "1124": {
+  "x": "Lying flat with the leg straight keeps pressure on the femoral puncture site and prevents bleeding.",
+  "xa": "بعد قسطرة القلب من الفخذ = استلقاء مع الرجل مستقيمة."
+ },
+ "1126": {
+  "x": "The key point is supporting the head and neck to avoid strain on the incision; of these choices, side-lying with neck support does that (semi-Fowler's is the usual standard).",
+  "xa": "بعد الغدة الدرقية = دعم الرقبة لتجنب الشد على الجرح."
+ },
+ "1127": {
+  "x": "Laryngeal edema or a neck hematoma can block the airway, so a tracheostomy set is kept at the bedside.",
+  "xa": "بعد الغدة الدرقية = جهاز فتح القصبة (Tracheostomy set)."
+ },
+ "1128": {
+  "x": "Severe headache with unstable vital signs may mean rising intracranial pressure, so neuro status is assessed right away.",
+  "xa": "صداع شديد مع علامات غير مستقرة = تقييم عصبي فوري."
+ },
+ "1129": {
+  "x": "Lying flat with legs raised returns blood from the legs to the heart and brain in shock.",
+  "xa": "الصدمة = استلقاء مع رفع الرجلين."
+ },
+ "1130": {
+  "x": "MRSA spreads by contact, so contact precautions (gown and gloves) are added to standard precautions.",
+  "xa": "MRSA = احتياطات تلامس (Contact)."
+ },
+ "1131": {
+  "x": "Semi-Fowler's with knees bent relaxes the abdominal muscles and reduces pull on the incision.",
+  "xa": "بعد الزائدة = نصف جلوس مع ثني الركبتين."
+ }
+}

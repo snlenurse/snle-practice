@@ -1,0 +1,365 @@
+{
+ "1132": {
+  "x": "TPN is very rich in glucose, so it is started slowly to let the pancreas raise insulin output and avoid a sudden rise in blood sugar.",
+  "xa": "التغذية الوريدية فيها سكر عالي، نبدأ بالتدريج عشان ما يرتفع السكر (Hyperglycemia)."
+ },
+ "1133": {
+  "x": "With a GCS of 6 the patient cannot follow commands, so the nurse watches the motor response to painful stimuli to track any neurological change.",
+  "xa": "مريض GCS 6 نراقب استجابته الحركية للألم (Motor response)."
+ },
+ "1134": {
+  "x": "Opening eyes to voice scores 3, confused speech scores 4, and localizing pain scores 5, for a total of 12.",
+  "xa": "فتح العين للصوت 3، كلام مشوش 4، تحديد مكان الألم 5."
+ },
+ "1135": {
+  "a": 3,
+  "o": [
+   "Shellfish allergies could indicate a negative reaction to anesthesia",
+   "The patient cannot receive donor packed red blood cells if needed",
+   "A seafood allergy can be a precursor to malignant hyperthermia",
+   "A seafood allergy can indicate allergy to povidone-iodine"
+  ],
+  "x": "Shellfish allergy has traditionally been linked to iodine sensitivity, so povidone-iodine skin prep should be avoided or used with caution. It does not predict malignant hyperthermia.",
+  "xa": "حساسية المأكولات البحرية = انتبه من مطهر اليود (Povidone-iodine)."
+ },
+ "1136": {
+  "x": "The jackknife (prone with hips flexed) position raises the buttocks and gives the surgeon the best view of the anal area.",
+  "xa": "عملية البواسير = وضعية السكين (Jackknife)."
+ },
+ "1137": {
+  "x": "TB spreads by tiny airborne particles that stay in the air, so airborne isolation in a negative-pressure room is needed.",
+  "xa": "السل = عزل هوائي (Airborne)."
+ },
+ "1138": {
+  "x": "MRSA spreads by touch, so contact precautions require gloves and a gown on entry to the room.",
+  "xa": "MRSA = عزل تلامسي: قفازات وروب (Gloves and gown)."
+ },
+ "1140": {
+  "x": "Airborne TB particles pass through ordinary surgical masks, so a fitted N95 respirator is required.",
+  "xa": "السل يحتاج كمامة N95."
+ },
+ "1141": {
+  "x": "Smear-positive TB is highly infectious by air, so it needs airborne precautions with a negative-pressure room and N95 respirator.",
+  "xa": "السل النشط = عزل هوائي، غرفة ضغط سلبي، وكمامة N95."
+ },
+ "1142": {
+  "o": [
+   "Administer a Fleet enema to clear the bowel",
+   "Keep the patient NPO and monitor for signs of perforation",
+   "Apply heat to the right lower quadrant",
+   "Encourage ambulation to reduce inflammation"
+  ],
+  "x": "Before appendectomy the patient stays NPO and is watched for rupture. Enemas, laxatives and heat can increase pressure or blood flow and cause perforation.",
+  "xa": "الزائدة: صيام ومراقبة الانفجار، ممنوع الحقنة الشرجية والحرارة."
+ },
+ "1143": {
+  "x": "Contact precautions protect against spread by touch, so the nurse wears gloves and a gown.",
+  "xa": "عزل تلامسي = قفازات وروب."
+ },
+ "1144": {
+  "x": "Fever and cough have many causes, so the isolation type depends on the specific suspected or confirmed disease.",
+  "xa": "نوع العزل يعتمد على المرض نفسه (Based on disease)."
+ },
+ "1145": {
+  "x": "RSV spreads mainly through contact with secretions and contaminated surfaces, so contact precautions are used.",
+  "xa": "فيروس RSV = عزل تلامسي (Contact)."
+ },
+ "1146": {
+  "x": "High potassium can cause deadly dysrhythmias, so continuous cardiac monitoring and an ECG must be ready.",
+  "xa": "ارتفاع البوتاسيوم خطر على القلب = جهاز مراقبة القلب وتخطيط (ECG)."
+ },
+ "1147": {
+  "x": "Meningococcus spreads by large respiratory droplets, so droplet precautions are used until 24 hours of effective antibiotics.",
+  "xa": "التهاب السحايا البكتيري = عزل رذاذي (Droplet)."
+ },
+ "1148": {
+  "a": 1,
+  "x": "Bacterial meningitis spreads through large respiratory droplets, not airborne particles, so droplet precautions are correct.",
+  "xa": "التهاب السحايا البكتيري = عزل رذاذي (Droplet)."
+ },
+ "1149": {
+  "x": "Bacterial meningitis is passed by respiratory droplets at close range, so droplet isolation is required.",
+  "xa": "السحايا البكتيرية = عزل رذاذي (Droplet)."
+ },
+ "1150": {
+  "x": "Suspected meningitis is managed with droplet precautions until the bacterial cause is ruled out or treated for 24 hours.",
+  "xa": "اشتباه سحايا = عزل رذاذي (Droplet)."
+ },
+ "1151": {
+  "x": "Rice and bland foods firm the stool, and yogurt restores healthy gut bacteria, which suits diarrhea or stomach upset.",
+  "xa": "رز وزبادي = أكل مناسب للإسهال (Diarrhea)."
+ },
+ "1152": {
+  "x": "A stroke can leave weakness, poor balance and confusion, which greatly raise fall risk.",
+  "xa": "مريض الجلطة الدماغية أكثر عرضة للسقوط."
+ },
+ "1153": {
+  "x": "Moisture softens skin and makes it break down easily, so skin should be kept clean and dry to prevent pressure injury.",
+  "xa": "لمنع قرح الفراش نخلي الجلد نظيف وجاف (Dry)."
+ },
+ "1156": {
+  "x": "The Sickledex test detects hemoglobin S quickly and is the usual screening test when electrophoresis is not available.",
+  "xa": "فحص Sickledex للكشف السريع عن الأنيميا المنجلية."
+ },
+ "1157": {
+  "x": "A roll under the shoulders extends the neck and brings the thyroid forward for good surgical exposure.",
+  "xa": "عملية الغدة الدرقية = رقبة ممدودة مع لفافة تحت الكتفين (Neck extended)."
+ },
+ "1158": {
+  "x": "The jackknife (Kraske) position elevates the hips and exposes the anal area for hemorrhoidectomy.",
+  "xa": "البواسير = وضعية Jackknife."
+ },
+ "1159": {
+  "x": "Curling on the side with knees flexed opens the spaces between the vertebrae so the epidural needle can enter easily.",
+  "xa": "التخدير فوق الجافية = على الجنب والركب مثنية."
+ },
+ "1160": {
+  "x": "A T-piece (Briggs adapter) attaches directly to the endotracheal tube to give humidified oxygen at a set FiO2 during a weaning trial.",
+  "xa": "الفطام من جهاز التنفس مع أنبوب = T-piece."
+ },
+ "1161": {
+  "x": "Direct pressure is the fastest way to control bleeding and is done before calling for help or starting other measures.",
+  "xa": "النزيف = ضغط مباشر أول شي (Direct pressure)."
+ },
+ "1162": {
+  "x": "A conscious choking patient needs abdominal thrusts (Heimlich) to push the food out. CPR is for unresponsive patients.",
+  "xa": "الاختناق بالأكل = مناورة هيمليك (Heimlich)."
+ },
+ "1163": {
+  "x": "Coughing blood with suspected TB requires airborne isolation because the bacteria travel on tiny air particles.",
+  "xa": "اشتباه السل = عزل هوائي (Airborne)."
+ },
+ "1165": {
+  "q": "A patient is diagnosed with Clostridioides difficile (C. diff). What type of isolation is required?",
+  "o": [
+   "Contact isolation",
+   "Droplet isolation",
+   "Airborne isolation",
+   "Protective isolation"
+  ],
+  "x": "C. difficile spreads by spores on hands and surfaces, so contact precautions with gloves, gown and soap-and-water handwashing are required.",
+  "xa": "C. diff = عزل تلامسي وغسل اليدين بالماء والصابون."
+ },
+ "1166": {
+  "a": 2,
+  "o": [
+   "Airborne precautions",
+   "Droplet precautions",
+   "Contact precautions",
+   "Protective isolation"
+  ],
+  "x": "C. difficile spores spread by touch and resist alcohol, so contact precautions plus soap-and-water handwashing are needed.",
+  "xa": "C. diff = عزل تلامسي، والكحول ما يقتل الأبواغ."
+ },
+ "1167": {
+  "x": "MRSA is passed by direct contact or contaminated objects, so contact precautions are used.",
+  "xa": "MRSA = عزل تلامسي (Contact)."
+ },
+ "1168": {
+  "x": "MRSA needs contact precautions; a surgical mask is added when there is risk of splashes or respiratory spread. N95 is only for airborne diseases.",
+  "xa": "MRSA = عزل تلامسي، والكمامة العادية تكفي (Surgical mask)."
+ },
+ "1169": {
+  "x": "MRSA spreads by touch, so contact precautions are required in addition to standard precautions.",
+  "xa": "MRSA = عزل تلامسي (Contact)."
+ },
+ "1170": {
+  "x": "For contact precautions, clean (non-sterile) gloves and a gown are the minimum. Sterile items are not needed.",
+  "xa": "أقل شي مع MRSA: قفازات وروب غير معقم."
+ },
+ "1171": {
+  "x": "MRSA is spread by contact with the patient or surfaces, so contact precautions apply.",
+  "xa": "MRSA = عزل تلامسي (Contact)."
+ },
+ "1172": {
+  "x": "RSV spreads through respiratory secretions at close range; among these choices droplet precautions fit best (CDC lists contact precautions as the main one).",
+  "xa": "RSV ينتقل بالإفرازات، هنا الأنسب عزل رذاذي (Droplet)."
+ },
+ "1173": {
+  "x": "RSV survives on hands and surfaces and spreads mainly by contact, so contact precautions are required.",
+  "xa": "RSV = عزل تلامسي (Contact)."
+ },
+ "1174": {
+  "x": "A persistent cough lasting three weeks or more is the most common symptom of pulmonary TB.",
+  "xa": "أشهر عرض للسل = كحة مزمنة (Chronic cough)."
+ },
+ "1175": {
+  "x": "Stage IV is full-thickness tissue loss with exposed bone, tendon or muscle. Visible fat only is stage III.",
+  "xa": "عظم أو وتر ظاهر = المرحلة الرابعة (Stage IV)."
+ },
+ "1176": {
+  "x": "Active pulmonary TB requires airborne precautions with an N95 respirator and a negative-pressure room.",
+  "xa": "السل النشط = عزل هوائي مع N95."
+ },
+ "1177": {
+  "x": "TB is transmitted by airborne droplet nuclei, so airborne precautions are required.",
+  "xa": "السل = عزل هوائي (Airborne)."
+ },
+ "1178": {
+  "x": "Glomerular inflammation lets red cells leak into urine, giving hematuria (tea- or cola-colored urine).",
+  "xa": "التهاب الكبيبات = دم في البول (Hematuria)."
+ },
+ "1179": {
+  "x": "In acute MI, oxygen (if hypoxic) and a quick 12-lead ECG come first to support the heart and confirm the diagnosis.",
+  "xa": "الجلطة القلبية: أكسجين وتخطيط قلب أول شي (ECG)."
+ },
+ "1180": {
+  "x": "Bacterial meningitis spreads by respiratory droplets, so droplet precautions are needed.",
+  "xa": "السحايا البكتيرية = عزل رذاذي (Droplet)."
+ },
+ "1181": {
+  "x": "Isoniazid for latent TB is commonly taught as a 6-to-9-month course; 6 months is the standard answer here.",
+  "xa": "علاج السل الكامن بالأيزونيازيد = 6 شهور."
+ },
+ "1182": {
+  "x": "Measles requires airborne isolation and precautions, and susceptible contacts should be vaccinated, so all actions apply.",
+  "xa": "الحصبة: عزل واحتياطات وتطعيم = كلها صح (All)."
+ },
+ "1183": {
+  "x": "Meningitis is managed with droplet precautions until bacterial infection is excluded or treated for 24 hours.",
+  "xa": "السحايا = عزل رذاذي (Droplet)."
+ },
+ "1184": {
+  "x": "A clot blocking lung blood flow causes sudden shortness of breath, so rapid breathing and fast heart rate are typical.",
+  "xa": "الجلطة الرئوية = تنفس سريع ونبض سريع."
+ },
+ "1185": {
+  "x": "TB is classified under airborne precautions because its particles remain suspended in the air.",
+  "xa": "السل تحت العزل الهوائي (Airborne)."
+ },
+ "1187": {
+  "x": "For a healthy person with no risk factors, a PPD is positive only at 15 mm or more, so 6 mm is negative.",
+  "xa": "شخص سليم: 15 ملم وأكثر إيجابي، 6 ملم سلبي (Negative)."
+ },
+ "1189": {
+  "x": "Tuberculosis requires airborne isolation with an N95 respirator.",
+  "xa": "السل = عزل هوائي (Airborne)."
+ },
+ "1190": {
+  "a": 3,
+  "x": "Viral (aseptic) meningitis is usually managed with standard precautions; a positive-pressure room is never used for infectious patients.",
+  "xa": "السحايا الفيروسية = احتياطات قياسية (Standard)."
+ },
+ "1191": {
+  "x": "Heart muscle damage in MI lowers the pumping ability of the heart, making decreased cardiac output the priority diagnosis.",
+  "xa": "الجلطة القلبية = انخفاض نتاج القلب (Decreased cardiac output)."
+ },
+ "1192": {
+  "o": [
+   "Wait for the physician to order oxygen therapy.",
+   "Start oxygen at 2 L/min via nasal cannula.",
+   "Apply a Non-Rebreather Mask (NRM) at 10-15 L/min.",
+   "Prepare for immediate intubation without administering oxygen."
+  ],
+  "x": "SpO2 of 83% is severe hypoxia, so high-flow oxygen by non-rebreather mask is given right away. A nasal cannula at 2 L is too little.",
+  "xa": "تشبع 83% = قناع غير مرتد بتدفق عالي (Non-rebreather)."
+ },
+ "1193": {
+  "x": "Losing blood volume drops blood pressure, and the heart speeds up to compensate, giving hypotension with tachycardia.",
+  "xa": "الصدمة من نقص السوائل = ضغط منخفض ونبض سريع."
+ },
+ "1194": {
+  "x": "Restraints without an order are unlawful, so the nurse removes them (if safe) and reports the incident.",
+  "xa": "قيود بدون أمر طبيب = نشيلها ونبلغ."
+ },
+ "1195": {
+  "x": "Family members exposed to someone with active TB are classed as contacts who need screening; they are not automatically infected.",
+  "xa": "أهل مريض السل = مخالطين يحتاجون فحص (Contacts)."
+ },
+ "1196": {
+  "x": "Not following treatment means the patient is not keeping up health practices, which fits ineffective health maintenance.",
+  "xa": "عدم الالتزام بالعلاج = ضعف الحفاظ على الصحة (Ineffective health maintenance)."
+ },
+ "1198": {
+  "x": "Raising the head of the bed 30-45 degrees lowers the risk of aspiration and ventilator pneumonia and helps lung expansion.",
+  "xa": "مريض جهاز التنفس = رفع الرأس (Semi-Fowler)."
+ },
+ "1199": {
+  "x": "A chest X-ray is the definitive way to confirm endotracheal tube position; chest rise and breath sounds are only initial checks.",
+  "xa": "التأكد من مكان الأنبوب = أشعة صدر (Chest X-ray)."
+ },
+ "1200": {
+  "x": "Sitting up lowers the diaphragm and eases breathing, so Fowler's position is used for respiratory distress or chest pain.",
+  "xa": "وضعية فاولر لضيق التنفس وألم الصدر."
+ },
+ "1201": {
+  "o": [
+   "Wear a second pair of clean gloves over the contaminated ones",
+   "Remove the gloves, perform hand hygiene, and put on a new pair of clean gloves",
+   "Wear sterile gloves over the contaminated gloves",
+   "Continue care with the contaminated gloves"
+  ],
+  "x": "Contaminated gloves must be removed, followed by hand hygiene and a new pair of clean gloves. Covering them or continuing spreads germs.",
+  "xa": "القفاز ملوث = نشيله، نغسل يدينا، ونلبس جديد."
+ },
+ "1202": {
+  "x": "Knee-chest position gives access for rectal exams and, with prolapsed cord, uses gravity to take pressure off the cord.",
+  "xa": "وضعية الركبة والصدر = فحص المستقيم أو هبوط الحبل السري."
+ },
+ "1204": {
+  "x": "Side-lying keeps pressure off the painful operative area after hemorrhoid surgery.",
+  "xa": "بعد عملية البواسير = على الجنب (Lateral)."
+ },
+ "1205": {
+  "x": "The tonsil bed bleeds easily after surgery; frequent swallowing is a key sign of hemorrhage.",
+  "xa": "بعد استئصال اللوزتين أهم شي النزيف (Hemorrhage)، وانتبه للبلع المتكرر."
+ },
+ "1206": {
+  "a": 2,
+  "x": "Pain is an actual, present problem after abdominal surgery and limits breathing and movement, so it takes priority over a risk diagnosis.",
+  "xa": "بعد عملية البطن: الألم الحالي أولوية على خطر العدوى (Acute pain)."
+ },
+ "1207": {
+  "x": "After abdominal surgery, a distended abdomen with no bowel sounds indicates the bowel has stopped moving (paralytic ileus).",
+  "xa": "انتفاخ مع غياب أصوات الأمعاء = شلل الأمعاء (Paralytic ileus)."
+ },
+ "1208": {
+  "x": "Processed and canned foods contain a lot of hidden salt, so they are avoided on a low-sodium diet.",
+  "xa": "قليل الملح = نتجنب الأكل المصنع (Processed foods)."
+ },
+ "1209": {
+  "x": "Keeping one lumen only for TPN avoids repeated opening and contamination of the nutrition line, reducing infection.",
+  "xa": "نخصص فتحة واحدة للتغذية الوريدية فقط."
+ },
+ "1210": {
+  "x": "TPN's high dextrose content can cause hyperglycemia, so blood glucose is checked regularly.",
+  "xa": "التغذية الوريدية = نراقب السكر (Blood glucose)."
+ },
+ "1211": {
+  "x": "Cramping during an enema means the flow is too fast; lowering the bag slows it and lets the patient tolerate the rest.",
+  "xa": "مغص أثناء الحقنة الشرجية = ننزل الكيس عشان يخف التدفق."
+ },
+ "1212": {
+  "x": "Confirming tube placement and assessing the patient before feeding prevents formula from entering the lungs.",
+  "xa": "قبل التغذية بالأنبوب نتأكد من مكانه (Verify placement)."
+ },
+ "1213": {
+  "x": "Upright or Fowler's position uses gravity to keep feeding in the stomach and prevent aspiration.",
+  "xa": "التغذية بالأنبوب = جلسة مرفوعة (Fowler's)."
+ },
+ "1214": {
+  "x": "Gentamicin can damage the ear and kidneys, so the nurse checks for tinnitus or hearing loss and monitors urine output and creatinine.",
+  "xa": "الجنتامايسين يضر السمع والكلى (Ototoxic, Nephrotoxic)."
+ },
+ "1215": {
+  "x": "Placement must be checked first so medication does not go into the lungs.",
+  "xa": "قبل إعطاء الدواء بالأنبوب نتأكد من مكانه."
+ },
+ "1217": {
+  "x": "A semi-recumbent position after heart surgery eases breathing and reduces the work of the heart.",
+  "xa": "بعد عملية الصمام = نص جلسة (Semi-recumbent)."
+ },
+ "1218": {
+  "x": "The PPD is injected intradermally on the inner forearm to raise a small bleb.",
+  "xa": "فحص السل PPD يعطى داخل الجلد (Intradermal)."
+ },
+ "1219": {
+  "x": "A clear liquid diet and bowel prep empty the colon so the lining can be seen clearly.",
+  "xa": "قبل منظار القولون: سوائل صافية وتنظيف الأمعاء."
+ },
+ "1220": {
+  "a": 0,
+  "x": "During a liver biopsy the patient lies supine with the right arm raised; the right-side-lying position is used afterward to press on the site.",
+  "xa": "أثناء خزعة الكبد على الظهر، وبعدها على الجنب الأيمن."
+ }
+}

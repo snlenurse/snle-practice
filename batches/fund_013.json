@@ -1,0 +1,382 @@
+{
+ "1427": {
+  "x": "Gout attacks are triggered by uric acid from purines, so a low-purine diet with plenty of water and no alcohol helps prevent them; liver, sardines, and anchovies are high in purines.",
+  "xa": "النقرس (Gout) يحتاج حمية قليلة البيورين وشرب ماء كثير."
+ },
+ "1429": {
+  "x": "Raising the head of the bed to 30° helps venous drainage from the brain and lowers ICP; flat or head-down positions raise it.",
+  "xa": "رفع رأس السرير 30 درجة يقلل الضغط داخل الجمجمة (ICP)."
+ },
+ "1430": {
+  "x": "Egg yolk, rice, and apple are naturally low in sodium, while canned/evaporated milk and bottled olives are high in salt.",
+  "xa": "البيض والرز والتفاح قليلة الملح، أما المعلبات والزيتون فيها ملح كثير."
+ },
+ "1431": {
+  "x": "Sims' (side-lying) position takes pressure off the anal area and eases hemorrhoid discomfort.",
+  "xa": "وضعية سيمز (Sims) تخفف الضغط على منطقة البواسير."
+ },
+ "1432": {
+  "x": "Sims' or knee-chest positions relieve pressure on the rectal area and reduce hemorrhoid pain.",
+  "xa": "وضعية سيمز أو الركبة للصدر تخفف ألم البواسير."
+ },
+ "1433": {
+  "o": [
+   "Give antibiotics",
+   "Give insulin",
+   "Mannitol",
+   "Avoid neck flexion / proper positioning"
+  ],
+  "x": "Proper positioning (HOB 30°, neck midline, no flexion) is the basic nursing measure that keeps venous drainage open and prevents ICP rise; mannitol needs an order and treats rather than prevents.",
+  "xa": "تجنب ثني الرقبة ووضعية صحيحة أهم وقاية من ارتفاع ضغط الدماغ."
+ },
+ "1434": {
+  "x": "Head of bed at about 30° promotes venous outflow from the brain while keeping cerebral perfusion.",
+  "xa": "رفع الرأس 30 درجة يساعد تصريف الدم الوريدي من الدماغ."
+ },
+ "1435": {
+  "x": "A rash illness such as measles or varicella spreads through the air, so airborne isolation is required.",
+  "xa": "الطفح المعدي مثل الحصبة والجديري يحتاج عزل هوائي (Airborne)."
+ },
+ "1436": {
+  "o": [
+   "Spicy food",
+   "High-fat diet",
+   "Increase caffeine intake",
+   "Bland diet"
+  ],
+  "x": "A bland diet avoids gut irritants; spicy food, fat, and caffeine commonly trigger IBS symptoms.",
+  "xa": "القولون العصبي يحتاج أكل خفيف غير مهيج (Bland diet)."
+ },
+ "1437": {
+  "a": 2,
+  "x": "Dedicated equipment kept in the isolation room for that patient only prevents carrying the virus to others; discarding reusable equipment after each use is unnecessary.",
+  "xa": "تبقى أدوات العلامات الحيوية في غرفة المريض المعزول فقط ولا تستخدم لغيره."
+ },
+ "1438": {
+  "x": "Bacterial (e.g., meningococcal) meningitis spreads by respiratory droplets, so droplet precautions are needed.",
+  "xa": "التهاب السحايا البكتيري = احتياطات رذاذ (Droplet)."
+ },
+ "1439": {
+  "a": 3,
+  "x": "Viral (aseptic) meningitis needs only standard precautions, with no special isolation, unlike bacterial (meningococcal) meningitis, which needs droplet precautions.",
+  "xa": "السحايا الفيروسي: احتياطات قياسية فقط، والبكتيري يحتاج Droplet."
+ },
+ "1440": {
+  "x": "Meningitis (especially meningococcal) spreads via respiratory droplets, so droplet precautions are used until 24 hours of effective antibiotics.",
+  "xa": "التهاب السحايا يحتاج احتياطات رذاذ (Droplet) أول 24 ساعة من المضاد."
+ },
+ "1441": {
+  "o": [
+   "Contact precautions",
+   "Droplet precautions",
+   "Airborne isolation only",
+   "No isolation required"
+  ],
+  "x": "Suspected bacterial meningitis requires droplet precautions with a surgical mask; an N95 is for airborne diseases.",
+  "xa": "اشتباه التهاب السحايا = احتياطات رذاذ مع كمام جراحي."
+ },
+ "1442": {
+  "x": "Meningitis is transmitted by large respiratory droplets, so droplet isolation is required.",
+  "xa": "التهاب السحايا = عزل رذاذ (Droplet)."
+ },
+ "1443": {
+  "x": "Checking the wound/sac for CSF leakage is the priority because a leak means high risk of meningitis; these infants are kept prone, not flat on the back.",
+  "xa": "أهم شيء فحص الجرح وتسرب السائل الدماغي (CSF) لمنع التهاب السحايا."
+ },
+ "1444": {
+  "x": "Massive external bleeding can kill within minutes, so controlling hemorrhage comes first in multiple trauma.",
+  "xa": "في الإصابات المتعددة أول خطوة إيقاف النزيف."
+ },
+ "1446": {
+  "x": "Low salt controls edema, and normal (not high) protein replaces losses without overloading the kidneys.",
+  "xa": "المتلازمة الكلوية (Nephrotic) تحتاج ملح قليل وبروتين طبيعي."
+ },
+ "1448": {
+  "x": "A pericardial catheter drains fluid from around the heart so tamponade does not recur.",
+  "xa": "قسطرة غشاء القلب تصرف السوائل لمنع رجوع الاندحاس (Tamponade)."
+ },
+ "1449": {
+  "x": "New restlessness after an occlusive chest dressing suggests trapped air building into a tension pneumothorax, which must be recognized and acted on immediately.",
+  "xa": "التململ بعد الضماد المحكم قد يعني استرواح صدري (Pneumothorax)."
+ },
+ "1450": {
+  "x": "High Fowler's lowers the diaphragm and maximizes lung expansion, improving oxygenation in pneumonia.",
+  "xa": "وضعية الجلوس العالي (High Fowler’s) تحسن تمدد الرئة والأكسجين."
+ },
+ "1451": {
+  "o": [
+   "Non-rebreather mask",
+   "Nasal cannula",
+   "Tracheostomy mask",
+   "CPAP"
+  ],
+  "x": "A nasal cannula gives low-flow oxygen that suits most pneumonia patients; higher-level devices are for severe hypoxemia.",
+  "xa": "القنية الأنفية (Nasal cannula) مناسبة لأغلب مرضى الالتهاب الرئوي."
+ },
+ "1452": {
+  "x": "Infectious rashes like measles and chickenpox are airborne, so airborne isolation is most likely.",
+  "xa": "الطفح المعدي غالباً (حصبة/جديري) يحتاج عزل هوائي."
+ },
+ "1453": {
+  "x": "Renal failure causes salt and fluid retention, so a low-sodium diet is advised; potassium and phosphorus are also restricted.",
+  "xa": "مريض الفشل الكلوي يحتاج تقليل الملح (Low sodium)."
+ },
+ "1455": {
+  "x": "Rheumatic fever can cause carditis and valve damage, making risk for decreased cardiac output the priority.",
+  "xa": "الحمى الروماتيزمية تؤثر على القلب = خطر نقص النتاج القلبي."
+ },
+ "1457": {
+  "a": 3,
+  "x": "Rubella requires droplet precautions until 7 days after the rash begins.",
+  "xa": "الحصبة الألمانية (Rubella) تحتاج عزل 7 أيام بعد ظهور الطفح."
+ },
+ "1458": {
+  "x": "TPN is a high-glucose solution, so blood glucose is checked closely at the start to catch hyperglycemia.",
+  "xa": "التغذية الوريدية (TPN) فيها سكر عالي، فأهم شيء قياس السكر."
+ },
+ "1459": {
+  "x": "Pain on passive extension of the right hip is the psoas sign, which suggests appendicitis irritating the psoas muscle.",
+  "xa": "ألم عند مد الورك الأيمن = علامة (Psoas sign) للزائدة."
+ },
+ "1460": {
+  "x": "High Fowler's allows the greatest lung expansion and eases breathing in acute shortness of breath.",
+  "xa": "الجلوس العالي (High Fowler’s) أفضل وضعية لضيق التنفس."
+ },
+ "1461": {
+  "x": "Good hydration and avoiding stressors (cold, infection, altitude) prevent sickling and crisis.",
+  "xa": "شرب السوائل وتجنب الإجهاد يمنع نوبة الأنيميا المنجلية."
+ },
+ "1462": {
+  "x": "Oxygen addresses hypoxia, which drives further sickling; pain relief and IV fluids follow closely.",
+  "xa": "إعطاء الأكسجين أولاً لأن نقصه يزيد تكسر الخلايا المنجلية."
+ },
+ "1463": {
+  "a": 1,
+  "x": "Feeling unable to control or do things for oneself is powerlessness; hopelessness means seeing no options or future.",
+  "xa": "الشعور بعدم القدرة على التحكم بالوضع = العجز (Powerlessness)."
+ },
+ "1464": {
+  "x": "Suspected pulmonary TB needs airborne precautions in a negative-pressure room, with staff wearing N95 respirators.",
+  "xa": "اشتباه السل = احتياطات هوائية وغرفة ضغط سلبي وكمام (N95)."
+ },
+ "1465": {
+  "a": 2,
+  "o": [
+   "Tuberculin skin test",
+   "Chest X-ray",
+   "Sputum culture for acid-fast bacilli",
+   "Blood culture"
+  ],
+  "x": "Sputum culture for acid-fast bacilli confirms active TB; the skin test only shows exposure/infection, not active disease.",
+  "xa": "زراعة البلغم (Sputum culture) هي الفحص المؤكد للسل، وفحص الجلد يدل على التعرض فقط."
+ },
+ "1466": {
+  "q": "A patient has tachypnea, muscle cramps, and tingling. ABG: pH 7.6, PaO2 120, PaCO2 31, HCO3 25. How should the nurse interpret these results?",
+  "o": [
+   "Respiratory alkalosis, uncompensated",
+   "Metabolic alkalosis, partially compensated",
+   "Respiratory acidosis, partially compensated",
+   "Metabolic acidosis, uncompensated"
+  ],
+  "x": "High pH with low PaCO2 from fast breathing and a normal HCO3 means uncompensated respiratory alkalosis, which explains the cramps and tingling.",
+  "xa": "ارتفاع (pH) مع نقص (PaCO2) وبيكربونات طبيعية = قلاء تنفسي غير معوض (Respiratory alkalosis)."
+ },
+ "1467": {
+  "x": "Burns can cause airway swelling and inhalation injury, so airway assessment and support come first (ABCs).",
+  "xa": "في الحروق أول أولوية مجرى الهواء (Airway)."
+ },
+ "1468": {
+  "x": "TB is airborne, requiring airborne precautions in a negative-pressure room.",
+  "xa": "السل = عزل هوائي في غرفة ضغط سلبي."
+ },
+ "1469": {
+  "x": "A productive cough with excess secretions blocking the airways fits ineffective (impaired) airway clearance.",
+  "xa": "الكحة مع بلغم كثير = ضعف تنظيف مجرى الهواء (Airway clearance)."
+ },
+ "1470": {
+  "x": "Retained secretions that the patient cannot clear point to ineffective airway clearance.",
+  "xa": "الإفرازات المحتبسة = عدم فعالية تنظيف مجرى الهواء."
+ },
+ "1471": {
+  "x": "Dedicating the equipment and keeping it in the isolation room prevents carrying TB to other patients.",
+  "xa": "تبقى الأدوات في غرفة مريض السل ولا تشارك مع غيره."
+ },
+ "1472": {
+  "x": "TB treatment usually lasts at least 6 months and can extend to 9–12 months in some cases.",
+  "xa": "علاج السل يستمر عادة من 6 إلى 12 شهر."
+ },
+ "1473": {
+  "x": "An N95 respirator filters the tiny airborne TB particles; a surgical mask does not.",
+  "xa": "مع مريض السل يلبس الممرض كمام (N95)."
+ },
+ "1474": {
+  "x": "TB spreads through airborne particles, so airborne isolation is needed.",
+  "xa": "السل = عزل هوائي (Airborne)."
+ },
+ "1475": {
+  "o": [
+   "Contact precautions",
+   "Droplet precautions",
+   "Airborne precautions",
+   "Standard precautions only"
+  ],
+  "x": "TB requires airborne precautions with a negative-pressure room and N95 respirators.",
+  "xa": "السل يحتاج احتياطات هوائية (Airborne)."
+ },
+ "1476": {
+  "x": "TB is transmitted by airborne droplet nuclei, so airborne precautions are required.",
+  "xa": "السل = احتياطات هوائية."
+ },
+ "1477": {
+  "x": "Covering coughs (into the elbow or a tissue) limits the release of infectious droplets into the air.",
+  "xa": "الكحة في الكوع تقلل انتشار رذاذ السل."
+ },
+ "1478": {
+  "x": "VF is a shockable rhythm, so immediate defibrillation with CPR is the priority; drugs and fluids come later.",
+  "xa": "الرجفان البطيني (VF) يحتاج صدمة كهربائية فوراً مع الإنعاش."
+ },
+ "1479": {
+  "x": "Semi-Fowler's helps venous and CSF drainage and lowers the risk of raised ICP after shunt surgery.",
+  "xa": "وضعية نصف الجلوس تساعد في خفض الضغط داخل الجمجمة بعد عملية الصمام."
+ },
+ "1480": {
+  "x": "Semi-Fowler's (30–45°) eases breathing and reduces cardiac workload in a patient with ST elevation.",
+  "xa": "مريض ارتفاع (ST) يوضع نصف جالس 30–45 درجة لتقليل جهد القلب."
+ },
+ "1481": {
+  "x": "A GCS of 8 or less means severe brain impairment/coma and usually signals the need to protect the airway.",
+  "xa": "مقياس غلاسكو 8 أو أقل = إصابة شديدة أو غيبوبة."
+ },
+ "1483": {
+  "x": "Checking for kinks or twisting is the simplest first step before flushing or replacing the tube.",
+  "xa": "أول خطوة عند انسداد أنبوب المعدة: تأكد من عدم وجود ثني."
+ },
+ "1484": {
+  "x": "Normal oxygen saturation in healthy adults is about 95–100%.",
+  "xa": "نسبة الأكسجين الطبيعية 95% وأكثر."
+ },
+ "1485": {
+  "o": [
+   "Close the wound yourself",
+   "Cool with ice",
+   "Cover with a sterile saline-moistened dressing and call the doctor/rapid response",
+   "Leave it open"
+  ],
+  "x": "Evisceration is an emergency: cover the organs with sterile saline-moistened dressings to keep them moist and protected, and get the surgeon immediately.",
+  "xa": "خروج الأحشاء: غطها بشاش معقم مبلل بمحلول ملحي واتصل بالطبيب فوراً."
+ },
+ "1486": {
+  "o": [
+   "Serous",
+   "Purulent",
+   "Sanguineous",
+   "Serosanguineous"
+  ],
+  "x": "Clear, thin, watery drainage is serous; purulent is thick with pus and sanguineous contains fresh blood.",
+  "xa": "الإفراز الشفاف المائي = مصلي (Serous)."
+ },
+ "1487": {
+  "x": "Vitamin B12 comes mainly from animal foods, so vegetarians, especially vegans, are at risk of deficiency.",
+  "xa": "النباتي معرض لنقص فيتامين B12 لأنه موجود في المنتجات الحيوانية."
+ },
+ "1488": {
+  "x": "Stage I is intact skin with redness that does not blanch when pressed.",
+  "xa": "المرحلة الأولى: احمرار لا يزول بالضغط مع جلد سليم."
+ },
+ "1489": {
+  "x": "A Stage I pressure ulcer shows redness on intact skin; blisters are Stage II and eschar indicates deeper damage.",
+  "xa": "المرحلة الأولى لقرحة الفراش = احمرار (Redness)."
+ },
+ "1490": {
+  "x": "Immunity developed after exposure to the disease itself is naturally acquired active immunity, because the body makes its own antibodies.",
+  "xa": "المناعة بعد الإصابة بالمرض = مناعة نشطة (Active)."
+ },
+ "1493": {
+  "x": "Early ambulation stimulates peristalsis and helps the return of bowel function after surgery.",
+  "xa": "المشي المبكر يحرك الأمعاء بعد العملية."
+ },
+ "1494": {
+  "x": "Covering the eviscerated bowel with warm sterile saline-moistened dressings keeps it moist and protected; never push it back.",
+  "xa": "تغطية الأحشاء بشاش معقم مبلل بمحلول ملحي دافئ، ولا ترجعها بيدك."
+ },
+ "1495": {
+  "x": "Shallow breathing with falling oxygen saturation shows impaired gas exchange, the priority by ABCs.",
+  "xa": "التنفس السطحي ونقص الأكسجين = ضعف تبادل الغازات (Impaired gas exchange)."
+ },
+ "1496": {
+  "x": "Early ambulation promotes return of peristalsis; bed rest and early regular diet are inappropriate.",
+  "xa": "المشي المبكر يساعد رجوع حركة الأمعاء بعد العملية."
+ },
+ "1497": {
+  "x": "Semi-Fowler's eases abdominal tension and breathing and helps localize any drainage after appendectomy.",
+  "xa": "بعد استئصال الزائدة يوضع المريض نصف جالس (Semi-Fowler’s)."
+ },
+ "1498": {
+  "x": "A full-liquid diet includes milk and foods that are liquid at room temperature; toast, rice, and chicken are solids.",
+  "xa": "الحليب مسموح في الحمية السائلة الكاملة (Full-liquid)."
+ },
+ "1499": {
+  "x": "After airway, breathing, and circulation, the surgical dressing and drains are checked for bleeding.",
+  "xa": "بعد العلامات الحيوية والتنفس، يفحص الجرح والأنابيب للنزيف."
+ },
+ "1500": {
+  "x": "Distension with absent bowel sounds after surgery points to paralytic ileus, a temporary loss of peristalsis.",
+  "xa": "انتفاخ البطن مع غياب أصوات الأمعاء بعد العملية = شلل الأمعاء (Paralytic ileus)."
+ },
+ "1501": {
+  "x": "Direct pressure controls active bleeding immediately; then the nurse notifies the surgeon.",
+  "xa": "أول شيء عند النزيف: الضغط المباشر على الجرح."
+ },
+ "1502": {
+  "x": "High Fowler's maximizes lung expansion and makes breathing easier.",
+  "xa": "الجلوس العالي (High Fowler’s) يحسن تمدد الرئة."
+ },
+ "1503": {
+  "x": "Because the dressing was heavily bloody earlier, it must be rechecked for new bleeding before transfer.",
+  "xa": "يعاد فحص الضماد للتأكد من عدم رجوع النزيف قبل النقل."
+ },
+ "1504": {
+  "x": "Absent bowel sounds with distension after surgery suggest paralytic ileus; mechanical obstruction typically gives high-pitched sounds.",
+  "xa": "غياب أصوات الأمعاء مع الانتفاخ = شلل الأمعاء (Paralytic ileus)."
+ },
+ "1505": {
+  "x": "A low bed with raised side rails reduces fall risk and injury for a postoperative patient.",
+  "xa": "خفض السرير ورفع الحواجز يقلل خطر السقوط."
+ },
+ "1506": {
+  "x": "Airway and breathing problems from anesthesia are the biggest early postoperative danger, so respiratory assessment is the priority.",
+  "xa": "بعد العملية مباشرة أهم تقييم هو التنفس."
+ },
+ "1507": {
+  "x": "Low saturation with noisy breathing suggests airway obstruction, so opening the airway and giving oxygen comes first.",
+  "xa": "نقص الأكسجين مع أصوات تنفس = افتح مجرى الهواء وأعط أكسجين."
+ },
+ "1508": {
+  "x": "A patient has the right to refuse; the nurse respects this, documents it, and continues to encourage and explore reasons rather than forcing.",
+  "xa": "المريض له حق الرفض، فيوثق الرفض مع تشجيعه لاحقاً."
+ },
+ "1509": {
+  "x": "When the gut cannot be used (absent bowel sounds, feeding intolerance), TPN provides nutrition intravenously.",
+  "xa": "إذا ما يقدر يستخدم الجهاز الهضمي يعطى تغذية وريدية (TPN)."
+ },
+ "1510": {
+  "x": "MRSA needs contact precautions (gloves and gown), and the dressing change itself uses sterile gloves for asepsis.",
+  "xa": "مريض (MRSA): قفازات ومريول، وقفازات معقمة لتغيير الضماد."
+ },
+ "1511": {
+  "x": "A clean, dry closed surgical wound is covered with a dry sterile dressing; moist dressings are for the unrepaired open sac.",
+  "xa": "الجرح النظيف الجاف بعد الإصلاح يغطى بضماد جاف معقم."
+ },
+ "1512": {
+  "x": "A score alone without knowing the tool or findings cannot support a diagnosis, so more information is needed.",
+  "xa": "الرقم وحده بدون معرفة المقياس لا يكفي لوضع تشخيص."
+ },
+ "1513": {
+  "x": "Voiding after intercourse flushes bacteria from the urethra and lowers UTI risk; fluids should be increased, not reduced.",
+  "xa": "التبول بعد الجماع يطرد البكتيريا ويقلل التهاب المسالك."
+ },
+ "1514": {
+  "x": "Supine position lets the uterus compress the vena cava and the airway is at risk; a lateral (left) position is preferred.",
+  "xa": "تتجنب الحامل وضعية الاستلقاء على الظهر أثناء التشنج، والأفضل على الجنب الأيسر."
+ }
+}

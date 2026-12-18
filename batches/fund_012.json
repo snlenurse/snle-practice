@@ -1,0 +1,350 @@
+{
+ "1332": {
+  "x": "Hemorrhoidectomy is usually done in the lithotomy position because it gives the surgeon the best exposure of the anal area.",
+  "xa": "عملية البواسير تتم غالباً بوضعية (Lithotomy) لكشف منطقة الشرج."
+ },
+ "1333": {
+  "x": "Hepatitis A spreads by the fecal-oral route, so separate utensils and good bathroom/hand hygiene protect the family; blood precautions fit hepatitis B/C.",
+  "xa": "التهاب الكبد (A) ينتقل عن طريق الفم والبراز، فالنظافة وفصل أدوات الأكل أهم شيء."
+ },
+ "1334": {
+  "x": "IBS symptoms are strongly triggered by stress, so stress reduction is a core part of management; antibiotics and fluid restriction are not indicated.",
+  "xa": "القولون العصبي (IBS) يتأثر بالتوتر، لذلك تقليل التوتر مهم."
+ },
+ "1335": {
+  "x": "Hand hygiene before and after contact is essential during transport, and the receiving unit must be informed; the mask stays on the patient.",
+  "xa": "غسل اليدين قبل وبعد نقل المريض أساسي لمنع انتقال العدوى (MERS)."
+ },
+ "1336": {
+  "x": "Pink frothy sputum and wheezing indicate pulmonary edema from heart failure; a low-sodium diet limits fluid retention.",
+  "xa": "البلغم الوردي الرغوي = وذمة رئوية، فالمريض يحتاج حمية قليلة الملح (Low sodium)."
+ },
+ "1337": {
+  "q": "A patient with MRSA has a wound. How should the nurse deal with him to prevent wound infection?",
+  "o": [
+   "Sterile gloves, sterile gown, and face shield",
+   "Gloves, sterile gown, and face shield",
+   "Gloves only",
+   "Gloves and gown"
+  ],
+  "x": "MRSA requires contact precautions: clean gloves and a gown on entry; sterile items and face shields are not routinely needed.",
+  "xa": "جرثومة (MRSA) تحتاج احتياطات تلامس: قفازات ومريول (Gloves and gown)."
+ },
+ "1338": {
+  "o": [
+   "Gloves and sterile gown",
+   "Gloves and a clean (non-sterile) gown",
+   "Mask and gown",
+   "Full PPE"
+  ],
+  "x": "Contact precautions need clean gloves and a clean isolation gown; a sterile gown is unnecessary.",
+  "xa": "احتياطات التلامس تحتاج قفازات ومريول نظيف وليس معقم."
+ },
+ "1339": {
+  "x": "MRSA spreads by direct and indirect contact, so contact precautions are required.",
+  "xa": "(MRSA) ينتقل باللمس، فيحتاج احتياطات تلامس (Contact)."
+ },
+ "1340": {
+  "x": "Wearing gloves and a gown every time the nurse enters the room is the key contact-precaution measure for MRSA.",
+  "xa": "لبس القفازات والمريول عند كل دخول لغرفة مريض (MRSA)."
+ },
+ "1341": {
+  "x": "Hand hygiene before and after the dressing change is the single most effective way to stop MRSA spread; old dressings go in infectious waste, not regular trash.",
+  "xa": "غسل اليدين قبل وبعد تغيير الضماد هو أهم إجراء لمنع العدوى."
+ },
+ "1342": {
+  "x": "MRSA is transmitted by contact, so gloves and gown (contact precautions) are required.",
+  "xa": "(MRSA) = احتياطات تلامس: قفازات ومريول."
+ },
+ "1343": {
+  "x": "Parkinson's causes tremor, rigidity, and slow movement, making impaired physical mobility the main nursing diagnosis.",
+  "xa": "باركنسون يسبب رجفة وتيبس وبطء حركة = ضعف الحركة (Impaired physical mobility)."
+ },
+ "1344": {
+  "x": "Soft foods are easier to chew and swallow and lower the risk of choking in Parkinson's patients.",
+  "xa": "مريض باركنسون مع صعوبة البلع يحتاج أكل لين (Soft diet)."
+ },
+ "1345": {
+  "x": "Semi-solid (thick) foods form a cohesive bolus that is easier to control than thin liquids, reducing aspiration risk.",
+  "xa": "الأكل شبه الصلب (Semi-solid) أسهل في البلع وأقل خطر للشرقة من السوائل."
+ },
+ "1346": {
+  "x": "A soft/semi-solid diet suits the swallowing difficulty in Parkinson's and lowers aspiration risk; thin liquids are more easily aspirated.",
+  "xa": "مريض باركنسون يعطى أكل لين أو شبه صلب (Soft/semi-solid)."
+ },
+ "1348": {
+  "x": "Contact precautions need one pair of clean (non-sterile) gloves; bathing is not a sterile procedure.",
+  "xa": "الاستحمام إجراء غير معقم، فيكفي زوج واحد من القفازات النظيفة."
+ },
+ "1349": {
+  "x": "One pair of clean gloves protects the nurse during bathing under contact precautions; sterile or double gloves are unnecessary.",
+  "xa": "زوج واحد من القفازات النظيفة يكفي مع احتياطات التلامس."
+ },
+ "1351": {
+  "x": "Pleuritic chest pain with a friction rub suggests pericarditis, a common inflammatory complication of SLE.",
+  "xa": "ألم الصدر مع التنفس وصوت احتكاك (Friction rub) = التهاب غشاء القلب (Pericarditis) بسبب الذئبة."
+ },
+ "1353": {
+  "x": "TB spreads through airborne droplet nuclei, so airborne precautions and mask use at home best prevent transmission to family.",
+  "xa": "السل (TB) ينتقل بالهواء، فلازم احتياطات هوائية ولبس الكمام."
+ },
+ "1355": {
+  "x": "Semi-Fowler's keeps the patient comfortable and breathing well and avoids pressure on the colostomy bag and central line during transfer.",
+  "xa": "وضعية نصف الجلوس (Semi-Fowler’s) مريحة وآمنة للخط الوريدي وكيس الفغرة أثناء النقل."
+ },
+ "1356": {
+  "x": "Semi-Fowler's supports breathing and protects the central line and colostomy pouch from pressure or pulling during transfer.",
+  "xa": "نصف الجلوس (Semi-Fowler’s) أفضل وضعية لنقل المريض مع خط مركزي وكيس فغرة."
+ },
+ "1357": {
+  "x": "A red itchy rash with white patches around the stoma is typical of a fungal (Candida) infection.",
+  "xa": "طفح أحمر مع بقع بيضاء وحكة حول الفتحة = فطريات (Candidiasis)."
+ },
+ "1360": {
+  "x": "Some pain is expected with a fracture in traction; purulent drainage or erythema would point to infection.",
+  "xa": "الألم متوقع مع الكسر والشد (Traction)، أما الصديد فيدل على عدوى."
+ },
+ "1361": {
+  "x": "Knee-chest position raises systemic vascular resistance, which pushes more blood through the lungs during a Tet spell.",
+  "xa": "وضعية الركبة للصدر (Knee-chest) تزيد تدفق الدم للرئة أثناء نوبة (Tet spell)."
+ },
+ "1362": {
+  "x": "Sodium causes fluid retention, so low sodium is the key dietary restriction in heart failure.",
+  "xa": "مريض فشل القلب يحتاج تقليل الملح (Low sodium) لمنع احتباس السوائل."
+ },
+ "1363": {
+  "x": "The first, simplest step is checking for kinks and repositioning; flushing or reinserting comes only after that and needs an order/position check.",
+  "xa": "أول خطوة: تأكد من عدم وجود ثني في الأنبوب وعدل وضعية المريض."
+ },
+ "1364": {
+  "x": "Lying flat with an NG tube allows gastric contents to reflux into the airway, causing aspiration.",
+  "xa": "الاستلقاء المسطح مع أنبوب المعدة يزيد خطر الشرقة (Aspiration)."
+ },
+ "1365": {
+  "x": "High Fowler's lets the diaphragm move freely and helps drainage of secretions, improving airway patency.",
+  "xa": "وضعية الجلوس العالي (High Fowler’s) تساعد التنفس وتصريف الإفرازات."
+ },
+ "1366": {
+  "x": "TB is airborne, so the patient needs an Airborne Infection Isolation Room with negative pressure.",
+  "xa": "السل يحتاج غرفة عزل هوائي بضغط سلبي (Negative pressure)."
+ },
+ "1367": {
+  "x": "Black hard necrotic tissue (eschar) blocks healing and hides the wound depth, so it usually needs debridement.",
+  "xa": "النسيج الأسود الميت (Eschar) يحتاج إزالة (Debridement)."
+ },
+ "1368": {
+  "x": "Protective padding and regular repositioning reduce friction and pressure on the heel; massage and heat worsen damage.",
+  "xa": "الحماية بالوسائد وتغيير الوضعية تقلل الاحتكاك على الكعب."
+ },
+ "1369": {
+  "x": "Relieving pressure and changing position frequently restores blood flow and prevents further tissue damage.",
+  "xa": "تخفيف الضغط وتغيير الوضعية باستمرار يمنع تفاقم قرحة الفراش."
+ },
+ "1371": {
+  "x": "Beck's triad of tamponade is muffled heart sounds, hypotension, and distended neck veins.",
+  "xa": "اندحاس القلب (Tamponade): أصوات قلب مكتومة وهبوط ضغط (Beck’s triad)."
+ },
+ "1372": {
+  "x": "A tracheostomy is a direct opening to the lower airway, so care uses aseptic technique and watches for hospital-acquired infection.",
+  "xa": "العناية بفتحة القصبة (Tracheostomy) تحتاج تقنية معقمة لمنع العدوى."
+ },
+ "1374": {
+  "x": "HOB at 30° with the neck midline helps venous blood drain from the head and lowers ICP; neck flexion or flat/head-down positions raise it.",
+  "xa": "رفع رأس السرير 30 درجة مع إبقاء الرقبة مستقيمة يقلل الضغط داخل الجمجمة (ICP)."
+ },
+ "1375": {
+  "x": "Semi-Fowler's eases breathing and reduces tension on the abdominal muscles.",
+  "xa": "نصف الجلوس (Semi-Fowler’s) يريح التنفس ويخفف شد البطن."
+ },
+ "1376": {
+  "x": "Infectiousness drops quickly once effective drugs start; within the choices, about 48–72 hours is when transmission risk falls significantly (full non-infectious status takes ~2–3 weeks).",
+  "xa": "العدوى تقل بشكل واضح بعد 48–72 ساعة من العلاج الفعال للسل."
+ },
+ "1377": {
+  "x": "After about 2–3 weeks of effective therapy, with clinical improvement, a TB patient is usually considered non-contagious.",
+  "xa": "مريض السل يصبح غالباً غير معدي بعد 2–3 أسابيع من العلاج."
+ },
+ "1378": {
+  "x": "Active TB is airborne and needs a negative-pressure room so air does not escape to the corridor.",
+  "xa": "السل النشط يحتاج غرفة ضغط سلبي (Negative pressure)."
+ },
+ "1379": {
+  "x": "Pulmonary TB requires airborne precautions in a negative-pressure isolation room, with N95 respirators for staff.",
+  "xa": "السل الرئوي = احتياطات هوائية وغرفة ضغط سلبي."
+ },
+ "1381": {
+  "x": "Negative-pressure rooms keep airborne TB particles from leaving the room; positive pressure is for immunocompromised patients.",
+  "xa": "مريض السل يوضع في غرفة ضغط سلبي، والضغط الإيجابي لمرضى المناعة الضعيفة."
+ },
+ "1382": {
+  "x": "TB is airborne, so a negative-pressure room is required.",
+  "xa": "السل يحتاج غرفة ضغط سلبي (Negative-pressure room)."
+ },
+ "1383": {
+  "x": "Isoniazid depletes pyridoxine, so vitamin B6 is given to prevent peripheral neuropathy.",
+  "xa": "دواء (Isoniazid) يعطى معه فيتامين B6 لمنع التهاب الأعصاب الطرفية."
+ },
+ "1384": {
+  "x": "Active pulmonary TB needs a negative-pressure room to contain airborne particles.",
+  "xa": "السل الرئوي النشط = غرفة ضغط سلبي."
+ },
+ "1387": {
+  "x": "Sitting up and leaning forward with knees flexed takes pressure off the inflamed pancreas and eases the back-radiating pain.",
+  "xa": "الجلوس مع الانحناء للأمام يخفف ألم التهاب البنكرياس."
+ },
+ "1388": {
+  "x": "If a non-rebreather cannot correct hypoxemia in ARDS, the patient usually needs intubation and mechanical ventilation with PEEP.",
+  "xa": "إذا ما تحسن الأكسجين مع القناع في (ARDS) يحتاج المريض تنبيب وتنفس صناعي."
+ },
+ "1389": {
+  "x": "Aspiration is the most dangerous NGT complication because it can cause pneumonia and airway compromise.",
+  "xa": "أخطر مضاعفات أنبوب المعدة هي الشرقة (Aspiration)."
+ },
+ "1390": {
+  "x": "High Fowler's keeps gastric contents down and reduces aspiration risk during transfer with an NG tube.",
+  "xa": "وضعية الجلوس العالي (High Fowler’s) تقلل خطر الشرقة مع أنبوب المعدة."
+ },
+ "1391": {
+  "x": "Drawing the knees toward the abdomen relaxes the abdominal muscles and reduces appendicitis pain.",
+  "xa": "ثني الركبتين نحو البطن يرخي العضلات ويخفف ألم الزائدة."
+ },
+ "1392": {
+  "q": "A patient with asthma and a chest infection is assessed. Which finding is expected?",
+  "x": "Narrowed, inflamed airways in asthma produce wheezing, especially with a chest infection.",
+  "xa": "الربو مع التهاب الصدر يسبب صفير (Wheezing)."
+ },
+ "1393": {
+  "x": "Bronchospasm narrows airways and impairs oxygen and CO2 exchange, so impaired gas exchange best fits this asthma attack.",
+  "xa": "تضيق الشعب الهوائية (Bronchospasm) يسبب ضعف تبادل الغازات (Impaired gas exchange)."
+ },
+ "1394": {
+  "q": "A patient with bacterial meningitis is admitted. Why is isolation required?",
+  "o": [
+   "Because of neck rigidity",
+   "Because the infection spreads through nasal and respiratory droplet secretions",
+   "Because of skin rash",
+   "Because of diarrhea"
+  ],
+  "x": "Bacterial meningitis (e.g., meningococcal) spreads via respiratory/nasal droplets, so droplet isolation is needed; neck rigidity is a sign, not a reason for isolation.",
+  "xa": "التهاب السحايا البكتيري ينتقل عبر رذاذ الأنف والجهاز التنفسي، لذلك يحتاج عزل."
+ },
+ "1396": {
+  "x": "Bacterial meningitis spreads by large respiratory droplets, so droplet precautions are used for the first 24 hours of antibiotics.",
+  "xa": "التهاب السحايا البكتيري يحتاج احتياطات رذاذ (Droplet)."
+ },
+ "1397": {
+  "x": "Oxygen can be weaned once the patient is stable and saturation is back near normal or target range (around 92–94% or above).",
+  "xa": "يمكن إيقاف الأكسجين عندما ترجع نسبة التشبع قريبة من الطبيعي والمريض مستقر."
+ },
+ "1398": {
+  "x": "Airway swelling after burns can quickly block the airway, so ineffective airway clearance is the top priority (ABCs).",
+  "xa": "تورم مجرى الهواء بعد الحروق = أولوية لمجرى الهواء (Airway)."
+ },
+ "1399": {
+  "x": "A low-fat diet reduces cholesterol and atherosclerosis risk in cardiac patients.",
+  "xa": "مريض القلب يحتاج حمية قليلة الدهون (Low fat)."
+ },
+ "1400": {
+  "x": "Angina pain results from myocardial ischemia, so acute pain related to ischemia is the priority diagnosis.",
+  "xa": "ألم الذبحة (Angina) سببه نقص تروية القلب = ألم حاد (Acute pain)."
+ },
+ "1401": {
+  "a": 1,
+  "x": "Dietary fiber adds bulk and holds water in stool, which prevents constipation; carbohydrates in general do not.",
+  "xa": "الألياف (Fiber) تزيد حجم البراز وتمنع الإمساك."
+ },
+ "1402": {
+  "x": "Spoon-shaped nails are called koilonychia, a classic sign of chronic iron deficiency; clubbing is linked to chronic hypoxia.",
+  "xa": "الأظافر الملعقية = (Koilonychia) علامة نقص الحديد."
+ },
+ "1403": {
+  "x": "Vegetables and fruits are low in protein, while meat, eggs, and milk are high-protein foods.",
+  "xa": "الخضار والفواكه قليلة البروتين ومناسبة لمريض الكلى."
+ },
+ "1404": {
+  "x": "High Fowler's lowers the diaphragm and allows maximum lung expansion, reducing the work of breathing in COPD.",
+  "xa": "الجلوس العالي (High Fowler’s) يساعد تمدد الرئة لمريض (COPD)."
+ },
+ "1405": {
+  "x": "Elevating the head to about 45° improves lung expansion and lowers aspiration and ventilator-associated pneumonia risk.",
+  "xa": "رفع الرأس 45 درجة يحسن التنفس ويقلل الالتهاب الرئوي مع جهاز التنفس."
+ },
+ "1406": {
+  "o": [
+   "Prone position",
+   "Suction the mouth",
+   "Nasoesophageal suction",
+   "Feed in supine position"
+  ],
+  "x": "Gentle nasoesophageal suction clears pooled milk and secretions that can be aspirated and cause infection (aspiration pneumonia) before surgery.",
+  "xa": "شفط الإفرازات عبر الأنف والمريء يمنع الشرقة والالتهاب قبل العملية."
+ },
+ "1408": {
+  "x": "A CT scan with contrast shows the stoma and bowel structures in detail; MRI without contrast, ultrasound, and plain X-ray do not use contrast.",
+  "xa": "الأشعة المقطعية بالصبغة (CT with contrast) تقيّم الفغرة والأمعاء."
+ },
+ "1410": {
+  "x": "COVID-19 can spread by fine aerosols, so airborne precautions (N95, isolation room) give the most protection among these options.",
+  "xa": "كورونا (COVID-19) قد ينتقل بالهواء، فالاحتياطات الهوائية الأكثر أماناً."
+ },
+ "1411": {
+  "x": "COVID-19 care uses airborne/N95 plus contact precautions and eye protection, since the virus spreads by respiratory particles and contaminated surfaces.",
+  "xa": "مريض كورونا يحتاج احتياطات هوائية وتلامس مع حماية العين."
+ },
+ "1412": {
+  "x": "Active TB requires a negative-pressure room; positive-pressure/protective rooms are for immunocompromised patients.",
+  "xa": "السل النشط = غرفة ضغط سلبي."
+ },
+ "1413": {
+  "x": "TB spreads through tiny airborne particles, so airborne isolation is used.",
+  "xa": "السل يحتاج عزل هوائي (Airborne)."
+ },
+ "1414": {
+  "x": "Cough with fever may mean an airborne infection such as TB, so the nurse should use an N95 respirator for full respiratory protection.",
+  "xa": "مريض الكحة والحرارة: الممرض يلبس كمام (N95) للحماية."
+ },
+ "1415": {
+  "x": "An indwelling catheter is the main risk factor for UTI, and diabetes increases infection risk further.",
+  "xa": "القسطرة البولية الدائمة مع السكري تزيد خطر التهاب المسالك (UTI)."
+ },
+ "1416": {
+  "x": "An antiseptic such as povidone-iodine reduces bacteria on a small diabetic foot wound; soaking and leaving it uncovered raise infection risk.",
+  "xa": "المطهر (Povidone-iodine) يقلل البكتيريا في جرح قدم السكري."
+ },
+ "1417": {
+  "x": "Diaphragmatic hernia impairs lung development, so immediate intubation and ventilation are the priority; bag-mask/face-mask oxygen fills the bowel with air.",
+  "xa": "الفتق الحجابي يحتاج تنبيب وتنفس صناعي فوراً، والقناع ينفخ الأمعاء."
+ },
+ "1418": {
+  "x": "An NG tube decompresses the stomach and bowel in the chest, which helps the lungs expand; oral feeding is contraindicated.",
+  "xa": "أنبوب المعدة (NG tube) يفرغ الهواء من الأمعاء ويساعد الرئة."
+ },
+ "1419": {
+  "x": "A bland, low-residue diet is gentle on the bowel and reduces stool frequency; high-residue foods worsen diarrhea.",
+  "xa": "الإسهال يحتاج أكل خفيف غير مهيج (Bland diet)."
+ },
+ "1420": {
+  "x": "BRAT foods are bland and binding, helping firm the stool; high-fiber and high-fat foods worsen diarrhea.",
+  "xa": "حمية (BRAT): موز، رز، تفاح مهروس، توست للإسهال."
+ },
+ "1421": {
+  "x": "Assessing pain characteristics helps detect worsening inflammation, abscess, or perforation in diverticulitis.",
+  "xa": "تقييم صفات الألم يكشف مضاعفات التهاب الرتوج (Diverticulitis)."
+ },
+ "1422": {
+  "x": "Lying supine during a seizure lets saliva or vomit block the airway; side-lying is preferred to protect the airway.",
+  "xa": "مريض الصرع يتجنب الاستلقاء على الظهر لخطر الشرقة، والأفضل على الجنب."
+ },
+ "1423": {
+  "x": "Sitting upright during enteral feeding uses gravity to keep feed in the stomach and prevents aspiration.",
+  "xa": "الجلوس مستقيماً أثناء التغذية بالأنبوب يمنع الشرقة."
+ },
+ "1424": {
+  "x": "Worry about appearance after burns reflects disturbed body image/low self-esteem.",
+  "xa": "القلق من الشكل بعد الحروق = اضطراب صورة الجسد (Disturbed body image)."
+ },
+ "1425": {
+  "x": "Keeping a fistula patient NPO, with suction if ordered, reduces GI secretions passing through the fistula and helps it close.",
+  "xa": "مريض الناسور يبقى صائم (NPO) لتقليل الإفرازات ومساعدة الالتئام."
+ }
+}

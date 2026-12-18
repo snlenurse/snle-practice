@@ -1,0 +1,339 @@
+{
+ "943": {
+  "x": "Touching an open wound during a sterile dressing change requires sterile gloves. The old dressing is removed with clean gloves, and hands are washed before opening supplies.",
+  "xa": "تغيير ضماد معقم = قفازات معقمة (Sterile gloves) عند لمس الجرح."
+ },
+ "944": {
+  "x": "Hand hygiene always comes before putting on any PPE so clean hands handle the equipment.",
+  "xa": "أول خطوة قبل لبس أدوات الوقاية = غسل اليدين (Hand hygiene)."
+ },
+ "945": {
+  "x": "Donning order is gown, then mask, then goggles or face shield, and gloves last so they cover the gown cuffs.",
+  "xa": "ترتيب اللبس: الرداء ثم الكمام ثم النظارة ثم القفازات آخرًا."
+ },
+ "946": {
+  "x": "Droplets spread to the face, so a face mask is the key item; this key adds gown, eye protection and gloves to also guard against splashes and contact with contaminated surfaces.",
+  "xa": "احتياطات الرذاذ (Droplet): الكمام أساسي، ومعه رداء ونظارة وقفازات للحماية الكاملة."
+ },
+ "947": {
+  "x": "Compressions go on the center of the chest over the lower half of the sternum. The xiphoid and ribs are avoided to prevent injury.",
+  "xa": "الضغط في CPR على منتصف الصدر (النصف السفلي من عظمة القص)."
+ },
+ "948": {
+  "x": "After tonsillectomy, side-lying or semi-prone lets blood and secretions drain from the mouth. Protecting the airway from aspiration is also the goal in tracheoesophageal fistula.",
+  "xa": "بعد اللوز: وضعية جانبية/على البطن لتصريف الإفرازات وحماية مجرى الهواء."
+ },
+ "949": {
+  "x": "Careful removal of PPE keeps the contaminated outer surfaces from touching the nurse's skin and clothes.",
+  "xa": "خلع أدوات الوقاية بطريقة صحيحة = منع تلوث الممرض نفسه."
+ },
+ "950": {
+  "x": "After hand hygiene, the gown is put on first, followed by mask, goggles and gloves last.",
+  "xa": "أول قطعة تُلبس = الرداء (Gown)، والقفازات آخرًا."
+ },
+ "952": {
+  "x": "MRSA spreads by direct and indirect contact, so contact precautions with gown and gloves are required. A mask is not routinely needed.",
+  "xa": "MRSA = احتياطات تلامس (Contact): رداء وقفازات."
+ },
+ "953": {
+  "a": 1,
+  "x": "MRSA needs contact precautions: a single pair of gloves plus a gown is enough. Double gloving adds no proven benefit for routine hygiene care.",
+  "xa": "مع MRSA يكفي زوج قفازات واحد مع رداء (Contact precautions)."
+ },
+ "954": {
+  "x": "After thyroidectomy, neck bleeding or laryngeal edema can block the airway suddenly, so a tracheostomy set must be at the bedside.",
+  "xa": "بعد استئصال الغدة الدرقية = جهاز فتح القصبة (Tracheostomy set) جنب السرير."
+ },
+ "955": {
+  "x": "Gloves are the most contaminated item, so they are removed first, followed by goggles, gown and mask.",
+  "xa": "أول قطعة تُخلع = القفازات لأنها الأكثر تلوثًا."
+ },
+ "957": {
+  "x": "The ABCD(E) approach (Airway, Breathing, Circulation, Disability) is the primary survey used to find life threats first.",
+  "xa": "تقييم ABCD = المسح الأولي (Primary survey)."
+ },
+ "959": {
+  "x": "An N95 respirator filters tiny airborne particles, so it is used for airborne precautions such as TB, measles and chickenpox.",
+  "xa": "قناع N95 = احتياطات هوائية (Airborne)."
+ },
+ "962": {
+  "x": "TPN is given through dedicated tubing with an in-line filter on an infusion pump to trap particles and control the rate.",
+  "xa": "التغذية الوريدية الكاملة (TPN) تحتاج أنبوب خاص مع فلتر."
+ },
+ "963": {
+  "x": "Blood contact is covered by standard precautions, which apply to all patients regardless of diagnosis.",
+  "xa": "سحب الدم = احتياطات قياسية (Standard precautions)."
+ },
+ "964": {
+  "x": "Using side rails appropriately with a fall-precaution bundle reduces falls. Restricting activity or removing call bells increases risk.",
+  "xa": "منع السقوط = تطبيق احتياطات السقوط واستخدام حواجز السرير حسب الحاجة."
+ },
+ "965": {
+  "x": "Documentation errors are corrected the way the facility policy defines, usually a single line, the correct entry, initials and date. Correction fluid is never used.",
+  "xa": "خطأ في التوثيق = نتبع سياسة المستشفى للتصحيح، وممنوع المزيل (Liquid)."
+ },
+ "966": {
+  "x": "Errors must be corrected according to hospital policy, usually a single line with initials, so the original entry stays readable. Erasing or correction fluid is not allowed.",
+  "xa": "خطأ في التوثيق = نتبع سياسة المستشفى، ولا نمسح ولا نستخدم مزيل."
+ },
+ "967": {
+  "x": "Hourly rounding meets toileting, pain and positioning needs before patients try to get up alone, which lowers falls.",
+  "xa": "الجولات كل ساعة (Hourly rounding) تقلل السقوط."
+ },
+ "969": {
+  "x": "After cleft lip repair, nothing should be put in the mouth that could damage the suture line, so routine oral suctioning is avoided.",
+  "xa": "بعد عملية الشفة الأرنبية: نتجنب الشفط من الفم لحماية الغرز."
+ },
+ "970": {
+  "x": "MRSA in a wound spreads by contact, so contact precautions with gown and gloves are required in addition to standard precautions.",
+  "xa": "جرح فيه MRSA = احتياطات تلامس (Contact)."
+ },
+ "971": {
+  "x": "A sterile sample is taken from the catheter's sampling (aspiration) port with a syringe. Bag urine is stale and disconnecting breaks the closed system.",
+  "xa": "عينة البول من القسطرة تؤخذ من فتحة السحب (Aspiration port)."
+ },
+ "973": {
+  "x": "Inaccurate documentation threatens patient safety, so the nurse reports it to the charge nurse so the colleague can correct it properly. She must not alter another nurse's entry.",
+  "xa": "توثيق خاطئ لزميلة = نبلغ المسؤولة (Charge nurse) للتصحيح."
+ },
+ "974": {
+  "x": "Evidence-based changes are adopted through the facility's approval process and protocol, not by individual decision.",
+  "xa": "تطبيق الدليل العلمي يكون عبر موافقة الإدارة والبروتوكول."
+ },
+ "975": {
+  "x": "Among these choices, raising the concern privately with the colleague is professional and avoids upsetting the patient. Unsafe practice that continues must then go to the supervisor.",
+  "xa": "تصرف خاطئ من زميل = نكلمه على انفراد أولًا، وإذا استمر نبلغ المشرف."
+ },
+ "976": {
+  "x": "Any break in sterile technique must be pointed out and corrected right away to prevent infection, regardless of who made it.",
+  "xa": "كسر التعقيم من الطبيب = ننبه ونصحح فورًا."
+ },
+ "978": {
+  "x": "In acute MI with ST elevation, oxygen is given first to improve myocardial oxygen supply while other treatments follow.",
+  "xa": "ألم صدر مع ارتفاع ST = نعطي أكسجين أولًا."
+ },
+ "979": {
+  "x": "Patient safety comes first, so the nurse speaks up immediately and has the break in sterility corrected.",
+  "xa": "كسر التعقيم = تدخل فوري وتصحيح."
+ },
+ "980": {
+  "x": "A repeated practice problem on the unit is reported to the manager or supervisor, who can address it through education and policy. Public correction in front of patients is unprofessional.",
+  "xa": "عدم التزام الزملاء بالتعقيم = نبلغ مديرة القسم."
+ },
+ "981": {
+  "x": "Restraints are used only as a last resort with a physician order and according to hospital policy, never for convenience or punishment.",
+  "xa": "القيود (Restraints) فقط بأمر طبيب وحسب سياسة المستشفى."
+ },
+ "982": {
+  "x": "Partial-thickness loss with a pink moist bed, no slough and no visible fat, plus a ruptured blister, is Stage 2.",
+  "xa": "فقدان جزئي للجلد مع فقاعة = المرحلة الثانية (Stage 2)."
+ },
+ "983": {
+  "o": [
+   "30:2 ratio with depth 5 cm only",
+   "30:2 ratio, rate 100–120/min, depth 5–6 cm",
+   "30:2 ratio, rate 60/min, depth 2 cm",
+   "15:1 ratio, depth 3 cm"
+  ],
+  "x": "Adult CPR uses 30 compressions to 2 breaths at 100–120 per minute and at least 5 cm deep. Slower or shallower compressions do not circulate blood.",
+  "xa": "CPR للكبار: 30:2، سرعة 100–120/دقيقة، عمق 5 سم."
+ },
+ "984": {
+  "x": "Compressions are placed on the lower half of the sternum in the center of the chest, which compresses the heart effectively.",
+  "xa": "مكان الضغط = النصف السفلي من القص (منتصف الصدر)."
+ },
+ "985": {
+  "x": "Repeated GCS scores are compared over time to detect improvement or deterioration in consciousness.",
+  "xa": "تكرار مقياس غلاسكو (GCS) = متابعة تغير الحالة العصبية."
+ },
+ "986": {
+  "x": "Homan's sign is positive when dorsiflexing the foot causes calf pain, suggesting possible DVT.",
+  "xa": "علامة هومان = ألم في السمانة عند ثني القدم لأعلى (DVT)."
+ },
+ "987": {
+  "x": "PPE is put on gown first, then mask, and gloves last so they overlap the gown cuffs.",
+  "xa": "ترتيب اللبس: رداء ← كمام ← قفازات."
+ },
+ "988": {
+  "x": "NG tube length is estimated from the nose tip to the earlobe and then to the xiphoid process (NEX).",
+  "xa": "قياس أنبوب المعدة: الأنف ← شحمة الأذن ← نهاية القص (NEX)."
+ },
+ "989": {
+  "x": "Cotton and a pin are used to test light touch and sharp-dull sensation during a neurological exam.",
+  "xa": "الفحص العصبي للإحساس = قطن ودبوس."
+ },
+ "990": {
+  "x": "Alcohol does not kill C. difficile spores, so hands must be washed with soap and running water to remove them mechanically.",
+  "xa": "مع C. diff = غسل اليدين بالماء والصابون، الكحول ما يقتل الأبواغ."
+ },
+ "991": {
+  "x": "Most people produce detectable HIV antibodies within a few weeks of infection, commonly around 3–4 weeks, though it can take up to 12 weeks.",
+  "xa": "الأجسام المضادة للإيدز (HIV) تظهر غالبًا خلال حوالي 4 أسابيع."
+ },
+ "993": {
+  "x": "CTG is read systematically by checking baseline rate, variability, accelerations and decelerations in relation to contractions.",
+  "xa": "قراءة CTG: خط الأساس، التغير، والتباطؤ."
+ },
+ "994": {
+  "x": "A sneeze contaminates the sterile field with droplets, so the set must be discarded and a new sterile set prepared.",
+  "xa": "العطس على أدوات معقمة = تجهيز طقم معقم جديد."
+ },
+ "995": {
+  "x": "Trendelenburg (or knee-chest) uses gravity to move the presenting part off the cord and relieve compression.",
+  "xa": "هبوط الحبل السري = وضعية ترندلنبرغ أو الركبة-الصدر لتخفيف الضغط."
+ },
+ "996": {
+  "x": "A flow chart maps each step of the process so the points where falls happen and their causes can be identified and analyzed.",
+  "xa": "تحليل أسباب السقوط = مخطط سير العمل (Flow chart)."
+ },
+ "997": {
+  "x": "A fall-risk checklist identifies at-risk patients so targeted precautions can be applied.",
+  "xa": "منع السقوط = استخدام قائمة تقييم خطر السقوط."
+ },
+ "998": {
+  "q": "A nurse wants to test the effect of a new wound dressing on post-operative infection rates. She randomly assigns patients to either the new dressing or the standard dressing. This is an example of:",
+  "o": [
+   "Experimental design (randomized controlled trial)",
+   "Quasi-experimental design",
+   "Case study",
+   "Correlational design"
+  ],
+  "a": 0,
+  "x": "Manipulating an intervention with random assignment to groups is a true experiment (RCT). Quasi-experimental designs lack randomization.",
+  "xa": "توزيع عشوائي + تدخل = بحث تجريبي (Experimental/RCT)."
+ },
+ "999": {
+  "x": "Comparing two dressings with random assignment is a randomized controlled trial, the experimental design for testing cause and effect.",
+  "xa": "مقارنة علاجين مع توزيع عشوائي = تجربة عشوائية محكمة (RCT)."
+ },
+ "1004": {
+  "x": "The nursing process runs assessment, diagnosis, planning, implementation, then evaluation.",
+  "xa": "العملية التمريضية: تقييم ← تشخيص ← تخطيط ← تنفيذ ← تقويم."
+ },
+ "1005": {
+  "a": 2,
+  "x": "An anxious student should ask the nurse or preceptor for support so the patient stays safe. Another student lacks the authority and experience to supervise.",
+  "xa": "طالبة متوترة = تطلب مساعدة الممرضة/المشرفة (Preceptor)."
+ },
+ "1006": {
+  "x": "Each suction pass is limited to 10–15 seconds to prevent hypoxia. Suction is applied only on withdrawal, and routine saline is not recommended.",
+  "xa": "الشفط من الأنبوب لا يزيد عن 10–15 ثانية."
+ },
+ "1008": {
+  "x": "Fiber from fruits, vegetables and whole grains adds bulk and water to stool, easing constipation.",
+  "xa": "الإمساك = زيادة الألياف (فواكه وخضار)."
+ },
+ "1009": {
+  "x": "Vitamin C improves iron absorption. Milk, tea and antacids reduce it.",
+  "xa": "الحديد يؤخذ مع عصير البرتقال (فيتامين C)."
+ },
+ "1010": {
+  "x": "Early walking keeps venous blood moving in the legs and prevents deep vein thrombosis.",
+  "xa": "المشي المبكر بعد العملية يمنع جلطة الساق (DVT)."
+ },
+ "1011": {
+  "x": "After gallbladder removal, light low-fat foods are tolerated best. Fried and fatty meals cause discomfort and diarrhea.",
+  "xa": "بعد استئصال المرارة = أكل خفيف قليل الدهون."
+ },
+ "1012": {
+  "x": "Raising the head about 30 degrees (semi-Fowler's) helps venous drainage and lowers intracranial pressure after craniotomy.",
+  "xa": "بعد جراحة الدماغ = رفع الرأس 30 درجة (Semi-Fowler's) لتقليل ضغط الدماغ."
+ },
+ "1013": {
+  "x": "A laceration is a cut or tear through the skin with separated edges. Abrasions are surface scrapes and contusions are bruises.",
+  "xa": "جرح عميق مفتوح الحواف = تمزق (Laceration)."
+ },
+ "1014": {
+  "x": "A bleeding fracture threatens perfusion, so circulation (bleeding, pulses, color) is assessed first.",
+  "xa": "كسر مع نزيف = تقييم الدورة الدموية أولًا."
+ },
+ "1015": {
+  "a": 2,
+  "x": "Chest pain is the presenting problem and causes distress and increased cardiac workload, so acute pain is the initial priority diagnosis. Anxiety is secondary.",
+  "xa": "ألم صدر = تشخيص تمريضي أولوية: ألم حاد (Acute pain)."
+ },
+ "1016": {
+  "x": "A non-rebreather mask with a reservoir bag delivers the highest oxygen concentration (about 60–90%).",
+  "xa": "أعلى تركيز أكسجين = قناع بدون إعادة تنفس (Non-rebreather)."
+ },
+ "1017": {
+  "x": "In PACU the airway and breathing are checked first, then circulation, followed by the surgical site and other systems.",
+  "xa": "في الإفاقة: التنفس أولًا ثم القلب ثم الجرح."
+ },
+ "1018": {
+  "x": "The Pap smear detects abnormal cervical cells before cancer develops. Mammograms are for breast, PSA for prostate.",
+  "xa": "الكشف المبكر لسرطان عنق الرحم = مسحة عنق الرحم (Pap smear)."
+ },
+ "1019": {
+  "x": "Nutritional screening and assessment aim to find malnutrition or risk early so it can be treated.",
+  "xa": "هدف التقييم الغذائي = اكتشاف سوء التغذية مبكرًا."
+ },
+ "1020": {
+  "x": "Keeping the bed in its lowest, locked position reduces injury if the patient gets up or falls.",
+  "xa": "مريض معرض للسقوط = السرير في أخفض وضع."
+ },
+ "1022": {
+  "x": "Staying home and being unable to function after his father's death shows he is not managing the stress, which fits ineffective coping.",
+  "xa": "عدم الخروج من البيت بعد الوفاة = تأقلم غير فعال (Ineffective coping)."
+ },
+ "1023": {
+  "x": "Uncontrolled heavy bleeding can kill quickly, so direct pressure to stop it comes first, then oxygen, IV and vital signs.",
+  "xa": "نزيف شديد = إيقاف النزيف أولًا."
+ },
+ "1025": {
+  "x": "The knee-chest position helps trapped gas move out of the bowel, easing distention.",
+  "xa": "انتفاخ البطن = وضعية الركبة-الصدر لطرد الغازات."
+ },
+ "1026": {
+  "x": "Oxygen is given first to improve oxygen delivery to the heart while further assessment and medications follow.",
+  "xa": "ألم الصدر = نعطي أكسجين أولًا."
+ },
+ "1027": {
+  "x": "Vertigo is a false sensation that the person or the room is spinning, often worse with position change.",
+  "xa": "الدوار (Vertigo) = دوخة مع إحساس بالدوران."
+ },
+ "1028": {
+  "x": "Vitamin A keeps skin and epithelial tissue healthy and supports healing, so deficiency causes dry skin and poor wound repair.",
+  "xa": "جفاف الجلد وضعف التئام الجروح = نقص فيتامين A."
+ },
+ "1030": {
+  "x": "Low vitamin D levels are linked with poor sleep quality and difficulty falling asleep.",
+  "xa": "اضطراب النوم يرتبط بنقص فيتامين D."
+ },
+ "1031": {
+  "x": "The nurse first gathers facts by assessing the wound and checking the documentation before taking further action.",
+  "xa": "شكوى المريض = نتحقق من التوثيق ونقيّم الجرح أولًا."
+ },
+ "1033": {
+  "x": "Measles is airborne, so the patient needs a negative-pressure (airborne infection isolation) room.",
+  "xa": "الحصبة (Measles) = غرفة ضغط سلبي (Negative pressure)."
+ },
+ "1035": {
+  "x": "Distention with absent bowel sounds after abdominal surgery points to paralytic ileus, a loss of bowel movement.",
+  "xa": "انتفاخ وغياب أصوات الأمعاء بعد العملية = شلل الأمعاء (Paralytic ileus)."
+ },
+ "1036": {
+  "x": "Air can enter a central vein during insertion or a disconnection, causing a potentially fatal air embolism.",
+  "xa": "خطأ في القسطرة المركزية = انسداد هوائي (Air embolism)."
+ },
+ "1037": {
+  "x": "Stroke signs need an urgent CT scan to rule out bleeding before clot-busting therapy can be given.",
+  "xa": "علامات جلطة دماغية = أشعة مقطعية عاجلة (STAT CT)."
+ },
+ "1038": {
+  "x": "Padding under the tape protects the skin from pressure and friction while oxygen therapy continues.",
+  "xa": "احمرار تحت شريط القناع = نحط شاش واقي تحته."
+ },
+ "1039": {
+  "x": "Active TB spreads by small airborne particles, so airborne isolation in a negative-pressure room with an N95 is required.",
+  "xa": "السل النشط (TB) = عزل هوائي (Airborne)."
+ },
+ "1040": {
+  "x": "COVID-19 spreads mainly by respiratory droplets and contaminated surfaces, so droplet plus contact precautions are used (airborne added for aerosol procedures).",
+  "xa": "كوفيد-19 = احتياطات رذاذ + تلامس (Droplet + Contact)."
+ },
+ "1042": {
+  "x": "Chickenpox spreads through the air, so airborne precautions (plus contact for lesions) are needed.",
+  "xa": "جدري الماء (Chickenpox) = عزل هوائي (Airborne)."
+ }
+}
