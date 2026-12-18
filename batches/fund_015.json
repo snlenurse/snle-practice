@@ -1,0 +1,422 @@
+{
+ "1606": {
+  "o": [
+   "Keep the operative leg abducted using an abduction pillow between the knees",
+   "Maintain the operative leg in adduction past midline",
+   "Internally rotate the operative hip and foot",
+   "Flex the operative hip to 110 degrees when sitting in a chair"
+  ],
+  "x": "After a posterior-approach hip replacement, an abduction pillow keeps the leg away from the midline; adduction, internal rotation, and hip flexion beyond 90 degrees cause dislocation.",
+  "xa": "نحط مخدة بين الركب عشان الرجل تبقى مبعدة (abduction) وما يطلع المفصل."
+ },
+ "1607": {
+  "q": "An adult patient who underwent a supratentorial craniotomy 24 hours ago is positioned in bed. Which position is most appropriate to promote cerebral venous outflow and reduce intracranial pressure?",
+  "o": [
+   "Flat supine position",
+   "Semi-Fowler's position with the head of the bed elevated 30 degrees and head midline",
+   "High-Fowler's position with the neck flexed forward",
+   "Left lateral Trendelenburg position"
+  ],
+  "x": "Raising the head of the bed 30 degrees with the head midline helps venous blood drain from the brain and lowers ICP; neck flexion and flat or head-down positions raise it.",
+  "xa": "رفع الراس 30 درجة والراس مستقيم يساعد تصريف الدم من الدماغ ويقلل الضغط (ICP)."
+ },
+ "1608": {
+  "x": "Trendelenburg tilt moves the bowel toward the head, away from the right iliac fossa, giving a clearer view of the appendix during laparoscopy.",
+  "xa": "وضعية Trendelenburg تخلي الأمعاء تروح لفوق وتوضح مكان الزائدة."
+ },
+ "1609": {
+  "q": "An adult patient who sustained a closed head injury has an intracranial pressure (ICP) of 24 mmHg. Which bedside intervention promotes cerebral venous drainage?",
+  "o": [
+   "Maintain the head of the bed flat (0 degrees)",
+   "Elevate the head of the bed 30 degrees with the neck in a neutral midline position",
+   "Place the patient in a prone position with head turned to the side",
+   "Place the patient in a Trendelenburg position"
+  ],
+  "x": "Elevating the head 30 degrees with the neck neutral promotes jugular venous drainage and lowers ICP; flat, prone, or head-down positions worsen it.",
+  "xa": "نرفع الراس 30 درجة والرقبة مستقيمة عشان يقل ضغط الدماغ (ICP)."
+ },
+ "1610": {
+  "x": "Central cyanosis is seen in well-perfused areas such as the lips, tongue, and oral mucosa; fingers and toes show peripheral cyanosis.",
+  "xa": "الزرقة المركزية (central cyanosis) نشوفها في الشفايف واللسان وداخل الفم."
+ },
+ "1611": {
+  "x": "Airway comes first in trauma, and with head and face injuries the cervical spine is held in line while the airway is opened.",
+  "xa": "أول شي نفتح مجرى الهواء (airway) مع تثبيت الرقبة."
+ },
+ "1612": {
+  "o": [
+   "Lower forced expiration",
+   "Increased forced inspiration",
+   "Increased forced expiration (higher peak expiratory flow)",
+   "Lower forced inspiration"
+  ],
+  "x": "Improvement in asthma is shown by better airflow out of the lungs, which appears as a higher peak expiratory flow or FEV1.",
+  "xa": "التحسن في الربو يبان بزيادة قوة الزفير (peak expiratory flow)."
+ },
+ "1613": {
+  "x": "A saturation of 89% means hypoxemia, so oxygen is given first, followed by bronchodilators.",
+  "xa": "التشبع 89% يعني نقص أكسجين، أول شي نعطي أكسجين."
+ },
+ "1615": {
+  "x": "Referring to home care services lets professionals assess the home, fix hazards, and support the patient safely.",
+  "xa": "نحوله لخدمات الرعاية المنزلية عشان يقيمون البيت ويشيلون مصادر الخطر."
+ },
+ "1616": {
+  "x": "Of these choices, raised side rails (per policy, with the bed low) give the most protection; restraints, darkness, and a high bed all increase fall injury.",
+  "xa": "من الخيارات، رفع حواجز السرير هو الأنسب، أما القيود والظلام والسرير العالي تزيد الخطر."
+ },
+ "1617": {
+  "o": [
+   "Braden Scale",
+   "Hendrich II Fall Risk Model",
+   "Glasgow Coma Scale",
+   "Norton Scale"
+  ],
+  "x": "The Hendrich II Fall Risk Model is a validated fall risk tool; Braden and Norton assess pressure ulcer risk and GCS measures consciousness.",
+  "xa": "مقياس Hendrich II يقيس خطر السقوط، أما Braden وNorton لقرح الفراش."
+ },
+ "1618": {
+  "x": "Removing hazards and improving lighting directly lowers fall risk while keeping the person independent.",
+  "xa": "نشيل العوائق ونزيد الإضاءة عشان نمنع السقوط."
+ },
+ "1619": {
+  "x": "Immobility after hip surgery causes DVT, and a clot travelling to the lungs gives sudden chest pain, so pulmonary embolism is suspected.",
+  "xa": "عدم الحركة بعد كسر الورك يسبب جلطة ممكن توصل للرئة (pulmonary embolism)."
+ },
+ "1621": {
+  "x": "Tucking the chin while swallowing narrows the airway entrance and protects against aspiration.",
+  "xa": "خفض الذقن للصدر (chin tuck) وقت البلع يحمي من الشرقة."
+ },
+ "1622": {
+  "x": "Coughing while eating signals aspiration risk: stop feeding and sit the patient upright; abdominal thrusts are only for complete obstruction.",
+  "xa": "إذا شرق نوقف الأكل ونجلسه معتدل."
+ },
+ "1623": {
+  "o": [
+   "Independent ambulation with an assistive device (e.g., quad cane)",
+   "Dependent ambulation with wheelchair",
+   "Independent ambulation with no assistance",
+   "Bed rest with passive range of motion"
+  ],
+  "x": "A stroke patient with hemiplegia should be helped to stay as independent as safely possible, using an assistive device such as a quad cane with supervision.",
+  "xa": "نشجعه يمشي باستقلالية مع جهاز مساعد مثل العكاز الرباعي (quad cane)."
+ },
+ "1624": {
+  "x": "Prompt treatment of an injury that has already happened to limit damage is secondary prevention; rehabilitation afterward would be tertiary.",
+  "xa": "العلاج السريع بعد ما صارت الإصابة = وقاية ثانوية (secondary)."
+ },
+ "1625": {
+  "x": "Good pain control from the epidural allows early movement, deep breathing, and ambulation, which prevent postoperative complications.",
+  "xa": "تسكين الألم بالإبيديورال يخلي المريض يتحرك بدري."
+ },
+ "1626": {
+  "x": "During CPR the heel of the hand goes on the lower half of the sternum in the center of the chest.",
+  "xa": "كعب اليد يكون على النص السفلي من عظمة القص (sternum)."
+ },
+ "1627": {
+  "x": "Intact skin with persistent, non-blanchable redness is Stage 1.",
+  "xa": "جلد سليم مع احمرار ثابت = المرحلة الأولى (Stage 1)."
+ },
+ "1628": {
+  "x": "After exposure, the first step is screening (TST or IGRA plus symptom review and chest X-ray as indicated) to decide on treatment.",
+  "xa": "أول شي نسوي فحص للسل (screening) عشان نعرف إذا انتقلت العدوى."
+ },
+ "1629": {
+  "x": "Immunosuppression can reactivate latent TB, so TB screening is required before starting therapy.",
+  "xa": "قبل العلاج المثبط للمناعة لازم فحص السل لأن المرض الكامن ممكن ينشط."
+ },
+ "1630": {
+  "x": "In hypovolemic shock the patient is kept supine with legs raised to support blood pressure; Fowler's position lowers venous return and worsens shock.",
+  "xa": "في صدمة نقص السوائل وضعية الجلوس (Fowler's) غلط لأنها تنزل الضغط."
+ },
+ "1631": {
+  "x": "Choking and cyanosis with feeding suggest esophageal atresia, so feeding stops and secretions are suctioned to protect the airway.",
+  "xa": "نوقف الرضاعة ونشفط الإفرازات عشان نحمي مجرى الهواء."
+ },
+ "1632": {
+  "x": "Lying on the side opposite the repair keeps the left-sided suture line off the bedding while allowing secretions to drain.",
+  "xa": "ينام على الجنب الأيمن عشان جرح الجهة اليسرى ما يلمس الفراش."
+ },
+ "1633": {
+  "x": "Infants with TEF aspirate secretions easily, so keeping the airway clear with suctioning is the preoperative priority.",
+  "xa": "قبل العملية أهم شي نشفط الإفرازات ونحافظ على مجرى الهواء."
+ },
+ "1634": {
+  "x": "The prone position with hips slightly abducted keeps pressure off the exposed sac and prevents rupture.",
+  "xa": "الطفل ينام على بطنه عشان ما يصير ضغط على الكيس (sac)."
+ },
+ "1635": {
+  "x": "Upright feeding lets gravity move milk down, reducing nasal backflow and aspiration.",
+  "xa": "الرضاعة والطفل معتدل تقلل الشرقة ورجوع الحليب للأنف."
+ },
+ "1636": {
+  "x": "With a left-sided repair, placing the infant on the right side keeps the suture line away from the mattress.",
+  "xa": "نخليه على الجنب الأيمن عشان الجرح اليسار ما ينضغط."
+ },
+ "1637": {
+  "x": "The nurse acknowledges the mother's feelings and explains that restraints protect the tracheostomy and NG tube from being pulled out.",
+  "xa": "نشرح للأم بلطف إن القيود لحماية الطفل عشان ما يسحب الأنابيب."
+ },
+ "1638": {
+  "x": "TB spreads by airborne droplet nuclei, so airborne isolation in a negative-pressure room with an N95 is required.",
+  "xa": "السل ينتقل بالهواء، العزل يكون (airborne) مع كمامة N95."
+ },
+ "1639": {
+  "x": "MRSA spreads by contact, so contact precautions with gloves and a gown are required.",
+  "xa": "MRSA ينتقل باللمس، نلبس قفازات ورداء (contact precautions)."
+ },
+ "1640": {
+  "x": "Mineral or olive oil kills and smothers the insect so it can be removed safely, provided the eardrum is intact.",
+  "xa": "نحط زيت في الأذن عشان نقتل الحشرة، بشرط الطبلة سليمة."
+ },
+ "1641": {
+  "x": "Fatty tissue has poor blood supply and more tension, so obese patients have delayed healing and higher risk of infection and dehiscence.",
+  "xa": "السمنة تأخر التئام الجرح (delayed healing) لأن الدهون ترويتها ضعيفة."
+ },
+ "1642": {
+  "x": "A gait belt lets the nurse hold and steady the patient while walking and prevent falls.",
+  "xa": "حزام المشي (gait belt) يساعد الممرضة تمسك المريض وتمنع سقوطه."
+ },
+ "1643": {
+  "x": "A gait belt provides a secure handhold for the nurse to support an unsteady patient during ambulation.",
+  "xa": "حزام المشي (gait belt) هو الأنسب لدعم المريض وقت المشي."
+ },
+ "1644": {
+  "x": "Feeling sad and dependent despite physical progress reflects a negative view of self-worth, which fits low self-esteem.",
+  "xa": "حزنه واعتماده على غيره يدل على ضعف تقدير الذات (low self-esteem)."
+ },
+ "1645": {
+  "x": "Hip pain, inability to bear weight, and abnormal leg position (shortened, externally rotated) after a fall are classic signs of hip fracture.",
+  "xa": "ألم الورك وعدم القدرة على الوقوف بعد السقوط = كسر الورك."
+ },
+ "1646": {
+  "x": "Low self-esteem triggered by a current situation such as loss of independence is situational low self-esteem.",
+  "xa": "فقدان الاستقلالية يسبب ضعف تقدير ذات مؤقت (situational low self-esteem)."
+ },
+ "1647": {
+  "x": "Repeated falls with poor cognition and judgment fit risk for injury related to impaired cognition.",
+  "xa": "مريض الزهايمر يطيح كثير، التشخيص خطر الإصابة (risk for injury)."
+ },
+ "1648": {
+  "x": "Severe hypoxemia from pulmonary edema is treated first with oxygen (with the patient upright); IV fluids would worsen it.",
+  "xa": "أول شي نعطي أكسجين، والسوائل الوريدية تزيد الحالة سوء."
+ },
+ "1649": {
+  "x": "An unconscious trauma patient is assumed to have a spinal injury, so the cervical spine is stabilized; nasal tubes and suction are avoided with a possible CSF leak.",
+  "xa": "في الإصابة نثبت الرقبة أول، ونتجنب أي أنبوب أو شفط من الأنف."
+ },
+ "1650": {
+  "x": "Side-lying with the head turned lets fluids drain out of the mouth instead of into the airway during oral care.",
+  "xa": "نخليه على جنبه عشان السوائل تطلع من الفم وما تروح للرئة."
+ },
+ "1653": {
+  "q": "Arrange the steps of the nursing process in the correct order.",
+  "o": [
+   "Assessment - Diagnosis - Planning - Implementation - Evaluation",
+   "Diagnosis - Assessment - Planning - Implementation - Evaluation",
+   "Assessment - Planning - Diagnosis - Implementation - Evaluation",
+   "Planning - Assessment - Diagnosis - Evaluation - Implementation"
+  ],
+  "x": "The nursing process runs Assessment, Diagnosis, Planning, Implementation, then Evaluation (ADPIE).",
+  "xa": "خطوات العملية التمريضية بالترتيب: تقييم، تشخيص، تخطيط، تنفيذ، تقييم نتائج (ADPIE)."
+ },
+ "1658": {
+  "a": 1,
+  "o": [
+   "20 weeks",
+   "24-28 weeks",
+   "32 weeks",
+   "36 weeks"
+  ],
+  "x": "Routine gestational diabetes screening (glucose challenge or OGTT) is done at 24-28 weeks of pregnancy.",
+  "xa": "فحص سكري الحمل يكون بين الأسبوع 24 و28."
+ },
+ "1661": {
+  "x": "Bacterial meningitis (e.g., meningococcal) spreads by large droplets, so droplet precautions are used until 24 hours of effective antibiotics.",
+  "xa": "التهاب السحايا البكتيري يحتاج عزل رذاذي (droplet)."
+ },
+ "1662": {
+  "a": 1,
+  "x": "Bacterial meningitis spreads by respiratory droplets, so droplet precautions are required, not airborne.",
+  "xa": "التهاب السحايا البكتيري عزله رذاذي (droplet) مو هوائي."
+ },
+ "1664": {
+  "x": "Drinking fluids beforehand helps the patient produce an adequate urine sample.",
+  "xa": "نشجعه يشرب سوائل عشان يقدر يعطي عينة بول كافية."
+ },
+ "1665": {
+  "x": "Tube placement must be confirmed before any feeding so formula does not enter the lungs.",
+  "xa": "قبل الأكل بالأنبوب لازم نتأكد من مكانه."
+ },
+ "1666": {
+  "x": "Before feeding, confirm tube placement and check gastric residual volume to prevent aspiration.",
+  "xa": "نتأكد من مكان الأنبوب وكمية المتبقي في المعدة (residual) قبل الأكل."
+ },
+ "1667": {
+  "x": "Measuring from the nose to the earlobe to the xiphoid process sets the insertion length before the tube is lubricated and inserted.",
+  "xa": "نقيس الأنبوب من الأنف للأذن لعظمة القص (xiphoid) قبل الإدخال."
+ },
+ "1668": {
+  "x": "Allen's test checks ulnar collateral circulation to the hand before radial artery puncture.",
+  "xa": "اختبار ألن (Allen's test) يتأكد من دورة الدم في اليد قبل سحب غازات الدم."
+ },
+ "1670": {
+  "a": 2,
+  "q": "Before receiving a patient who has just had a tonsillectomy, which piece of equipment should the nurse ensure is readily available in the room?",
+  "o": [
+   "An IV pump set to KVO (Keep Vein Open) rate",
+   "A tray of soft, cold foods",
+   "Suction equipment and an appropriate size oral airway",
+   "A heating pad for the neck"
+  ],
+  "x": "Bleeding and aspiration can block the airway after tonsillectomy, so suction and an oral airway must be ready; heat on the neck increases bleeding.",
+  "xa": "بعد اللوز لازم جهاز الشفط وأنبوب هوائي جاهزين، والحرارة على الرقبة تزيد النزيف."
+ },
+ "1671": {
+  "x": "Infants with TEF aspirate secretions, so keeping the airway clear with suction is the priority before surgery.",
+  "xa": "قبل عملية الناسور نشفط الإفرازات عشان نحمي التنفس."
+ },
+ "1672": {
+  "a": 1,
+  "q": "At what age is cleft lip repair usually performed?",
+  "o": [
+   "2 months",
+   "3 months",
+   "4 months",
+   "6 months"
+  ],
+  "x": "Cleft lip is usually repaired at about 10-12 weeks (rule of tens), so around 3 months; the palate is repaired later, before speech develops.",
+  "xa": "عملية الشفة الأرنبية تتسوى تقريباً عند عمر 3 شهور."
+ },
+ "1675": {
+  "x": "Sitting upright lets the lungs expand more fully and eases breathing in pneumothorax.",
+  "xa": "الجلوس المعتدل يساعد الرئة تتمدد ويسهل التنفس."
+ },
+ "1677": {
+  "x": "Of these choices, BCG vaccination is the only real TB control measure; Saudi Arabia gives BCG at birth.",
+  "xa": "التطعيم بلقاح BCG هو الخيار الوحيد اللي يحمي من السل."
+ },
+ "1678": {
+  "x": "An early morning assessment gives a consistent baseline before activity, meals, or medications change findings.",
+  "xa": "التقييم الصباحي يعطي قراءة أساسية (baseline) ثابتة."
+ },
+ "1679": {
+  "x": "BCG vaccination protects children against severe TB forms and is the main preventive option listed.",
+  "xa": "لقاح BCG هو الوقاية الأساسية من السل."
+ },
+ "1681": {
+  "x": "Mammography is the standard screening test for breast cancer in women over 40.",
+  "xa": "فحص الماموجرام (mammography) هو الفحص الأساسي للنساء فوق الأربعين."
+ },
+ "1682": {
+  "o": [
+   "Causes acute low oxygen levels",
+   "Chronic COPD causes chronic low oxygen levels",
+   "COPD does not affect oxygen levels",
+   "Only affects carbon dioxide levels"
+  ],
+  "x": "COPD is a long-term disease that causes chronic hypoxemia and often CO2 retention, not only acute changes.",
+  "xa": "مرض الانسداد الرئوي المزمن يسبب نقص أكسجين مزمن (chronic hypoxemia)."
+ },
+ "1684": {
+  "x": "Compressions are given on the lower half of the sternum in the center of the chest; pressing the xiphoid can injure the liver.",
+  "xa": "كعب اليد على النص السفلي للقص بين الحلمتين، مو على الـ xiphoid."
+ },
+ "1685": {
+  "o": [
+   "1 inch",
+   "1.5 inches",
+   "2 inches",
+   "3 inches"
+  ],
+  "x": "Adult compressions should be at least 2 inches (5 cm) and no more than 2.4 inches (6 cm) deep.",
+  "xa": "عمق الضغط للبالغ 2 إنش تقريباً (5 سم)."
+ },
+ "1686": {
+  "o": [
+   "Lying flat",
+   "Sitting upright",
+   "Supine with HOB elevated 30°",
+   "Trendelenburg"
+  ],
+  "x": "Raising the head of the bed about 30 degrees helps venous drainage from the brain and lowers aspiration risk after stroke.",
+  "xa": "رفع الراس 30 درجة يقلل ضغط الدماغ والشرقة."
+ },
+ "1688": {
+  "x": "Oral analgesics need about 30-45 minutes to reach peak effect, so they are given before the dressing change.",
+  "xa": "نعطي المسكن قبل تغيير الغيار بـ30 إلى 45 دقيقة عشان يكون مفعوله قوي."
+ },
+ "1689": {
+  "x": "Varicella spreads through the air and by contact with lesion fluid, so airborne plus contact precautions are needed.",
+  "xa": "جدري الماء يحتاج عزل هوائي ولمسي (airborne + contact)."
+ },
+ "1690": {
+  "x": "Isolation continues until all lesions are crusted, which usually takes about 5-10 days after the rash starts.",
+  "xa": "العزل يستمر لين كل الحبوب تنشف وتتقشر."
+ },
+ "1692": {
+  "x": "The child stays infectious until all lesions are dry and crusted, so isolation ends only then.",
+  "xa": "العزل يستمر لين تجف كل الحبوب (crusted)."
+ },
+ "1693": {
+  "x": "Precautions last until every lesion has crusted over, usually within about 10 days.",
+  "xa": "العزل لين تتقشر الحبوب، تقريباً 10 أيام."
+ },
+ "1694": {
+  "x": "The child is contagious until lesions dry, so he should be kept apart from others until then.",
+  "xa": "نعزل الطفل عن العائلة لين الحبوب تنشف."
+ },
+ "1696": {
+  "x": "With stable vital signs, the nurse looks for simple causes of discomfort such as a wet diaper; feeding is usually not allowed before surgery.",
+  "xa": "إذا العلامات الحيوية طبيعية نشوف أسباب بسيطة مثل الحفاض، والأكل ممنوع قبل العملية."
+ },
+ "1698": {
+  "x": "A short, horizontal eustachian tube plus lying flat while bottle-feeding lets milk enter the middle ear and cause otitis media.",
+  "xa": "الرضاعة بالرضاعة وهو مستلقي تخلي الحليب يدخل الأذن الوسطى."
+ },
+ "1699": {
+  "o": [
+   "Prone position",
+   "Supine position",
+   "An almost upright position",
+   "Side-lying position"
+  ],
+  "x": "Feeding almost upright prevents milk entering the nose and lungs because of the open palate and weak suction.",
+  "xa": "نرضعه وهو شبه جالس عشان ما يشرق بسبب الفتحة في سقف الحلق."
+ },
+ "1700": {
+  "x": "Clear, watery drainage made of plasma is serous; sanguineous drainage is bloody and purulent drainage contains pus.",
+  "xa": "الإفراز الشفاف المائي = (serous)."
+ },
+ "1701": {
+  "x": "This item is poorly worded; prone positioning is the keyed answer for keeping secretions draining from the mouth before repair.",
+  "xa": "الجواب المعتمد الوضعية على البطن عشان الإفرازات تطلع، والسؤال صياغته ضعيفة."
+ },
+ "1703": {
+  "x": "Distension with absent bowel sounds 1-2 days after abdominal surgery suggests paralytic ileus from anesthesia and handling of the bowel.",
+  "xa": "انتفاخ البطن وغياب أصوات الأمعاء بعد العملية = (paralytic ileus)."
+ },
+ "1704": {
+  "q": "A migrant patient has a Mantoux test of 6 mm (indeterminate) and a normal chest X-ray. Which test confirms pulmonary TB definitively?",
+  "x": "A sputum culture growing M. tuberculosis is the definitive test; skin tests, IGRA, and X-ray only suggest infection.",
+  "xa": "زراعة البلغم (sputum culture) هي اللي تأكد السل."
+ },
+ "1705": {
+  "x": "MRSA spreads by direct and indirect contact, so contact precautions apply; TB and measles are airborne and influenza is droplet.",
+  "xa": "MRSA يحتاج عزل لمسي (contact)."
+ },
+ "1706": {
+  "o": [
+   "TB",
+   "Measles",
+   "MRSA",
+   "Influenza"
+  ],
+  "x": "MRSA is the contact-precaution example; TB and measles need airborne precautions and influenza needs droplet.",
+  "xa": "مثال العزل اللمسي هو MRSA."
+ },
+ "1707": {
+  "x": "An N95 respirator belongs to airborne precautions; contact precautions use gloves, gown, and hand hygiene.",
+  "xa": "كمامة N95 للعزل الهوائي مو اللمسي."
+ }
+}

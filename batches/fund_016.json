@@ -1,0 +1,371 @@
+{
+ "1708": {
+  "x": "Contact precautions call for clean gloves and a non-sterile gown before touching the patient or their surroundings; an N95 is for airborne spread, not contact.",
+  "xa": "عزل التلامس (Contact) يحتاج قفازات وروب غير معقم، والـ N95 للعزل الهوائي مو للتلامس."
+ },
+ "1709": {
+  "x": "The graphic sheet (flow sheet) is where routine repeated data such as vital signs, intake and output, and elimination are charted.",
+  "xa": "الـ Graphic sheet نسجل فيه الأشياء الروتينية مثل العلامات الحيوية والسوائل والإخراج."
+ },
+ "1711": {
+  "x": "PPE is removed in a set order so the contaminated outer surfaces do not touch the nurse's skin or clothes, preventing spread of infection.",
+  "xa": "نخلع الـ PPE بترتيب صحيح عشان ما تنتقل العدوى لنا أو لغيرنا."
+ },
+ "1712": {
+  "x": "Donning order is gown first, then mask, then eye protection, and gloves last so they cover the gown cuffs.",
+  "xa": "ترتيب اللبس: روب، كمامة، نظارة، وآخر شي القفازات عشان تغطي أكمام الروب."
+ },
+ "1716": {
+  "x": "DVT is prevented by keeping blood moving: early ambulation, compression stockings, and anticoagulants when ordered; bed rest and immobility raise the risk.",
+  "xa": "نمنع الجلطة (DVT) بالمشي المبكر والجوارب الضاغطة ومضادات التخثر، أما الراحة التامة تزيد الخطر."
+ },
+ "1721": {
+  "a": 1,
+  "x": "Vital signs are measured by the nurse, so they are objective data; 'data' is not a category and subjective data is what the patient reports.",
+  "xa": "العلامات الحيوية نقيسها بأنفسنا، فهي بيانات موضوعية (Objective)."
+ },
+ "1722": {
+  "x": "TB spreads to close household contacts, and a diabetic patient is at higher risk, so the whole family should be screened.",
+  "xa": "السل ينتقل لأهل البيت، والسكري يزيد الخطر، فلازم نفحص كل العائلة (TB screening)."
+ },
+ "1723": {
+  "q": "A patient presents with abdominal pain, inability to pass stool or gas, hypoactive bowel sounds, and an empty rectum. What is the likely diagnosis?",
+  "x": "No passage of stool or gas with an empty rectum and abnormal bowel sounds points to a blockage of the intestine.",
+  "xa": "ما يطلع براز ولا غازات والمستقيم فاضي، هذا يدل على انسداد الأمعاء (Bowel obstruction)."
+ },
+ "1724": {
+  "x": "Dialysis patients cannot excrete fluid between sessions, so excess fluid volume is a key problem; infection risk at the access site is also real but fluid balance is the expected focus here.",
+  "xa": "مريض الغسيل الكلوي تتجمع عنده السوائل بين الجلسات، فالمشكلة الأساسية زيادة السوائل (Fluid overload)."
+ },
+ "1727": {
+  "x": "After gallbladder removal, fat digestion is less efficient, so high-fat foods like whole milk should be limited.",
+  "xa": "بعد استئصال المرارة نقلل الدهون مثل الحليب كامل الدسم (Whole milk)."
+ },
+ "1728": {
+  "x": "A fractured jaw is usually wired shut, so the patient can only take a liquid diet through the teeth or a straw.",
+  "xa": "كسر الفك غالبا يتثبت بالأسلاك، فالأكل يكون سوائل فقط (Liquid diet)."
+ },
+ "1729": {
+  "x": "Glomerulonephritis causes fluid and sodium retention with edema and hypertension, so fluids (and sodium) are restricted.",
+  "xa": "التهاب الكبيبات يسبب احتباس سوائل، فنقلل السوائل والملح."
+ },
+ "1730": {
+  "x": "In nephrotic syndrome sodium is restricted to control edema, while protein is kept at normal levels because high protein can stress the kidneys.",
+  "xa": "في المتلازمة الكلوية (Nephrotic) نقلل الملح ونخلي البروتين طبيعي."
+ },
+ "1731": {
+  "x": "Purines break down into uric acid, so a low-purine diet (less organ meat, red meat, some seafood) helps prevent gout attacks.",
+  "xa": "النقرس سببه حمض اليوريك، فنعطي أكل قليل البيورين (Low-purine)."
+ },
+ "1732": {
+  "q": "A woman has a BMI of 35. Which nursing diagnosis is most appropriate?",
+  "x": "A BMI of 35 is obesity, so the fitting diagnosis is imbalanced nutrition: more than body requirements.",
+  "xa": "مؤشر كتلة 35 يعني سمنة، فالتشخيص: تغذية أكثر من حاجة الجسم (More than body requirements)."
+ },
+ "1735": {
+  "q": "The doctor wants an 'as needed' (PRN) restraint order for a patient pulling at the NGT. What type of order is acceptable?",
+  "o": [
+   "STAT order",
+   "Time-limited order renewed at least every 24 hours (PRN restraint orders are not allowed)",
+   "Standing order",
+   "Telephone order"
+  ],
+  "x": "Restraint orders must never be PRN or standing; they must be time-limited and renewed after reassessment, at least every 24 hours for medical restraint.",
+  "xa": "أمر التقييد (Restraint) ما يصير PRN، لازم يكون محدد بوقت ويتجدد كل 24 ساعة بعد إعادة التقييم."
+ },
+ "1736": {
+  "o": [
+   "STAT order",
+   "Standing order",
+   "Time-limited order renewed at least every 24 hours (not PRN)",
+   "Verbal order only"
+  ],
+  "x": "Restraints need a specific time-limited order that is renewed after the patient is reassessed; PRN and standing orders are not permitted.",
+  "xa": "التقييد يحتاج أمر محدد بوقت ويتجدد، وما ينفع PRN ولا Standing order."
+ },
+ "1738": {
+  "x": "Bacterial meningitis spreads by large droplets, so a surgical mask is worn when close to the patient; an N95 is reserved for airborne diseases.",
+  "xa": "التهاب السحايا البكتيري ينتقل بالرذاذ (Droplet)، فنلبس كمامة جراحية عند القرب من المريض."
+ },
+ "1740": {
+  "x": "If the patient worsens during CPAP weaning, they are not ready, so support should be increased back to the previous level.",
+  "xa": "إذا تدهور المريض أثناء الفطام من الـ CPAP نرجع نزيد الدعم لأنه مو جاهز."
+ },
+ "1741": {
+  "x": "After confirming scene safety, the rescuer checks whether the person responds before calling for help and starting compressions.",
+  "xa": "بعد ما نتأكد إن المكان آمن، نشيك على استجابة المريض (Responsiveness)."
+ },
+ "1742": {
+  "x": "If a device such as an AED is brought during CPR, the nurse should use it by following its prompts rather than delaying care.",
+  "xa": "إذا جابوا جهاز مثل الـ AED أثناء الإنعاش، نستخدمه ونتبع تعليماته بدون تأخير."
+ },
+ "1743": {
+  "x": "Pauses in chest compressions should be kept under 10 seconds to maintain blood flow to the brain and heart.",
+  "xa": "التوقف عن الضغطات لازم يكون أقل من 10 ثواني."
+ },
+ "1744": {
+  "x": "When a patient regains consciousness during CPR, the immediate concern is keeping them safe (stop compressions, protect airway, prevent injury) while reassessing.",
+  "xa": "إذا صحى المريض أثناء الإنعاش نوقف ونحافظ على سلامته ونقيّمه."
+ },
+ "1745": {
+  "x": "Compressions are given on the center of the chest over the lower half of the sternum, which compresses the heart most effectively.",
+  "xa": "اليدين في منتصف الصدر على النصف السفلي من عظمة القص (Sternum)."
+ },
+ "1746": {
+  "x": "Hands go on the center of the chest over the sternum; the abdomen, left chest, or neck would not compress the heart and can cause injury.",
+  "xa": "مكان الضغطات في منتصف الصدر على عظمة القص."
+ },
+ "1747": {
+  "q": "During CPR, what is the compression-to-ventilation ratio in adult basic life support?",
+  "o": [
+   "15:2",
+   "30:2",
+   "5:1",
+   "3:1"
+  ],
+  "x": "Adult BLS uses 30 compressions to 2 breaths for one or two rescuers; 15:2 is for two-rescuer infant/child CPR.",
+  "xa": "في البالغين النسبة 30 ضغطة مقابل 2 نفس (30:2)."
+ },
+ "1749": {
+  "x": "Blood on the tube suggests trauma to the nasal or gastric mucosa, so the nurse should stop and inform the physician.",
+  "xa": "إذا طلع دم مع الأنبوب (NGT) نوقف ونبلغ الطبيب."
+ },
+ "1750": {
+  "x": "Compressions are performed on the lower half of the sternum; pressing on the xiphoid can injure the liver.",
+  "xa": "الضغط على النصف السفلي من القص، مو على النتوء الخنجري (Xiphoid)."
+ },
+ "1752": {
+  "x": "The heel of the hand goes on the lower sternum; the xiphoid and ribs should be avoided to prevent fractures and organ injury.",
+  "xa": "كعب اليد على الجزء السفلي من القص، ونتجنب الضلوع والـ Xiphoid."
+ },
+ "1753": {
+  "x": "The knee-chest position raises systemic vascular resistance, reducing right-to-left shunting and improving oxygenation during a Tet spell.",
+  "xa": "في نوبة الزرقة (Tet spell) نخلي الطفل بوضعية الركبة للصدر (Knee-chest)."
+ },
+ "1754": {
+  "x": "In fire evacuation, ambulatory patients go first since they can move quickly, then those needing assistance, and critical patients last.",
+  "xa": "في الحريق نطلع اللي يمشون أول، بعدين اللي يحتاجون مساعدة، وآخر شي الحالات الحرجة."
+ },
+ "1755": {
+  "x": "Ambulatory patients are evacuated first because many can be moved quickly, freeing staff to help bedridden and critical patients.",
+  "xa": "أول من يطلع في الحريق المريض اللي يقدر يمشي (Ambulatory)."
+ },
+ "1756": {
+  "x": "Any break in sterile technique must be addressed immediately: tell the physician and supply new sterile gloves or equipment.",
+  "xa": "إذا انكسر التعقيم ننبه الطبيب ونعطيه قفازات أو أدوات معقمة جديدة."
+ },
+ "1757": {
+  "x": "The mental status exam includes appearance and grooming, behavior, speech, mood, and thought; BMI and diet are physical/nutritional data.",
+  "xa": "فحص الحالة العقلية (MSE) يشمل المظهر والنظافة الشخصية."
+ },
+ "1758": {
+  "x": "A BMI of 25 to 29.9 is classified as overweight; obesity starts at 30.",
+  "xa": "مؤشر كتلة الجسم من 25 إلى 29.9 يعتبر وزن زائد (Overweight)."
+ },
+ "1760": {
+  "x": "When barcode scanning fails, identity is verified manually per policy, usually with a second staff member as a witness, rather than delaying care.",
+  "xa": "إذا ما اشتغل الباركود نتحقق يدويا بوجود شاهد ثاني حسب السياسة."
+ },
+ "1761": {
+  "a": 1,
+  "x": "For an adult cleansing enema the container is held about 30–45 cm above the anus; higher pressure causes cramping and possible injury.",
+  "xa": "كيس الحقنة الشرجية (Enema) يكون تقريبا 30–45 سم فوق فتحة الشرج."
+ },
+ "1762": {
+  "x": "With tracheoesophageal fistula, feeding enters the airway, causing coughing, choking, and cyanosis.",
+  "xa": "في الناسور الرغامي المريئي (TEF) الطفل يكح ويزرق بعد الرضاعة."
+ },
+ "1763": {
+  "x": "Pain on internal rotation of the flexed hip (obturator sign) suggests an inflamed appendix irritating the obturator muscle.",
+  "xa": "علامة الـ Obturator الإيجابية تدل على التهاب الزائدة."
+ },
+ "1764": {
+  "x": "A statement that home is unsafe may signal abuse, so the nurse assesses privately, explains any reporting duty, and connects her with safety resources.",
+  "xa": "إذا قالت إن بيتها مو آمن نقيّم احتمال العنف ونوفر لها مصادر الأمان."
+ },
+ "1765": {
+  "x": "Anxiety-related hyperventilation is not infectious, so no isolation is needed beyond standard precautions.",
+  "xa": "فرط التنفس من القلق مو معدي، فما يحتاج عزل."
+ },
+ "1766": {
+  "x": "Skin dimpling or retraction can be a sign of breast cancer and must be reported; cyclic tenderness and visible veins are usually normal.",
+  "xa": "تنقر جلد الثدي (Dimpling) علامة خطيرة لازم نبلغ عنها."
+ },
+ "1768": {
+  "x": "Gagging with respiratory distress suggests the tube may be in the airway, so insertion is stopped; mild coughing or watery eyes are expected.",
+  "xa": "إذا صار عنده ضيق تنفس أثناء إدخال الـ NGT نوقف فورا لأنه ممكن دخل القصبة."
+ },
+ "1769": {
+  "x": "Contact precautions require clean (non-sterile) examination gloves; sterile gloves are only needed for sterile procedures.",
+  "xa": "في عزل التلامس نلبس قفازات نظيفة غير معقمة."
+ },
+ "1770": {
+  "x": "Covering body parts not being examined protects privacy and dignity and helps the patient feel more comfortable.",
+  "xa": "نغطي الأجزاء اللي ما نفحصها عشان خصوصية وراحة المريض."
+ },
+ "1771": {
+  "x": "Draping areas not being assessed maintains privacy and reduces discomfort without stopping a needed exam.",
+  "xa": "نغطي المناطق اللي ما نفحصها بدال ما نوقف الفحص."
+ },
+ "1772": {
+  "x": "Resistance or pain during ROM means the joint should not be pushed further; stop to avoid injury.",
+  "xa": "إذا حسينا بمقاومة أثناء تمارين الحركة (ROM) نوقف فورا."
+ },
+ "1774": {
+  "x": "Full-thickness tissue loss with exposed bone, tendon, or muscle is a Stage IV pressure injury.",
+  "xa": "إذا العظم ظاهر فهي قرحة فراش مرحلة رابعة (Stage IV)."
+ },
+ "1776": {
+  "x": "Cyanosis during suctioning means hypoxia, so suctioning stops and oxygen is given right away.",
+  "xa": "إذا ازرق المريض أثناء الشفط نوقف ونعطي أكسجين فورا."
+ },
+ "1777": {
+  "x": "A wet sterile gown or gloves become contaminated by strike-through, so they must be changed.",
+  "xa": "إذا تبلل الروب أو القفاز المعقم يعتبر ملوث ولازم يتغير."
+ },
+ "1778": {
+  "a": 0,
+  "x": "A retained sponge is an immediate safety risk, so the nurse uses the chain of command by notifying the supervisor right away; reporting to risk management follows but does not protect the patient now.",
+  "xa": "إذا رفض الجراح يفتح الجرح نبلغ المشرف فورا حسب التسلسل الإداري (Chain of command)، والتقرير يجي بعدين."
+ },
+ "1779": {
+  "x": "A contaminated sterile field cannot be used; it must be replaced to prevent surgical site infection.",
+  "xa": "إذا تلوث المجال المعقم لازم نغيره."
+ },
+ "1780": {
+  "x": "The fourth stage (first 1–4 hours after birth) carries the highest risk of postpartum hemorrhage, so bleeding is monitored closely.",
+  "xa": "في المرحلة الرابعة من الولادة الأهم نراقب النزيف."
+ },
+ "1781": {
+  "x": "Cramping means the bowel is distended or the flow is too fast; pause the enema, let the cramp pass, then resume slowly.",
+  "xa": "إذا صار مغص أثناء الحقنة نوقفها مؤقتا وبعدين نكمل ببطء."
+ },
+ "1782": {
+  "x": "Facial twitching when the facial nerve is tapped is Chvostek's sign, indicating hypocalcemia from possible parathyroid injury.",
+  "xa": "علامة شفوستيك (Chvostek) تدل على نقص الكالسيوم بعد استئصال الغدة الدرقية."
+ },
+ "1783": {
+  "x": "Ventricular fibrillation is a pulseless rhythm, so CPR and immediate defibrillation are required.",
+  "xa": "الرجفان البطيني (VF) يحتاج إنعاش وصدمة كهربائية فورا."
+ },
+ "1787": {
+  "q": "An 80-year-old is assessed for the ability to perform self-care such as bathing and eating. What type of assessment is this?",
+  "x": "Evaluating activities of daily living like bathing and eating is a functional assessment.",
+  "xa": "تقييم قدرة المسن على الأنشطة اليومية مثل الاستحمام والأكل اسمه تقييم وظيفي (Functional)."
+ },
+ "1790": {
+  "x": "An older adult lying flat with an NG tube is at high risk of reflux and aspiration pneumonia; keeping the head raised reduces this.",
+  "xa": "المسن اللي عنده NGT ومنسدح معرض للشفط الرئوي (Aspiration pneumonia)."
+ },
+ "1791": {
+  "x": "Fall risk is managed by consistent fall precautions (bed low, call bell, nonslip footwear) rather than restraints or stopping mobility.",
+  "xa": "المسن المعرض للسقوط نطبق احتياطات السقوط دائما، مو نقيده."
+ },
+ "1792": {
+  "x": "Frequent urination increases fall risk on the way to the toilet, so easy toilet access (commode, clear path) is provided; restricting fluids risks dehydration.",
+  "xa": "المسن اللي يتبول كثير نسهل عليه الوصول للحمام."
+ },
+ "1793": {
+  "x": "Left Sims' position follows the natural curve of the rectum and sigmoid colon, helping the solution flow in.",
+  "xa": "وضعية الحقنة الشرجية: سيمز على الجنب الأيسر (Left Sims)."
+ },
+ "1797": {
+  "x": "A rise in falls calls for evidence-based prevention strategies; restraints and reduced staffing increase harm.",
+  "xa": "إذا زادت حالات السقوط نطبق طرق وقاية مبنية على الدليل (Evidence-based)."
+ },
+ "1799": {
+  "x": "With cord prolapse, keep the exposed cord covered with sterile (saline-moistened) gauze and position the mother to take pressure off the cord; never push it back.",
+  "xa": "في هبوط الحبل السري نغطيه بشاش معقم مبلل ونرفع الحوض، وما نرجعه أبدا."
+ },
+ "1800": {
+  "x": "Working smoke/fire alarms are the key fire-safety measure in an older person's home; the other options are unrealistic.",
+  "xa": "أهم وقاية من الحريق في بيت المسن تركيب أجهزة إنذار الحريق."
+ },
+ "1801": {
+  "x": "A baseline neurological assessment (LOC, pupils, signs of rising ICP) is done first in meningitis to detect deterioration early.",
+  "xa": "أول شي لمريض السحايا في العناية نسوي تقييم عصبي (Neuro assessment)."
+ },
+ "1802": {
+  "a": 3,
+  "q": "A patient is on a fluid restriction of 1400 mL/24 hr and receives 50 mL IV four times a day (QID). How much oral fluid is allowed?",
+  "o": [
+   "400 ml",
+   "800 ml",
+   "1000 ml",
+   "1200 ml"
+  ],
+  "x": "IV intake is 50 mL x 4 = 200 mL, so oral allowance is 1400 - 200 = 1200 mL.",
+  "xa": "الوريدي 50 × 4 = 200 مل، فالمسموح بالفم 1400 - 200 = 1200 مل."
+ },
+ "1803": {
+  "x": "Semi-Fowler's with head and neck supported reduces swelling and strain on the incision; hyperextension stresses the suture line.",
+  "xa": "بعد استئصال الدرقية نخلي المريض نصف جالس مع دعم الرأس والرقبة (Semi-Fowler)."
+ },
+ "1804": {
+  "x": "Bleeding, swelling, or laryngeal nerve injury after thyroidectomy can block the airway, so airway and breathing come first.",
+  "xa": "بعد استئصال الدرقية الأولوية لمجرى الهواء والتنفس (Airway)."
+ },
+ "1805": {
+  "x": "Soiled gloves should be changed and hands cleaned before moving to a clean area to avoid spreading organisms.",
+  "xa": "إذا اتسخت القفازات نغيرها بقفازات جديدة."
+ },
+ "1806": {
+  "q": "An infant with tracheoesophageal fistula/esophageal atresia (TEF) is awaiting surgery. Should the upper pouch be suctioned continuously?",
+  "x": "Secretions pool in the blind upper pouch, so continuous low suction is used to prevent aspiration before repair.",
+  "xa": "في الناسور الرغامي المريئي نشفط الجيب العلوي بشكل مستمر عشان نمنع الشفط للرئة."
+ },
+ "1809": {
+  "x": "Feeding a preterm infant in a semi-upright position helps swallowing and reduces reflux and aspiration.",
+  "xa": "الخديج نرضعه بوضعية مرفوعة عشان نقلل خطر الشفط."
+ },
+ "1810": {
+  "x": "Range-of-motion exercises prevent contractures, muscle atrophy, and circulation problems in immobilized patients.",
+  "xa": "المريض اللي ما يتحرك أهم شي له تمارين الحركة (ROM)."
+ },
+ "1811": {
+  "x": "Isoniazid for latent TB is usually given daily for 6 to 9 months; 6 months is the common standard.",
+  "xa": "علاج الأيزونيازيد للسل الكامن عادة 6 شهور."
+ },
+ "1812": {
+  "o": [
+   "Every hour",
+   "Every 2 hours",
+   "Every 4 hours",
+   "Every 8 hours"
+  ],
+  "x": "Repositioning at least every 2 hours relieves pressure on bony areas and prevents pressure injuries.",
+  "xa": "المريض اللي ما يتحرك نغير وضعيته كل ساعتين."
+ },
+ "1818": {
+  "x": "Gastric suction removes hydrochloric acid, causing metabolic alkalosis, so the blood becomes alkalemic.",
+  "xa": "شفط المعدة يسحب الحمض، فيصير قلوية في الدم (Alkalemia)."
+ },
+ "1821": {
+  "q": "A nurse performs a dressing change for an HIV-positive postoperative patient. Which isolation precaution should be applied?",
+  "x": "HIV spreads through blood and body fluids, so standard precautions with gloves (and other PPE if splashing is likely) are enough.",
+  "xa": "مريض الإيدز (HIV) يكفيه الاحتياطات القياسية مع القفازات."
+ },
+ "1822": {
+  "x": "Hand hygiene before and after patient contact is the single most effective way to prevent infection spread.",
+  "xa": "غسل اليدين قبل وبعد المريض أهم شي لمنع العدوى."
+ },
+ "1827": {
+  "x": "A Mediterranean-style diet (vegetables, whole grains, fish, olive oil) lowers LDL and heart risk better than simply cutting all fat.",
+  "xa": "لارتفاع الكوليسترول ننصح بالنظام الغذائي المتوسطي (Mediterranean diet)."
+ },
+ "1828": {
+  "x": "With hyperkalemia, potassium-rich foods such as bananas, oranges, and potatoes are limited.",
+  "xa": "إذا البوتاسيوم عالي نعطي أكل قليل البوتاسيوم."
+ },
+ "1830": {
+  "q": "A patient has been immobile for 3 days after total hip replacement. The nurse instructs the patient to dangle the legs before ambulating. Why?",
+  "o": [
+   "To prevent orthostatic hypotension",
+   "To prevent hip dislocation",
+   "To lower blood pressure",
+   "To relieve headache"
+  ],
+  "x": "After bed rest, sitting and dangling the legs lets blood pressure adjust and prevents dizziness and falls from orthostatic hypotension.",
+  "xa": "نخليه يدلي رجوله قبل المشي عشان نمنع هبوط الضغط الانتصابي (Orthostatic hypotension)."
+ }
+}

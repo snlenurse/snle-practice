@@ -1,0 +1,385 @@
+{
+ "1831": {
+  "x": "After hip arthroplasty the leg is kept in abduction (e.g., abduction pillow) to keep the prosthesis in the socket; adduction and excessive flexion risk dislocation.",
+  "xa": "بعد تبديل مفصل الورك نخلي الرجل مبعدة (Abduction) عشان ما ينخلع المفصل."
+ },
+ "1832": {
+  "x": "When PCI is unavailable and symptoms began within the treatment window, thrombolytic therapy is given to reopen the blocked artery quickly.",
+  "xa": "إذا ما في قسطرة والأعراض من 3 ساعات نتوقع إعطاء مذيب الجلطات (Thrombolytic)."
+ },
+ "1833": {
+  "x": "Population-level protection against TB relies on BCG vaccination programs, which reduce severe disease, especially in children.",
+  "xa": "على مستوى المجتمع نقلل السل بالتطعيم (BCG)."
+ },
+ "1834": {
+  "x": "Hand hygiene before and after patient care is the most effective single measure to stop infection spread.",
+  "xa": "أفضل طريقة لمنع العدوى غسل اليدين قبل وبعد الرعاية."
+ },
+ "1837": {
+  "x": "NGT length is measured from the tip of the nose to the earlobe and then to the xiphoid process (NEX).",
+  "xa": "نقيس الـ NGT من الأنف للأذن وبعدين لنهاية القص (Xiphoid)."
+ },
+ "1838": {
+  "x": "TB spreads through airborne droplet nuclei released when an infected person coughs, sneezes, or talks.",
+  "xa": "السل ينتقل عن طريق الهواء بالكحة والعطس والكلام (Airborne)."
+ },
+ "1839": {
+  "x": "The ovum is picked up by the fallopian tube right after ovulation and remains viable for about 24 hours, the window for fertilization.",
+  "xa": "البويضة تدخل قناة فالوب بعد الإباضة مباشرة وتعيش تقريبا 24 ساعة."
+ },
+ "1840": {
+  "x": "The full handwashing procedure with soap and water takes about 40–60 seconds per WHO, with at least 20 seconds of rubbing.",
+  "xa": "غسل اليدين بالماء والصابون ياخذ من 40 إلى 60 ثانية."
+ },
+ "1841": {
+  "o": [
+   "1 month",
+   "3 months",
+   "6 months",
+   "No isolation needed (latent TB is not contagious)"
+  ],
+  "x": "Latent TB has no active bacteria being shed, so the person is not infectious and does not need isolation, only preventive treatment.",
+  "xa": "السل الكامن (Latent TB) مو معدي، فما يحتاج عزل."
+ },
+ "1842": {
+  "x": "Measles patients stay in airborne isolation until 4 days after the rash appears.",
+  "xa": "الحصبة نعزلها لين 4 أيام بعد ظهور الطفح."
+ },
+ "1843": {
+  "q": "When should a couple seek fertility evaluation?",
+  "x": "Infertility evaluation is recommended after 1 year of regular unprotected intercourse without conception (6 months if the woman is 35 or older).",
+  "xa": "نفحص الخصوبة بعد سنة من المحاولة بدون حمل."
+ },
+ "1845": {
+  "x": "Lung documentation should be objective and specific, describing what was auscultated and where, not vague statements.",
+  "xa": "توثيق الرئة يكون موضوعي ومحدد مثل: سمعنا الأصوات بالسماعة في الجهتين."
+ },
+ "1846": {
+  "x": "Errors are corrected with a single line through the entry, with date, initials, and the correct information, so the original stays readable.",
+  "xa": "نصحح الخطأ بخط واحد عليه مع التاريخ والتوقيع، وما نمسح ولا نستخدم مزيل."
+ },
+ "1847": {
+  "x": "Blood drawing involves possible exposure to blood, which standard precautions (gloves, safe sharps handling) cover.",
+  "xa": "عند سحب الدم نستخدم الاحتياطات القياسية (Standard precautions)."
+ },
+ "1848": {
+  "x": "An unconscious patient with aspiration risk cannot eat safely by mouth, so enteral feeding via NG or PEG tube is used.",
+  "xa": "المريض فاقد الوعي ومعرض للشفط نغذيه بأنبوب (NG أو PEG)."
+ },
+ "1852": {
+  "x": "Measure from the nose to the earlobe and then to the xiphoid process to estimate distance to the stomach.",
+  "xa": "قياس الـ NGT: أنف ثم أذن ثم Xiphoid."
+ },
+ "1854": {
+  "o": [
+   "Use contact precautions (gown and gloves)",
+   "Use airborne precautions",
+   "Use droplet precautions",
+   "Use standard precautions only"
+  ],
+  "x": "MRSA spreads by direct and indirect contact, so the bed bath is given with gown and gloves under contact precautions.",
+  "xa": "مريض الـ MRSA نحممه بعزل التلامس: روب وقفازات (Contact)."
+ },
+ "1855": {
+  "x": "TB is airborne, so good ventilation and N95 respirators are the key measures to prevent spread in care settings.",
+  "xa": "نمنع انتشار السل بالتهوية الجيدة وكمامة N95."
+ },
+ "1856": {
+  "x": "National BCG vaccination combined with case screening reduces TB spread at the community level.",
+  "xa": "نقلل السل في المجتمع بحملات التطعيم (BCG) والفحص."
+ },
+ "1857": {
+  "x": "Dedicating one lumen only to TPN limits manipulation of that line and lowers the risk of bloodstream infection.",
+  "xa": "نخصص فتحة واحدة للتغذية الوريدية (TPN) فقط عشان نقلل العدوى."
+ },
+ "1858": {
+  "o": [
+   "Tape to leg",
+   "Tie to bed rail",
+   "Use balloon inflation to anchor in bladder",
+   "Leave free"
+  ],
+  "x": "The inflated balloon holds the catheter inside the bladder; the tubing is then also secured to the thigh to prevent pulling.",
+  "xa": "القسطرة البولية تثبت بنفخ البالون داخل المثانة، ونثبت الأنبوب على الفخذ."
+ },
+ "1859": {
+  "a": 1,
+  "x": "Ventilated patients with an NG tube are kept with the head of bed at 30–45 degrees (semi-Fowler's) to reduce aspiration and ventilator-associated pneumonia.",
+  "xa": "مريض جهاز التنفس مع NGT نرفع رأس السرير 30–45 درجة (Semi-Fowler) عشان نمنع الالتهاب الرئوي."
+ },
+ "1861": {
+  "x": "A malpositioned central TPN catheter can cause pneumothorax, thrombosis, or embolism, so all listed complications are possible.",
+  "xa": "إذا القسطرة المركزية مو في مكانها ممكن تسبب كل هذي المضاعفات."
+ },
+ "1862": {
+  "o": [
+   "Ignore minor falls to avoid paperwork",
+   "Assess for injuries, notify the physician, and document the fall",
+   "Only report if injuries are visible",
+   "Help the patient up immediately without assessment"
+  ],
+  "x": "After a fall the nurse first assesses for injury before moving the patient, then notifies the physician, monitors, and documents/reports it.",
+  "xa": "إذا طاح المريض نقيّم الإصابات أول، بعدين نبلغ الطبيب ونوثق."
+ },
+ "1863": {
+  "x": "Sneezing can contaminate the mask and sterile field, so the surgeon changes mask and gloves (and re-scrubs if needed).",
+  "xa": "إذا عطس الجراح يغير الكمامة والقفازات ويعيد التعقيم إذا لزم."
+ },
+ "1864": {
+  "x": "Inability to speak suggests the tube passed through the vocal cords into the trachea, so insertion must stop and the tube be withdrawn.",
+  "xa": "إذا المريض ما يقدر يتكلم أثناء إدخال الـ NGT يعني دخل القصبة، نوقف ونسحبه."
+ },
+ "1865": {
+  "x": "Contaminated items must be removed and the sterile field re-established; covering it with another drape does not make it sterile.",
+  "xa": "إذا تلوث المجال المعقم نغير الأدوات ونرجع نجهز مجال معقم جديد."
+ },
+ "1866": {
+  "x": "Rising TB rates are controlled by screening, isolating infectious cases, and directly observed therapy to ensure treatment completion.",
+  "xa": "لما يزيد السل نسوي فحص وعزل وعلاج تحت الملاحظة المباشرة (DOT)."
+ },
+ "1867": {
+  "x": "The N95 respirator filters tiny airborne particles and is used for airborne precautions (TB, measles, varicella).",
+  "xa": "كمامة N95 تستخدم في العزل الهوائي (Airborne)."
+ },
+ "1868": {
+  "x": "Stage 1 is intact skin with redness that does not blanch when pressed.",
+  "xa": "المرحلة الأولى: جلد سليم مع احمرار ما يبيض عند الضغط."
+ },
+ "1869": {
+  "x": "A Stage 1 pressure injury appears as persistent redness over intact skin; blisters are Stage 2.",
+  "xa": "المرحلة الأولى تكون احمرار، أما الفقاعة فهي مرحلة ثانية."
+ },
+ "1870": {
+  "x": "Stage 2 is partial-thickness skin loss with exposed dermis, seen as a shallow open wound or intact/ruptured blister.",
+  "xa": "المرحلة الثانية: فقدان جزئي للجلد مع ظهور الأدمة، مثل فقاعة أو جرح سطحي."
+ },
+ "1871": {
+  "x": "A national BCG vaccination program protects the general population, while ventilation and isolation mainly protect hospital settings.",
+  "xa": "أفضل حماية للمجتمع كله من السل برنامج تطعيم وطني (BCG)."
+ },
+ "1872": {
+  "x": "Compressions are delivered to the center of the chest over the lower sternum.",
+  "xa": "الضغطات تكون في منتصف الصدر."
+ },
+ "1873": {
+  "x": "Infants who cannot feed safely or tire quickly during feeds may need gastric tube feeding to meet nutritional needs without aspiration or exhaustion.",
+  "xa": "الطفل اللي يتعب أو معرض للشفط أثناء الرضاعة نغذيه بأنبوب للمعدة."
+ },
+ "1874": {
+  "x": "Dividing care by task among different nurses is functional nursing.",
+  "xa": "توزيع المهام (واحدة أدوية وواحدة علامات حيوية) اسمه التمريض الوظيفي (Functional nursing)."
+ },
+ "1875": {
+  "x": "Hand washing is the most effective and basic way to reduce hospital-acquired infections.",
+  "xa": "غسل اليدين أفضل طريقة لتقليل عدوى المستشفيات."
+ },
+ "1878": {
+  "x": "PaO2 is the partial pressure of oxygen in arterial blood; PaCO2 reflects carbon dioxide.",
+  "xa": "الـ PaO2 هو ضغط الأكسجين في الدم الشرياني."
+ },
+ "1880": {
+  "x": "Goals and expected outcomes are set during the planning phase, after the nursing diagnosis is made.",
+  "xa": "تحديد الأهداف يكون في مرحلة التخطيط (Planning)."
+ },
+ "1881": {
+  "x": "A cause-and-effect (fishbone) diagram helps the team identify the root causes of the increase in falls.",
+  "xa": "نستخدم مخطط السبب والنتيجة (Fishbone) عشان نعرف أسباب زيادة السقوط."
+ },
+ "1885": {
+  "x": "Bacterial (meningococcal) meningitis needs droplet precautions; viral meningitis needs only standard precautions.",
+  "xa": "التهاب السحايا البكتيري يحتاج عزل رذاذي (Droplet)، أما الفيروسي يكفيه القياسي."
+ },
+ "1888": {
+  "a": 1,
+  "q": "A patient has fever, malaise, conjunctivitis, and a rash starting on the face. Which isolation precaution is indicated?",
+  "x": "Fever with conjunctivitis and a rash that begins on the face is typical of measles, which needs airborne precautions.",
+  "xa": "حرارة والتهاب ملتحمة وطفح يبدأ من الوجه يدل على الحصبة، وتحتاج عزل هوائي (Airborne)."
+ },
+ "1889": {
+  "q": "Which isolation precaution is required for both RSV and MRSA?",
+  "x": "Both RSV and MRSA spread mainly by direct contact and contaminated surfaces, so contact precautions apply.",
+  "xa": "الـ RSV والـ MRSA ينتقلون بالتلامس، فنستخدم عزل التلامس (Contact)."
+ },
+ "1891": {
+  "o": [
+   "3 days",
+   "Until 4 days after rash onset",
+   "7 days",
+   "10 days"
+  ],
+  "x": "Measles is contagious until about 4 days after the rash appears, so airborne isolation continues until then.",
+  "xa": "عزل الحصبة يستمر لين 4 أيام بعد ظهور الطفح."
+ },
+ "1892": {
+  "x": "In dark skin, jaundice is best seen in the sclera and hard palate, where pigment does not hide the yellow color.",
+  "xa": "في البشرة الداكنة نشوف اليرقان في بياض العين وسقف الحلق."
+ },
+ "1893": {
+  "x": "JVP is assessed with the head of bed elevated 30–45 degrees so the top of the venous column is visible.",
+  "xa": "نقيس ضغط الوريد الوداجي (JVP) ورأس المريض مرفوع 30–45 درجة."
+ },
+ "1894": {
+  "x": "Right after amputation the stump may be elevated on a pillow for the first 24 hours to reduce swelling; after that it is kept flat to prevent hip flexion contracture.",
+  "xa": "بعد البتر مباشرة نرفع الجذع على مخدة أول 24 ساعة لتقليل التورم."
+ },
+ "1900": {
+  "q": "A patient presents after trauma. The left leg is externally rotated and appears shorter than the right. Which diagnosis is most likely?",
+  "x": "A shortened, externally rotated leg is the classic sign of a hip (femoral neck) fracture on that side.",
+  "xa": "الرجل القصيرة والملفوفة للخارج علامة كسر الورك في نفس الجهة."
+ },
+ "1901": {
+  "x": "MERS spreads through close contact and respiratory droplets, so contact plus droplet precautions are used, adding airborne precautions during aerosol-generating procedures.",
+  "xa": "كورونا الشرق الأوسط (MERS) يحتاج احتياطات تلامس ورذاذ (Contact + Droplet).",
+  "o": [
+   "Airborne only",
+   "Droplet only",
+   "Contact and droplet",
+   "Standard only"
+  ]
+ },
+ "1902": {
+  "x": "MRSA is transmitted by touch and contaminated surfaces, so contact precautions are used.",
+  "xa": "الـ MRSA يحتاج عزل تلامس (Contact precautions)."
+ },
+ "1904": {
+  "x": "MRSA control combines strict hand hygiene with contact precautions (gown and gloves).",
+  "xa": "نتحكم في الـ MRSA بغسل اليدين وعزل التلامس."
+ },
+ "1906": {
+  "x": "The standard donning order is gown, mask, goggles, then gloves last.",
+  "xa": "ترتيب لبس الـ PPE: روب، كمامة، نظارة، قفازات."
+ },
+ "1909": {
+  "x": "Malaria is carried by mosquitoes that breed in stagnant water, so removing it reduces transmission.",
+  "xa": "نمنع الملاريا بإزالة المياه الراكدة اللي يتكاثر فيها البعوض."
+ },
+ "1911": {
+  "x": "A non-rebreather mask with a reservoir bag delivers the highest oxygen concentration (about 60–90%).",
+  "xa": "قناع الـ Non-rebreather يعطي أعلى تركيز أكسجين."
+ },
+ "1912": {
+  "x": "Physiological needs such as oxygen, food, and water form the base of Maslow's hierarchy and come first.",
+  "xa": "أول أولوية في هرم ماسلو الاحتياجات الفسيولوجية (Physiological)."
+ },
+ "1913": {
+  "q": "Which is the most important precaution for a patient with measles?",
+  "x": "Measles is airborne, so staff must wear an N95 respirator; a surgical mask does not filter airborne particles.",
+  "xa": "الحصبة هوائية، فلازم نلبس كمامة N95."
+ },
+ "1914": {
+  "x": "Measles spreads through tiny airborne particles, requiring airborne precautions in a negative-pressure room.",
+  "xa": "الحصبة تحتاج عزل هوائي (Airborne)."
+ },
+ "1916": {
+  "x": "Neisseria meningitidis spreads by respiratory droplets, so droplet precautions are required.",
+  "xa": "السحايا من النيسيريا يحتاج عزل رذاذي (Droplet)."
+ },
+ "1917": {
+  "a": 0,
+  "x": "Droplet precautions for meningococcal meningitis can stop 24 hours after effective antibiotic therapy has started.",
+  "xa": "عزل السحايا البكتيري يستمر 24 ساعة بعد بدء المضاد الحيوي الفعال."
+ },
+ "1919": {
+  "x": "These infections spread by different routes (droplet, airborne, contact), so each needs its own appropriate isolation type.",
+  "xa": "كل مرض من هذي له نوع عزل مختلف حسب طريقة انتقاله."
+ },
+ "1922": {
+  "q": "A nurse is caring for four patients with meningitis. Which patient does NOT require droplet precautions?",
+  "x": "Viral (aseptic) meningitis needs only standard precautions, while bacterial types like meningococcal and Hib need droplet precautions.",
+  "xa": "السحايا الفيروسي ما يحتاج عزل رذاذي، يكفيه الاحتياطات القياسية (Standard)."
+ },
+ "1923": {
+  "q": "Minimal bleeding is noted on the second day after amputation. What is the appropriate nursing action?",
+  "o": [
+   "Continue to monitor and document (expected finding)",
+   "Inform the physician immediately",
+   "Apply a tourniquet",
+   "Remove the dressing"
+  ],
+  "x": "A small amount of bleeding on day 2 is expected, so the nurse monitors and documents it; a tourniquet is only for major hemorrhage.",
+  "xa": "النزيف البسيط في اليوم الثاني بعد البتر طبيعي، نراقب ونوثق."
+ },
+ "1925": {
+  "x": "Where safe formula and water are available, mothers with HIV should bottle-feed to avoid passing the virus through breast milk.",
+  "xa": "الأم المصابة بالإيدز (HIV) ترضع طفلها حليب صناعي عشان ما ينتقل الفيروس."
+ },
+ "1926": {
+  "x": "Left lateral position lifts the uterus off the vena cava, improving maternal blood pressure and placental blood flow.",
+  "xa": "وضعية الجنب الأيسر ترفع الضغط عن الوريد الأجوف وتحسن دم الجنين."
+ },
+ "1929": {
+  "x": "Prone positioning keeps pressure off the myelomeningocele sac and protects it from injury.",
+  "xa": "طفل القيلة السحائية النخاعية نخليه على بطنه (Prone) عشان نحمي الكيس."
+ },
+ "1930": {
+  "x": "Before any tube feeding, placement is confirmed (aspirate and check pH, or X-ray) to avoid feeding into the lungs.",
+  "xa": "قبل التغذية بالأنبوب نتأكد من مكانه بسحب محتوى المعدة."
+ },
+ "1933": {
+  "q": "The nurse is preparing to administer a feeding through a nasogastric tube (NGT). What is the priority action before starting the feeding?",
+  "x": "Verifying tube placement comes first, because feeding through a misplaced tube can cause aspiration.",
+  "xa": "أول شي قبل التغذية نتأكد من مكان الأنبوب (Placement)."
+ },
+ "1934": {
+  "q": "The nurse is about to give a feeding through a nasogastric tube (NGT). What is the priority action before starting the feeding?",
+  "x": "The priority is confirming the tube is in the stomach; flushing or warming formula comes after placement is verified.",
+  "xa": "الأولوية نتحقق إن الأنبوب في المعدة قبل أي شي."
+ },
+ "1935": {
+  "x": "Aspirating gastric contents (and checking pH) confirms the tube is in the stomach before feeding.",
+  "xa": "نسحب محتوى المعدة عشان نتأكد إن الأنبوب في مكانه."
+ },
+ "1936": {
+  "x": "Natural passive immunity comes from maternal antibodies crossing the placenta (or in breast milk); having the disease gives natural active immunity.",
+  "xa": "المناعة الطبيعية السلبية تجي من الأم للجنين عبر المشيمة."
+ },
+ "1938": {
+  "x": "Sodium is restricted in nephrotic syndrome to control edema.",
+  "xa": "في المتلازمة الكلوية نقلل الملح (Low salt)."
+ },
+ "1939": {
+  "x": "A newborn's stomach holds only about 5–7 mL on the first day, so first feeds are small.",
+  "xa": "معدة المولود في أول يوم تقريبا 6 مل، فأول رضعة تكون قليلة."
+ },
+ "1940": {
+  "x": "A moist sterile saline dressing keeps the myelomeningocele sac from drying and cracking, which could cause infection.",
+  "xa": "نغطي القيلة بضماد معقم مبلل عشان ما ينشف الكيس."
+ },
+ "1942": {
+  "q": "The nurse places a patient in the dorsal recumbent position for a procedure. How should the patient be positioned?",
+  "x": "Dorsal recumbent means lying on the back with knees flexed and feet flat on the bed.",
+  "xa": "وضعية الاستلقاء الظهري (Dorsal recumbent): على الظهر والركب مثنية والقدم على السرير."
+ },
+ "1943": {
+  "x": "A spare tracheostomy kit with obturator and an Ambu bag must be at the bedside to reinsert the tube and ventilate if it dislodges; suction and oxygen are also needed.",
+  "xa": "عند مريض الـ Tracheostomy لازم يكون جنبه الأمبو باق والـ Obturator."
+ },
+ "1945": {
+  "x": "Contact isolation wound care needs gown, gloves, and a mask if splashing is expected; sterile gown is unnecessary, and gloves are put on last.",
+  "xa": "في عزل التلامس للعناية بالجرح نلبس روب وكمامة وقفازات، والقفازات آخر شي."
+ },
+ "1947": {
+  "x": "Entering an isolation room without required PPE breaches infection control and must be corrected.",
+  "xa": "دخول غرفة العزل بدون احتياطات مخالفة لازم تتصحح."
+ },
+ "1953": {
+  "o": [
+   "Ignore the situation",
+   "Report the behavior to the charge nurse",
+   "Confront the nurse directly in front of others",
+   "Tell the intern to complain"
+  ],
+  "x": "Disrespectful conduct should be reported through the chain of command to the charge nurse rather than ignored or handled with public confrontation.",
+  "xa": "إذا ممرضة صرخت على متدربة نبلغ الممرضة المسؤولة (Charge nurse)."
+ },
+ "1955": {
+  "q": "What is the correct duration for hand rubbing using an alcohol-based solution?",
+  "x": "Alcohol-based hand rubbing takes about 20–30 seconds until the hands are dry; soap-and-water washing takes 40–60 seconds.",
+  "xa": "فرك اليدين بالمعقم الكحولي ياخذ 20–30 ثانية."
+ },
+ "1958": {
+  "q": "Using the ABC priority approach, which nursing diagnosis comes first?",
+  "x": "Using ABC, problems with breathing and oxygenation like impaired gas exchange take priority over activity intolerance or pain.",
+  "xa": "حسب أولوية ABC، ضعف تبادل الغازات (Impaired gas exchange) يجي أول."
+ }
+}

@@ -1,0 +1,369 @@
+{
+ "2335": {
+  "x": "BCG (Bacille Calmette-Guerin) is the vaccine against tuberculosis; MMR, DPT and polio protect against other diseases.",
+  "xa": "لقاح السل هو BCG."
+ },
+ "2336": {
+  "a": 1,
+  "x": "A high-fiber diet with plenty of fluids adds bulk and softens stool, which relieves constipation; low-fiber, low-residue or liquid-only diets make it worse.",
+  "xa": "الإمساك يتعالج بأكل غني بالألياف (High fiber) مع شرب سوائل كثير."
+ },
+ "2337": {
+  "x": "In TEF, oral feeds can enter the trachea and cause aspiration, so the newborn is kept NPO and fed through a gastric (gastrostomy) tube until repair.",
+  "xa": "طفل الناسور الرغامي المريئي (TEF) ما ياكل بالفم، نغذيه بأنبوب للمعدة."
+ },
+ "2338": {
+  "x": "Oral, bottle or spoon feeding risks aspiration in TEF, so feeding is given through a gastric tube until surgical correction.",
+  "xa": "تغذية طفل TEF تكون بأنبوب معدة (Gastric tube) عشان ما يشفط الأكل للرئة."
+ },
+ "2339": {
+  "o": [
+   "Standard precautions with surgical mask",
+   "Airborne precautions with N95 respirator",
+   "Droplet precautions with surgical mask",
+   "Contact precautions with face shield"
+  ],
+  "x": "TB is spread by airborne droplet nuclei, so airborne precautions with a fit-tested N95 respirator are required; a surgical mask does not protect staff.",
+  "xa": "السل يحتاج عزل هوائي مع كمام N95 (Airborne)."
+ },
+ "2341": {
+  "o": [
+   "Supine with legs adducted",
+   "Supine with an abduction pillow between the legs",
+   "Prone position",
+   "High Fowler's position"
+  ],
+  "x": "After hip replacement the legs are kept abducted with a pillow between them to prevent dislocation; adduction and hip flexion beyond 90 degrees (high Fowler's) must be avoided.",
+  "xa": "بعد تبديل مفصل الورك نحط مخدة بين الرجلين (abduction pillow) عشان ما يطلع المفصل."
+ },
+ "2343": {
+  "x": "After vulvar surgery a low Fowler's position with the knees slightly raised reduces tension on the perineal incision and improves comfort.",
+  "xa": "بعد عملية الفرج نخلي المريضة بوضعية فاولر منخفضة والرجول مرفوعة شوي عشان نخفف الشد على الجرح."
+ },
+ "2344": {
+  "x": "Semi-Fowler's with the head and neck supported reduces swelling and tension on the incision after thyroidectomy; neck hyperextension strains the suture line.",
+  "xa": "بعد استئصال الغدة الدرقية نخلي المريض شبه جالس والرأس والرقبة مسنودين."
+ },
+ "2346": {
+  "x": "Hand washing is the foundation of every infection control program because it interrupts transmission at its most common source.",
+  "xa": "أساس برنامج مكافحة العدوى هو غسل اليدين (Hand washing)."
+ },
+ "2347": {
+  "x": "Sputum culture growing Mycobacterium tuberculosis confirms the diagnosis; blood, urine and ECG tests do not diagnose pulmonary TB.",
+  "xa": "أفضل فحص يأكد السل هو زراعة البلغم (Sputum culture)."
+ },
+ "2348": {
+  "x": "The N95 respirator is the standard mask for TB care because it filters airborne particles when fit-tested.",
+  "xa": "أفضل كمام لمريض السل هو N95."
+ },
+ "2350": {
+  "x": "The knee-chest position raises systemic vascular resistance and sends more blood to the lungs, relieving cyanotic spells in Tetralogy of Fallot.",
+  "xa": "أثناء نوبة الزرقة في رباعية فالو نخلي الطفل بوضعية الركبة والصدر (Knee-chest)."
+ },
+ "2351": {
+  "x": "Postoperative position depends on the surgery and anesthesia, but semi-Fowler's is commonly used once the patient is stable because it eases breathing and comfort.",
+  "xa": "وضعية ما بعد العملية تعتمد على نوعها، وغالبًا شبه فاولر (Semi-Fowler's) للراحة والتنفس."
+ },
+ "2352": {
+  "x": "Semi-Fowler's after appendectomy eases breathing, reduces tension on the abdominal incision and, if peritonitis is present, keeps drainage in the lower abdomen.",
+  "xa": "بعد عملية الزائدة نخلي المريض بوضعية شبه فاولر (Semi-Fowler's)."
+ },
+ "2354": {
+  "x": "Jugular veins are assessed with the head of the bed at about 45 degrees; lying flat fills the veins normally and gives a false impression.",
+  "xa": "نفحص الوريد الوداجي والرأس مرفوع 45 درجة."
+ },
+ "2355": {
+  "x": "Semi-Fowler's lowers the abdominal organs away from the diaphragm and allows better lung expansion than supine, lateral or Trendelenburg.",
+  "xa": "وضعية شبه فاولر (Semi-Fowler's) تحسن التنفس."
+ },
+ "2356": {
+  "x": "The BCG vaccine is the main primary preventive measure for TB, especially protecting young children from severe forms.",
+  "xa": "أفضل وقاية من السل هي لقاح BCG."
+ },
+ "2357": {
+  "x": "Sputum culture is the gold standard because it identifies the organism; Mantoux and chest X-ray only suggest infection or disease.",
+  "xa": "أدق فحص للسل زراعة البلغم (Sputum culture)."
+ },
+ "2358": {
+  "q": "What is the best way to collect a urine sample from a catheter?",
+  "x": "A urine specimen is taken from the catheter's sampling port with sterile technique; urine in the drainage bag is stale and contaminated.",
+  "xa": "عينة البول من القسطرة تنأخذ من فتحة العينات (sampling port) بطريقة معقمة، مو من الكيس."
+ },
+ "2360": {
+  "x": "Hand hygiene is the most effective way to prevent hospital-acquired infections; gloves, masks and isolation alone cannot replace it.",
+  "xa": "أفضل وقاية من عدوى المستشفى نظافة اليدين (Hand hygiene)."
+ },
+ "2361": {
+  "x": "WHO recommends a full hand wash with soap and water to take about 40–60 seconds, with at least 20 seconds of rubbing.",
+  "xa": "غسل اليدين بالماء والصابون ياخذ 40-60 ثانية."
+ },
+ "2362": {
+  "x": "Donning order is gown, mask or respirator, eye protection, then gloves last so they overlap the gown cuffs.",
+  "xa": "ترتيب لبس الواقيات: روب، كمام، نظارة، وآخر شي القفازات."
+ },
+ "2363": {
+  "x": "After hemorrhoidectomy, side-lying reduces pressure and pain on the operative site; sitting or lying directly on it increases discomfort.",
+  "xa": "بعد عملية البواسير ننيم المريض على جنبه (Side-lying) عشان نخفف الضغط."
+ },
+ "2364": {
+  "x": "Hemorrhoidectomy is commonly performed in the prone jackknife position (or lithotomy), which gives the surgeon good exposure of the anal area.",
+  "xa": "أثناء عملية البواسير يكون المريض بوضعية السكين (Prone jackknife)."
+ },
+ "2365": {
+  "x": "After a VP shunt, the head is usually raised gradually (semi-Fowler's) as ordered, and the patient is not placed on the shunt valve side.",
+  "xa": "مريض الصمام الدماغي (VP shunt) غالبًا بوضعية شبه فاولر حسب أوامر الطبيب."
+ },
+ "2367": {
+  "o": [
+   "Supine",
+   "High Fowler’s",
+   "30–45 degree semi-Fowler’s",
+   "Prone"
+  ],
+  "x": "JVD is assessed with the head elevated 30–45 degrees, where the top of the venous pulsation can be measured above the sternal angle.",
+  "xa": "فحص الوريد الوداجي يكون والرأس مرفوع 30-45 درجة."
+ },
+ "2368": {
+  "x": "A Fowler's (ideally high Fowler's) position with the head slightly flexed makes swallowing easier and helps direct the tube into the esophagus rather than the trachea.",
+  "xa": "تركيب أنبوب المعدة يكون والمريض جالس بوضعية فاولر (Fowler's)."
+ },
+ "2370": {
+  "o": [
+   "Gloves → gown → mask → goggles",
+   "Gown → mask → goggles → gloves",
+   "Mask → gloves → gown → goggles",
+   "Gloves → goggles → gown → mask"
+  ],
+  "x": "PPE is donned gown first, then mask, then goggles or face shield, and gloves last.",
+  "xa": "ترتيب اللبس: روب، كمام، نظارة، قفازات."
+ },
+ "2374": {
+  "x": "Varicella remains contagious until all lesions have crusted, which usually takes about 5–7 days after the rash starts, so isolation continues until then.",
+  "xa": "عزل جدري الماء يستمر لين تنشف كل الحبوب وتتقشر (crusted)."
+ },
+ "2375": {
+  "x": "Suspected TB requires immediate airborne isolation in a negative-pressure room to protect others before testing and treatment.",
+  "xa": "أول شي مع مريض يشتبه عنده سل نحطه في غرفة ضغط سلبي (negative pressure)."
+ },
+ "2377": {
+  "x": "Hands are wet first so the soap can lather and spread over all surfaces.",
+  "xa": "أول خطوة في غسل اليدين نبلل اليدين بالماء."
+ },
+ "2378": {
+  "x": "Orthostatic vital signs start with the patient lying supine for about 5 minutes for a baseline, then are repeated sitting and standing.",
+  "xa": "قياس الضغط الانتصابي يبدأ والمريض منسدح 5 دقايق (supine)."
+ },
+ "2379": {
+  "x": "Keeping the infant NPO with the head elevated reduces reflux of gastric contents into the trachea and prevents aspiration until surgery.",
+  "xa": "طفل TEF نخليه صايم (NPO) والرأس مرفوع عشان ما يشفط."
+ },
+ "2381": {
+  "x": "A semi-recumbent position (head up 30–45 degrees) helps gastric emptying and reduces reflux and aspiration without medication side effects.",
+  "xa": "رفع الرأس 30-45 درجة (Semi-recumbent) يقلل خطر الشفط للرئة."
+ },
+ "2382": {
+  "x": "Erythrocytes carry oxygen bound to hemoglobin; plasma carries only a very small dissolved amount.",
+  "xa": "كريات الدم الحمراء (Erythrocytes) تنقل الأكسجين."
+ },
+ "2383": {
+  "x": "The core principle of infection control is preventing infection from occurring and spreading, not just treating it after it happens.",
+  "xa": "مبدأ مكافحة العدوى الأساسي هو الوقاية (Prevention)."
+ },
+ "2384": {
+  "x": "Oxygen in COPD is given at low, controlled levels to prevent hypoxia and tissue damage while avoiding excess CO2 retention.",
+  "xa": "نعطي مريض COPD أكسجين عشان نمنع نقص الأكسجين (hypoxia) وتضرر الأنسجة."
+ },
+ "2385": {
+  "x": "Cardiac catheterization injects contrast into the coronary arteries to detect narrowing or blockage and can allow treatment such as stenting.",
+  "xa": "قسطرة القلب تفحص شرايين القلب إذا فيها تضيق أو انسداد."
+ },
+ "2386": {
+  "x": "An NG tube is commonly used to provide enteral feeding (gavage) when a patient cannot eat by mouth, although it can also decompress the stomach.",
+  "xa": "أنبوب المعدة (NGT) يُستخدم غالبًا للتغذية إذا المريض ما يقدر ياكل بالفم."
+ },
+ "2388": {
+  "x": "Cystic fibrosis causes malabsorption and high energy needs, so a high-calorie, high-protein, high-fat diet is given with pancreatic enzymes.",
+  "xa": "مريض التليف الكيسي يحتاج أكل عالي السعرات والبروتين والدهون مع إنزيمات البنكرياس."
+ },
+ "2389": {
+  "x": "After supratentorial craniotomy the head of the bed is raised 30–45 degrees to promote venous drainage and reduce intracranial pressure.",
+  "xa": "بعد عملية فتح الجمجمة نرفع الرأس 30-45 درجة عشان نقلل ضغط الدماغ."
+ },
+ "2390": {
+  "x": "Low Fowler's reduces strain on the abdominal incision and eases breathing, making it the most comfortable position after appendectomy.",
+  "xa": "بعد الزائدة المريض يرتاح بوضعية فاولر المنخفضة (Low Fowler's)."
+ },
+ "2392": {
+  "x": "A positive sputum culture for Mycobacterium tuberculosis is the definitive diagnosis; chest X-ray and Mantoux are supportive only.",
+  "xa": "التشخيص الأكيد للسل يكون بزراعة البلغم (Sputum culture)."
+ },
+ "2394": {
+  "x": "Hand washing is the most effective way to prevent healthcare-associated infections; gloves and masks do not replace it.",
+  "xa": "غسل اليدين أهم وسيلة لمنع العدوى في المستشفى."
+ },
+ "2395": {
+  "x": "Because TB is airborne, good ventilation and airborne precautions (negative-pressure rooms and N95 masks) most effectively reduce transmission.",
+  "xa": "التهوية والعزل الهوائي (Airborne precautions) أفضل طريقة لتقليل انتقال السل."
+ },
+ "2396": {
+  "x": "Mass BCG vaccination is the main primary prevention strategy for TB at the population level, particularly for children.",
+  "xa": "أفضل وقاية من السل برامج التطعيم الشاملة بـ BCG."
+ },
+ "2397": {
+  "x": "Hand hygiene is the most effective way to prevent infection in surgical units, more than masks, limiting visitors or dressing changes.",
+  "xa": "في قسم الجراحة أهم شي نظافة اليدين (Hand hygiene)."
+ },
+ "2398": {
+  "o": [
+   "Bed rails",
+   "Frequent monitoring and hourly rounding",
+   "Restraints",
+   "Keeping the room door closed"
+  ],
+  "x": "Frequent monitoring with hourly rounding meets patients' needs (toileting, reaching items) before they try to get up alone; restraints and full bed rails can increase injury.",
+  "xa": "أفضل وقاية من السقوط المراقبة المتكررة والمرور كل ساعة (hourly rounding)."
+ },
+ "2399": {
+  "x": "Hygiene care removes microorganisms and protects skin integrity, so its most important goal is preventing infection.",
+  "xa": "أهم هدف للنظافة الشخصية هو منع العدوى."
+ },
+ "2400": {
+  "x": "Repositioning at least every 2 hours relieves pressure and restores blood flow, which is essential for healing and preventing new ulcers; massaging the area causes more damage.",
+  "xa": "أهم تدخل لقرحة الفراش تغيير وضعية المريض كل ساعتين."
+ },
+ "2405": {
+  "x": "Sensory testing uses a cotton wisp for light touch and a pin for pain, and the reflex hammer completes the basic neurological kit.",
+  "xa": "لفحص الإحساس نستخدم قطن ودبوس مع مطرقة الأعصاب."
+ },
+ "2406": {
+  "x": "Carbohydrates should supply the largest share of daily energy, roughly half or more of calories (about 45–65%), so 60–70% is the closest option.",
+  "xa": "الكربوهيدرات تشكل أكبر نسبة من السعرات اليومية، تقريبًا 60%."
+ },
+ "2407": {
+  "x": "Chest pain may signal myocardial ischemia, so the priority is maintaining airway and oxygenation to protect the heart muscle.",
+  "xa": "أولوية مريض ألم الصدر هي مجرى التنفس والأكسجين (Airway and oxygenation)."
+ },
+ "2408": {
+  "x": "The nurse's main role in infection control is preventing transmission through hand hygiene, PPE and aseptic technique.",
+  "xa": "دور الممرض الأساسي في مكافحة العدوى منع انتقالها."
+ },
+ "2409": {
+  "x": "The nursing process follows Assessment, Diagnosis, Planning, Implementation, then Evaluation (ADPIE).",
+  "xa": "ترتيب العملية التمريضية: تقييم، تشخيص، تخطيط، تنفيذ، تقييم نهائي (ADPIE)."
+ },
+ "2413": {
+  "x": "Lithotomy is a standard position during hemorrhoidectomy because it exposes the perineum and anal canal (prone jackknife is the other common option).",
+  "xa": "أثناء عملية البواسير يكون المريض بوضعية الولادة (Lithotomy)."
+ },
+ "2414": {
+  "x": "For many craniotomies the head is elevated (semi-Fowler's or a sitting variant) to reduce venous congestion and intracranial pressure, though the exact position depends on the lesion site.",
+  "xa": "في عمليات الجمجمة نرفع الرأس غالبًا (Semi-Fowler's) لتقليل الضغط داخل الدماغ."
+ },
+ "2415": {
+  "x": "Side-lying after hemorrhoidectomy keeps weight off the painful perineal area and improves comfort.",
+  "xa": "بعد عملية البواسير ينسدح المريض على جنبه (Side-lying)."
+ },
+ "2416": {
+  "x": "Before TEF repair the infant is kept semi-upright to reduce reflux of gastric secretions into the trachea through the fistula.",
+  "xa": "قبل عملية TEF نخلي الطفل بوضعية شبه جالس عشان ما ترجع العصارة للرئة."
+ },
+ "2417": {
+  "x": "Semi-Fowler's after appendectomy eases breathing and reduces tension on the incision.",
+  "xa": "الوضعية المفضلة بعد الزائدة شبه فاولر (Semi-Fowler's)."
+ },
+ "2418": {
+  "x": "After thyroidectomy, semi-Fowler's with the head and neck supported reduces edema and avoids strain on the suture line.",
+  "xa": "بعد الغدة الدرقية: شبه جالس مع سند الرأس والرقبة."
+ },
+ "2420": {
+  "x": "PPE is a barrier that protects healthcare workers and prevents transmission of infection between patients; it never replaces hand hygiene.",
+  "xa": "الهدف من الواقيات الشخصية (PPE) حماية الطاقم ومنع انتقال العدوى."
+ },
+ "2422": {
+  "x": "In emergencies, suctioning removes secretions, blood or vomit to keep the airway open.",
+  "xa": "الشفط في الطوارئ هدفه نخلي مجرى التنفس مفتوح."
+ },
+ "2423": {
+  "x": "Epidural anesthesia can cause hypotension and respiratory depression, so monitoring vital signs is the priority.",
+  "xa": "بعد التخدير فوق الجافية (Epidural) أهم شي مراقبة العلامات الحيوية لأنه ممكن ينزل الضغط."
+ },
+ "2424": {
+  "q": "What is the priority nursing action before initiating enteral feeding?",
+  "o": [
+   "Verify tube placement",
+   "Place the patient in a supine position",
+   "Warm the formula in a microwave",
+   "Check the hemoglobin level"
+  ],
+  "x": "Tube placement must be confirmed before any feeding to avoid instilling formula into the lungs; the patient should be upright, not supine.",
+  "xa": "قبل التغذية بالأنبوب لازم نتأكد من مكان الأنبوب (tube placement)."
+ },
+ "2425": {
+  "x": "Placement should be confirmed by X-ray (initially) or aspirate pH testing; the air auscultation ('whoosh') test is unreliable.",
+  "xa": "نتأكد من مكان أنبوب المعدة بالأشعة أو فحص حموضة السائل (pH)."
+ },
+ "2426": {
+  "o": [
+   "Use appropriate size",
+   "Measure tube length from nose to earlobe to xiphoid process",
+   "Lubricate tube",
+   "Position patient"
+  ],
+  "x": "Measuring from the nose tip to the earlobe to the xiphoid process determines how far to insert the tube so it reaches the stomach, which is key to safe placement.",
+  "xa": "أهم خطوة قبل تركيب أنبوب المعدة نقيس الطول من الأنف للأذن لعظمة القص (NEX)."
+ },
+ "2428": {
+  "x": "The Sims (left lateral) position gives good access to the anal area for examination and treatment of hemorrhoids and is comfortable for the patient.",
+  "xa": "لفحص البواسير نستخدم وضعية سيمز (Sims) على الجنب الأيسر."
+ },
+ "2429": {
+  "x": "The tonsils are examined with the patient sitting upright, facing the examiner with the mouth open and good light.",
+  "xa": "فحص اللوزتين يكون والمريض جالس معتدل."
+ },
+ "2432": {
+  "x": "Isolation precautions exist to prevent the spread of infectious organisms to patients, staff and visitors.",
+  "xa": "الهدف من العزل منع انتشار العدوى."
+ },
+ "2436": {
+  "x": "After a VP shunt the head of the bed is usually elevated gradually (semi-Fowler's) as ordered to control CSF drainage, avoiding pressure on the shunt site.",
+  "xa": "بعد الصمام الدماغي (VP shunt) غالبًا شبه فاولر حسب أوامر الطبيب."
+ },
+ "2440": {
+  "a": 1,
+  "x": "Rubella is spread by respiratory droplets, so droplet precautions are required; airborne precautions are for measles, varicella and TB.",
+  "xa": "الحصبة الألمانية (Rubella) تحتاج عزل رذاذي (Droplet)."
+ },
+ "2443": {
+  "x": "Uncomplicated drug-susceptible TB is treated for 6 months: 2 months of four drugs (RIPE) followed by 4 months of isoniazid and rifampin.",
+  "xa": "علاج السل العادي ياخذ 6 شهور."
+ },
+ "2444": {
+  "x": "Standard treatment for pulmonary TB lasts 6 months (2-month intensive phase plus 4-month continuation phase).",
+  "xa": "مدة علاج السل الرئوي 6 شهور."
+ },
+ "2445": {
+  "a": 1,
+  "x": "Secondary prevention of rheumatic fever uses long-term penicillin, usually benzathine penicillin G injections every 3–4 weeks.",
+  "xa": "الوقاية من الحمى الروماتيزمية تكون بالبنسلين (Penicillin) طويل المدى."
+ },
+ "2446": {
+  "x": "Laparoscopic appendectomy is done supine, often with Trendelenburg and tilting the right side up so the bowel falls away from the appendix.",
+  "xa": "أثناء عملية الزائدة المريض منسدح على ظهره مع ميلان لترندلنبرغ والجهة اليمين لفوق."
+ },
+ "2447": {
+  "x": "The appendix is approached through the anterior abdominal wall, so the patient is placed supine for appendectomy.",
+  "xa": "وضعية عملية الزائدة هي الاستلقاء على الظهر (Supine)."
+ },
+ "2448": {
+  "x": "Laparoscopic appendectomy is performed with the patient supine, with tilting adjustments as needed during the procedure.",
+  "xa": "منظار الزائدة يكون والمريض على ظهره (Supine)."
+ },
+ "2450": {
+  "x": "Dietary guidelines recommend that 45–65% of total daily calories come from carbohydrates.",
+  "xa": "من 45 إلى 65% من السعرات اليومية تجي من الكربوهيدرات."
+ },
+ "2452": {
+  "x": "A semi-Fowler's (upright) position reduces reflux of gastric contents through the fistula into the lungs in TEF.",
+  "xa": "طفل TEF نخليه بوضعية شبه فاولر عشان نقلل الشفط للرئة."
+ }
+}

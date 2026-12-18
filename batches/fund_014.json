@@ -1,0 +1,362 @@
+{
+ "1516": {
+  "x": "Left lateral positioning takes the weight of the uterus off the inferior vena cava and aorta, improving venous return and blood flow to the placenta.",
+  "xa": "النوم على الجنب الأيسر يخفف الضغط عن الوريد الأجوف (IVC) ويزيد تروية المشيمة."
+ },
+ "1517": {
+  "o": [
+   "Balanced nutrition",
+   "Imbalanced nutrition: less than body requirements",
+   "Imbalanced nutrition: more than body requirements",
+   "Risk for nutritional deficit"
+  ],
+  "x": "Her BMI is about 17 (underweight) and 1800 kcal is below the usual pregnancy need of roughly 2200-2400 kcal, so intake is less than body requirements.",
+  "xa": "وزنها قليل (BMI تقريباً 17) والسعرات أقل من حاجة الحمل، فالتشخيص نقص تغذية (less than body requirements)."
+ },
+ "1518": {
+  "x": "Keeping the head elevated during and after meals and rest reduces nausea, reflux, and the risk of aspirating vomitus.",
+  "xa": "رفع الراس يقلل الغثيان والترجيع ويمنع الشفط (aspiration)."
+ },
+ "1519": {
+  "x": "Non-blanchable redness over intact skin is the definition of a Stage I pressure injury.",
+  "xa": "احمرار ما يختفي بالضغط والجلد سليم = المرحلة الأولى (Stage I)."
+ },
+ "1520": {
+  "x": "Non-blanchable erythema with intact skin is Stage 1, while a serum-filled blister reflects partial-thickness loss, which is Stage 2.",
+  "xa": "احمرار والجلد سليم = Stage 1، وفقاعة فيها سائل = Stage 2."
+ },
+ "1521": {
+  "x": "Partial-thickness loss exposing the dermis, seen as a shallow pink ulcer or a blister, is Stage 2; there is no fat, slough, or deeper tissue.",
+  "xa": "فقدان جزئي للجلد مع قرحة سطحية وردية أو فقاعة = المرحلة الثانية (Stage 2)."
+ },
+ "1522": {
+  "x": "Full-thickness loss into subcutaneous fat without exposed muscle, tendon, or bone is Stage III; exposed bone or muscle would make it Stage IV.",
+  "xa": "وصلت للدهون تحت الجلد بدون عضل أو عظم ظاهر = المرحلة الثالثة (Stage III)."
+ },
+ "1523": {
+  "x": "A shallow open ulcer with partial-thickness skin loss is Stage 2.",
+  "xa": "قرحة سطحية مع فقدان جزئي للجلد = Stage 2."
+ },
+ "1524": {
+  "x": "Full-thickness skin loss reaching fat but with no visible bone, tendon, or muscle is Stage III.",
+  "xa": "فقدان كامل للجلد بدون عظم ظاهر = المرحلة الثالثة (Stage III)."
+ },
+ "1525": {
+  "x": "Intact skin with non-blanchable redness is a Stage I pressure ulcer.",
+  "xa": "جلد سليم مع احمرار ما يبيض بالضغط = Stage I."
+ },
+ "1526": {
+  "x": "Partial-thickness loss without slough is Stage 2; slough or full-thickness loss would suggest Stage 3 or higher.",
+  "xa": "فقدان جزئي للجلد بدون أنسجة ميتة (slough) = Stage 2."
+ },
+ "1527": {
+  "x": "Exposed or palpable bone indicates full-thickness tissue loss, which is Stage IV.",
+  "xa": "إذا العظم ظاهر = المرحلة الرابعة (Stage IV)."
+ },
+ "1528": {
+  "x": "Restraint orders can never be written PRN; they must be time-limited and specific, so the nurse clarifies the order with the physician.",
+  "xa": "أمر القيود (restraints) ما يصير PRN، لازم الممرضة تراجع الطبيب وتوضح الأمر."
+ },
+ "1529": {
+  "x": "Safety is the immediate priority for a psychiatric patient because injury can occur at any moment, while nutrition, sleep, and exercise are ongoing goals.",
+  "xa": "سلامة المريض ومنع الإصابة (injury) تجي أول قبل الأكل والنوم والرياضة."
+ },
+ "1530": {
+  "x": "Choosing the patient's menu takes away control and independence; the patient should be encouraged to participate in food choices.",
+  "xa": "اختيار الأكل بدال المريض غلط لأنه يسلبه الاستقلالية، لازم نشركه في الاختيار."
+ },
+ "1531": {
+  "x": "A sickle cell screening test (sickle solubility/Sickledex) detects hemoglobin S; hemoglobin electrophoresis then confirms the diagnosis.",
+  "xa": "فحص الخلايا المنجلية (sickle cell test) هو فحص المسح، والتأكيد بالـ electrophoresis."
+ },
+ "1533": {
+  "x": "Surgical hand antisepsis removes transient flora and lowers resident flora to reduce the risk of surgical site infection.",
+  "xa": "غسل اليدين الجراحي يقلل الميكروبات العابرة والمقيمة (transient and resident)."
+ },
+ "1534": {
+  "x": "Smoking damages arteries; weak pulses, cyanotic toes, and a non-healing toe wound are classic signs of peripheral arterial disease.",
+  "xa": "التدخين يسبب انسداد الشرايين الطرفية (PAD)، والنبض الضعيف والأصابع الزرقاء علامات له."
+ },
+ "1535": {
+  "x": "Repositioning is a basic task suitable for staff floated from another department; checking NGT placement, giving laxatives, and assessment-related tasks belong to the patient's nurse.",
+  "xa": "تغيير وضعية المريض مهمة بسيطة نقدر نعطيها للموظفة، أما التأكد من الأنبوب والأدوية فهي مسؤولية الممرضة."
+ },
+ "1536": {
+  "x": "Touching a non-sterile surface contaminates the gloves, so they must be changed before continuing.",
+  "xa": "إذا القفاز لمس شي غير معقم صار ملوث، لازم يتغير (change gloves)."
+ },
+ "1538": {
+  "x": "Comparing outcomes between two existing groups (walking groups) to see differences in fall risk is a comparative design.",
+  "xa": "مقارنة مجموعتين لمعرفة الفرق في خطر السقوط = دراسة مقارنة (comparative)."
+ },
+ "1539": {
+  "x": "Following groups defined by exposure (salt intake) forward in time to see who develops disease is a cohort study.",
+  "xa": "نتابع مجموعات حسب التعرض مع الوقت ونشوف مين يصير عنده ضغط = دراسة أترابية (cohort)."
+ },
+ "1540": {
+  "x": "Applying a treatment and measuring the outcome before and after is an experimental (pre-test/post-test) design.",
+  "xa": "نقيس الجرح قبل وبعد العلاج = دراسة تجريبية (experimental)."
+ },
+ "1541": {
+  "x": "A bar chart places each unit's fall rate side by side, which makes comparing separate categories easy; a line graph is for trends over time.",
+  "xa": "المقارنة بين وحدات مختلفة تكون بالرسم الشريطي (Bar chart).",
+  "o": [
+   "Line graph",
+   "Pie chart",
+   "Bar chart",
+   "Scatter plot"
+  ]
+ },
+ "1542": {
+  "x": "Appendectomy, open or laparoscopic, is performed with the patient supine to give access to the right lower abdomen.",
+  "xa": "عملية الزائدة تكون والمريض مستلقي على ظهره (supine)."
+ },
+ "1543": {
+  "x": "Diet is advanced gradually, starting with clear liquids and moving to low-fat foods; high-fat meals should be avoided early after cholecystectomy.",
+  "xa": "نبدأ بالسوائل الصافية بعدين نتدرج لأكل قليل الدهون، ونتجنب الدسم."
+ },
+ "1544": {
+  "q": "A tailor complains of lower back pain. Which intervention is best?",
+  "x": "Back pain from prolonged sitting at work is best managed by correct posture and ergonomic adjustments such as a supportive chair and proper work height.",
+  "xa": "ألم الظهر من الشغل يتعالج بالجلسة الصحيحة وتعديل بيئة العمل (ergonomics)."
+ },
+ "1545": {
+  "x": "Any head injury from a fall is assumed to include a cervical spine injury until ruled out, so the spine is immobilized while the airway is managed.",
+  "xa": "أي إصابة راس نعتبر معها إصابة رقبة، فنثبت الرقبة (C-spine) أول."
+ },
+ "1546": {
+  "x": "A GCS of 15 is the maximum score and indicates full consciousness with normal eye, verbal, and motor responses.",
+  "xa": "GCS 15 هي أعلى درجة وتعني وعي طبيعي."
+ },
+ "1547": {
+  "x": "For a healthcare worker, an induration of 10 mm or more is a positive Mantoux result, so 12 mm is positive.",
+  "xa": "للعاملين الصحيين 10 ملم أو أكثر يعتبر إيجابي، و12 ملم إيجابي."
+ },
+ "1548": {
+  "x": "Upper-lobe cavitary lesions are the classic radiologic sign of active pulmonary TB; sputum testing is still needed for confirmation.",
+  "xa": "التجاويف في الفصوص العلوية (cavitary lesions) علامة السل النشط في الأشعة."
+ },
+ "1549": {
+  "o": [
+   "Narrative report",
+   "Run chart (rates plotted over time)",
+   "Checklist",
+   "Verbal report"
+  ],
+  "x": "A run chart plots fall rates over time, showing whether improvement is happening; flow charts only map process steps.",
+  "xa": "لمتابعة التحسن مع الوقت نستخدم (run chart) اللي يبين التغير بالأرقام."
+ },
+ "1550": {
+  "x": "A control chart tracks a rate over time against control limits, making it the best tool to monitor fall rates.",
+  "xa": "الـ (control chart) يتابع معدل السقوط مع الوقت ويبين أي تغير غير طبيعي."
+ },
+ "1551": {
+  "x": "Specimens from an indwelling catheter are taken with a sterile syringe from the sampling (aspiration) port, never from the drainage bag.",
+  "xa": "عينة البول تنسحب من فتحة السحب (aspiration port) مو من الكيس."
+ },
+ "1552": {
+  "x": "The nurse offers emotional support but must keep isolation to protect others; other ways to grieve and communicate with family can be arranged.",
+  "xa": "ندعمها نفسياً ونهديها لكن العزل (isolation) لازم يستمر لحماية الناس."
+ },
+ "1553": {
+  "q": "A woman in active labor at 39 weeks of gestation is placed in a left lateral recumbent position. What is the primary hemodynamic rationale for this position?",
+  "x": "Left lateral positioning relieves compression of the vena cava and aorta by the gravid uterus, improving cardiac output and uteroplacental perfusion.",
+  "xa": "الجنب الأيسر يشيل ضغط الرحم عن الأوعية الكبيرة ويحسن تروية المشيمة."
+ },
+ "1555": {
+  "x": "Combining breast milk (including expressed milk) with formula keeps the benefits of breastfeeding while meeting the infant's needs; cow's milk is unsuitable before 12 months.",
+  "xa": "تخلط بين حليب الأم والحليب الصناعي، وحليب البقر ممنوع قبل السنة."
+ },
+ "1556": {
+  "x": "Visible bone indicates full-thickness loss down to bone, which is Stage 4.",
+  "xa": "إذا العظم ظاهر فهي المرحلة الرابعة (Stage 4)."
+ },
+ "1557": {
+  "x": "A red wound that has not closed is described simply as an open wound; scars and keloids form only after healing.",
+  "xa": "جرح مفتوح وأحمر وما التأم = جرح مفتوح (open wound)."
+ },
+ "1558": {
+  "q": "After abdominal surgery, a patient develops wound evisceration. What should the nurse do?",
+  "o": [
+   "Allow air exposure",
+   "Cover the wound with a sterile saline-moistened dressing",
+   "Apply cold packs",
+   "Use an abdominal binder only"
+  ],
+  "x": "Eviscerated organs are covered with a sterile dressing moistened with warm sterile saline to keep them moist and clean while the surgeon is notified.",
+  "xa": "نغطي الأحشاء بشاش معقم مبلل بمحلول ملحي ونبلغ الجراح فوراً."
+ },
+ "1559": {
+  "x": "In the Saudi schedule, the 6-month visit includes the hexavalent vaccine, which contains hepatitis B.",
+  "xa": "في تطعيم 6 شهور في السعودية يعطى السداسي اللي فيه التهاب الكبد ب (Hep B)."
+ },
+ "1560": {
+  "x": "The Saudi national schedule gives hepatitis B at birth, then at 2, 4, and 6 months inside the combined (hexavalent) vaccine; 0, 1, 6 months is the classic adult-style series.",
+  "xa": "في الجدول السعودي يُعطى الكبد ب عند الولادة ثم 2 و4 و6 شهور.",
+  "o": [
+   "0, 2, 4, and 6 months",
+   "0, 3, 6 months",
+   "0, 2, 3 months",
+   "0, 1, 6 months"
+  ],
+  "a": 0
+ },
+ "1562": {
+  "x": "The needle can puncture the pleura during subclavian insertion, so sudden respiratory distress afterward suggests pneumothorax.",
+  "xa": "إبرة القسطرة تحت الترقوة ممكن تخرق الرئة وتسبب استرواح صدري (pneumothorax)."
+ },
+ "1563": {
+  "x": "Lying on the right side compresses the liver puncture site against the chest wall, reducing bleeding.",
+  "xa": "النوم على الجنب الأيمن يضغط على مكان الخزعة ويمنع النزيف."
+ },
+ "1564": {
+  "x": "Keeping the operated hip abducted prevents dislocation of the prosthesis; adduction and internal rotation must be avoided.",
+  "xa": "نخلي الرجل مبعدة (abduction) عشان المفصل الصناعي ما يطلع."
+ },
+ "1566": {
+  "x": "A firm, distended abdomen with absent bowel sounds after surgery suggests paralytic ileus, which needs assessment and reporting before giving anything orally.",
+  "xa": "بطن قاسي وما فيه أصوات أمعاء = شلل الأمعاء (paralytic ileus)، نقيم ونبلغ الطبيب."
+ },
+ "1567": {
+  "x": "Prioritizing diagnoses and writing measurable goals and outcomes is the planning phase.",
+  "xa": "ترتيب الأولويات وكتابة الأهداف = مرحلة التخطيط (planning)."
+ },
+ "1568": {
+  "x": "Low or semi-Fowler's position eases abdominal tension on the incision and helps breathing after appendectomy.",
+  "xa": "وضعية نصف جلوس (low Fowler's) تريح الجرح وتسهل التنفس."
+ },
+ "1569": {
+  "x": "CDC sequence: remove gloves first (most contaminated), then eye protection, then gown, then mask, and finish with hand hygiene.",
+  "xa": "ترتيب الخلع: القفازات، النظارة، الرداء، الكمامة، بعدين غسل اليدين."
+ },
+ "1570": {
+  "x": "Abnormal discharge after cataract surgery may signal infection, so the surgeon must be notified rather than disturbing the dressing.",
+  "xa": "إفرازات بيضاء بعد عملية الماء الأبيض ممكن تكون التهاب، نبلغ الطبيب."
+ },
+ "1571": {
+  "a": 0,
+  "x": "Prone positioning lets the infant rub the fresh lip suture line on the bedding, so it is the most harmful; gentle suctioning is acceptable.",
+  "xa": "بعد عملية الشفة الأرنبية نتجنب النوم على البطن (prone) لأنه يحك الجرح بالفراش."
+ },
+ "1572": {
+  "x": "After cleft lip repair, breastfeeding can usually be resumed and supports healing and comfort; straws are avoided.",
+  "xa": "بعد عملية الشفة نقدر نرجع للرضاعة الطبيعية، ونتجنب المصاصة (straw)."
+ },
+ "1573": {
+  "x": "Among these choices, spoon (or syringe) feeding avoids strong sucking on the fresh suture line; straws are prohibited.",
+  "xa": "نستخدم الملعقة عشان ما يضغط على الجرح بالمص، والمصاصة ممنوعة."
+ },
+ "1574": {
+  "x": "Feeding upright reduces aspiration and backflow of milk into the nose.",
+  "xa": "الرضاعة والطفل جالس معتدل (upright) تقلل الشرقة."
+ },
+ "1575": {
+  "a": 0,
+  "x": "Elbow restraints (no-no splints) stop the infant from bending the elbows to reach the lip while still allowing arm movement.",
+  "xa": "نستخدم قيود الكوع (elbow restraints) عشان الطفل ما يوصل يده للجرح."
+ },
+ "1576": {
+  "x": "Collecting data about the patient is the assessment step, the first phase of the nursing process.",
+  "xa": "جمع المعلومات عن المريض = التقييم (assessment)."
+ },
+ "1578": {
+  "x": "After CABG, hemorrhage and hemodynamic instability are the main early threats, so chest tube output and vital signs are monitored closely.",
+  "xa": "بعد عملية القلب المفتوح نراقب النزيف من أنبوب الصدر والعلامات الحيوية."
+ },
+ "1580": {
+  "x": "Drainage may be bloody at first but should become darker and then greenish (bile-tinged) within 24-48 hours; persistent bright red suggests bleeding.",
+  "xa": "بعد استئصال المعدة لون الأنبوب يصير أخضر بلون العصارة خلال يوم أو يومين."
+ },
+ "1581": {
+  "x": "Hemorrhage is the main early risk after hemorrhoidectomy, so the site and dressing are checked for bleeding first.",
+  "xa": "أهم شي بعد عملية البواسير نتأكد ما فيه نزيف."
+ },
+ "1582": {
+  "x": "Placing a pillow between the legs keeps them apart, which is abduction, preventing hip dislocation.",
+  "xa": "المخدة بين الرجلين تخليها مبعدة = (abduction)."
+ },
+ "1583": {
+  "x": "Right side-lying applies pressure to the biopsy site and helps prevent bleeding.",
+  "xa": "بعد خزعة الكبد ينام على جنبه الأيمن عشان يضغط ويمنع النزيف."
+ },
+ "1584": {
+  "x": "Bleeding from the sternal wound is a warning sign that must be reported promptly to the physician.",
+  "xa": "إذا صار نزيف من الجرح لازم يبلغ الطبيب."
+ },
+ "1585": {
+  "a": 1,
+  "x": "The catheter is left in place to keep draining fluid and prevent re-accumulation, which could cause tamponade again.",
+  "xa": "القسطرة تنترك عشان تصرف السائل وتمنع رجوع التجمع (tamponade)."
+ },
+ "1587": {
+  "x": "Lying flat or on the side after spinal anesthesia supports stable blood pressure and is commonly used to reduce post-dural headache.",
+  "xa": "بعد البنج النصفي يكون مستلقي أو على جنبه لتجنب الصداع وهبوط الضغط."
+ },
+ "1588": {
+  "x": "Respiratory distress right after subclavian line insertion points to pneumothorax from pleural puncture.",
+  "xa": "ضيق تنفس بعد قسطرة تحت الترقوة = استرواح صدري (pneumothorax)."
+ },
+ "1589": {
+  "x": "Neck swelling, bleeding, or laryngeal edema can obstruct the airway after thyroidectomy, so a tracheostomy set must be at the bedside.",
+  "xa": "بعد عملية الغدة الدرقية لازم طقم فتحة القصبة (tracheostomy set) جنب السرير."
+ },
+ "1590": {
+  "x": "Side-lying lets blood and secretions drain from the mouth and reduces aspiration after tonsillectomy.",
+  "xa": "النوم على الجنب يخلي الدم والإفرازات تنزل برا ويمنع الشفط."
+ },
+ "1591": {
+  "a": 1,
+  "x": "Internal rotation and adduction (crossing the midline) can dislocate a hip prosthesis and must be avoided.",
+  "xa": "بعد تبديل مفصل الورك نتجنب لف الرجل للداخل وتقريبها (internal rotation & adduction)."
+ },
+ "1593": {
+  "x": "Unexplained bruises in a cognitively impaired patient point to injury risk from poor judgment; possible abuse should also be considered.",
+  "xa": "الكدمات عند مريض الزهايمر تدل على خطر الإصابة بسبب ضعف الإدراك."
+ },
+ "1594": {
+  "a": 0,
+  "x": "Multiple fractures at different healing stages suggest abuse, and the nurse must report the suspicion to the proper authorities; ignoring it is never acceptable.",
+  "xa": "كسور قديمة بمراحل مختلفة تدل على عنف، ولازم نبلغ الجهات المختصة."
+ },
+ "1595": {
+  "x": "A prone or semi-prone position with the head to the side lets blood and secretions drain out of the mouth after tonsillectomy.",
+  "xa": "على البطن أو نص على البطن والراس على جنب عشان الإفرازات تطلع."
+ },
+ "1596": {
+  "x": "Evaluating ability to bathe, eat, and dress (ADLs) is a functional assessment.",
+  "xa": "تقييم قدرة المريض على الأكل واللبس والاستحمام = تقييم وظيفي (functional)."
+ },
+ "1597": {
+  "x": "A structured fall prevention protocol covers environment, mobility, and monitoring; routine restraints and all four rails up increase injury risk.",
+  "xa": "نطبق بروتوكول منع السقوط بدل القيود أو رفع كل الحواجز."
+ },
+ "1598": {
+  "x": "Repeated falls show the current plan is not working, so it must be reevaluated and revised.",
+  "xa": "السقوط المتكرر يعني الخطة ما نفعت، لازم نعدلها (revise)."
+ },
+ "1599": {
+  "x": "ST elevation indicates myocardial injury from reduced coronary blood flow, so ineffective tissue perfusion is the priority.",
+  "xa": "ارتفاع ST يعني نقص تروية القلب، فالأولوية (ineffective tissue perfusion)."
+ },
+ "1600": {
+  "x": "For HIV-positive patients, an induration of 5 mm or more is positive, indicating TB infection that needs further evaluation.",
+  "xa": "عند مريض الإيدز 5 ملم أو أكثر يعتبر إيجابي."
+ },
+ "1601": {
+  "x": "The Glasgow Coma Scale measures eye, verbal, and motor responses to assess level of consciousness.",
+  "xa": "مقياس جلاسكو (GCS) يقيس مستوى الوعي."
+ },
+ "1602": {
+  "x": "Repositioning at least every 2 hours relieves pressure over bony areas and prevents pressure injuries.",
+  "xa": "نغير وضعية المريض كل ساعتين عشان نمنع قرح الفراش."
+ },
+ "1604": {
+  "x": "Flank pain, fever, chills, and dark urine suggest an acute hemolytic reaction; stop the blood at once and keep the vein open with saline through new tubing.",
+  "xa": "هذي علامات تفاعل انحلالي، نوقف الدم فوراً ونعطي محلول ملحي بخط جديد."
+ },
+ "1605": {
+  "q": "An adult client who had an open cholecystectomy coughs forcefully on postoperative day 3, resulting in abdominal wound dehiscence with bowel evisceration. What is the nurse's immediate action?",
+  "x": "Eviscerated bowel is covered with sterile saline-soaked gauze to keep it moist while the surgeon is called; never push it back.",
+  "xa": "نغطي الأمعاء بشاش معقم مبلل بمحلول ملحي دافئ وما نرجعها بيدنا."
+ }
+}

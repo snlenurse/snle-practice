@@ -1,0 +1,433 @@
+{
+ "2082": {
+  "x": "Airway patency and vital signs come first after surgery because anesthesia can cause airway obstruction, bleeding, and shock.",
+  "xa": "بعد العملية الأولوية لمجرى الهواء والعلامات الحيوية لأن التخدير ممكن يسبب انسداد أو نزيف."
+ },
+ "2083": {
+  "x": "Pneumonia fills the airways with secretions, so ineffective airway clearance is the priority (airway before mobility or nutrition).",
+  "xa": "في التهاب الرئة الإفرازات تسد مجرى الهواء، فالأولوية (Ineffective airway clearance)."
+ },
+ "2084": {
+  "x": "A problem at the surgical site, such as dehiscence or heavy bleeding, should be reported to the surgeon; the nurse does not open or treat it independently.",
+  "xa": "إذا فيه مشكلة بجرح العملية نبلغ الطبيب، وما نفتح الجرح أو نعطي مضاد من نفسنا."
+ },
+ "2085": {
+  "x": "Saudi Arabia's TB control relies on case screening plus BCG vaccination of newborns, not isolation or treatment alone.",
+  "xa": "برنامج مكافحة السل في السعودية يعتمد على الفحص وتطعيم (BCG)."
+ },
+ "2087": {
+  "q": "What is the primary purpose of a Foley catheter?",
+  "x": "An indwelling Foley catheter is mainly used to drain urine continuously from the bladder.",
+  "xa": "قسطرة فولي (Foley) وظيفتها الأساسية تصريف البول من المثانة بشكل مستمر."
+ },
+ "2089": {
+  "q": "What is the primary nursing intervention for a patient with a pressure injury (ulcer) Stage 3?",
+  "x": "Stage 3 wounds need dead tissue removed and prescribed moist wound care; drying, film-only dressings, or massage delay healing.",
+  "xa": "قرحة المرحلة الثالثة تحتاج إزالة الأنسجة الميتة وعناية رطبة بالجرح حسب الوصفة."
+ },
+ "2090": {
+  "q": "What is the primary purpose of a nasogastric (NG) tube inserted for enteral feeding?",
+  "x": "A feeding NG tube delivers nutrition directly into the stomach or intestine when the patient cannot eat by mouth.",
+  "xa": "أنبوب الأنف المعدي للتغذية يوصل الأكل مباشرة للمعدة."
+ },
+ "2091": {
+  "q": "Which of the following is the most appropriate pre-operative nursing position for a neonate with a tracheoesophageal fistula (TEF)?",
+  "x": "Elevating the head (Fowler's/about 30 degrees) reduces reflux of gastric contents through the fistula into the lungs.",
+  "xa": "نرفع راس الرضيع اللي عنده (TEF) عشان ما يرجع محتوى المعدة للرئة."
+ },
+ "2093": {
+  "q": "What is the most appropriate diet for a patient with celiac disease?",
+  "x": "Celiac disease is an immune reaction to gluten, so a strict lifelong gluten-free diet is the treatment.",
+  "xa": "مرض السيلياك علاجه الامتناع عن الجلوتين (gluten-free) مدى الحياة."
+ },
+ "2094": {
+  "q": "What is the recommended position for a patient undergoing a lumbar puncture?",
+  "x": "Side-lying with knees to chest and chin tucked widens the spaces between lumbar vertebrae for needle insertion.",
+  "xa": "في البزل القطني المريض على جنبه وركبه على صدره وذقنه لتحت عشان تنفتح المسافات بين الفقرات."
+ },
+ "2096": {
+  "q": "A patient with chronic obstructive pulmonary disease (COPD) is receiving oxygen therapy. What is an important consideration regarding oxygen flow rate?",
+  "x": "Some COPD patients retain CO2 and rely on hypoxic drive, so oxygen is titrated to the lowest dose that reaches the target saturation.",
+  "xa": "مريض COPD نعطيه أقل كمية أكسجين فعالة عشان ما نثبط محفز التنفس."
+ },
+ "2097": {
+  "q": "A patient is on airborne precautions. Which personal protective equipment (PPE) is required when entering the room?",
+  "x": "Airborne precautions require a fit-tested N95 respirator; surgical masks do not filter airborne particles well enough.",
+  "xa": "العزل الهوائي يحتاج كمامة N95، والكمامة الجراحية ما تكفي."
+ },
+ "2098": {
+  "q": "What is the primary purpose of a nasogastric (NG) tube inserted for gastric decompression?",
+  "x": "A decompression NG tube is connected to suction to remove air and fluid and relieve distention.",
+  "xa": "أنبوب الأنف المعدي للتفريغ (decompression) يشفط الهواء والسوائل من المعدة."
+ },
+ "2099": {
+  "q": "A high school student comes to triage alert and ambulatory, his uniform soaked with blood. His classmates say, \"We were running around outside the school and he got hit in the abdomen with a stick!\" Which statement should be a priority?",
+  "x": "Pulling out an impaled object can release a tamponade and cause major internal bleeding, so this information is the priority.",
+  "xa": "سحب الجسم المغروس ممكن يسبب نزيف داخلي شديد، فهذي المعلومة الأهم."
+ },
+ "2100": {
+  "q": "A patient with acute respiratory distress syndrome (ARDS) is receiving oxygen by a non-rebreather mask, but arterial blood gases still show poor oxygenation. Which physician order would the nurse anticipate?",
+  "o": [
+   "Change to a nasal cannula at 6 L/min",
+   "Immediately begin continuous positive airway pressure (CPAP) via the patient's nose and mouth",
+   "Administer furosemide (Lasix) 100 mg IV push stat",
+   "Call a code for respiratory arrest"
+  ],
+  "a": 1,
+  "x": "When a non-rebreather mask cannot correct hypoxemia in ARDS, positive pressure support such as CPAP (or intubation with PEEP) is the expected next step.",
+  "xa": "إذا القناع غير المرتجع ما حسّن الأكسجين في (ARDS)، نتوقع طلب ضغط إيجابي مثل (CPAP)."
+ },
+ "2101": {
+  "q": "During a shift in the Emergency Department (ED), the following clients arrive at triage. Which client needs the most rapid response to protect other clients from infection?",
+  "x": "Chickenpox spreads by the airborne route and is highly contagious, so the child needs immediate airborne isolation; a TB exposure without symptoms is not yet infectious.",
+  "xa": "جدري الماء ينتقل بالهواء وسريع العدوى، فالطفل يحتاج عزل هوائي فوراً."
+ },
+ "2102": {
+  "q": "Which technique should the nurse implement to prevent the patient's mucous membranes from drying when the oxygen flow rate is higher than 4 liters per minute?",
+  "x": "Oxygen above 4 L/min dries the mucous membranes, so a humidifier is added to the delivery system.",
+  "xa": "إذا الأكسجين أكثر من 4 لتر بالدقيقة نضيف ترطيب (humidity) عشان الأغشية ما تنشف."
+ },
+ "2103": {
+  "q": "The nurse plans care for a patient with increased intracranial pressure. The best way to position the patient is to:",
+  "x": "Raising the head of the bed to 30 degrees with the head midline promotes venous drainage from the brain and lowers ICP.",
+  "xa": "في ارتفاع ضغط الدماغ نرفع راس السرير 30 درجة عشان يسهل تصريف الدم من الدماغ."
+ },
+ "2104": {
+  "q": "A patient voided a urine specimen at 9:00 AM. The specimen should be sent to the laboratory before:",
+  "o": [
+   "9:15 AM",
+   "9:30 AM",
+   "10:00 AM",
+   "11:00 AM"
+  ],
+  "x": "Urine specimens should reach the lab within about 1 hour (or be refrigerated), because bacteria multiply and cells break down at room temperature.",
+  "xa": "عينة البول لازم توصل المختبر خلال ساعة تقريباً أو تنحفظ بالثلاجة."
+ },
+ "2105": {
+  "q": "Which of the following correctly describes wound packing in a wet-to-dry dressing?",
+  "x": "Wet-to-dry dressings use gauze that is only slightly moist and loosely packed so it dries and lifts debris when removed.",
+  "xa": "في ضماد (wet to dry) نحشي الجرح بشاش مبلل خفيف مو مشبع وبدون ضغط."
+ },
+ "2106": {
+  "q": "When caring for a patient with hepatic encephalopathy, the nurse may give enemas, provide a low-protein diet, and limit physical activity. These measures are performed to:",
+  "x": "Enemas, low protein, and rest all reduce ammonia production or absorption, which drives hepatic encephalopathy.",
+  "xa": "الحقنة الشرجية وتقليل البروتين والراحة كلها تقلل الأمونيا (ammonia) بالدم."
+ },
+ "2107": {
+  "q": "A patient with a history of angina pectoris arrives in the emergency department complaining of headache, visual disturbances, and dizziness. He looks flushed, is sweating profusely, and has palpitations. You should suspect:",
+  "x": "Headache, flushing, dizziness, and palpitations are classic vasodilation effects of too much nitroglycerin.",
+  "xa": "الصداع والاحمرار والدوخة والخفقان علامات جرعة زايدة من النيتروجلسرين."
+ },
+ "2108": {
+  "q": "During the acute phase of a cerebrovascular accident (CVA), the nurse should maintain the patient in which position?",
+  "x": "Head elevation of about 30 degrees in the acute phase of stroke helps venous drainage and lowers intracranial pressure while reducing aspiration risk.",
+  "xa": "في المرحلة الحادة من الجلطة الدماغية نرفع راس السرير حوالي 30 درجة لتقليل ضغط الدماغ."
+ },
+ "2109": {
+  "q": "What is the most appropriate first action for a preschooler who has fallen and has a hematoma over the temporal bone?",
+  "x": "Ice reduces swelling of the hematoma, and vital signs plus neuro checks detect signs of head injury early.",
+  "xa": "نحط ثلج على الورم ونراقب العلامات الحيوية عشان نكتشف أي إصابة بالراس."
+ },
+ "2110": {
+  "q": "When inserting a rectal suppository, the nurse should:",
+  "x": "The suppository must pass the internal anal sphincter (about 3-4 inches in adults) so it is retained, with the patient in left Sims position.",
+  "xa": "التحميلة لازم تدخل بعد العضلة العاصرة عشان ما تطلع، والمريض على جنبه الأيسر."
+ },
+ "2111": {
+  "q": "A patient arrives with slurred speech and right facial droop; a relative says he \"is not himself.\" The nurse finds right-sided paresthesia, receptive aphasia, hemianopia, and altered cognition. The nurse should suspect:",
+  "x": "Sudden one-sided facial droop, slurred speech, aphasia, visual field loss, and unilateral sensory change point to a stroke.",
+  "xa": "ميلان الوجه وثقل الكلام وضعف جهة واحدة علامات جلطة دماغية (CVA)."
+ },
+ "2112": {
+  "q": "A male patient with a right pleural effusion is being prepared for thoracentesis but becomes severely dizzy when sitting upright. Which position is safest for the procedure?",
+  "x": "If the patient cannot sit up, he lies on the unaffected (left) side with the head raised about 45 degrees so the right-sided fluid is accessible.",
+  "xa": "إذا ما يقدر يجلس، نخليه على الجنب السليم (الأيسر) وراسه مرفوع 45 درجة للبزل."
+ },
+ "2113": {
+  "q": "An indwelling urinary catheter is kept securely in the bladder by:",
+  "x": "The inflated balloon at the catheter tip sits against the bladder neck and holds the catheter in place.",
+  "xa": "البالون المنفوخ داخل المثانة هو اللي يثبت القسطرة."
+ },
+ "2114": {
+  "q": "A patient requires nasotracheal suctioning. Which nursing action would be incorrect?",
+  "x": "Suction should be applied for no more than 10-15 seconds per pass; 30 seconds or more causes hypoxia and mucosal injury.",
+  "xa": "الشفط ما يزيد عن 10-15 ثانية، و30 ثانية خطأ لأنها تسبب نقص أكسجين."
+ },
+ "2115": {
+  "q": "An 85-year-old man with dementia keeps trying to remove his nasogastric tube, and cloth wrist restraints are applied as ordered. Which action by the nurse is most appropriate?",
+  "x": "Restrained limbs need circulation and skin checks at least every 2 hours (with release and range of motion) to prevent injury.",
+  "xa": "لازم نفحص الدورة الدموية في الأطراف المربوطة كل ساعتين."
+ },
+ "2116": {
+  "q": "A nurse is not familiar with a solution ordered to irrigate a patient's wound. The appropriate action is to:",
+  "x": "The nurse should never give an unfamiliar product; checking with the pharmacist ensures safe, correct use.",
+  "xa": "إذا الممرض ما يعرف المحلول يسأل الصيدلي قبل ما يستخدمه."
+ },
+ "2117": {
+  "q": "While preparing for a kidney biopsy, the nurse should position the patient:",
+  "x": "For a kidney biopsy the patient lies prone with a pillow or sandbag under the abdomen to push the kidneys up toward the back.",
+  "xa": "في خزعة الكلى المريض على بطنه ومخدة أو كيس رمل تحت البطن."
+ },
+ "2118": {
+  "q": "During balloon inflation of an indwelling urinary catheter, the patient complains of pain. The nurse should:",
+  "x": "Pain on balloon inflation means the balloon is likely in the urethra, so the fluid is withdrawn and the catheter advanced/reinserted further into the bladder.",
+  "xa": "الألم وقت نفخ البالون يعني إنه بالإحليل، فنسحب الماء وندخل القسطرة أكثر."
+ },
+ "2119": {
+  "q": "When caring for a patient on droplet precautions, the nurse should:",
+  "x": "Droplet precautions require a surgical mask when close (within about 1 meter) to the patient; negative pressure and HEPA masks are for airborne spread.",
+  "xa": "في عزل الرذاذ نلبس كمامة جراحية إذا قربنا من المريض أقل من متر."
+ },
+ "2120": {
+  "q": "A patient has a nursing diagnosis of altered cerebral tissue perfusion related to cerebral edema. An appropriate intervention is to:",
+  "x": "Raising the head of the bed to 30 degrees improves venous return from the brain and reduces cerebral edema pressure.",
+  "xa": "رفع راس السرير 30 درجة يخفف ضغط الدماغ ويحسن التروية."
+ },
+ "2121": {
+  "q": "The nurse should administer nasogastric tube (NGT) feeding slowly to reduce the hazard of:",
+  "x": "Rapid feeding overfills the stomach and causes distention, which can lead to cramps, nausea, and regurgitation; slow administration prevents this.",
+  "xa": "التغذية السريعة تسبب انتفاخ المعدة (distention)، فنعطيها ببطء."
+ },
+ "2122": {
+  "q": "A patient has right-sided arm and leg weakness after a stroke. Which assistive device provides the best stability for ambulation?",
+  "x": "A quad cane gives a wide, stable base and can be held in the strong hand, which suits one-sided weakness after stroke; a walker needs both hands.",
+  "xa": "العكاز الرباعي (quad cane) يعطي ثبات وينمسك باليد السليمة، مناسب لضعف جهة واحدة."
+ },
+ "2123": {
+  "q": "On a new ward, you notice a patient 7 months post-CVA has 'strict bed rest' in her care plan, but your assessment shows no reason she cannot sit out of bed briefly. Your action would be:",
+  "x": "Care plans should be reviewed; the nurse clarifies the reason with colleagues and updates the plan according to the current assessment.",
+  "xa": "نتأكد من زملائنا عن سبب الخطة ونحدّثها حسب تقييمنا الحالي."
+ },
+ "2124": {
+  "q": "A nurse is taking vital signs. Which set of vital signs is abnormal?",
+  "x": "A heart rate of 105 bpm is above the normal adolescent range (about 60-100), so the 13-year-old's vitals are abnormal.",
+  "xa": "نبض 105 لبنت عمرها 13 سنة أعلى من الطبيعي (60-100)."
+ },
+ "2125": {
+  "q": "A nurse is preparing to do initial rounds on four clients. Which client should the nurse assess first?",
+  "x": "A tracheostomy with copious secretions threatens the airway, so this client is assessed first.",
+  "xa": "مريض الشق الحنجري مع إفرازات كثيرة أولوية لأن مجرى الهواء مهدد."
+ },
+ "2126": {
+  "q": "A 28-year-old woman reports months of intermittent abdominal pain, bloating, and flatulence. The nurse should tell her to avoid:",
+  "x": "Bloating and flatulence are worsened by gas-forming vegetables like broccoli, so these are avoided.",
+  "xa": "البروكلي يسبب غازات فنتجنبه مع الانتفاخ."
+ },
+ "2127": {
+  "q": "A nurse on the cardiac unit is caring for four clients. Which client should the nurse assess first?",
+  "x": "Using ABCs, the client with a respiratory problem on oxygen is assessed first; the others are stable.",
+  "xa": "حسب أولوية التنفس، مريض التهاب القصبات على الأكسجين نشوفه أول."
+ },
+ "2128": {
+  "q": "A caregiver of a 72-year-old client with cerebrovascular disease asks about immunizations. Which immunization is a priority?",
+  "x": "Adults over 65 and those with chronic illness are at high risk of pneumococcal pneumonia, making this vaccine the priority.",
+  "xa": "كبار السن فوق 65 أولوية لهم تطعيم المكورات الرئوية (Pneumococcal)."
+ },
+ "2130": {
+  "q": "A client has a draining sacral wound infected with MRSA. Which personal protective equipment (PPE) will the nurse use when changing the client's linens?",
+  "o": [
+   "Goggles only",
+   "Gown and gloves",
+   "N95 respirator",
+   "Surgical mask and shoe covers"
+  ],
+  "x": "MRSA in a draining wound needs contact precautions, so gown and gloves are worn when handling linens; an N95 is not needed.",
+  "xa": "جرثومة MRSA تحتاج عزل تلامس، فنلبس رداء وقفازات عند تغيير الفرش."
+ },
+ "2131": {
+  "q": "A client is diagnosed with disseminated herpes zoster. Which PPE will the nurse use when assessing the client?",
+  "o": [
+   "Goggles only",
+   "Surgical face mask only",
+   "Gown, gloves, and N95 respirator",
+   "Shoe covers"
+  ],
+  "a": 2,
+  "x": "Disseminated herpes zoster needs both airborne and contact precautions, so the nurse wears an N95 respirator, gown, and gloves.",
+  "xa": "الحزام الناري المنتشر يحتاج عزل هوائي وتلامسي: كمامة N95 ورداء وقفازات."
+ },
+ "2132": {
+  "q": "The nurse is caring for four clients receiving IV normal saline. Which client is at the highest risk for bloodstream infection?",
+  "o": [
+   "A client with a peripheral IV catheter in the left forearm",
+   "A client with an implanted port in the right subclavian vein",
+   "A client with a peripherally inserted central catheter (PICC) line in the right upper arm",
+   "A client with a midline IV catheter in the left antecubital fossa"
+  ],
+  "a": 2,
+  "x": "A PICC is a central line and carries a higher bloodstream infection risk than a fully implanted port or a peripheral/midline catheter.",
+  "xa": "قسطرة (PICC) خط مركزي وخطر العدوى فيها أعلى من البورت المزروع أو الخط الطرفي."
+ },
+ "2134": {
+  "q": "You are admitting a patient in whom pulmonary embolism must be ruled out. Which finding supports the diagnosis of pulmonary embolism?",
+  "o": [
+   "The patient is currently taking oral contraceptives",
+   "The patient participated in an aerobic exercise program for 6 months",
+   "The patient gave birth to her youngest child 1 year ago",
+   "The patient was on bed rest for 6 hours after a diagnostic procedure"
+  ],
+  "x": "Oral contraceptives (estrogen) increase clotting risk and support a PE diagnosis; a birth a year ago and brief bed rest are weak risk factors.",
+  "xa": "حبوب منع الحمل تزيد خطر الجلطات فتدعم تشخيص الجلطة الرئوية."
+ },
+ "2135": {
+  "q": "A patient with emphysema on mechanical ventilation through an endotracheal tube: which action is most important to prevent ventilator-associated pneumonia (VAP)?",
+  "x": "Keeping the head of the bed at 30-45 degrees reduces aspiration of secretions, a key part of the VAP prevention bundle.",
+  "xa": "رفع راس السرير 30-45 درجة يمنع الاستنشاق وهو أهم شي لمنع التهاب الرئة المرتبط بالتنفس الصناعي (VAP)."
+ },
+ "2138": {
+  "q": "What type of immunity do newborns acquire from their mothers?",
+  "x": "Newborns receive maternal antibodies (IgG) across the placenta, which is natural passive immunity that lasts a few months.",
+  "xa": "المولود ياخذ أجسام مضادة من أمه عن طريق المشيمة وهذي مناعة سلبية (passive immunity)."
+ },
+ "2139": {
+  "q": "During a newborn assessment, a doctor touches the bed with his sterile gloves. What should the nurse do?",
+  "o": [
+   "Do nothing, as it is a minor contamination",
+   "Stop the doctor and tell him to remove the gloves and get new ones",
+   "Tell the doctor to wash his hands",
+   "Ask the doctor to use hand sanitizer"
+  ],
+  "x": "Touching a non-sterile surface contaminates sterile gloves, so they must be replaced with a new sterile pair immediately.",
+  "xa": "إذا القفاز المعقم لمس السرير صار ملوث ولازم يتغير بقفاز معقم جديد."
+ },
+ "2140": {
+  "q": "What is the best position for a patient with breathing difficulty?",
+  "x": "Fowler's position lowers the diaphragm and allows fuller lung expansion, easing breathing difficulty.",
+  "xa": "وضعية الجلوس (Fowler's) تسهل التنفس لأنها تنزل الحجاب الحاجز."
+ },
+ "2142": {
+  "x": "REEDA stands for Redness, Edema, Ecchymosis, Discharge, and Approximation of wound edges.",
+  "xa": "حرف A في (REEDA) يعني تقارب حواف الجرح (Approximation)."
+ },
+ "2143": {
+  "a": 2,
+  "x": "CDC guidelines place RSV under contact precautions because it spreads mainly by hands and contaminated surfaces.",
+  "xa": "فيروس RSV ينتقل باللمس والأسطح فيحتاج عزل تلامس (Contact)."
+ },
+ "2145": {
+  "x": "RSV survives on hands and objects and spreads by direct contact, so contact precautions are required.",
+  "xa": "فيروس RSV يحتاج عزل تلامس (Contact) لأنه ينتقل باليدين والأسطح."
+ },
+ "2154": {
+  "x": "Rubella spreads through respiratory droplets, so droplet precautions are used.",
+  "xa": "الحصبة الألمانية (Rubella) تنتقل بالرذاذ فتحتاج عزل رذاذ (Droplet)."
+ },
+ "2158": {
+  "q": "How should iron be administered intramuscularly to minimize tissue staining?",
+  "x": "The Z-track technique seals the medication in the muscle and prevents iron from leaking into and staining the skin.",
+  "xa": "طريقة (Z-track) تمنع رجوع الحديد للجلد وتلوينه."
+ },
+ "2159": {
+  "x": "Scoliosis screening inspects the back and spine alignment, often with the forward-bend (Adams) test.",
+  "xa": "فحص الجنف (scoliosis) يكون بفحص استقامة الظهر والعمود الفقري."
+ },
+ "2162": {
+  "x": "MRSA spreads mainly on hands, so hand hygiene before and after every patient contact is the most effective control measure.",
+  "xa": "غسل اليدين قبل وبعد كل مريض أهم طريقة لمنع انتشار MRSA."
+ },
+ "2163": {
+  "q": "A patient involved in a motor vehicle accident is suspected to have a skull fracture. Which finding most strongly supports this?",
+  "x": "Periorbital bruising (raccoon eyes) is a hallmark sign of basilar skull fracture; headache, vomiting, and dizziness are non-specific.",
+  "xa": "الكدمات حول العينين (raccoon eyes) علامة كسر قاع الجمجمة."
+ },
+ "2169": {
+  "q": "A patient's ABG shows pH 7.38, PaCO2 50 mm Hg, HCO3 30 mEq/L. What is the interpretation?",
+  "o": [
+   "Compensated metabolic alkalosis",
+   "Uncompensated metabolic acidosis",
+   "Compensated respiratory acidosis",
+   "Uncompensated respiratory alkalosis"
+  ],
+  "x": "pH is normal but on the acidic side, PaCO2 is high (respiratory acidosis), and HCO3 is raised to compensate, so this is compensated respiratory acidosis.",
+  "xa": "الـ pH طبيعي يميل للحموضة، وCO2 عالي، والبيكربونات مرتفعة تعويضاً، فهو حماض تنفسي معوَّض."
+ },
+ "2171": {
+  "q": "Two days after colostomy surgery, which stoma finding requires immediate nursing intervention?",
+  "x": "A pale or bluish stoma signals poor blood supply and possible necrosis, so it needs immediate reporting; pink color and mild edema are expected.",
+  "xa": "الفتحة الشاحبة أو الزرقاء تدل على نقص تروية ولازم نبلغ فوراً."
+ },
+ "2191": {
+  "x": "Contaminated gloves must be replaced with a new sterile pair; alcohol does not resterilize them.",
+  "xa": "القفاز الملوث لازم يتغير بقفاز معقم جديد."
+ },
+ "2194": {
+  "x": "Suspected meningitis is managed with droplet precautions until bacterial meningitis is ruled out (viral meningitis needs only standard precautions).",
+  "xa": "التهاب السحايا المشتبه نعزله عزل رذاذ (Droplet) لين نستبعد البكتيري."
+ },
+ "2195": {
+  "q": "Which vaccine helps prevent tuberculosis?",
+  "x": "BCG is the vaccine against tuberculosis, given to newborns to protect against severe TB forms.",
+  "xa": "تطعيم (BCG) هو تطعيم السل."
+ },
+ "2199": {
+  "x": "TB patients need a negative-pressure airborne isolation room so air flows in, not out to other areas.",
+  "xa": "مريض السل يحتاج غرفة ضغط سلبي."
+ },
+ "2200": {
+  "x": "BCG vaccination of newborns is a cornerstone of Saudi Arabia's TB control program, alongside screening and treatment.",
+  "xa": "تطعيم (BCG) للمواليد أساس مكافحة السل في السعودية."
+ },
+ "2202": {
+  "x": "TB spreads through airborne droplet nuclei released when an infected person coughs, sneezes, or talks.",
+  "xa": "السل ينتقل عن طريق الهواء من الكحة والعطاس."
+ },
+ "2204": {
+  "q": "A client with sickle cell anemia asks about dietary recommendations. Which diet should the nurse recommend to help reduce complications?",
+  "x": "Patients with sickle cell disease have high metabolic demands and need adequate calories and protein, plus plenty of fluids and folic acid.",
+  "xa": "مريض الأنيميا المنجلية يحتاج أكل غني بالبروتين مع سوائل كثيرة وحمض الفوليك."
+ },
+ "2205": {
+  "x": "An EEG records the brain's electrical activity and is a neurological test; ECG is for the heart.",
+  "xa": "تخطيط الدماغ (EEG) فحص عصبي، أما (ECG) فهو للقلب."
+ },
+ "2207": {
+  "x": "Before surgery, preventing crying and using knee-chest position during spells reduces hypoxic (tet) episodes.",
+  "xa": "قبل العملية نمنع البكاء ونستخدم وضعية الركبة للصدر لتقليل نوبات الزرقة."
+ },
+ "2208": {
+  "x": "The Mantoux PPD is injected intradermally on the inner forearm to form a small wheal.",
+  "xa": "فحص مانتو (Mantoux) يُعطى داخل الجلد (intradermal)."
+ },
+ "2209": {
+  "x": "The TB skin test is given intradermally and read for induration after 48-72 hours.",
+  "xa": "فحص السل الجلدي يُعطى داخل الجلد ويُقرأ بعد 48-72 ساعة."
+ },
+ "2210": {
+  "x": "Dietary guidelines recommend 45-65% of total daily calories from carbohydrates.",
+  "xa": "النسبة المقبولة للكربوهيدرات 45-65% من السعرات اليومية."
+ },
+ "2211": {
+  "x": "FLACC is a behavioral scale that does not depend on self-report, so it suits patients who cannot communicate pain; self-report scales need intact cognition.",
+  "xa": "مقياس (FLACC) يعتمد على ملاحظة السلوك، فيناسب اللي ما يقدر يعبّر عن ألمه."
+ },
+ "2212": {
+  "x": "Side-lying (Sims') takes pressure off the anal area and is comfortable for painful hemorrhoids.",
+  "xa": "الوضعية على الجنب (Sims) تخفف الضغط على البواسير."
+ },
+ "2213": {
+  "x": "Prone positioning keeps pressure off the spinal sac and protects it from injury and contamination.",
+  "xa": "طفل السنسنة المشقوقة (spina bifida) نخليه على بطنه عشان ما ينضغط الكيس."
+ },
+ "2214": {
+  "x": "In this question bank, BCG vaccination is the intended answer for preventing TB spread at the community level, though early detection and treatment are also key.",
+  "xa": "تطعيم (BCG) يعتبر وسيلة أساسية للوقاية من السل."
+ },
+ "2215": {
+  "o": [
+   "Hemoglobin",
+   "Folate",
+   "Ferritin",
+   "Vitamin B12"
+  ],
+  "x": "Ferritin reflects the body's iron stores, so a rise shows the iron-rich diet is replenishing iron.",
+  "xa": "ارتفاع الفيريتين (ferritin) يدل على زيادة مخزون الحديد ونجاح الحمية."
+ },
+ "2216": {
+  "x": "Donning order: gown first, then mask, then eye protection, and gloves last over the gown cuffs.",
+  "xa": "ترتيب اللبس: الرداء، الكمامة، النظارة، ثم القفازات."
+ },
+ "2217": {
+  "x": "Bright red, bloody drainage is sanguineous; serosanguineous is pink and watery, serous is clear, purulent contains pus.",
+  "xa": "الإفراز الدموي الأحمر اسمه (sanguineous)، والوردي المخفف (serosanguineous)."
+ }
+}

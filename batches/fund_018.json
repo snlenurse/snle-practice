@@ -1,0 +1,428 @@
+{
+ "1959": {
+  "x": "The nursing process follows ADPIE: assess first, then identify the nursing diagnosis, plan, implement, and evaluate.",
+  "xa": "خطوات العملية التمريضية بالترتيب: تقييم ثم تشخيص ثم تخطيط ثم تنفيذ ثم تقويم (ADPIE)."
+ },
+ "1960": {
+  "o": [
+   "Diagnosis",
+   "Planning",
+   "Assessment",
+   "Evaluation"
+  ],
+  "x": "Assessment comes first because every later step depends on accurate data collected about the patient.",
+  "xa": "أول خطوة هي التقييم (Assessment) لأن كل الخطوات بعدها تعتمد على المعلومات اللي نجمعها."
+ },
+ "1961": {
+  "x": "Drinking at least 2 L of fluid daily keeps colostomy output soft and helps prevent both constipation and dehydration from loose stools.",
+  "xa": "شرب سوائل كافية (2 لتر يومياً على الأقل) يحافظ على قوام البراز ويمنع الإمساك والجفاف."
+ },
+ "1963": {
+  "x": "A healthy stoma is moist and pink-red; a dark purple, cool, dry stoma means poor blood supply (ischemia/necrosis) and must be reported immediately.",
+  "xa": "الفتحة السليمة لونها وردي ورطبة، أما البنفسجي الغامق والبارد والناشف فيدل على نقص تروية وموت أنسجة (necrosis) ولازم نبلغ فوراً."
+ },
+ "1964": {
+  "x": "Airway, breathing, and vital signs stay the top priorities early after surgery; urine output can be checked less often when the patient is stable.",
+  "xa": "بعد العملية مجرى الهواء والتنفس والعلامات الحيوية أولوية، أما كمية البول (urine output) فممكن نقيسها على فترات أطول إذا المريض مستقر."
+ },
+ "1965": {
+  "x": "Dangling the legs gives the circulation time to adjust to the upright position, preventing a sudden drop in blood pressure and falls.",
+  "xa": "الجلوس وتدلية الرجلين قبل الوقوف يعطي الدورة الدموية وقت تتأقلم ويمنع هبوط الضغط الوضعي (postural hypotension)."
+ },
+ "1966": {
+  "x": "CDC donning order is gown, mask/respirator, goggles or face shield, then gloves last so they cover the gown cuffs.",
+  "xa": "ترتيب لبس أدوات الوقاية: الرداء ثم الكمامة ثم النظارة ثم القفازات آخر شي."
+ },
+ "1967": {
+  "x": "TB requires airborne precautions, so a fitted N95 respirator is essential; gown and gloves are added as part of standard precautions when contact with secretions is expected. A surgical mask does not protect the nurse.",
+  "xa": "السل ينتقل بالهواء فلازم كمامة N95، والكمامة الجراحية العادية ما تحمي الممرض."
+ },
+ "1968": {
+  "x": "Gloves are the most contaminated and come off first, then goggles, gown, and mask, followed by hand hygiene.",
+  "xa": "نخلع القفازات أول لأنها أكثر شي ملوث، ثم النظارة، ثم الرداء، ثم الكمامة، وبعدها نغسل اليدين."
+ },
+ "1969": {
+  "q": "Gastric suction can cause which acid-base imbalance?",
+  "o": [
+   "Metabolic acidosis",
+   "Respiratory acidosis",
+   "Metabolic alkalosis",
+   "Respiratory alkalosis"
+  ],
+  "x": "Gastric suction removes hydrochloric acid from the stomach, so the body loses acid and develops metabolic alkalosis.",
+  "xa": "شفط المعدة يسحب الحمض منها فيسبب قلوية أيضية (metabolic alkalosis)."
+ },
+ "1971": {
+  "x": "Pain must be assessed with a suitable scale first so the right analgesic can be given and its effect re-evaluated.",
+  "xa": "أول شي نقيّم الألم بمقياس مناسب (pain scale) وبعدين نعطي المسكن حسب الوصفة."
+ },
+ "1975": {
+  "x": "An SpO2 of 88% in a patient who is not in arrest is first treated with low-flow oxygen by nasal cannula, escalating only if needed.",
+  "xa": "إذا التشبع 88% نبدأ بأكسجين عن طريق الأنف (nasal cannula) ونزيد إذا احتاج."
+ },
+ "1977": {
+  "x": "A painless pulsating abdominal mass suggests an abdominal aortic aneurysm, which needs prompt referral to the physician rather than observation.",
+  "xa": "الكتلة النابضة في البطن بدون ألم تدل على تمدد الشريان الأورطي (AAA) ولازم نحوّل المريض للطبيب."
+ },
+ "1980": {
+  "x": "In bowel obstruction the nurse checks for constipation/no passage of stool, abdominal distention, and changes in bowel sounds, so all apply.",
+  "xa": "في انسداد الأمعاء نقيّم الإمساك وانتفاخ البطن وأصوات الأمعاء، فكل الخيارات صحيحة."
+ },
+ "1981": {
+  "q": "A patient diagnosed with tuberculosis has an order for a hypertonic IV solution. Which solution should be given?",
+  "o": [
+   "Dextrose 10% in water",
+   "Normal saline 0.9%",
+   "Half-normal saline 0.45%",
+   "Dextrose 5% in NaCl 0.9%"
+  ],
+  "x": "Dextrose 5% in 0.9% sodium chloride is a hypertonic solution; plain 0.9% saline is isotonic and 0.45% saline is hypotonic.",
+  "xa": "محلول الدكستروز 5% مع ملح 0.9% يعتبر عالي التركيز (hypertonic)، أما الملح 0.9% فمتساوي و0.45% منخفض."
+ },
+ "1984": {
+  "a": 0,
+  "x": "Appendectomy is done through an anterior abdominal approach, so the patient is placed supine on the operating table.",
+  "xa": "عملية الزائدة تكون من جهة البطن فالمريض يكون مستلقي على ظهره (Supine)."
+ },
+ "1985": {
+  "o": [
+   "Ask family to do it",
+   "Perform the dressing change",
+   "Explain that the hospital prioritizes care based on medical need",
+   "Refuse completely"
+  ],
+  "x": "The nurse should respectfully explain that care is provided according to medical need, rather than performing unnecessary procedures or refusing rudely.",
+  "xa": "الممرض يشرح للمريض بلطف إن المستشفى يقدم الرعاية حسب الحاجة الطبية."
+ },
+ "1986": {
+  "o": [
+   "High fat",
+   "High protein, low sodium",
+   "High sugar",
+   "No restrictions"
+  ],
+  "x": "After liver transplant, sodium is limited because steroids cause fluid retention, while adequate protein is needed for healing.",
+  "xa": "بعد زراعة الكبد نقلل الملح بسبب احتباس السوائل من الكورتيزون، ونعطي بروتين كافي للالتئام."
+ },
+ "1988": {
+  "x": "A rash that starts on the face and spreads downward is typical of measles, which needs airborne precautions.",
+  "xa": "الطفح اللي يبدأ بالوجه وينزل لتحت علامة الحصبة (measles) وتحتاج عزل هوائي (Airborne)."
+ },
+ "1989": {
+  "o": [
+   "Denial",
+   "Dislocation",
+   "Orthostatic hypotension",
+   "Headache"
+  ],
+  "a": 2,
+  "x": "After several days in bed, sitting and dangling the legs before standing lets blood pressure adjust and prevents orthostatic hypotension and falls.",
+  "xa": "الجلوس على طرف السرير قبل الوقوف يمنع هبوط الضغط الوضعي (orthostatic hypotension) بعد الرقود الطويل."
+ },
+ "1990": {
+  "o": [
+   "Pain score",
+   "Bowel sounds",
+   "Assess range of motion",
+   "Vital signs"
+  ],
+  "x": "Immobility mainly threatens the joints and muscles, so assessing range of motion detects contractures and stiffness early.",
+  "xa": "عدم الحركة يأثر على المفاصل، فنقيّم مدى الحركة (ROM) لاكتشاف التيبس بدري."
+ },
+ "1991": {
+  "x": "Hand hygiene before and after every contact or procedure is the single most effective way to stop cross-infection to staff and patients.",
+  "xa": "غسل اليدين قبل وبعد أي إجراء هو أهم طريقة لمنع انتقال العدوى (hand hygiene)."
+ },
+ "1992": {
+  "x": "Negative-pressure rooms are used for airborne infections such as TB, measles, and varicella.",
+  "xa": "غرفة الضغط السلبي (negative pressure) تُستخدم للعزل الهوائي (Airborne)."
+ },
+ "1993": {
+  "x": "Of the choices, fluid restriction is the only therapeutic diet plan; high sodium, high fat, and extra sugar are not recommended.",
+  "xa": "من الخيارات، تقييد السوائل (fluid restriction) هو الخطة العلاجية الوحيدة المناسبة."
+ },
+ "1996": {
+  "x": "Vitamin B12 is found almost only in animal foods, so patients on strict vegetarian (vegan) diets are at risk of B12 deficiency.",
+  "xa": "فيتامين B12 موجود بالأكل الحيواني، فاللي على حمية نباتية معرض لنقصه."
+ },
+ "1997": {
+  "x": "Semi-Fowler's position relaxes the abdominal muscles, reduces pull on the incision, and helps breathing after appendectomy.",
+  "xa": "وضعية نصف الجلوس (Semi-Fowler's) تريّح عضلات البطن وتخفف الشد على الجرح."
+ },
+ "1999": {
+  "x": "Rising BP with widening pulse pressure, slow heart rate, and slow respirations (Cushing's triad) signal increased intracranial pressure after head injury.",
+  "xa": "ارتفاع الضغط مع بطء النبض والتنفس (Cushing's triad) يدل على ارتفاع ضغط الدماغ ويحتاج تدخل."
+ },
+ "2000": {
+  "x": "TB classically causes a cough lasting 3 weeks or more, night sweats, weight loss, and sometimes blood in the sputum.",
+  "xa": "أعراض السل: كحة أكثر من 3 أسابيع، تعرق ليلي، نزول وزن، وأحياناً دم مع البلغم."
+ },
+ "2002": {
+  "x": "Normal SpO2 is 95-100%, while the usual target for COPD patients is about 88-92% to avoid oxygen-induced hypercapnia.",
+  "xa": "التشبع الطبيعي 95-100%، ومريض COPD يكفيه حوالي 88-92%."
+ },
+ "2004": {
+  "x": "Addison's disease causes loss of aldosterone, leading to sodium loss, so patients need extra sodium in their diet.",
+  "xa": "مرض أديسون يسبب فقد الصوديوم بسبب نقص الألدوستيرون، فالمريض يحتاج أكل فيه ملح زيادة."
+ },
+ "2006": {
+  "o": [
+   "Supine",
+   "High Fowler's (sitting upright, leaning forward)",
+   "Trendelenburg",
+   "Side-lying"
+  ],
+  "x": "Sitting upright or high Fowler's, often leaning forward, lowers the diaphragm and eases breathing in COPD.",
+  "xa": "مريض COPD يرتاح بوضعية الجلوس (High Fowler's) مع الميل لقدام لأنها تسهل التنفس."
+ },
+ "2007": {
+  "q": "An infant with cleft lip and palate: what is the best position for feeding?",
+  "x": "Infants with cleft lip and palate are fed upright to reduce choking, aspiration, and milk entering the nose.",
+  "xa": "الطفل اللي عنده شفة أرنبية وشق حلق (cleft lip and palate) نرضعه وهو جالس منتصب عشان ما يشرق."
+ },
+ "2008": {
+  "x": "Mycoplasma pneumonia spreads by respiratory droplets, so droplet precautions are used.",
+  "xa": "التهاب الرئة الميكوبلازما ينتقل بالرذاذ فنستخدم عزل الرذاذ (Droplet)."
+ },
+ "2009": {
+  "x": "TB patients are placed in a negative-pressure airborne infection isolation room so contaminated air does not leave the room.",
+  "xa": "مريض السل يوضع في غرفة ضغط سلبي (negative pressure) عشان الهواء الملوث ما يطلع."
+ },
+ "2010": {
+  "o": [
+   "Put patient in positive air pressure room",
+   "Place patient in a negative-pressure airborne isolation room",
+   "Use standard precautions only",
+   "Isolate patient in regular room"
+  ],
+  "x": "A negative-pressure airborne isolation room keeps TB particles from escaping; a positive-pressure room would push them out into the hallway.",
+  "xa": "نعزل مريض السل في غرفة ضغط سلبي، أما الضغط الإيجابي فيطلع الجراثيم برا الغرفة."
+ },
+ "2011": {
+  "x": "An AAA can reduce blood flow to the legs or rupture, so checking peripheral pulses is a key priority assessment.",
+  "xa": "في تمدد الشريان الأورطي نفحص النبض الطرفي (peripheral pulses) لأنه يبين تروية الأطراف."
+ },
+ "2013": {
+  "x": "A comfortable position, often with knees flexed, eases appendicitis pain; heat is avoided because it can promote rupture.",
+  "xa": "نريّح المريض بوضعية مريحة مع ثني الركب، وما نحط حرارة لأنها ممكن تفجّر الزائدة."
+ },
+ "2014": {
+  "o": [
+   "Pain management",
+   "Airway maintenance",
+   "IV fluid resuscitation",
+   "Wound dressing"
+  ],
+  "x": "Burns to the face and chest risk inhalation injury and airway swelling, so maintaining the airway comes before fluids or pain control.",
+  "xa": "حروق الوجه والصدر تهدد مجرى الهواء فالأولوية للمحافظة على التنفس (Airway)."
+ },
+ "2015": {
+  "o": [
+   "Monitor carboxyhemoglobin (COHb) levels",
+   "Monitor visual disturbances",
+   "Hyperbaric oxygen",
+   "Monitor pulse oximetry readings"
+  ],
+  "x": "Pulse oximetry falsely reads normal in CO poisoning because it cannot tell carboxyhemoglobin from oxyhemoglobin, so COHb blood levels are monitored instead.",
+  "xa": "في تسمم أول أكسيد الكربون جهاز التشبع يعطي قراءة غلط، فنتابع مستوى (carboxyhemoglobin) بالدم."
+ },
+ "2016": {
+  "x": "Semi-Fowler's position lets the diaphragm move down and expands the lungs, easing dyspnea; flat positions worsen it.",
+  "xa": "وضعية نصف الجلوس (Semi-Fowler) تسهل التنفس، والاستلقاء المسطح يزيد ضيق النفس."
+ },
+ "2017": {
+  "x": "Following infection control precautions protects others while the nurse assesses and reports; antibiotics need a prescription.",
+  "xa": "نطبق إجراءات مكافحة العدوى، والمضاد الحيوي ما نعطيه إلا بوصفة."
+ },
+ "2018": {
+  "x": "A damaged liver cannot clear ammonia from protein breakdown, so protein may be limited when hepatic encephalopathy is a risk.",
+  "xa": "الكبد التالف ما يقدر يتخلص من الأمونيا، فنقلل البروتين إذا فيه خطر اعتلال دماغي كبدي."
+ },
+ "2019": {
+  "x": "The exposed sac is covered with a sterile, moist, non-adherent dressing to keep it from drying, rupturing, or getting infected.",
+  "xa": "نغطي الكيس بشاش معقم مبلل بمحلول ملحي عشان ما ينشف أو يتلوث."
+ },
+ "2020": {
+  "x": "After pacemaker insertion, mild dyspnea may signal lead displacement or pneumothorax, so the nurse closely monitors pacemaker function and the patient's status.",
+  "xa": "بعد تركيب منظم القلب نراقب عمله (pacemaker function) لأن ضيق النفس ممكن يدل على مشكلة فيه."
+ },
+ "2021": {
+  "x": "A penetrating wound lets air enter the pleural space through the chest wall, causing an open (sucking) pneumothorax.",
+  "xa": "الجرح النافذ بالصدر يدخل الهواء للغشاء البلوري ويسبب استرواح صدري مفتوح (open pneumothorax)."
+ },
+ "2023": {
+  "x": "Limiting protein reduces the build-up of nitrogen waste (urea) that failing kidneys cannot excrete.",
+  "xa": "في الفشل الكلوي نقلل البروتين عشان ما تتجمع الفضلات (urea) بالدم."
+ },
+ "2024": {
+  "x": "Crutch walking puts the body weight on the hands and arms, so weak forearm (and triceps) muscles make it unsafe.",
+  "xa": "المشي بالعكاز يعتمد على قوة الذراعين، فضعف الساعد يسبب مشكلة."
+ },
+ "2025": {
+  "x": "Streptococcal meningitis is bacterial and spreads by droplets, so droplet precautions are needed.",
+  "xa": "التهاب السحايا البكتيري ينتقل بالرذاذ فيحتاج عزل رذاذ (Droplet)."
+ },
+ "2026": {
+  "x": "Suctioning removes oxygen too; if hypoxia signs appear, the nurse oxygenates the patient before anything else.",
+  "xa": "الشفط يسحب الأكسجين، فإذا ظهرت أعراض نقص أكسجين نعطيه أكسجين أول شي."
+ },
+ "2027": {
+  "x": "TB spreads by airborne droplet nuclei, requiring airborne precautions with an N95 respirator.",
+  "xa": "السل ينتقل بالهواء فيحتاج عزل هوائي (Airborne) وكمامة N95."
+ },
+ "2031": {
+  "o": [
+   "Clean with saline only",
+   "Debridement of necrotic tissue and wound care as prescribed",
+   "Apply cold compress",
+   "Leave it open to air"
+  ],
+  "x": "Stage 3 wounds often contain dead tissue that must be removed and treated with prescribed moist wound care; simple cleaning or leaving it open is not enough.",
+  "xa": "قرحة المرحلة الثالثة تحتاج إزالة الأنسجة الميتة (debridement) وعناية بالجرح حسب الوصفة."
+ },
+ "2033": {
+  "q": "During neurological assessment of an adult patient, which tool is used to assess the level of consciousness?",
+  "x": "The Glasgow Coma Scale scores eye, verbal, and motor responses to measure level of consciousness.",
+  "xa": "مقياس غلاسكو (GCS) يقيس مستوى الوعي من خلال العين والكلام والحركة."
+ },
+ "2034": {
+  "x": "Knee-chest position increases systemic vascular resistance, pushing more blood to the lungs during a hypercyanotic (tet) spell.",
+  "xa": "وضعية الركبة للصدر (knee-chest) تزيد تدفق الدم للرئة وقت نوبة الزرقة في رباعية فالو."
+ },
+ "2035": {
+  "q": "What is the pre-operative position for an infant with tracheoesophageal fistula?",
+  "o": [
+   "Prone",
+   "Supine",
+   "Fowler's (head elevated about 30 degrees)",
+   "Trendelenburg"
+  ],
+  "a": 2,
+  "x": "Before surgery, an infant with TEF is kept with the head elevated (about 30 degrees) to reduce reflux of stomach contents into the lungs.",
+  "xa": "الرضيع اللي عنده ناسور مريئي رغامي (TEF) نرفع راسه حوالي 30 درجة عشان ما يستنشق إفرازات المعدة."
+ },
+ "2041": {
+  "x": "Left lateral (Sims) position follows the natural curve of the sigmoid colon and eases insertion of the scope.",
+  "xa": "في منظار الأمعاء السفلي نخلي المريض على جنبه الأيسر (left lateral) لأنها تسهل دخول المنظار."
+ },
+ "2043": {
+  "x": "Hand hygiene must be done immediately after removing PPE because hands can be contaminated during removal.",
+  "xa": "بعد خلع أدوات الوقاية نغسل اليدين فوراً لأنها ممكن تتلوث أثناء الخلع."
+ },
+ "2044": {
+  "x": "Keeping the head of the bed well elevated during tube feeding reduces the risk of reflux and aspiration.",
+  "xa": "أثناء التغذية بالأنبوب نرفع راس السرير عشان نمنع الارتجاع والاستنشاق."
+ },
+ "2045": {
+  "x": "Semi-Fowler's with knees flexed relaxes the abdominal wall, reducing strain on the incision and pain.",
+  "xa": "نصف الجلوس مع ثني الركب يرخي عضلات البطن ويخفف ألم الجرح."
+ },
+ "2049": {
+  "x": "Sleeve gastrectomy reduces intrinsic factor and stomach acid, so lifelong B12 supplementation is needed.",
+  "xa": "بعد تكميم المعدة يقل امتصاص فيتامين B12 فلازم يأخذه مدى الحياة."
+ },
+ "2051": {
+  "x": "Side rails as per policy, non-slip footwear, and a low, locked bed together reduce post-op fall risk.",
+  "xa": "كل الإجراءات تقلل خطر السقوط: الحواجز، الحذاء المانع للانزلاق، والسرير المنخفض المقفول."
+ },
+ "2052": {
+  "x": "Post-op positioning depends on the surgery and orders; semi-Fowler's is commonly used to ease breathing.",
+  "xa": "وضعية المريض بعد العملية تعتمد على نوعها، وغالباً نصف جلوس."
+ },
+ "2053": {
+  "x": "Prone or side-lying positions keep pressure off the operative area after hemorrhoidectomy.",
+  "xa": "بعد عملية البواسير يكون على بطنه أو جنبه عشان ما يضغط على مكان العملية."
+ },
+ "2054": {
+  "x": "Early ambulation, deep breathing, and wound care prevent complications such as DVT, pneumonia, and infection.",
+  "xa": "المشي بدري وتمارين التنفس العميق والعناية بالجرح تمنع المضاعفات."
+ },
+ "2056": {
+  "x": "Soft, cool, non-irritating foods like mashed potatoes are safe after tonsillectomy; hard, spicy, or hot foods can cause bleeding.",
+  "xa": "بعد استئصال اللوز ناكل أكل لين وبارد مثل البطاطس المهروسة، ونتجنب الأكل الحار والقاسي والساخن."
+ },
+ "2058": {
+  "x": "Side-lying or prone positioning lets blood and secretions drain from the mouth and prevents aspiration.",
+  "xa": "الوضعية على الجنب تخلي الدم والإفرازات تنزل من الفم وتمنع الاستنشاق (aspiration)."
+ },
+ "2059": {
+  "x": "Prone or side-lying with the head turned allows drainage of secretions until the child is fully awake.",
+  "xa": "بعد استئصال اللوز نخلي الطفل على بطنه أو جنبه وراسه ملفوف لتصريف الإفرازات."
+ },
+ "2060": {
+  "x": "Early after hip surgery the priority is monitoring vital signs and preventing complications like bleeding, dislocation, and DVT.",
+  "xa": "بعد عملية الورك الأهم مراقبة العلامات الحيوية ومنع المضاعفات مثل النزيف والجلطات."
+ },
+ "2062": {
+  "x": "If the cultural diet is not harmful, the nurse respects the family's practice and provides culturally sensitive care.",
+  "xa": "نحترم ثقافة الأسرة في أكل النفاس طالما ما فيه ضرر."
+ },
+ "2063": {
+  "x": "Knee-chest position during tet spells increases blood flow to the lungs and relieves cyanosis.",
+  "xa": "وضعية الركبة للصدر وقت نوبات الزرقة تزيد تدفق الدم للرئة في رباعية فالو."
+ },
+ "2069": {
+  "x": "Full-thickness tissue loss with exposed bone, tendon, or muscle defines a Stage 4 pressure injury.",
+  "xa": "إذا العظم أو العضلة ظاهرة فهي قرحة المرحلة الرابعة (Stage 4)."
+ },
+ "2071": {
+  "x": "Regular repositioning and pressure-relieving surfaces prevent pressure injuries; massaging bony prominences damages tissue.",
+  "xa": "نمنع قرح الفراش بتغيير الوضعية باستمرار واستخدام مراتب تخفف الضغط، وما ندلّك أماكن العظم."
+ },
+ "2072": {
+  "o": [
+   "Stage I",
+   "Stage II",
+   "Stage III",
+   "Stage IV"
+  ],
+  "x": "Stage I is intact red skin that does not blanch, Stage II is partial-thickness loss (blister/abrasion), Stage III exposes fat, and Stage IV exposes bone or muscle; pick the stage matching the image.",
+  "xa": "المرحلة الأولى احمرار، الثانية فقاعة أو خدش سطحي، الثالثة يبان الدهن، الرابعة يبان العظم أو العضل."
+ },
+ "2073": {
+  "q": "A pressure ulcer that extends through the epidermis and dermis into subcutaneous tissue is which stage?",
+  "x": "Damage through the epidermis and dermis into subcutaneous fat, without exposed bone or muscle, is Stage 3.",
+  "xa": "إذا الإصابة وصلت للنسيج تحت الجلد (الدهن) بدون عظم أو عضل فهي المرحلة الثالثة."
+ },
+ "2075": {
+  "x": "Screening programs find and treat cases early, which interrupts community transmission of TB.",
+  "xa": "برامج الفحص (screening) تكشف حالات السل بدري وتوقف انتشاره."
+ },
+ "2076": {
+  "o": [
+   "Apply sunscreen only when outside",
+   "Reapply sunscreen every 2 hours",
+   "Wear sunscreen only in summer",
+   "Avoid all outdoor activity"
+  ],
+  "x": "Sunscreen should be reapplied about every 2 hours and after swimming or sweating to stay effective.",
+  "xa": "لازم نعيد وضع واقي الشمس كل ساعتين تقريباً وبعد السباحة أو التعرق."
+ },
+ "2077": {
+  "x": "Hand washing is the most effective single measure for preventing the spread of infection.",
+  "xa": "غسل اليدين هو أهم وسيلة لمنع انتشار العدوى."
+ },
+ "2078": {
+  "x": "TB is inhaled, so primary infection mainly involves the lungs, though it can spread elsewhere.",
+  "xa": "السل يدخل عن طريق التنفس فيصيب الرئة بشكل رئيسي."
+ },
+ "2079": {
+  "q": "Primary purpose of the Glasgow Coma Scale?",
+  "o": [
+   "Assess level of consciousness",
+   "Measure pain intensity",
+   "Evaluate respiratory status",
+   "Assess reflexes"
+  ],
+  "x": "The Glasgow Coma Scale is used to assess level of consciousness through eye, verbal, and motor responses, not vital signs or pain.",
+  "xa": "مقياس غلاسكو (GCS) يقيس مستوى الوعي، مو العلامات الحيوية أو الألم."
+ },
+ "2080": {
+  "x": "Oliguria after surgery suggests hypovolemia or poor perfusion, a physiological threat that outranks infection risk or anxiety.",
+  "xa": "قلة البول بعد العملية تدل على نقص السوائل أو التروية وهذي أولوية على غيرها."
+ },
+ "2081": {
+  "x": "Pulmonary embolism causes sudden hypoxemia, so giving oxygen is the immediate priority.",
+  "xa": "في الجلطة الرئوية الأولوية إعطاء أكسجين لأن المريض يعاني نقص أكسجين مفاجئ."
+ }
+}
