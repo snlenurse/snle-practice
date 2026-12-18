@@ -1,0 +1,507 @@
+{
+ "2670": {
+  "x": "Tube feeding given through a nasogastric tube should be run slowly, because fast delivery distends the stomach and causes abdominal cramping, nausea, and diarrhea.",
+  "xa": "إعطاء الغذاء بسرعة عبر الأنبوب الأنفي المعدي (NGT) يسبب تقلصات بالبطن (abdominal cramps).",
+  "q": "Why should the nurse give a nasogastric tube feeding slowly?"
+ },
+ "2671": {
+  "x": "The patient's fear of dying, crying, and restlessness are defining features of anxiety, which is the diagnosis best matching the cues described.",
+  "xa": "خوف المريضة وبكاؤها وقولها إنها ستموت علامات القلق (Anxiety).",
+  "q": "A woman comes to the ER with severe vomiting that will not stop. She is anxious, crying, and says, \"I will die.\" What is the most appropriate nursing diagnosis?",
+  "o": [
+   "Anxiety",
+   "Disturbed body image",
+   "Impaired skin integrity",
+   "Social isolation"
+  ]
+ },
+ "2672": {
+  "x": "Isolation must be maintained to protect others from COVID-19; the nurse offers emotional support and alternatives such as a phone or video call while keeping her isolated.",
+  "xa": "مريضة COVID-19 تبقى في العزل مع دعمها نفسيًا وتهدئتها.",
+  "q": "A woman with COVID-19 receives a call that her husband is dying. What is the appropriate nursing action?"
+ },
+ "2676": {
+  "x": "Removing a soiled dressing only requires clean gloves; sterile gloves are needed only for applying the new dressing, so the nurse should be taught that clean gloves are enough for removal.",
+  "xa": "إزالة الضماد القديم تحتاج قفازات نظيفة (clean gloves) فقط، والمعقمة للضماد الجديد.",
+  "a": 1,
+  "q": "You observe a new nurse wearing sterile gloves to remove an old dressing, then changing gloves before applying the new dressing. What should you do?",
+  "o": [
+   "Praise the nurse for using sterile gloves for both steps",
+   "Tell the nurse that clean gloves are sufficient for removing the old dressing",
+   "Ignore it",
+   "Tell the nurse to rinse the wound with antiseptic spray instead"
+  ]
+ },
+ "2677": {
+  "x": "Full-thickness skin loss into subcutaneous fat without exposed bone, tendon, or muscle is a Stage 3 pressure ulcer; exposed bone or muscle would make it Stage 4.",
+  "xa": "فقدان كامل للجلد حتى الدهون بدون ظهور العظم = المرحلة الثالثة (Stage 3).",
+  "q": "A pressure ulcer shows full-thickness skin loss into the subcutaneous tissue, but no bone, tendon, or muscle is exposed. What is the stage?"
+ },
+ "2678": {
+  "x": "Active bleeding from an incision is abnormal and may signal hemorrhage, so the nurse documents it accurately and notifies the physician immediately rather than ignoring or delaying it.",
+  "xa": "النزيف من الجرح بعد العملية يُوثَّق ويُبلَّغ الطبيب فورًا.",
+  "q": "During a routine postoperative dressing change, the nurse observes active bleeding from the incision site when applying gentle pressure. What is the safest and most appropriate nursing response?"
+ },
+ "2681": {
+  "x": "In carbon monoxide poisoning, after giving oxygen the patient should be kept at rest and warm with a blanket to lower oxygen demand and prevent shock.",
+  "xa": "في التسمم بأول أكسيد الكربون (CO) بعد الأكسجين نُدفّئ المريض ونريحه.",
+  "q": "A patient inhaled carbon monoxide. You gave oxygen as the first step. What is the second step?"
+ },
+ "2682": {
+  "x": "Lying on the right side after a liver biopsy presses the liver against the chest wall, compressing the puncture site and reducing bleeding.",
+  "xa": "بعد خزعة الكبد (liver biopsy) ينام المريض على الجانب الأيمن لمنع النزيف.",
+  "q": "What is the best position for a client immediately after a liver biopsy?"
+ },
+ "2683": {
+  "x": "Cirrhosis patients need a high-calorie, high-carbohydrate diet for energy and to spare protein; protein is not routinely restricted and is limited only if hepatic encephalopathy develops.",
+  "xa": "مريض تليف الكبد (cirrhosis) يحتاج غذاء عالي الكربوهيدرات والسعرات، ويُقلَّل البروتين فقط مع اعتلال الدماغ الكبدي.",
+  "a": 2,
+  "q": "What is the appropriate diet for a patient with liver cirrhosis?"
+ },
+ "2685": {
+  "x": "Repeated bruising in an elderly patient points to falls, so the nurse makes the environment safe by clearing clutter and providing a night light; restraints and blaming are inappropriate.",
+  "xa": "لمنع السقوط عند كبار السن نرتب الغرفة ونوفر إضاءة ليلية (night light).",
+  "q": "An elderly patient has bruises and multiple injuries. The caregiver denies that the patient has fallen. What is the nurse's best response?",
+  "o": [
+   "Restrain the patient",
+   "Blame the patient for the injuries",
+   "Tell the caregiver the cause is cognitive impairment",
+   "Arrange the room and provide a night light"
+  ]
+ },
+ "2686": {
+  "x": "COVID-19 typically presents with fever, cough, and shortness of breath; rash, severe abdominal pain, or tingling are not its main features.",
+  "xa": "أعراض COVID-19 الرئيسية: حرارة وكحة وضيق تنفس.",
+  "q": "What are the signs and symptoms of COVID-19 infection?"
+ },
+ "2687": {
+  "x": "COPD exacerbation is treated with bronchodilators, corticosteroids, and controlled low-flow oxygen; high-flow oxygen can depress the respiratory drive and lying flat worsens breathing.",
+  "xa": "نوبة COPD تُعالج بموسعات الشعب والكورتيزون وأكسجين محكوم (controlled O2).",
+  "q": "A patient with chronic obstructive pulmonary disease (COPD) has an acute exacerbation. What is the priority nursing intervention?"
+ },
+ "2688": {
+  "x": "Pain on flexing and internally rotating the right hip is the obturator sign of appendicitis; Rovsing is pain on pressing the left side, and Murphy's sign relates to the gallbladder.",
+  "xa": "ألم عند ثني ولف مفصل الورك الأيمن = علامة السدادة (Obturator sign) في الزائدة.",
+  "q": "In a patient with appendicitis, the nurse flexes the right leg and rotates the hip, and the patient has pain. What is this sign?",
+  "o": [
+   "Blumberg sign",
+   "Obturator sign",
+   "Murphy's sign",
+   "Rovsing sign"
+  ]
+ },
+ "2690": {
+  "x": "Sitting upright with the chin slightly tucked forward helps close the airway during swallowing and lowers aspiration risk in stroke patients with dysphagia.",
+  "xa": "مريض الجلطة مع صعوبة البلع يجلس معتدلًا (Fowler) مع ثني الرأس للأمام قليلًا.",
+  "q": "What is the recommended position for a patient recovering from a stroke who has dysphagia (difficulty swallowing)?"
+ },
+ "2691": {
+  "x": "The exit site of a new peritoneal dialysis catheter is a major entry point for organisms, so monitoring for infection is the priority; showering is avoided until the site heals.",
+  "xa": "أهم شيء مع قسطرة الغسيل البريتوني الجديدة مراقبة علامات العدوى عند مخرجها.",
+  "q": "What is the primary nursing intervention for a patient with a new peritoneal dialysis catheter?"
+ },
+ "2692": {
+  "x": "Hiding her face, avoiding others, and not caring for the wound because she does not want to be seen reflect social isolation.",
+  "xa": "تغطية الوجه وتجنب الناس يدل على العزلة الاجتماعية (Social isolation).",
+  "q": "A woman with a facial wound after an accident covers her face completely and asks to be seen by a female doctor. The wound is red, swollen, with pus points. She has not washed her face since the accident and keeps it covered because she does not want anyone to see it. What is the most appropriate nursing diagnosis?",
+  "o": [
+   "Hopelessness",
+   "Social isolation",
+   "Anxiety",
+   "Powerlessness"
+  ]
+ },
+ "2693": {
+  "x": "COPD patients with chronic CO2 retention are kept at SpO2 88–92% to correct hypoxemia without suppressing their hypoxic drive to breathe.",
+  "xa": "تشبع الأكسجين المستهدف لمريض COPD هو 88–92%.",
+  "q": "A patient with COPD is admitted with difficulty breathing and says, \"I need more oxygen.\" The nurse should keep the oxygen saturation at:"
+ },
+ "2694": {
+  "x": "Full-thickness tissue loss extending into the subcutaneous tissue without exposed bone or muscle is Stage 3.",
+  "xa": "وصول القرحة إلى النسيج تحت الجلد = المرحلة الثالثة (Stage 3).",
+  "q": "An elderly patient bedridden for 1 month develops a pressure ulcer on the left trochanter that extends into the subcutaneous tissue. What is the stage?"
+ },
+ "2695": {
+  "x": "Acute tubular necrosis, usually from ischemia or nephrotoxic drugs, is the most common intrinsic cause of AKI in hospitalized patients.",
+  "xa": "أشهر سبب للفشل الكلوي الحاد بالمستشفى هو نخر الأنابيب الحاد (ATN).",
+  "q": "What is the most common cause of acute kidney injury (AKI) in hospitalized patients?"
+ },
+ "2696": {
+  "x": "Bow legs and frontal bossing suggest rickets, and the chest X-ray shows a rachitic rosary from enlarged costochondral junctions.",
+  "xa": "الكساح (rickets) يظهر في صدر الطفل كمسبحة الكساح (rachitic rosary).",
+  "q": "A 3-year-old has bow legs and frontal bossing. What chest X-ray finding would be expected?"
+ },
+ "2697": {
+  "x": "A prolapsed stoma may be gently reduced with a cool compress to decrease swelling, and the physician must be notified; forceful pushing or walking can cause injury.",
+  "xa": "تدلي الفغرة (stoma prolapse): دفع لطيف وكمادة باردة وإبلاغ الطبيب.",
+  "q": "A patient with a new colostomy has a prolapsed stoma. What is the primary nursing intervention?"
+ },
+ "2698": {
+  "x": "Appendectomy is done with the patient supine, giving access to the right lower abdomen.",
+  "xa": "وضعية عملية الزائدة هي الاستلقاء على الظهر (Supine).",
+  "q": "What is the typical surgical position for an appendectomy?"
+ },
+ "2699": {
+  "x": "The enema bag is hung about 30–45 cm (12–18 inches) above the anus so gravity gives a gentle flow; too high causes rapid flow, cramping, and bowel injury.",
+  "xa": "كيس الحقنة الشرجية (enema) يُعلّق 30–45 سم فوق فتحة الشرج.",
+  "q": "At what height should the nurse place the enema bag for an adult patient?",
+  "o": [
+   "Below the patient's level",
+   "At the same level as the patient",
+   "30–45 cm above the anus",
+   "150 cm above the anus"
+  ]
+ },
+ "2700": {
+  "x": "A newborn's first stool, meconium, is thick, sticky, and greenish-black (tarry); clay-colored stool suggests biliary obstruction and bloody stool is abnormal.",
+  "xa": "أول براز للمولود (meconium) أسود لزج.",
+  "q": "During the first 24 hours of life, what are the expected characteristics of a healthy neonate's first bowel movement?"
+ },
+ "2701": {
+  "x": "Monitoring the abdominal wound for infection (redness, swelling, drainage, fever) is the key nursing priority; dressing frequency and antibiotics depend on orders.",
+  "xa": "أهم تدخل لجرح البطن مراقبة علامات العدوى.",
+  "q": "What is the most important nursing intervention for a patient with an abdominal wound?"
+ },
+ "2702": {
+  "x": "An unstable client with a history of falls who cannot safely bear weight should be moved with a mechanical lift to protect both client and staff.",
+  "xa": "المريض غير المستقر والمعرض للسقوط يُنقل بالرافعة الميكانيكية (mechanical lift).",
+  "q": "A rehabilitation nurse is helping an unstable elderly client with a history of falls transfer from bed to chair. Which equipment should the nurse use for safe transfer?"
+ },
+ "2703": {
+  "x": "RSV spreads by direct contact and contaminated surfaces, so contact precautions with gown and gloves are required.",
+  "xa": "فيروس RSV يحتاج عزل تلامسي (Contact).",
+  "q": "A pediatric patient is diagnosed with respiratory syncytial virus (RSV). Which transmission precautions should the nurse initiate?"
+ },
+ "2704": {
+  "x": "After lower-limb amputation the knee should be kept extended to prevent flexion contractures; crossing legs, abducting, or flexing the stump promotes contractures.",
+  "xa": "بعد البتر نُبقي الركبة ممدودة (extension) لمنع التيبس.",
+  "q": "A patient with a below-knee amputation is fitted with a prosthetic limb and begins physical therapy. Which resting position is most beneficial?",
+  "o": [
+   "Sitting with legs crossed",
+   "Abduction of the residual limb",
+   "Knee flexion when sitting in a chair",
+   "Knee extension when in bed"
+  ]
+ },
+ "2705": {
+  "x": "Active range-of-motion exercises use muscle contraction to push venous blood back and prevent stasis; pillows under the knees and fluid restriction increase clot risk.",
+  "xa": "تمارين الحركة النشطة (active ROM) تمنع جلطة الساق (DVT).",
+  "q": "A client on strict bed rest is at risk for deep vein thrombosis (DVT) and pulmonary embolism (PE). Which nursing action is most helpful to prevent these?"
+ },
+ "2707": {
+  "x": "For a child at high aspiration risk, a prone (or side-lying) position lets secretions drain out of the mouth instead of pooling in the airway.",
+  "xa": "الطفل المعرض للشفط (aspiration) ينام على بطنه أو جانبه لتصريف الإفرازات.",
+  "q": "A child with a chronic neurological condition that greatly increases aspiration risk is cared for at home. Which position is recommended during sleep to reduce this risk?"
+ },
+ "2708": {
+  "x": "Heavy bright red lochia after delivery suggests possible uterine atony, so the fundus height, firmness, and position must be assessed first.",
+  "xa": "النزيف الأحمر الغزير بعد الولادة يحتاج تقييم حجم الرحم ووضعه (fundus).",
+  "q": "A postpartum client has heavy, bright red lochia rubra. Which of the following needs further evaluation?",
+  "o": [
+   "Amount and frequency of breastfeeding",
+   "Hydration level",
+   "Activity, exercise, and rest periods",
+   "Uterine size and position"
+  ]
+ },
+ "2710": {
+  "x": "When an NGT stops draining, the nurse first checks for simple causes like kinked tubing or patient position before flushing; increasing suction or reinserting is not a first step.",
+  "xa": "إذا توقف تصريف أنبوب المعدة نتأكد أولًا من عدم وجود التواء بالأنبوب ونعدّل وضعية المريض.",
+  "q": "A patient with a nasogastric tube (NGT) on suction suddenly stops draining. What is the first nursing action?"
+ },
+ "2711": {
+  "x": "Before discharge with a new colostomy, the client must learn stoma care to manage safely at home, making knowledge deficit the priority.",
+  "xa": "قبل الخروج مع فغرة جديدة (colostomy) الأولوية تعليم المريض العناية بها.",
+  "q": "A client with a new colostomy is preparing for discharge. Which nursing diagnosis has the highest priority at this time?"
+ },
+ "2712": {
+  "x": "Bland, low-fiber foods such as the BRAT diet are easy to digest and help firm stool; high-fiber and fatty foods worsen diarrhea.",
+  "xa": "في الإسهال ننصح بغذاء خفيف مثل BRAT.",
+  "q": "What type of diet is recommended for a patient with diarrhea?",
+  "o": [
+   "High-fiber diet",
+   "High-protein diet",
+   "Bland diet (BRAT: banana, rice, applesauce, toast)",
+   "Fatty diet"
+  ]
+ },
+ "2713": {
+  "x": "Urine specimens from a catheter are aspirated aseptically from the sampling port on the tubing, not from the bag where urine is stagnant and contaminated.",
+  "xa": "عينة البول من القسطرة تؤخذ من فتحة العينات على الأنبوب (sampling port).",
+  "q": "From where should a urine sample be collected in a patient with an indwelling urinary catheter?"
+ },
+ "2714": {
+  "x": "Oxygen in COPD is given at low flow to relieve hypoxemia while keeping SpO2 around 88–92%, avoiding suppression of the hypoxic drive.",
+  "xa": "الأكسجين لمريض COPD لعلاج نقص الأكسجين مع تشبع 88–92%.",
+  "q": "Why is oxygen therapy given to COPD patients?",
+  "o": [
+   "To relieve hypoxemia while keeping SpO2 at 88–92%",
+   "To maintain hypocapnia",
+   "To prevent cyanosis only",
+   "To treat pulmonary embolism"
+  ]
+ },
+ "2716": {
+  "x": "Routine blood draws on a client with no known infection require standard precautions, which apply to all blood and body fluids.",
+  "xa": "سحب الدم يحتاج احتياطات قياسية (Standard).",
+  "q": "A phlebotomist is drawing blood for routine labs from a client with no known infections. Which precaution level should be used?"
+ },
+ "2717": {
+  "x": "After vein ligation and stripping, elastic compression stockings reduce swelling and support venous return; early ambulation is encouraged, not bed rest.",
+  "xa": "بعد ربط وسحب الدوالي يلبس المريض جوارب ضاغطة (elastic stockings).",
+  "q": "A nurse is completing a preoperative assessment for a patient scheduled for vein ligation and stripping. Which is included in the postoperative plan of care?"
+ },
+ "2718": {
+  "x": "Burns cause a hypermetabolic state and protein loss, so a high-protein, high-calorie diet supports healing.",
+  "xa": "مريض الحروق يحتاج غذاء عالي البروتين والسعرات.",
+  "q": "What is the most appropriate diet for a patient with burns?"
+ },
+ "2719": {
+  "x": "If a tracheostomy tube dislodges, the nurse first keeps the airway open by grasping the retention sutures (or using a hemostat) to spread the stoma, then reinserts the tube.",
+  "xa": "عند خروج أنبوب القصبة نفتح الفتحة بخيوط التثبيت (retention sutures) أولًا.",
+  "q": "While changing the tapes on a tracheostomy tube, the client coughs and the tube is dislodged. What is the initial nursing action?"
+ },
+ "2720": {
+  "x": "A shortened, externally rotated leg with pain on movement is the classic sign of a hip fracture on that side.",
+  "xa": "قِصَر الساق ودورانها للخارج = كسر الورك (hip fracture).",
+  "q": "After a fall, a client has a left leg that is shorter and externally rotated compared with the right, with pain on movement. Which diagnosis is most likely?"
+ },
+ "2721": {
+  "x": "Methenamine works only in acidic urine, and milk and dairy products alkalinize urine, so they are limited to keep the urine acidic.",
+  "xa": "دواء methenamine يحتاج بول حمضي، والحليب يجعل البول قلويًا.",
+  "q": "A 78-year-old woman with recurrent urinary tract infections is prescribed methenamine mandelate. The nurse advises her to remove milk from her diet. What is the primary purpose of this advice?"
+ },
+ "2722": {
+  "x": "In hypovolemic shock, low blood volume causes hypotension, and the heart compensates with tachycardia.",
+  "xa": "الصدمة بنقص الحجم (hypovolemic shock): ضغط منخفض ونبض سريع.",
+  "q": "A patient is in hypovolemic shock. Which vital signs would the nurse expect?"
+ },
+ "2723": {
+  "x": "Stage 2 ulcers heal best in a moist environment, so a transparent film or hydrocolloid dressing is used; debridement is not needed.",
+  "xa": "قرحة المرحلة الثانية تُغطى بضماد هيدروكولويد أو شفاف (hydrocolloid).",
+  "q": "What is the primary nursing intervention for a Stage 2 pressure injury?"
+ },
+ "2724": {
+  "x": "The tailor (cross-legged) position stretches the inner thighs and relieves back strain, making it useful for pregnant women with back pain.",
+  "xa": "وضعية الخياط (tailor position) مفيدة للحامل التي تعاني ألم الظهر.",
+  "q": "Tailor position is suitable for which patient?"
+ },
+ "2725": {
+  "x": "Severe vomiting and diarrhea cause rapid fluid loss, so fluid volume deficit is the priority diagnosis.",
+  "xa": "القيء والإسهال الشديد = نقص حجم السوائل (Fluid volume deficit).",
+  "q": "A patient comes to the ER with severe vomiting and diarrhea. What is the priority nursing diagnosis?"
+ },
+ "2726": {
+  "x": "Clean wounds are surgical wounds made under sterile conditions without entering infected areas, while contaminated wounds carry a high bacterial load or foreign material, often from trauma.",
+  "xa": "الجرح النظيف يُعمل بظروف معقمة، والملوث فيه بكتيريا أو أجسام غريبة.",
+  "q": "What is the primary difference between a clean wound and a contaminated wound?"
+ },
+ "2728": {
+  "x": "Unsafe practice by colleagues should be reported through the chain of command to the unit manager; public confrontation or ignoring it is inappropriate.",
+  "xa": "إذا لاحظت ممارسة غير معقمة من الزملاء أبلغ مديرة القسم.",
+  "q": "A nurse observes that other nurses on the surgical ward are not consistently using aseptic technique. What is the most appropriate action?"
+ },
+ "2730": {
+  "x": "Formula (bottle) feeding is a risk factor for otitis media, while breastfeeding and upright feeding are protective.",
+  "xa": "الرضاعة الصناعية (formula) تزيد خطر التهاب الأذن الوسطى.",
+  "q": "What is a risk factor for otitis media?",
+  "o": [
+   "Breastfeeding",
+   "Bottle-feeding in an upright position",
+   "Formula feeding",
+   "Sitting the infant upright during feeds"
+  ]
+ },
+ "2731": {
+  "x": "Intact skin with non-blanchable redness is a Stage 1 pressure ulcer.",
+  "xa": "جلد سليم مع احمرار لا يبيضّ = المرحلة الأولى (Stage 1).",
+  "q": "What does a pressure ulcer with intact skin but non-blanchable redness signify?"
+ },
+ "2732": {
+  "x": "After appendectomy, especially if perforated, monitoring for signs of infection such as fever and wound changes is the priority to detect peritonitis or abscess early.",
+  "xa": "بعد عملية الزائدة الأولوية مراقبة علامات العدوى.",
+  "q": "A nurse is caring for a patient after an appendectomy. What is the priority assessment?"
+ },
+ "2733": {
+  "x": "Acute glomerulonephritis causes fluid retention, edema, and hypertension, so fluids and sodium are restricted; high sodium, potassium, or protein is avoided.",
+  "xa": "التهاب الكبيبات الحاد (glomerulonephritis) يحتاج تقليل السوائل والملح.",
+  "q": "A patient with acute glomerulonephritis is on an appropriate diet. Which dietary practice should the nurse approve?"
+ },
+ "2735": {
+  "x": "Corticosteroids such as dexamethasone reduce cerebral edema around brain tumors before and after craniotomy.",
+  "xa": "الكورتيزون (dexamethasone) يقلل وذمة الدماغ قبل وبعد فتح الجمجمة.",
+  "q": "A client with a brain tumor is being prepared for elective craniotomy. Which medication should the nurse anticipate to reduce the risk of postoperative cerebral edema?"
+ },
+ "2736": {
+  "x": "Keeping the knee extended with the foot dorsiflexed (e.g., using a footboard) prevents foot drop and knee contractures in a bedridden patient.",
+  "xa": "لمنع هبوط القدم (foot drop) نمد الركبة ونثني القدم للأعلى (dorsiflexion).",
+  "q": "To prevent foot drop and contractures in a bedridden patient, which position is most appropriate?",
+  "o": [
+   "Knee extended with the foot dorsiflexed",
+   "Right lateral recumbent",
+   "Trendelenburg",
+   "Prone"
+  ]
+ },
+ "2737": {
+  "x": "Corticosteroids in asthma reduce airway inflammation and swelling; they do not directly dilate the bronchi.",
+  "xa": "الكورتيزون في الربو يقلل التهاب وتورم مجرى الهواء.",
+  "q": "What is the primary goal of giving corticosteroids to a patient with asthma?"
+ },
+ "2738": {
+  "x": "Placing the child on the left side or upright helps keep stomach contents from refluxing and reduces aspiration when gastric emptying is poor.",
+  "xa": "الطفل مع عدم تحمل الأكل يوضع على الجانب الأيسر أو جالسًا لتقليل الشفط.",
+  "q": "A child has feeding intolerance and poor gastric emptying. What is the proper position?"
+ },
+ "2739": {
+  "x": "Chest pain in acute MI is treated promptly with oxygen as needed, nitrates, aspirin, and morphine to improve oxygen supply and reduce cardiac workload.",
+  "xa": "ألم الجلطة القلبية يُعالج فورًا بـ MONA (أكسجين، نترات، أسبرين، مورفين).",
+  "q": "What is the most important nursing intervention for a patient with acute myocardial infarction (MI) experiencing chest pain?"
+ },
+ "2740": {
+  "x": "Fat stimulates gallbladder contraction and triggers pain, so a low-fat diet is recommended in cholecystitis.",
+  "xa": "التهاب المرارة (cholecystitis) يحتاج غذاء قليل الدهون.",
+  "q": "What is the most appropriate diet for a patient with cholecystitis?"
+ },
+ "2741": {
+  "x": "Restlessness and vital-sign changes in a high spinal cord injury suggest autonomic dysreflexia, most often caused by bladder distension, so the bladder is checked first.",
+  "xa": "في إصابة الحبل الشوكي العالية نفحص المثانة أولًا لأن امتلاءها يسبب autonomic dysreflexia.",
+  "q": "A patient with a T1 spinal cord injury is restless, agitated, and showing changes in vital signs. What is the most appropriate initial nursing action?",
+  "o": [
+   "Check for a headache",
+   "Check the bladder for distention",
+   "Administer pain medication",
+   "Administer oxygen"
+  ]
+ },
+ "2744": {
+  "x": "A gait (transfer) belt lets the nurse steady and support an unsteady patient while walking and prevents falls.",
+  "xa": "المريض غير المتزن يُساعد في المشي بحزام النقل (gait belt).",
+  "q": "A 72-year-old unsteady patient asks for help getting up to walk. The nurse asks him to wait while she gets a transfer device. Which device is most appropriate?",
+  "o": [
+   "Gait belt",
+   "Walker",
+   "Wheelchair",
+   "Crutches"
+  ]
+ },
+ "2745": {
+  "x": "Tearfulness and avoiding looking at a normally healing incision show difficulty accepting a change in appearance, which is disturbed body image.",
+  "xa": "تجنب النظر للجرح والبكاء = اضطراب صورة الجسد (Disturbed body image).",
+  "q": "A postoperative client is tearful and avoids looking at the surgical incision, with no pain and normal wound healing. Which nursing diagnosis fits best?"
+ },
+ "2747": {
+  "x": "Telemetry continuously records the heart's electrical activity to detect arrhythmias; it does not diagnose MI or measure CVP.",
+  "xa": "المراقبة القلبية (telemetry) لمتابعة نشاط القلب الكهربائي واكتشاف اضطراب النظم.",
+  "q": "What is the primary purpose of telemetry monitoring?",
+  "o": [
+   "To check vital signs every hour",
+   "To continuously monitor the heart's electrical activity for arrhythmias",
+   "To measure central venous pressure",
+   "To diagnose a heart attack"
+  ]
+ },
+ "2748": {
+  "x": "Drawing blood involves contact with blood, which is covered by standard precautions for all patients.",
+  "xa": "سحب الدم يحتاج احتياطات قياسية (Standard precautions).",
+  "q": "A nurse draws a blood sample. Which precautions are necessary?"
+ },
+ "2749": {
+  "x": "TB airborne isolation is stopped only after three consecutive negative sputum smears on separate days along with clinical improvement on therapy.",
+  "xa": "يُوقف عزل السل (TB) بعد 3 عينات بلغم سلبية في أيام مختلفة.",
+  "q": "A patient with tuberculosis (TB) is on airborne precautions. What is the primary criterion for discontinuing isolation?"
+ },
+ "2750": {
+  "x": "The nurse first covers the infected wound with a sterile dressing to contain drainage and prevent MRSA spread, then reports for prescribed treatment; antibiotics need an order.",
+  "xa": "أول إجراء لجرح ملوث بـ MRSA تغطيته بضماد معقم ثم إبلاغ الطبيب.",
+  "q": "While changing a postoperative dressing, a nurse notes yellow drainage, redness, and a positive MRSA culture. The client is stable. What is the nurse's first action?"
+ },
+ "2751": {
+  "x": "After washing the site, a needle-stick injury must be reported to the supervisor immediately so post-exposure assessment and prophylaxis can start quickly.",
+  "xa": "وخز الإبرة يُبلَّغ عنه فورًا للمشرف بعد غسل المكان.",
+  "q": "After a needle-stick injury from a patient in isolation, what should the nurse do?"
+ },
+ "2752": {
+  "x": "The Saudi schedule gives hepatitis B vaccine at birth, then at 2, 4, and 6 months.",
+  "xa": "لقاح التهاب الكبد B في السعودية: عند الولادة ثم 2 و4 و6 أشهر.",
+  "q": "According to the Saudi national immunization schedule, when are hepatitis B vaccine doses given to infants?"
+ },
+ "2753": {
+  "x": "Patients with cognitive impairment often cannot use self-report scales, so a behavioral tool designed for dementia such as PAINAD is used; FLACC is for young children.",
+  "xa": "لتقييم الألم عند كبير السن مع ضعف إدراكي نستخدم مقياس سلوكي مثل PAINAD.",
+  "a": 0,
+  "q": "An elderly patient's wife reports that he has cognitive impairment. What pain assessment tool or action is most appropriate?",
+  "o": [
+   "Use a behavioral pain scale designed for dementia (e.g., PAINAD)",
+   "Refer to a geriatric specialist",
+   "Use the numeric pain scale",
+   "Ask the wife to rate his pain"
+  ]
+ },
+ "2754": {
+  "x": "Bacterial meningitis (e.g., meningococcal) spreads by respiratory droplets, so droplet precautions start immediately.",
+  "xa": "التهاب السحايا البكتيري يحتاج عزل رذاذي (Droplet).",
+  "q": "A patient is admitted with suspected bacterial meningitis. What is the primary isolation measure the nurse must implement immediately?"
+ },
+ "2755": {
+  "x": "Opioid-induced respiratory depression with hypoxemia is reversed with naloxone; flumazenil reverses benzodiazepines.",
+  "xa": "تثبيط التنفس من المورفين يُعالج بـ Naloxone (Narcan).",
+  "q": "A postoperative client receiving opioid analgesia is difficult to arouse, with slow shallow respirations and an oxygen saturation of 86% on nasal cannula oxygen. Which medication should the nurse administer immediately?"
+ },
+ "2756": {
+  "x": "Absence of menses for 3 months or more in a woman who previously had regular cycles is secondary amenorrhea, often caused by heavy exercise and low body fat.",
+  "xa": "انقطاع الدورة بعد أن كانت منتظمة = انقطاع طمث ثانوي (secondary amenorrhea).",
+  "q": "A 30-year-old woman with previously regular 28-day cycles has not had a period for 5 months. She reports heavy exercise and a controlled diet. What is this condition?"
+ },
+ "2757": {
+  "x": "Sudden shortness of breath and coughing after hip replacement suggests pulmonary embolism, a life-threatening emergency that takes priority over calf pain alone.",
+  "xa": "ضيق التنفس المفاجئ بعد تغيير المفصل علامة جلطة رئوية (PE) وتحتاج تدخل فوري.",
+  "q": "On the second day after hip replacement surgery, the nurse reviews four findings. Which requires immediate attention?"
+ },
+ "2758": {
+  "x": "After supratentorial craniotomy the head is elevated 30–45 degrees to promote venous drainage and lower ICP; flat, prone, or Trendelenburg positions raise ICP.",
+  "xa": "بعد فتح الجمجمة فوق الخيمة يُرفع الرأس 30–45 درجة.",
+  "q": "Immediately after a supratentorial craniotomy, what is the priority position to prevent increased intracranial pressure (ICP)?"
+ },
+ "2759": {
+  "x": "After tonsillectomy the child is placed side-lying or prone so blood and secretions drain from the mouth, protecting the airway.",
+  "xa": "بعد استئصال اللوزتين يوضع الطفل على جانبه أو بطنه لتصريف الإفرازات.",
+  "q": "After a tonsillectomy, a child is transferred to the recovery unit. What is the most appropriate initial position?"
+ },
+ "2761": {
+  "x": "For suspected DVT, elevate the limb to reduce swelling and give anticoagulants as ordered; massage, heat without order, or walking may dislodge the clot.",
+  "xa": "جلطة الساق (DVT): رفع الطرف وإعطاء مضادات التخثر، وممنوع التدليك.",
+  "q": "What is the primary nursing intervention for a patient with suspected deep vein thrombosis (DVT)?"
+ },
+ "2762": {
+  "x": "A confirmed highly contagious disease requires immediately isolating the patient and applying the specific transmission precautions to protect others.",
+  "xa": "المرض المعدي جدًا يحتاج عزل المريض فورًا وتطبيق احتياطات العدوى المناسبة.",
+  "q": "Laboratory cultures confirm that an inpatient has a highly contagious infectious disease. What is the priority action for the infection control nurse?"
+ },
+ "2763": {
+  "x": "TB spreads by airborne droplet nuclei, requiring airborne isolation in a negative-pressure room with N95 respirators.",
+  "xa": "السل (TB) يحتاج عزل هوائي (Airborne).",
+  "q": "What type of isolation is appropriate for a patient with tuberculosis (TB)?"
+ },
+ "2767": {
+  "x": "Surgery in short bowel syndrome aims to preserve as much bowel length as possible; nutrition, intestinal adaptation, and complication prevention are goals of the ongoing medical management.",
+  "xa": "هدف الجراحة في متلازمة الأمعاء القصيرة الحفاظ على أطول جزء ممكن من الأمعاء.",
+  "q": "In an infant with short bowel syndrome, what is the main purpose of the surgical intervention?",
+  "o": [
+   "To preserve as much bowel length as possible",
+   "To maintain optimum nutritional status and growth",
+   "To stimulate intestinal adaptation with enteral feeding",
+   "To minimize complications related to the disease"
+  ]
+ },
+ "2768": {
+  "x": "Bacterial meningitis requires droplet precautions until at least 24 hours of effective antibiotic therapy.",
+  "xa": "التهاب السحايا البكتيري = عزل رذاذي (Droplet).",
+  "q": "A client with suspected bacterial meningitis has fever, headache, and nuchal rigidity. Which type of isolation is appropriate?"
+ },
+ "2770": {
+  "x": "In adults, chronic blood loss (e.g., GI bleeding or heavy menses) is the most common cause of iron deficiency anemia; B12 and folate deficiency cause megaloblastic anemia.",
+  "xa": "أشهر سبب لفقر الدم بنقص الحديد هو فقدان الدم المزمن.",
+  "q": "What is the most common cause of iron deficiency anemia?"
+ }
+}

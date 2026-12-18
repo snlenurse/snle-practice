@@ -1,0 +1,579 @@
+{
+ "3119": {
+  "x": "Nystagmus, hallucinations and oliguria (renal impairment) appear when lithium levels are very high (above about 2 mEq/L), which is severe toxicity; mild toxicity causes only GI upset and fine tremor.",
+  "xa": "الرأرأة (nystagmus) والهلوسة وقلة البول تدل على تسمم شديد بالليثيوم (severe lithium toxicity).",
+  "q": "A patient on lithium carbonate complains of nystagmus, visual hallucinations and oliguria. Which drug-related complication do these symptoms best indicate?"
+ },
+ "3120": {
+  "x": "Long-term or excessive thyroid hormone replacement (levothyroxine) speeds bone turnover and lowers bone density; statins, antihypertensives and cholesterol absorption inhibitors do not cause osteoporosis.",
+  "xa": "زيادة هرمون الغدة الدرقية الصناعي (levothyroxine) تقلل كثافة العظام.",
+  "q": "A 60-year-old woman with hypertension, hypothyroidism and high cholesterol takes a daily tablet for each problem. A routine DEXA scan shows decreased bone density. Which medication most likely contributed to this result?"
+ },
+ "3125": {
+  "x": "1 g equals 1000 mg, so four 250 mg tablets give the ordered dose; there is no need to call the doctor or delay the medication.",
+  "xa": "1 جرام = 1000 ملغ، يعني نعطي 4 حبات من 250 ملغ."
+ },
+ "3127": {
+  "x": "For a telephone order the nurse writes it down and reads it back to the doctor to confirm it, ideally with a second RN listening as witness; this prevents transcription errors.",
+  "xa": "الأمر الهاتفي (telephone order) يُكتب ويُعاد قراءته للطبيب (read back) بحضور ممرضة ثانية كشاهد.",
+  "q": "A patient with a hip fracture complains of severe pain and no analgesic is ordered. The nurse calls the orthopedic doctor and receives a telephone medication order. What is the most appropriate action to ensure the order is taken correctly?",
+  "o": [
+   "Write down the order and get the pharmacy to supply it",
+   "Write down the order and get the medication immediately with another registered nurse",
+   "Have another registered nurse witness, write down the order and read it back to the doctor",
+   "Write down the order and have the doctor witness it after giving the medication"
+  ]
+ },
+ "3128": {
+  "x": "IV intake is 50 mL x 4 = 200 mL, so 1400 - 200 = 1200 mL remains for oral fluids.",
+  "xa": "نطرح سوائل الوريد (200 مل) من 1400، فيبقى 1200 مل للفم."
+ },
+ "3129": {
+  "x": "'Otic' means ear, so ofloxacin otic drops are instilled into the ear canal; 'ophthalmic' is eye and 'nasal' is nose.",
+  "xa": "كلمة Otic تعني الأذن."
+ },
+ "3132": {
+  "x": "A narcotic count discrepancy is a controlled-substance issue that must be reported to the nursing supervisor right away before using the box; identifying blame or just writing it down is not the first step.",
+  "xa": "أي خطأ في عدّ المخدرات (narcotic count) يُبلّغ فورًا للمشرفة."
+ },
+ "3134": {
+  "x": "Antipsychotics (especially typical ones like haloperidol) block dopamine in the brain and commonly cause extrapyramidal symptoms such as dystonia, akathisia and parkinsonism.",
+  "xa": "مضادات الذهان (antipsychotics) هي أكثر سبب للأعراض خارج الهرمية (EPS).",
+  "o": [
+   "Antidepressants",
+   "Antipsychotics",
+   "Antihypertensives",
+   "Antidysrhythmics"
+  ]
+ },
+ "3135": {
+  "x": "TPN is rich in glucose and supports bacterial growth, so it should run through a dedicated lumen that is not used for anything else; routine antibiotics or alcohol dressings are not the standard preventive measure.",
+  "xa": "لازم نخصص فتحة (lumen) خاصة للـ TPN فقط لمنع العدوى.",
+  "a": 2,
+  "q": "A patient is receiving TPN through a central line. Which measure best prevents central line infection?",
+  "o": [
+   "Give antibiotics three times per day",
+   "Apply a dressing with alcohol on the central line",
+   "Use a dedicated lumen for the TPN only",
+   "Apply a dressing with antibiotics daily"
+  ]
+ },
+ "3136": {
+  "x": "Iron dextran stains and irritates subcutaneous tissue, so it is given deep IM using the Z-track method, which seals the drug in the muscle and prevents leakage.",
+  "xa": "حقن الحديد (iron dextran) يُعطى بطريقة Z-track في العضل العميق.",
+  "q": "A nurse is preparing to give an iron dextran injection to a patient with iron deficiency anemia. Knowing the drug stains and irritates subcutaneous tissue, which administration technique is best?",
+  "o": [
+   "Use the Z-track method",
+   "Inject into the deltoid muscle",
+   "Use a large-gauge needle",
+   "Insert the needle at a 45-degree angle"
+  ]
+ },
+ "3137": {
+  "x": "The next dose is not due for another 2 hours, so giving it early is unsafe; the nurse should inform the doctor so the analgesic order can be reviewed for the uncontrolled pain.",
+  "xa": "لا نعطي الجرعة قبل وقتها، نبلغ الطبيب لتعديل أمر المسكن.",
+  "q": "A patient complains of severe pain rated 9/10. The physician ordered morphine IV every 4 hours and the last dose was given 2 hours ago. What is the best action for the nurse?"
+ },
+ "3138": {
+  "x": "Recurrent otitis media not responding to antibiotics is treated with myringotomy (often with tubes), which opens the eardrum to drain purulent fluid from the middle ear.",
+  "xa": "عملية فتح طبلة الأذن (myringotomy) لتصريف الصديد من الأذن الوسطى.",
+  "q": "A patient has recurrent otitis media despite antibiotic therapy and is scheduled for myringotomy. The patient asks about the purpose of the procedure. What is the best answer?"
+ },
+ "3139": {
+  "x": "Pain is controlled best when medication is taken before it becomes severe; delaying doses or doubling them is unsafe, and analgesia before physiotherapy is actually encouraged.",
+  "xa": "خذ المسكن قبل أن يشتد الألم.",
+  "o": [
+   "Avoid pain medication before physical therapy",
+   "Take a double dose of pain medication if pain is intolerable",
+   "Take pain medication before pain becomes severe",
+   "Delay taking pain medication as long as possible"
+  ]
+ },
+ "3140": {
+  "x": "If an order exceeds the recommended dose, the nurse must not give it and should contact the prescriber to clarify before administration.",
+  "xa": "إذا الجرعة أعلى من الموصى به، نتصل بالطبيب للتأكد.",
+  "q": "A doctor's order exceeds the recommended dose. What should the nurse do?"
+ },
+ "3141": {
+  "x": "Calcium gluconate reverses magnesium sulfate toxicity (respiratory depression, loss of reflexes); vitamin K reverses warfarin, protamine reverses heparin and naloxone reverses opioids.",
+  "xa": "ترياق المغنيسيوم (MgSO4) هو calcium gluconate."
+ },
+ "3144": {
+  "x": "Straining at stool (Valsalva) raises intracranial pressure, so a laxative/stool softener is given to prevent straining; morphine depresses breathing and raises CO2, which can increase ICP.",
+  "xa": "الملين (laxative) يمنع الحزق الذي يرفع الضغط داخل الجمجمة (ICP).",
+  "q": "Which drug helps minimize increases in intracranial pressure?"
+ },
+ "3146": {
+  "x": "QID means four times a day; BID is twice and TID is three times.",
+  "xa": "QID تعني أربع مرات يوميًا.",
+  "q": "A nurse checks a patient's medication chart: Paracetamol 500 mg PO QID. How many times a day should the medication be given?"
+ },
+ "3147": {
+  "x": "Atropine is the first-line drug for symptomatic bradycardia because it blocks vagal effect and increases heart rate; digoxin and calcium channel blockers slow the heart further.",
+  "xa": "علاج بطء القلب مع أعراض (symptomatic bradycardia) هو Atropine.",
+  "q": "A 37-year-old woman presents to the ER with symptomatic bradycardia and IV access is established. Which drug is expected to be given?"
+ },
+ "3149": {
+  "x": "Buccal administration means placing the tablet between the cheek and gum to dissolve; sublingual is under the tongue.",
+  "xa": "Buccal يعني بين الخد واللثة.",
+  "q": "A nurse checks a patient's chart: Nitroglycerin tablet buccal stat. Which route should the nurse use?"
+ },
+ "3150": {
+  "x": "Teaching the adolescent to give his own insulin builds his ability and control over his own care, which is empowerment.",
+  "xa": "تعليم المريض يعطي نفسه الإنسولين يعتبر تمكين (empowerment)."
+ },
+ "3151": {
+  "x": "A digoxin level of 2.6 ng/mL is above the therapeutic range (0.8-2 ng/mL) and indicates toxicity, so the nurse holds the next dose and notifies the physician.",
+  "xa": "مستوى الديجوكسين 2.6 سام، نوقف الجرعة ونبلغ الطبيب.",
+  "q": "A nurse receives a patient's serum digoxin level of 2.6 ng/mL (normal 0.8-2 ng/mL). Which nursing action is most important?",
+  "o": [
+   "Hold the dose and notify the physician",
+   "Check the patient's previous vital signs",
+   "Record the value as normal in the nursing notes",
+   "Administer the scheduled dose of medication"
+  ]
+ },
+ "3154": {
+  "x": "Vitamin K reverses warfarin because warfarin works by blocking vitamin K-dependent clotting factors.",
+  "xa": "ترياق الوارفارين هو Vitamin K."
+ },
+ "3157": {
+  "x": "Aspirating blood means the epidural catheter has entered a blood vessel, so injecting local anesthetic could cause systemic toxicity and must be stopped; negative aspiration and cleaning the port are correct steps.",
+  "xa": "سحب دم من قسطرة الإبيديورال يعني إنها داخل وعاء دموي، لازم نوقف الحقن.",
+  "a": 0,
+  "q": "A nurse cares for a laboring client with an epidural catheter. A student registered nurse anesthetist (SRNA) gives additional medication through the catheter. Which action by the SRNA requires the nurse to stop the administration?"
+ },
+ "3158": {
+  "x": "Long-term corticosteroid therapy such as prednisone is the most common cause of drug-induced (iatrogenic) Cushing's syndrome.",
+  "xa": "الكورتيزون مثل prednisone لفترة طويلة يسبب متلازمة كوشينغ.",
+  "q": "A client is diagnosed with secondary Cushing's syndrome. The nurse knows the client has most likely been taking which medication?"
+ },
+ "3159": {
+  "x": "After delivery the placenta and its anti-insulin hormones are removed, so insulin needs fall sharply and are lower than during pregnancy.",
+  "xa": "بعد الولادة يقل احتياج الإنسولين لأن هرمونات المشيمة راحت.",
+  "q": "An insulin-dependent diabetic mother delivered normally at 38 weeks. The nurse is assessing her insulin requirement after delivery. What is the expected insulin requirement?",
+  "o": [
+   "Higher than before pregnancy",
+   "No change in insulin requirement",
+   "Lower than when she was pregnant",
+   "Slightly increased compared with before delivery"
+  ]
+ },
+ "3160": {
+  "x": "Aspirin inhibits platelet aggregation, reducing platelet plug formation and further clot growth in MI; it does not dissolve the clot (thrombolytics do) or act on clotting factors like heparin and warfarin.",
+  "xa": "الأسبرين يمنع تجمع الصفائح (platelet aggregation).",
+  "q": "A woman presents to the ER with severe chest pain and the ECG shows myocardial infarction. The doctor orders aspirin. What is the primary purpose of aspirin in this case?",
+  "o": [
+   "Breaks down the thrombus",
+   "Decreases the formation of platelet plugs",
+   "Inhibits the conversion of prothrombin to thrombin",
+   "Interferes with vitamin K-dependent clotting factors"
+  ]
+ },
+ "3161": {
+  "x": "Osmotic diuretics such as mannitol pull fluid out of brain tissue and are used to prevent and treat cerebral edema after craniotomy; anticonvulsants prevent seizures, not edema.",
+  "xa": "مدرات البول مثل mannitol تقلل تورم الدماغ (cerebral edema).",
+  "a": 1,
+  "q": "A 45-year-old client with a brain tumor is scheduled for craniotomy. It is important to prevent cerebral edema after surgery. Which medication would the nurse expect to be prescribed?",
+  "o": [
+   "Opioid analgesics",
+   "Diuretics",
+   "Anticonvulsants",
+   "Antihypertensives"
+  ]
+ },
+ "3162": {
+  "x": "Atrial fibrillation causes loss of atrial kick and irregular ventricular filling, which lowers cardiac output; diltiazem can also lower BP and heart rate.",
+  "xa": "الرجفان الأذيني (AF) يقلل نتاج القلب (cardiac output)."
+ },
+ "3163": {
+  "x": "Methenamine mandelate only works in acidic urine where it releases formaldehyde; milk and alkaline foods raise urine pH, so they are limited to keep the urine acidic.",
+  "xa": "دواء methenamine يحتاج بول حمضي، والحليب يقلل الحموضة.",
+  "q": "A 78-year-old woman in a long-term care facility has repeated urinary tract infections and is prescribed methenamine mandelate 1 g PO four times daily. The nurse advises her to remove milk from her diet. What is the primary purpose of this advice?"
+ },
+ "3164": {
+  "x": "Clozapine is an atypical (second-generation) antipsychotic; thioridazine, chlorpromazine and haloperidol are typical (first-generation).",
+  "xa": "Clozapine من مضادات الذهان غير النمطية (atypical).",
+  "o": [
+   "Thioridazine",
+   "Clozapine",
+   "Chlorpromazine",
+   "Haloperidol"
+  ]
+ },
+ "3165": {
+  "x": "Potassium of 6.8 mmol/L is severe hyperkalemia (causing weakness, paresthesia, confusion); sodium polystyrene sulfonate removes potassium through the gut, while KCl would worsen it.",
+  "xa": "البوتاسيوم 6.8 عالي، نعطي Kayexalate لإخراجه.",
+  "q": "A patient had CABG 4 hours ago and now has increased confusion, restlessness, nausea, weakness and paresthesia. Labs: sodium 145 mmol/L (134-146), potassium 6.8 mmol/L (3.5-5.2), calcium 2.50 mmol/L (2.15-2.62). Which medication is best?"
+ },
+ "3166": {
+  "x": "30 mg / 15 mg x 5 mL = 10 mL per dose.",
+  "xa": "الجرعة = (30 ÷ 15) × 5 = 10 مل.",
+  "q": "A nurse is preparing an order of amydramine 30 mg PO BD. The available syrup is 15 mg/5 mL. What volume should be given per dose?",
+  "o": [
+   "5 mL",
+   "10 mL",
+   "15 mL",
+   "20 mL"
+  ]
+ },
+ "3169": {
+  "x": "Calcium in milk and dairy binds tetracycline and greatly reduces its absorption, so it should be avoided around doses.",
+  "xa": "الحليب يقلل امتصاص التتراسيكلين (tetracycline).",
+  "q": "A patient is discharged on tetracycline. Which drink should the patient avoid?",
+  "o": [
+   "Tea",
+   "Orange juice",
+   "Milk",
+   "Coffee"
+  ]
+ },
+ "3170": {
+  "x": "Sublingual nitroglycerin is taken one tablet at the start of chest pain and may be repeated every 5 minutes up to 3 doses (calling EMS if pain persists); it is not a daily preventive dose, not doubled, and does not regulate heart rhythm.",
+  "xa": "حبة النيتروجليسرين تحت اللسان عند الألم، وتتكرر كل 5 دقائق حتى 3 حبات.",
+  "q": "After teaching a 54-year-old patient with angina how to take sublingual nitroglycerin PRN, which statement shows understanding?",
+  "o": [
+   "I will put one tablet under my tongue when chest pain starts and repeat every 5 minutes up to 3 tablets",
+   "It is OK to take one tablet daily to prevent a heart attack",
+   "I can take two tablets together at once if the attack is severe",
+   "This medication will regulate my heartbeat"
+  ]
+ },
+ "3171": {
+  "x": "Bar code scanning of the patient wristband and medication verifies the rights of medication administration and reduces errors.",
+  "xa": "مسح الباركود (bar code) قبل إعطاء الدواء يقلل الأخطاء."
+ },
+ "3172": {
+  "x": "Most gestational diabetes is controlled first with diet (medical nutrition therapy) and exercise; insulin is added only if glucose targets are not met.",
+  "xa": "سكري الحمل يُعالج أولًا بالحمية الغذائية (diet).",
+  "o": [
+   "Oral hypoglycemic drugs and insulin",
+   "Oral hypoglycemic drugs",
+   "NPH insulin (intermediate-acting)",
+   "Diet"
+  ]
+ },
+ "3173": {
+  "x": "Metformin (Glucophage) is held while NPO and around surgery because of the risk of lactic acidosis and hypoglycemia without food; thyroxine and statins are usually continued.",
+  "xa": "الميتفورمين (Glucophage) يُوقف وقت الصيام قبل العملية.",
+  "q": "A diabetic patient with hypertension, hypothyroidism and hyperlipidemia is going for surgery. Which medication should be held while the patient is NPO?",
+  "o": [
+   "Lispro",
+   "Atorvastatin",
+   "Glucophage (metformin)",
+   "Thyroxine"
+  ]
+ },
+ "3176": {
+  "x": "A nurse cannot give a controlled drug without a valid prescription and proper assessment; referring the doctor to the ER to be assessed as a patient is the professional response.",
+  "xa": "الطبيب المريض يُحوّل للطوارئ، ولا نعطيه مورفين بدون تقييم ووصفة.",
+  "q": "During a night shift a doctor complains of back pain and asks the nurse to give him morphine 5 mg IM. Which action shows professionalism by the nurse?",
+  "o": [
+   "Call another doctor to manage",
+   "Refer him to the Emergency Room",
+   "Administer morphine to the doctor",
+   "Ask him to write a prescription first"
+  ]
+ },
+ "3177": {
+  "x": "73 lb / 2.2 = about 33 kg; 33 kg x 3 mg = about 100 mg; 100 mg / 50 mg x 2 mL = 4 mL per dose.",
+  "xa": "الوزن 33 كغ × 3 = 100 ملغ، يعني 4 مل.",
+  "q": "The doctor orders ibuprofen 3 mg/kg PO every 6 hours for pain for a child weighing 73 lb. The pharmacy dispenses 50 mg/2 mL. How many mL per dose?",
+  "o": [
+   "1 mL/dose",
+   "2 mL/dose",
+   "4 mL/dose",
+   "6 mL/dose"
+  ]
+ },
+ "3178": {
+  "x": "Once the incident is reported and a replacement arranged, the immediate priority is patient safety: giving the patient the missed dose.",
+  "xa": "الأولوية إعطاء المريض جرعته الفائتة.",
+  "q": "A nurse accidentally dropped a medication ampoule, informed the charge nurse and completed an incident report. The charge nurse arranges a replacement. What is the immediate nursing action?"
+ },
+ "3179": {
+  "x": "Lithium patients must avoid heat and heavy sweating and drink enough water daily, because sodium and fluid loss raises lithium levels and causes toxicity.",
+  "xa": "مريض الليثيوم يتجنب الحر والتعرق ويشرب ماء كافي.",
+  "q": "A nurse teaches a patient in the outpatient department: avoid working outdoors in hot weather and excessive sweating, and drink enough water daily. Which medication is the patient most likely taking?"
+ },
+ "3185": {
+  "x": "If a 2 mL syringe holds 2 g, each mL contains 2 g / 2 mL = 1 g.",
+  "xa": "2 جرام في 2 مل = 1 جرام لكل مل.",
+  "q": "A 2 mL syringe contains 2 g of morphine sulphate. How many grams are in 1 mL?",
+  "o": [
+   "0.5 g",
+   "1 g",
+   "2 g",
+   "4 g"
+  ]
+ },
+ "3186": {
+  "x": "Total drug = concentration x volume: 2 mg/mL x 2 mL = 4 mg.",
+  "xa": "الكمية = 2 ملغ × 2 مل = 4 ملغ.",
+  "q": "A 2 mL syringe contains morphine sulphate 2 mg/mL. How much morphine does the syringe contain in total?",
+  "o": [
+   "0.5 mg",
+   "1 mg",
+   "2 mg",
+   "4 mg"
+  ]
+ },
+ "3187": {
+  "x": "RR 8/min and SpO2 86% after morphine indicate opioid-induced respiratory depression, reversed by naloxone; flumazenil reverses benzodiazepines.",
+  "xa": "تثبيط التنفس من المورفين علاجه Naloxone."
+ },
+ "3188": {
+  "x": "Elastic compression stockings should continue to improve venous return and prevent recurrent DVT; warfarin is monitored with PT/INR (not PTT), and strict bed rest is no longer needed.",
+  "xa": "مريض الجلطة (DVT) يستمر بلبس الجوارب الضاغطة (compression stockings).",
+  "a": 3
+ },
+ "3191": {
+  "x": "WHO recommends 1 mg vitamin K IM for all newborns after birth to prevent vitamin K deficiency bleeding.",
+  "xa": "جرعة فيتامين K لحديثي الولادة 1 ملغ عضل.",
+  "q": "According to WHO (2017), what is the IM dose of vitamin K for a newborn?",
+  "o": [
+   "0.5 mg",
+   "5 mg",
+   "1 mg",
+   "2 mg"
+  ]
+ },
+ "3192": {
+  "x": "A needleless oral syringe placed toward the side of the mouth lets the patient swallow small amounts safely; changing the route or mixing in food is not needed.",
+  "xa": "نستخدم سرنجة بدون إبرة ونضع الدواء في جانب الفم.",
+  "q": "A patient has difficulty taking liquid medications from a cup. How should the nurse give the medications?"
+ },
+ "3194": {
+  "x": "600 mL over 10 hours = 60 mL/h = 1 mL/min, so 15 mL runs in 15 minutes.",
+  "xa": "المعدل 1 مل/دقيقة، يعني 15 مل في 15 دقيقة.",
+  "q": "The doctor orders 600 mL of a drug over 10 hours. How many minutes does it take to infuse 15 mL?"
+ },
+ "3196": {
+  "x": "Concentration = 500 mg / 250 mL = 2 mg/mL; 20 mg/h / 2 mg/mL = 10 mL/h.",
+  "xa": "التركيز 2 ملغ/مل، و20 ملغ ÷ 2 = 10 مل/ساعة.",
+  "q": "A drug 500 mg is diluted in 250 mL D5NS on an infusion pump, and the dose is changed to 20 mg/hr. How many mL/hr should the nurse give?"
+ },
+ "3198": {
+  "x": "Peritonsillar abscess with dysphagia threatens safe swallowing and airway (aspiration risk), so impaired swallowing is the priority over pain, fever or nutrition.",
+  "xa": "صعوبة البلع (impaired swallowing) أولوية لخطر الشفط وانسداد المجرى الهوائي.",
+  "q": "A 22-year-old male is admitted with a peritonsillar (tonsillar) abscess. He has high fever, dysphagia and difficulty talking, and is planned for needle aspiration and IV antibiotics including penicillin. Which nursing problem needs attention first?",
+  "o": [
+   "Imbalanced nutrition related to inadequate intake",
+   "Acute pain related to throat inflammation",
+   "Impaired swallowing related to dysphagia",
+   "Hyperthermia related to acute infection"
+  ]
+ },
+ "3200": {
+  "x": "Before bowel surgery a high-protein, low-residue diet reduces stool in the colon while supporting healing; this complements the bowel prep and antibiotics.",
+  "xa": "قبل عملية الأمعاء: أكل غني بالبروتين وقليل الألياف (low residue).",
+  "q": "A 52-year-old woman is scheduled for abdominoperineal resection for rectal cancer in three days. She will receive prophylactic antibiotics and a mechanical bowel preparation the day before. Which additional preparation should she undertake during this time?"
+ },
+ "3201": {
+  "x": "A recent intracerebral hemorrhage (within 3 months) is a contraindication to rtPA, and BP 185/105 is acceptable without thrombolysis, so aspirin is given first for this ischemic stroke with a normal CT.",
+  "xa": "وجود نزيف دماغي خلال 3 شهور يمنع rtPA، فنعطي Aspirin.",
+  "q": "A 62-year-old man with intracerebral bleeding three months ago presents with acute stroke symptoms. Brain CT is normal. He is on O2 4 L/min by nasal cannula; BP 185/105, HR 82, RR 18, T 36.6, SpO2 93%. Which medication would be ordered first?",
+  "o": [
+   "rtPA",
+   "Aspirin",
+   "Nicardipine",
+   "Dopamine"
+  ]
+ },
+ "3202": {
+  "x": "In BLS, after confirming the scene is safe the rescuer checks responsiveness, then shouts for help/activates the emergency system, then checks breathing and pulse before compressions.",
+  "xa": "بعد التأكد من أمان المكان، نتحقق من استجابة المريض (responsiveness).",
+  "a": 0,
+  "q": "A patient collapses in cardiac arrest. After confirming scene safety, what is the next action?",
+  "o": [
+   "Check responsiveness",
+   "Shout for help",
+   "Start chest compressions",
+   "Activate the emergency response system"
+  ]
+ },
+ "3203": {
+  "x": "Verbal or telephone orders must be signed (authenticated) by the prescriber in the record, usually within 24 hours per hospital policy.",
+  "xa": "الأمر الهاتفي يوقعه الطبيب خلال 24 ساعة.",
+  "q": "A nurse calls a doctor at home and receives a telephone medication order. Within how many hours must the doctor sign the order in the hospital record?"
+ },
+ "3204": {
+  "x": "Sublingual means under the tongue, where the tablet dissolves and is absorbed quickly.",
+  "xa": "Sublingual يعني تحت اللسان."
+ },
+ "3206": {
+  "x": "Ibuprofen is an over-the-counter drug that does not need a prescription; diazepam, digoxin and tetracycline require one.",
+  "xa": "الإيبوبروفين (ibuprofen) يُصرف بدون وصفة."
+ },
+ "3207": {
+  "x": "Antipyretics such as paracetamol reduce fever and are the safest home measure for a child prone to febrile convulsions; antibiotics and antiemetics do not address fever.",
+  "xa": "خافض الحرارة (antipyretic) هو الأكثر أمانًا للطفل المعرض للتشنج الحراري.",
+  "q": "A nurse teaches parents how to reduce febrile convulsions in their child at home. Which medication is the safest intervention?",
+  "o": [
+   "Analgesic",
+   "Antipyretic",
+   "Antibiotic",
+   "Antiemetic"
+  ]
+ },
+ "3208": {
+  "x": "100 mg / 200 mg x 5 mL = 2.5 mL.",
+  "xa": "الجرعة = (100 ÷ 200) × 5 = 2.5 مل.",
+  "q": "A nurse is preparing hydrocortisone 100 mg IV stat. The available hydrocortisone is 200 mg per 5 mL. What volume should be given?",
+  "o": [
+   "0.5 mL",
+   "1.5 mL",
+   "2 mL",
+   "2.5 mL"
+  ]
+ },
+ "3210": {
+  "x": "Urine output reflects kidney perfusion and is the best indicator of tissue perfusion; at least 30 mL/h (0.5 mL/kg/h) means adequate perfusion.",
+  "xa": "كمية البول (urine output) أفضل مؤشر على تروية الأنسجة."
+ },
+ "3211": {
+  "x": "Atropine is the first-line drug for symptomatic bradycardia; epinephrine is a second-line infusion, and digoxin slows the heart.",
+  "xa": "بطء القلب مع أعراض علاجه Atropine."
+ },
+ "3212": {
+  "x": "Severe respiratory distress during the first dose is an acute hypersensitivity (anaphylactic) reaction, i.e. a drug allergy; toxic effects of aminoglycosides develop with accumulating doses.",
+  "xa": "ضيق تنفس شديد من أول جرعة يدل على حساسية (allergy).",
+  "a": 2,
+  "q": "A patient is admitted with Klebsiella pneumoniae. During the first IV dose of amikacin, the patient develops severe respiratory distress. This is most likely:",
+  "o": [
+   "A side effect",
+   "An indication of drug tolerance",
+   "A drug allergy",
+   "A toxic effect"
+  ]
+ },
+ "3215": {
+  "x": "1000 mL x 15 gtt/mL / 480 min = 31.25, about 31 gtt/min.",
+  "xa": "(1000 × 15) ÷ 480 دقيقة = 31 نقطة/دقيقة."
+ },
+ "3217": {
+  "x": "Uncontrolled maternal hypothyroidism is linked to preterm labor, miscarriage and low birth weight, so preterm labor is the main risk listed.",
+  "xa": "قصور الغدة عند الحامل يزيد خطر الولادة المبكرة (preterm labor).",
+  "q": "A pregnant mother with hypothyroidism is at high risk for which complication?"
+ },
+ "3218": {
+  "x": "Clomiphene blocks estrogen feedback at the hypothalamus, increasing FSH and LH release, which stimulates follicle growth and ovulation.",
+  "xa": "Clomid يحفز إفراز FSH لتحفيز الإباضة.",
+  "a": 3,
+  "q": "Clomiphene citrate (Clomid) is prescribed for a 32-year-old woman for infertility. The nurse understands this medication works by which action?",
+  "o": [
+   "Suppressing ovulation",
+   "Decreasing prolactin level",
+   "Reducing endometriosis",
+   "Stimulating the release of follicle-stimulating hormone (FSH)"
+  ]
+ },
+ "3219": {
+  "x": "Recent blood products or immunoglobulin contain antibodies that neutralize live vaccines (e.g. MMR, varicella), so vaccination is deferred; insulin, midazolam and ordinary antibiotics are not contraindications.",
+  "xa": "بعد نقل الدم أو الغلوبيولين المناعي نأجل اللقاحات الحية.",
+  "q": "Immunization (live vaccine) is contraindicated, or should be delayed, for a patient who recently received which treatment?",
+  "o": [
+   "Blood products (immunoglobulin)",
+   "Midazolam",
+   "Insulin",
+   "Antibiotics"
+  ]
+ },
+ "3221": {
+  "x": "A drug given to ease the patient's worry rather than treat the disease (e.g. an anxiolytic or placebo) is expected to relieve fear and anxiety about the unknown illness.",
+  "xa": "الدواء هنا هدفه يخفف خوف المريض وقلقه، مو علاج المرض.",
+  "q": "A doctor orders a medication for a psychiatric patient, not to treat the disease but to decrease the patient's worry. Which effect should the nurse expect?",
+  "o": [
+   "Relief of fear of an unknown disease",
+   "Tolerance",
+   "Pain control",
+   "Addiction"
+  ]
+ },
+ "3223": {
+  "x": "300 mg / 900 mg x 6 mL = 2 mL.",
+  "xa": "الجرعة = (300 ÷ 900) × 6 = 2 مل.",
+  "q": "The doctor orders 300 mg of a medication; available is 900 mg/6 mL. How many mL should the nurse give?",
+  "o": [
+   "1 mL",
+   "2 mL",
+   "4 mL",
+   "6 mL"
+  ]
+ },
+ "3224": {
+  "x": "In shockable cardiac arrest, epinephrine 1 mg is repeated every 3-5 minutes after the antiarrhythmic; adenosine is for SVT and sodium bicarbonate is not routine.",
+  "xa": "في الإنعاش يتكرر Epinephrine 1 ملغ كل 3-5 دقائق.",
+  "q": "During CPR for cardiac arrest, two DC shocks and one dose of epinephrine were given. A third shock was delivered followed by an antiarrhythmic. Which medication is most likely given next?"
+ },
+ "3226": {
+  "x": "Salicylate poisoning can cause hypoglycemia (especially low brain glucose), so dextrose 50% should be available; vitamin K, atropine and sodium thiosulfate are antidotes for other poisonings.",
+  "xa": "تسمم الأسبرين ممكن يسبب هبوط سكر، فنجهز Dextrose 50%.",
+  "q": "In anticipation of further emergency treatment for a client with salicylate overdose, which medication should the nurse have available?"
+ },
+ "3227": {
+  "x": "Digibind is given for life-threatening digoxin toxicity, which causes dysrhythmias; of the choices, HR 120 is the abnormal rhythm suggesting toxicity (digoxin toxicity can cause either brady- or tachyarrhythmias).",
+  "xa": "Digibind يُعطى لتسمم الديجوكسين الذي يسبب اضطراب نبض القلب.",
+  "q": "A patient on digoxin is ordered Digibind. Which heart rate is the patient most likely to have?",
+  "o": [
+   "HR 69/min",
+   "HR 80/min",
+   "HR 90/min",
+   "HR 120/min"
+  ]
+ },
+ "3232": {
+  "x": "Quinine commonly causes cinchonism, whose classic sign is tinnitus (ringing in the ears), along with headache and nausea.",
+  "xa": "الكينين (quinine) يسبب طنين الأذن (tinnitus).",
+  "q": "What is a common side effect of quinine sulphate?"
+ },
+ "3235": {
+  "x": "Protamine sulfate binds and neutralizes heparin; vitamin K reverses warfarin, naloxone reverses opioids and flumazenil reverses benzodiazepines.",
+  "xa": "ترياق الهيبارين هو Protamine sulfate."
+ },
+ "3237": {
+  "x": "A man who ran out of diuretics and is coughing up sputum may be developing fluid overload/pulmonary edema, a potential airway-breathing problem, so he is seen first.",
+  "xa": "مريض نفدت أدوية المدر وعنده كحة وبلغم قد يكون عنده وذمة رئوية، نشوفه أول.",
+  "q": "A nurse begins a morning shift with these patients waiting: 1) a first-time mother who delivered two days ago and has breastfeeding difficulties; 2) a 60-year-old man with a history of DVT taking daily heparin; 3) a 76-year-old woman hospitalized three days ago with pneumonia; 4) a 56-year-old man who has run out of his diuretic pills and is coughing up sputum. Which patient should be seen first?"
+ },
+ "3238": {
+  "x": "300 mL / 5 h = 60 mL/h; 60 mL x 20 gtt/mL / 60 min = 20 gtt/min, so decrease from 30 to 20 gtt/min.",
+  "xa": "(60 مل × 20) ÷ 60 = 20 نقطة/دقيقة، نقلل من 30 إلى 20.",
+  "q": "A patient is ordered 300 mL normal saline over 5 hours. The IV set drop factor is 20 gtt/mL, and the rate was previously set at 30 gtt/min. What should the nurse do?"
+ },
+ "3240": {
+  "x": "BCG normally causes a local papule that ulcerates and heals with a small scar over weeks; diarrhea and seizures are not expected effects.",
+  "xa": "لقاح BCG يسبب قرحة صغيرة ثم ندبة (scar) مكان الإبرة.",
+  "q": "What is the expected side effect of BCG vaccination?"
+ },
+ "3241": {
+  "x": "Flumazenil can precipitate seizures, especially in long-term benzodiazepine users or mixed overdoses, so seizure risk is assessed before giving it.",
+  "xa": "Flumazenil ممكن يسبب تشنجات (seizures).",
+  "q": "A psychiatric patient received an overdose of benzodiazepine and the doctor prescribed flumazenil. Which adverse effect should the nurse watch for?"
+ },
+ "3243": {
+  "x": "Benzathine penicillin G IM is the drug of choice for syphilis at all stages; doxycycline is an alternative for penicillin allergy.",
+  "xa": "علاج الزهري (syphilis) هو Benzathine penicillin G."
+ },
+ "3244": {
+  "x": "Mannitol, an osmotic diuretic, draws fluid out of brain tissue and lowers raised ICP after head injury.",
+  "xa": "Mannitol يقلل ضغط الدماغ (ICP)."
+ },
+ "3245": {
+  "x": "Of these options, contraceptives are the one commonly dispensed over the counter; opioids, antibiotics and antipsychotics require a prescription.",
+  "xa": "حبوب منع الحمل تُصرف من الصيدلية، أما المضادات الحيوية ومضادات الذهان تحتاج وصفة.",
+  "a": 1,
+  "q": "Which medication can be obtained from a local pharmacy without a prescription?",
+  "o": [
+   "Opioid analgesics",
+   "Contraceptives",
+   "Antibiotics",
+   "Antipsychotics"
+  ]
+ },
+ "3247": {
+  "x": "Steroids need clear instructions: take with food, do not stop suddenly and taper as ordered, because abrupt withdrawal can cause adrenal crisis.",
+  "xa": "الستيرويدات (steroids) تحتاج تعليمات خاصة ولا تُوقف فجأة.",
+  "q": "For which drug should the doctor give the patient specific instructions on how to use it?"
+ }
+}

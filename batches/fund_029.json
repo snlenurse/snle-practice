@@ -1,0 +1,456 @@
+{
+ "3248": {
+  "x": "Pravastatin is not metabolized by CYP3A4, so grapefruit juice does not raise its level, unlike atorvastatin, verapamil, and clopidogrel, which are all affected.",
+  "xa": "البرافاستاتين (Pravastatin) لا يتأثر بالجريب فروت.",
+  "o": [
+   "Pravastatin",
+   "Atorvastatin",
+   "Verapamil",
+   "Clopidogrel (Plavix)"
+  ]
+ },
+ "3252": {
+  "x": "Sublingual nitroglycerin is placed under the tongue and allowed to dissolve for rapid absorption; it should not be chewed, swallowed, or placed in the cheek.",
+  "xa": "النيتروجلسرين (Nitroglycerin) يوضع تحت اللسان حتى يذوب.",
+  "q": "The nurse is teaching a patient how to use sublingual nitroglycerin. Which of the following is the correct method?"
+ },
+ "3253": {
+  "x": "Pain must be assessed and treated promptly; a nonverbal pain scale (e.g., faces or behavioral scale) allows assessment despite the language barrier instead of delaying care.",
+  "xa": "استخدم مقياس ألم غير لفظي (nonverbal pain scale) عند وجود حاجز لغوي.",
+  "q": "A postoperative patient is in pain, but the nurse is unable to understand the patient's language. What is the most appropriate nursing intervention?"
+ },
+ "3260": {
+  "x": "Aspirin is an antiplatelet drug that inhibits platelet aggregation, preventing new platelet plugs and clot extension; it does not dissolve clots or affect vitamin K or prothrombin.",
+  "xa": "الأسبرين (Aspirin) يمنع تجمع الصفائح الدموية."
+ },
+ "3263": {
+  "x": "After delivery of the placenta, its anti-insulin hormones disappear, so insulin needs drop sharply below pregnancy levels (often below pre-pregnancy levels for a few days).",
+  "xa": "بعد الولادة تقل حاجة الأم للأنسولين (insulin) بشكل كبير.",
+  "q": "A mother with insulin-dependent diabetes (for 7 years) delivered at 38 weeks. What is her insulin requirement after delivery?"
+ },
+ "3264": {
+  "x": "Morphine causes respiratory depression, which is the most dangerous side effect, especially in older adults, so respiratory rate is monitored first.",
+  "xa": "أهم شيء مع المورفين (Morphine) مراقبة معدل التنفس.",
+  "o": [
+   "BP",
+   "Pulse",
+   "Respiratory rate",
+   "Temperature"
+  ]
+ },
+ "3269": {
+  "x": "Frequent transfusions cause iron overload (high ferritin); deferoxamine is an iron-chelating agent that removes excess iron, while iron supplements would worsen it.",
+  "xa": "ارتفاع الفيريتين (ferritin) يُعالج بالديفيروكسامين (Deferoxamine) لإزالة الحديد الزائد.",
+  "o": [
+   "Deferoxamine (Desferal)",
+   "Iron supplement",
+   "Sodium chloride",
+   "Erythropoietin"
+  ]
+ },
+ "3272": {
+  "x": "A handoff is the transfer of responsibility and information about a patient from one nurse to another, such as at shift change.",
+  "xa": "تسليم المريض للمناوبة التالية يسمى (Handoff)."
+ },
+ "3285": {
+  "x": "Haloperidol is a fast-acting antipsychotic commonly given IM to control acute agitation; clozapine is not used acutely and zolpidem is a hypnotic for sleep.",
+  "xa": "الهالوبيريدول (Haloperidol) يستخدم لتهدئة المريض المهتاج.",
+  "a": 2,
+  "o": [
+   "Digoxin",
+   "Clozapine",
+   "Haloperidol",
+   "Zolpidem"
+  ]
+ },
+ "3286": {
+  "x": "Calcium gluconate antagonizes magnesium at the neuromuscular junction and is the antidote for magnesium toxicity.",
+  "xa": "ترياق المغنيسيوم هو الكالسيوم جلوكونيت (Calcium gluconate)."
+ },
+ "3289": {
+  "x": "RR 8 and SpO2 86% after morphine indicate opioid-induced respiratory depression; naloxone reverses opioids. Flumazenil reverses benzodiazepines.",
+  "xa": "النالوكسون (Naloxone) يعكس هبوط التنفس بسبب المورفين."
+ },
+ "3294": {
+  "x": "Vancomycin is nephrotoxic (and ototoxic), so BUN and creatinine must be monitored closely.",
+  "xa": "الفانكومايسين (Vancomycin) يضر الكلى، لذلك نراقب BUN والكرياتينين."
+ },
+ "3295": {
+  "x": "Warfarin therapy is monitored with PT/INR; aPTT is used for heparin.",
+  "xa": "الوارفارين (Warfarin) نراقبه بـ INR."
+ },
+ "3296": {
+  "x": "Pinpoint nonreactive pupils, hard to arouse, low RR and HR after surgery suggest opioid overdose, so naloxone is prepared.",
+  "xa": "الحدقة الدبوسية مع هبوط التنفس تعني جرعة زائدة من الأفيونات، والعلاج Naloxone."
+ },
+ "3297": {
+  "x": "In STEMI, chewable aspirin is given as early as possible to inhibit platelet aggregation and limit infarct size.",
+  "xa": "في الجلطة القلبية (STEMI) أول دواء هو الأسبرين (Aspirin).",
+  "o": [
+   "Morphine",
+   "Aspirin",
+   "Furosemide",
+   "Digoxin"
+  ]
+ },
+ "3298": {
+  "x": "The nurse should correct the misinformation and teach that AI tools can be wrong and do not replace professional advice; sublingual NTG is taken every 5 minutes up to 3 doses.",
+  "xa": "الذكاء الاصطناعي (AI) قد يخطئ ولا يغني عن المختص؛ النيتروجلسرين كل 5 دقائق."
+ },
+ "3304": {
+  "x": "Tardive dyskinesia is a late effect of long-term antipsychotic use causing involuntary repetitive movements; NMS presents acutely with fever and severe rigidity.",
+  "xa": "الاستخدام الطويل لمضادات الذهان يسبب حركات لا إرادية (Tardive dyskinesia)."
+ },
+ "3306": {
+  "x": "Bowlegs with low calcium suggest rickets; egg yolks provide vitamin D, which improves calcium absorption.",
+  "xa": "صفار البيض غني بفيتامين د (Vitamin D) المفيد لعلاج الكساح.",
+  "q": "A patient with bowlegs due to abnormal bone formation and deformities has a calcium level of 7.5 mg/100 mL. Which of the following foods would the nurse most likely instruct the patient to add to the diet?"
+ },
+ "3307": {
+  "x": "A telephone order is accepted only in urgent situations; the nurse writes it down, reads it back to the physician, and has a second nurse witness it, then the physician co-signs later.",
+  "xa": "الأمر الهاتفي يُكتب ويُعاد قراءته للطبيب بحضور ممرضة شاهدة (read back).",
+  "a": 2,
+  "q": "A diabetic patient has high blood sugar. The nurse calls the doctor, who is busy in an operation and gives a telephone order for NPH insulin. What should the nurse do before administering it?",
+  "o": [
+   "Give it immediately because the physician is busy",
+   "Refuse to take the order",
+   "Write down the order, read it back, and have a second nurse witness it",
+   "Ask the patient's family to confirm the order"
+  ]
+ },
+ "3310": {
+  "x": "Corticosteroids like prednisone cause sodium and water retention and increased appetite, leading to weight gain and fluid retention; they also cause hyperglycemia, not hypoglycemia.",
+  "xa": "البريدنيزون (Prednisone) يسبب زيادة الوزن واحتباس السوائل.",
+  "o": [
+   "Anorexia",
+   "Weight loss",
+   "Hypoglycemia",
+   "Weight gain and fluid retention"
+  ]
+ },
+ "3311": {
+  "x": "Morphine is a controlled drug that requires a valid, proper order; the nurse should not give it and must clarify and obtain a proper order.",
+  "xa": "لا تعطي المورفين بدون أمر صحيح، ارفض واطلب توضيح الأمر."
+ },
+ "3312": {
+  "x": "If the physician insists on an unsafe dose, the nurse must not give it and should follow the chain of command by notifying the nurse supervisor.",
+  "xa": "إذا أصر الطبيب على جرعة خطيرة، أبلغ المشرفة (nurse supervisor) ولا تعطها."
+ },
+ "3314": {
+  "x": "The goal of the sedative (sleep) is already achieved, so the nurse holds the dose, documents, and reports rather than waking the patient.",
+  "xa": "إذا كان المريض نائماً، لا توقظه لإعطاء المنوم؛ أوقف الدواء وبلّغ."
+ },
+ "3315": {
+  "x": "An unexpectedly low reading taken by a student should first be verified by rechecking the glucose before acting; giving insulin would be dangerous.",
+  "xa": "أولاً أعد فحص السكر للتأكد من النتيجة (verify)."
+ },
+ "3318": {
+  "x": "After an IM antibiotic, the patient is observed for about 30 minutes for allergic or anaphylactic reactions.",
+  "xa": "بعد حقنة المضاد الحيوي راقب المريض 30 دقيقة للحساسية.",
+  "o": [
+   "Discharge",
+   "Document only",
+   "Observe for 30 minutes",
+   "Feed patient"
+  ]
+ },
+ "3319": {
+  "x": "PRN sublingual nitroglycerin is taken when chest pain occurs (or before exertion), one tablet at a time; it does not regulate heart rhythm.",
+  "xa": "النيتروجلسرين (PRN) يؤخذ عند الحاجة لألم الصدر."
+ },
+ "3320": {
+  "x": "Agranulocytosis is a well-known serious adverse effect of clozapine, an atypical antipsychotic, requiring regular WBC monitoring.",
+  "xa": "الكلوزابين (Clozapine) من مضادات الذهان غير النمطية ويسبب نقص كريات الدم البيضاء."
+ },
+ "3323": {
+  "x": "HS (hora somni) means at bedtime; PRN is as needed, STAT is immediately, and BID is twice daily.",
+  "xa": "HS تعني وقت النوم."
+ },
+ "3325": {
+  "x": "Wheezing and nasal flaring treated with an inhaled corticosteroid (Pulmicort) plus a bronchodilator (salbutamol) indicate asthma.",
+  "xa": "الصفير مع Pulmicort وسالبيوتامول (Salbutamol) يدل على الربو (Asthma).",
+  "a": 1,
+  "q": "A child has wheezing, crackles, and nasal flaring. The doctor ordered Pulmicort 0.5 mg and salbutamol 1 mg. What diagnosis should the nurse expect?",
+  "o": [
+   "Pneumonia",
+   "Asthma",
+   "Allergic rhinitis",
+   "Foreign body aspiration"
+  ]
+ },
+ "3326": {
+  "x": "Miotics (e.g., pilocarpine) constrict the pupil, opening the drainage angle to increase aqueous outflow and lower intraocular pressure.",
+  "xa": "قطرة الميوتيك (Miotic) تضيّق حدقة العين لخفض ضغط العين."
+ },
+ "3327": {
+  "x": "Pancreatic enzymes are given with every meal (and snacks) so they can digest the food eaten.",
+  "xa": "إنزيمات البنكرياس (pancreatic enzymes) تؤخذ مع كل وجبة.",
+  "o": [
+   "Once per day in the morning",
+   "Three times per day with meals",
+   "Once per day at bedtime",
+   "Four times per day"
+  ]
+ },
+ "3328": {
+  "x": "Newborns receive 0.5–1 mg vitamin K IM in the vastus lateralis (anterolateral thigh), since the deltoid is underdeveloped.",
+  "xa": "فيتامين ك (Vitamin K) للمولود 1 ملغ في عضلة الفخذ (vastus lateralis)."
+ },
+ "3329": {
+  "x": "0.15 mg ÷ 0.05 mg/mL = 3 mL.",
+  "xa": "الجرعة = 0.15 ÷ 0.05 = 3 مل.",
+  "o": [
+   "2 mL",
+   "5 mL",
+   "3 mL",
+   "1.5 mL"
+  ]
+ },
+ "3330": {
+  "x": "10,000 units ÷ 40,000 units/mL = 0.25 mL.",
+  "xa": "الجرعة = 10000 ÷ 40000 = 0.25 مل.",
+  "o": [
+   "0.52 mL",
+   "1 mL",
+   "0.5 mL",
+   "0.25 mL"
+  ]
+ },
+ "3332": {
+  "x": "Opioids slow intestinal motility, so constipation is an expected and common side effect.",
+  "xa": "الإمساك (Constipation) عرض جانبي متوقع للمسكنات الأفيونية.",
+  "q": "Expected side effect of opioid medication:"
+ },
+ "3336": {
+  "x": "Naloxone is an opioid antagonist that reverses morphine overdose; flumazenil reverses benzodiazepines.",
+  "xa": "ترياق المورفين هو النالوكسون (Naloxone).",
+  "q": "What is the primary antidote for morphine overdose?"
+ },
+ "3338": {
+  "x": "Rate = (250 mL × 15 gtt/mL) ÷ 480 min ≈ 7.8, about 8 gtt/min; none of the original options was correct.",
+  "xa": "معدل التنقيط = (250 × 15) ÷ 480 ≈ 8 نقاط/دقيقة.",
+  "a": 2,
+  "q": "A patient has an order to receive 250 mL of IV fluid containing medication over 8 hours. The IV tubing has a drop factor of 15 gtt/mL. What is the correct IV flow rate in drops per minute (gtt/min)?",
+  "o": [
+   "25 gtt/min",
+   "52 gtt/min",
+   "8 gtt/min",
+   "31 gtt/min"
+  ]
+ },
+ "3342": {
+  "x": "Magnesium sulfate is the drug of choice to prevent and treat seizures in preeclampsia/eclampsia.",
+  "xa": "المغنيسيوم سلفات (Magnesium sulfate) يمنع التشنجات في تسمم الحمل."
+ },
+ "3343": {
+  "x": "Calcium gluconate is the antidote for magnesium sulfate toxicity.",
+  "xa": "ترياق المغنيسيوم سلفات هو Calcium gluconate."
+ },
+ "3344": {
+  "x": "Magnesium is excreted by the kidneys; decreased urine output (<30 mL/hr) accompanies and worsens toxicity, along with loss of reflexes and respiratory depression (not hyperreflexia).",
+  "xa": "قلة البول من علامات تسمم المغنيسيوم، مع ضعف المنعكسات."
+ },
+ "3346": {
+  "x": "In MI, morphine relieves pain and reduces anxiety and restlessness, which lowers sympathetic stimulation and myocardial oxygen demand.",
+  "xa": "المورفين في الجلطة يقلل القلق والتوتر (anxiety) والألم."
+ },
+ "3354": {
+  "x": "A pain score of 8/10 is severe pain, which requires a strong opioid such as morphine; paracetamol and ibuprofen are for mild to moderate pain.",
+  "xa": "الألم الشديد (8 من 10) يعالج بالمورفين (Morphine).",
+  "a": 0
+ },
+ "3355": {
+  "x": "For severe chest pain suspected to be ACS, aspirin is given early to prevent further clot formation and reduce mortality.",
+  "xa": "ألم الصدر الشديد (احتمال جلطة) نتوقع إعطاء الأسبرين (Aspirin)."
+ },
+ "3357": {
+  "x": "Orthostatic hypotension is managed by teaching the patient to change position slowly (sit before standing); the drug should not be stopped without the prescriber.",
+  "xa": "انصح المريض بتغيير وضعيته ببطء لتجنب هبوط الضغط الوضعي.",
+  "o": [
+   "Stop the medication",
+   "Take the medication at meal time",
+   "Change position slowly from lying to standing",
+   "Take another medication"
+  ]
+ },
+ "3368": {
+  "x": "A single (one-time) order is given once at a specified time; a stat order is given immediately, PRN as needed, and a standing order is a routine protocol.",
+  "xa": "الأمر لمرة واحدة في وقت محدد يسمى (Single order).",
+  "o": [
+   "A single (one-time) order",
+   "A stat order",
+   "A PRN order",
+   "A standing order"
+  ]
+ },
+ "3369": {
+  "x": "Suspected drug diversion should be reported through the chain of command to the nurse supervisor, not confronted directly or shared with the patient.",
+  "xa": "الشك بسرقة الأدوية يُبلغ للمشرفة (nurse supervisor)."
+ },
+ "3370": {
+  "x": "Morphine 5 mg IM is a valid, usual dose with a proper order, so the nurse gives it after assessing the patient (e.g., respirations).",
+  "xa": "إذا كان الأمر صحيحاً والجرعة مناسبة، أعطِ الدواء."
+ },
+ "3371": {
+  "x": "1 g = 1000 mg; 1000 ÷ 500 = 2 tablets per dose.",
+  "xa": "1 غرام = 1000 ملغ، إذن حبتان لكل جرعة."
+ },
+ "3372": {
+  "x": "Concentration = 5000 mg ÷ 250 mL = 20 mg/mL, so 20 mg/hr ÷ 20 mg/mL = 1 mL/hr; none of the original options was correct.",
+  "xa": "التركيز 20 ملغ/مل، إذن 20 ملغ/ساعة = 1 مل/ساعة.",
+  "a": 0,
+  "o": [
+   "1",
+   "10",
+   "15",
+   "20"
+  ],
+  "q": "The doctor ordered a medication 5000 mg. The nurse diluted it in 250 mL of D5NS and set the dose on the infusion pump to 20 mg/hr. How many mL should the nurse give per hour?"
+ },
+ "3373": {
+  "x": "A respiratory rate of 11 is near the respiratory depression threshold, so it is the finding to assess carefully before giving morphine.",
+  "xa": "قبل المورفين، تقييم معدل التنفس هو الأهم."
+ },
+ "3374": {
+  "x": "Nitroglycerin dilates coronary and peripheral vessels, increasing blood flow to the heart and lowering myocardial oxygen demand; it lowers BP.",
+  "xa": "النيتروجلسرين يوسع الأوعية ويزيد تروية القلب."
+ },
+ "3375": {
+  "x": "Any substitution requires a new order, so the nurse first notifies the prescriber about the shortage and the suggested alternative.",
+  "xa": "أي دواء بديل يحتاج أمر جديد من الطبيب."
+ },
+ "3378": {
+  "x": "Rising errors call for a root cause analysis to find system problems, followed by staff education, rather than punishment.",
+  "xa": "عند زيادة الأخطاء نعمل تحليل السبب الجذري (Root cause analysis) وتثقيف."
+ },
+ "3379": {
+  "x": "A respiratory rate below 12 indicates respiratory depression risk, so morphine should be withheld.",
+  "xa": "نوقف المورفين إذا كان التنفس أقل من 12."
+ },
+ "3380": {
+  "x": "Beta blockers like atenolol must not be stopped abruptly because rebound tachycardia, hypertension, or angina can occur.",
+  "xa": "لا توقف الأتينولول (Atenolol) فجأة."
+ },
+ "3382": {
+  "x": "Clinical improvement after starting antibiotics is usually seen within 48–72 hours, when the response is reassessed.",
+  "xa": "تظهر استجابة المضاد الحيوي عادة خلال 48–72 ساعة.",
+  "q": "How long does it usually take from the start of antibiotic therapy until a clinical response appears?",
+  "o": [
+   "48–72 hours",
+   "6 weeks",
+   "10 weeks",
+   "3 months"
+  ]
+ },
+ "3387": {
+  "x": "Excess thyroxine produces hyperthyroid effects such as increased appetite, weight loss, tachycardia, and heat intolerance.",
+  "xa": "الثيروكسين (Thyroxine) يزيد الشهية."
+ },
+ "3389": {
+  "x": "Protamine sulfate binds and neutralizes heparin.",
+  "xa": "ترياق الهيبارين هو Protamine sulfate."
+ },
+ "3390": {
+  "x": "Naloxone reverses opioid effects such as morphine-induced respiratory depression.",
+  "xa": "ترياق المورفين هو Naloxone."
+ },
+ "3391": {
+  "x": "Vitamin K restores clotting factor synthesis and reverses warfarin.",
+  "xa": "ترياق الوارفارين هو فيتامين ك (Vitamin K)."
+ },
+ "3392": {
+  "x": "Corticosteroids are taken in the early morning to mimic the natural cortisol peak and reduce adrenal suppression and insomnia.",
+  "xa": "الكورتيزون يؤخذ صباحاً باكراً."
+ },
+ "3394": {
+  "x": "IV nitroglycerin is a vasodilator, so hypotension is the key hemodynamic sign to monitor.",
+  "xa": "مع النيتروجلسرين الوريدي نراقب هبوط الضغط (Hypotension)."
+ },
+ "3395": {
+  "x": "In MI, morphine relieves pain and causes venodilation that decreases preload and myocardial oxygen demand.",
+  "xa": "المورفين في الجلطة يخفف الألم ويقلل الحمل القبلي (preload)."
+ },
+ "3397": {
+  "x": "Clozapine is an atypical (second-generation) antipsychotic; thioridazine, chlorpromazine, and haloperidol are typical antipsychotics.",
+  "xa": "الكلوزابين (Clozapine) مثال على مضادات الذهان غير النمطية.",
+  "q": "The mother of a patient on an antipsychotic drug asked the doctor about it, and was told her son takes an atypical antipsychotic. Which of the following is an example of this type of drug?"
+ },
+ "3403": {
+  "x": "Nitroglycerin causes vasodilation, so hypotension is the most important hemodynamic effect to monitor.",
+  "xa": "أهم علامة مع النيتروجلسرين هي هبوط الضغط.",
+  "o": [
+   "Bradycardia",
+   "Hypotension",
+   "Tachypnea",
+   "Hyperthermia"
+  ]
+ },
+ "3404": {
+  "x": "Naloxone is a direct opioid receptor antagonist and is the antidote for morphine overdose.",
+  "xa": "ترياق المورفين المباشر هو Naloxone (Narcan)."
+ },
+ "3405": {
+  "x": "Digoxin toxicity causes visual disturbances such as green-yellow halos around lights.",
+  "xa": "رؤية هالة خضراء/صفراء علامة تسمم الديجوكسين (Digoxin)."
+ },
+ "3406": {
+  "x": "Opioid analgesics carry high risk of dependence and respiratory depression, so they need the most careful assessment and clarification.",
+  "xa": "المسكنات الأفيونية (Opioids) خطرها الإدمان وهبوط التنفس."
+ },
+ "3407": {
+  "x": "A respiratory rate of 8/min indicates respiratory depression, so the nurse should question giving morphine.",
+  "xa": "التنفس 8 في الدقيقة يمنع إعطاء المورفين.",
+  "q": "Which finding would make the nurse question administering morphine?"
+ },
+ "3415": {
+  "x": "A bar chart compares frequencies across distinct categories, such as types of medication errors; a histogram is for continuous data.",
+  "xa": "المخطط العمودي (Bar chart) يعرض تكرار أنواع الأخطاء."
+ },
+ "3417": {
+  "x": "Antipyretics (e.g., paracetamol) reduce fever.",
+  "xa": "خافض الحرارة يسمى (Antipyretic)."
+ },
+ "3418": {
+  "x": "Furosemide causes diuresis within hours, so a morning dose prevents nocturia and sleep disruption.",
+  "xa": "يؤخذ الفوروسيمايد (Furosemide) صباحاً لتجنب التبول ليلاً."
+ },
+ "3419": {
+  "x": "Pulmonary edema classically causes a productive cough with pink, frothy sputum, along with dyspnea, crackles, and tachycardia.",
+  "xa": "البلغم الوردي الرغوي علامة الوذمة الرئوية (Pulmonary edema).",
+  "q": "Which of the following are the classic signs of pulmonary edema?"
+ },
+ "3420": {
+  "x": "Nystagmus, hallucinations, and oliguria (lithium levels usually >2 mEq/L) indicate severe lithium toxicity, a medical emergency.",
+  "xa": "الرأرأة والهلوسة وقلة البول تدل على تسمم ليثيوم شديد (Lithium).",
+  "q": "A patient on lithium carbonate complains of nystagmus, visual hallucinations, and oliguria. These symptoms are most indicative of:"
+ },
+ "3421": {
+  "x": "1000 mL ÷ 6 hr = 166.67, about 167 mL/hr.",
+  "xa": "1000 ÷ 6 = 167 مل/ساعة تقريباً.",
+  "q": "A physician ordered D5NS 1000 mL to be infused over 6 hours. What is the correct infusion rate in mL/hr?"
+ },
+ "3423": {
+  "x": "With a 60 µgtt/mL set, gtt/min equals mL/hr: 250 ÷ 8 = 31.25, about 31 µgtt/min.",
+  "xa": "مع الميكرودريب (60)، النقاط/دقيقة = مل/ساعة = 31.",
+  "q": "A patient needs an IV infusion of 250 mL of NS to run over 8 hours. The IV tubing has a drop factor of 60 microdrops (µgtt)/mL. How many microdrops per minute should the nurse set?"
+ },
+ "3424": {
+  "x": "Aspirin's role in MI is antiplatelet: it decreases platelet plug formation and prevents clot growth; it does not lyse clots.",
+  "xa": "الأسبرين يقلل تكون سدادات الصفائح (platelet plugs).",
+  "q": "A patient with a myocardial infarction (MI) is ordered 800 mg of aspirin. What is the primary indication of aspirin in this case?"
+ },
+ "3425": {
+  "x": "The sleep goal is already met, so the nurse holds the medication, documents the reason, and reports; never wake the patient or leave the drug at the bedside.",
+  "xa": "المريض نائم: أوقف المنوم ووثّق السبب وأبلغ.",
+  "q": "A patient is ordered a sleep medication at 10 PM. At the time of administration, the nurse finds the patient asleep. What is the appropriate nursing action?"
+ },
+ "3426": {
+  "x": "Digoxin slows heart rate, so it is withheld in bradycardia (apical pulse below 60 in adults).",
+  "xa": "لا يُعطى الديجوكسين (Digoxin) إذا كان النبض بطيئاً (أقل من 60).",
+  "q": "Digoxin should not be given to a patient who has which of the following?"
+ },
+ "3428": {
+  "x": "The yellow box in the medication room is the sharps container for disposal of needles and other sharp items.",
+  "xa": "الصندوق الأصفر هو حاوية الأدوات الحادة (Sharps container)."
+ }
+}

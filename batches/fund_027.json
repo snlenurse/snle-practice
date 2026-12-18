@@ -1,0 +1,413 @@
+{
+ "3015": {
+  "x": "IV cannulas should be inserted away from joints, because flexion dislodges the catheter and causes phlebitis or infiltration; saying 'beside the joint' shows a need for more teaching.",
+  "xa": "لا يُركَّب الكانيولا (IV cannula) بجانب المفصل لأن الحركة تُخرجه وتسبب التهاب الوريد.",
+  "q": "Which statement by a nursing student about IV cannulation indicates the need for further teaching?"
+ },
+ "3018": {
+  "x": "In the first post-operative hour the priority is detecting early complications such as bleeding, shock and airway compromise, so vital signs are checked about every 15 minutes.",
+  "xa": "أهم شيء في أول ساعة بعد العملية قياس العلامات الحيوية (vital signs) كل 15 دقيقة."
+ },
+ "3020": {
+  "x": "A 12-year-old is developmentally able to learn self-injection, so teaching the child to give his own insulin (with parents also taught to supervise) is the priority; delaying or trial-and-error is unsafe.",
+  "xa": "طفل عمره 12 سنة يقدر يتعلم يعطي نفسه الإنسولين (self-injection) مع إشراف الأهل.",
+  "a": 0,
+  "q": "A 12-year-old child is newly diagnosed with diabetes mellitus. What is the priority teaching about insulin injection?"
+ },
+ "3021": {
+  "x": "Vitamin C in orange juice enhances iron absorption, while milk, tea and coffee bind or reduce iron absorption.",
+  "xa": "يُؤخذ الحديد مع عصير البرتقال لأن فيتامين C يزيد امتصاصه."
+ },
+ "3022": {
+  "x": "Documentation mainly serves as communication among the healthcare team to ensure continuity and quality of care; it also has legal value, but that is not its only purpose.",
+  "xa": "أهم سبب للتوثيق (documentation) هو التواصل بين الفريق وضمان استمرارية الرعاية.",
+  "q": "What is the most important reason for documentation?",
+  "o": [
+   "Prevent conflict",
+   "Comfort",
+   "Communication & promote care",
+   "Legal only"
+  ]
+ },
+ "3024": {
+  "x": "A private message respectfully re-engages the non-participating learner without embarrassing her in front of the group.",
+  "xa": "أرسل لها رسالة خاصة بدل إحراجها أمام الجميع."
+ },
+ "3025": {
+  "x": "The nurse should first check the discharge/teaching documentation to verify what was taught before escalating or judging the colleague.",
+  "xa": "أول خطوة: راجع تعليمات الخروج الموثقة للتأكد هل تم التثقيف أم لا."
+ },
+ "3026": {
+  "x": "Diabetic patients should cut toenails straight across to prevent ingrown nails and injury; soaking, hot water and walking barefoot increase the risk of skin breakdown and injury.",
+  "xa": "مريض السكري يقص أظافر القدم بشكل مستقيم (straight across) ولا يمشي حافي."
+ },
+ "3027": {
+  "x": "Premenstrual syndrome commonly causes bloating, breast tenderness, irritability and mood changes in the days before menstruation; magnesium sulfate is a drug, not a symptom.",
+  "xa": "أعراض ما قبل الدورة (PMS): انتفاخ، ألم بالثدي، وتقلب المزاج.",
+  "o": [
+   "Bloating, breast tenderness, and mood changes",
+   "Increased appetite only",
+   "Weight loss",
+   "Hair changes"
+  ]
+ },
+ "3032": {
+  "x": "Whole milk is high in saturated fat, so it is limited in a healthy (low-fat) diet; fruits, vegetables and water are encouraged.",
+  "xa": "الحليب كامل الدسم (whole milk) غني بالدهون المشبعة فيُقلَّل منه."
+ },
+ "3033": {
+  "x": "Home remedies like garlic can irritate the skin and delay proper care, so the nurse teaches the patient to refrain from self-treatment.",
+  "xa": "علّم المريض يتجنب العلاج الذاتي مثل وضع الثوم على اللدغة."
+ },
+ "3036": {
+  "x": "Hygiene practices are strongly shaped by cultural beliefs and level of education, not by genetics or weather.",
+  "xa": "النظافة الشخصية تتأثر بالثقافة والتعليم (culture and education)."
+ },
+ "3037": {
+  "x": "Straining (Valsalva) raises intraocular pressure and can harm the surgical site, so avoiding straining is the key instruction; patients should not sleep on the operative side.",
+  "xa": "بعد عملية الجلوكوما تجنب الشد والحزق (straining) لأنه يرفع ضغط العين.",
+  "q": "A patient has just undergone glaucoma surgery. Which instruction is most important?"
+ },
+ "3038": {
+  "x": "General post-operative teaching covers activity as tolerated, wound care, pain management and recognizing signs of infection; complete rest increases complications.",
+  "xa": "تثقيف ما بعد العملية: الحركة حسب التحمل، العناية بالجرح، الألم، وعلامات العدوى."
+ },
+ "3039": {
+  "x": "After cataract surgery, eye drops are instilled into the lower conjunctival sac; rubbing the eye or sleeping on the operative side is avoided.",
+  "xa": "بعد عملية الماء الأبيض (cataract) تُوضع القطرة في الكيس الملتحمي السفلي (conjunctival sac)."
+ },
+ "3040": {
+  "x": "Teaching deep breathing, coughing and incentive spirometry before surgery mainly prevents post-operative respiratory complications such as atelectasis and pneumonia.",
+  "xa": "التثقيف قبل وبعد العملية يمنع مضاعفات الجهاز التنفسي مثل atelectasis والالتهاب الرئوي."
+ },
+ "3041": {
+  "x": "Failing kidneys cannot excrete potassium, phosphorus, sodium and water well, so CKD diets restrict these and control fluids; high protein or unlimited fluids worsen the condition.",
+  "xa": "مريض الكلى المزمن (CKD) يقلل البوتاسيوم والفوسفور والصوديوم والسوائل.",
+  "q": "What is the most important teaching for a patient with chronic kidney disease (CKD) regarding diet?"
+ },
+ "3042": {
+  "x": "Stoma irritation or infection must be reported early to prevent complications; pouches are emptied/changed more often than weekly, fiber is added gradually, and activity is encouraged.",
+  "xa": "بلّغ عن أي احمرار أو التهاب حول فتحة القولون (stoma).",
+  "q": "A nurse is providing discharge teaching to a patient with a new colostomy. Which instruction is most important?",
+  "o": [
+   "Change the pouch once a week",
+   "Eat a high-fiber diet immediately",
+   "Report any signs of irritation or infection around the stoma",
+   "Avoid all physical activity"
+  ]
+ },
+ "3043": {
+  "x": "A new ileostomy produces large amounts of liquid, electrolyte-rich output, placing the patient at greatest risk of fluid and electrolyte imbalance compared with a sigmoid colostomy that passes formed stool.",
+  "xa": "فتحة اللفائفي (ileostomy) تُخرج سوائل كثيرة فخطر نقص السوائل والأملاح عالي.",
+  "q": "The nurse is preparing teaching plans for several patients. Which patient is at greatest risk for fluid and electrolyte imbalance?"
+ },
+ "3044": {
+  "x": "Documenting a return demonstration shows measurable evidence that learning occurred, which is better than noting that instructions were given or that understanding was verbalized.",
+  "xa": "أفضل توثيق للتثقيف هو أن المريض أدّى الإجراء بنفسه بشكل صحيح (return demonstration).",
+  "q": "The best example of documentation of patient teaching regarding wound care is:"
+ },
+ "3045": {
+  "x": "A floated nurse with limited experience should get a stable patient with familiar care needs, such as incentive spirometry teaching; ventilator, post-bronchoscopy and TB patients need more specialized care.",
+  "xa": "الممرضة الجديدة المنقولة تأخذ مريض مستقر رعايته مألوفة مثل تعليم incentive spirometer.",
+  "q": "The charge nurse is making assignments for the next shift. Which patient should be assigned to the fairly new nurse (6 months experience) pulled from the surgical unit to the medical unit?"
+ },
+ "3046": {
+  "x": "TB drugs such as isoniazid must be taken for the full prescribed course (usually 6-9 months), not stopped when feeling well, to prevent relapse and drug resistance.",
+  "xa": "علاج السل (TB) يُكمَّل كاملاً حتى لو تحسّن المريض لمنع المقاومة.",
+  "q": "When a patient with TB is being prepared for discharge, which statement by the patient indicates the need for further teaching?"
+ },
+ "3051": {
+  "x": "After pacemaker insertion the patient avoids heavy lifting (about >5 kg) and raising the arm on the insertion side above the shoulder until approved, to prevent lead dislodgement; complete immobility of the arm is not required and causes stiffness.",
+  "xa": "بعد تركيب جهاز تنظيم القلب (pacemaker) تجنب حمل أكثر من 5 كغ حتى يسمح الطبيب.",
+  "a": 1
+ },
+ "3053": {
+  "x": "Statins like atorvastatin should be taken every day at the same time for consistent cholesterol control; they are not PRN medications.",
+  "xa": "الأتورفاستاتين (atorvastatin) يُؤخذ يومياً في نفس الوقت."
+ },
+ "3054": {
+  "x": "Protein and vitamin C support tissue repair and immune function, helping prevent infection during pregnancy.",
+  "xa": "البروتين وفيتامين C يقويان المناعة عند الحامل."
+ },
+ "3055": {
+  "x": "Sunscreen should be used whenever outdoors (and reapplied about every 2 hours); sun exposure should be avoided mainly at midday, not in the morning or late afternoon.",
+  "xa": "استخدم واقي الشمس (sunscreen) عند أي نشاط خارجي."
+ },
+ "3056": {
+  "x": "NSAIDs reduce renal lithium clearance and can cause lithium toxicity, so saying they can be taken freely needs correction.",
+  "xa": "مسكنات NSAIDs ترفع مستوى الليثيوم (lithium) وتسبب تسمم."
+ },
+ "3057": {
+  "x": "Rigidity and impaired swallowing in Parkinson's disease cause dysphagia, putting the client at highest risk for aspiration.",
+  "xa": "مريض باركنسون عنده صعوبة بلع (dysphagia) وخطر الشفط (aspiration).",
+  "o": [
+   "loose stools and choking.",
+   "drooling and a loss of appetite.",
+   "constipation and drooling.",
+   "dysphagia and aspiration."
+  ]
+ },
+ "3058": {
+  "x": "Drinking 2-3 liters of fluid daily flushes bacteria from the urinary tract and relieves symptoms; antibiotics must be completed as prescribed.",
+  "xa": "اشرب 2-3 لتر ماء يومياً لطرد البكتيريا من المسالك البولية."
+ },
+ "3059": {
+  "x": "Cranberry juice may reduce bacterial adherence to the bladder wall and is commonly advised in UTI; restricting fluids or drinking coffee worsens irritation.",
+  "xa": "عصير التوت البري (cranberry) يساعد في التهاب المسالك البولية."
+ },
+ "3060": {
+  "x": "An anxious or overwhelmed learner cannot absorb much, so the nurse limits teaching to essential points that prevent complications and continues later.",
+  "xa": "إذا الأم مو مستعدة، اختصر التثقيف على أهم النقاط فقط."
+ },
+ "3061": {
+  "x": "A normal BCG reaction is a small papule that may ulcerate and heal leaving a small scar within weeks; this is expected, not a complication.",
+  "xa": "لقاح السل BCG يسبب حبة صغيرة تتقرح ثم تترك ندبة، وهذا طبيعي."
+ },
+ "3062": {
+  "x": "Correct latch requires the baby's mouth to cover most of the areola, not just the nipple, which ensures effective feeding and prevents sore nipples.",
+  "xa": "فم الطفل يغطي الهالة (areola) كلها تقريباً وليس الحلمة فقط."
+ },
+ "3063": {
+  "x": "Levothyroxine is best absorbed on an empty stomach in the morning, 30-60 minutes before breakfast; food and calcium reduce absorption.",
+  "xa": "الليفوثيروكسين (levothyroxine) يُؤخذ على معدة فاضية صباحاً."
+ },
+ "3064": {
+  "x": "SSRIs usually take 2-6 weeks to show full antidepressant effect, so patients should continue taking them; tyramine restriction applies to MAOIs.",
+  "xa": "أدوية SSRIs تحتاج عدة أسابيع حتى يظهر مفعولها، فلا توقفها."
+ },
+ "3065": {
+  "x": "In heart failure the patient should measure and limit total daily fluids to the prescribed amount; unlimited or doubled fluids worsen congestion.",
+  "xa": "مريض فشل القلب (heart failure) يلتزم بكمية السوائل المحددة يومياً.",
+  "o": [
+   "“I will measure my fluids and stay within the prescribed daily limit.”",
+   "“I can drink unlimited water.”",
+   "“I will avoid fruits and soups.”",
+   "“I can double my fluid intake.”"
+  ]
+ },
+ "3066": {
+  "x": "TB spreads by the airborne route, so an N95 respirator (with a negative-pressure room and door closed) is the key measure; keeping the door open spreads infection.",
+  "xa": "السل (TB) ينتقل بالهواء (airborne) فنلبس كمامة N95."
+ },
+ "3067": {
+  "x": "Smoke/fire detectors give early warning and are the most effective single measure for preventing burn injuries and deaths at home.",
+  "xa": "تركيب كاشف الدخان (smoke detector) أفضل وسيلة لمنع الحروق في البيت."
+ },
+ "3068": {
+  "x": "Feeding upright prevents milk from pooling and entering the short, horizontal Eustachian tube, reducing otitis media; supine (bottle-propping) feeding increases risk.",
+  "xa": "رضاعة الطفل وهو جالس (upright) تمنع التهاب الأذن الوسطى."
+ },
+ "3069": {
+  "x": "The nurse should not take the client's anger personally; this allows a calm, therapeutic response instead of defensiveness.",
+  "xa": "لا تأخذ غضب المريض بشكل شخصي."
+ },
+ "3070": {
+  "x": "MMR is the combined vaccine against measles, mumps and rubella; DTaP, IPV and Hib protect against other diseases.",
+  "xa": "لقاح MMR يحمي من الحصبة والنكاف والحصبة الألمانية."
+ },
+ "3071": {
+  "x": "Of the options, only anemia involves a deficit of red cells that transfusion can correct (indicated when severe or symptomatic); dehydration, vitamin D deficiency and hypokalemia are treated otherwise.",
+  "xa": "نقل الدم يُعطى لفقر الدم (anemia) الشديد وليس للجفاف أو نقص البوتاسيوم."
+ },
+ "3072": {
+  "x": "A return demonstration is the best way to evaluate psychomotor learning such as insulin injection; verbal agreement or reading does not prove skill.",
+  "xa": "أفضل تقييم للتعليم هو أن الأم تطبّق الحقنة أمامك (return demonstration)."
+ },
+ "3073": {
+  "x": "The cane is held on the stronger (unaffected) side so it moves together with the weak leg and widens the base of support.",
+  "xa": "العكاز (cane) يُمسك باليد في الجهة القوية."
+ },
+ "3076": {
+  "x": "Hand hygiene is the single most effective way to prevent the spread of hospital infections, so educating staff on it is the priority.",
+  "xa": "غسل اليدين (hand hygiene) أهم وسيلة لمنع انتشار العدوى."
+ },
+ "3079": {
+  "x": "Levothyroxine is taken on an empty stomach in the morning and continued for life; milk/calcium reduce absorption and stopping causes relapse.",
+  "xa": "الليفوثيروكسين على معدة فاضية صباحاً ولا يُوقف عند التحسن."
+ },
+ "3080": {
+  "x": "High cholesterol is managed with a low saturated-fat diet, regular exercise and adherence to prescribed medication; avoiding all fat is unnecessary.",
+  "xa": "ارتفاع الكوليسترول: حمية، رياضة، والالتزام بالدواء."
+ },
+ "3081": {
+  "x": "Health education means giving people information and skills to promote health and prevent disease, not only medication or discharge instructions.",
+  "xa": "التثقيف الصحي هو إعطاء معلومات ومهارات لتعزيز الصحة والوقاية من المرض."
+ },
+ "3082": {
+  "x": "Neck swelling or breathing difficulty may indicate hematoma or airway compromise after thyroidectomy and must be reported immediately; hyperextending the neck strains the incision.",
+  "xa": "بعد استئصال الغدة الدرقية (thyroidectomy) بلّغ فوراً عن تورم الرقبة أو صعوبة التنفس."
+ },
+ "3083": {
+  "x": "After TEF repair, strictures or recurrent fistula can cause airway problems, so parents must recognize cyanosis and respiratory distress first.",
+  "xa": "بعد إصلاح TEF الأهل لازم يعرفون علامات الزرقة (cyanosis)."
+ },
+ "3084": {
+  "x": "The surgical time-out is a pause immediately before incision to verify the correct patient, procedure and site with the whole team.",
+  "xa": "الـ Time-Out هو التحقق النهائي قبل الشق الجراحي."
+ },
+ "3085": {
+  "x": "After CABG, activity is increased gradually to rebuild endurance while protecting the sternum; heavy lifting and stopping medications are avoided.",
+  "xa": "بعد عملية القلب المفتوح (CABG) زِد النشاط تدريجياً."
+ },
+ "3086": {
+  "x": "Feeding an infant with cleft palate in an upright position lets gravity direct milk to the stomach and reduces aspiration and nasal regurgitation; frequent burping is also needed.",
+  "xa": "طفل الشفة/الحلق المشقوق (cleft palate) يُرضع وهو جالس منتصب لمنع الشفط.",
+  "o": [
+   "Give the infant an iron supplement daily.",
+   "Use a lateral position when feeding.",
+   "Maintain an upright feeding position (Semi-Fowler’s or higher).",
+   "Burp the infant only after finishing the entire feeding."
+  ]
+ },
+ "3087": {
+  "x": "Breast self-examination uses the finger pads in a systematic pattern (lines, circles or wedges) to cover the whole breast; it is done monthly in both lying and standing positions.",
+  "xa": "فحص الثدي الذاتي يُغطي الثدي كامل بنمط منظم (دوائر أو خطوط) باستخدام أطراف الأصابع."
+ },
+ "3088": {
+  "x": "The cord stump heals fastest when kept clean and dry, with the diaper folded below it; moisture, creams and tight covering promote infection.",
+  "xa": "السُرّة تُترك نظيفة وجافة والحفاض تحتها."
+ },
+ "3089": {
+  "x": "Staff with open, weeping hand lesions should not give direct patient care even with gloves; feeding without gloves is acceptable and the other actions are correct.",
+  "xa": "الممرضة اللي في يدها جروح مفتوحة ما تعطي رعاية مباشرة حتى مع القفازات.",
+  "q": "Which finding indicates a break in infection control technique and requires staff education?"
+ },
+ "3090": {
+  "x": "A nurse with open, weeping hand lesions should be restricted from direct client care, as gloves do not fully protect patients or the nurse; the other actions follow infection-control rules.",
+  "xa": "الجروح المفتوحة في يد الممرضة تمنعها من الرعاية المباشرة.",
+  "a": 2,
+  "q": "Which of the following findings indicates a break in technique and the need for staff education on infection control procedures?",
+  "o": [
+   "A nurse aide does not wear gloves when feeding an elderly client",
+   "The nurse puts on a mask, gown, and gloves before entering the room of a client on strict isolation",
+   "A nurse with open, weeping lesions on the hands puts on gloves before giving direct client care",
+   "A client with active tuberculosis is asked to wear a mask when leaving the room"
+  ]
+ },
+ "3091": {
+  "x": "Hypertrophic pyloric stenosis causes forceful projectile vomiting after feeds; currant-jelly stool suggests intussusception.",
+  "xa": "تضيق البواب (pyloric stenosis) يسبب ترجيع قوي مقذوف (projectile vomiting).",
+  "q": "The nurse is assessing an infant with pyloric stenosis. Which finding is the nurse likely to note?"
+ },
+ "3092": {
+  "x": "Active pulmonary TB requires airborne precautions; MRSA needs contact, while hepatitis B and UTI need standard precautions.",
+  "xa": "السل الرئوي النشط (TB) يحتاج عزل هوائي (airborne).",
+  "q": "Which patient requires airborne precautions?",
+  "o": [
+   "Patient with active pulmonary tuberculosis",
+   "Patient with MRSA",
+   "Patient with Hepatitis B",
+   "Patient with UTI"
+  ]
+ },
+ "3093": {
+  "x": "Vaginal bleeding with a history of placental abruption threatens both mother and fetus and needs immediate assessment; the others are stable.",
+  "xa": "النزيف المهبلي مع تاريخ انفصال المشيمة (placental abruption) أولوية قصوى."
+ },
+ "3094": {
+  "x": "Soap dries and cracks the nipples by removing natural oils, so only water is used; washing with soap after every feed needs correction.",
+  "xa": "لا تُغسل الحلمة بالصابون، يكفي الماء."
+ },
+ "3095": {
+  "x": "Diabetic patients with reduced sensation should never walk barefoot, even indoors, because unnoticed injuries can lead to ulcers.",
+  "xa": "مريض السكري لا يمشي حافي حتى داخل البيت."
+ },
+ "3097": {
+  "x": "Spicy and fatty foods relax the lower esophageal sphincter or irritate the esophagus, so avoiding them shows understanding; lying down, soda and large meals worsen reflux.",
+  "xa": "مريض الارتجاع (GERD) يتجنب الأكل الحار والدهني."
+ },
+ "3098": {
+  "x": "Early ambulation as instructed after abdominal surgery prevents DVT, pneumonia and ileus; bed rest increases complications.",
+  "xa": "بعد عملية البطن المشي حسب التعليمات يمنع المضاعفات."
+ },
+ "3099": {
+  "x": "Teach-back and return demonstration let the nurse confirm the patient truly understands, unlike lectures, written-only material or yes/no questions.",
+  "xa": "طريقة teach-back والتطبيق العملي تتأكد إن المريض فهم."
+ },
+ "3100": {
+  "x": "Anxiety blocks learning, so the nurse first acknowledges and addresses the woman's fears before continuing teaching.",
+  "xa": "القلق يمنع التعلم، فتعامل مع خوفها أولاً."
+ },
+ "3102": {
+  "x": "Proper hand washing is the primary way to prevent hospital-acquired infections; gloves do not replace hand hygiene, which is needed before and after patient contact.",
+  "xa": "غسل اليدين الصحيح أهم وسيلة لمنع عدوى المستشفيات.",
+  "q": "During hand hygiene education, the nurse explains that hospital-acquired infections can be prevented primarily by:"
+ },
+ "3103": {
+  "x": "Non-slip footwear and clear walkways reduce trip hazards; loose rugs, dim lighting and moving quickly increase fall risk.",
+  "xa": "لمنع السقوط: حذاء غير زلق وممرات خالية من العوائق.",
+  "q": "A nurse teaches an elderly patient about fall prevention at home. Which intervention is most appropriate?"
+ },
+ "3104": {
+  "x": "Bran, figs and prunes are high in fiber (prunes also contain sorbitol), which softens stool; dairy, white rice and meats can worsen constipation.",
+  "xa": "النخالة والتين والبرقوق غنية بالألياف وتعالج الإمساك.",
+  "q": "A nurse is teaching a patient about foods to relieve constipation. Which foods are most useful?"
+ },
+ "3105": {
+  "x": "Hygiene practices and warning signs that must be reported are essential discharge teaching because they prevent infection and allow early detection of complications.",
+  "xa": "ركّز في تعليمات الخروج على النظافة وعلامات الخطر اللي لازم يبلغون عنها.",
+  "q": "A patient is being discharged home with the family. Which discharge teaching needs more emphasis?",
+  "o": [
+   "Diet management and exercise plan",
+   "Newborn care and vaccination records",
+   "Hygiene practices and alert signs to report",
+   "Family planning and child growth monitoring"
+  ]
+ },
+ "3106": {
+  "x": "Reducing dietary fat and following a heart-healthy routine (balanced diet, regular activity) slows atherosclerosis; more fat, sodium or inactivity worsens disease.",
+  "xa": "لمرض القلب: قلل الدهون والتزم بنمط حياة صحي للقلب.",
+  "q": "A client with mild, well-controlled cardiovascular disease asks for advice on preventing disease progression. Which lifestyle modification should the nurse advocate?"
+ },
+ "3107": {
+  "x": "Chest compressions are given in the center of the chest on the lower half of the sternum, which compresses the heart most effectively.",
+  "xa": "مكان الضغط في الإنعاش (CPR) منتصف الصدر على النصف السفلي من عظمة القص.",
+  "q": "A chest diagram asks: where is the correct hand position for CPR chest compressions?"
+ },
+ "3109": {
+  "x": "Celiac disease requires lifelong strict avoidance of gluten, since even small amounts damage the intestinal lining regardless of symptoms.",
+  "xa": "مريض السيلياك (celiac) يلتزم بحمية خالية من الجلوتين تماماً مدى الحياة.",
+  "q": "What is the most important teaching for a patient with celiac disease?"
+ },
+ "3110": {
+  "x": "Asking the patient to demonstrate the procedure (return demonstration) is the way to confirm he disposes of secretions correctly.",
+  "xa": "للتأكد إن المريض فهم، اطلب منه يطبّق الطريقة أمامك.",
+  "q": "A patient with TB is taught the safe way to dispose of respiratory secretions before discharge. How can the nurse ensure he does it correctly?"
+ },
+ "3111": {
+  "x": "Supervised walking exercise builds collateral circulation and improves claudication in PAD; elevating legs, heat and tight clothing reduce arterial flow or cause injury.",
+  "xa": "مريض شرايين الأطراف (PAD) يمشي بانتظام لتحسين الدورة الجانبية.",
+  "q": "What is the most important teaching for a patient with peripheral artery disease (PAD)?"
+ },
+ "3112": {
+  "x": "Major burns cause loss of serum proteins and skin barrier, reducing immunity, so the patient should protect himself from infection by wearing a mask and avoiding crowded public places.",
+  "xa": "مريض الحروق مناعته ضعيفة، فيلبس كمامة في الأماكن العامة.",
+  "a": 2,
+  "q": "When planning discharge teaching for a patient treated for third-degree burns over 30% of the body, the nurse knows that the large serum loss reduces immune function. Which instruction should be included?",
+  "o": [
+   "Increase sodium intake to replace lost serum",
+   "Wear supplemental oxygen at night",
+   "Wear masks while in public spaces",
+   "Take a multiple vitamin tablet at night"
+  ]
+ },
+ "3113": {
+  "x": "Diuretics cause fluid and electrolyte loss, so daily weight monitoring and watching for dehydration or low potassium is key; doses are taken in the morning to avoid nocturia.",
+  "xa": "مع مدرّات البول (furosemide) راقب الوزن يومياً وعلامات الجفاف.",
+  "q": "What is the most important teaching for a patient taking a diuretic (e.g., furosemide)?"
+ },
+ "3114": {
+  "x": "With neuropathy and poor circulation, properly fitted protective footwear prevents unnoticed injuries and ulcers; barefoot walking, hot soaks and deep nail trimming cause harm.",
+  "xa": "مريض السكري مع اعتلال الأعصاب يلبس حذاء مناسب ومريح دائماً.",
+  "q": "A diabetic patient has peripheral neuropathy and poor circulation in the lower extremities. Which foot-care teaching point is most critical?"
+ },
+ "3115": {
+  "x": "GERD is managed by elevating the head of the bed, avoiding trigger foods and eating small frequent meals; large meals, soda and lying down after eating worsen reflux.",
+  "xa": "مريض الارتجاع يرفع رأس السرير ويأكل وجبات صغيرة ويتجنب المهيجات.",
+  "q": "What is the most important teaching for a patient with new-onset gastroesophageal reflux disease (GERD)?"
+ },
+ "3117": {
+  "x": "Naloxone is an opioid antagonist that reverses morphine-induced respiratory depression; flumazenil reverses benzodiazepines, protamine reverses heparin, and vitamin K reverses warfarin.",
+  "xa": "ترياق المورفين هو النالوكسون (naloxone)."
+ }
+}

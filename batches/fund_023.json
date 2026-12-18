@@ -1,0 +1,371 @@
+{
+ "2555": {
+  "x": "For unilateral pneumonia, positioning the patient with the healthy lung down (right side-lying) improves blood flow to the better-ventilated lung and boosts oxygenation while helping drain the affected left lobe.",
+  "xa": "في التهاب الرئة بجهة واحدة، نخلّي الرئة السليمة تحت (good lung down)، يعني يتمدد على الجنب اليمين."
+ },
+ "2556": {
+  "x": "Bacterial (e.g., meningococcal) meningitis spreads by large respiratory droplets, so droplet precautions are used until 24 hours of effective antibiotics; viral meningitis needs only standard precautions.",
+  "xa": "التهاب السحايا البكتيري يحتاج عزل رذاذي (Droplet)، والفيروسي يكفيه Standard precautions."
+ },
+ "2560": {
+  "x": "RSV spreads mainly by direct contact with secretions and contaminated surfaces, so contact precautions (gown and gloves) are required.",
+  "xa": "فيروس RSV ينتقل باللمس، فيحتاج عزل تلامسي (Contact)."
+ },
+ "2561": {
+  "x": "HIV is transmitted through blood and body fluids, not through air or casual contact, so standard precautions are sufficient for most patients.",
+  "xa": "مريض HIV يكفيه الاحتياطات القياسية (Standard precautions)."
+ },
+ "2562": {
+  "x": "Cranberry juice contains compounds that reduce bacterial adherence to the bladder wall, so it is commonly recommended to help prevent UTIs.",
+  "xa": "عصير التوت البري (Cranberry) يقلل التصاق البكتيريا بالمثانة ويساعد في الوقاية من التهاب البول."
+ },
+ "2563": {
+  "x": "Airborne pathogens are tiny particles that pass through surgical masks; a fit-tested N95 respirator filters them.",
+  "xa": "عزل الهواء (Airborne) يحتاج كمام N95."
+ },
+ "2564": {
+  "x": "TB is transmitted by airborne droplet nuclei, so staff must wear a fit-tested N95 respirator; a surgical mask is placed on the patient during transport.",
+  "xa": "الممرض مع مريض السل يلبس كمام N95."
+ },
+ "2565": {
+  "x": "TB is airborne, so the most effective hospital measure is airborne precautions: a negative-pressure room and N95 respirators for staff; droplet or contact measures are inadequate.",
+  "xa": "السل في المستشفى: غرفة ضغط سلبي (negative pressure) مع كمام N95."
+ },
+ "2566": {
+  "x": "Among the options, BCG vaccination is the main preventive measure, especially against severe childhood TB; single measures like hand washing or antibiotics alone do not stop spread.",
+  "xa": "لقاح السل هو BCG وهو أهم وسيلة وقاية من الخيارات."
+ },
+ "2568": {
+  "x": "Hand hygiene is the single most effective way to prevent healthcare-associated infections; masks, antibiotics, or isolation alone are not as broadly effective.",
+  "xa": "نظافة اليدين (Hand hygiene) أهم وسيلة لمنع عدوى المستشفيات."
+ },
+ "2569": {
+  "x": "Repositioning at least every 2 hours relieves pressure over bony prominences; massaging reddened areas and donut cushions actually increase tissue damage.",
+  "xa": "تغيير وضعية المريض كل ساعتين يمنع قرح الفراش، والتدليك والوسادة الدائرية ممنوعة."
+ },
+ "2570": {
+  "x": "A correct nursing diagnosis has the problem, the related factor (etiology), and the defining characteristics (as evidenced by); the other options are incomplete.",
+  "xa": "التشخيص التمريضي الصحيح: مشكلة + related to + as evidenced by."
+ },
+ "2572": {
+  "x": "Option B follows NANDA PES format with a nursing problem, cause, and evidence; medical diagnoses, needs statements, and 'risk' diagnoses with 'as evidenced by' are incorrect.",
+  "xa": "صيغة NANDA: المشكلة + السبب + الدليل، وتشخيص Risk ما يكون فيه as evidenced by."
+ },
+ "2573": {
+  "x": "Following ABC priorities, airway comes first; pneumonia produces secretions that obstruct the airway, so Ineffective Airway Clearance is the priority.",
+  "xa": "الأولوية حسب ABC: مجرى الهواء أولاً (Ineffective Airway Clearance)."
+ },
+ "2575": {
+  "x": "Reducing handling and suctioning and keeping the head midline and slightly elevated avoids swings in cerebral blood flow that cause IVH; head-down positions, frequent suctioning, and rapid boluses raise the risk.",
+  "xa": "لمنع نزيف الدماغ عند الخديج: قلّل اللمس والشفط وخلي الرأس بالمنتصف ومرفوع قليلاً."
+ },
+ "2580": {
+  "x": "Infection causes local inflammation (swelling, redness, warmth, pain, purulent drainage) and systemic fever; pallor, less pain, and clear drainage are not signs of infection.",
+  "xa": "علامات التهاب الجرح: تورم واحمرار وحرارة (fever)."
+ },
+ "2581": {
+  "x": "Airborne isolation requires a private negative-pressure room (AIIR) with the door closed so airborne particles do not escape, plus N95 respirators for staff.",
+  "xa": "عزل الهواء: غرفة خاصة بضغط سلبي (negative pressure)."
+ },
+ "2582": {
+  "x": "Meningococcal meningitis spreads by large droplets and requires droplet precautions; TB, measles, and chickenpox require airborne precautions.",
+  "xa": "التهاب السحايا البكتيري (Meningococcal) يحتاج Droplet، والسل والحصبة والجدري Airborne."
+ },
+ "2583": {
+  "x": "Hand hygiene aims to remove or kill microorganisms and reduce transmission of infection; improving circulation is not a goal.",
+  "xa": "تحسين الدورة الدموية ليس من أهداف غسل اليدين."
+ },
+ "2584": {
+  "x": "Redness, discharge, and odor can indicate wound infection or complications, while hair growth is a normal finding.",
+  "xa": "نمو الشعر حول الجرح طبيعي وليس مضاعفة."
+ },
+ "2588": {
+  "q": "Which position should the client with appendicitis assume to relieve pain?",
+  "o": [
+   "Prone position",
+   "Sitting position",
+   "Supine position",
+   "Lying with legs drawn up"
+  ],
+  "x": "Flexing the hips and knees (legs drawn up) relaxes the abdominal muscles and reduces tension on the inflamed peritoneum, easing appendicitis pain.",
+  "xa": "مريض الزائدة يرتاح إذا ثنى رجليه على بطنه لأنه يرخي عضلات البطن."
+ },
+ "2593": {
+  "x": "A non-rebreather mask with a reservoir bag delivers about 60–90% oxygen, the highest of these devices, so it achieves the highest saturation.",
+  "xa": "قناع Non-rebreather يعطي أعلى تركيز أكسجين (60-90%)."
+ },
+ "2594": {
+  "o": [
+   "Nasal cannula",
+   "Simple mask",
+   "Non-rebreather mask",
+   "Venturi mask"
+  ],
+  "x": "The non-rebreather mask delivers the highest oxygen concentration (up to about 90%); the Venturi mask is the most precise but not the highest.",
+  "xa": "أعلى تركيز أكسجين من Non-rebreather mask، والـ Venturi أدق تركيز."
+ },
+ "2595": {
+  "x": "Normal SpO2 in a healthy adult is 95–100%, so 100% is the only normal value; 88–92% indicates hypoxemia (except as a target in some COPD patients).",
+  "xa": "نسبة الأكسجين الطبيعية عند البالغ 95-100%."
+ },
+ "2599": {
+  "x": "Saying they do not understand why the medicine is needed directly shows a lack of knowledge; the other statements show correct understanding.",
+  "xa": "إذا قال المريض \"ما أفهم ليش آخذ الدواء\" فهذا دليل على Deficient knowledge."
+ },
+ "2600": {
+  "x": "Gloves are the most contaminated item, so they are removed first, followed by goggles, gown, and mask, then hand hygiene.",
+  "xa": "عند خلع PPE نبدأ بالقفازات لأنها الأكثر تلوثاً."
+ },
+ "2601": {
+  "x": "High Fowler's position lowers the diaphragm and allows maximal lung expansion, improving ventilation in COPD; supine and Trendelenburg worsen breathing.",
+  "xa": "مريض COPD يرتاح في وضعية High Fowler's لأنها توسع الرئة."
+ },
+ "2602": {
+  "o": [
+   "Raise the head 90 degrees with the neck flexed",
+   "Elevate the head of the bed 30 degrees with the head midline",
+   "Sims position",
+   "Trendelenburg"
+  ],
+  "x": "Raising the head of the bed about 30 degrees with the head and neck midline promotes venous drainage from the brain and lowers ICP; neck flexion and head-down positions increase ICP.",
+  "xa": "لتقليل ضغط الدماغ (ICP): نرفع رأس السرير 30 درجة والرأس بالمنتصف."
+ },
+ "2603": {
+  "x": "Left lateral position keeps the gravid uterus off the inferior vena cava, improving venous return and placental blood flow and preventing supine hypotension.",
+  "xa": "الحامل ترتاح على الجنب الأيسر لأنه يبعد الرحم عن الوريد الأجوف (IVC)."
+ },
+ "2604": {
+  "x": "Lithotomy position with the legs abducted and raised in stirrups gives access to the pelvis and perineum during pelvic surgery.",
+  "xa": "عمليات الحوض تكون بوضعية Lithotomy."
+ },
+ "2605": {
+  "x": "Semi-Fowler's position reduces pressure of edema fluid and abdominal contents on the diaphragm, making breathing easier.",
+  "xa": "مريض الكلى مع وذمة وضيق نفس يرتاح في Semi-Fowler's."
+ },
+ "2606": {
+  "x": "Semi-Fowler's position (often with knees flexed) reduces abdominal tension and localizes any drainage to the lower abdomen if the appendix ruptures.",
+  "xa": "مريض الزائدة يوضع Semi-Fowler's لتخفيف الألم."
+ },
+ "2607": {
+  "a": 1,
+  "x": "High Fowler's position with the head slightly flexed aids swallowing, closes the airway, and directs the tube into the esophagus, reducing aspiration risk.",
+  "xa": "إدخال أنبوب المعدة (NGT) يكون بوضعية High Fowler's."
+ },
+ "2608": {
+  "x": "Sitting and leaning forward (or side-lying curled up) widens the spaces between the lumbar vertebrae so the needle can reach the subarachnoid space.",
+  "xa": "التخدير النصفي: المريض يجلس وينحني للأمام عشان تنفتح الفقرات."
+ },
+ "2609": {
+  "o": [
+   "Supine with legs elevated",
+   "Knee-chest (squatting) position",
+   "Left lateral position",
+   "Trendelenburg position"
+  ],
+  "x": "The knee-chest or squatting position increases systemic vascular resistance, reducing the right-to-left shunt and sending more blood to the lungs during a tet spell.",
+  "xa": "نوبة الزرقة في Tetralogy of Fallot: نضع الطفل بوضعية الركبة على الصدر (knee-chest)."
+ },
+ "2610": {
+  "x": "High Fowler's or tripod position (sitting, leaning forward on the arms) lets the diaphragm descend and uses accessory muscles, easing dyspnea in COPD.",
+  "xa": "مريض COPD مع ضيق نفس يرتاح بوضعية Tripod أو High Fowler's."
+ },
+ "2611": {
+  "x": "A semi-recumbent position (head raised about 30–45 degrees) improves lung expansion and reduces aspiration risk after surgery.",
+  "xa": "بعد العملية نرفع رأس المريض (Semi-recumbent) لتحسين التنفس وتقليل الشفط."
+ },
+ "2612": {
+  "x": "Hemorrhoidectomy is commonly done in the lithotomy position, which exposes the anal and perineal area (prone jackknife is an alternative).",
+  "xa": "عملية البواسير تكون بوضعية Lithotomy."
+ },
+ "2614": {
+  "x": "Rotavirus spreads by the fecal-oral route and contaminated surfaces, so contact precautions are required.",
+  "xa": "الروتا فيروس ينتقل بالبراز واللمس، فيحتاج Contact."
+ },
+ "2615": {
+  "x": "MRSA spreads by direct contact with the patient or contaminated items, so contact precautions with gown and gloves are used.",
+  "xa": "جرثومة MRSA تحتاج عزل تلامسي (Contact)."
+ },
+ "2616": {
+  "x": "Stage I is intact skin with non-blanchable redness; Stage II involves partial-thickness loss such as a blister or abrasion.",
+  "xa": "المرحلة الأولى (Stage I): احمرار ما يختفي بالضغط والجلد سليم."
+ },
+ "2617": {
+  "x": "The Braden Scale assesses pressure ulcer risk; Morse is for falls, GCS for consciousness, and APGAR for newborns.",
+  "xa": "مقياس Braden لتقييم خطر قرح الفراش."
+ },
+ "2618": {
+  "x": "The Pap smear detects abnormal cervical cells; mammography, colonoscopy, and PSA screen for breast, colon, and prostate cancer.",
+  "xa": "فحص سرطان عنق الرحم هو Pap smear."
+ },
+ "2619": {
+  "a": 2,
+  "x": "Diminished breath sounds (along with coarse crackles or falling SpO2) suggest secretions blocking the airway; a productive cough, clear breath sounds, and normal saturation do not indicate a need for suctioning.",
+  "xa": "ضعف أصوات التنفس يعني إفرازات تسد المجرى ويحتاج شفط (suctioning)."
+ },
+ "2620": {
+  "x": "Stage III is full-thickness skin loss with visible subcutaneous fat but no exposed muscle, tendon, or bone (which would be Stage IV).",
+  "xa": "المرحلة الثالثة: يظهر الدهن تحت الجلد، والرابعة يظهر العضل أو العظم."
+ },
+ "2625": {
+  "x": "Hand hygiene includes both handwashing with soap and water and alcohol-based hand rub; soap and water are still needed for visibly soiled hands and some infections.",
+  "xa": "نظافة اليدين تشمل الغسل بالماء والصابون والمعقم الكحولي."
+ },
+ "2626": {
+  "x": "Oxygen supports combustion, so it must be kept away from heat and flames; petroleum jelly, smoking, and self-adjusting flow are unsafe.",
+  "xa": "الأكسجين يساعد على الاشتعال، فلازم يكون بعيد عن النار والحرارة."
+ },
+ "2628": {
+  "x": "BCG vaccination combined with early case detection and full treatment breaks the chain of TB transmission; routine antibiotics for everyone promote resistance.",
+  "xa": "مكافحة السل: لقاح BCG مع الاكتشاف والعلاج المبكر."
+ },
+ "2630": {
+  "x": "IBS causes abdominal pain related to eating that is relieved by defecation, without bleeding or weight loss (which suggest IBD).",
+  "xa": "القولون العصبي (IBS): ألم بطن يخف بعد الإخراج."
+ },
+ "2631": {
+  "x": "Classic TB symptoms include night sweats, persistent cough, low-grade fever, and weight loss.",
+  "xa": "من أعراض السل: التعرق الليلي (night sweats)."
+ },
+ "2632": {
+  "x": "Measuring vital signs on stable patients can be delegated to assistive personnel; assessment, medication administration, and diagnosis remain nursing responsibilities.",
+  "xa": "المساعد يقدر يقيس العلامات الحيوية، أما التقييم والأدوية للممرض."
+ },
+ "2634": {
+  "x": "An abdominal X-ray shows dilated bowel loops and air-fluid levels of obstruction, while BUN and electrolytes may be abnormal in both conditions.",
+  "xa": "أشعة البطن (Abdominal X-ray) تكشف انسداد الأمعاء."
+ },
+ "2635": {
+  "x": "Sputum culture for acid-fast bacilli confirms active TB; the skin test shows only exposure, and the chest X-ray is suggestive but not diagnostic.",
+  "xa": "تأكيد السل النشط يكون بزراعة البلغم (Sputum culture AFB)."
+ },
+ "2636": {
+  "x": "ELISA (antigen/antibody immunoassay) is the initial screening test for HIV; positive results are confirmed with further testing, and CD4 counts monitor disease progression.",
+  "xa": "الفحص الأولي لـ HIV هو ELISA."
+ },
+ "2637": {
+  "o": [
+   "Chest X-ray",
+   "Tuberculin skin test",
+   "Sputum culture for AFB",
+   "Blood test"
+  ],
+  "x": "Sputum culture growing Mycobacterium tuberculosis is the most accurate (gold standard) confirmation; X-ray and skin test only suggest disease or exposure.",
+  "xa": "أدق فحص لتأكيد السل هو زراعة البلغم (Sputum culture)."
+ },
+ "2638": {
+  "x": "The Pap smear collects cervical cells to screen for precancerous and cancerous changes.",
+  "xa": "فحص عنق الرحم هو Pap smear."
+ },
+ "2640": {
+  "x": "The Morse Fall Scale assesses fall risk; Braden is for pressure ulcers, GCS for consciousness, and APGAR for newborns.",
+  "xa": "مقياس Morse لتقييم خطر السقوط."
+ },
+ "2641": {
+  "x": "Measles is transmitted by airborne particles that stay suspended in air, so airborne precautions with a negative-pressure room and N95 are required.",
+  "xa": "الحصبة (Measles) تحتاج عزل هوائي (Airborne)."
+ },
+ "2642": {
+  "o": [
+   "Contact isolation room",
+   "Negative pressure room",
+   "Standard ward room",
+   "Protective isolation room"
+  ],
+  "x": "A negative-pressure room pulls air inward and exhausts it safely so airborne organisms like TB do not escape into the hallway.",
+  "xa": "أمراض الهواء مثل السل تحتاج غرفة ضغط سلبي (negative pressure)."
+ },
+ "2643": {
+  "a": 3,
+  "x": "Receiving the DPT vaccine does not make a patient infectious, so only standard precautions are needed; droplet precautions are for a patient with active pertussis or diphtheria.",
+  "xa": "اللي أخذ لقاح DPT ما يحتاج عزل، يكفيه Standard precautions."
+ },
+ "2644": {
+  "x": "MRSA spreads by contact with the patient and contaminated surfaces, so contact precautions are required.",
+  "xa": "MRSA يحتاج عزل تلامسي (Contact)."
+ },
+ "2645": {
+  "x": "Pulmonary TB spreads by airborne droplet nuclei, requiring airborne precautions with a negative-pressure room and N95 respirators.",
+  "xa": "السل الرئوي يحتاج عزل هوائي (Airborne)."
+ },
+ "2646": {
+  "x": "BCG is the vaccine against TB, given at birth in the Saudi immunization schedule.",
+  "xa": "لقاح السل هو BCG ويُعطى عند الولادة في السعودية."
+ },
+ "2647": {
+  "x": "BCG is a live attenuated vaccine used to prevent tuberculosis; MMR, Hep B, and DTaP protect against other diseases.",
+  "xa": "لقاح السل هو BCG."
+ },
+ "2648": {
+  "x": "BCG vaccine protects against tuberculosis, especially severe forms like TB meningitis in children.",
+  "xa": "لقاح السل هو BCG."
+ },
+ "2649": {
+  "q": "Which vaccine protects against mumps and rubella, diseases that require droplet precautions?",
+  "x": "MMR protects against measles, mumps, and rubella; mumps and rubella spread by droplets (measles is airborne).",
+  "xa": "لقاح MMR يحمي من النكاف والحصبة الألمانية واللي تحتاج عزل Droplet."
+ },
+ "2650": {
+  "x": "Vitamin A supports epithelial growth and collagen formation, so deficiency causes poor wound healing, dry rough skin, and brittle nails.",
+  "xa": "نقص فيتامين A يسبب جفاف الجلد وبطء التئام الجروح."
+ },
+ "2651": {
+  "a": 2,
+  "q": "Which vitamin helps with pressure ulcer healing?",
+  "o": [
+   "Vitamin D",
+   "Vitamin B12",
+   "Vitamin C",
+   "Vitamin K"
+  ],
+  "x": "Vitamin C is essential for collagen synthesis and tissue repair, so it supports pressure ulcer healing.",
+  "xa": "فيتامين C مهم لتكوين الكولاجين والتئام قرح الفراش."
+ },
+ "2652": {
+  "x": "Vitamin C is a cofactor for collagen synthesis, making it the most important vitamin for wound healing.",
+  "xa": "فيتامين C أهم فيتامين لالتئام الجروح وتكوين الكولاجين."
+ },
+ "2653": {
+  "x": "Resistance is often caused by a kinked or clamped tube, so the nurse first checks the tube; forcing the feed can injure the patient or rupture the tube.",
+  "xa": "إذا حسيت مقاومة أثناء التغذية بالأنبوب، أول شي تأكد إن الأنبوب مو ملتوي."
+ },
+ "2656": {
+  "x": "A fresh tracheostomy tract is not established and may close, so the nurse immediately spreads the stoma with the retention sutures to keep the airway open while help is summoned.",
+  "xa": "إذا طلع أنبوب القصبة الجديد، افتح الفتحة بالخيوط (retention sutures) عشان يبقى مجرى الهواء مفتوح."
+ },
+ "2658": {
+  "x": "Inability to speak suggests the tube has entered the larynx/trachea, so insertion must stop and the tube be withdrawn; coughing or mild discomfort can be expected.",
+  "xa": "إذا المريض ما يقدر يتكلم أثناء إدخال NGT، الأنبوب دخل القصبة، فوقف فوراً."
+ },
+ "2659": {
+  "x": "Choking, coughing, and cyanosis mean the tube is in the airway, so it must be withdrawn immediately and reinserted once the patient recovers.",
+  "xa": "اختناق وكحة وزرقة أثناء إدخال NGT يعني دخل مجرى التنفس، فاسحبه فوراً."
+ },
+ "2661": {
+  "x": "Visibly contaminated gloves should be removed and discarded right away, followed by hand hygiene, to prevent spreading contamination to other PPE or skin.",
+  "xa": "إذا تلوثت القفازات، اخلعها وارمها فوراً ثم نظف يديك."
+ },
+ "2662": {
+  "x": "Placing the tube end 2–3 cm under sterile water creates a temporary water seal that prevents air from entering the pleural space while a new system is set up.",
+  "xa": "إذا انفصل أنبوب الصدر، حط طرفه في ماء معقم عشان يمنع دخول الهواء."
+ },
+ "2663": {
+  "x": "Crepitus indicates subcutaneous emphysema from air leaking into tissues, so the nurse stops suctioning and assesses the patient's airway and breathing.",
+  "xa": "الطقطقة تحت الجلد (crepitus) تعني تسرب هواء؛ وقف الشفط وقيّم المريض."
+ },
+ "2664": {
+  "x": "Intact skin with non-blanchable redness, warmth, and firmness, without blister or purple discoloration, is a Stage 1 pressure injury.",
+  "xa": "احمرار ما يختفي بالضغط والجلد سليم = المرحلة الأولى (Stage 1)."
+ },
+ "2666": {
+  "x": "The sigmoid colon and rectum lie on the left side, so left lateral position lets gravity carry the enema solution into the colon.",
+  "xa": "الحقنة الشرجية على الجنب الأيسر لأن القولون السيني على اليسار فتنزل المحلول بالجاذبية."
+ },
+ "2668": {
+  "x": "Preterm newborns have little brown fat and large surface area; cold stress raises oxygen and glucose consumption, leading to hypoxia, hypoglycemia, and acidosis.",
+  "xa": "البرد عند الخديج يحرق طاقته ويزيد استهلاك الأكسجين، فلازم نمنع فقدان الحرارة."
+ },
+ "2669": {
+  "x": "Anemia reduces oxygen-carrying capacity, and the lower oxygen at high altitude can cause hypoxia and fatigue.",
+  "xa": "مريضة فقر الدم تتجنب المرتفعات لأن الأكسجين قليل وممكن يصير نقص أكسجة (hypoxia)."
+ }
+}

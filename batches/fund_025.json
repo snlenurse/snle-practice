@@ -1,0 +1,407 @@
+{
+ "2772": {
+  "x": "Raising the head of bed 30-45 degrees with the head kept midline helps venous drainage from the brain and lowers ICP; flat, head-down, or neck flexion raise ICP.",
+  "xa": "في ارتفاع الضغط داخل الجمجمة (ICP) نرفع رأس السرير 30-45 درجة والرأس مستقيم.",
+  "q": "What is the recommended position for a patient with increased intracranial pressure (ICP)?"
+ },
+ "2773": {
+  "x": "A sudden tearing or ripping chest pain that radiates to the back is the classic sign of aortic dissection; MI pain is usually crushing pressure.",
+  "xa": "الألم الممزق (tearing) الممتد للظهر علامة تسلخ الشريان الأورطي (Aortic dissection).",
+  "q": "A patient describes chest pain as a \"tearing\" sensation that radiates to the back. The nurse suspects which medical emergency?"
+ },
+ "2774": {
+  "x": "With repeated projectile vomiting, an NG tube is placed for gastric decompression before pyloromyotomy, while fluids and electrolytes are corrected; the child is kept NPO, not fed by tube.",
+  "xa": "قبل عملية تضيق البواب (pyloric stenosis) نركب أنبوب أنفي معدي (NGT) لتفريغ المعدة مو للتغذية.",
+  "q": "A week-old infant with hypertrophic pyloric stenosis has had projectile vomiting 6 times in 24 hours. Which intervention is appropriate before surgery?"
+ },
+ "2775": {
+  "x": "Sitting upright, often leaning forward, lowers the diaphragm and lets the lungs expand, which makes breathing easier for COPD patients.",
+  "xa": "مريض COPD يرتاح أكثر في وضعية الجلوس لأنها تسهل التنفس.",
+  "q": "What is the most comfortable position for a patient with COPD?"
+ },
+ "2798": {
+  "x": "Parkinson disease causes swallowing difficulty (dysphagia), so nutrition teaching aims mainly to prevent aspiration through upright posture, thickened fluids, and small bites.",
+  "xa": "هدف التثقيف الغذائي لمريض باركنسون هو منع الشفط (Aspiration) بسبب صعوبة البلع.",
+  "a": 2,
+  "q": "Nutrition teaching for a patient with Parkinson disease mainly aims to prevent which problem?",
+  "o": [
+   "Choking",
+   "Drooling",
+   "Aspiration",
+   "Dysphasia"
+  ]
+ },
+ "2799": {
+  "x": "Checking whether the wife understood the teaching measures whether the learning goal was met, which is the evaluation step of the nursing process.",
+  "xa": "التأكد من فهم الزوجة للتثقيف هو مرحلة التقييم (Evaluation)."
+ },
+ "2800": {
+  "x": "Asking the patient to show the skill back and correcting him is return demonstration, the best way to teach and check a psychomotor skill such as deep breathing and coughing.",
+  "xa": "طلب المريض يطبّق المهارة قدامك وتصحيحها اسمه العرض العملي (Return demonstration).",
+  "a": 3,
+  "q": "After teaching deep breathing and coughing to a patient who is going to have surgery, the nurse asked him to demonstrate it and then helped him correct his technique. Which teaching method is being used?",
+  "o": [
+   "Silence",
+   "Intervention",
+   "Identification",
+   "Demonstration"
+  ]
+ },
+ "2801": {
+  "x": "In the second stage of labor the nurse coaches the mother to breathe and push (bear down) with each contraction; shaving, enemas, and history review are not second-stage care.",
+  "xa": "في المرحلة الثانية من الولادة نعلّم الأم التنفس والدفع (bear down) مع كل انقباض.",
+  "q": "Which of the following should be included in the nursing care of a woman during the second stage of labor?",
+  "o": [
+   "Shave the perineum",
+   "Administer an enema to the woman",
+   "Careful evaluation of prenatal history",
+   "Coach breathing and bearing down with each contraction"
+  ]
+ },
+ "2803": {
+  "x": "Staff should see a client's anger as part of the illness and not take it personally, which lets them stay calm and therapeutic instead of defensive.",
+  "xa": "عند التعامل مع مريض غاضب لا تأخذ غضبه بشكل شخصي.",
+  "q": "The nurse is teaching a group of nursing students how to care for clients with anger management and aggression problems. Which statement by the nurse is most indicative of effective teaching?"
+ },
+ "2804": {
+  "x": "Large burns lower immune function, so wearing a mask in crowded public places reduces exposure to infection after discharge.",
+  "xa": "مريض الحروق الكبيرة مناعته ضعيفة، فلازم يلبس كمام (mask) في الأماكن العامة.",
+  "a": 2,
+  "q": "When planning discharge teaching for a patient treated for third-degree burns over 30% of the body, the nurse knows that the loss of large amounts of serum lowers immune function. Which instruction should be included?",
+  "o": [
+   "Semi-Fowler position with slight neck flexion",
+   "Wear supplemental oxygen at night",
+   "Wear a mask while in public spaces",
+   "Take a multivitamin tablet at night"
+  ]
+ },
+ "2806": {
+  "x": "Upper respiratory infections are a main risk factor for otitis media because the infant's short, horizontal Eustachian tube lets germs pass from the throat to the middle ear.",
+  "xa": "التهابات الجهاز التنفسي العلوي من أهم أسباب التهاب الأذن الوسطى (otitis media) عند الرضع.",
+  "q": "A 10-month-old infant was admitted with recurrent otitis media within months. The nurse noticed that the parents lack knowledge about the condition. Which risk factor should the nurse include in health teaching?"
+ },
+ "2810": {
+  "x": "Carrying out the planned teaching on incentive spirometry is a nursing action, so it belongs to the implementation step.",
+  "xa": "تنفيذ التثقيف على جهاز التنفس (spirometer) هو مرحلة التنفيذ (Implementation).",
+  "q": "A nurse is giving a teaching session to a patient before appendectomy about how to use an incentive spirometer. Which step of the nursing process is this?"
+ },
+ "2811": {
+  "x": "Daily weight and intake and output are the most accurate ways for the nurse to track fluid excess and the response to treatment in heart failure; diuretics need a prescription.",
+  "xa": "في زيادة السوائل بفشل القلب أهم شي الوزن اليومي وحساب الداخل والخارج (I&O)."
+ },
+ "2812": {
+  "x": "Orlistat blocks fat absorption and so lowers absorption of fat-soluble vitamins; the multivitamin should be taken at least 2 hours apart from orlistat, and a balanced diet is still encouraged.",
+  "xa": "الفيتامينات تؤخذ بفرق ساعتين على الأقل عن الأورليستات (orlistat) لأنه يقلل امتصاصها.",
+  "q": "A male client has received a prescription for orlistat for weight and nutrition management. In addition to the medication, the client plans to take a multivitamin. What teaching should the nurse provide?",
+  "o": [
+   "Following a well-balanced diet is a much healthier approach to good nutrition than depending on a multivitamin. Be sure to take the multivitamin and the medication at least two hours apart.",
+   "As a nutritional supplement, orlistat contains all the recommended daily vitamins and minerals.",
+   "Multivitamins are contraindicated during treatment with weight control medications such as orlistat.",
+   "Take the multivitamin together with orlistat at the same time for best absorption."
+  ]
+ },
+ "2814": {
+  "x": "A cesarean section is not always required for HIV-positive mothers; with antiretroviral therapy and a low viral load, vaginal birth is often allowed, so this statement shows a need for more teaching.",
+  "xa": "الحامل المصابة بـ HIV مو لازم تولد قيصري دائمًا، فهذه العبارة تحتاج تصحيح.",
+  "o": [
+   "“The baby can get the virus from my placenta.”",
+   "“I’m planning on starting on birth control pills.”",
+   "“Not everyone who has the virus gives birth to a baby who has the virus.”",
+   "“I’ll need to have a C-section if I become pregnant and have a baby.”"
+  ]
+ },
+ "2816": {
+  "x": "Spironolactone is potassium-sparing, and salt substitutes contain potassium chloride, so using them can cause hyperkalemia.",
+  "xa": "مع السبيرونولاكتون (spironolactone) تجنب بدائل الملح لأنها فيها بوتاسيوم."
+ },
+ "2817": {
+  "x": "Large, heavy meals increase drowsiness and fatigue in narcolepsy; short planned naps, exercise, and a cool environment help alertness.",
+  "xa": "الوجبات الكبيرة تزيد النعاس والتعب عند مريض النوم القهري (narcolepsy).",
+  "o": [
+   "Eating large meals",
+   "Participating in an exercise program",
+   "Taking brief naps",
+   "Working in a cool environment"
+  ]
+ },
+ "2819": {
+  "x": "The knee-chest position raises systemic vascular resistance, which pushes more blood to the lungs and reduces right-to-left shunting during a tet (hypercyanotic) spell.",
+  "xa": "في نوبة الزرقة (tet spell) نخلي الطفل في وضعية الركبة للصدر (knee-chest).",
+  "q": "The nurse is planning discharge education and should instruct the caregivers that during a hypercyanotic spell, which position is most likely to benefit the child?"
+ },
+ "2820": {
+  "x": "After infective endocarditis, prophylactic antibiotics are needed for dental procedures that disturb the gums or oral mucosa, such as cleaning and extraction; routine GU or pelvic procedures do not need them.",
+  "xa": "مريض التهاب بطانة القلب (endocarditis) يحتاج مضاد حيوي وقائي قبل إجراءات الأسنان.",
+  "q": "A 16-year-old girl developed infective endocarditis after a nose piercing and is receiving discharge teaching on preventing reinfection. Which procedure would most likely require prophylactic antibiotics?",
+  "o": [
+   "Pelvic examination",
+   "Dental cleaning and extraction",
+   "Urinary catheterization",
+   "Bronchoscopy"
+  ]
+ },
+ "2829": {
+  "x": "Pepperoni is a cured, tyramine-rich meat, and cooking does not remove tyramine, so it can trigger a hypertensive crisis with MAOIs; fresh meat is safe.",
+  "xa": "مع أدوية MAOI تجنب الأكل الغني بالتيرامين (tyramine) مثل البيبروني والجبن المعتق."
+ },
+ "2835": {
+  "x": "Suction is applied only after the catheter is inserted, intermittently while withdrawing, for no more than 10-15 seconds, which prevents mucosal injury and hypoxia.",
+  "xa": "لا تشغّل الشفط إلا بعد إدخال القسطرة، وأثناء السحب فقط.",
+  "q": "When teaching students, the correct suction technique is to:"
+ },
+ "2842": {
+  "x": "A black or dusky stoma means poor blood supply (ischemia or necrosis) and must be reported right away; a healthy stoma is pink-red and moist.",
+  "xa": "الفتحة (stoma) السوداء أو الداكنة تعني نقص تروية ولازم نبلغ الطبيب فورًا.",
+  "q": "A nurse is teaching a patient with a new colostomy. The nurse should instruct the patient to notify the doctor immediately if the stoma appears:"
+ },
+ "2845": {
+  "x": "A teenager with diabetes (usually type 1) must manage insulin safely, so correct injection technique comes first; diet and exercise alone are not enough.",
+  "xa": "الأولوية لمراهق السكري تعليمه طريقة حقن الإنسولين الصحيحة."
+ },
+ "2846": {
+  "x": "HIV is not spread through dishes, so washing in hot soapy water is enough; boiling or disposable items are unnecessary.",
+  "xa": "أدوات الأكل لمريض الإيدز تكفي غسلها بالماء الحار والصابون.",
+  "a": 0
+ },
+ "2847": {
+  "x": "A raised toilet seat stops the hip from bending past 90 degrees, which prevents dislocation after hip replacement; crossing legs and low seats raise the risk.",
+  "xa": "بعد تبديل مفصل الورك نستخدم مقعد حمام مرتفع حتى لا ينثني الورك أكثر من 90 درجة."
+ },
+ "2848": {
+  "x": "Feeding the infant upright stops milk from pooling in the short Eustachian tube, which lowers the risk of repeated otitis media.",
+  "xa": "نرضع الطفل وهو بوضع مستقيم (upright) لتقليل التهاب الأذن الوسطى."
+ },
+ "2849": {
+  "x": "Vagotomy can cause dumping and diarrhea, so the patient should maintain adequate hydration (drinking between, not with, small frequent meals); large meals worsen dumping.",
+  "xa": "بعد قطع العصب المبهم (vagotomy) يشرب سوائل كافية بين الوجبات ويأكل وجبات صغيرة."
+ },
+ "2850": {
+  "x": "Milk, tea, and calcium bind iron and reduce its absorption, so this statement needs correcting; vitamin C and an empty stomach improve absorption.",
+  "xa": "الحليب والشاي يقللون امتصاص الحديد، فلا يؤخذ معهم."
+ },
+ "2851": {
+  "x": "Alcohol is a leading cause of pancreatitis and its recurrence, so stopping alcohol completely is the most important teaching.",
+  "xa": "أهم تعليم لمريض التهاب البنكرياس هو إيقاف الكحول تمامًا."
+ },
+ "2852": {
+  "x": "Inaccurate documentation threatens patient safety and must be reported through the proper channel; changing another nurse's record yourself is not allowed.",
+  "xa": "إذا زميلك سجّل علامات حيوية غلط، بلّغ عن الخطأ ولا تصححه بنفسك."
+ },
+ "2853": {
+  "x": "Glucose should be checked on the prescribed schedule even without symptoms, so trends are seen and highs or lows are caught early.",
+  "xa": "فحص السكر يكون حسب الجدول حتى لو ما فيه أعراض."
+ },
+ "2854": {
+  "x": "Poor hygiene is usually a knowledge or resource problem, so health education is the best nursing intervention.",
+  "xa": "التعامل مع سوء النظافة عند الأسرة يكون بالتثقيف الصحي (Education)."
+ },
+ "2855": {
+  "x": "Placing infants on the back (supine) to sleep greatly lowers the risk of sudden infant death syndrome (SIDS).",
+  "xa": "الرضيع ينام على ظهره (supine) لتقليل خطر SIDS."
+ },
+ "2856": {
+  "x": "Constant criticism damages a sense of worth and respect from others, which is the esteem level of Maslow's hierarchy.",
+  "xa": "الانتقاد المستمر يؤثر على حاجة تقدير الذات (Self-esteem) في هرم ماسلو."
+ },
+ "2857": {
+  "x": "Orlistat reduces absorption of fat-soluble vitamins (A, D, E, K), so the multivitamin should be taken at least 2 hours apart from it, alongside a balanced diet.",
+  "xa": "الفيتامين يؤخذ بفرق ساعتين على الأقل عن الأورليستات (orlistat).",
+  "o": [
+   "Following a well-balanced diet is a much healthier approach to good nutrition than depending on a multivitamin. Be sure to take the multivitamin and the medication at least two hours apart.",
+   "As a nutritional supplement, orlistat contains all the recommended daily vitamins and minerals.",
+   "Multivitamins are contraindicated during treatment with weight control medications such as orlistat.",
+   "Take the multivitamin together with orlistat at the same time for best absorption."
+  ]
+ },
+ "2858": {
+  "x": "Smoking is the biggest changeable risk factor for lung and heart disease, so quitting is the priority teaching for a heavy smoker.",
+  "xa": "أولوية التثقيف لمدخن شره هي ترك التدخين."
+ },
+ "2860": {
+  "x": "Milk and tea block iron absorption, so this statement shows a need for more teaching; orange juice helps absorption and brushing prevents tooth staining.",
+  "xa": "الحديد لا يعطى مع الحليب أو الشاي لأنهم يقللون امتصاصه.",
+  "q": "The nurse is teaching a mother about iron supplementation for her child. Which statement indicates a need for further teaching?"
+ },
+ "2861": {
+  "x": "Wiping back to front carries bowel bacteria to the urethra and causes UTI; the correct way is front to back.",
+  "xa": "المسح يكون من الأمام للخلف لمنع التهاب المسالك البولية (UTI).",
+  "q": "The nurse is teaching a mother about preventing UTI recurrence in her child. Which statement by the mother indicates a need for further teaching?"
+ },
+ "2862": {
+  "x": "A distracted learner cannot take in much, so the nurse gives smaller, simpler amounts and checks understanding before going on.",
+  "xa": "إذا الأم مشتتة نعطيها معلومات أقل وأبسط ونتأكد من فهمها."
+ },
+ "2863": {
+  "x": "Mass prevention of TB at population level is done mainly through mass BCG vaccination, together with case finding.",
+  "xa": "الوقاية الجماعية من السل تكون بالتطعيم الجماعي (BCG)."
+ },
+ "2864": {
+  "x": "Frequent feeding increases stooling, which removes bilirubin, so parents should allow frequent feeds (8-12 times a day) for a jaundiced newborn.",
+  "xa": "الرضاعة المتكررة تساعد على التخلص من البيليروبين في اليرقان."
+ },
+ "2865": {
+  "x": "A newly diagnosed patient first needs a basic understanding of the disease process, which then supports learning diet, exercise, and medication management.",
+  "xa": "أول شي نعلّم مريض السكري الجديد عن طبيعة المرض (Disease process)."
+ },
+ "2866": {
+  "x": "Moist mucous membranes show adequate hydration; amber urine, low output, and orthostatic dizziness are signs of dehydration.",
+  "xa": "الأغشية المخاطية الرطبة علامة على ترطيب جيد."
+ },
+ "2867": {
+  "x": "A potassium of 7.0 mEq/L is severe hyperkalemia that can cause fatal dysrhythmias, so this patient is seen first; the others are stable.",
+  "xa": "البوتاسيوم 7.0 خطير على القلب، فهذا المريض أولوية."
+ },
+ "2868": {
+  "x": "The wafer opening is cut about 1/8 inch (about 3 mm) larger than the stoma so it fits without pressing on the stoma or exposing skin to stool.",
+  "xa": "فتحة اللاصق تكون أكبر من الفتحة (stoma) بحوالي 1/8 إنش (3 ملم)."
+ },
+ "2871": {
+  "x": "Prevention of STIs such as herpes depends on safe sexual practices, such as barrier methods and avoiding contact during outbreaks.",
+  "xa": "الوقاية من الأمراض المنقولة جنسيًا (STIs) تعتمد على الممارسات الآمنة."
+ },
+ "2872": {
+  "x": "Unhealthy snacking between meals is a habit that leads to poor nutrition and obesity, so it needs the most correction, while the other topics are routine guidance.",
+  "xa": "الوجبات الخفيفة غير الصحية بين الوجبات عادة تحتاج تصحيح وتثقيف."
+ },
+ "2873": {
+  "x": "Comfortable personal space differs widely between cultures, and respecting it helps patients feel safe and engaged during teaching.",
+  "xa": "المسافة الشخصية (personal space) تختلف بين الثقافات ولازم نحترمها."
+ },
+ "2874": {
+  "x": "Building the plan on the patient's current habits and food preferences makes it realistic, which improves adherence.",
+  "xa": "نقيّم عادات المريض الغذائية وتفضيلاته أولًا عشان يلتزم بالحمية."
+ },
+ "2875": {
+  "x": "TB spreads through the air by tiny droplet nuclei released when an infected person coughs, sneezes, or talks.",
+  "xa": "السل (TB) ينتقل عن طريق الهواء (Airborne)."
+ },
+ "2877": {
+  "x": "Nuts and seeds are whole natural foods rich in healthy fats, protein, and fiber; the other options are processed or unhealthy.",
+  "xa": "المكسرات والبذور مصدر غذائي طبيعي وصحي."
+ },
+ "2878": {
+  "x": "BCG is given intradermally, usually in the left upper arm.",
+  "xa": "لقاح السل BCG يعطى داخل الجلد (Intradermal)."
+ },
+ "2881": {
+  "x": "Stopping medication when feeling better can cause relapse or resistance, so this statement shows a need for more teaching.",
+  "xa": "إيقاف الدواء عند التحسن خطأ ويحتاج تثقيف."
+ },
+ "2882": {
+  "x": "Diabetic neuropathy can hide injuries, so feet must be inspected every day; walking barefoot or waiting for pain is unsafe.",
+  "xa": "مريض السكري يفحص قدميه كل يوم."
+ },
+ "2883": {
+  "x": "Motor vehicle accidents are a leading cause of death in teenagers, so accident prevention is the most suitable topic; the others are mainly concerns of older adults.",
+  "xa": "حوادث السيارات من أهم أسباب الوفاة عند المراهقين، فهي أنسب موضوع."
+ },
+ "2884": {
+  "x": "The skin around the stoma is cleaned gently with warm water and dried well before applying the pouch; alcohol irritates the skin and leaks should be prevented, not waited for.",
+  "xa": "ننظف الجلد حول الفتحة (stoma) بماء دافئ وننشفه زين."
+ },
+ "2885": {
+  "x": "Whole milk is high in fat and should be avoided on a low-fat diet; rice, fish, and beans are low in fat.",
+  "xa": "بعد استئصال المرارة يتجنب الحليب كامل الدسم لأنه عالي الدهون."
+ },
+ "2888": {
+  "x": "Nursing home residents are at higher risk of TB, so yearly TB screening is recommended; rectal biopsy and routine swabs or X-rays are not screening measures for everyone.",
+  "xa": "سكان دور المسنين يحتاجون فحص السل (TB) سنويًا.",
+  "a": 1
+ },
+ "2889": {
+  "x": "Vaginal douching upsets the normal flora and increases infection risk, so this statement needs correcting.",
+  "xa": "الدش المهبلي (douching) يضر ويزيد الالتهابات، فلا ينصح به."
+ },
+ "2890": {
+  "x": "According to the Saudi immunization schedule, hepatitis B vaccine is given at birth, then at 2, 4, and 6 months.",
+  "xa": "لقاح الكبد B في السعودية: عند الولادة ثم 2 و4 و6 شهور.",
+  "a": 0,
+  "o": [
+   "Birth, 2, 4, and 6 months",
+   "6, 12, and 18 months",
+   "2, 4, and 6 months",
+   "Birth, 3 months, and 9 months"
+  ]
+ },
+ "2891": {
+  "x": "Insulin injection is a hands-on skill, and a school-age child learns it best by demonstration on a model followed by practice.",
+  "xa": "أفضل طريقة لتعليم الطفل حقن الإنسولين هي العرض العملي على نموذج."
+ },
+ "2893": {
+  "x": "Raynaud attacks are triggered by cold, which causes vasospasm, so avoiding cold exposure is the most important preventive step.",
+  "xa": "أهم وقاية من نوبات رينو (Raynaud) هي تجنب البرد."
+ },
+ "2894": {
+  "x": "The main goal of ostomy teaching is for the client to manage the colostomy independently and confidently at home.",
+  "xa": "الهدف الأساسي من تعليم مريض الكولوستومي أنه يعتني بنفسه باستقلالية."
+ },
+ "2895": {
+  "x": "The sigmoid colon is at the end of the large bowel, where most water has been absorbed, so a sigmoid colostomy passes formed stool.",
+  "xa": "فتحة القولون السيني (sigmoid colostomy) يطلع منها براز متماسك."
+ },
+ "2898": {
+  "x": "Drinking plenty of fluids flushes bacteria from the urinary tract and helps prevent UTI.",
+  "xa": "زيادة شرب السوائل تقلل التهاب المسالك البولية (UTI)."
+ },
+ "2899": {
+  "x": "An upright feeding position helps the infant swallow safely and lowers the risk of aspiration and ear infection.",
+  "xa": "الرضاعة بوضع مستقيم (upright) تقلل خطر الشفط."
+ },
+ "2900": {
+  "x": "In the Saudi schedule, hepatitis A vaccine is given at 18 months (with a second dose at 24 months); hepatitis B and BCG are given in early infancy.",
+  "xa": "لقاح الكبد A يعطى عند عمر 18 شهر في الجدول السعودي."
+ },
+ "2901": {
+  "x": "Infants need protein, fat, and carbohydrates for growth, and fat is especially important for brain development, so none of these should be withheld.",
+  "xa": "الرضيع يحتاج البروتين والدهون والكربوهيدرات كلها.",
+  "q": "A nurse is teaching a mother about nutrition for a very young infant. Which of the following should NOT be given to the infant?"
+ },
+ "2902": {
+  "x": "After BCG, a small papule normally appears, may form a mild ulcer, and heals in weeks leaving a small scar; this is expected and needs no treatment.",
+  "xa": "بعد لقاح BCG تظهر حبة صغيرة ثم قرحة بسيطة وتلتئم بندبة، وهذا طبيعي."
+ },
+ "2903": {
+  "x": "Return demonstration is the best way to check that the mother can actually perform cord care correctly; asking whether she understands is unreliable.",
+  "xa": "أفضل تقييم لفهم الأم هو أن تطبّق العناية بالسرة قدام الممرضة (return demonstration)."
+ },
+ "2904": {
+  "x": "Moderate exercise is safe in gestational diabetes and helps control blood sugar, so avoiding exercise shows a need for more teaching.",
+  "xa": "الرياضة الخفيفة مفيدة لسكري الحمل (GDM)، وتركها خطأ."
+ },
+ "2906": {
+  "x": "Teach-back, where the patient explains and shows what was taught, is the most reliable way to check understanding; yes/no questions do not show real learning.",
+  "xa": "طريقة teach-back (المريض يعيد ويطبق) أفضل تقييم للفهم."
+ },
+ "2907": {
+  "x": "Vitamin C protects folate from oxidation and helps its absorption and use, while calcium and iron do not improve it.",
+  "xa": "فيتامين C يساعد على امتصاص حمض الفوليك."
+ },
+ "2908": {
+  "x": "Pulling down the lower lid forms the conjunctival sac where drops are placed; the dropper tip must not touch the eye, and the eye should not be rubbed.",
+  "xa": "نسحب الجفن السفلي ونحط القطرة في الكيس الملتحمي (conjunctival sac)."
+ },
+ "2909": {
+  "x": "The vitamin C in citrus juice improves iron absorption, while milk, coffee, and tea reduce it.",
+  "xa": "عصير الحمضيات يزيد امتصاص الحديد بسبب فيتامين C."
+ },
+ "2910": {
+  "x": "Wiping back to front carries bowel bacteria to the urethra and raises UTI risk, so this statement needs correcting.",
+  "xa": "المسح من الخلف للأمام خطأ ويسبب التهاب المسالك البولية."
+ },
+ "2911": {
+  "x": "Regular aerobic exercise lowers blood pressure and is a key lifestyle change, together with less sodium and more fruits and vegetables.",
+  "xa": "الرياضة الهوائية المنتظمة تساعد على خفض ضغط الدم."
+ },
+ "2912": {
+  "x": "Salt substitutes contain potassium, and with potassium-sparing spironolactone they can cause dangerous hyperkalemia, so this statement needs correcting.",
+  "xa": "مع السبيرونولاكتون لا تستخدم بدائل الملح لأنها ترفع البوتاسيوم."
+ },
+ "2913": {
+  "x": "Liver and other organ meats are among the richest sources of easily absorbed heme iron; rice, yogurt, and apples contain little.",
+  "xa": "الكبدة من أفضل مصادر الحديد."
+ },
+ "2914": {
+  "x": "Pressure ulcer care includes cleaning with normal saline and avoiding pressure and friction from bedpans on the area; heat increases tissue damage.",
+  "xa": "قرحة الفراش تنظف بمحلول ملحي (normal saline) ونتجنب الضغط عليها."
+ }
+}
