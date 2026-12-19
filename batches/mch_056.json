@@ -1,0 +1,440 @@
+{
+ "20244": {
+  "x": "Kwashiorkor is protein deficiency with adequate calories, so low albumin causes generalized edema and a distended abdomen; severe wasting without edema is marasmus.",
+  "xa": "الكواشيوركور (kwashiorkor) نقص بروتين يسبب وذمة (edema) وانتفاخ البطن."
+ },
+ "20245": {
+  "x": "Maternal diabetes causes fetal hyperglycemia and hyperinsulinemia, which promotes excessive fetal growth (macrosomia/LGA).",
+  "xa": "سكري الأم يسبب مولود كبير الحجم (macrosomia)."
+ },
+ "20246": {
+  "x": "The axillary route is the safest, noninvasive route for infants; oral is unsafe and rectal risks perforation.",
+  "xa": "قياس الحرارة للرضيع يكون تحت الإبط (axillary)."
+ },
+ "20247": {
+  "x": "Folic acid (vitamin B9) is needed for neural tube closure in early pregnancy, so its deficiency raises the risk of defects like spina bifida.",
+  "xa": "نقص حمض الفوليك (folic acid) يسبب عيوب الأنبوب العصبي (NTD)."
+ },
+ "20248": {
+  "x": "Lack of folic acid before and during early pregnancy is the main modifiable risk factor for neural tube defects.",
+  "xa": "عدم أخذ حمض الفوليك في الحمل يزيد خطر عيوب الأنبوب العصبي."
+ },
+ "20251": {
+  "x": "The vastus lateralis remains the preferred IM site for infants and toddlers because it is large and away from major nerves; the deltoid is used once muscle mass is adequate (about 3 years).",
+  "xa": "العضلة المفضلة للحقن العضلي للطفل الصغير هي vastus lateralis."
+ },
+ "20253": {
+  "x": "Preschoolers are growing actively, so adequate protein is essential for tissue building and growth.",
+  "xa": "البروتين (protein) أهم غذاء لنمو طفل ما قبل المدرسة."
+ },
+ "20255": {
+  "x": "Back-to-sleep (supine) on a firm surface with no toys, pillows, or loose blankets reduces SIDS risk; prone, side-lying, and thick blankets increase it.",
+  "xa": "للوقاية من SIDS: نوم الرضيع على ظهره وسرير خالٍ من الألعاب والبطانيات."
+ },
+ "20256": {
+  "a": 0,
+  "x": "School-age children 8 years and older understand numbers, so a numeric rating scale (0-10) is appropriate for a 10-year-old; Faces is for ages 3-7 and FLACC for nonverbal children.",
+  "xa": "الطفل 10 سنوات نستخدم له المقياس الرقمي (numeric scale)."
+ },
+ "20258": {
+  "a": 1,
+  "o": [
+   "Faces pain scale",
+   "Numeric scale",
+   "FLACC scale",
+   "CRIES scale"
+  ],
+  "x": "A 10-year-old can rate pain with numbers, so the numeric scale fits; Faces suits younger children, FLACC preverbal children, and CRIES neonates.",
+  "xa": "مقياس الألم لطفل 10 سنوات هو numeric scale."
+ },
+ "20259": {
+  "x": "FLACC (Face, Legs, Activity, Cry, Consolability) is a behavioral scale for preverbal infants such as a 9-month-old; CRIES is for neonates.",
+  "xa": "لتقييم ألم رضيع 9 شهور نستخدم FLACC."
+ },
+ "20260": {
+  "x": "An upright position lowers the diaphragm and allows better lung expansion, improving cardiopulmonary function.",
+  "xa": "الوضعية المستقيمة (upright) تحسن التنفس وعمل القلب للرضيع."
+ },
+ "20261": {
+  "x": "Placing infants supine on a firm, clear surface without blankets or toys is the main SIDS prevention measure.",
+  "xa": "وضع الرضيع على ظهره (supine) بدون بطانيات أو ألعاب يقلل SIDS."
+ },
+ "20263": {
+  "x": "Infants with otitis media cannot describe ear pain, so they pull or tug the ear, shake the head, and are irritable.",
+  "xa": "شد الأذن وهز الرأس علامة التهاب الأذن الوسطى (otitis media) عند الرضيع."
+ },
+ "20264": {
+  "x": "The anterior thigh (vastus lateralis/rectus femoris) is the best developed muscle in infants and has no major nerves; the deltoid is too small and the dorsogluteal risks sciatic injury.",
+  "xa": "الحقن العضلي للرضيع يكون في الفخذ (vastus lateralis / rectus femoris)."
+ },
+ "20265": {
+  "x": "Girls should wipe front to back to avoid moving fecal bacteria to the urethra, so wiping back to front needs correction.",
+  "xa": "المسح يكون من الأمام للخلف؛ المسح من الخلف للأمام يحتاج تعليم."
+ },
+ "20266": {
+  "x": "Maintenance (controller) medications must be continued even when symptoms improve to control airway inflammation; stopping them shows a need for teaching.",
+  "xa": "أدوية الربو الوقائية لا تُوقف عند تحسن الأعراض."
+ },
+ "20268": {
+  "x": "Reducing environmental triggers (smoke, dust, allergens) at home is key to preventing asthma attacks; physical activity should not be restricted.",
+  "xa": "أهم تعليم للربو: تقليل المحفزات (triggers) في البيت."
+ },
+ "20269": {
+  "x": "A positive Ortolani sign (a clunk as the dislocated hip is reduced on abduction) indicates developmental hip dysplasia in an infant.",
+  "xa": "علامة Ortolani الإيجابية تدل على خلع الورك الولادي (DDH)."
+ },
+ "20272": {
+  "x": "DTP protects against diphtheria, tetanus, and pertussis, which were major killers of infants, so it greatly lowered infant mortality.",
+  "xa": "لقاح DTP قلل وفيات الرضع بشكل كبير."
+ },
+ "20273": {
+  "a": 3,
+  "o": [
+   "BCG",
+   "MMR",
+   "Varicella",
+   "Hepatitis B"
+  ],
+  "x": "In the Saudi schedule hepatitis B is given at birth, 2, 4, and 6 months; BCG is given at birth and MMR/varicella at 12 months or later.",
+  "xa": "لقاح الكبد B يعطى عند الولادة ثم 2 و4 و6 شهور."
+ },
+ "20275": {
+  "x": "MMR is given at 12 months; BCG and the first hepatitis B dose are given at birth.",
+  "xa": "لقاح MMR يعطى عند عمر 12 شهر."
+ },
+ "20276": {
+  "x": "Measles was a leading cause of child death, so the measles-containing MMR vaccine has markedly reduced child mortality.",
+  "xa": "لقاح الحصبة (MMR) قلل وفيات الأطفال بشكل كبير."
+ },
+ "20278": {
+  "x": "Resonance is the normal percussion note over air-filled lungs; dullness suggests consolidation or fluid and hyperresonance suggests trapped air.",
+  "xa": "صوت الرنين (resonance) على الصدر طبيعي."
+ },
+ "20279": {
+  "x": "Gagging at the oropharynx is expected; flexing the neck (chin to chest) closes the airway and guides the tube into the esophagus, so the nurse continues gently.",
+  "xa": "عند الترجيع أثناء إدخال أنبوب المعدة: اثنِ الرقبة للأمام وكمّل بلطف."
+ },
+ "20280": {
+  "x": "Flexing the neck forward directs the tube into the esophagus rather than the trachea, so insertion continues gently; extending the neck opens the airway.",
+  "xa": "ثني الرقبة للأمام يوجه الأنبوب للمريء (esophagus)."
+ },
+ "20281": {
+  "x": "In children the gluteal muscles are underdeveloped and the sciatic nerve lies close to the dorsogluteal site, so injury risk is high.",
+  "xa": "نتجنب الحقن في dorsogluteal عند الأطفال لخطر إصابة العصب الوركي (sciatic nerve)."
+ },
+ "20282": {
+  "x": "Fine talc particles can be inhaled by the infant and cause airway irritation or aspiration pneumonia.",
+  "xa": "البودرة تسبب مشاكل تنفسية للرضيع إذا استنشقها."
+ },
+ "20283": {
+  "x": "Inhaled powder particles can irritate the lungs and cause respiratory distress or pneumonia in infants.",
+  "xa": "لا نستخدم البودرة للرضيع لخطر استنشاقها ومشاكل التنفس."
+ },
+ "20285": {
+  "x": "Wilms tumor (nephroblastoma) is a malignant kidney tumor of childhood, often found as a smooth abdominal mass that should not be palpated repeatedly.",
+  "xa": "ورم ويلمز (Wilms tumor) هو ورم في الكلى عند الأطفال."
+ },
+ "20287": {
+  "q": "An infant with developmental dysplasia of the hip is being discharged with a Pavlik harness. Which instruction should the nurse give to the parents?",
+  "x": "A thin shirt and knee socks under the harness protect the skin from rubbing; the diaper goes under the straps, and the harness is worn almost continuously (about 23 hours/day).",
+  "xa": "مع حزام بافليك (Pavlik harness) نلبس الطفل ملابس قطنية خفيفة تحته لحماية الجلد."
+ },
+ "20288": {
+  "q": "A patient has a seizure in the hallway. What is the most important nursing action?",
+  "o": [
+   "Restrain the patient",
+   "Place a tongue blade in their mouth",
+   "Protect the patient's head",
+   "Call for an immediate code"
+  ],
+  "x": "During a seizure the priority is protecting the patient from injury, especially the head; restraining or putting objects in the mouth can cause harm.",
+  "xa": "أثناء التشنج نحمي رأس المريض ولا نقيده ولا نضع شيئًا في فمه."
+ },
+ "20289": {
+  "q": "A school nurse is administering the MMR vaccine to a child. The parents ask what diseases it prevents. The MMR vaccine prevents which of the following?",
+  "x": "MMR is a live vaccine against measles, mumps, and rubella.",
+  "xa": "لقاح MMR يحمي من الحصبة والنكاف والحصبة الألمانية."
+ },
+ "20290": {
+  "a": 1,
+  "q": "A child presents with a rash on the face that spreads to the body and limbs. What is the likely diagnosis?",
+  "x": "The measles rash starts on the face/hairline and spreads downward (cephalocaudal) to the trunk and limbs; chickenpox starts on the trunk and spreads outward.",
+  "xa": "طفح الحصبة (measles) يبدأ بالوجه وينزل للجسم والأطراف."
+ },
+ "20291": {
+  "q": "A nurse reassures a patient with HIV about immunity, stating that the body will produce antibodies against the disease. How many weeks does it take for the body to produce these antibodies?",
+  "x": "Seroconversion (detectable HIV antibodies) usually occurs about 3-12 weeks after infection, commonly around 6 weeks.",
+  "xa": "الجسم ينتج أجسام مضادة لفيروس HIV خلال حوالي 6 أسابيع (seroconversion)."
+ },
+ "20292": {
+  "q": "What is the most important nursing intervention for a patient with urinary incontinence?",
+  "x": "Kegel (pelvic floor) exercises strengthen the muscles controlling urine flow; catheters raise infection risk and diuretics worsen incontinence.",
+  "xa": "تمارين كيجل (Kegel) أهم تدخل لسلس البول."
+ },
+ "20293": {
+  "q": "A 12-year-old boy has a warm body, weight loss, and trouble sleeping. What does the nurse suspect?",
+  "x": "Increased metabolism in hyperthyroidism causes heat intolerance/warm skin, weight loss, and insomnia; hypothyroidism causes the opposite.",
+  "xa": "دفء الجسم ونقص الوزن والأرق علامات فرط الغدة الدرقية (hyperthyroidism)."
+ },
+ "20294": {
+  "q": "A mother asks about the correct care for her baby after receiving the BCG vaccination. What is the most important instruction the nurse should give?",
+  "x": "A small papule then ulcer at the BCG site is normal; it should be left uncovered, not rubbed or treated, and allowed to heal into a scar.",
+  "xa": "بعد لقاح BCG نترك مكان الحقن مكشوفًا ونترك القرحة الصغيرة تلتئم وحدها."
+ },
+ "20295": {
+  "a": 3,
+  "q": "How often should a baby be bathed?",
+  "o": [
+   "Once a month",
+   "Every day with warm water",
+   "Every day with warm water and acidic soap",
+   "Two to three times a week with warm water and mild soap"
+  ],
+  "x": "Infants need a full bath only 2-3 times a week with warm water and mild soap; daily bathing and harsh soaps dry the skin.",
+  "xa": "يُحمّم الرضيع 2-3 مرات أسبوعيًا بماء دافئ وصابون لطيف."
+ },
+ "20296": {
+  "a": 0,
+  "q": "What causes chest retractions in a child with a lower respiratory tract disorder?",
+  "o": [
+   "Increased negative intrathoracic pressure due to airway obstruction",
+   "Decreased respiratory rate",
+   "Increased lung compliance",
+   "Metabolic alkalosis"
+  ],
+  "x": "Airway obstruction makes the child work harder to inhale, creating strong negative intrathoracic pressure that pulls the soft chest wall inward (retractions).",
+  "xa": "انسحاب الصدر (retractions) سببه ضغط سلبي عالٍ داخل الصدر بسبب انسداد مجرى الهواء."
+ },
+ "20297": {
+  "q": "How can recurrence of rheumatic fever be prevented in a child?",
+  "o": [
+   "Isolate the infected child",
+   "Give a vaccine to the mother",
+   "Make sure the child completes the antibiotic course",
+   "Give a vaccine at 9 months"
+  ],
+  "x": "Rheumatic fever follows group A strep infection, so completing the full antibiotic course (and long-term penicillin prophylaxis) prevents recurrence.",
+  "xa": "للوقاية من تكرار الحمى الروماتيزمية يجب إكمال كورس المضاد الحيوي (penicillin)."
+ },
+ "20298": {
+  "q": "A pregnant woman is diagnosed with gestational diabetes. What is the priority nursing intervention?",
+  "x": "Diet therapy (meal plan) is the first-line treatment for gestational diabetes; insulin is added only if diet fails to control glucose.",
+  "xa": "أول علاج لسكري الحمل هو تنظيم الغذاء (diet therapy)."
+ },
+ "20299": {
+  "q": "Clubbing of the fingernails in a child with Tetralogy of Fallot is a result of:",
+  "x": "Chronic hypoxemia from right-to-left shunting causes tissue changes at the fingertips (clubbing).",
+  "xa": "تبقرط الأصابع (clubbing) في رباعية فالو سببه نقص الأكسجين المزمن."
+ },
+ "20300": {
+  "q": "What is the most important nursing intervention for a child with cystic fibrosis?",
+  "x": "Chest physiotherapy loosens and clears the thick mucus that obstructs the airways, the main threat in cystic fibrosis; enzymes help digestion.",
+  "xa": "أهم تدخل في التليف الكيسي (cystic fibrosis) هو العلاج الطبيعي للصدر لإخراج البلغم."
+ },
+ "20301": {
+  "q": "What is the most common cause of acute gastroenteritis in infants and young children?",
+  "x": "Rotavirus is the leading cause of acute gastroenteritis and dehydrating diarrhea in young children, which is why rotavirus vaccine is given.",
+  "xa": "أشهر سبب للنزلة المعوية عند الأطفال هو فيروس الروتا (rotavirus)."
+ },
+ "20302": {
+  "q": "What is the primary purpose of a pulmonary function test (PFT)?",
+  "x": "PFTs measure lung volumes, capacities, and airflow to diagnose obstructive or restrictive lung disease.",
+  "xa": "اختبار وظائف الرئة (PFT) يقيس حجم وسعة الرئة وتدفق الهواء."
+ },
+ "20303": {
+  "q": "An 8-year-old child was admitted to the pediatric ward diagnosed with beta-thalassemia. The nurse is planning to give health education to the mother. Which educational need is recommended for the mother?",
+  "o": [
+   "Compliance with hydroxyurea",
+   "Compliance with hemosiderosis",
+   "Compliance with Desferal (deferoxamine)",
+   "Compliance with iron supplements"
+  ],
+  "x": "Repeated transfusions in thalassemia cause iron overload, so adherence to deferoxamine (Desferal) chelation is essential; iron supplements are contraindicated.",
+  "xa": "في الثلاسيميا نؤكد على الالتزام بدواء Desferal لإزالة الحديد الزائد."
+ },
+ "20304": {
+  "q": "A nurse is assessing a child with a positive HIV status. The nurse knows that the most important intervention is to:",
+  "x": "Antiretroviral therapy suppresses the virus and slows disease progression, making it the key intervention for HIV-positive children.",
+  "xa": "أهم تدخل للطفل المصاب بـ HIV هو العلاج المضاد للفيروسات (ART)."
+ },
+ "20305": {
+  "q": "A baby boy is delivered via forceps in a breech presentation. A large, blue macular marking is observed over the left buttock. What is the most likely cause?",
+  "x": "Mongolian spots are benign blue-gray macules over the sacrum and buttocks, common in darker-skinned infants; forceps bruising would be on the head/face, not the buttocks.",
+  "xa": "البقع المنغولية (Mongolian spots) بقع زرقاء طبيعية على الأرداف."
+ },
+ "20306": {
+  "q": "A 9-year-old child was recently diagnosed with type 1 diabetes and started on insulin. Which symptom is most important for the mother to watch for?",
+  "x": "Dizziness signals hypoglycemia, the most dangerous acute complication of insulin therapy; the other options are hyperglycemia signs.",
+  "xa": "الدوخة علامة هبوط السكر (hypoglycemia) وهي الأهم مع الإنسولين."
+ },
+ "20307": {
+  "q": "What is the most appropriate measure for a nurse to assess the growth of a 9-month-old infant?",
+  "x": "Weight is the most sensitive indicator of growth and nutritional status in infancy.",
+  "xa": "الوزن أفضل مؤشر لنمو الرضيع."
+ },
+ "20308": {
+  "q": "A patient is diagnosed with Graves' disease. The nurse expects to see which of the following symptoms?",
+  "x": "Graves' disease is hyperthyroidism, causing weight loss, irritability, and heat intolerance; the other choices describe hypothyroidism.",
+  "xa": "مرض جريفز (Graves) يسبب نقص الوزن والعصبية وعدم تحمل الحرارة."
+ },
+ "20311": {
+  "q": "A child with asthma is having an acute attack. What is the first nursing intervention?",
+  "x": "A short-acting bronchodilator (e.g., salbutamol) rapidly opens the airways and is the first-line treatment in an acute attack.",
+  "xa": "أول تدخل في نوبة الربو هو موسع الشعب (bronchodilator)."
+ },
+ "20312": {
+  "q": "A child has third-degree burns on the hand, chest, and face. Which nursing diagnosis takes priority?",
+  "x": "Facial and chest burns can cause airway edema and inhalation injury, so airway is the priority (ABCs) over fluids or infection.",
+  "xa": "حروق الوجه والصدر: الأولوية لمجرى الهواء (airway)."
+ },
+ "20313": {
+  "q": "A nurse is caring for a child with type 1 diabetes mellitus. Which of the following signs should the nurse be alert for?",
+  "o": [
+   "Increased energy",
+   "Vomiting",
+   "Weight gain",
+   "Clear skin"
+  ],
+  "x": "Vomiting may signal diabetic ketoacidosis and also risks hypoglycemia from poor intake, so it needs prompt attention.",
+  "xa": "القيء عند طفل السكري قد يدل على الحماض الكيتوني (DKA)."
+ },
+ "20316": {
+  "q": "What is the best method for a nurse to measure the urine output of a 6-month-old infant in the hospital?",
+  "x": "Weighing diapers before and after voiding is accurate and noninvasive (1 g = 1 mL); a Foley carries infection risk.",
+  "xa": "لقياس بول الرضيع نوزن الحفاض قبل وبعد (1 جرام = 1 مل)."
+ },
+ "20317": {
+  "q": "An infant who weighs 9 kg (19.8 lb) requires 900 mL of fluids per day for maintenance. The infant typically consumes 120 mL during each feeding. How many feedings per day are needed to meet the maintenance fluid needs?",
+  "x": "900 mL ÷ 120 mL = 7.5, so the infant needs 8 feedings per day.",
+  "xa": "900 ÷ 120 = 7.5 أي 8 رضعات يوميًا."
+ },
+ "20318": {
+  "q": "A nurse documents skin breaks, abrasions, blisters, a shallow crater, edema, and infection. According to the recognized staging system, what is the classification of this pressure ulcer?",
+  "x": "Partial-thickness loss presenting as an abrasion, blister, or shallow crater is Stage II; exposed muscle or bone would be Stage IV.",
+  "xa": "قرحة الفراش مع خدش أو فقاعة أو حفرة سطحية = المرحلة الثانية (Stage II)."
+ },
+ "20319": {
+  "q": "A 9-month-old baby weighs 6.2 kg. The nurse notes this is significantly below the expected weight for age. The nurse's assessment is consistent with which condition?",
+  "x": "Weight well below expected for age (birth weight should nearly triple by 1 year) indicates failure to thrive.",
+  "xa": "وزن أقل بكثير من المتوقع للعمر يدل على فشل النمو (failure to thrive)."
+ },
+ "20320": {
+  "q": "What is the most important assessment for a patient with a cystocele?",
+  "x": "A cystocele (prolapsed bladder) can obstruct urine flow and cause retention, so monitoring urinary output is most important.",
+  "xa": "مع هبوط المثانة (cystocele) أهم تقييم هو كمية البول."
+ },
+ "20321": {
+  "q": "After the delivery of a baby, what are the normal newborn vital signs?",
+  "x": "A normal newborn heart rate is 120-160 bpm and respiratory rate 30-60 breaths/min; the other ranges are too low or too high.",
+  "xa": "نبض المولود الطبيعي 120-160 والتنفس 30-60 في الدقيقة."
+ },
+ "20322": {
+  "q": "What is the most common cause of acute kidney injury in children?",
+  "x": "Dehydration (from vomiting/diarrhea) causes prerenal hypoperfusion, the most common cause of AKI in children.",
+  "xa": "الجفاف (dehydration) أشهر سبب للفشل الكلوي الحاد عند الأطفال."
+ },
+ "20324": {
+  "q": "An infant shows reduced responsiveness, no eye contact, and no social smile. What is the likely diagnosis?",
+  "x": "Infants with failure to thrive (especially nonorganic) often show minimal responsiveness, gaze avoidance, and lack of smiling; autism is not diagnosed in early infancy.",
+  "xa": "قلة الاستجابة وعدم النظر وعدم الابتسام من علامات فشل النمو (FTT) عند الرضيع."
+ },
+ "20327": {
+  "q": "A 2-year-old child is admitted to the pediatric ward, and the mother can only visit on weekends. Which nursing action demonstrates an understanding of the child's emotional needs?",
+  "x": "A favorite toy (transitional object) gives comfort and security and reduces separation anxiety in toddlers; vague promises about time are not understood.",
+  "xa": "لعبة الطفل المفضلة تقلل قلق الانفصال (separation anxiety)."
+ },
+ "20329": {
+  "a": 0,
+  "q": "A nurse is caring for a woman on her third postpartum day. What should the nurse be alert for?",
+  "x": "Feelings of hopelessness go beyond normal baby blues and may signal postpartum depression, which needs further assessment; fatigue from night waking is expected.",
+  "xa": "شعور الأم باليأس (hopeless) بعد الولادة قد يدل على اكتئاب ما بعد الولادة."
+ },
+ "20331": {
+  "q": "An 11-year-old child is diagnosed with diabetes insipidus. Which part of the body is primarily affected?",
+  "x": "Central diabetes insipidus results from deficient ADH, which is released by the posterior pituitary.",
+  "xa": "السكري الكاذب (diabetes insipidus) سببه الغدة النخامية الخلفية (posterior pituitary) ونقص ADH."
+ },
+ "20332": {
+  "q": "How can a pediatric nurse incorporate spiritual care in children's nursing?",
+  "x": "Learning about each family's spiritual beliefs lets the nurse support them in care; children also have spiritual needs.",
+  "xa": "الرعاية الروحية تبدأ بالتعرف على معتقدات الأسرة."
+ },
+ "20333": {
+  "q": "What is a cause of cord prolapse and infection?",
+  "x": "Premature rupture of membranes allows the cord to slip down and opens a route for ascending infection.",
+  "xa": "تمزق الأغشية المبكر (PROM) يسبب هبوط الحبل السري والعدوى."
+ },
+ "20334": {
+  "q": "A pediatric patient has a high temperature (fever). What is the appropriate action?",
+  "x": "An antipyretic (paracetamol/ibuprofen) is the appropriate first action; cold baths and ice packs cause shivering, and antibiotics need a bacterial cause.",
+  "xa": "حرارة الطفل تُعالج بخافض حرارة (antipyretic)."
+ },
+ "20335": {
+  "q": "A parent comments that her infant has had several ear infections in the past few months. Why are infants more susceptible to otitis media?",
+  "o": [
+   "The eustachian tube is short, straight, and wide.",
+   "The eustachian tube is long and curved.",
+   "The infant's immune system is fully developed.",
+   "The infant has a long ear canal."
+  ],
+  "x": "The infant's short, wide, horizontal eustachian tube lets nasopharyngeal secretions reach the middle ear easily.",
+  "xa": "قناة استاكيوس (eustachian tube) عند الرضيع قصيرة وعريضة ومستقيمة."
+ },
+ "20336": {
+  "q": "A mother brings her 6-month-old breastfed infant to the clinic after noticing a small red spot on the diaper. The infant appears healthy with no fever or fussiness. The mother started a new antihypertensive medication 2 weeks ago. Which is the most likely cause of the red spot?",
+  "x": "Drugs taken by a breastfeeding mother pass into breast milk, and the recent new medication is the most likely link; the infant is otherwise well with no UTI signs or formula use.",
+  "xa": "أدوية الأم المرضعة تنتقل للرضيع عبر الحليب وقد تسبب أعراضًا."
+ },
+ "20337": {
+  "q": "A nurse sees old, healed fractures and new, acute fractures on the X-ray of a child with a recent injury. What is the most appropriate nursing action?",
+  "x": "Fractures in different healing stages strongly suggest abuse, and nurses are mandated reporters who must report suspicion to authorities.",
+  "xa": "كسور قديمة وجديدة تدل على إساءة للطفل ويجب الإبلاغ (report)."
+ },
+ "20338": {
+  "q": "A nurse is administering MMR vaccine to a child. Which route is correct?",
+  "x": "MMR is a live attenuated vaccine given subcutaneously.",
+  "xa": "لقاح MMR يعطى تحت الجلد (subcutaneous)."
+ },
+ "20339": {
+  "q": "A child with suspected appendicitis has not had a bowel movement for two days. The mother requests a laxative. What is the risk of giving a laxative to this patient?",
+  "x": "Laxatives increase bowel motility and pressure, which can rupture an inflamed appendix and cause peritonitis.",
+  "xa": "الملين في التهاب الزائدة قد يسبب انفجارها (rupture)."
+ },
+ "20340": {
+  "a": 2,
+  "q": "A child is receiving chemotherapy. Which is the most appropriate intervention for this child?",
+  "x": "Chemotherapy causes bone marrow suppression and neutropenia, so monitoring for infection is the priority; oral care is important but secondary.",
+  "xa": "مع الكيماوي الأولوية مراقبة علامات العدوى بسبب نقص المناعة."
+ },
+ "20341": {
+  "q": "A 6-year-old child has a fever of 39 °C and a productive cough. His chest X-ray shows consolidation in the right lower lobe. What is the most likely diagnosis?",
+  "x": "Fever, productive cough, and lobar consolidation on X-ray indicate pneumonia; bronchiolitis affects infants and asthma does not cause consolidation.",
+  "xa": "حرارة وكحة وتجمع (consolidation) في الأشعة = التهاب رئوي (pneumonia)."
+ },
+ "20342": {
+  "q": "A child has celiac disease. What is the nurse's instruction to the parents regarding diet?",
+  "x": "Celiac disease is an immune reaction to gluten (wheat, barley, rye), so a lifelong gluten-free diet is required.",
+  "xa": "مريض السيلياك (celiac) يتجنب الجلوتين (gluten) مدى الحياة."
+ },
+ "20343": {
+  "o": [
+   "1600 ml",
+   "1000 ml",
+   "500 ml",
+   "2500 ml"
+  ],
+  "q": "A 5-year-old child with nausea, vomiting, and diarrhea is to receive IV fluids. The child's weight is 25 kg. Based on standard formulas, how much maintenance fluid should be administered per day?",
+  "x": "Holliday-Segar: 100 mL/kg for the first 10 kg (1000) + 50 mL/kg for the next 10 kg (500) + 20 mL/kg for the remaining 5 kg (100) = 1600 mL/day.",
+  "xa": "25 كجم: 1000 + 500 + 100 = 1600 مل يوميًا."
+ },
+ "20344": {
+  "q": "A 7-year-old child is being assessed for pain. Which method is most appropriate?",
+  "x": "The Faces pain scale suits children about 3-7 years who may not reliably use numbers; numeric scales are for ages 8 and older.",
+  "xa": "لطفل 7 سنوات نستخدم مقياس الوجوه (Faces scale)."
+ },
+ "20345": {
+  "q": "A term baby boy is diagnosed with Down syndrome. Physical examination reveals a flattened nose, low-set ears, upward-slanting eyes, and a single palmar crease. What is the most common congenital anomaly associated with this disease?",
+  "x": "About half of children with Down syndrome have congenital heart disease, most often atrioventricular septal defect.",
+  "xa": "أشهر عيب خلقي مع متلازمة داون هو عيوب القلب (CHD)."
+ }
+}

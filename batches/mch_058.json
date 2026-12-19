@@ -1,0 +1,341 @@
+{
+"20505": {
+"x": "Adolescents should receive developmentally appropriate information and take part in decisions about their own care, even though the parent signs consent. Excluding her or delaying surgery is not appropriate.",
+"xa": "يجب إعطاء المراهقة معلومات تناسب عمرها وإشراكها في القرار."
+},
+"20507": {
+"x": "A bilateral cleft lip can interfere with sealing and breathing during feeding and raises aspiration risk, so airway and respiratory status come first. Growth and skin are important but secondary.",
+"xa": "الأولوية لتقييم التنفس (Respiratory status) بسبب خطر الشفط."
+},
+"20508": {
+"x": "Projectile vomiting after feeds in a young infant is the classic sign of pyloric stenosis caused by a hypertrophied pylorus. Gastroenteritis usually includes diarrhea, and intussusception causes colicky pain with currant-jelly stools.",
+"xa": "القيء المقذوف بعد الرضاعة علامة تضيّق البواب (Pyloric stenosis)."
+},
+"20509": {
+"x": "Chronic constipation, abdominal distension, and ribbon-like foul-smelling stools are typical of Hirschsprung disease, where absent ganglion cells prevent normal peristalsis. Celiac disease causes bulky, greasy stools.",
+"xa": "الإمساك المزمن والبراز الشريطي من علامات مرض هيرشسبرونغ (Hirschsprung)."
+},
+"20510": {
+"x": "Holliday-Segar method: 100 mL/kg for the first 10 kg (1000 mL) + 50 mL/kg for the next 10 kg (500 mL) + 20 mL/kg for the remaining 5 kg (100 mL) = 1600 mL/day.",
+"xa": "حسب قاعدة 100/50/20: الطفل 25 كغ يحتاج 1600 مل يومياً.",
+"a": 2
+},
+"20511": {
+"x": "Frequent swallowing or throat clearing in a sleeping child after tonsillectomy is an early sign of bleeding as blood trickles down the throat. Tachycardia, not bradycardia, would accompany hemorrhage.",
+"xa": "البلع المتكرر بعد استئصال اللوزتين علامة مبكرة للنزيف."
+},
+"20512": {
+"x": "Repeated isotonic normal saline enemas are used to cleanse the bowel before Hirschsprung surgery. Tap water enemas are hypotonic and can cause water intoxication.",
+"xa": "يُستخدم حقن شرجية بالمحلول الملحي (Normal saline) وليس ماء الصنبور."
+},
+"20513": {
+"x": "After cleft lip repair the infant should never lie prone; placing the infant on the side opposite the repair (left side for a right-sided repair) keeps pressure off the suture line and lets secretions drain.",
+"xa": "بعد إصلاح الشفة المشقوقة لا يوضع الطفل على بطنه، بل على الجانب المعاكس للجرح."
+},
+"20514": {
+"x": "Intussusception causes intermittent, severe colicky pain during which the infant screams and draws the knees to the chest. The other behaviors are not characteristic.",
+"xa": "في الانغلاف المعوي (Intussusception) يسحب الطفل ركبتيه إلى صدره أثناء الألم."
+},
+"20517": {
+"x": "Forceful projectile vomiting after feeds in an infant 2–8 weeks old strongly suggests hypertrophic pyloric stenosis. GERD causes effortless regurgitation, and intussusception presents with colicky pain and currant-jelly stools.",
+"xa": "القيء المقذوف عند رضيع عمره أسابيع يدل على تضيّق البواب (Pyloric stenosis)."
+},
+"20525": {
+"x": "Forceful projectile vomiting after feeds in an infant 2–8 weeks old strongly suggests hypertrophic pyloric stenosis. GERD causes effortless regurgitation, and intussusception presents with colicky pain and currant-jelly stools.",
+"xa": "القيء المقذوف عند رضيع عمره أسابيع يدل على تضيّق البواب (Pyloric stenosis)."
+},
+"20541": {
+"x": "Forceful projectile vomiting after feeds in an infant 2–8 weeks old strongly suggests hypertrophic pyloric stenosis. GERD causes effortless regurgitation, and intussusception presents with colicky pain and currant-jelly stools.",
+"xa": "القيء المقذوف عند رضيع عمره أسابيع يدل على تضيّق البواب (Pyloric stenosis)."
+},
+"20542": {
+"x": "Forceful projectile vomiting after feeds in an infant 2–8 weeks old strongly suggests hypertrophic pyloric stenosis. GERD causes effortless regurgitation, and intussusception presents with colicky pain and currant-jelly stools.",
+"xa": "القيء المقذوف عند رضيع عمره أسابيع يدل على تضيّق البواب (Pyloric stenosis)."
+},
+"20518": {
+"x": "Non-bilious projectile vomiting, hunger after vomiting, and weight loss at 4 weeks are classic for pyloric stenosis; vomit lacks bile because the obstruction is above the duodenum. Duodenal atresia presents at birth with bilious vomiting.",
+"xa": "القيء غير المراري مع الجوع بعده علامة تضيّق البواب."
+},
+"20519": {
+"x": "Pyloric stenosis causes projectile, non-bilious vomiting after feeding because the thickened pylorus blocks gastric emptying. Bloody stools and diarrhea are not expected.",
+"xa": "تضيّق البواب يسبب قيئاً مقذوفاً بعد الرضاعة."
+},
+"20520": {
+"x": "Repeated vomiting of gastric contents causes loss of hydrochloric acid, leading to metabolic alkalosis. Acidosis would occur only late with severe dehydration.",
+"xa": "فقدان حمض المعدة بالقيء يسبب قلاء استقلابي (Metabolic alkalosis)."
+},
+"20527": {
+"x": "Repeated vomiting of gastric contents causes loss of hydrochloric acid, leading to metabolic alkalosis. Acidosis would occur only late with severe dehydration.",
+"xa": "فقدان حمض المعدة بالقيء يسبب قلاء استقلابي (Metabolic alkalosis)."
+},
+"20521": {
+"x": "Projectile non-bilious vomiting with immediate hunger in a 4-week-old is the typical picture of pyloric stenosis. GERD causes effortless spitting up, and Hirschsprung presents with constipation.",
+"xa": "القيء المقذوف بدون صفراء مع الجوع = تضيّق البواب."
+},
+"20522": {
+"x": "An olive-shaped mass in the right upper quadrant plus non-bilious projectile vomiting and hunger after vomiting confirms pyloric stenosis. Intussusception gives a sausage-shaped mass with currant-jelly stools.",
+"xa": "الكتلة الزيتونية (Olive mass) في الجهة العلوية اليمنى علامة تضيّق البواب."
+},
+"20523": {
+"x": "Parents should expect projectile vomiting soon after feeding, the hallmark of pyloric stenosis. Bilious vomiting and bloody diarrhea point to other conditions.",
+"xa": "العرض المتوقع هو القيء المقذوف بعد الرضاعة."
+},
+"20524": {
+"x": "Visible gastric peristaltic waves moving from left to right across the upper abdomen are classic in pyloric stenosis, along with an olive mass in the right upper quadrant (not left lower).",
+"xa": "موجات التمعج المرئية من اليسار لليمين علامة تضيّق البواب."
+},
+"20526": {
+"x": "Loss of gastric HCl and potassium through vomiting produces hypochloremic, hypokalemic metabolic alkalosis with elevated bicarbonate. The other choices describe acidosis or hyperkalemia.",
+"xa": "تضيّق البواب يسبب قلاء استقلابي مع نقص الكلور والبوتاسيوم."
+},
+"20528": {
+"x": "Non-bilious projectile vomiting, constant hunger, and an olive-sized RUQ mass in a young male infant define hypertrophic pyloric stenosis, which is more common in boys.",
+"xa": "الكتلة الزيتونية مع القيء المقذوف = تضيّق البواب الضخامي."
+},
+"20529": {
+"x": "Preschoolers understand concrete explanations and play; using a doll or puppet with simple words shortly before the procedure reduces fear. Long advance explanations or real surgical videos increase anxiety.",
+"xa": "طفل ما قبل المدرسة نشرح له بالدمية وكلمات بسيطة قبل الإجراء بوقت قصير."
+},
+"20530": {
+"x": "The abdomen of a child with Wilms tumor must not be palpated, because pressure can rupture the encapsulated tumor and spread cancer cells; inspection only is used and a sign 'Do not palpate' is posted.",
+"xa": "في ورم ويلمز (Wilms tumor) لا يُجس البطن أبداً."
+},
+"20531": {
+"x": "Before pyloromyotomy the infant is kept NPO with IV fluids to correct dehydration and electrolyte/acid-base imbalance; an NG tube may be used for decompression. Oral feeding would cause more vomiting.",
+"xa": "قبل عملية تضيّق البواب: صيام (NPO) مع سوائل وريدية."
+},
+"20532": {
+"x": "After tonsillectomy, soft, cool, non-irritating foods such as mashed potatoes are best. Red-colored foods mimic blood, dairy can thicken secretions, citrus irritates, and hot or crunchy foods can damage the surgical site.",
+"xa": "بعد استئصال اللوزتين: أطعمة طرية غير مهيجة مثل البطاطس المهروسة."
+},
+"20547": {
+"x": "After tonsillectomy, soft, cool, non-irritating foods such as mashed potatoes are best. Red-colored foods mimic blood, dairy can thicken secretions, citrus irritates, and hot or crunchy foods can damage the surgical site.",
+"xa": "بعد استئصال اللوزتين: أطعمة طرية غير مهيجة مثل البطاطس المهروسة."
+},
+"20533": {
+"x": "General anesthesia temporarily depresses breathing and cardiovascular function, which is why the child is closely monitored; it does not cause permanent brain, memory, or muscle damage.",
+"xa": "التخدير العام يؤثر مؤقتاً على التنفس والقلب تحت المراقبة."
+},
+"20534": {
+"x": "For a minor in a non-emergency, only the parent or legal guardian can give informed consent. A neighbor, the child, or a nurse cannot legally consent.",
+"xa": "الموافقة للطفل القاصر يعطيها الوالد أو الوصي القانوني فقط."
+},
+"20535": {
+"x": "Elbow restraints keep the infant from bending the elbows and reaching the mouth, protecting the palate repair while still allowing arm movement.",
+"xa": "بعد إصلاح الحنك نستخدم قيود الكوع (Elbow restraints)."
+},
+"20537": {
+"x": "Sudden screaming, knees drawn up, vomiting, and currant-jelly stools (blood and mucus) in a 6-month-old are classic for intussusception, telescoping of one bowel segment into another.",
+"xa": "البراز الهلامي الأحمر (Currant jelly) علامة الانغلاف المعوي."
+},
+"20538": {
+"x": "Children with Down syndrome have a high rate of congenital heart defects, especially atrioventricular septal defect, so cardiac assessment is essential.",
+"xa": "أطفال متلازمة داون معرضون لعيوب القلب الخلقية مثل AVSD.",
+"q": "A 6-month-old infant with Down syndrome (Trisomy 21) is brought for routine pediatric evaluation. The nurse monitors the infant closely for which congenital anomaly known to have an increased incidence in this genetic population?"
+},
+"20540": {
+"x": "A palpable olive-shaped mass in the right upper quadrant is the key physical sign of pyloric stenosis. Vomiting alone is not specific, and diarrhea or fever suggest infection.",
+"xa": "الكتلة الزيتونية المجسوسة هي العلامة المميزة لتضيّق البواب."
+},
+"20543": {
+"x": "With suspected pyloric stenosis and dehydration, the infant is placed NPO and given IV fluids to correct fluid and electrolyte losses before surgery. Further feeding worsens vomiting.",
+"xa": "الأولوية: صيام (NPO) وتعويض السوائل وريدياً."
+},
+"20544": {
+"x": "Throat pain after tonsillectomy is managed with prescribed analgesics, an ice collar, and cool fluids. Warm milk, forceful coughing, red fluids, and straws can trigger or hide bleeding.",
+"xa": "بعد استئصال اللوزتين: مسكن وكيس ثلج وسوائل باردة، وبدون مصّاصة."
+},
+"20546": {
+"x": "Severe tonsillitis with spreading neck swelling indicates bacterial infection that needs prompt antibiotic therapy; surgery is not done during acute infection, and discharging without treatment is unsafe.",
+"xa": "التهاب اللوزتين الشديد يعالج أولاً بالمضادات الحيوية."
+},
+"20548": {
+"x": "Paroxysmal pain, vomiting, currant-jelly stools, and a sausage-shaped mass in the right upper quadrant are classic for intussusception. Pyloric stenosis gives an olive mass with non-bilious vomiting.",
+"xa": "الكتلة على شكل نقانق (Sausage-shaped) والبراز الهلامي = الانغلاف المعوي."
+},
+"20549": {
+"x": "School-age children understand best with simple, age-appropriate explanations and visual aids, which reduce anxiety. Dismissing the concern or giving technical details does not help.",
+"xa": "نشرح للطفل بلغة تناسب عمره مع وسائل بصرية."
+},
+"20550": {
+"x": "Repeated swallowing without intake after tonsillectomy suggests blood trickling down the throat, an early sign of hemorrhage.",
+"xa": "البلع المتكرر بعد استئصال اللوزتين يدل على نزيف."
+},
+"20551": {
+"x": "The Wong-Baker Faces scale suits children about 3–8 years who can self-report but may not grasp numbers. FLACC is for nonverbal children and CRIES for neonates.",
+"xa": "مقياس الوجوه (Faces) مناسب لطفل عمره 7 سنوات."
+},
+"20552": {
+"x": "A verbal 7-year-old can self-report pain, so the Faces scale is most appropriate. FLACC is for preverbal or nonverbal children, CRIES for neonates, and the numeric scale for older children (about 8+).",
+"xa": "طفل 7 سنوات يستخدم مقياس الوجوه (Faces) وليس FLACC.",
+"a": 1
+},
+"20553": {
+"x": "Elevating the casted limb above heart level promotes venous return and reduces swelling; the child should wiggle the fingers. Dependent positioning and heat increase swelling.",
+"xa": "نرفع الطرف المجبّس فوق مستوى القلب لتقليل التورم."
+},
+"20554": {
+"x": "Enterocolitis is the most common and most serious complication of Hirschsprung disease, before and after surgery; watch for fever, distension, and explosive diarrhea.",
+"xa": "أخطر وأشيع مضاعفات هيرشسبرونغ هو التهاب الأمعاء والقولون (Enterocolitis).",
+"q": "A 9-month-old child is diagnosed with Hirschsprung disease and is scheduled for surgery. Which of the following is the most common complication expected at this age?",
+"o": [
+"Mechanical obstruction",
+"Enterocolitis",
+"Pleural effusion",
+"Esophageal atresia"
+]
+},
+"20556": {
+"x": "During pain episodes of intussusception the infant typically cries and draws the knees up to the chest. Lying still suggests peritonitis, and arching suggests meningeal irritation.",
+"xa": "أثناء نوبة الألم في الانغلاف يسحب الطفل ركبتيه إلى صدره ويبكي."
+},
+"20557": {
+"x": "After cleft palate repair nothing should be put in the mouth that could injure the palate, including spoons, straws, and pacifiers; a cup is used. Upright feeding and frequent burping are correct.",
+"xa": "بعد إصلاح الحنك لا تُستخدم الملعقة أو المصاصة في الفم.",
+"a": 2
+},
+"20559": {
+"x": "Intussusception produces red currant-jelly stools made of blood and mucus. Ribbon-like stools suggest Hirschsprung, clay-colored suggest biliary obstruction, and greasy stools suggest malabsorption.",
+"xa": "البراز الهلامي الأحمر علامة الانغلاف المعوي."
+},
+"20560": {
+"x": "The characteristic stool in intussusception is currant-jelly: dark red blood mixed with mucus from ischemic bowel mucosa.",
+"xa": "براز Currant jelly (دم ومخاط) يميز الانغلاف المعوي."
+},
+"20561": {
+"x": "Intermittent colicky pain with knees drawn to the chest and currant-jelly stools in an infant point to intussusception.",
+"xa": "الألم المتقطع مع البراز الهلامي = الانغلاف المعوي."
+},
+"20562": {
+"x": "After cleft palate repair the infant is fed from an open cup; spoons, bottle nipples, and straws can damage the suture line.",
+"xa": "بعد إصلاح الحنك يُطعم الطفل بالكوب المفتوح."
+},
+"20563": {
+"x": "Bone healing is faster in children than adults; in later childhood (school age) it usually takes about 6–8 weeks, while infants heal in 2–4 weeks.",
+"xa": "عظام طفل المدرسة تلتئم خلال 6–8 أسابيع تقريباً.",
+"a": 2
+},
+"20564": {
+"x": "Prothrombin time is reviewed before surgery to detect bleeding risk. Magnesium, cholesterol, and uric acid are not routine priorities.",
+"xa": "قبل العملية نراجع زمن البروثرومبين (PT) لتقييم خطر النزيف."
+},
+"20565": {
+"x": "Fractures in school-age children typically heal in about 6–10 weeks, faster than in adolescents and adults.",
+"xa": "التئام الكسر عند طفل المدرسة يحتاج 6–10 أسابيع تقريباً."
+},
+"20566": {
+"x": "Milk regurgitating through the nose with choking and cyanosis suggests reflux (GERD) with aspiration. Hypoglycemia does not cause regurgitation, and pyloric stenosis causes projectile vomiting.",
+"xa": "ارتجاع الحليب من الأنف مع زرقة يدل على الارتجاع المعدي المريئي (GERD).",
+"a": 2
+},
+"20567": {
+"x": "Infants with cleft lip are fed upright to reduce aspiration and nasal regurgitation. Flat or prone positions increase choking risk.",
+"xa": "يُرضع طفل الشفة المشقوقة وهو في وضع الجلوس المستقيم."
+},
+"20568": {
+"x": "Infants with cleft lip/palate collect secretions and milk in the nasopharynx; gentle suctioning keeps the airway clear and prevents aspiration.",
+"xa": "شفط البلعوم الأنفي يمنع الشفط والاختناق عند طفل الشفة المشقوقة."
+},
+"20570": {
+"x": "Letting the child choose a favorite distraction item gives a sense of control and makes distraction more effective, alongside prescribed analgesia.",
+"xa": "ترك الطفل يختار وسيلة التلهية يزيد فعاليتها."
+},
+"20572": {
+"x": "After thyroidectomy the child is placed in semi-Fowler's position with the head and neck supported in neutral alignment to reduce edema and avoid strain on the incision; hyperextension and full flexion are avoided.",
+"xa": "بعد استئصال الغدة الدرقية: وضع شبه الجلوس مع دعم الرأس والرقبة.",
+"o": [
+"Side-lying with full neck flexion",
+"Semi-Fowler’s with head and neck supported in neutral alignment",
+"Trendelenburg",
+"Prone"
+]
+},
+"20573": {
+"x": "Apple juice is non-citrus and non-irritating, so it is suitable after tonsillectomy; citrus juices like orange, lemon, and pineapple sting the throat.",
+"xa": "بعد استئصال اللوزتين نعطي عصير التفاح وليس الحمضيات."
+},
+"20574": {
+"x": "Fever after tonsillectomy may signal infection or dehydration and needs assessment and monitoring, including checking for bleeding. Hot drinks and coughing can provoke hemorrhage.",
+"xa": "الحرارة بعد العملية تحتاج تقييماً لاحتمال العدوى أو النزيف."
+},
+"20575": {
+"x": "Frequent swallowing after tonsillectomy is the earliest sign of bleeding and requires immediate assessment. Mild pain, refusing food, and sleeping are expected.",
+"xa": "البلع المتكرر أهم علامة مبكرة للنزيف بعد استئصال اللوزتين."
+},
+"20583": {
+"x": "Frequent swallowing after tonsillectomy is the earliest sign of bleeding and requires immediate assessment. Mild pain, refusing food, and sleeping are expected.",
+"xa": "البلع المتكرر أهم علامة مبكرة للنزيف بعد استئصال اللوزتين."
+},
+"20576": {
+"x": "Decreased breath sounds after TEF repair can indicate pneumothorax, atelectasis, or anastomotic leak and needs prompt evaluation. Crying and mild irritability are expected.",
+"xa": "نقص أصوات التنفس بعد إصلاح الناسور الرغامي المريئي (TEF) علامة مضاعفات."
+},
+"20577": {
+"x": "Opioids depress the respiratory center, so a slow respiratory rate after surgery is most likely opioid-related. Infection, dehydration, and anxiety usually increase respiratory rate.",
+"xa": "بطء التنفس بعد العملية غالباً بسبب المسكنات الأفيونية (Opioids)."
+},
+"20578": {
+"x": "Abdominal distension with vomiting suggests bowel obstruction. Passing flatus and normal stools indicate return of bowel function.",
+"xa": "انتفاخ البطن مع القيء يدل على انسداد الأمعاء."
+},
+"20579": {
+"x": "Hirschsprung disease causes chronic constipation and abdominal distension leading to poor feeding and failure to thrive.",
+"xa": "هيرشسبرونغ يسبب إمساكاً مزمناً وفشل النمو."
+},
+"20580": {
+"x": "Falling on an outstretched hand transmits force to the wrist, most commonly causing a distal radius (Colles') forearm fracture.",
+"xa": "السقوط على اليد الممدودة يسبب غالباً كسر كوليس (Colles fracture) في الساعد."
+},
+"20581": {
+"x": "Falling on an outstretched hand transmits force to the wrist, most commonly causing a distal radius (Colles') forearm fracture.",
+"xa": "السقوط على اليد الممدودة يسبب غالباً كسر كوليس (Colles fracture) في الساعد."
+},
+"20582": {
+"x": "Falling on an outstretched hand transmits force to the wrist, most commonly causing a distal radius (Colles') forearm fracture.",
+"xa": "السقوط على اليد الممدودة يسبب غالباً كسر كوليس (Colles fracture) في الساعد."
+},
+"20584": {
+"x": "Mashed potatoes are soft, bland, and easy to swallow after tonsillectomy. Citrus juice irritates, red foods mimic blood, and hot soup can promote bleeding.",
+"xa": "البطاطس المهروسة مناسبة بعد استئصال اللوزتين."
+},
+"20585": {
+"x": "Hemorrhage is the most serious complication after tonsillectomy, most likely in the first 24 hours or 5–10 days later when the scab sloughs.",
+"xa": "النزيف أخطر مضاعفات استئصال اللوزتين."
+},
+"20586": {
+"x": "Parents should watch for frequent swallowing as a sign of bleeding. Coughing, hot fluids, and straws should be avoided because they can disturb the surgical site.",
+"xa": "نعلم الأم مراقبة البلع المتكرر وتجنب المصاصة والسوائل الساخنة."
+},
+"20587": {
+"x": "Fever with redness, swelling, and tenderness along the shunt tract indicates VP shunt infection, a serious complication requiring urgent treatment.",
+"xa": "الحرارة والاحمرار على مسار الأنبوب تدل على عدوى الصمام (VP shunt infection)."
+},
+"20588": {
+"x": "An abnormal prothrombin time indicates a clotting problem and raises the risk of bleeding after adenoidectomy, so it must be reported.",
+"xa": "PT غير الطبيعي بعد استئصال اللحمية يزيد خطر النزيف."
+},
+"20589": {
+"x": "Apple juice is a clear liquid allowed on a clear liquid diet. Orange juice contains pulp and is not clear, while lemon juice and vinegar are not appropriate drinks.",
+"xa": "عصير التفاح من السوائل الصافية (Clear liquids)."
+},
+"20590": {
+"x": "For accuracy, length is measured twice in succession and the readings compared or averaged; a single or partial measurement is less reliable.",
+"xa": "لقياس الطول بدقة نقيسه مرتين متتاليتين ونقارن النتيجة."
+},
+"20591": {
+"x": "A small amount of yellowish discharge or crust at the site after hypospadias repair is a normal part of healing; foul odor, fever, or purulent drainage would suggest infection.",
+"xa": "الإفراز الأصفر البسيط بعد إصلاح الإحليل التحتي (Hypospadias) طبيعي."
+},
+"20592": {
+"x": "DDH in infants is treated with a Pavlik harness, which holds the hips flexed and abducted so the femoral head stays in the acetabulum. Surgery and casting are reserved for older or failed cases.",
+"xa": "خلع الورك الولادي (DDH) يعالج بحزام بافليك (Pavlik harness)."
+},
+"20593": {
+"x": "In Hirschsprung disease the priority concern is bowel obstruction from the aganglionic segment, which can lead to enterocolitis. The other options are unrelated.",
+"xa": "الأولوية في هيرشسبرونغ هي الانسداد المعوي."
+},
+"20594": {
+"x": "An infant with suspected TEF is kept NPO to prevent aspiration of feeds into the lungs, with suction of secretions and elevation of the head until surgery.",
+"xa": "في الناسور الرغامي المريئي (TEF) يُبقى الطفل صائماً (NPO) لمنع الشفط."
+}
+}
