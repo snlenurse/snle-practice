@@ -98,6 +98,18 @@ h2{margin:4px 0 0;font-size:18px;font-weight:800}
 .drow{border:2px solid var(--line);border-radius:16px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
 .drow .chips button{min-height:40px;font-size:13px}
 .src{display:flex;flex-direction:column;gap:8px}
+:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme=white]{color-scheme:light}
+:root[data-theme=light]{color-scheme:light;--bg:#f4f6fb;--card:#e6ebf4;--line:#d6dce8}
+:root[data-theme=pink]{color-scheme:light;--bg:#fff1f6;--card:#fde2ec;--line:#f7c4d7;--mut:#6b4a57}
+.themes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.themes button{min-height:44px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;gap:6px;padding:0 4px}
+.themes button i{width:16px;height:16px;border-radius:8px;flex:none;border:1px solid #9ca3af}
+.themes button[aria-pressed=true]{border-color:#1d4ed8;box-shadow:0 0 0 2px #93c5fd}
+.qimg{display:block;width:100%;max-height:380px;object-fit:contain;border-radius:16px;background:#fff;border:2px solid var(--line)}
+.dev{display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;font-weight:700;color:var(--ink);text-decoration:none;min-height:44px}
+.dev svg{width:18px;height:18px;fill:currentColor}
+.num{width:90px;min-height:44px;border-radius:99px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font-weight:800;text-align:center}
 .src a,.src div{border:2px solid var(--line);border-radius:14px;padding:10px 14px;color:var(--ink);text-decoration:none;display:flex;gap:10px;align-items:center;font-weight:700;font-size:14px}
 </style>
 </head>
@@ -126,6 +138,25 @@ if (!window.supabase || !cfg.SUPABASE_URL || cfg.SUPABASE_URL.startsWith('PASTE'
 }
 const db = window.supabase.createClient(cfg.SUPABASE_URL, cfg.SUPABASE_KEY);
 
+/* ---------- theme (لون الموقع) ---------- */
+const THEMES = [{ k: 'dark', ar: 'داكن', c: '#111827' }, { k: 'pink', ar: 'وردي', c: '#f9a8d4' }, { k: 'white', ar: 'أبيض', c: '#ffffff' }, { k: 'light', ar: 'فاتح', c: '#e6ebf4' }];
+const getTheme = () => { try { return localStorage.getItem('snle-theme') || ''; } catch (e) { return ''; } };
+function setTheme(k) {
+  if (k) document.documentElement.dataset.theme = k; else delete document.documentElement.dataset.theme;
+  try { k ? localStorage.setItem('snle-theme', k) : localStorage.removeItem('snle-theme'); } catch (e) {}
+}
+setTheme(getTheme());
+function themeBar() {
+  const cur = getTheme();
+  return `<div class="themes" role="group" aria-label="Site color">${THEMES.map(t => `<button data-theme-k="${t.k}" aria-pressed="${cur === t.k}"><i style="background:${t.c}"></i><span class="ar">${t.ar}</span></button>`).join('')}</div>`;
+}
+function bindTheme() {
+  app.querySelectorAll('[data-theme-k]').forEach(b => b.onclick = () => { setTheme(b.dataset.themeK); if (U) { P().theme = b.dataset.themeK; saveUser(); } render(); });
+}
+const DEV_X = 'https://x.com/mmmmmmmmmmmsl';
+const devHTML = () => `<a class="dev" href="${DEV_X}" target="_blank" rel="noopener"><span class="ar">المطوّر</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>@mmmmmmmmmmmsl</span></a>`;
+
+let IMGQ = [];
 let Q = [], byId = new Map(), SECQ = [[], [], [], []], TESTS = [0, 0, 0, 0];
 let U = null, uid = null, view = { name: 'auth', mode: 'signup' }, quiz = null, timerId = null, saveT = null;
 
@@ -274,6 +305,7 @@ async function loadUser(user) {
     data = r.data;
   }
   U = data; U.done = U.done || {}; U.saved = U.saved || []; U.days = U.days || []; U.prefs = U.prefs || {};
+  if (U.prefs.theme && U.prefs.theme !== getTheme()) setTheme(U.prefs.theme);
 }
 
 function streakInfo(u) {
@@ -302,6 +334,7 @@ function render() {
   if (v === 'garden') return gardenView();
   if (v === 'daily') return dailyView();
   if (v === 'dgroup') return dgroupView();
+  if (v === 'images') return imagesView();
 }
 function go(name, extra) { view = Object.assign({ name }, extra || {}); render(); scrollTo(0, 0); }
 
@@ -311,7 +344,7 @@ function header(right) {
 
 function authView() {
   const up = view.mode === 'signup', g = view.g || 'female';
-  app.innerHTML = header() + `
+  app.innerHTML = header() + themeBar() + `
   <div><h2 style="font-size:22px">${up ? 'Create your account' : 'Log in'}</h2><div class="sub ar" style="text-align:left">${up ? '(بس عشان نحفظ تقدمك، بدون أي شروط)' : '(ادخل باسم المستخدم وكلمة المرور)'}</div></div>
   <form id="f" style="display:flex;flex-direction:column;gap:14px" novalidate>
     <div class="field"><label for="u">Username <span class="ar sub">(اسم المستخدم)</span></label><input id="u" autocomplete="username" autocapitalize="none" spellcheck="false" required></div>
@@ -324,7 +357,8 @@ function authView() {
     <p class="err" id="err" role="alert"></p>
     <button class="btn" type="submit" id="go">${up ? 'Create account · <span class="ar">ابدأ</span>' : 'Log in · <span class="ar">دخول</span>'}</button>
   </form>
-  <button class="link" id="sw" style="text-align:center">${up ? 'Already have an account? Log in' : 'New here? Create an account'}</button>`;
+  <button class="link" id="sw" style="text-align:center">${up ? 'Already have an account? Log in' : 'New here? Create an account'}</button>${devHTML()}`;
+  bindTheme();
   app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => { view.g = b.dataset.g; app.querySelectorAll('[data-g]').forEach(x => x.setAttribute('aria-pressed', x === b)); });
   document.getElementById('sw').onclick = () => go('auth', { mode: up ? 'login' : 'signup' });
   document.getElementById('f').onsubmit = async ev => {
@@ -363,7 +397,7 @@ function homeView() {
   if (pl && pl.past) planLine = `<span class="ar" style="font-size:12px;text-align:left">📅 موعد اختبارك فات، ${f ? 'حدّثيه' : 'حدّثه'} من هنا</span>`;
   else if (pl && pl.examDay) planLine = `<span class="ar" style="font-size:12px;text-align:left">🤲 اليوم اختبارك! الله يوفقك ويسهّل عليك</span>`;
   else if (pl) planLine = `<span class="ar" style="font-size:12px;text-align:left">⏳ باقي <b>${pl.days}</b> يوم · خطة اليوم: ${pl.doneToday}/${pl.perDay} ${pl.cur ? SEC[pl.cur.s].e : ''}</span>`;
-  app.innerHTML = header(`<button class="ghost" id="out">Log out</button>`) + `
+  app.innerHTML = header(`<button class="ghost" id="out">Log out</button>`) + themeBar() + `
   <section class="streak"><div style="display:flex;gap:12px;align-items:center"><span style="font-size:34px">🔥</span><div><div class="ar" style="font-size:17px;font-weight:600;color:#78350f;text-align:left">${greet}</div><b style="font-size:14px">${st.n}-day streak · daily goal 1 test</b></div></div>
   <div class="week">${st.week.map(d => `<div><i class="${d.on ? 'on' : ''}">${d.on ? '🔥' : '·'}</i>${d.d}</div>`).join('')}</div>
   <div class="ar" style="font-size:13px;color:#78350f;text-align:left">(${f ? 'خلّصتي' : 'خلّصت'} ${td} اختبار من ${all})</div></section>
@@ -378,13 +412,17 @@ function homeView() {
   <button class="row" id="day" style="background:#ffe4e6"><span class="e">📅</span><span style="flex:1"><b>Daily Compilations</b><span class="ar" style="color:#881337">(التجميعات اليومية حسب التاريخ، تتحدث كل أسبوع)</span></span>›</button>
   <button class="row" id="sim" style="background:#ede9fe"><span class="e">⏱️</span><span style="flex:1"><b>SNLE Simulation</b><span class="ar" style="color:#4c1d95">(محاكاة الاختبار: 200 سؤال، جزئين × 120 دقيقة)</span></span>›</button>
   <button class="row" id="end" style="background:#cffafe"><span class="e">♾️</span><span style="flex:1"><b>Endless Practice</b><span class="ar" style="color:#164e63">(أسئلة مستمرة، أنت تختار الأقسام)</span></span>›</button>
+  ${IMGQ.length ? `<button class="row" id="img" style="background:#e0f2fe"><span class="e">🖼️</span><span style="flex:1"><b>Exam Images · ${IMGQ.length}</b><span class="ar" style="color:#0c4a6e">(أهم الصور اللي تتكرر في الاختبار، مع أسئلتها والشرح)</span></span>›</button>` : ''}
   <button class="row" id="rep" style="background:#fef9c3"><span class="e">⭐</span><span style="flex:1"><b>Most Repeated</b><span class="ar" style="color:#713f12">(الأسئلة اللي تتكرر كثير في الاختبار)</span></span>›</button>
   <button class="row" id="sav" style="background:#dcfce7"><span class="e">🔖</span><span style="flex:1"><b>Saved Questions · ${U.saved.length}</b><span class="ar" style="color:#14532d">(الأسئلة اللي حفظتها من كل الأقسام)</span></span>›</button>
   ${motiveHTML(dayNum() + 5)}
   <h2>Sources <span class="ar sub">(المصادر)</span></h2>
   <div class="src">${SOURCES.map(x => x.u ? `<a href="${esc(x.u)}" target="_blank" rel="noopener"><span>📚</span><span style="flex:1">${esc(x.n)}<br><span class="ar sub" style="font-weight:400">${esc(x.d)}</span></span>↗</a>` : `<div><span>📚</span><span style="flex:1">${esc(x.n)}<br><span class="ar sub" style="font-weight:400">${esc(x.d)}</span></span></div>`).join('')}</div>
   <p class="note ar">الشرح مكتوب بصياغة خاصة للموقع، وما هو منقول من الكتب.</p>
-  <p class="note">${Q.length.toLocaleString('en')} questions · ${withX.toLocaleString('en')} with explanations <span class="ar">(الباقي ينضاف يوم بعد يوم)</span></p>`;
+  <p class="note">${Q.length.toLocaleString('en')} questions · ${withX.toLocaleString('en')} with explanations <span class="ar">(الباقي ينضاف يوم بعد يوم)</span></p>
+  ${devHTML()}`;
+  bindTheme();
+  const ib = document.getElementById('img'); if (ib) ib.onclick = () => go('images');
   app.querySelectorAll('[data-s]').forEach(b => b.onclick = () => go('section', { s: +b.dataset.s }));
   document.getElementById('out').onclick = async () => { await db.auth.signOut(); U = null; uid = null; go('auth', { mode: 'login' }); };
   document.getElementById('gar').onclick = () => go('garden');
@@ -521,7 +559,7 @@ function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { co
 function startQuiz(c) {
   if (!c.qs.length) return;
   quiz = Object.assign({ i: 0, ans: {}, sim: false }, c);
-  if (quiz.sim) quiz.end = Date.now() + quiz.mins * 60000;
+  if (quiz.mins) quiz.end = Date.now() + quiz.mins * 60000;
   go('quiz');
 }
 
@@ -530,17 +568,18 @@ function quizView() {
   const saved = U.saved.includes(q.id), right = Object.keys(z.ans).filter(k => z.ans[k] === z.qs[k].a).length;
   const opts = q.o.map((t, k) => { let c = ''; if (shown) { if (k === q.a) c = 'ok'; else if (k === picked) c = 'no'; } else if (z.sim && k === picked) c = 'pick'; return `<button class="opt ${c}" data-k="${k}"><span class="l">${'ABCD'[k]}</span><span style="flex:1">${esc(t)}</span>${c === 'ok' ? '✓' : c === 'no' ? '✗' : ''}</button>`; }).join('');
   const last = z.i === z.qs.length - 1 || (z.full && z.part === 1 && z.i === 99);
-  app.innerHTML = `<div class="qtop"><button class="link" id="bk">‹ ${esc(z.title)}</button>${z.sim ? `<span class="timer" id="tm"></span>` : ''}<button class="save" id="sv" aria-pressed="${saved}" aria-label="${saved ? 'Remove from saved questions' : 'Save this question'}">🔖</button></div>
+  app.innerHTML = `<div class="qtop"><button class="link" id="bk">‹ ${esc(z.title)}</button>${z.end ? `<span class="timer" id="tm"></span>` : ''}<button class="save" id="sv" aria-pressed="${saved}" aria-label="${saved ? 'Remove from saved questions' : 'Save this question'}">🔖</button></div>
   <div><div style="display:flex;justify-content:space-between;font-size:13px;font-weight:800"><span style="color:${S.c}">Question ${z.i + 1} of ${z.qs.length}</span>${z.sim ? '' : `<span class="sub">${right} ✓ · ${Object.keys(z.ans).length - right} ✗</span>`}</div>
   <div class="prog" style="background:${S.soft}"><i style="width:${(z.i + 1) / z.qs.length * 100}%;background:${S.c}"></i></div></div>
   <div class="tags">${q.r ? '<span class="tag rep">⭐ Repeated question</span>' : ''}<span class="tag">${esc(q.t)}</span>${q.src ? `<span class="tag" style="background:#e0e7ff;color:#3730a3">📚 ${esc(q.src)}</span>` : ''}${q.d ? `<span class="tag">📅 ${fmtD(q.d)}</span>` : ''}</div>
   ${saved ? '<div class="ar" style="font-size:13px;color:#166534;background:#dcfce7;padding:8px 12px;border-radius:12px;text-align:left">🔖 انحفظ في قسم المحفوظات</div>' : ''}
+  ${q.img ? `<a href="${esc(q.img)}" target="_blank" rel="noopener" aria-label="Open image full size"><img class="qimg" src="${esc(q.img)}" alt="Question image"></a>` : ''}
   <div class="qtext">${esc(q.q)}</div>
   ${q.qa ? `<div class="ar" style="font-size:15px">${esc(q.qa)}</div>` : '<div class="ar sub" style="text-align:left">(الترجمة العربية قيد الإضافة)</div>'}
   <div class="opts">${opts}</div>
   ${shown ? `<div class="why"><b>${picked === q.a ? '✓ Correct! <span class="ar">(إجابة صحيحة)</span>' : `✗ The answer is ${'ABCD'[q.a]} <span class="ar">(هذي الإجابة الصحيحة)</span>`}</b>${q.x ? `<span>${esc(q.x)}</span>` : ''}${q.xa ? `<span class="ar" style="font-size:14px">${esc(q.xa)}</span>` : (q.x ? '' : '<span class="ar" style="font-size:14px;text-align:left">(الشرح قيد الإضافة)</span>')}</div>` : ''}
   ${shown && (z.i + 1) % 10 === 0 ? ((z.i + 1) % 20 === 0 ? ayahHTML(z.i + dayNum()) : motiveHTML(z.i + dayNum())) : ''}
-  <div class="nav"><button class="ghost" id="pv" ${z.i && !(z.full && z.i === 100) ? '' : 'disabled'}>‹ Back</button><button class="btn" id="nx" style="background:${S.c}">${last ? (z.kind === 'endless' ? 'More questions ›' : 'Finish ✓') : 'Next ›'}</button></div>`;
+  <div class="nav"><button class="ghost" id="pv" ${z.i && !(z.full && z.i === 100) ? '' : 'disabled'}>‹ Back</button><button class="btn" id="nx" style="background:${S.c}">${last ? (z.kind === 'endless' && !z.n ? 'More questions ›' : 'Finish ✓') : 'Next ›'}</button></div>`;
   document.getElementById('bk').onclick = () => { if (z.sim && !confirm('Leave the simulation? Your answers will be lost. (تبي تطلع؟ إجاباتك بتروح)')) return; go(z.back ? z.back.name : z.kind === 'test' ? 'section' : 'home', z.back || (z.kind === 'test' ? { s: z.s } : {})); };
   document.getElementById('sv').onclick = () => { U.saved = U.saved.includes(q.id) ? U.saved.filter(x => x !== q.id) : U.saved.concat(q.id); saveUser(); render(); };
   app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { if (!z.sim && z.ans[z.i] !== undefined) return; z.ans[z.i] = +b.dataset.k; render(); });
@@ -548,10 +587,10 @@ function quizView() {
   document.getElementById('nx').onclick = () => {
     if (!last) { z.i++; render(); scrollTo(0, 0); return; }
     if (z.full && z.part === 1) { toBreak(); return; }
-    if (z.kind === 'endless') { z.qs = z.qs.concat(prefer(z.pool, 20)); z.i++; render(); return; }
+    if (z.kind === 'endless' && !z.n) { z.qs = z.qs.concat(prefer(z.pool, 20)); z.i++; render(); return; }
     finish();
   };
-  if (z.sim) { const tick = () => { const left = Math.max(0, z.end - Date.now()), el = document.getElementById('tm'); if (el) el.textContent = '⏱ ' + Math.floor(left / 60000) + ':' + String(Math.floor(left / 1000) % 60).padStart(2, '0'); if (!left) { if (z.full && z.part === 1) toBreak(); else finish(); } }; tick(); timerId = setInterval(tick, 1000); }
+  if (z.end) { const tick = () => { const left = Math.max(0, z.end - Date.now()), el = document.getElementById('tm'); if (el) el.textContent = '⏱ ' + Math.floor(left / 60000) + ':' + String(Math.floor(left / 1000) % 60).padStart(2, '0'); if (!left) { if (z.full && z.part === 1) toBreak(); else finish(); } }; tick(); timerId = setInterval(tick, 1000); }
 }
 
 function toBreak() {
@@ -565,6 +604,7 @@ function toBreak() {
   timerId = setInterval(() => { const l = Math.max(0, until - Date.now()), el = document.getElementById('bt'); if (el) el.textContent = Math.floor(l / 60000) + ':' + String(Math.floor(l / 1000) % 60).padStart(2, '0'); if (!l) go2(); }, 1000);
 }
 function finish() {
+  if (quiz.kind === 'endless') { const k = quiz.qs.filter((q, i) => quiz.ans[i] !== undefined); const a = {}; let j = 0; quiz.qs.forEach((q, i) => { if (quiz.ans[i] !== undefined) a[j++] = quiz.ans[i]; }); if (k.length) { quiz.qs = k; quiz.ans = a; } }
   const z = quiz, right = z.qs.filter((q, k) => z.ans[k] === q.a).length, pct = Math.round(right / z.qs.length * 100);
   U.days = Array.from(new Set(U.days.concat(today())));
   if (z.kind === 'test') { const pr = P(); pr.today = pr.today && pr.today.d === today() ? { d: today(), n: pr.today.n + 1 } : { d: today(), n: 1 }; U.done[z.s] = U.done[z.s] || {}; U.done[z.s][z.t] = Math.max(pct, U.done[z.s][z.t] || 0); }
@@ -603,15 +643,50 @@ function simIntro() {
 }
 
 function endlessPick() {
-  const on = view.on || [1, 1, 1, 1];
+  const pe = P().endless || {}, f = F();
+  const on = view.on || pe.on || [1, 1, 1, 1], n = view.n ?? pe.n ?? 0, m = view.m ?? pe.m ?? 0;
+  const cnt = [10, 20, 40, 60, 100, 0], mins = [0, 10, 20, 30, 60];
+  const chip = (attr, v, sel, label, c) => `<button ${attr}="${v}" aria-pressed="${sel}" style="border-color:${c};color:${sel ? '#fff' : c};background:${sel ? c : 'var(--bg)'}">${label}</button>`;
+  const pool = Q.filter(q => on[q.s]);
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
-  <div class="hero" style="background:#0e7490"><span style="font-size:30px">♾️</span><b>Endless Practice</b><span class="ar" style="font-size:13px;text-align:left">(أسئلة ما توقف، تختار الأقسام اللي تبيها)</span></div>
-  <h2>Choose sections</h2>
-  <div class="chips">${SEC.map((s, i) => `<button data-i="${i}" aria-pressed="${!!on[i]}" style="border-color:${s.c};color:${on[i] ? '#fff' : s.c};background:${on[i] ? s.c : 'var(--bg)'}">${s.e} ${s.en}</button>`).join('')}</div>
-  <button class="btn" id="go" style="background:#0e7490">Start</button>`;
+  <div class="hero" style="background:#0e7490"><span style="font-size:30px">♾️</span><b>Endless Practice</b><span class="ar" style="font-size:13px;text-align:left">(${f ? 'اختاري' : 'اختر'} الأقسام وعدد الأسئلة والوقت، أو ${f ? 'خليها' : 'خلها'} مفتوحة)</span></div>
+  <h2>Sections <span class="ar sub">(الأقسام)</span></h2>
+  <div class="chips">${SEC.map((s, i) => chip('data-i', i, !!on[i], `${s.e} ${s.en}`, s.c)).join('')}</div>
+  <h2>Questions <span class="ar sub">(عدد الأسئلة)</span></h2>
+  <div class="chips">${cnt.map(v => chip('data-n', v, n === v, v ? v : '♾️ <span class="ar">مفتوح</span>', '#0e7490')).join('')}<input class="num" id="nn" type="number" min="1" max="2000" inputmode="numeric" placeholder="عدد" aria-label="Custom number of questions" value="${n && !cnt.includes(n) ? n : ''}"></div>
+  <h2>Time <span class="ar sub">(الوقت بالدقايق)</span></h2>
+  <div class="chips">${mins.map(v => chip('data-m', v, m === v, v ? v + ' min' : '<span class="ar">بدون وقت</span>', '#7c3aed')).join('')}<input class="num" id="mm" type="number" min="1" max="600" inputmode="numeric" placeholder="دقايق" aria-label="Custom minutes" value="${m && !mins.includes(m) ? m : ''}"></div>
+  <div class="item"><span>📝</span><p class="ar" style="text-align:left">${n ? `${n} سؤال` : 'أسئلة مفتوحة ما تخلص'} · ${m ? `${m} دقيقة` : 'بدون وقت'} · ${pool.length.toLocaleString('en')} سؤال في الأقسام اللي ${f ? 'اخترتيها' : 'اخترتها'}<br><span class="sub" style="font-weight:400">${m ? 'إذا خلص الوقت تطلع لك النتيجة على اللي حليته.' : 'الإجابة والشرح يطلعون بعد كل سؤال.'}</span></p></div>
+  <p class="err" id="err" role="alert"></p>
+  <button class="btn" id="go" style="background:#0e7490">Start <span class="ar">(ابدأ)</span></button>`;
+  const st = o => go('endless', Object.assign({ on, n, m }, o));
   document.getElementById('bk').onclick = () => go('home');
-  app.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { on[+b.dataset.i] = on[+b.dataset.i] ? 0 : 1; go('endless', { on }); });
-  document.getElementById('go').onclick = () => { const pool = Q.filter(q => on[q.s]); if (!pool.length) return; startQuiz({ kind: 'endless', pool, qs: prefer(pool, 20), title: '♾️ Endless' }); };
+  app.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { const x = on.slice(); x[+b.dataset.i] = x[+b.dataset.i] ? 0 : 1; st({ on: x }); });
+  app.querySelectorAll('[data-n]').forEach(b => b.onclick = () => st({ n: +b.dataset.n }));
+  app.querySelectorAll('[data-m]').forEach(b => b.onclick = () => st({ m: +b.dataset.m }));
+  document.getElementById('nn').onchange = e => { const v = Math.round(+e.target.value); st({ n: v > 0 ? Math.min(2000, v) : 0 }); };
+  document.getElementById('mm').onchange = e => { const v = Math.round(+e.target.value); st({ m: v > 0 ? Math.min(600, v) : 0 }); };
+  document.getElementById('go').onclick = () => {
+    if (!pool.length) { document.getElementById('err').textContent = 'Choose at least one section (اختر قسم واحد على الأقل)'; return; }
+    P().endless = { on, n, m }; saveUser();
+    startQuiz({ kind: 'endless', back: { name: 'endless' }, pool, n, mins: m, qs: prefer(pool, n || 20), title: '♾️ Endless' });
+  };
+}
+
+function imagesView() {
+  const f = F();
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:#0369a1"><span style="font-size:30px">🖼️</span><b>Exam Images</b><span class="ar" style="font-size:13px;text-align:left">(أهم الصور المتكررة في اختبار الهيئة: ${IMGQ.length} سؤال مع الشرح)</span></div>
+  ${ayahHTML(dayNum() + 8)}
+  <button class="btn" id="all" style="background:#0369a1">Start all ${IMGQ.length} <span class="ar">(كل الأسئلة بالترتيب)</span></button>
+  <button class="ghost" id="rnd" style="min-height:50px">Random order <span class="ar">(ترتيب عشوائي)</span></button>
+  <div class="list">${IMGQ.map((q, i) => `<button class="item" data-q="${i}" style="background:var(--bg);color:var(--ink);text-align:left;font:inherit"><span>${q.img ? '🖼️' : '📝'}</span><p>${esc(q.q)}<br><span class="sub" style="font-weight:600">${SEC[q.s].e} ${esc(q.t)}</span></p></button>`).join('')}</div>
+  <p class="note ar">${f ? 'اضغطي' : 'اضغط'} على أي صورة داخل السؤال عشان تفتح بحجم كامل.</p>`;
+  const back = { name: 'images' };
+  document.getElementById('bk').onclick = () => go('home');
+  document.getElementById('all').onclick = () => startQuiz({ kind: 'images', back, qs: IMGQ.slice(), title: '🖼️ Exam Images' });
+  document.getElementById('rnd').onclick = () => startQuiz({ kind: 'images', back, qs: shuffle(IMGQ), title: '🖼️ Exam Images' });
+  app.querySelectorAll('[data-q]').forEach(b => b.onclick = () => startQuiz({ kind: 'images', back, qs: IMGQ.slice(+b.dataset.q).concat(IMGQ.slice(0, +b.dataset.q)), title: '🖼️ Exam Images' }));
 }
 
 function savedView() {
@@ -627,7 +702,8 @@ function savedView() {
 /* ---------- boot ---------- */
 (async () => {
   try {
-    const d = await (await fetch('questions.json')).json();
+    const [d, im] = await Promise.all([fetch('questions.json').then(r => r.json()), fetch('images.json').then(r => r.json()).catch(() => null)]);
+    IMGQ = (im && im.qs) || []; IMGQ.forEach(q => byId.set(q.id, q));
     Q = d; Q.forEach(q => { byId.set(q.id, q); SECQ[q.s].push(q); });
     TESTS = SECQ.map(a => Math.ceil(a.length / PER));
   } catch (e) { app.innerHTML = '<p class="ar">ما قدرنا نحمّل الأسئلة. حدّث الصفحة.</p>'; return; }
