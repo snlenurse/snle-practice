@@ -1,0 +1,346 @@
+{
+ "7128": {
+  "x": "Raising the head of the bed (30°) improves venous drainage, mannitol pulls fluid out of brain tissue, and brief controlled hyperventilation lowers PaCO2 to constrict cerebral vessels; together they reduce ICP.",
+  "xa": "لتقليل ضغط الدماغ (ICP): رفع الرأس، المانيتول (mannitol)، وتنفس سريع مؤقت."
+ },
+ "7129": {
+  "x": "A GCS of 15 is the maximum score (eyes 4, verbal 5, motor 6) and reflects a fully alert, normal neurological status.",
+  "xa": "درجة GCS = 15 تعني وعي كامل وطبيعي."
+ },
+ "7131": {
+  "x": "Trauma with hypotension and a compensatory rapid heart rate points to blood loss, which is hypovolemic shock.",
+  "xa": "بعد الحوادث، هبوط الضغط مع تسارع النبض = صدمة نقص الحجم (hypovolemic shock)."
+ },
+ "7132": {
+  "x": "A sudden tearing or ripping chest pain radiating to the back is the hallmark of aortic dissection; MI pain is usually crushing pressure.",
+  "xa": "ألم صدر \"تمزيقي\" يمتد للظهر = تسلخ الأبهر (aortic dissection)."
+ },
+ "7133": {
+  "a": 2,
+  "x": "Surgery that must be done immediately, without delay, to save life or prevent catastrophe (such as aneurysm rupture) is classified as emergency surgery; urgent surgery can wait 24–48 hours.",
+  "xa": "الجراحة التي لازم تتم فورًا لإنقاذ الحياة تسمى جراحة طارئة (emergency)."
+ },
+ "7134": {
+  "x": "A stable, unruptured aortic aneurysm is usually repaired as a planned (elective) operation; it becomes urgent or emergency only if it is expanding rapidly, symptomatic, or ruptured.",
+  "xa": "تمدد الأبهر المستقر بدون تمزق جراحته مخططة (elective)."
+ },
+ "7135": {
+  "x": "Neurogenic shock results from loss of sympathetic tone, causing vasodilation with hypotension and unopposed vagal activity producing bradycardia (with warm, dry skin).",
+  "xa": "الصدمة العصبية (neurogenic shock): ضغط منخفض مع نبض بطيء."
+ },
+ "7136": {
+  "x": "A fruity acetone breath odor, tachycardia, and decreased consciousness are classic for diabetic ketoacidosis caused by severe hyperglycemia and ketone build-up.",
+  "xa": "رائحة فواكه (acetone) من الفم مع غيبوبة = ارتفاع السكر الشديد (DKA)."
+ },
+ "7137": {
+  "x": "A conscious, hemodynamically stable patient with absent P waves (e.g., atrial fibrillation) is managed first with antiarrhythmic/rate-control drugs such as IV amiodarone; electrical cardioversion is reserved for unstable patients and defibrillation for pulseless rhythms.",
+  "xa": "المريض المستقر مع غياب موجة P يُعطى دواء مثل amiodarone، والصدمة الكهربائية للمريض غير المستقر."
+ },
+ "7138": {
+  "x": "Ventricular tachycardia is a rapid rhythm originating in the ventricles with wide QRS complexes; it is not an atrial, sinus, or junctional rhythm.",
+  "xa": "V-tach هو تسارع بطيني بموجات QRS عريضة."
+ },
+ "7140": {
+  "x": "CPAP delivers a constant positive pressure throughout inspiration and expiration to keep the airways and alveoli open; it does not replace the patient's own breathing.",
+  "xa": "جهاز CPAP يعطي ضغط هواء مستمر يفتح المجاري التنفسية."
+ },
+ "7141": {
+  "x": "Pulseless ventricular fibrillation requires immediate CPR and unsynchronized defibrillation; synchronized cardioversion, atropine, and adenosine are not used for VF.",
+  "xa": "الرجفان البطيني (VF) بدون نبض: إنعاش CPR وصدمة كهربائية فورًا (defibrillation)."
+ },
+ "7142": {
+  "a": 2,
+  "x": "Surgical stone removal is usually done by percutaneous nephrolithotomy: a small skin incision is made and a scope is passed into the kidney to fragment and extract the stone; shock-wave lithotripsy is non-surgical and involves no incision.",
+  "xa": "إزالة حصى الكلى جراحيًا: فتحة صغيرة في الجلد ومنظار لتفتيت الحصى وإخراجها (PCNL)."
+ },
+ "7143": {
+  "x": "In a life-threatening emergency, implied consent allows life-saving surgery to proceed without waiting for a translator or family.",
+  "xa": "في الحالات الطارئة المهددة للحياة نبدأ العلاج فورًا بالموافقة الضمنية (implied consent)."
+ },
+ "7144": {
+  "x": "Tachycardia is an early compensatory sign of sepsis (with fever and tachypnea); hypotension and hypothermia tend to appear later or in severe cases.",
+  "xa": "تسارع النبض (tachycardia) من أول علامات تسمم الدم (sepsis)."
+ },
+ "7145": {
+  "x": "ST-segment elevation on ECG together with raised cardiac enzymes such as CK-MB (and troponin) supports the diagnosis of myocardial infarction.",
+  "xa": "ارتفاع ST مع ارتفاع CK-MB يدعم تشخيص الجلطة القلبية (MI)."
+ },
+ "7146": {
+  "x": "Without a documented DNR order, the nurse must assume full resuscitation and begin CPR immediately; any delay worsens survival.",
+  "xa": "إذا ما في أمر DNR مكتوب، نبدأ الإنعاش CPR فورًا."
+ },
+ "7149": {
+  "x": "The water-seal level of a chest drainage system should be checked frequently (about every 4 hours, with routine assessments) and topped up to the prescribed level to keep the seal effective.",
+  "xa": "مستوى الماء في نظام water-seal يُفحص كل ٤ ساعات تقريبًا."
+ },
+ "7150": {
+  "x": "Changing ventilator modes and settings requires a physician's order and is done by the respiratory therapist or physician; the nurse monitors the patient and the ventilator.",
+  "xa": "تغيير إعدادات جهاز التنفس من مسؤولية أخصائي التنفس أو الطبيب."
+ },
+ "7151": {
+  "x": "Spontaneous eye opening (4) + oriented speech (5) + obeying commands (6) = GCS 15.",
+  "xa": "فتح العين تلقائيًا ٤ + كلام واعي ٥ + ينفذ الأوامر ٦ = ١٥."
+ },
+ "7152": {
+  "x": "Spontaneous eye opening (4) + confused speech (4) + localizing pain (5) = GCS 13.",
+  "xa": "العين ٤ + كلام مشوش ٤ + يحدد مكان الألم ٥ = ١٣."
+ },
+ "7153": {
+  "x": "Aortic aneurysm repair carries a high risk of major bleeding, so blood typing and cross-matching must be done to have blood ready before urgent surgery.",
+  "xa": "قبل عملية تمدد الأبهر أهم شيء تحديد فصيلة الدم والتوافق (cross-match)."
+ },
+ "7154": {
+  "x": "Blood loss lowers circulating volume, causing hypotension, compensatory tachycardia, and vasoconstriction with cold, clammy skin.",
+  "xa": "صدمة نقص الحجم: نبض سريع، ضغط منخفض، جلد بارد ورطب."
+ },
+ "7155": {
+  "x": "After trauma, severe hip pain with the leg externally rotated (and often shortened) is the classic presentation of a hip fracture.",
+  "xa": "الرجل مائلة للخارج وقصيرة مع ألم شديد بعد إصابة = كسر الورك (hip fracture)."
+ },
+ "7156": {
+  "x": "Rebound tenderness in the right lower quadrant (McBurney's point) indicates peritoneal irritation and is most suggestive of appendicitis; LLQ pain suggests diverticulitis and epigastric burning relieved by food suggests duodenal ulcer.",
+  "xa": "ألم ارتدادي (rebound tenderness) في أسفل البطن الأيمن يدل على الزائدة."
+ },
+ "7157": {
+  "a": 1,
+  "x": "By the rule of nines, the posterior surfaces of both legs equal 18% (9% each) and the back of one hand adds about 1%, giving roughly 19–20% TBSA.",
+  "xa": "خلف الرجلين ١٨٪ + ظهر اليد حوالي ١٪ ≈ ٢٠٪ من مساحة الجسم."
+ },
+ "7159": {
+  "x": "Rovsing's sign is pain felt in the right lower quadrant when the left lower quadrant is pressed, suggesting appendicitis; Murphy's sign is for cholecystitis and Cullen's sign for retroperitoneal bleeding.",
+  "xa": "الضغط على الجهة اليسرى يسبب ألم في اليمين = علامة Rovsing للزائدة."
+ },
+ "7160": {
+  "x": "Abrupt stopping of long-term corticosteroid therapy leaves the suppressed adrenal glands unable to produce cortisol, the most common trigger of adrenal crisis.",
+  "xa": "إيقاف الكورتيزون فجأة هو أشهر سبب لأزمة الغدة الكظرية (Addisonian crisis)."
+ },
+ "7161": {
+  "x": "A very fast rate with wide QRS complexes and no P waves is ventricular tachycardia; atrial fibrillation and sinus tachycardia normally have narrow QRS complexes.",
+  "xa": "نبض سريع جدًا مع QRS عريض وبدون P = تسارع بطيني (V-tach)."
+ },
+ "7162": {
+  "x": "A scalp laceration is a tear of the soft tissue of the scalp and should be documented as such, not as skull, brain, or facial injury.",
+  "xa": "جرح فروة الرأس (scalp laceration) هو جرح في الأنسجة السطحية للرأس."
+ },
+ "7163": {
+  "x": "Bright red rectal bleeding usually comes from the lower GI tract, so colonoscopy is the best test to visualize and treat the source.",
+  "xa": "نزيف دم أحمر فاتح من الشرج يحتاج منظار القولون (colonoscopy)."
+ },
+ "7164": {
+  "x": "Elevated cardiac troponin is the most sensitive and specific marker of myocardial muscle damage and confirms MI.",
+  "xa": "التروبونين (troponin) هو التحليل المؤكد للجلطة القلبية."
+ },
+ "7165": {
+  "x": "An irregularly irregular rhythm without distinct P waves is most typical of atrial fibrillation; flutter shows sawtooth waves and VT is wide and regular.",
+  "xa": "نبض غير منتظم بدون موجات P واضحة = رجفان أذيني (AF)."
+ },
+ "7166": {
+  "x": "Absent P waves with an irregularly irregular ventricular response define atrial fibrillation; atrial flutter has regular sawtooth F waves.",
+  "xa": "غياب P مع عدم انتظام تام = رجفان أذيني (atrial fibrillation)."
+ },
+ "7167": {
+  "x": "Burns to the face and neck risk inhalation injury and airway swelling, so maintaining the airway takes priority over fluids, pain relief, or dressings.",
+  "xa": "حروق الوجه والرقبة: الأولوية للمجرى الهوائي (airway)."
+ },
+ "7168": {
+  "x": "Suspected MI requires continuous cardiac monitoring and rapid preparation for reperfusion (e.g., PCI); delaying treatment or activity increases heart muscle loss.",
+  "xa": "عند الاشتباه بجلطة قلبية: مراقبة القلب والتجهيز للتدخل فورًا."
+ },
+ "7169": {
+  "x": "ST-segment elevation combined with increased CK-MB confirms an ST-elevation MI; ST depression or T-wave inversion alone indicate ischemia rather than confirmed infarction.",
+  "xa": "ارتفاع ST مع ارتفاع CK-MB يؤكد الجلطة القلبية."
+ },
+ "7170": {
+  "x": "Once the ECG shows ST elevation, the next step is drawing cardiac troponin to confirm myocardial damage while treatment proceeds.",
+  "xa": "بعد تخطيط القلب يأتي تحليل التروبونين (troponin)."
+ },
+ "7172": {
+  "x": "Clubbing of the nails develops from long-standing chronic hypoxia, as in COPD, congenital heart disease, or lung cancer.",
+  "xa": "تبقرط الأصابع (clubbing) سببه نقص الأكسجين المزمن."
+ },
+ "7173": {
+  "x": "Projectile vomiting removes stomach hydrochloric acid, leaving excess bicarbonate and causing metabolic alkalosis.",
+  "xa": "القيء يفقد الجسم الحمض فيسبب قلاء استقلابي (metabolic alkalosis)."
+ },
+ "7174": {
+  "x": "Hypotension with pale skin and marked tachycardia reflects volume loss and compensatory vasoconstriction, typical of hypovolemic shock; neurogenic shock causes bradycardia and septic shock warm, flushed skin early.",
+  "xa": "ضغط منخفض وجلد شاحب ونبض ١٤٠ = صدمة نقص الحجم."
+ },
+ "7175": {
+  "x": "An irregularly irregular rhythm with no visible P waves is atrial fibrillation.",
+  "xa": "نبض غير منتظم تمامًا بدون P = رجفان أذيني (AF)."
+ },
+ "7176": {
+  "a": 2,
+  "x": "Persistent vomiting causes loss of gastric hydrochloric acid, raising bicarbonate and producing metabolic alkalosis.",
+  "xa": "القيء المستمر يسبب قلاء استقلابي (metabolic alkalosis)."
+ },
+ "7178": {
+  "x": "A panic attack causes sudden hyperventilation that blows off CO2, leading to respiratory alkalosis with perioral tingling; DKA causes metabolic acidosis.",
+  "xa": "نوبة الهلع تسبب تنفس سريع وقلاء تنفسي (respiratory alkalosis) وتنميل حول الفم."
+ },
+ "7179": {
+  "x": "CT pulmonary angiography directly visualizes clots in the pulmonary arteries and is the diagnostic test of choice for PE.",
+  "xa": "أفضل فحص لجلطة الرئة (PE) هو CT pulmonary angiography."
+ },
+ "7180": {
+  "x": "Sudden one-sided weakness and slurred speech are classic warning signs of a stroke (FAST).",
+  "xa": "ضعف مفاجئ في جهة واحدة مع تلعثم الكلام = جلطة دماغية (stroke)."
+ },
+ "7183": {
+  "x": "A low pH with low bicarbonate defines metabolic acidosis; here severe dehydration can cause poor perfusion and lactic acid build-up despite the vomiting.",
+  "xa": "pH منخفض و HCO3 منخفض = حماض استقلابي (metabolic acidosis)."
+ },
+ "7184": {
+  "o": [
+   "Give fluids",
+   "Monitor vitals only",
+   "Give oxygen",
+   "Restrict activity"
+  ],
+  "x": "Giving oxygen improves myocardial oxygen supply and limits further heart damage, helping prevent cardiogenic shock; extra fluids can worsen a failing heart.",
+  "xa": "إعطاء الأكسجين يحمي القلب ويقلل خطر الصدمة القلبية (cardiogenic shock)."
+ },
+ "7185": {
+  "x": "ST elevation on ECG with elevated CK-MB supports MI; a normal ECG and normal troponin argue against it.",
+  "xa": "ارتفاع ST و CK-MB يدعم تشخيص الجلطة القلبية."
+ },
+ "7186": {
+  "x": "The nurse should first assess the type, timing, and severity of PMS symptoms before suggesting any treatment, following the nursing process.",
+  "xa": "أول خطوة مع أعراض ما قبل الدورة (PMS): التقييم والنقاش مع المريضة."
+ },
+ "7187": {
+  "x": "In a life-threatening emergency with no surrogate available, treatment proceeds under implied consent; delaying for court approval or improper signatures is harmful and illegal.",
+  "xa": "في الطوارئ بدون أحد يوقع، نعالج بالموافقة الضمنية (implied consent)."
+ },
+ "7188": {
+  "x": "When delay would endanger life and no one can consent, emergency surgery proceeds under implied consent, with two physicians documenting the emergency.",
+  "xa": "إذا كانت حياة المريض في خطر ولا يوجد أهل، تتم الجراحة بالموافقة الضمنية."
+ },
+ "7189": {
+  "x": "A GCS of 15 is the highest score, meaning the patient is fully conscious; 13–15 is classed as mild, 9–12 moderate and 8 or less severe.",
+  "xa": "GCS ١٥ = وعي كامل؛ ١٣-١٥ خفيف، ٨ أو أقل شديد."
+ },
+ "7190": {
+  "x": "Cushing's triad of rising ICP is hypertension with widened pulse pressure, bradycardia, and irregular respirations, a late sign of brain compression.",
+  "xa": "ثلاثية كوشينغ (Cushing triad): ضغط مرتفع، نبض بطيء، تنفس غير منتظم."
+ },
+ "7191": {
+  "x": "When a patient collapses in VT, the nurse first calls for help and checks responsiveness and pulse; pulseless VT then needs CPR and defibrillation, while VT with a pulse is treated differently.",
+  "xa": "عند انهيار المريض مع V-tach: اطلب المساعدة وقيّم النبض أولًا."
+ },
+ "7193": {
+  "x": "VT can quickly become pulseless; the nurse calls for help and, if no pulse is present, starts chest compressions until the defibrillator arrives.",
+  "xa": "عند V-tach بدون نبض: اطلب المساعدة وابدأ الضغطات الصدرية فورًا."
+ },
+ "7194": {
+  "x": "A burn through the epidermis and entire dermis into subcutaneous tissue is full-thickness, or third-degree; fourth-degree extends to muscle or bone.",
+  "xa": "الحرق الذي يصل للأنسجة تحت الجلد = حرق درجة ثالثة."
+ },
+ "7195": {
+  "x": "NSAIDs such as ibuprofen can cause GI bleeding; pallor, dizziness, tachycardia, and low BP indicate blood loss leading to hypovolemic shock.",
+  "xa": "الإيبوبروفين قد يسبب نزيف معدي يؤدي لصدمة نقص الحجم."
+ },
+ "7196": {
+  "x": "After CABG the patient usually arrives in the ICU intubated, so airway and respiratory support come first by ABC priority, alongside hemodynamic and rhythm monitoring.",
+  "xa": "بعد عملية القلب المفتوح (CABG) الأولوية للتنفس ودعم الجهاز التنفسي."
+ },
+ "7197": {
+  "x": "After brain surgery even mild hypoxia causes cerebral vasodilation and ischemia, raising intracranial pressure.",
+  "xa": "نقص الأكسجين بعد جراحة الدماغ يسبب نقص تروية وارتفاع ضغط الدماغ (ICP)."
+ },
+ "7198": {
+  "x": "By the rule of nines, one whole arm is 9% and each whole leg is 18%, so 9 + 18 + 18 = 45% TBSA.",
+  "xa": "الذراع ٩٪ + كل رجل ١٨٪ = ٤٥٪."
+ },
+ "7199": {
+  "x": "Dorsal left arm (4.5%) + dorsal both legs (18%) = 22.5% TBSA; Parkland: 4 mL × 62 kg × 22.5 = 5580 mL in 24 hours (half in the first 8 hours).",
+  "xa": "باركلاند: ٤ × الوزن × النسبة = ٤ × ٦٢ × ٢٢.٥ = ٥٥٨٠ مل."
+ },
+ "7201": {
+  "q": "A patient who received a corneal transplant (keratoplasty) one week ago develops eye redness. What is the most likely cause of this complication?",
+  "o": [
+   "Bacterial infection",
+   "Viral conjunctivitis",
+   "Corneal graft rejection",
+   "Dry eye syndrome"
+  ],
+  "x": "Redness, sensitivity to light, pain and decreased vision after corneal transplant are warning signs of graft rejection, which must be reported immediately.",
+  "xa": "احمرار العين بعد زراعة القرنية علامة على رفض الزرعة (graft rejection)."
+ },
+ "7202": {
+  "x": "Sudden dyspnea, tachycardia, confusion and a petechial rash over the chest and neck after a long-bone fracture are classic for fat embolism syndrome.",
+  "xa": "بعد كسر عظم الفخذ: ضيق تنفس وطفح نقطي على الصدر = انصمام دهني (fat embolism)."
+ },
+ "7203": {
+  "q": "A patient with COPD has ABG results: pH 7.37, PaCO₂ 71 mmHg, HCO₃ 30 mEq/L. How should this be interpreted?",
+  "x": "PaCO2 is high (acidosis from retained CO2) and HCO3 is high (renal compensation), and the pH is back within normal range, so this is fully compensated respiratory acidosis.",
+  "xa": "pH طبيعي مع ارتفاع CO2 و HCO3 = حماض تنفسي معوّض كليًا."
+ },
+ "7204": {
+  "x": "Troponin is the most specific and sensitive cardiac biomarker and confirms myocardial infarction; BNP indicates heart failure and D-dimer clotting.",
+  "xa": "التروبونين (troponin) يؤكد الجلطة القلبية."
+ },
+ "7206": {
+  "x": "A confused, agitated patient is at high risk of falls, so keeping side rails up and providing a calm, safe environment is best; restraints are a last resort.",
+  "xa": "المريض المشوش والمهتاج: نرفع حواجز السرير ونوفر بيئة هادئة وآمنة."
+ },
+ "7208": {
+  "x": "Sedation worsens upper airway obstruction in sleep apnea; the nurse first opens the airway and gives oxygen as prescribed, escalating if breathing does not improve.",
+  "xa": "مريض انقطاع النفس النومي بعد التخدير: نعطيه الأكسجين حسب الوصفة أولًا."
+ },
+ "7209": {
+  "o": [
+   "Respiratory acidosis with low pH",
+   "Metabolic acidosis with low pH",
+   "Metabolic alkalosis with high pH",
+   "Respiratory alkalosis with high pH"
+  ],
+  "x": "Vomiting removes gastric acid, causing metabolic alkalosis with a high pH (above 7.45).",
+  "xa": "القيء يسبب قلاء استقلابي مع pH مرتفع."
+ },
+ "7210": {
+  "x": "Appendicitis pain localizes to the right lower quadrant (McBurney's point); after rupture it may spread to generalized peritonitis.",
+  "xa": "ألم الزائدة يكون في أسفل البطن الأيمن (RLQ)."
+ },
+ "7211": {
+  "x": "A symptomatic, hypotensive AF patient needs continuous ECG monitoring first to assess rhythm and stability before cardioversion or drugs.",
+  "xa": "مريض الرجفان الأذيني مع هبوط الضغط: أولًا مراقبة القلب ECG."
+ },
+ "7213": {
+  "x": "MRI gives detailed soft-tissue images and is used to clarify inconclusive CT findings when searching for metastasis.",
+  "xa": "إذا كانت نتيجة CT غير واضحة نستخدم MRI لكشف انتشار السرطان."
+ },
+ "7214": {
+  "x": "pH is low and PaCO2 is high (respiratory acidosis) while HCO3 is still normal, meaning no renal compensation yet: uncompensated respiratory acidosis.",
+  "xa": "pH منخفض و CO2 مرتفع و HCO3 طبيعي = حماض تنفسي غير معوّض."
+ },
+ "7216": {
+  "x": "In DKA the body burns fat, producing ketone acids that cause metabolic acidosis.",
+  "xa": "الحماض الكيتوني السكري (DKA) يسبب حماض استقلابي (metabolic acidosis)."
+ },
+ "7217": {
+  "x": "Acidosis and insulin deficiency shift potassium out of the cells, so serum potassium is often high on admission in DKA (even though total body K is low); glucose is high and the acidosis is metabolic.",
+  "xa": "في DKA البوتاسيوم في الدم غالبًا مرتفع عند الدخول."
+ },
+ "7218": {
+  "x": "DKA is defined by high blood glucose, ketones in blood and urine, and metabolic acidosis.",
+  "xa": "DKA: كيتونات مرتفعة وحماض استقلابي."
+ },
+ "7219": {
+  "x": "Burn edema and poor tissue perfusion make IM absorption unpredictable, so IV administration gives reliable pain control.",
+  "xa": "في الحروق الوذمة (edema) تعيق امتصاص الإبر العضلية، لذا نعطي وريديًا (IV)."
+ },
+ "7220": {
+  "x": "IV lines should be placed through unburned skin whenever possible to reduce infection risk and ensure secure access.",
+  "xa": "الكانيولا توضع في منطقة غير محروقة."
+ },
+ "7221": {
+  "x": "Clear nasal drainage after head trauma may be CSF; testing it for glucose (CSF contains glucose, mucus does not) and checking for a halo sign helps confirm a leak.",
+  "xa": "سائل شفاف من الأنف بعد إصابة الرأس: نفحص الجلوكوز لاحتمال تسرب CSF."
+ },
+ "7222": {
+  "x": "In head trauma, the first priority is securing the airway while protecting the cervical spine, since neck injury must be assumed.",
+  "xa": "إصابة الرأس: أولًا تأمين مجرى الهواء وتثبيت الرقبة."
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "7323": {
+  "x": "pH is high (alkalosis) and PaCO2 is low while HCO3 is normal, so the cause is respiratory alkalosis (e.g., hyperventilation).",
+  "xa": "pH عالي و PaCO2 منخفض مع HCO3 طبيعي = Respiratory alkalosis."
+ },
+ "7324": {
+  "x": "When the pH returns to the normal range (7.35-7.45) while PaCO2 and HCO3 stay abnormal, the disorder is fully compensated; the kidneys have balanced the respiratory acidosis.",
+  "xa": "إذا رجع pH طبيعي والقيم الثانية غير طبيعية فهذا يعني compensated."
+ },
+ "7325": {
+  "x": "Classic features of atrial flutter (rapid regular atrial 'F' waves in a sawtooth pattern) identify atrial flutter; atrial fibrillation is irregular with no clear atrial waves.",
+  "xa": "الشكل المميز (sawtooth) يعني Atrial flutter."
+ },
+ "7327": {
+  "x": "A regular narrow-QRS rhythm at about 180 bpm with hidden P waves is SVT; sinus tachycardia rarely exceeds 150 and shows P waves, and VT has wide QRS.",
+  "xa": "سرعة 180 مع QRS ضيق وبدون P واضحة = SVT."
+ },
+ "7328": {
+  "x": "A regular rhythm of 100-150 bpm with a normal P wave before every narrow QRS is sinus tachycardia.",
+  "xa": "نظم منتظم 120 مع P قبل كل QRS = Sinus tachycardia."
+ },
+ "7329": {
+  "x": "Rate 60-100, regular, P before every QRS, PR 0.12-0.20 s and QRS under 0.12 s are all normal, so this is normal sinus rhythm.",
+  "xa": "كل القيم طبيعية والسرعة 75 = Normal sinus rhythm."
+ },
+ "7330": {
+  "x": "A fast, regular rhythm with wide QRS (>0.12 s) and no P waves comes from the ventricles: ventricular tachycardia. VF is chaotic with no clear QRS.",
+  "xa": "سريع ومنتظم و QRS عريض بدون P = Ventricular tachycardia (VT)."
+ },
+ "7331": {
+  "x": "A regular narrow-complex tachycardia around 190 bpm without visible P waves is SVT; narrow QRS rules out VT and regularity rules out AF.",
+  "xa": "QRS ضيق ومنتظم وسريع جداً بدون P = SVT."
+ },
+ "7332": {
+  "x": "A sawtooth baseline made of flutter waves is the hallmark of atrial flutter.",
+  "xa": "شكل أسنان المنشار (sawtooth) = Atrial flutter."
+ },
+ "7333": {
+  "x": "Sawtooth flutter waves between QRS complexes are diagnostic of atrial flutter; AF instead shows an irregular, wavy baseline.",
+  "xa": "Sawtooth pattern = Atrial flutter."
+ },
+ "7334": {
+  "x": "Absent P waves with an irregularly irregular ventricular response point to atrial fibrillation; the other options keep P waves.",
+  "xa": "غياب P wave مع نظم غير منتظم = Atrial fibrillation."
+ },
+ "7335": {
+  "x": "Chaotic, disorganized ventricular activity with no pulse or cardiac output is ventricular fibrillation, a cardiac arrest rhythm.",
+  "xa": "نشاط بطيني فوضوي بدون نبض = Ventricular fibrillation (VF)."
+ },
+ "7337": {
+  "x": "Narrow QRS with a regular rate of 180 bpm means the impulse starts above the ventricles: SVT. AF is irregular and VT has wide QRS.",
+  "xa": "QRS ضيق ومنتظم بسرعة 180 = SVT وليس AF لأن AF غير منتظم.",
+  "a": 1
+ },
+ "7338": {
+  "x": "Wide QRS without P waves during tachycardia shows a ventricular origin, so it is ventricular tachycardia.",
+  "xa": "بدون P مع QRS عريض = Ventricular tachycardia."
+ },
+ "7339": {
+  "x": "VF is pulseless, and immediate defibrillation (with CPR) is the only effective treatment; oxygen, fluids and antibiotics do not restore rhythm.",
+  "xa": "أول تدخل في VF هو Defibrillation فوراً."
+ },
+ "7340": {
+  "x": "A fast rate (176/min) with wide QRS complexes indicates ventricular tachycardia; atrial rhythms usually have narrow QRS.",
+  "xa": "سرعة عالية مع QRS عريض = Ventricular tachycardia.",
+  "o": [
+   "Atrial tachycardia",
+   "Ventricular tachycardia",
+   "Sinus bradycardia",
+   "Atrial flutter"
+  ]
+ },
+ "7341": {
+  "x": "Wide QRS complexes without related P waves mean the impulse begins in the ventricles, not the SA node, atria or AV node.",
+  "xa": "QRS عريض بدون P يعني أن المصدر من البطينين (Ventricles)."
+ },
+ "7342": {
+  "x": "A very fast, regular rhythm with wide QRS complexes is most likely ventricular tachycardia.",
+  "xa": "سريع ومنتظم مع QRS عريض = VT."
+ },
+ "7344": {
+  "x": "A very rapid narrow-QRS tachycardia is SVT; VT has wide QRS, VF has no QRS, and complete heart block is slow.",
+  "xa": "QRS ضيق مع سرعة عالية جداً = SVT."
+ },
+ "7345": {
+  "x": "Rapid rhythm, wide QRS and no visible P waves describe ventricular tachycardia.",
+  "xa": "سريع و QRS عريض بدون P = VT."
+ },
+ "7346": {
+  "x": "An early, wide, bizarre QRS with no P wave followed by a full compensatory pause is a premature ventricular contraction (PVC); a PAC has an early P wave and narrow QRS.",
+  "xa": "نبضة مبكرة عريضة بدون P ثم توقف تعويضي = PVC."
+ },
+ "7347": {
+  "x": "Safe practice requires competence: the nurse should get training and read the manufacturer's instructions before using an unfamiliar device, not avoid it or misuse it.",
+  "xa": "إذا الممرضة ما تعرف الجهاز لازم تطلب تدريب وتقرأ تعليمات الشركة قبل الاستخدام."
+ },
+ "7349": {
+  "x": "For accurate ICP readings the transducer is levelled at the tragus (foramen of Monro) and the system is kept closed and sterile to prevent infection; routine flushing and lying flat are avoided.",
+  "xa": "في ICP monitoring نضبط الـ transducer عند مستوى الأذن (tragus) ونحافظ على التعقيم."
+ },
+ "7350": {
+  "x": "When the patient cannot consent, the legal next of kin or surrogate (family member) gives consent; the doctor and nurse cannot consent for the patient, and in a true emergency implied consent applies.",
+  "xa": "إذا المريض ما يقدر يوقّع، الموافقة من أقرب الأقارب (Family member) وليس الطبيب.",
+  "a": 0
+ },
+ "7351": {
+  "x": "Dyspnea, dry cough, bounding pulses and distended neck veins during IV saline indicate circulatory (fluid volume) overload; stop or slow the infusion and raise the head.",
+  "xa": "ضيق نفس وكحة ونبض قوي وانتفاخ أوردة الرقبة أثناء المغذي = Fluid volume overload."
+ },
+ "7352": {
+  "x": "After thyroid surgery, edema, hematoma or laryngeal nerve injury can obstruct the airway, so a tracheostomy kit and suction must be at the bedside.",
+  "xa": "بعد عملية الغدة الدرقية لازم يكون Tracheostomy set و suction جنب المريض."
+ },
+ "7353": {
+  "x": "IV tPA for acute ischemic stroke must start within 3 hours of onset, extended to 4.5 hours for eligible patients.",
+  "xa": "tPA يُعطى خلال 3 إلى 4.5 ساعات من بداية أعراض الجلطة."
+ },
+ "7354": {
+  "x": "By the Rule of Nines the whole back is 18% and the posterior of each leg is 9% (18% for both), giving 36%.",
+  "xa": "الظهر 18% + خلف الرجلين 18% = 36%."
+ },
+ "7355": {
+  "x": "Wide QRS complexes with no discernible P waves in a fast rhythm mean ventricular tachycardia; SVT has narrow QRS.",
+  "xa": "QRS عريض بدون P = VT وليس SVT.",
+  "a": 1
+ },
+ "7356": {
+  "x": "CPP = MAP - ICP, so 85 - 20 = 65 mmHg, which is within the acceptable range (60-70 mmHg or more).",
+  "xa": "CPP = MAP - ICP = 85 - 20 = 65 mmHg."
+ },
+ "7357": {
+  "x": "By the Rule of Nines the entire arm is 9% and the anterior chest is 9%, so the total is 18%.",
+  "xa": "الذراع كامل 9% + الصدر الأمامي 9% = 18%."
+ },
+ "7358": {
+  "x": "Raising the head of the bed 30 degrees with the head and neck midline promotes venous drainage from the brain and lowers ICP; flexion, rotation and Trendelenburg raise ICP.",
+  "xa": "ارفع رأس السرير 30 درجة مع الرأس والرقبة في وضع مستقيم لتقليل ICP.",
+  "q": "An adult patient who sustained a traumatic closed head injury has an intracranial pressure (ICP) of 22 mmHg. How should the nurse position the patient to optimize cerebral venous return?",
+  "o": [
+   "Flat supine with head rotated sharply to the left",
+   "Elevate the head of the bed 30 degrees with the head and neck in neutral, midline alignment",
+   "Deep Trendelenburg position",
+   "Prone with hips flexed to 90 degrees"
+  ]
+ },
+ "7359": {
+  "x": "Very high BP (>180/120) with evidence of target-organ damage such as papilledema is a hypertensive emergency needing prompt IV treatment.",
+  "xa": "ضغط عالي جداً مع تلف عضو مثل papilledema = Hypertensive emergency."
+ },
+ "7360": {
+  "x": "PaCO2 is low (alkalosis) and HCO3 is low as compensation, while pH 7.45 is still within normal limits on the alkaline side, so this is fully compensated respiratory alkalosis.",
+  "xa": "pH طبيعي يميل للقلوي مع PaCO2 منخفض و HCO3 منخفض = Fully compensated respiratory alkalosis."
+ },
+ "7361": {
+  "x": "Low pH with high PaCO2 and normal HCO3 means respiratory acidosis without renal compensation yet: uncompensated respiratory acidosis.",
+  "xa": "pH منخفض و PaCO2 عالي و HCO3 طبيعي = Uncompensated respiratory acidosis."
+ },
+ "7363": {
+  "x": "The nurse should reassess whether the task suits the assistant's competence and educate or supervise them, rather than forcing, ignoring, or simply taking over.",
+  "xa": "نعيد تقييم التفويض (delegation) ونعلّم المساعدة بدل إجبارها."
+ },
+ "7364": {
+  "x": "A valid DNR order reflects the patient's documented wishes and must be followed; the nurse explains this to the family and involves the physician.",
+  "xa": "يجب احترام أمر DNR الموثق حتى لو طلبت العائلة الإنعاش."
+ },
+ "7365": {
+  "x": "Working smoke detectors give early warning and are the most effective way to prevent fire deaths at home.",
+  "xa": "أفضل وقاية من الحريق في البيت هي تركيب Smoke detector."
+ },
+ "7366": {
+  "x": "Chest pain with dizziness and tachypnea in an elderly patient is a high-risk situation that should not wait, so it is triage level 2 (emergent).",
+  "xa": "ألم صدر مع دوخة وتنفس سريع عند كبير السن = Triage level 2."
+ },
+ "7367": {
+  "x": "Repeated unexplained bruises and injuries in an older adult are red flags for elder abuse and must be assessed and reported.",
+  "xa": "كدمات وإصابات متكررة بدون سبب عند المسن = اشتباه Elder abuse."
+ },
+ "7368": {
+  "x": "Peaked T waves with muscle weakness are classic signs of hyperkalemia; hypokalemia gives flat T waves and U waves.",
+  "xa": "Peaked T waves = Hyperkalemia."
+ },
+ "7369": {
+  "x": "When a married patient is unconscious and cannot consent, the husband as next of kin gives consent; nurses and other staff cannot consent for her.",
+  "xa": "المريضة فاقدة الوعي: الزوج هو اللي يوقّع الموافقة."
+ },
+ "7370": {
+  "x": "Wide-QRS, rapid rhythms described as monomorphic or polymorphic are both forms of ventricular tachycardia (polymorphic includes torsades de pointes).",
+  "xa": "Monomorphic و Polymorphic هي أنواع Ventricular tachycardia."
+ },
+ "7371": {
+  "x": "Suturing a laceration is done under local anesthesia infiltrated around the wound, even for large cuts; general, spinal or epidural anesthesia is not needed.",
+  "xa": "خياطة الجرح تكون بـ Local anesthesia."
+ },
+ "7373": {
+  "x": "In a life-threatening emergency with no surrogate available, consent is implied and the team proceeds with life-saving surgery, documenting the emergency.",
+  "xa": "في حالة الطوارئ المهددة للحياة بدون أهل نطبق implied consent ونجري العملية."
+ },
+ "7374": {
+  "x": "An unverified handwritten note is not a valid DNR order; the nurse checks the medical record for a documented order and follows facility policy, treating the patient meanwhile.",
+  "xa": "الورقة المكتوبة باليد مو أمر DNR رسمي؛ نتحقق من الملف الطبي ونتبع سياسة المستشفى."
+ },
+ "7375": {
+  "x": "Delaying life-saving surgery for an unconscious patient is harmful; under implied consent the team proceeds with emergency surgery and informs the family.",
+  "xa": "لا ننتظر العائلة في العملية الطارئة؛ نكمل على أساس implied consent."
+ },
+ "7376": {
+  "x": "For an unconscious patient needing life-saving surgery with no reachable family, implied consent applies and surgery proceeds per hospital policy; a nurse cannot sign for the patient.",
+  "xa": "في الطوارئ بدون أهل نكمل العملية بـ implied consent حسب سياسة المستشفى."
+ },
+ "7377": {
+  "x": "GCS 13-15 indicates mild brain injury, 9-12 moderate and 8 or less severe.",
+  "xa": "GCS من 13 إلى 15 = إصابة دماغية خفيفة (Mild)."
+ },
+ "7378": {
+  "x": "Equal, bilateral chest rise with ventilation (plus equal breath sounds and CO2 detection) supports correct ET tube placement; bradycardia and cyanosis suggest problems.",
+  "xa": "ارتفاع الصدر بالتساوي على الجانبين يدل على صحة مكان ET tube."
+ },
+ "7381": {
+  "x": "Thyroid surgery can cause airway obstruction from bleeding, edema or nerve injury, so a tracheostomy set should be ready.",
+  "xa": "قبل وبعد Thyroidectomy نجهز Tracheostomy set."
+ },
+ "7386": {
+  "x": "A burn through the epidermis and full dermis into subcutaneous tissue is full-thickness, i.e., third degree; fourth degree reaches muscle or bone.",
+  "xa": "حرق يصل إلى الأنسجة تحت الجلد = Third degree."
+ },
+ "7389": {
+  "x": "With exertional chest pain the first step is to stop activity and sit or rest the patient to lower oxygen demand, then give nitroglycerin and obtain an ECG.",
+  "xa": "أول شيء نوقف المجهود ونخلي المريض يجلس ويرتاح."
+ },
+ "7390": {
+  "x": "CO2 retention dilates cerebral vessels, causing headache, restlessness and confusion; tachycardia (not bradycardia) is typical, and paresthesia suggests alkalosis.",
+  "xa": "Respiratory acidosis تسبب صداع وتململ وتشوش (confusion)."
+ },
+ "7393": {
+  "x": "Finger clubbing results from long-standing hypoxia, as in chronic lung disease (COPD, bronchiectasis, lung cancer) and cyanotic heart disease.",
+  "xa": "تبقرط الأصابع (Clubbing) سببه نقص أكسجين مزمن مثل أمراض الرئة المزمنة.",
+  "q": "Clubbing of the fingers is most commonly associated with which condition?",
+  "o": [
+   "Chronic hypoxia (e.g., chronic lung disease)",
+   "Bradycardia",
+   "Atrial fibrillation",
+   "Acute asthma attack"
+  ]
+ },
+ "7394": {
+  "x": "Code Red is the hospital code for fire; cardiac arrest is usually Code Blue and infant abduction Code Pink.",
+  "xa": "Code Red يعني حريق (Fire)."
+ },
+ "7398": {
+  "x": "Delaying needed emergency surgery lets the patient deteriorate further, increasing complications and the risk of death.",
+  "xa": "تأخير العملية الطارئة يزيد سوء الحالة والمضاعفات."
+ },
+ "7399": {
+  "x": "DKA involves hyperglycemia, ketone production and metabolic acidosis (low pH and HCO3).",
+  "xa": "DKA = كيتونات عالية مع Metabolic acidosis."
+ },
+ "7400": {
+  "x": "Larger tidal volume increases alveolar ventilation, so more CO2 is exhaled and PaCO2 decreases (pH rises).",
+  "xa": "زيادة tidal volume تقلل PaCO2."
+ },
+ "7401": {
+  "x": "Drowning causes hypoxia and CO2 retention, leading to combined respiratory and metabolic (lactic) acidosis.",
+  "xa": "الغرق يسبب Acidosis بسبب نقص الأكسجين واحتباس CO2."
+ },
+ "7402": {
+  "x": "Resuscitation cannot be delayed, so another qualified nurse should take over the equipment immediately; the untrained nurse needs training afterwards.",
+  "xa": "في Code blue نكلف فوراً ممرضة مؤهلة لتشغيل الجهاز ولا نأخر الإنعاش.",
+  "q": "During a code blue emergency, a nurse states she does not know how to operate the resuscitation equipment. What should be done?",
+  "o": [
+   "Continue without the equipment",
+   "Ask the nurse to learn during the emergency",
+   "Immediately assign another qualified nurse to operate the equipment",
+   "Postpone resuscitation efforts"
+  ]
+ },
+ "7403": {
+  "x": "In an emergency, verbal orders are accepted but must be written down and read back to confirm accuracy, then signed by the physician later.",
+  "xa": "الأمر الشفهي نكتبه ونعيده للطبيب (read back) للتأكد."
+ },
+ "7404": {
+  "x": "Consent covers only the agreed procedure; a non-emergency extra procedure must wait until the patient can give informed consent after surgery.",
+  "xa": "العملية غير الطارئة الإضافية تحتاج موافقة المريض نفسه بعد ما يصحى."
+ },
+ "7406": {
+  "x": "A liver function test (hepatic panel) measures liver enzymes (ALT, AST, ALP), proteins such as albumin, and bilirubin to assess liver health.",
+  "xa": "فحص وظائف الكبد = Liver Function Test (LFT).",
+  "q": "Which of the following blood tests is primarily used to evaluate the health of the liver by measuring enzymes, proteins, and bilirubin?",
+  "o": [
+   "Complete Blood Count (CBC)",
+   "Liver Function Test (Hepatic Panel)",
+   "Basic Metabolic Panel (BMP)",
+   "Coagulation Panel"
+  ]
+ },
+ "7409": {
+  "x": "A regular narrow-complex tachycardia without visible P waves is SVT; AF is irregular and VT has wide QRS.",
+  "xa": "سريع ومنتظم و QRS ضيق بدون P = SVT.",
+  "q": "An ECG shows a narrow-complex tachycardia with a regular rhythm and absent P waves. What is the rhythm?"
+ },
+ "7410": {
+  "x": "An irregularly irregular rhythm with no identifiable P waves is atrial fibrillation.",
+  "xa": "نظم غير منتظم بدون P waves = Atrial fibrillation.",
+  "q": "An ECG shows an irregular rhythm with no identifiable P waves. What is the rhythm?"
+ },
+ "7411": {
+  "x": "A rapid rhythm with wide QRS complexes arising from the ventricles is ventricular tachycardia.",
+  "xa": "نظم بطيني سريع مع QRS عريض = VT.",
+  "q": "An ECG shows a wide-complex rapid ventricular rhythm. What is the rhythm?"
+ },
+ "7412": {
+  "x": "Leads II, III and aVF look at the inferior wall of the heart, usually supplied by the right coronary artery.",
+  "xa": "Leads II, III, aVF = الجدار السفلي (Inferior wall)."
+ },
+ "7413": {
+  "x": "The rhythm shown in the exam image is ventricular fibrillation: chaotic, irregular waves with no identifiable QRS complexes and no pulse.",
+  "xa": "خط فوضوي بدون QRS واضح = Ventricular fibrillation."
+ },
+ "7414": {
+  "x": "ST-segment elevation reflects acute myocardial injury and indicates ST-elevation myocardial infarction (STEMI).",
+  "xa": "ارتفاع ST segment يدل على Myocardial infarction (STEMI)."
+ },
+ "7415": {
+  "x": "SVT is a rapid heart rate (usually 150-250) that originates above the ventricles, with narrow QRS complexes.",
+  "xa": "SVT = تسارع ضربات القلب من فوق البطينين."
+ },
+ "7416": {
+  "x": "Ventricular tachycardia appears as fast, regular, wide QRS complexes without P waves; the nurse should recognize it as V-tach.",
+  "xa": "QRS عريض وسريع ومنتظم = Ventricular tachycardia."
+ },
+ "7417": {
+  "x": "V-tach is identified by rapid, wide, regular QRS complexes; VF is chaotic and AF/sinus tachycardia have narrow QRS.",
+  "xa": "V-tach تتعرف عليه من QRS عريض وسريع ومنتظم."
+ },
+ "7418": {
+  "x": "The first action is to assess the patient (symptoms, pulse, BP, consciousness) because treatment depends on whether the arrhythmia is stable and causing symptoms.",
+  "xa": "أول خطوة نقيّم المريض (الأعراض و vital signs) قبل أي علاج."
+ },
+ "7419": {
+  "x": "Changes in leads II, III and aVF indicate the inferior wall of the heart.",
+  "xa": "تغيرات في II, III, aVF = Inferior wall."
+ },
+ "7420": {
+  "x": "A normal rhythm on the ECG means the heart's electrical conduction is normal, indicating normal cardiac function.",
+  "xa": "ECG طبيعي يعني نشاط كهربائي طبيعي للقلب."
+ },
+ "7421": {
+  "x": "A normal ECG rhythm originates from the SA node, so it is sinus rhythm.",
+  "xa": "النظم الطبيعي = Sinus rhythm."
+ },
+ "7422": {
+  "x": "Normal sinus rhythm (rate 60-100, P before each QRS, normal intervals) is a normal finding.",
+  "xa": "Normal sinus rhythm = طبيعي."
+ },
+ "7424": {
+  "x": "The described rhythm is SVT: a rapid, regular, narrow-complex tachycardia originating above the ventricles.",
+  "xa": "التشخيص هو SVT."
+ },
+ "7425": {
+  "x": "Third-degree AV block is complete heart block: no atrial impulses reach the ventricles, so P waves and QRS complexes beat independently.",
+  "xa": "Third degree AV block = Complete heart block."
+ }
+}

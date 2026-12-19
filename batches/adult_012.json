@@ -1,0 +1,429 @@
+{
+ "7427": {
+  "x": "Early decelerations mirror contractions and are caused by fetal head compression, so they are benign; the nurse continues monitoring and assesses the mother. No emergency action is needed.",
+  "xa": "تباطؤ القلب المبكر (early decelerations) طبيعي، نستمر في المراقبة فقط."
+ },
+ "7429": {
+  "x": "In evacuation, ambulatory patients leave first because they can move quickly with minimal help, freeing staff to move bedridden and critically ill patients afterward.",
+  "xa": "في الإخلاء يطلع المرضى اللي يمشون (ambulatory) أول."
+ },
+ "7431": {
+  "x": "In a true emergency with no one available to consent, treatment proceeds under implied consent to save life or limb. Friends and supervisors cannot legally give consent.",
+  "xa": "في الطوارئ بدون قريب نكمل العلاج تحت الموافقة الضمنية (implied consent)."
+ },
+ "7432": {
+  "x": "Involving family in care supports the patient and prepares them for discharge, but the nurse must teach and supervise to keep care safe.",
+  "xa": "نسمح للأهل يشاركون في الرعاية لكن تحت إشراف الممرضة."
+ },
+ "7434": {
+  "x": "A headache that worsens on sitting up and eases lying flat is a classic post-lumbar puncture headache caused by CSF leakage. Lying flat and fluids help.",
+  "xa": "صداع يزيد مع الجلوس بعد البزل القطني = post-LP headache بسبب تسرب CSF."
+ },
+ "7435": {
+  "x": "Mannitol, an osmotic diuretic, pulls fluid out of brain tissue and quickly lowers ICP after trauma. Steroids are not recommended in traumatic brain injury.",
+  "xa": "علاج ارتفاع ضغط الدماغ الحاد بعد الإصابة هو المانيتول (Mannitol)."
+ },
+ "7436": {
+  "x": "A competent adult patient signs her own consent, so the wife (the patient) signs for her cesarean section. The husband signs only if she is unable to.",
+  "xa": "المريضة نفسها (الزوجة) هي اللي توقع على موافقة القيصرية."
+ },
+ "7437": {
+  "x": "Open fractures need early antibiotics and surgical debridement within about 12–24 hours to prevent infection and osteomyelitis. Closed stable fractures can wait longer.",
+  "xa": "الكسر المفتوح (open fracture) لازم يُعالج جراحياً خلال 12–24 ساعة لمنع العدوى."
+ },
+ "7444": {
+  "a": 1,
+  "x": "Cerebral perfusion pressure equals mean arterial pressure minus intracranial pressure (CPP = MAP − ICP). Normal CPP is about 60–100 mmHg.",
+  "xa": "CPP = MAP − ICP."
+ },
+ "7447": {
+  "q": "Which of the following early signs is associated with increased intracranial pressure in an infant?",
+  "o": [
+   "Bulging fontanelle",
+   "Bradycardia and hypertension",
+   "Tachycardia and hypotension",
+   "Respiratory depression and headache"
+  ],
+  "x": "In infants a bulging fontanelle is an early sign of rising ICP. Bradycardia with hypertension (Cushing's triad) and respiratory depression are late signs.",
+  "xa": "اليافوخ المنتفخ (bulging fontanelle) علامة مبكرة لارتفاع ضغط الدماغ عند الرضيع."
+ },
+ "7450": {
+  "x": "For stable SVT the first step is vagal maneuvers (e.g., bearing down), followed by adenosine if needed. Defibrillation and CPR are for pulseless rhythms.",
+  "xa": "أول علاج لـ SVT المستقر هو مناورات العصب الحائر (vagal maneuvers)."
+ },
+ "7452": {
+  "x": "A wide QRS with no P waves means the impulse starts in the ventricles, as in VT or an idioventricular rhythm. Atrial and supraventricular rhythms usually have narrow QRS.",
+  "xa": "QRS عريض بدون موجة P = نظم بطيني (ventricular rhythm)."
+ },
+ "7453": {
+  "x": "An ICP transducer must be zeroed/calibrated at the level of the ear (foramen of Monro) at the start of each shift and as needed to give accurate readings. It is not routinely flushed or disconnected.",
+  "xa": "جهاز قياس ضغط الدماغ لازم يتصفّر (zero) في بداية كل شفت."
+ },
+ "7454": {
+  "x": "STEMI is defined by ST-segment elevation in leads facing the injured myocardium, showing full-thickness injury.",
+  "xa": "احتشاء STEMI يظهر في ECG كارتفاع ST (ST elevation)."
+ },
+ "7458": {
+  "a": 0,
+  "x": "After a burn, plasma loss causes hemoconcentration, so hemoglobin/hematocrit is closely monitored to guide fluid resuscitation. Platelets are much less important early on.",
+  "xa": "في الحروق نراقب الهيموجلوبين/الهيماتوكريت (Hb/Hct) لتقييم السوائل."
+ },
+ "7459": {
+  "x": "Chest pain may be acute coronary syndrome, a life-threatening emergency, so this patient is seen first. The others are stable.",
+  "xa": "مريض ألم الصدر له الأولوية في الفرز (triage)."
+ },
+ "7460": {
+  "x": "Seizures and neurological deficits show target-organ damage (hypertensive encephalopathy or stroke), which makes it a hypertensive emergency needing admission.",
+  "xa": "التشنجات والأعراض العصبية مع ضغط عالي = حالة طارئة تحتاج تنويم."
+ },
+ "7461": {
+  "o": [
+   "Adult patient with no complications",
+   "Patient with a minor ankle sprain",
+   "Serum potassium 7 mEq/L",
+   "Sickle cell patient with pain 6/10"
+  ],
+  "x": "Potassium of 7 mEq/L is severe hyperkalemia that can cause fatal arrhythmias at any moment, so this patient comes first.",
+  "xa": "بوتاسيوم 7 خطير جداً على القلب، فيُشاف أول."
+ },
+ "7462": {
+  "x": "CPP = MAP − ICP. Here MAP = (120 + 2×80)/3 ≈ 93, so CPP ≈ 93 − 15 = 78 mmHg.",
+  "xa": "نحسب CPP بطرح ICP من MAP."
+ },
+ "7463": {
+  "x": "Close neurological monitoring (LOC, pupils, GCS) detects worsening ICP early. Raising the legs and coughing raise ICP, and sedatives can hide neuro changes.",
+  "xa": "في ارتفاع ضغط الدماغ نراقب الحالة العصبية (neuro status) باستمرار."
+ },
+ "7464": {
+  "x": "Ischemia classically shows T-wave inversion (and ST depression); ST elevation shows injury and pathological Q waves show infarction.",
+  "xa": "نقص التروية (ischemia) يظهر كانقلاب موجة T (T wave inversion)."
+ },
+ "7465": {
+  "o": [
+   "CBC",
+   "Electrolytes",
+   "ABG",
+   "Coagulation profile"
+  ],
+  "x": "Arterial blood gas directly measures PaO2, SaO2, PaCO2 and pH, so it is the best lab test to assess hypoxia.",
+  "xa": "أفضل تحليل لتقييم نقص الأكسجين هو غازات الدم (ABG)."
+ },
+ "7469": {
+  "q": "A mechanically ventilated patient on FiO2 100% remains hypoxic. How can the nurse improve oxygenation?",
+  "o": [
+   "Suction hourly",
+   "Add positive end-expiratory pressure (PEEP)",
+   "Give 100% oxygen",
+   "Increase tidal volume"
+  ],
+  "x": "When the patient is already on 100% FiO2, adding PEEP keeps alveoli open at end-expiration and improves oxygenation. Large tidal volumes risk barotrauma.",
+  "xa": "إذا المريض على أكسجين 100% ومازال ناقص، نضيف PEEP."
+ },
+ "7472": {
+  "x": "Drowning causes hypoxia and anaerobic metabolism plus CO2 retention, leading to combined metabolic and respiratory acidosis.",
+  "xa": "أهم مضاعفة للغرق هي الحموضة (acidosis) بسبب نقص الأكسجين."
+ },
+ "7473": {
+  "x": "Mongolian spots are benign blue-gray patches, usually over the lower back and buttocks of darker-skinned infants; they fade with time and are not bruises.",
+  "xa": "بقع منغولية (Mongolian spots) بقع زرقاء رمادية طبيعية وليست كدمات."
+ },
+ "7474": {
+  "x": "Urinary tract infection, mostly catheter-associated, is traditionally the most common hospital-acquired infection.",
+  "xa": "أشهر عدوى مكتسبة في المستشفى هي التهاب المسالك البولية (UTI)."
+ },
+ "7475": {
+  "x": "In cardiogenic shock poor cardiac output reduces kidney perfusion, causing oliguria; patients are typically hypotensive and tachycardic.",
+  "xa": "قلة البول (oliguria) علامة شائعة في الصدمة القلبية."
+ },
+ "7478": {
+  "x": "High Fowler's position lowers venous return and worsens hypotension in hypovolemic shock, so it is wrong. The patient should be flat with legs raised and given fluids.",
+  "xa": "في الصدمة النزفية لا نجلس المريض (high Fowler)، نرفع رجليه ونعطي سوائل."
+ },
+ "7479": {
+  "x": "Culture shock is the stress and confusion felt when moving into an unfamiliar culture and work setting. Burnout comes from long-term work stress.",
+  "xa": "توتر الممرضة الجديدة في بيئة ثقافية مختلفة = صدمة ثقافية (culture shock)."
+ },
+ "7480": {
+  "x": "Normal arterial pH is 7.35–7.45, so 7.45 is the only option within range.",
+  "xa": "الـ pH الطبيعي 7.35–7.45."
+ },
+ "7481": {
+  "x": "Normal ICP is about 5–15 mmHg; values above 20 mmHg need treatment.",
+  "xa": "ضغط الدماغ الطبيعي 5–15 mmHg."
+ },
+ "7482": {
+  "x": "Redness, warmth and oozing at the cord stump suggest omphalitis, which can spread quickly in a newborn, so the baby needs urgent medical evaluation.",
+  "xa": "احمرار وسخونة وإفرازات في السرة = التهاب (omphalitis) يحتاج تحويل عاجل."
+ },
+ "7484": {
+  "q": "A patient suddenly becomes unresponsive. The monitor shows a chaotic, irregular rhythm with no identifiable QRS complexes. What is this rhythm?",
+  "x": "A chaotic, wavy baseline with no recognizable QRS in an unresponsive patient is ventricular fibrillation, which needs immediate defibrillation. Asystole is a flat line.",
+  "xa": "خط عشوائي بدون QRS مع فقدان وعي = رجفان بطيني (VF)."
+ },
+ "7485": {
+  "x": "The R wave is the first upward deflection of the QRS complex and reflects ventricular depolarization. The P wave is atrial depolarization and the T wave is ventricular repolarization.",
+  "xa": "موجة R تمثل إزالة استقطاب البطين (ventricular depolarization)."
+ },
+ "7486": {
+  "q": "What is the normal range of intracranial pressure (ICP)?",
+  "x": "Normal ICP is about 5–15 mmHg; sustained values above 20 mmHg are raised.",
+  "xa": "ضغط الدماغ الطبيعي 5–15 mmHg."
+ },
+ "7487": {
+  "x": "Palliative care aims to relieve pain and symptoms and improve quality of life, not to cure or prolong life with aggressive treatment.",
+  "xa": "هدف الرعاية التلطيفية تحسين جودة الحياة وتخفيف الألم."
+ },
+ "7488": {
+  "q": "A patient has burns on the dorsal left arm and the dorsal surfaces of both legs and weighs 62 kg. Using the Parkland formula, what is the total IV fluid requirement in the first 24 hours?",
+  "x": "By the rule of nines, the back of one arm is 4.5% and the back of both legs is 18%, giving 22.5% TBSA. Parkland: 4 mL × 62 kg × 22.5 = 5,580 mL.",
+  "xa": "باركلاند: 4 × الوزن × نسبة الحرق = 4×62×22.5 = 5580 مل."
+ },
+ "7489": {
+  "q": "Using the Parkland formula, a burn patient requires IV fluids primarily to:",
+  "x": "Burns cause massive capillary leak and plasma loss, so Parkland fluids replace this loss and prevent burn shock.",
+  "xa": "سوائل باركلاند لتعويض السوائل المفقودة في الحروق."
+ },
+ "7491": {
+  "q": "A patient's ABG shows pH 7.38, PaCO2 50 mmHg, HCO3 30 mEq/L. What is the interpretation?",
+  "o": [
+   "Compensated metabolic alkalosis",
+   "Uncompensated metabolic acidosis",
+   "Compensated respiratory acidosis",
+   "Uncompensated respiratory alkalosis"
+  ],
+  "x": "High PaCO2 points to respiratory acidosis; the raised HCO3 has brought the pH back to normal (leaning acidic), so it is fully compensated respiratory acidosis.",
+  "xa": "CO2 عالي و pH طبيعي مع HCO3 عالي = حموضة تنفسية معوَّضة."
+ },
+ "7496": {
+  "a": 1,
+  "x": "MAP = (180 + 2×65)/3 ≈ 103 mmHg; CPP = MAP − ICP = 103 − 25 = 78 mmHg.",
+  "xa": "MAP ≈ 103، و CPP = 103 − 25 = 78."
+ },
+ "7497": {
+  "x": "In a life-threatening emergency, care proceeds under implied consent; a language barrier must not delay life-saving surgery.",
+  "xa": "في الحالة الطارئة نكمل العلاج تحت الموافقة الضمنية (implied consent)."
+ },
+ "7501": {
+  "o": [
+   "Straining during bowel movements (Valsalva maneuver)",
+   "Swelling",
+   "Edema",
+   "Jugular vein distension"
+  ],
+  "x": "Straining (Valsalva), coughing and similar actions raise intrathoracic and abdominal pressure, block venous return from the head, and raise ICP, so the patient should avoid them.",
+  "xa": "مريض ضغط الدماغ يتجنب الحزق (Valsalva) لأنه يرفع ICP."
+ },
+ "7502": {
+  "x": "While waiting, applying ice (with elevation) to the injured ankle reduces swelling and pain; it is a safe independent nursing action.",
+  "xa": "نحط ثلج على الكاحل المصاب لتخفيف التورم والألم أثناء الانتظار."
+ },
+ "7506": {
+  "x": "Hypotension that persists despite fluid resuscitation in a bleeding or trauma patient signals ongoing hemorrhage that needs surgical control.",
+  "xa": "إذا استمر هبوط الضغط بعد السوائل = نزيف مستمر يحتاج جراحة."
+ },
+ "7509": {
+  "x": "Acidemia means pH is below 7.35; an abnormal pH means compensation is not complete, so the picture is uncompensated.",
+  "xa": "الحموضة (acidemia) مع pH غير طبيعي = حالة غير معوَّضة."
+ },
+ "7510": {
+  "x": "COPD causes CO2 retention, giving respiratory acidosis with low pH and high PaCO2 (often with compensatory high HCO3).",
+  "xa": "مريض COPD عنده pH منخفض و CO2 عالي."
+ },
+ "7512": {
+  "x": "A GCS of 6 in an intubated patient (verbal scored as 1T) means very poor motor and eye responses, such as no or abnormal movement; obeying commands would give a much higher score.",
+  "xa": "GCS 6 = استجابة حركية ضعيفة جداً أو معدومة."
+ },
+ "7513": {
+  "x": "Burns to the face and chest carry a high risk of inhalation injury and airway swelling, so the airway is the first priority.",
+  "xa": "حروق الوجه والصدر: الأولوية مجرى الهواء (airway)."
+ },
+ "7514": {
+  "x": "Hyperkalemia causes muscle weakness, bradycardia and tall peaked T waves, and can lead to cardiac arrest.",
+  "xa": "ارتفاع البوتاسيوم: ضعف عضلات، بطء قلب، موجة T عالية."
+ },
+ "7518": {
+  "a": 3,
+  "o": [
+   "Low pH, High CO2",
+   "Low pH, Low HCO3",
+   "High pH, Low CO2",
+   "High pH, High HCO3"
+  ],
+  "x": "Metabolic alkalosis is a high pH caused by excess bicarbonate. Low pH with low HCO3 is metabolic acidosis, and high pH with low CO2 is respiratory alkalosis.",
+  "xa": "قلوية أيضية: pH عالي و HCO3 عالي."
+ },
+ "7519": {
+  "q": "A patient with pneumonia needs mechanical ventilation. What is the expected severity of the pneumonia?",
+  "o": [
+   "Moderate",
+   "Severe",
+   "Normal",
+   "Mild"
+  ],
+  "x": "Needing mechanical ventilation shows respiratory failure, which is the definition of severe pneumonia.",
+  "xa": "إذا احتاج المريض جهاز تنفس = التهاب رئوي شديد (severe)."
+ },
+ "7520": {
+  "x": "Prolonged vomiting loses stomach acid (HCl), causing metabolic alkalosis with a raised HCO3.",
+  "xa": "القيء المستمر يسبب قلوية أيضية مع HCO3 عالي."
+ },
+ "7523": {
+  "q": "An ICU nurse is temporarily assigned to an orthopedic unit. Which task is appropriate?",
+  "x": "A float nurse should take familiar, stable tasks such as helping transfer stable patients; complex or unfamiliar unit-specific care belongs to the unit's own staff.",
+  "xa": "الممرضة المنقولة مؤقتاً تاخذ مهام بسيطة ومألوفة مثل نقل المرضى المستقرين."
+ },
+ "7524": {
+  "x": "Raising the head of the bed to 30° helps venous drainage from the brain and is the first independent nursing action for raised ICP; mannitol needs an order.",
+  "xa": "أول إجراء تمريضي لارتفاع ضغط الدماغ: رفع رأس السرير 30 درجة."
+ },
+ "7525": {
+  "x": "After airway, fluid replacement is the priority in burns to prevent hypovolemic burn shock from massive plasma loss.",
+  "xa": "بعد مجرى الهواء، الأولوية في الحروق تعويض السوائل."
+ },
+ "7526": {
+  "x": "For acute chest pain, giving oxygen (if hypoxic) supports the oxygen-starved myocardium and is the immediate nursing step, followed quickly by a 12-lead ECG.",
+  "xa": "ألم الصدر: نعطي أكسجين أولاً ثم ECG بسرعة."
+ },
+ "7527": {
+  "x": "In hypovolemic shock the nurse gives oxygen, raises the legs to improve venous return, and monitors urine output to judge perfusion — all are correct.",
+  "xa": "الصدمة النزفية: أكسجين، رفع الرجلين، ومراقبة البول — كلها صحيحة."
+ },
+ "7529": {
+  "x": "Brain cells are very sensitive to oxygen loss; prolonged hypoxia with raised ICP causes cerebral ischemia and permanent brain damage.",
+  "xa": "نقص الأكسجين الطويل مع ارتفاع ضغط الدماغ يسبب تلف الدماغ."
+ },
+ "7531": {
+  "x": "Triage tags record each patient's triage category and assessment so that priority is documented and clear to all responders.",
+  "xa": "بطاقات الفرز (triage tags) لتوثيق تصنيف المريض."
+ },
+ "7532": {
+  "q": "Patient with increased intracranial pressure – what is the priority intervention?",
+  "x": "Mannitol is the main treatment among the options for quickly reducing brain edema and ICP. Raising the feet would raise ICP.",
+  "xa": "المانيتول (Mannitol) يقلل ضغط الدماغ بسرعة."
+ },
+ "7533": {
+  "x": "An abnormal or irregular pattern of complexes on the ECG points to an arrhythmia rather than a normal sinus rhythm.",
+  "xa": "عدم انتظام الموجات في ECG يدل على اضطراب نظم (arrhythmia)."
+ },
+ "7535": {
+  "q": "What is the primary purpose of a \"do not resuscitate\" (DNR) order?",
+  "x": "A DNR order means only that CPR is not started if the heart or breathing stops; all other appropriate treatment and comfort care continue.",
+  "xa": "أمر DNR يعني عدم عمل إنعاش (CPR) فقط، وباقي العلاج مستمر."
+ },
+ "7536": {
+  "q": "What is the most common cause of acute appendicitis?",
+  "x": "Appendicitis usually starts with blockage of the appendix lumen (fecalith or lymphoid swelling), leading to swelling, infection and possible rupture.",
+  "xa": "السبب الأشهر للزائدة هو انسداد تجويفها (obstruction)."
+ },
+ "7540": {
+  "q": "A patient has sudden shortness of breath, chest pain, and cough after surgery or prolonged immobility. What is the most likely medical emergency?",
+  "x": "Immobility and surgery promote DVT, which can travel to the lungs; sudden dyspnea, pleuritic chest pain and cough suggest pulmonary embolism.",
+  "xa": "ضيق نفس مفاجئ بعد عملية أو قلة حركة = جلطة رئوية (PE)."
+ },
+ "7541": {
+  "q": "What is the primary nursing intervention for a patient with a severe head injury and suspected increased intracranial pressure (ICP)?",
+  "o": [
+   "Keep the head of the bed flat",
+   "Encourage vigorous coughing",
+   "Maintain head in neutral position, elevate head of bed 30-45 degrees, and monitor neurological status closely",
+   "Administer a sedative"
+  ],
+  "x": "Neutral head alignment with the bed raised 30–45° helps venous drainage and lowers ICP, while close neuro checks detect worsening. Lying flat and coughing increase ICP.",
+  "xa": "رأس مستقيم ورفع السرير 30–45 درجة مع مراقبة عصبية."
+ },
+ "7544": {
+  "q": "A patient suddenly experiences severe, crushing chest pain radiating to the left arm. What is the priority nursing action?",
+  "x": "A 12-lead ECG within 10 minutes confirms or rules out MI (especially STEMI) and guides urgent treatment.",
+  "xa": "ألم صدر يشبه الجلطة: نعمل ECG خلال 10 دقائق."
+ },
+ "7545": {
+  "a": 3,
+  "q": "A 50-year-old professor suddenly develops left-sided chest pain, dizziness, and diaphoresis. What is the priority action when he arrives in the ED triage area?",
+  "x": "Possible acute MI puts him at risk of lethal arrhythmias, so continuous ECG monitoring is the priority. Postmortem care makes no sense for a living patient.",
+  "xa": "ألم صدر مع تعرق ودوخة: نركب مراقبة قلب مستمرة (ECG monitoring)."
+ },
+ "7546": {
+  "q": "The coronary care nurse draws an arterial blood gas (ABG) sample to assess a patient for acidosis. A normal pH for arterial blood is:",
+  "x": "Normal arterial pH is 7.35–7.45; 7.45 is the only option within range.",
+  "xa": "الـ pH الطبيعي 7.35–7.45."
+ },
+ "7547": {
+  "q": "To ensure safe practice during defibrillation, the nurse must:",
+  "x": "No one should touch the patient or bed during the shock, to avoid electrical injury to staff. Synchronization is for cardioversion, not defibrillation.",
+  "xa": "وقت الصدمة الكهربائية لا أحد يلمس المريض أو السرير."
+ },
+ "7548": {
+  "q": "A construction worker is admitted with heat stroke after strenuous activity in hot weather. Which action should the nurse take?",
+  "x": "Ice packs over large vessels (neck, axillae, groin) cool the body quickly. Antipyretics do not work in heat stroke, and oral intake is unsafe with altered consciousness.",
+  "xa": "ضربة الشمس: كمادات ثلج على الرقبة والإبط والفخذ، بدون خافض حرارة."
+ },
+ "7549": {
+  "q": "A young patient is extremely irritable due to meningitis. It would be most important for the nurse to:",
+  "x": "Meningitis causes photophobia and irritability; dim lighting and a quiet room reduce stimulation and discomfort.",
+  "xa": "مريض التهاب السحايا يحتاج إضاءة خافتة لأن عنده حساسية للضوء."
+ },
+ "7550": {
+  "q": "The immediate treatment for ventricular fibrillation is:",
+  "x": "VF is a pulseless, chaotic rhythm; immediate defibrillation is the only effective treatment to restore an organized rhythm.",
+  "xa": "علاج الرجفان البطيني (VF) الفوري هو الصدمة الكهربائية (defibrillation)."
+ },
+ "7551": {
+  "q": "A 21-year-old woman is being treated for injuries from a car accident and has a central venous pressure (CVP) line in place. The nurse recognizes that CVP measurements:",
+  "x": "CVP reflects right atrial pressure and blood volume, so it guides the need for fluid replacement. It does not directly measure cardiac output.",
+  "xa": "قياس CVP يحدد حاجة المريض للسوائل."
+ },
+ "7552": {
+  "q": "An emergency nurse receives a client after a radiological accident. Which task is the utmost priority for the nurse to do first?",
+  "x": "Open wounds absorb radioactive material quickly, so they are decontaminated first, before intact skin and the environment.",
+  "xa": "بعد التلوث الإشعاعي نبدأ بتنظيف الجروح المفتوحة أولاً."
+ },
+ "7553": {
+  "a": 2,
+  "q": "A newly hired nurse is in his first week in the ED. He was a traveling nurse for 5 years. Which area in his present job is the most appropriate assignment for him?",
+  "o": [
+   "ED charge nurse",
+   "Pediatric medicine team",
+   "Trauma team",
+   "Triage"
+  ],
+  "x": "An experienced traveling nurse adapts well and can work on the trauma team with others. Triage and charge roles need knowledge of the facility's own protocols and resources, which he does not yet have.",
+  "xa": "الممرض الخبير الجديد على المستشفى يناسبه فريق الإصابات، مو الفرز أو المسؤولية."
+ },
+ "7554": {
+  "q": "A nurse researcher (Kevin) is studying client outcomes in emergency care. Which of the following would he least consider for his review of literature?",
+  "x": "\"Degree of agreement and disagreement\" is a measurement scale, not a research article on the topic, so it adds least to the literature review.",
+  "xa": "\"درجة الموافقة والرفض\" مقياس وليس مقالة بحثية، فهو أقل شيء مفيد للمراجعة."
+ },
+ "7555": {
+  "q": "You are precepting an RN orienting to the ICU. The RN is caring for a patient with ARDS who was just intubated for mechanical ventilation. For which action must you intervene immediately?",
+  "o": [
+   "Assessing for bilateral breath sounds and symmetrical chest movements",
+   "Auscultating over the stomach to rule out esophageal intubation",
+   "Marking the tube 1 cm from where it touches the incisor tooth or nares",
+   "Ordering a chest radiograph to verify that tube placement is correct"
+  ],
+  "x": "The tube should be marked exactly where it touches the teeth or nares so any movement can be seen; marking 1 cm away is inaccurate. The other actions correctly check tube placement.",
+  "xa": "علامة الأنبوب تكون عند الأسنان مباشرة مو 1 سم بعيد."
+ },
+ "7557": {
+  "q": "Which ABG pattern indicates respiratory acidosis?",
+  "o": [
+   "Low pH, High CO2",
+   "High pH, Low CO2",
+   "Low pH, Low HCO3",
+   "High pH, High HCO3"
+  ],
+  "x": "Respiratory acidosis is CO2 retention with a low pH. The other options show respiratory alkalosis, metabolic acidosis and metabolic alkalosis.",
+  "xa": "حموضة تنفسية: pH منخفض و CO2 عالي."
+ },
+ "7558": {
+  "x": "A raised ASO titre shows a recent streptococcal infection, which supports a diagnosis of rheumatic fever (Jones criteria).",
+  "xa": "تحليل الحمى الروماتيزمية هو ASO titre."
+ },
+ "7560": {
+  "a": 2,
+  "q": "A 16-year-old patient with cystic fibrosis is admitted with increased shortness of breath and possible pneumonia. Which nursing activity is most important to include in the patient's care?",
+  "x": "CF patients are very prone to cross-infection with resistant organisms (e.g., Pseudomonas), so a private room is most important. Intubation is not indicated, and medications are not optional.",
+  "xa": "مريض التليف الكيسي (CF) يحتاج غرفة خاصة لمنع العدوى."
+ }
+}

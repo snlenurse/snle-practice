@@ -1,0 +1,366 @@
+{
+ "7036": {
+  "x": "Vomiting removes stomach hydrochloric acid, so the body loses acid and bicarbonate rises, producing metabolic alkalosis.",
+  "xa": "القيء يفقد الجسم الحمض فيسبب Metabolic alkalosis."
+ },
+ "7039": {
+  "o": [
+   "Sinus tachycardia",
+   "Ventricular fibrillation",
+   "Sinus bradycardia",
+   "Atrial flutter"
+  ],
+  "x": "A regular rhythm with normal P waves before each QRS and a rate under 60/min is sinus bradycardia; the other options are fast or chaotic rhythms.",
+  "xa": "نظم منتظم مع P طبيعية ونبض أقل من 60 = Sinus bradycardia."
+ },
+ "7040": {
+  "x": "Normal P waves before every QRS, a regular rhythm and a rate below 60/min define sinus bradycardia; heart block shows P waves not followed by QRS or a prolonged PR.",
+  "xa": "نبض بطيء منتظم مع P قبل كل QRS = Sinus bradycardia."
+ },
+ "7041": {
+  "x": "A fast rhythm with wide, bizarre QRS complexes and no visible P waves is ventricular tachycardia, which reduces cardiac output and causes dizziness and hypotension.",
+  "xa": "نظم سريع مع QRS عريض وبدون P = Ventricular tachycardia."
+ },
+ "7042": {
+  "o": [
+   "Partially compensated metabolic acidosis",
+   "Compensated metabolic acidosis",
+   "Uncompensated respiratory acidosis",
+   "Compensated respiratory alkalosis"
+  ],
+  "x": "Low pH with low HCO₃⁻ is metabolic acidosis; the low PaCO₂ shows the lungs are compensating, but the pH is still abnormal, so compensation is only partial.",
+  "xa": "pH منخفض و HCO3 منخفض مع CO2 منخفض = Metabolic acidosis معاوض جزئياً."
+ },
+ "7044": {
+  "x": "Suspected abuse is best explored privately using frank, caring, nonjudgmental questions, which builds trust and encourages disclosure; ignoring it or relying only on records misses the problem.",
+  "xa": "عند الشك بالإساءة نسأل بلغة صريحة وحنونة وبدون حكم على المريض."
+ },
+ "7045": {
+  "q": "A patient with a head injury has a Glasgow Coma Scale (GCS) score of 10. How frequently should the nurse assess the patient's neurological status using the GCS?",
+  "x": "A GCS of 10 is a moderate head injury with risk of deterioration, so neuro checks are done frequently (every 15–30 minutes) to detect rising ICP early.",
+  "xa": "إصابة الرأس مع GCS = 10 تحتاج تقييم عصبي كل 15–30 دقيقة."
+ },
+ "7046": {
+  "x": "Brain surgery causes cerebral edema and possible bleeding, so increased intracranial pressure is the main postoperative risk.",
+  "xa": "بعد جراحة ورم الدماغ الخطر الأكبر هو ارتفاع الضغط داخل الجمجمة (ICP)."
+ },
+ "7047": {
+  "x": "After thyroidectomy, neck hematoma, laryngeal edema or nerve injury can obstruct the airway, so a tracheostomy set and emergency airway equipment must be at the bedside.",
+  "xa": "بعد استئصال الغدة الدرقية لازم يكون جهاز Tracheostomy عند السرير."
+ },
+ "7048": {
+  "x": "Clear fluid from the nose or ear after trauma is tested for glucose (and a halo sign) to confirm CSF; pressure or packing is avoided because it raises infection risk and ICP.",
+  "xa": "نفحص السائل للجلوكوز للتأكد أنه CSF، ولا نضغط أو نسد الأنف."
+ },
+ "7049": {
+  "x": "Any head trauma may involve a cervical spine injury, so the spine is immobilized first to prevent spinal cord damage while airway and breathing are managed.",
+  "xa": "في إصابات الرأس نثبت الرقبة أولاً (C-spine immobilization)."
+ },
+ "7050": {
+  "x": "Sickling worsens with dehydration, so IV hydration (with pain control) is the priority to reduce blood viscosity and vaso-occlusion; fluids should never be restricted.",
+  "xa": "في أزمة الأنيميا المنجلية الأولوية للسوائل الوريدية IV fluids مع مسكن."
+ },
+ "7051": {
+  "x": "Right lower quadrant pain with nausea and rebound tenderness is the classic picture of appendicitis; cholecystitis is right upper quadrant and gastric ulcer is epigastric.",
+  "xa": "ألم أسفل البطن الأيمن مع rebound tenderness = التهاب الزائدة Appendicitis."
+ },
+ "7052": {
+  "x": "A penetrating chest wound lets air enter the pleural space, so pneumothorax is the most likely complication.",
+  "xa": "إصابة الصدر النافذة تسبب غالباً Pneumothorax."
+ },
+ "7053": {
+  "x": "Facial burns suggest inhalation injury and rapid airway swelling, so airway patency is assessed first, before fluids or pain relief.",
+  "xa": "حروق الوجه: أول شيء نقيّم مجرى التنفس Airway."
+ },
+ "7055": {
+  "x": "In a life-threatening emergency with no one to consent, consent is implied, so the patient goes to surgery without delay; friends cannot legally sign.",
+  "xa": "في الطوارئ المهددة للحياة الموافقة ضمنية (implied consent) ونحول للعمليات."
+ },
+ "7056": {
+  "x": "A valid DNR order must be verified and respected, meaning no CPR in arrest, while all other appropriate care and comfort continue.",
+  "xa": "نتأكد من أمر DNR ونلتزم به مع استمرار باقي الرعاية."
+ },
+ "7057": {
+  "x": "Chest pain with ST-segment elevation indicates an acute myocardial infarction (STEMI); stable angina does not cause persistent ST elevation.",
+  "xa": "ألم صدر مع ارتفاع ST = جلطة قلبية MI."
+ },
+ "7058": {
+  "x": "An ECG records the electrical activity of the heart, not oxygen level, lung capacity or blood pressure.",
+  "xa": "تخطيط القلب ECG يقيس النشاط الكهربائي للقلب."
+ },
+ "7060": {
+  "x": "Rising systolic BP with widening pulse pressure, slowing pulse and slower breathing point to Cushing's triad of rising ICP, which needs immediate intervention.",
+  "xa": "ضغط مرتفع مع نبض بطيء بعد إصابة الرأس = علامات Cushing triad وارتفاع ICP."
+ },
+ "7061": {
+  "a": 3,
+  "q": "A patient came to the emergency department after swallowing a whole box of pills. She wrote \"DNR\" on her hand and says she wants to die to end the suffering. What should the nurse do?",
+  "x": "\"DNR\" written on the hand is not a valid medical order, and a suicide attempt suggests impaired decision-making, so the overdose must be treated (e.g., antidote) immediately.",
+  "xa": "كتابة DNR على اليد ليست أمراً طبياً صالحاً، نعالج التسمم فوراً."
+ },
+ "7062": {
+  "x": "Fever, cough and shortness of breath after contact with camels strongly suggest MERS-CoV, which needs contact and droplet precautions (plus airborne for aerosol procedures).",
+  "xa": "أعراض تنفسية مع مخالطة الإبل = MERS-CoV."
+ },
+ "7063": {
+  "x": "Claudication usually starts in the calf; pain moving lower toward the ankle and foot reflects worsening distal arterial obstruction.",
+  "xa": "انتقال الألم للأسفل نحو الكاحل يدل على تقدم تصلب الشرايين."
+ },
+ "7064": {
+  "x": "Spinal injury interrupts sympathetic outflow, leaving unopposed vagal tone, so neurogenic shock shows bradycardia with hypotension and warm skin.",
+  "xa": "الصدمة العصبية Neurogenic shock تسبب بطء القلب Bradycardia."
+ },
+ "7065": {
+  "x": "In early shock the sympathetic nervous system is activated, causing tachycardia and vasoconstriction to maintain blood pressure.",
+  "xa": "في بداية الصدمة يتنشط الجهاز السمبثاوي Sympathetic."
+ },
+ "7066": {
+  "x": "An acute dissecting aortic aneurysm can rupture at any moment and is immediately life-threatening, so it requires emergency surgery.",
+  "xa": "تسلخ الأبهر الحاد يحتاج جراحة طارئة Emergency surgery."
+ },
+ "7067": {
+  "x": "Loss of aldosterone causes sodium loss and potassium retention, and loss of cortisol causes low glucose, giving hyponatremia, hyperkalemia and hypoglycemia.",
+  "xa": "أزمة أديسون: نقص الصوديوم وزيادة البوتاسيوم ونقص السكر."
+ },
+ "7068": {
+  "x": "Drowning stops effective ventilation, so CO₂ builds up and causes respiratory acidosis (often with metabolic acidosis from hypoxia).",
+  "xa": "الغرق يحبس CO2 فيسبب Respiratory acidosis."
+ },
+ "7069": {
+  "x": "Full-thickness burns destroy the epidermis, dermis and nerve endings, so the skin cannot regenerate and permanent scarring results, usually needing grafts.",
+  "xa": "الحروق كاملة السماكة Full-thickness تسبب ضرراً دائماً وندبات."
+ },
+ "7070": {
+  "x": "During drowning the lungs cannot remove CO₂, so the expected imbalance is respiratory acidosis.",
+  "xa": "الغرق = Respiratory acidosis بسبب تراكم CO2."
+ },
+ "7072": {
+  "a": 1,
+  "x": "A patient whose GCS remains 10 (below 15) still needs close neuro observation about every 30 minutes; every 15 minutes is for the acute phase and every 4 hours is too infrequent.",
+  "xa": "إذا بقي GCS = 10 بعد 24 ساعة نقيّم كل 30 دقيقة."
+ },
+ "7076": {
+  "x": "Shortness of breath with green sputum suggests a respiratory infection; the nurse first assesses breathing and gives oxygen as needed before further treatment.",
+  "xa": "ضيق النفس مع بلغم أخضر: نقيّم ونعطي أكسجين أولاً."
+ },
+ "7077": {
+  "x": "GCS 13–15 is mild, 9–12 moderate and 3–8 severe brain injury, so a score of 13 is mild.",
+  "xa": "GCS من 13 إلى 15 = إصابة خفيفة Mild."
+ },
+ "7078": {
+  "x": "15 is the highest GCS score (eyes 4, verbal 5, motor 6) and indicates normal neurological status.",
+  "xa": "GCS = 15 يعني حالة عصبية طبيعية."
+ },
+ "7079": {
+  "x": "A dissecting abdominal aortic aneurysm risks rupture and fatal bleeding, so emergency surgery is required.",
+  "xa": "تسلخ أبهر البطن يحتاج جراحة طارئة."
+ },
+ "7080": {
+  "x": "A documented, valid DNR order is respected, so CPR is not started; the nurse provides comfort and supportive care and informs the physician.",
+  "xa": "مع وجود أمر DNR موثق نحترمه ونقدم رعاية مريحة."
+ },
+ "7081": {
+  "x": "A severely damaged heart valve is treated by surgical valve replacement, such as a mechanical valve; a pacemaker treats conduction problems, not valves.",
+  "xa": "مرض الصمام الشديد يعالج بتبديل الصمام Mechanical valve."
+ },
+ "7083": {
+  "x": "Neurological changes such as confusion and unequal pupils are the most reliable signs of rising ICP; LOC changes appear earliest.",
+  "xa": "التغيرات العصبية مثل التشوش واختلاف البؤبؤ أهم علامة لارتفاع ICP."
+ },
+ "7084": {
+  "x": "With a DNR order the nurse withholds CPR but continues comfort care, including pain relief and symptom control.",
+  "xa": "مع DNR دور الممرض هو الرعاية المريحة وتخفيف الألم."
+ },
+ "7085": {
+  "o": [
+   "Visceral pain",
+   "Somatic pain",
+   "Superficial pain",
+   "Referred pain"
+  ],
+  "x": "Visceral pain comes from internal organs and is dull and poorly localized; somatic and superficial pain are well localized, and referred pain is felt at a distant site.",
+  "xa": "الألم الذي لا يمكن تحديد مكانه في البطن = Visceral pain."
+ },
+ "7086": {
+  "x": "Ventricular fibrillation is a shockable cardiac arrest rhythm, so immediate defibrillation (with CPR) is the key intervention; drugs come later.",
+  "xa": "في VF نعمل صدمة كهربائية Defibrillation فوراً."
+ },
+ "7087": {
+  "x": "Past trauma is a common cause of social withdrawal; high income, exercise and family support are protective factors.",
+  "xa": "التعرض لصدمة نفسية Trauma سبب شائع للانعزال الاجتماعي."
+ },
+ "7088": {
+  "x": "Prolonged vomiting removes gastric acid, raising bicarbonate and causing metabolic alkalosis.",
+  "xa": "القيء المستمر = Metabolic alkalosis."
+ },
+ "7089": {
+  "x": "Major burns trigger a strong stress response, raising cortisol (along with catecholamines) to support metabolism and blood pressure.",
+  "xa": "الحروق الكبيرة ترفع هرمون التوتر Cortisol."
+ },
+ "7090": {
+  "x": "Extensive burns destroy the skin barrier and depress immunity, so infection and sepsis are the major risk.",
+  "xa": "الحروق الواسعة خطرها الأكبر العدوى Infection."
+ },
+ "7091": {
+  "x": "Burns to the face and chest can cause inhalation injury and airway swelling, so airway patency is assessed first.",
+  "xa": "حروق الوجه والصدر: نقيّم مجرى التنفس أولاً."
+ },
+ "7092": {
+  "x": "Facial burns can quickly compromise the airway, so assessing the airway comes first; ice and removing blisters are contraindicated.",
+  "xa": "أول خطوة في حروق الوجه هي تقييم Airway."
+ },
+ "7093": {
+  "x": "Face and neck burns can swell and block the airway, so maintaining a patent airway is the top priority (ABCs).",
+  "xa": "حروق الوجه والرقبة: الأولوية الحفاظ على مجرى التنفس."
+ },
+ "7094": {
+  "x": "Retained CO₂ forms carbonic acid and lowers pH, causing respiratory acidosis.",
+  "xa": "ارتفاع CO2 = Respiratory acidosis."
+ },
+ "7095": {
+  "x": "Persistent vomiting causes loss of hydrochloric acid, so bicarbonate increases and metabolic alkalosis develops.",
+  "xa": "القيء لعدة أيام يسبب Metabolic alkalosis."
+ },
+ "7096": {
+  "x": "High potassium disturbs cardiac conduction and can cause dangerous arrhythmias and cardiac arrest.",
+  "xa": "ارتفاع البوتاسيوم أخطر مضاعفاته اضطراب نظم القلب Arrhythmia."
+ },
+ "7097": {
+  "x": "Hyperkalemia classically produces tall, peaked T waves; flat T waves and U waves are seen in hypokalemia.",
+  "xa": "ارتفاع البوتاسيوم = Peaked T waves."
+ },
+ "7098": {
+  "x": "Excess magnesium slows cardiac conduction, causing a prolonged PR interval, wide QRS and bradycardia; peaked T waves suggest hyperkalemia.",
+  "xa": "ارتفاع المغنيسيوم يسبب إطالة PR interval وبطء القلب."
+ },
+ "7099": {
+  "x": "Elevating the head of the bed (about 30–45 degrees) with the neck midline promotes venous drainage and is the first nursing measure to lower ICP.",
+  "xa": "أول تدخل لارتفاع ICP هو رفع رأس السرير."
+ },
+ "7100": {
+  "x": "The priority with raised ICP is to prevent further increases, so coughing, stimulation and head-down positions are avoided.",
+  "xa": "الأولوية في ارتفاع ICP منع زيادته أكثر."
+ },
+ "7101": {
+  "x": "Elevating the head about 30 degrees improves venous outflow and lowers ICP; lying flat, Trendelenburg and overhydration raise it.",
+  "xa": "نرفع رأس السرير 30 درجة لتقليل ICP."
+ },
+ "7102": {
+  "x": "Rising ICP produces Cushing's triad: bradycardia, widening pulse pressure (hypertension) and irregular respirations.",
+  "xa": "ارتفاع ICP يسبب بطء القلب Bradycardia (Cushing triad)."
+ },
+ "7103": {
+  "x": "A femoral neck fracture can disrupt the femoral head's blood supply, causing avascular necrosis, so it needs early surgical fixation.",
+  "xa": "كسر عنق الفخذ يحتاج جراحة عاجلة لمنع موت رأس العظم."
+ },
+ "7104": {
+  "x": "An acute MI typically shows ST-segment elevation; ST depression and T inversion usually indicate ischemia.",
+  "xa": "الجلطة القلبية MI = ارتفاع ST."
+ },
+ "7105": {
+  "o": [
+   "ST elevation",
+   "Pathologic Q wave",
+   "T-wave inversion",
+   "Peaked T wave"
+  ],
+  "x": "Ischemia typically shows T-wave inversion or ST depression; ST elevation indicates injury and pathologic Q waves indicate infarction.",
+  "xa": "نقص التروية Ischemia = انقلاب موجة T."
+ },
+ "7106": {
+  "x": "Losing stomach acid through prolonged vomiting raises bicarbonate, producing metabolic alkalosis.",
+  "xa": "القيء الطويل = Metabolic alkalosis."
+ },
+ "7107": {
+  "x": "High pH with low PaCO₂ is respiratory alkalosis from hyperventilation; the normal HCO₃⁻ shows no compensation yet.",
+  "xa": "pH مرتفع و CO2 منخفض و HCO3 طبيعي = Respiratory alkalosis غير معاوض."
+ },
+ "7110": {
+  "x": "Traumatic aortic injury is usually caused by severe blunt chest trauma with sudden deceleration, such as a high-speed car crash.",
+  "xa": "إصابة الأبهر غالباً سببها صدمة صدرية قوية مع توقف مفاجئ."
+ },
+ "7111": {
+  "x": "Severe blood loss reduces circulating volume, causing hypovolemic shock with tachycardia and hypotension.",
+  "xa": "النزيف الشديد يسبب Hypovolemic shock."
+ },
+ "7112": {
+  "x": "Following the ABCs, airway compromise (especially with inhalation injury) is the first priority in major burns.",
+  "xa": "في الحروق الشديدة الأولوية لمجرى التنفس Airway."
+ },
+ "7113": {
+  "x": "The ICP transducer is zeroed (and leveled) at the start of the shift to ensure readings are accurate.",
+  "xa": "في بداية الشفت نعمل Zeroing لجهاز قياس ICP."
+ },
+ "7114": {
+  "x": "When delaying surgery would endanger life and the patient cannot consent, implied consent applies and the surgery proceeds.",
+  "xa": "في الحالات الطارئة نستخدم الموافقة الضمنية implied consent."
+ },
+ "7115": {
+  "a": 2,
+  "x": "Urine output (at least 0.5 mL/kg/h) best reflects kidney perfusion and the adequacy of fluid replacement in hypovolemic shock.",
+  "xa": "في صدمة نقص الحجم نراقب كمية البول Urine output."
+ },
+ "7116": {
+  "o": [
+   "Midaxillary line at the 4th intercostal space (phlebostatic axis)",
+   "Sternal angle of Louis",
+   "2nd intercostal space at the right sternal border",
+   "Xiphoid process"
+  ],
+  "x": "Transducers are leveled at the phlebostatic axis (4th intercostal space, mid-axillary line), which matches the right atrium level, for accurate readings.",
+  "xa": "نضبط مستوى الترانسديوسر عند Phlebostatic axis (المسافة الضلعية الرابعة وخط منتصف الإبط)."
+ },
+ "7117": {
+  "x": "Respecting religious and cultural needs is part of holistic care, so Qur'an recitation is allowed as long as it does not interfere with treatment.",
+  "xa": "نسمح بتشغيل القرآن إذا ما يتعارض مع الرعاية."
+ },
+ "7118": {
+  "x": "Regular sawtooth flutter waves in the baseline are typical of atrial flutter; atrial fibrillation shows an irregular wavy baseline.",
+  "xa": "موجات منشارية Sawtooth = Atrial flutter."
+ },
+ "7119": {
+  "a": 1,
+  "x": "A rate of 180 with wide QRS complexes is treated as ventricular tachycardia, since the impulse arises in the ventricles; SVT usually has narrow QRS.",
+  "xa": "نبض سريع مع QRS عريض = Ventricular tachycardia."
+ },
+ "7120": {
+  "o": [
+   "Renin (activating angiotensin II, aldosterone and ADH release)",
+   "Aldosterone and atrial natriuretic peptide",
+   "Erythropoietin and calcitonin",
+   "Cortisol and epinephrine"
+  ],
+  "x": "The kidneys release renin when blood pressure falls, activating angiotensin II and aldosterone (and stimulating ADH from the pituitary) to retain fluid and raise BP.",
+  "xa": "الكلية تفرز Renin عند انخفاض الضغط لتنشيط نظام RAAS."
+ },
+ "7121": {
+  "a": 0,
+  "x": "Eyes open spontaneously = 4, localizes to pain = 5, confused speech = 4, so GCS = 13.",
+  "xa": "العين 4 + الحركة 5 + الكلام 4 = GCS 13."
+ },
+ "7122": {
+  "a": 1,
+  "x": "Sawtooth flutter waves with a regular ventricular response are typical of atrial flutter; atrial fibrillation is irregularly irregular without clear waves.",
+  "xa": "نمط منشاري مع نظم منتظم = Atrial flutter."
+ },
+ "7123": {
+  "x": "Increased ICP is a dangerous change that may alter the surgical and anesthetic plan, so the surgeon must be informed immediately.",
+  "xa": "إذا ارتفع ICP قبل العملية نبلغ الجراح فوراً."
+ },
+ "7124": {
+  "x": "For active life-threatening bleeding, emergency surgery proceeds under implied consent, so the patient is transferred to the OR immediately.",
+  "xa": "مع نزيف نشط ننقل المريض للعمليات فوراً."
+ },
+ "7125": {
+  "x": "Cardiac tamponade presents with Beck's triad (hypotension, JVD, muffled heart sounds) and pulsus paradoxus, a drop in systolic BP of more than 10 mmHg on inspiration.",
+  "xa": "من علامات Cardiac tamponade وجود Pulsus paradoxus."
+ },
+ "7126": {
+  "x": "In cardiogenic shock low cardiac output triggers compensatory tachycardia, with hypotension and cool, clammy skin.",
+  "xa": "الصدمة القلبية تسبب تسارع القلب Tachycardia."
+ },
+ "7127": {
+  "x": "Severe vomiting removes gastric hydrochloric acid, leaving excess bicarbonate and causing metabolic alkalosis.",
+  "xa": "القيء الشديد يسبب Metabolic alkalosis."
+ }
+}

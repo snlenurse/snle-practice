@@ -1,0 +1,356 @@
+{
+ "7223": {
+  "x": "Sudden confusion, dizziness and headache after head trauma suggest rising ICP or an expanding bleed, so the neurosurgeon must be told at once; waiting or giving analgesics could mask deterioration.",
+  "xa": "تغيّر الوعي بعد إصابة الرأس يعني احتمال نزيف أو ارتفاع ICP، فلازم نبلّغ جراح الأعصاب فوراً."
+ },
+ "7224": {
+  "x": "An adult heart rate above 100 bpm is tachycardia, so 159 bpm is tachycardia; normal sinus rhythm is 60–100 and bradycardia is below 60.",
+  "xa": "نبض أكثر من 100 عند البالغ يسمى Tachycardia."
+ },
+ "7226": {
+  "x": "Myxedema coma is the life-threatening extreme of hypothyroidism, causing hypothermia, hypotension, bradycardia and decreased consciousness; thyroid storm is the opposite (hyperthyroid) crisis.",
+  "xa": "قصور الغدة الدرقية الشديد مع انخفاض الحرارة والضغط والوعي هو Myxedema coma."
+ },
+ "7227": {
+  "x": "In hypovolemic shock, compensatory vasoconstriction diverts blood from the skin, producing cold, clammy skin along with tachycardia and hypotension; warm flushed skin fits early septic shock.",
+  "xa": "في صدمة نقص السوائل يكون الجلد بارد ورطب (cold clammy skin)."
+ },
+ "7228": {
+  "x": "Ileostomy output is rich in bicarbonate, so large losses lead to metabolic acidosis (plus dehydration and electrolyte loss).",
+  "xa": "الإليوستومي تفقد البيكربونات فيصير خطر Metabolic acidosis."
+ },
+ "7230": {
+  "x": "A change in level of consciousness is the earliest and most sensitive sign of rising ICP; bradycardia, hypertension (Cushing's triad) and fixed pupils are late signs.",
+  "xa": "أول علامة لارتفاع ICP هي تغيّر مستوى الوعي (LOC)."
+ },
+ "7231": {
+  "x": "Coughing and straining at stool (Valsalva) raise intrathoracic and intracranial pressure, so they should be avoided; the head should be elevated about 30 degrees and stimulation minimized.",
+  "xa": "مع ارتفاع ICP نتجنب الكحة والإمساك والشدّ لأنها ترفع الضغط داخل الجمجمة."
+ },
+ "7232": {
+  "x": "ST-segment depression (and T-wave inversion) reflects myocardial ischemia, while ST elevation indicates acute injury/infarction.",
+  "xa": "نقص التروية (Ischemia) يظهر في تخطيط القلب كـ ST depression."
+ },
+ "7233": {
+  "x": "Jaundice results from excess bilirubin, so a serum bilirubin level (total and direct/indirect) is the key test to evaluate it.",
+  "xa": "الصفار سببه ارتفاع Bilirubin، فنطلب تحليل البيليروبين."
+ },
+ "7234": {
+  "x": "Chronic hypoxia in COPD causes pulmonary hypertension that strains the right ventricle (cor pulmonale), producing systemic venous congestion: JVD, hepatomegaly, ascites and peripheral edema.",
+  "xa": "فشل البطين الأيمن بسبب COPD اسمه Cor pulmonale ويسبب وذمة وانتفاخ أوردة الرقبة."
+ },
+ "7235": {
+  "x": "ST elevation represents acute myocardial injury, the hallmark of STEMI; ischemia shows ST depression or T inversion and necrosis shows pathological Q waves.",
+  "xa": "ارتفاع ST يعني إصابة حادة في عضلة القلب (Acute MI)."
+ },
+ "7236": {
+  "x": "Myocardial ischemia typically shows ST depression and/or T-wave inversion; ST elevation indicates injury.",
+  "xa": "علامة Ischemia في التخطيط هي ST depression."
+ },
+ "7237": {
+  "x": "Burn fluid needs are calculated with the Parkland formula (4 mL × kg × %TBSA, half in the first 8 hours); with the data given in the original question the result for the period is 650 mL.",
+  "xa": "سوائل الحروق تُحسب بمعادلة Parkland: ‏4 مل × الوزن × نسبة الحرق."
+ },
+ "7238": {
+  "x": "Severe hyperkalemia (7.5 mEq/L) disturbs cardiac conduction and can cause life-threatening arrhythmias such as ventricular fibrillation or asystole.",
+  "xa": "ارتفاع البوتاسيوم الشديد يسبب اضطراب نظم القلب (Arrhythmia)."
+ },
+ "7239": {
+  "x": "Indications for urgent hemodialysis include uremic pericarditis and severely raised BUN, along with refractory hyperkalemia, severe acidosis and fluid overload.",
+  "xa": "التهاب التامور مع ارتفاع BUN الشديد من دواعي الغسيل الكلوي العاجل."
+ },
+ "7240": {
+  "x": "Respiratory alkalosis is caused by hyperventilation that blows off CO₂, so PaCO₂ is low and pH is high.",
+  "xa": "في Respiratory alkalosis يكون CO₂ منخفض والـ pH مرتفع."
+ },
+ "7242": {
+  "x": "During prolonged resuscitation, poor tissue perfusion leads to anaerobic metabolism and lactic acid build-up, causing metabolic acidosis.",
+  "xa": "الإنعاش الطويل يسبب تراكم حمض اللاكتيك فيحدث Metabolic acidosis."
+ },
+ "7243": {
+  "x": "Tidal volume is the amount of air moved in and out with each normal breath (about 500 mL); vital capacity is the maximum exhaled after maximal inspiration.",
+  "xa": "كمية الهواء في النفس العادي تسمى Tidal volume."
+ },
+ "7245": {
+  "x": "Burned, edematous and damaged tissue makes veins hard to find and increases infection risk, so IV access through burned skin is avoided when possible; IV fluids themselves are essential in burns.",
+  "xa": "الجلد المحروق يصعّب تركيب الكانيولا ويزيد خطر العدوى."
+ },
+ "7246": {
+  "q": "A patient with severe bronchial asthma presents to the emergency department with profound wheezing, tachypnea, and chest retractions. On auscultation 15 minutes later, the wheezing disappears completely and breath sounds are markedly diminished. How should the nurse interpret this finding?",
+  "x": "Loss of wheezing with diminished breath sounds in severe asthma (\"silent chest\") means almost no air is moving, signaling impending respiratory failure, not improvement.",
+  "xa": "اختفاء الصفير مع ضعف أصوات التنفس (Silent chest) علامة خطيرة لفشل تنفسي."
+ },
+ "7247": {
+  "x": "Burn patients lose their skin barrier and are highly prone to infection, so the WBC count is the key lab to monitor for infection or sepsis.",
+  "xa": "لمراقبة العدوى عند مريض الحروق نتابع WBC."
+ },
+ "7248": {
+  "x": "After the initial hemoconcentration phase, burns cause RBC destruction and blood loss, leading to decreased hemoglobin (anemia).",
+  "xa": "مع الحروق الشديدة يقل الهيموجلوبين (Hemoglobin) بسبب تكسّر كريات الدم."
+ },
+ "7249": {
+  "x": "The low pH and low HCO₃ indicate metabolic acidosis (lactic acidosis from shock); the low PaCO₂ shows respiratory compensation, but pH is still abnormal, so it is partially compensated.",
+  "xa": "pH منخفض وHCO₃ منخفض مع CO₂ منخفض = Metabolic acidosis معوّض جزئياً."
+ },
+ "7250": {
+  "x": "Vomiting removes hydrochloric acid from the stomach, raising bicarbonate and causing metabolic alkalosis.",
+  "xa": "الاستفراغ الشديد يفقد حمض المعدة فيسبب Metabolic alkalosis."
+ },
+ "7251": {
+  "a": 3,
+  "q": "A patient with severe vomiting presents with a low pH (acidosis). Which acid-base imbalance is the likely primary issue in this scenario?",
+  "o": [
+   "Metabolic alkalosis",
+   "Respiratory alkalosis",
+   "Respiratory acidosis",
+   "Metabolic acidosis"
+  ],
+  "x": "Vomiting usually causes metabolic alkalosis, but when the pH is low, severe vomiting has led to dehydration and poor perfusion with lactic acid build-up, i.e. metabolic acidosis; nothing in the scenario suggests hypoventilation.",
+  "xa": "إذا الاستفراغ الشديد صاحبه pH منخفض فالسبب جفاف وتراكم حمض = Metabolic acidosis."
+ },
+ "7252": {
+  "x": "A terminally ill patient who wishes to stay home should be referred to palliative (home hospice) care, which focuses on comfort and quality of life rather than cure.",
+  "xa": "مريض السرطان المتقدم اللي يبي يبقى في البيت يُحوّل للرعاية التلطيفية (Palliative care)."
+ },
+ "7253": {
+  "x": "End-of-life care includes supporting the family and allowing them to stay with the patient; turning off alarms or adjusting sedation without orders is unsafe.",
+  "xa": "في نهاية الحياة ندعم الأهل نفسياً ونسمح لهم بالبقاء عند المريض."
+ },
+ "7254": {
+  "a": 3,
+  "x": "In the emergent phase of major burns, damaged cells release potassium, causing hyperkalemia that can trigger fatal arrhythmias, so potassium is the most important value to monitor early; WBC becomes key later for infection.",
+  "xa": "في بداية الحروق الكبيرة يرتفع البوتاسيوم (Hyperkalemia) وهو أخطر قيمة نراقبها."
+ },
+ "7256": {
+  "x": "Kussmaul respirations, fruity breath, nausea, vomiting and abdominal pain in type 1 diabetes are classic for diabetic ketoacidosis; HHS occurs mainly in type 2 without significant ketosis.",
+  "xa": "تنفس كوسماول ورائحة فواكه عند مريض السكري النوع الأول = DKA."
+ },
+ "7257": {
+  "x": "Ventricular tachycardia appears as a rapid, regular wide-QRS tachycardia without normal P waves because impulses originate in the ventricles.",
+  "xa": "Ventricular tachycardia تظهر كتسارع مع QRS عريض."
+ },
+ "7258": {
+  "x": "Metabolic alkalosis is defined by high pH with high bicarbonate.",
+  "xa": "Metabolic alkalosis = pH مرتفع وHCO₃ مرتفع."
+ },
+ "7259": {
+  "x": "A pulseless patient without a DNR order must receive CPR immediately (call for help and start compressions); any delay worsens survival.",
+  "xa": "مريض بدون نبض وما عنده DNR نبدأ CPR فوراً."
+ },
+ "7261": {
+  "x": "High pH with high HCO₃ indicates metabolic alkalosis; the raised PaCO₂ (in kPa) reflects respiratory compensation by hypoventilation.",
+  "xa": "pH مرتفع وHCO₃ مرتفع = Metabolic alkalosis، وارتفاع CO₂ هو تعويض."
+ },
+ "7262": {
+  "x": "When VT appears on the monitor, the nurse first assesses responsiveness and pulse, because pulseless VT needs CPR and defibrillation while VT with a pulse is treated differently.",
+  "xa": "عند ظهور VT أول شي نقيّم وعي المريض والنبض قبل أي علاج."
+ },
+ "7263": {
+  "x": "Low pH with elevated PaCO₂ means CO₂ retention from hypoventilation, which is respiratory acidosis.",
+  "xa": "pH منخفض وCO₂ مرتفع = Respiratory acidosis."
+ },
+ "7264": {
+  "x": "In full compensation the pH returns to the normal range (7.35–7.45) while PaCO₂ and HCO₃ both remain abnormal.",
+  "xa": "التعويض الكامل يعني pH طبيعي مع بقاء CO₂ وHCO₃ غير طبيعية."
+ },
+ "7265": {
+  "x": "A low pH with high CO₂ indicates respiratory acidosis caused by inadequate ventilation.",
+  "xa": "pH منخفض وCO₂ مرتفع = Respiratory acidosis."
+ },
+ "7266": {
+  "x": "A rate of about 170/min with absent P waves and wide QRS (>0.12 s) is ventricular tachycardia; atrial and sinus tachycardias have narrow QRS and visible P waves.",
+  "xa": "نبض سريع بدون P wave مع QRS عريض = Ventricular tachycardia."
+ },
+ "7267": {
+  "x": "Absent P waves, QRS of 0.16 s and a rate near 170/min indicate ventricular tachycardia, since supraventricular rhythms normally have a narrow QRS.",
+  "xa": "QRS عريض وسريع بدون P wave يعني VT."
+ },
+ "7268": {
+  "x": "The fast ventricular rate in VT shortens filling time and lowers cardiac output, causing palpitations, dizziness, hypotension and possibly loss of consciousness.",
+  "xa": "في VT يشعر المريض بخفقان وينخفض نتاج القلب (Cardiac output)."
+ },
+ "7272": {
+  "x": "A CVP well above normal (22 mmHg) reflects increased right-sided volume or pressure, consistent with hypervolemia/fluid overload (or right heart failure); hypovolemia gives a low CVP.",
+  "xa": "CVP مرتفع يدل على زيادة السوائل (Fluid overload)."
+ },
+ "7273": {
+  "x": "Brudzinski's sign (neck flexion causing hip and knee flexion) indicates meningeal irritation, as in meningitis.",
+  "xa": "علامة Brudzinski تدل على التهاب السحايا (Meningitis)."
+ },
+ "7274": {
+  "x": "Postoperative respiratory therapy, including bronchodilators, opens airways and supports diaphragmatic breathing and lung expansion, preventing atelectasis and pneumonia.",
+  "xa": "العلاج التنفسي بعد العملية يحسّن التهوية ويمنع مضاعفات الرئة."
+ },
+ "7275": {
+  "x": "Respiratory depression and confusion after midazolam are treated with its antidote, flumazenil, while supporting the airway and oxygenation; defibrillation and epinephrine are not indicated.",
+  "xa": "ترياق الميدازولام هو Flumazenil."
+ },
+ "7276": {
+  "x": "In a pulseless, unresponsive patient, chaotic low-amplitude irregular waves without identifiable QRS complexes represent fine ventricular fibrillation, which is shockable, unlike asystole (flat line).",
+  "xa": "موجات عشوائية صغيرة بدون QRS عند مريض بدون نبض = Fine VF."
+ },
+ "7277": {
+  "x": "Low pH with high PaCO₂ is respiratory acidosis; the slightly raised HCO₃ (29) shows partial renal compensation, typical in COPD.",
+  "xa": "pH منخفض وCO₂ مرتفع عند مريض COPD = Respiratory acidosis."
+ },
+ "7278": {
+  "x": "Sawtooth flutter waves at about 300 bpm with regular narrow QRS complexes are diagnostic of atrial flutter; atrial fibrillation has irregular fibrillatory waves and an irregular rhythm.",
+  "xa": "موجات منشارية (Sawtooth) = Atrial flutter."
+ },
+ "7279": {
+  "x": "Very high dilute urine output (e.g. 300 mL/h) after trauma, especially head injury, suggests diabetes insipidus from reduced ADH; SIADH and AKI lower urine output.",
+  "xa": "إدرار بول كثير جداً بعد إصابة الرأس يدل على Diabetes insipidus."
+ },
+ "7280": {
+  "x": "Tracheal deviation with severe respiratory distress after trauma indicates tension pneumothorax, which needs immediate needle decompression.",
+  "xa": "انحراف القصبة الهوائية مع ضيق تنفس شديد بعد حادث = Tension pneumothorax."
+ },
+ "7281": {
+  "x": "Neurogenic shock from spinal cord injury causes loss of sympathetic tone, producing hypotension with bradycardia, whereas other shocks cause tachycardia.",
+  "xa": "هبوط الضغط مع بطء النبض بعد إصابة = Neurogenic shock."
+ },
+ "7283": {
+  "x": "Clear fluid from the nose after trauma may be CSF from a basilar skull fracture; testing it for glucose (CSF is glucose-positive) helps confirm it.",
+  "xa": "السائل الشفاف من الأنف بعد حادث نفحصه للجلوكوز لأنه ممكن يكون CSF."
+ },
+ "7284": {
+  "x": "Chest pain and dyspnea with a deviated trachea after trauma indicate tension pneumothorax, where trapped air shifts the mediastinum and compresses the opposite lung and heart.",
+  "xa": "ألم صدر وضيق تنفس مع انحراف القصبة بعد حادث = Tension pneumothorax."
+ },
+ "7285": {
+  "x": "A sudden large positive fluid balance after a bolus suggests fluid retention or overload (or poor renal output) and must be reported; the other findings show a good response.",
+  "xa": "زيادة مفاجئة في توازن السوائل بعد البولس علامة احتباس سوائل لازم نبلّغ عنها."
+ },
+ "7286": {
+  "q": "A trauma patient with suspected neck injury, stridor, and SpO₂ 88% is given a non-rebreather mask. What is the next step?",
+  "x": "With a suspected cervical injury, the airway must be maintained (e.g. jaw thrust) while keeping the cervical spine immobilized; moving the neck or applying traction risks spinal cord damage.",
+  "xa": "مع إصابة الرقبة نفتح مجرى الهواء مع تثبيت الفقرات العنقية (C-spine)."
+ },
+ "7287": {
+  "x": "Acute dyspnea, central cyanosis and SpO₂ 80% are life-threatening, so the patient goes straight to a resuscitation bed with oxygen started immediately.",
+  "xa": "مريض ضيق تنفس وزرقة وتشبع 80% يدخل الإنعاش فوراً ونعطيه أكسجين."
+ },
+ "7288": {
+  "x": "Abnormal ABGs in a ventilated patient are corrected by adjusting ventilator settings (rate, tidal volume, FiO₂, PEEP) per order or protocol.",
+  "xa": "إذا غازات الدم غير طبيعية عند مريض على الجهاز نعدّل إعدادات Ventilator."
+ },
+ "7289": {
+  "x": "The nurse cannot increase sedation beyond the current order, so the patient is monitored closely for safety and comfort until a new order is obtained, while keeping the family informed.",
+  "xa": "ما نزيد جرعة المهدئ بدون أمر طبي، نراقب المريض عن قرب لين يجي أمر جديد."
+ },
+ "7290": {
+  "x": "Tidal volume = 8 mL/kg × 70 kg = 560 mL.",
+  "xa": "الحساب: 8 × 70 = 560 مل."
+ },
+ "7291": {
+  "x": "A ventricular septal defect is an opening in the septum between the right and left ventricles; an atrial septal defect is between the atria.",
+  "xa": "VSD فتحة بين البطينين (Ventricles)."
+ },
+ "7293": {
+  "x": "Suspected intimate partner violence must be assessed privately, so the nurse asks the partner to leave to allow the woman to speak safely.",
+  "xa": "عند الشك في عنف زوجي نقيّم المرأة على انفراد بعيد عن زوجها."
+ },
+ "7294": {
+  "x": "A child who swallowed an unknown substance needs prompt professional assessment in the emergency department; home remedies or activated charcoal without guidance can be harmful.",
+  "xa": "الطفل اللي بلع شي غريب لازم يُحضر للطوارئ فوراً."
+ },
+ "7295": {
+  "x": "In an emergency cesarean, the priority is preparing the patient for surgery and supporting the couple; surgery should not be delayed for paperwork.",
+  "xa": "في القيصرية الطارئة نجهّز المريضة للعملية وندعمها نفسياً بدون تأخير."
+ },
+ "7296": {
+  "x": "Body-image concerns after facial burns are best addressed by encouraging her to express feelings and offering support; false reassurance or changing the subject blocks communication.",
+  "xa": "نشجّع المريضة تعبّر عن مشاعرها وندعمها، بدون طمأنة كاذبة."
+ },
+ "7297": {
+  "x": "The first priority in DKA is IV fluid replacement (normal saline) to correct severe dehydration, followed by insulin infusion once potassium is checked.",
+  "xa": "أول علاج في DKA هو السوائل الوريدية (IV fluids) ثم الإنسولين."
+ },
+ "7298": {
+  "q": "ABG interpretation – case: pH 7.10, PaCO₂ 70 mmHg, HCO₃ 25 mEq/L. What is the interpretation?",
+  "x": "Low pH with high PaCO₂ is respiratory acidosis, and the normal HCO₃ shows no compensation yet, so it is uncompensated.",
+  "xa": "pH منخفض وCO₂ مرتفع وHCO₃ طبيعي = Respiratory acidosis غير معوّض."
+ },
+ "7300": {
+  "q": "Which ABG pattern indicates respiratory acidosis?",
+  "x": "Respiratory acidosis shows low pH with high CO₂ from hypoventilation.",
+  "xa": "Respiratory acidosis = pH منخفض وCO₂ مرتفع."
+ },
+ "7301": {
+  "o": [
+   "Respiratory alkalosis",
+   "Respiratory acidosis",
+   "Metabolic acidosis",
+   "Metabolic alkalosis"
+  ],
+  "x": "pH 7.30 is acidotic and PaCO₂ 55 is high, matching respiratory acidosis; HCO₃ 24 is normal, so it is uncompensated.",
+  "xa": "pH منخفض وCO₂ مرتفع = Respiratory acidosis."
+ },
+ "7302": {
+  "o": [
+   "Metabolic alkalosis",
+   "Respiratory acidosis",
+   "Metabolic acidosis",
+   "Respiratory alkalosis"
+  ],
+  "x": "Low pH with high CO₂ indicates respiratory acidosis due to CO₂ retention.",
+  "xa": "pH منخفض وCO₂ مرتفع = Respiratory acidosis."
+ },
+ "7303": {
+  "x": "pH 7.25 is acidotic, PaCO₂ 55 is high and HCO₃ is normal, so this is (uncompensated) respiratory acidosis.",
+  "xa": "pH منخفض وCO₂ مرتفع = Respiratory acidosis."
+ },
+ "7305": {
+  "x": "Low pH with high pCO₂ is respiratory acidosis, and the normal HCO₃ (24) shows the kidneys have not yet compensated.",
+  "xa": "pH منخفض وCO₂ مرتفع وHCO₃ طبيعي = Respiratory acidosis غير معوّض."
+ },
+ "7306": {
+  "o": [
+   "Combined (mixed) respiratory and metabolic acidosis",
+   "Metabolic acidosis only",
+   "Respiratory alkalosis",
+   "Metabolic alkalosis"
+  ],
+  "x": "The low pH with both a high PaCO₂ (51) and a low HCO₃ (18) means both systems are pushing toward acidosis, so it is a mixed respiratory and metabolic acidosis, not compensation.",
+  "xa": "pH منخفض مع CO₂ مرتفع وHCO₃ منخفض = حماض مختلط تنفسي واستقلابي."
+ },
+ "7307": {
+  "q": "ABG results: pH 7.55, PaCO₂ 45, HCO₃ 40. What is the condition?",
+  "x": "High pH with high HCO₃ is metabolic alkalosis; PaCO₂ is still normal, so it is uncompensated.",
+  "xa": "pH مرتفع وHCO₃ مرتفع = Metabolic alkalosis."
+ },
+ "7308": {
+  "x": "An abnormal pH with PaCO₂ and HCO₃ both normal means no compensation has occurred, so it is uncompensated.",
+  "xa": "pH غير طبيعي وباقي القيم طبيعية = Uncompensated."
+ },
+ "7309": {
+  "x": "pH 7.25 with PaCO₂ 50 and normal HCO₃ indicates respiratory acidosis (uncompensated).",
+  "xa": "pH منخفض وCO₂ مرتفع = Respiratory acidosis."
+ },
+ "7311": {
+  "x": "Low pH with high PCO₂ is respiratory acidosis; the normal HCO₃ shows no renal compensation, so it is uncompensated.",
+  "xa": "HCO₃ طبيعي يعني الحماض التنفسي غير معوّض (Uncompensated)."
+ },
+ "7313": {
+  "q": "An abdominal examination (e.g. when assessing intra-abdominal pressure) includes:",
+  "x": "A complete abdominal assessment includes inspection, palpation and monitoring of vital signs (along with auscultation and percussion), so all listed elements apply.",
+  "xa": "فحص البطن يشمل النظر والجس وقياس العلامات الحيوية."
+ },
+ "7314": {
+  "x": "A fast rate with no visible P waves fits ventricular tachycardia (usually with wide QRS); sinus tachycardia has normal P waves, and atrial fibrillation is distinguished by an irregularly irregular rhythm.",
+  "xa": "نبض سريع بدون P wave (مع QRS عريض) يدل على VT."
+ },
+ "7317": {
+  "x": "After a head injury, neurological status and signs of increased ICP (LOC, pupils, vital sign changes) must be monitored closely.",
+  "xa": "بعد إصابة الرأس نراقب علامات ارتفاع الضغط داخل الجمجمة (ICP)."
+ },
+ "7320": {
+  "x": "Sudden travel away from home with loss of personal identity and memory suggests a dissociative (fugue) disorder, a mental health problem.",
+  "xa": "الهروب من البيت ونسيان الاسم والأهل يدل على مشكلة نفسية (Dissociative fugue)."
+ },
+ "7322": {
+  "q": "An ABG shows a low pH and low HCO₃ with a normal PaCO₂. What is the diagnosis?",
+  "x": "Low pH with low bicarbonate and normal PaCO₂ indicates (uncompensated) metabolic acidosis.",
+  "xa": "pH منخفض وHCO₃ منخفض = Metabolic acidosis."
+ }
+}
