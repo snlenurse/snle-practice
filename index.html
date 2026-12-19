@@ -620,11 +620,16 @@ function resultView() {
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ ${z.back ? 'Back' : z.kind === 'test' ? 'Back to section' : 'Home'}</button></div>
   <div class="big">${z.pct}%</div><p style="text-align:center;margin:0;font-weight:700">${z.right} of ${z.qs.length} correct</p>
   <div class="cheer ar">${msg}</div>
+  ${z.kind === 'test' ? `<div style="display:flex;flex-direction:column;gap:8px;margin:12px 0">${z.t + 1 < TESTS[z.s] ? `<button class="btn" id="nxt" style="background:${SEC[z.s].c}">Next test ▶ Test ${z.t + 2} <span class="ar">(الاختبار اللي بعده)</span></button>` : z.s + 1 < SEC.length ? `<button class="btn" id="nxs" style="background:${SEC[z.s + 1].c}">Next section ▶ ${SEC[z.s + 1].e} ${SEC[z.s + 1].en} <span class="ar">(القسم اللي بعده)</span></button>` : ''}<button class="btn" id="lst" style="background:var(--bg);color:var(--ink);border:2px solid var(--line)">☰ Back to tests list <span class="ar">(الرجوع للقائمة)</span></button></div>` : ''}
   ${good ? ayahHTML(dayNum() + z.pct) : motiveHTML(dayNum() + z.pct)}
   ${z.sim ? `<p class="sub" style="text-align:center">The real SNLE gives a scaled score from 200 to 800 (pass is 500). This simulation shows a simple percentage.</p>` : ''}
   ${z.full ? `<p class="sub" style="text-align:center">By section: ${SEC.map((S, i) => { const k = z.qs.map((q, j) => [q, j]).filter(([q]) => q.s === i); const r = k.filter(([q, j]) => z.ans[j] === q.a).length; return S.e + ' ' + Math.round(r / Math.max(1, k.length) * 100) + '%'; }).join(' · ')}</p>` : ''}
   <h2>Review</h2><div class="list">${z.qs.map((q, k) => `<div class="item"><span>${z.ans[k] === q.a ? '✅' : '❌'}</span><p>${esc(q.q)}<br><span class="sub" style="font-weight:600">Answer: ${'ABCD'[q.a]}. ${esc(q.o[q.a])}</span></p></div>`).join('')}</div>`;
   document.getElementById('bk').onclick = () => go(z.back ? z.back.name : z.kind === 'test' ? 'section' : 'home', z.back || (z.kind === 'test' ? { s: z.s } : {}));
+  const runTest = (s, t) => startQuiz({ kind: 'test', s, t, qs: SECQ[s].slice(t * PER, t * PER + PER), title: `${SEC[s].en} · Test ${t + 1}` });
+  const nx = document.getElementById('nxt'); if (nx) nx.onclick = () => runTest(z.s, z.t + 1);
+  const ns = document.getElementById('nxs'); if (ns) ns.onclick = () => runTest(z.s + 1, 0);
+  const ls = document.getElementById('lst'); if (ls) ls.onclick = () => go('section', { s: z.s });
 }
 
 function simIntro() {
