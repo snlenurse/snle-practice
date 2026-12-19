@@ -1,0 +1,359 @@
+{
+ "9876": {
+  "x": "Signs of limb ischemia are an emergency, so patient safety overrides the physician's request; the nurse must reach another provider (chain of command) immediately rather than wait.",
+  "xa": "نقص التروية في الطرف (limb ischemia) حالة طارئة، فاتصل بطبيب آخر فوراً."
+ },
+ "9877": {
+  "x": "Using patient data for purposes other than care is misuse of information and a breach of confidentiality.",
+  "xa": "استخدام بيانات المريض لغير العلاج يعتبر سوء استخدام (misuse)."
+ },
+ "9879": {
+  "x": "Each user must access records with their own credentials; the nurse logs out and the physician logs in, so access is traceable and secure.",
+  "xa": "لا تشارك حسابك أبداً؛ اخرج من النظام وخلّ الطبيب يدخل بحسابه."
+ },
+ "9881": {
+  "x": "A sharps container is a puncture-resistant box for safe disposal of needles and other sharps to prevent needlestick injuries.",
+  "xa": "حاوية الأدوات الحادة (sharps container) للتخلص من الإبر والأدوات الحادة بأمان."
+ },
+ "9882": {
+  "x": "Crackles after CABG most likely reflect fluid accumulating in the lungs (pulmonary edema) from fluid overload or reduced cardiac function; tamponade causes muffled heart sounds and hypotension rather than crackles.",
+  "xa": "سماع خرخرة (crackles) بعد عملية القلب يدل غالباً على وذمة رئوية (pulmonary edema)."
+ },
+ "9883": {
+  "x": "Fever, edema and declining function of the transplanted organ are classic signs of graft rejection.",
+  "xa": "الحمى والوذمة وضعف العضو المزروع علامات رفض العضو (rejection)."
+ },
+ "9885": {
+  "x": "Moderate variability (6–25 bpm) shows good fetal oxygenation and is reassuring; late decelerations, minimal variability and tachycardia are concerning.",
+  "xa": "التباين المتوسط (moderate variability) في CTG علامة مطمئنة."
+ },
+ "9886": {
+  "x": "Patient information is confidential and cannot be given over the phone to someone whose identity and authorization are not verified.",
+  "xa": "لا تعطِ معلومات المريض بالهاتف بدون إذن، حفاظاً على السرية."
+ },
+ "9887": {
+  "x": "Sensitive results should only be shared through the hospital's secure system to protect confidentiality, not by ordinary text message.",
+  "xa": "النتائج الحساسة تُرسل عبر نظام المستشفى الآمن فقط."
+ },
+ "9888": {
+  "x": "When the patient is stable, the nurse facilitates collaboration by arranging a meeting so both professionals can agree on the plan of care.",
+  "xa": "عند الخلاف بين الفريق والمريض مستقر، رتّب اجتماعاً لمناقشة الخطة."
+ },
+ "9889": {
+  "x": "A dashboard displays key real-time indicators such as bed availability and mortality rates in one visual screen for quick decision-making.",
+  "xa": "الشاشة اللي تعرض مؤشرات مثل الأسرّة والوفيات اسمها لوحة مؤشرات (dashboard)."
+ },
+ "9890": {
+  "x": "Dysuria with yellow-green purulent urethral discharge in men is typical of gonorrhea (Neisseria gonorrhoeae); syphilis causes a painless chancre and herpes causes painful vesicles.",
+  "xa": "الإفرازات الصفراء الخضراء مع حرقان البول عند الرجل تدل على السيلان (gonorrhea).",
+  "o": [
+   "Candida albicans",
+   "Herpes simplex virus",
+   "Treponema pallidum",
+   "Neisseria gonorrhoeae"
+  ]
+ },
+ "9891": {
+  "x": "For a sexually active person, consistent and correct condom use is the most practical way to reduce STI transmission.",
+  "xa": "للشخص النشط جنسياً، الاستخدام المنتظم للواقي (condom) يقي من الأمراض المنقولة جنسياً."
+ },
+ "9892": {
+  "x": "Sharps containers are for needles, blades and other sharp instruments, not general waste.",
+  "xa": "حاوية sharps للإبر والأدوات الحادة فقط."
+ },
+ "9893": {
+  "x": "A sharps container is used to dispose of used needles safely.",
+  "xa": "حاوية sharps للتخلص من الإبر."
+ },
+ "9894": {
+  "x": "The Kardex is a concise summary of the patient's care plan and current orders used for shift handover.",
+  "xa": "الكاردكس (Kardex) ملخص خطة الرعاية المستخدم في تسليم المناوبة."
+ },
+ "9895": {
+  "x": "A goal must be patient-centered and measurable; stating the importance of skin care by discharge is a short-term patient goal, while a turning schedule is a nursing intervention and 30 days is long-term.",
+  "xa": "الهدف يكون عن المريض وقابل للقياس؛ الجدول الزمني القصير مثل 'قبل الخروج' هدف قصير المدى، أما تقليب المريض فهو تدخل تمريضي.",
+  "a": 3
+ },
+ "9896": {
+  "x": "Heavy proteinuria in nephrotic syndrome makes the urine frothy (foamy); gross hematuria is more typical of nephritic syndrome.",
+  "xa": "البول الرغوي (frothy urine) علامة متلازمة الكلاء (nephrotic syndrome) بسبب البروتين."
+ },
+ "9897": {
+  "x": "Repeated pauses in breathing during sleep with waking up gasping are characteristic of obstructive sleep apnea.",
+  "xa": "توقف التنفس أثناء النوم والاستيقاظ مع شهقة = انقطاع النفس الانسدادي (OSA)."
+ },
+ "9898": {
+  "x": "Normal sodium is 135–145 mEq/L; 130 mEq/L is mild hyponatremia (130–134), not severe.",
+  "xa": "الصوديوم 130 يعني نقص صوديوم خفيف (mild hyponatremia).",
+  "o": [
+   "Severe hypernatremia",
+   "Mild hyponatremia",
+   "Normal sodium",
+   "Severe hyperkalemia"
+  ]
+ },
+ "9899": {
+  "x": "Rheumatic fever follows a group A streptococcal throat infection, so a recent history of tonsillitis/sore throat is the key risk factor.",
+  "xa": "الحمى الروماتيزمية تأتي بعد التهاب اللوزتين البكتيري (strep throat).",
+  "a": 1
+ },
+ "9900": {
+  "x": "A healthy stoma is pink-red and moist; a dark purple or black stoma indicates ischemia and must be reported immediately.",
+  "xa": "الفغرة (stoma) البنفسجية الداكنة تعني نقص تروية (ischemia) ويجب الإبلاغ فوراً."
+ },
+ "9901": {
+  "x": "Dark color signals compromised blood supply (necrosis risk), which is the priority over absent stool or minor bleeding.",
+  "xa": "لون الفغرة الداكن هو الأولوية لأنه يدل على نقص التروية."
+ },
+ "9902": {
+  "x": "Vitamin B12 is found almost only in animal products, so strict vegans are at risk of deficiency.",
+  "xa": "النباتي الصارم معرض لنقص فيتامين B12."
+ },
+ "9903": {
+  "x": "B12 deficiency in vegans causes megaloblastic anemia with fatigue.",
+  "xa": "فقر الدم والتعب عند النباتي الصارم غالباً بسبب نقص B12."
+ },
+ "9904": {
+  "x": "B12 deficiency causes anemia plus neurological symptoms such as numbness and poor concentration.",
+  "xa": "التنميل وضعف التركيز مع التعب عند النباتي يدل على نقص B12."
+ },
+ "9906": {
+  "x": "Presenting others' work as one's own without citation is plagiarism.",
+  "xa": "نسخ عمل الآخرين بدون توثيق = سرقة أدبية (plagiarism)."
+ },
+ "9907": {
+  "x": "PRN (as-needed) orders for restraint are not acceptable under restraint standards; each episode needs a time-limited order after face-to-face evaluation, so the nurse should not act on it and should escalate to the supervisor.",
+  "xa": "أوامر التقييد عند اللزوم (PRN restraint) غير مقبولة؛ لا تنفذها وأبلغ المشرف.",
+  "q": "The doctor writes a new PRN restraint order for an aggressive patient. Which nurse response shows correct understanding of the order?",
+  "a": 2
+ },
+ "9911": {
+  "x": "Only an experimental design with manipulation and control can establish cause and effect, so a causal conclusion implies an experimental study.",
+  "xa": "إثبات السبب والنتيجة يحتاج دراسة تجريبية (experimental)."
+ },
+ "9912": {
+  "x": "Measuring exposure and outcome in a population at a single point in time is a cross-sectional study.",
+  "xa": "الدراسة في نقطة زمنية واحدة = cross-sectional."
+ },
+ "9913": {
+  "x": "Following a group over time to see how an exposure relates to an outcome is a cohort study.",
+  "xa": "متابعة مجموعة عبر الزمن = دراسة أترابية (cohort)."
+ },
+ "9914": {
+  "x": "Observing a group over time for the relationship between salt intake and hypertension describes a cohort study.",
+  "xa": "متابعة مجموعة عبر الزمن = cohort."
+ },
+ "9915": {
+  "x": "A cohort study follows participants forward in time to assess outcomes.",
+  "xa": "متابعة المشاركين عبر الزمن = cohort study."
+ },
+ "9916": {
+  "x": "Following participants over time to see who develops disease is a cohort design.",
+  "xa": "متابعة الناس لمعرفة من يصاب بالمرض = cohort."
+ },
+ "9917": {
+  "x": "Deliberately exposing people to toxins causes harm with no benefit, violating beneficence and non-maleficence.",
+  "xa": "تعريض الناس للسموم عمداً ضرر بلا فائدة وهذا غير أخلاقي."
+ },
+ "9918": {
+  "x": "Studying a group over time for the link between salt and blood pressure is a cohort study.",
+  "xa": "متابعة مجموعة عبر الزمن = cohort."
+ },
+ "9919": {
+  "x": "When the researcher examines a relationship without any intervention, the study is observational analytic, not experimental.",
+  "xa": "دراسة العلاقة بدون تدخل = دراسة رصدية تحليلية (observational)."
+ },
+ "9920": {
+  "x": "Following exposed workers to see subsequent health effects is a cohort (exposure-based) study.",
+  "xa": "متابعة العمال المعرضين للمواد لمعرفة الآثار = cohort."
+ },
+ "9921": {
+  "x": "Looking back at existing records to analyze past outcomes is a retrospective study.",
+  "xa": "الرجوع للسجلات السابقة = دراسة استرجاعية (retrospective)."
+ },
+ "9923": {
+  "x": "r = -0.87 is close to -1, a strong negative correlation, and p = 0.003 < 0.05 means it is statistically significant.",
+  "xa": "r = -0.87 علاقة عكسية قوية، و p أقل من 0.05 يعني دالة إحصائياً."
+ },
+ "9924": {
+  "x": "Using existing records to study cases that already happened over a period is a retrospective cohort study.",
+  "xa": "استخدام سجلات حالات سابقة = retrospective cohort."
+ },
+ "9925": {
+  "x": "When one variable rises as the other falls, the relationship is inverse (negative).",
+  "xa": "إذا زاد متغير ونقص الآخر فالعلاقة عكسية (inverse)."
+ },
+ "9926": {
+  "x": "The supervisor's role is to monitor problems, intervene, and ensure corrective action is carried out to protect patients.",
+  "xa": "دور المشرف المتابعة والتدخل وضمان تنفيذ الحل."
+ },
+ "9927": {
+  "x": "Coercive power relies on the ability to punish, such as disciplinary action.",
+  "xa": "سلطة العقاب = coercive power."
+ },
+ "9928": {
+  "x": "Suspected bacterial meningitis requires droplet isolation first to prevent spread; contacts may later get prophylaxis.",
+  "xa": "عند الاشتباه بالتهاب السحايا اعزل المريض أولاً (droplet)."
+ },
+ "9929": {
+  "x": "A competent patient has the right to refuse treatment; the nurse respects this autonomy and continues supportive care.",
+  "xa": "احترم قرار المريض برفض العلاج وقدّم الدعم."
+ },
+ "9930": {
+  "x": "Respecting the patient's wishes and focusing on quality of life honors autonomy in palliative care.",
+  "xa": "احترم رغبة المريض وركّز على جودة حياته."
+ },
+ "9931": {
+  "x": "Signing a DNR is the patient's choice; the nurse respects the refusal and documents it.",
+  "xa": "رفض توقيع DNR حق للمريض؛ احترمه ووثّق."
+ },
+ "9932": {
+  "x": "An S3 can be a normal physiological finding in children, young adults and pregnancy; in older adults it suggests heart failure.",
+  "xa": "صوت القلب الثالث S3 طبيعي عند الأطفال والشباب."
+ },
+ "9933": {
+  "x": "Documenting before performing a procedure is falsification; the nurse must correct it immediately and teach proper documentation.",
+  "xa": "التوثيق قبل تنفيذ الإجراء خطأ ويجب تصحيحه فوراً."
+ },
+ "9934": {
+  "x": "Nurse practitioners are advanced practice nurses who can perform comprehensive assessments, filling provider gaps at night.",
+  "xa": "الممارس الممرض (Nurse Practitioner) يقدر يسوي تقييم طبي شامل."
+ },
+ "9935": {
+  "x": "Positive nitrites and leukocyte esterase indicate a bacterial UTI, treated with antibiotics.",
+  "xa": "النتريت وكريات الدم البيضاء في البول = التهاب بكتيري يعالج بالمضاد الحيوي."
+ },
+ "9936": {
+  "x": "The main aim of a vaccination program is fewer infections, so reduced infection rates is the most significant outcome.",
+  "xa": "أهم نتيجة لبرنامج التطعيم هي انخفاض العدوى."
+ },
+ "9937": {
+  "x": "Legumes such as beans and lentils are rich plant protein sources; rice, apples and lettuce are low in protein.",
+  "xa": "البقوليات (beans, lentils) مصدر جيد للبروتين النباتي."
+ },
+ "9938": {
+  "x": "Red meat is a main source of well-absorbed heme iron, so avoiding it increases the risk of iron deficiency.",
+  "xa": "عدم أكل اللحم الأحمر يزيد خطر نقص الحديد (iron).",
+  "o": [
+   "Vitamin D",
+   "Vitamin C",
+   "Folic acid",
+   "Iron"
+  ]
+ },
+ "9940": {
+  "x": "Lentils are a high-protein legume, unlike rice, apples or cucumber.",
+  "xa": "العدس مصدر غني بالبروتين النباتي."
+ },
+ "9942": {
+  "x": "Absent breath sounds on the right with tracheal shift to the left, distended neck veins and cyanosis indicate a right tension pneumothorax.",
+  "xa": "انحراف القصبة للجهة المعاكسة مع غياب الأصوات = استرواح صدري ضاغط (tension pneumothorax)."
+ },
+ "9943": {
+  "x": "De-escalation is first: approach calmly and explore concerns; restraint is a last resort.",
+  "xa": "مع المريض العدواني ابدأ بالتهدئة والكلام بهدوء، والتقييد آخر حل."
+ },
+ "9944": {
+  "x": "The nurse explains the policy respectfully so the wife understands the restriction while feeling supported.",
+  "xa": "اشرح السياسة باحترام للمرافقة."
+ },
+ "9945": {
+  "x": "Sudden wandering away from home with loss of identity and memory suggests dissociative fugue, which is typically triggered by a traumatic or stressful event.",
+  "xa": "الهروب من البيت مع نسيان الهوية (dissociative fugue) سببه غالباً حدث صادم (trauma).",
+  "a": 0
+ },
+ "9947": {
+  "x": "Abstinence is the only 100% effective way to prevent STIs; condoms reduce but do not eliminate risk, and oral contraceptives give no protection.",
+  "xa": "الامتناع (abstinence) هو الطريقة الوحيدة الفعالة 100% لمنع الأمراض الجنسية.",
+  "a": 1
+ },
+ "9948": {
+  "x": "Voiding before and after intercourse flushes bacteria from the urethra; fluids should be increased and scented products avoided.",
+  "xa": "التبول قبل وبعد الجماع يقلل التهابات المسالك."
+ },
+ "9949": {
+  "x": "At 37 weeks with normal findings the pregnancy is term and uncomplicated, so routine follow-up awaiting spontaneous labor is appropriate.",
+  "xa": "في الأسبوع 37 والوضع طبيعي، تستمر المتابعة حتى الولادة الطبيعية."
+ },
+ "9950": {
+  "x": "Fear of places where escape or help may be difficult, such as crowds and open spaces, is agoraphobia.",
+  "xa": "الخوف من الأماكن المزدحمة والمفتوحة = رهاب الساح (agoraphobia)."
+ },
+ "9951": {
+  "x": "Reducing salt lessens fluid retention and bloating in PMS.",
+  "xa": "تقليل الملح يخفف الانتفاخ في PMS."
+ },
+ "9952": {
+  "x": "Limiting caffeine reduces irritability, breast tenderness and anxiety in PMS.",
+  "xa": "تقليل الكافيين يخفف أعراض PMS."
+ },
+ "9953": {
+  "x": "A cystocele (bladder prolapse into the vagina) commonly causes stress urinary incontinence and incomplete emptying.",
+  "xa": "القيلة المثانية (cystocele) تسبب سلس البول."
+ },
+ "9954": {
+  "x": "After breast cancer treatment with axillary involvement, regular arm exercises are encouraged to restore motion and reduce lymphedema; the arm should be protected from injury and BP/needles, but not left unused.",
+  "xa": "بعد علاج سرطان الثدي، يُشجَّع على تمارين الذراع المصابة بانتظام مع حمايتها من الإصابات.",
+  "a": 1
+ },
+ "9955": {
+  "x": "Untreated chlamydia ascends to the upper genital tract causing pelvic inflammatory disease, which can lead to infertility.",
+  "xa": "الكلاميديا غير المعالجة تسبب التهاب الحوض (PID)."
+ },
+ "9956": {
+  "x": "First assess the amount of bleeding and vital signs, then notify the physician for further management.",
+  "xa": "مع النزيف بعد الإجهاض قيّم النزيف وبلّغ الطبيب أولاً.",
+  "o": [
+   "Start IV fluids",
+   "Evaluate bleeding and notify physician",
+   "Give pain medication",
+   "Take vitals later"
+  ]
+ },
+ "9959": {
+  "x": "Chronic coughing raises abdominal pressure and weakens pelvic floor muscles, causing stress incontinence.",
+  "xa": "الكحة المزمنة تضعف عضلات قاع الحوض (pelvic floor) وتسبب السلس."
+ },
+ "9960": {
+  "x": "Regular aerobic exercise reduces PMS symptoms such as bloating and mood changes.",
+  "xa": "الرياضة المنتظمة تخفف أعراض PMS."
+ },
+ "9962": {
+  "x": "Vitamin C enhances iron absorption, while milk and antacids reduce it.",
+  "xa": "فيتامين C يزيد امتصاص الحديد، والحليب ومضادات الحموضة تقلله."
+ },
+ "9964": {
+  "x": "A competent adult patient gives her own consent for surgery, including cesarean section.",
+  "xa": "المرأة البالغة الواعية توقّع موافقتها بنفسها.",
+  "o": [
+   "Parent",
+   "Husband",
+   "Woman",
+   "Physician"
+  ]
+ },
+ "9965": {
+  "x": "The first step is a private, safe assessment of abuse away from the possible abuser.",
+  "xa": "أول خطوة تقييم خاص وآمن للمرأة بعيداً عن المعتدي."
+ },
+ "9967": {
+  "x": "Cystocele weakens bladder support, so urinary incontinence is the most likely symptom.",
+  "xa": "القيلة المثانية عرضها الأشهر سلس البول."
+ },
+ "9968": {
+  "x": "Weight loss with low TSH indicates hyperthyroidism, where high thyroid hormone suppresses TSH.",
+  "xa": "نقص الوزن مع TSH منخفض = فرط نشاط الغدة الدرقية (hyperthyroidism)."
+ },
+ "9969": {
+  "x": "Many tocolytics, especially beta-agonists like terbutaline, cause maternal tachycardia.",
+  "xa": "أدوية تثبيط الطلق (tocolytics) تسبب تسارع القلب (tachycardia)."
+ },
+ "9970": {
+  "x": "In Saudi Arabia reporting of suspected domestic violence is mandatory, so the nurse informs the patient that the case must be reported while keeping her safe.",
+  "xa": "الإبلاغ عن العنف الأسري إلزامي، فأخبري المريضة بذلك."
+ },
+ "9971": {
+  "x": "Uterine fibroids commonly cause pelvic pain, pressure and heaviness; the other options are not pelvic conditions.",
+  "xa": "الأورام الليفية (fibroids) تسبب ألم وثقل في الحوض."
+ }
+}

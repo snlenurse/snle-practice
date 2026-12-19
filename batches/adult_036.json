@@ -1,0 +1,349 @@
+{
+"10184": {
+"x": "BP of 160/110 or higher with significant proteinuria indicates severe hypertension (severe preeclampsia in pregnancy); 190/95 with +3 protein fits the severe category.",
+"xa": "ضغط عالي جداً مع بروتين +3 في البول = ارتفاع ضغط شديد (severe preeclampsia)."
+},
+"10186": {
+"x": "A cuff that is too large underestimates blood pressure (falsely low), while a cuff that is too small overestimates it (falsely high).",
+"xa": "الكفة الكبيرة تعطي قراءة منخفضة، والصغيرة تعطي قراءة عالية."
+},
+"10188": {
+"x": "Breast milk jaundice starts after the first week of life and can last several weeks; jaundice in the first 24 hours is pathological.",
+"xa": "صفار حليب الأم يظهر بعد الأسبوع الأول وقد يستمر أسابيع."
+},
+"10189": {
+"x": "Breast milk jaundice develops late in the first week (around day 5–7) and can persist for several weeks, unlike pathological jaundice in the first 24 hours.",
+"xa": "صفار حليب الأم يبدأ آخر الأسبوع الأول ويستمر أسابيع."
+},
+"10191": {
+"x": "Breast self-examination is done monthly, ideally a few days after the menstrual period ends.",
+"xa": "فحص الثدي الذاتي يكون شهرياً بعد الدورة بأيام."
+},
+"10192": {
+"x": "Breast self-exam is recommended once a month, about a week after menses when breasts are least tender.",
+"xa": "فحص الثدي الذاتي مرة كل شهر."
+},
+"10193": {
+"x": "The Brodie-Trendelenburg test checks the competence of the saphenous and perforator vein valves in varicose veins.",
+"xa": "اختبار Trendelenburg يستخدم لتقييم الدوالي (varicose veins)."
+},
+"10194": {
+"x": "Burning, tingling and numbness are typical of neuropathic pain caused by nerve damage; visceral pain is dull and poorly localized.",
+"xa": "الحرقان والتنميل علامة الألم العصبي (neuropathic pain)."
+},
+"10196": {
+"a": 0,
+"q": "What is the main laboratory test to monitor for a patient on aspirin?",
+"x": "Aspirin inhibits platelet function, so a CBC (platelet count) and bleeding signs are monitored; PT monitors warfarin, not aspirin.",
+"xa": "الأسبرين يؤثر على الصفائح، فنراقب CBC وليس PT (الخاص بالوارفارين)."
+},
+"10197": {
+"x": "COVID-19 commonly presents with fever, cough, shortness of breath and loss of taste or smell.",
+"xa": "أعراض كورونا: حرارة، كحة، ضيق نفس، وفقدان الشم والتذوق."
+},
+"10198": {
+"x": "Calcium binds many drugs (e.g. iron, levothyroxine, tetracyclines), so it should be taken about 2 hours apart from other medications.",
+"xa": "الكالسيوم يؤخذ بفاصل ساعتين عن الأدوية الأخرى."
+},
+"10200": {
+"a": 3,
+"x": "Captopril (an ACE inhibitor) can cause first-dose/postural hypotension, a dry cough from bradykinin, and hyperkalemia, so all are correct.",
+"xa": "الكابتوبريل يسبب هبوط ضغط، كحة جافة، وارتفاع البوتاسيوم."
+},
+"10203": {
+"x": "Children get otitis media more often because their Eustachian tubes are short, wide and horizontal, letting fluid and bacteria reach the middle ear.",
+"xa": "قناة استاكيوس القصيرة والأفقية عند الأطفال تسبب التهاب الأذن الوسطى."
+},
+"10205": {
+"a": 1,
+"x": "Parenteral nutrition administration sets should be changed every 24 hours because the glucose and lipid-rich solution supports bacterial growth.",
+"xa": "جهاز تسريب التغذية الوريدية TPN يُغيَّر كل 24 ساعة."
+},
+"10207": {
+"x": "Chlamydia is frequently asymptomatic, especially in women, so it often goes undetected until complications such as PID or infertility appear.",
+"xa": "الكلاميديا غالباً بدون أعراض (asymptomatic)."
+},
+"10208": {
+"x": "Chronic bronchitis ('blue bloater') causes a chronic productive cough with hypoxemia and cyanosis.",
+"xa": "التهاب الشعب المزمن: كحة مع بلغم وزرقة (cyanosis)."
+},
+"10209": {
+"x": "Repeated coughing raises intra-abdominal pressure and can cause stress urinary incontinence.",
+"xa": "الكحة المزمنة ترفع ضغط البطن وتسبب سلس البول."
+},
+"10213": {
+"x": "Nail clubbing results from long-standing hypoxia, as in chronic lung disease or cyanotic heart disease.",
+"xa": "تعجّر الأصابع (clubbing) سببه نقص الأكسجين المزمن."
+},
+"10214": {
+"x": "Clubbing is caused by chronic tissue hypoxia, not by acute infection, anemia or dehydration.",
+"xa": "سبب clubbing هو نقص الأكسجين (hypoxia)."
+},
+"10216": {
+"x": "In coarctation of the aorta, the narrowing causes higher blood pressure and strong pulses in the arms, with lower BP and weak pulses in the legs.",
+"xa": "تضيق الأورطي: الضغط في اليدين أعلى من الرجلين."
+},
+"10217": {
+"x": "A cohort study is observational: the researcher follows groups by exposure without assigning any intervention.",
+"xa": "دراسة cohort هي دراسة ملاحظة (observational)."
+},
+"10218": {
+"x": "Collaboration means groups working together and sharing responsibility toward a common goal.",
+"xa": "التعاون يعني العمل معاً لهدف مشترك."
+},
+"10219": {
+"x": "Pneumothorax is air in the pleural space; hemothorax is blood and pleural effusion is fluid.",
+"xa": "تجمع الهواء في غشاء الرئة = pneumothorax."
+},
+"10222": {
+"x": "The high dextrose concentration in TPN commonly causes hyperglycemia, so blood glucose is monitored regularly.",
+"xa": "أشهر مضاعفات TPN ارتفاع السكر (hyperglycemia)."
+},
+"10224": {
+"x": "Some condoms come in flavored varieties, but not all of them.",
+"xa": "بعض الواقيات لها نكهات وليس كلها."
+},
+"10225": {
+"x": "Abdominal organs in the chest compress the lungs and heart and shift the mediastinum, which reduces venous return and cardiac output.",
+"xa": "الفتق الحجابي الخلقي يقلل النتاج القلبي (cardiac output)."
+},
+"10226": {
+"x": "A competent adult patient consents for her own surgery, so the woman herself signs the C-section consent.",
+"xa": "موافقة العملية القيصرية توقعها المريضة نفسها."
+},
+"10227": {
+"x": "Coolness, pallor and swelling at the IV site suggest infiltration, so the infusion must be stopped first.",
+"xa": "برودة مكان الكانيولا تعني تسرب؛ أوقف المحلول فوراً."
+},
+"10228": {
+"x": "After eye drops, the patient closes the eye gently (without squeezing or rubbing) so the drug spreads over the eye.",
+"xa": "بعد قطرة العين أغلق العين بلطف بدون فرك."
+},
+"10229": {
+"x": "Corticosteroids are mainly used to suppress inflammation and immune responses.",
+"xa": "الكورتيزون يقلل الالتهاب."
+},
+"10230": {
+"x": "Cortisone is a glucocorticoid steroid, acting mainly on metabolism and inflammation rather than salt balance.",
+"xa": "الكورتيزون من نوع glucocorticoid."
+},
+"10232": {
+"a": 3,
+"x": "Cranberry juice can help prevent UTIs by reducing bacterial adhesion to the bladder wall, but it does not treat an established infection.",
+"xa": "عصير التوت البري للوقاية من التهاب البول وليس للعلاج."
+},
+"10233": {
+"x": "Cranberry juice acidifies urine and stops bacteria from sticking to the bladder wall, helping prevent UTIs.",
+"xa": "التوت البري يساعد في الوقاية من التهاب المسالك البولية."
+},
+"10234": {
+"x": "Cranberry juice is advised to help prevent urinary tract infections.",
+"xa": "التوت البري يقي من UTI."
+},
+"10236": {
+"x": "The glossopharyngeal (IX) and vagus (X) nerves are tested together through the gag reflex, swallowing and uvula movement.",
+"xa": "العصب 9 و10 نختبرهم بمنعكس التقيؤ والبلع (gag reflex)."
+},
+"10237": {
+"x": "Excess cortisol in Cushing syndrome causes moon face, buffalo hump, weight gain and hypertension.",
+"xa": "من علامات Cushing الوجه القمري (moon face)."
+},
+"10238": {
+"x": "In DKA, ketones (acetone) are exhaled, giving the breath a fruity smell.",
+"xa": "في DKA رائحة النفس فواكه بسبب الكيتونات."
+},
+"10239": {
+"x": "DKA involves ketosis and acidosis, whereas HHS has extreme hyperglycemia and dehydration with little or no ketones.",
+"xa": "DKA فيها كيتونات، وHHS بدون كيتونات."
+},
+"10241": {
+"x": "DPT is given intramuscularly, usually in the anterolateral thigh in infants.",
+"xa": "لقاح DPT يُعطى في العضل (IM)."
+},
+"10242": {
+"x": "DPT protects against diphtheria, pertussis (whooping cough) and tetanus.",
+"xa": "DPT يحمي من الدفتيريا والسعال الديكي والتيتانوس."
+},
+"10243": {
+"x": "An electronic dashboard shows key real-time indicators such as bed occupancy and mortality at a glance.",
+"xa": "لوحة المؤشرات الإلكترونية (dashboard) تعرض الأسرّة الفارغة والوفيات."
+},
+"10244": {
+"q": "Definition of apnea:",
+"x": "Apnea is a temporary pause or stop in breathing.",
+"xa": "Apnea هو توقف التنفس المؤقت."
+},
+"10245": {
+"x": "For informed consent, a qualified interpreter (e.g. a sign-language interpreter) ensures accurate understanding; family members should not interpret.",
+"xa": "لأخذ موافقة مريض أصم نستعين بمترجم مؤهل وليس الأهل."
+},
+"10246": {
+"x": "A DVT clot can break off and travel to the lungs, causing a pulmonary embolism.",
+"xa": "جلطة الساق قد تنتقل للرئة وتسبب pulmonary embolism."
+},
+"10247": {
+"x": "A prospective study follows subjects forward in time to see which outcomes develop.",
+"xa": "الدراسة المستقبلية (prospective) تتابع المشاركين للأمام مع الوقت."
+},
+"10251": {
+"q": "The nurse is giving health education to an elderly patient who asks her to repeat the information many times. What is the most likely cause?",
+"o": [
+"Patient does not care",
+"Patient is confused",
+"Sensory defect",
+"Mental problem"
+],
+"x": "Repeated requests to repeat information in an elderly patient usually point to a sensory deficit, mainly hearing loss, rather than lack of interest.",
+"xa": "المسن الذي يطلب التكرار غالباً عنده ضعف سمع (sensory defect)."
+},
+"10253": {
+"x": "Central diabetes insipidus results from damage to the posterior pituitary, which releases ADH.",
+"xa": "السكري الكاذب سببه إصابة الغدة النخامية الخلفية."
+},
+"10254": {
+"x": "Diabetes insipidus is caused by lack of ADH released from the posterior pituitary.",
+"xa": "DI سببه خلل في النخامية الخلفية (posterior pituitary)."
+},
+"10255": {
+"x": "Without ADH, the kidneys cannot concentrate urine, leading to large volumes of dilute urine and intense thirst.",
+"xa": "DI: كثرة التبول والعطش (polyuria, polydipsia)."
+},
+"10257": {
+"x": "DI results from deficiency of ADH (vasopressin), which is stored and released by the posterior pituitary.",
+"xa": "نقص ADH من النخامية الخلفية يسبب DI."
+},
+"10258": {
+"x": "Diabetes care is multidisciplinary, so pharmacists, social workers and physical therapists all complete the team.",
+"xa": "فريق علاج السكري يشمل الصيدلي والأخصائي الاجتماعي والعلاج الطبيعي."
+},
+"10259": {
+"x": "Type 1 diabetes is caused by autoimmune destruction of pancreatic beta cells that produce insulin.",
+"xa": "السكري النوع الأول سببه تلف خلايا بيتا."
+},
+"10262": {
+"x": "Hyperthyroidism is confirmed by raised T3 and T4 levels, usually with suppressed TSH.",
+"xa": "فرط الغدة الدرقية: ارتفاع T3 و T4."
+},
+"10263": {
+"a": 2,
+"x": "Performing a procedure the same way no matter where, when or by whom is standardization, which reduces variation and errors.",
+"xa": "عمل الإجراء بنفس الطريقة دائماً = التوحيد (standardization)."
+},
+"10267": {
+"x": "A diaphragmatic hernia compresses the heart and lungs, reducing cardiac output.",
+"xa": "الفتق الحجابي يقلل النتاج القلبي (↓ CO)."
+},
+"10268": {
+"x": "A chest X-ray showing bowel loops in the thorax confirms congenital diaphragmatic hernia after birth.",
+"xa": "الفتق الحجابي يُشخّص بأشعة الصدر (X-ray)."
+},
+"10269": {
+"x": "Meconium is the first sticky black stool and should pass within 24 hours; transitional stool follows on days 2–4 as feeding starts.",
+"xa": "العقي (meconium) لازم ينزل خلال أول 24 ساعة."
+},
+"10270": {
+"x": "Diphenhydramine is an antihistamine used to relieve itching and allergic reactions.",
+"xa": "Diphenhydramine مضاد هيستامين لعلاج الحكة."
+},
+"10273": {
+"x": "Suspected abuse must be reported according to policy even when the patient denies it, while respecting the patient's safety and privacy.",
+"xa": "عند الشك بالعنف يجب التبليغ حتى لو أنكر المريض."
+},
+"10274": {
+"x": "For a colleague's error, the first step is to address it privately and remind them of policy, escalating if patient safety is at risk.",
+"xa": "خطأ الطبيب: تكلم معه على انفراد وذكّره بالسياسة أولاً."
+},
+"10276": {
+"o": [
+"Blood pressure",
+"Uterine atony",
+"Blood glucose",
+"Pulse"
+],
+"x": "Methergine causes vasoconstriction and can raise blood pressure, so BP is checked first and the drug is withheld if hypertensive.",
+"xa": "قبل Methergine نقيس الضغط لأنه يرفعه."
+},
+"10279": {
+"x": "Patient care comes first, so the nurse performs the needed blood test, then deals with the unprofessional behavior later.",
+"xa": "نسوي التحليل أولاً لمصلحة المريض ثم نتعامل مع السلوك."
+},
+"10281": {
+"o": [
+"Explain to patient to accept DNR",
+"Ignore patient feelings",
+"Inform the physician and follow hospital policy",
+"Report doctor to authorities"
+],
+"x": "When a competent patient's wishes conflict with a DNR order, the nurse informs the physician and follows hospital policy rather than ignoring or overriding the patient.",
+"xa": "إذا رفض المريض DNR نبلغ الطبيب ونتبع سياسة المستشفى."
+},
+"10282": {
+"x": "Droplet transmission spreads via large respiratory droplets that travel short distances (about 1–2 m) when coughing or sneezing.",
+"xa": "العدوى بالرذاذ تنتقل عبر قطرات تنفسية كبيرة لمسافة قصيرة."
+},
+"10283": {
+"x": "Most duodenal ulcers occur in the first part of the duodenum (duodenal bulb).",
+"xa": "قرحة الاثني عشر غالباً في الجزء الأول (duodenal bulb)."
+},
+"10284": {
+"x": "Swelling, pain and coolness at the IV site indicate infiltration of fluid into surrounding tissue.",
+"xa": "تورم وألم مكان الكانيولا = تسرب (infiltration)."
+},
+"10285": {
+"x": "If resistance or pain is felt during ROM, stop the movement to avoid injuring joints or muscles.",
+"xa": "إذا حسيت مقاومة في تمارين المفاصل توقف فوراً."
+},
+"10286": {
+"x": "Meals should follow the patient's prescribed dietary schedule; a non-fasting patient must not be forced to fast.",
+"xa": "المريض غير الصائم يأكل حسب جدوله الغذائي."
+},
+"10287": {
+"a": 1,
+"x": "After stopping a suspected hemolytic transfusion reaction, keep the vein open with normal saline via new tubing, then notify the doctor.",
+"xa": "بعد إيقاف الدم نعطي normal saline ثم نبلغ الطبيب."
+},
+"10289": {
+"x": "For any transfusion reaction the first action is to stop the transfusion and keep the line open with normal saline, then notify the physician.",
+"xa": "أول إجراء: أوقف نقل الدم وأعطِ normal saline."
+},
+"10290": {
+"x": "Itching and rash suggest an allergic reaction, so the transfusion is stopped first and the patient assessed.",
+"xa": "حكة وطفح أثناء نقل الدم: أوقف النقل أولاً."
+},
+"10291": {
+"x": "Itching, rash and hives during a transfusion indicate an allergic reaction.",
+"xa": "الحكة والطفح أثناء نقل الدم = تفاعل تحسسي."
+},
+"10292": {
+"x": "Low back (flank) pain with chills is a classic sign of an acute hemolytic reaction due to ABO incompatibility.",
+"xa": "ألم أسفل الظهر مع رعشة = تفاعل انحلالي حاد (hemolytic)."
+},
+"10293": {
+"x": "After stopping the blood, the nurse starts normal saline to keep the vein open and maintain blood pressure.",
+"xa": "بعد إيقاف الدم نبدأ normal saline."
+},
+"10294": {
+"x": "Chills and fever may signal a serious reaction, so the transfusion is stopped immediately.",
+"xa": "حرارة ورعشة أثناء نقل الدم: أوقف فوراً."
+},
+"10296": {
+"x": "The nurse should respond assertively and calmly, asking for respectful communication while addressing the patient's need.",
+"xa": "نرد بحزم وهدوء ونطلب الاحترام ونجمع العينة."
+},
+"10297": {
+"x": "Disagreements between colleagues are best handled in a private, respectful discussion.",
+"xa": "الخلاف مع زميلة يُناقش على انفراد."
+},
+"10299": {
+"x": "Confusion and shivering suggest shock or hypothermia, so this patient is the priority over walking patients with minor injuries.",
+"xa": "المريضة المرتبكة والمرتجفة أولوية لاحتمال الصدمة (shock)."
+},
+"10300": {
+"x": "CN XII strength is tested by asking the patient to push the tongue against a tongue depressor.",
+"xa": "العصب 12 نختبر قوته بخافض اللسان (tongue depressor)."
+},
+"10301": {
+"x": "Allergic transfusion reactions cause itching, urticaria and, when severe, wheezing; back pain is hemolytic and distended neck veins indicate overload.",
+"xa": "التفاعل التحسسي: حكة وصفير (wheezing)."
+}
+}

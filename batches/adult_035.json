@@ -1,0 +1,375 @@
+{
+ "10072": {
+  "x": "Fear of dying is an emotional stressor, so the nurse should focus on supporting the patient's coping mechanisms; physical care or nutrition alone does not address the fear.",
+  "xa": "عند خوف المسن من الموت نركّز على دعم طرق التكيّف (coping mechanisms)."
+ },
+ "10073": {
+  "x": "Any patient fall must be reported through an incident report (OVR) while the nurse assesses the patient and continues care; hiding it or only telling a colleague is unsafe and unethical.",
+  "xa": "عند سقوط المريض نكتب تقرير حادث (OVR) ونكمل رعاية المريض.",
+  "q": "An elderly patient fell while under the nurse's care. What should the nurse do?"
+ },
+ "10074": {
+  "x": "Elevated intraocular pressure is the hallmark of glaucoma, which can damage the optic nerve; cataract and macular degeneration do not raise eye pressure.",
+  "xa": "ارتفاع ضغط العين علامة مرض الجلوكوما (glaucoma)."
+ },
+ "10075": {
+  "x": "Keeping the perineal skin clean and dry prevents skin breakdown and infection; catheters raise infection risk, and restricting fluids or sedation are harmful.",
+  "xa": "في سلس البول نحافظ على نظافة وجفاف منطقة العجان لحماية الجلد."
+ },
+ "10076": {
+  "x": "Neglect of a vulnerable older adult requires referral to social services and adult protective resources to ensure ongoing safety and support.",
+  "xa": "المسن المُهمَل نحوّله للخدمات الاجتماعية وجهات الحماية."
+ },
+ "10077": {
+  "x": "Falls are a major risk for older adults living alone, so removing home hazards (loose rugs, clutter, poor lighting) is the priority advice.",
+  "xa": "أهم نصيحة لمسن يعيش وحده: إزالة مصادر الخطر في البيت لمنع السقوط."
+ },
+ "10078": {
+  "x": "Non-slip footwear reduces the risk of falls at home; dim lighting increases falls, and removing all furniture or opening windows does not improve safety.",
+  "xa": "الحذاء المانع للانزلاق يقلل خطر السقوط عند المسن."
+ },
+ "10079": {
+  "x": "Primary adrenal insufficiency (Addison's disease) is most commonly caused by autoimmune destruction of the adrenal cortex.",
+  "xa": "السبب الأشهر لمرض أديسون هو تدمير مناعي ذاتي للغدة الكظرية (autoimmune)."
+ },
+ "10080": {
+  "x": "Jaundice, ascites and fatigue together point to chronic liver failure from cirrhosis; ascites is not typical of acute hepatitis, cholecystitis or pancreatitis.",
+  "xa": "اليرقان مع الاستسقاء (ascites) والتعب يدل على تليّف الكبد (cirrhosis)."
+ },
+ "10081": {
+  "x": "Unexplained bruises in an older adult may indicate abuse, so the nurse must document the findings objectively and report suspected abuse.",
+  "xa": "الكدمات غير المبررة عند المسن: نوثّق ونبلّغ عن شبهة الإساءة."
+ },
+ "10082": {
+  "x": "Restlessness and itching during an infusion suggest a reaction to the fluid or additive, so the nurse should stop the infusion immediately, keep the line open per protocol and notify the physician.",
+  "xa": "حكة وتململ أثناء المحلول الوريدي = نوقف المحلول فوراً ونبلّغ الطبيب.",
+  "o": [
+   "Discontinue the IV infusion immediately",
+   "Slow down the infusion rate and monitor",
+   "Administer an antihistamine and continue the infusion",
+   "Increase the infusion rate to finish the bag"
+  ]
+ },
+ "10083": {
+  "x": "Difficulty breathing when lying flat that is relieved by sitting up on pillows is orthopnea; PND is sudden breathlessness that wakes the patient at night.",
+  "xa": "ضيق النفس عند الاستلقاء والحاجة لعدة وسائد = orthopnea."
+ },
+ "10084": {
+  "x": "Incontinence care focuses on keeping the skin clean and dry to prevent irritation and pressure injury; catheters and fluid restriction are not first-line.",
+  "xa": "رعاية سلس البول: إبقاء المنطقة نظيفة وجافة."
+ },
+ "10085": {
+  "x": "Annual influenza vaccine is recommended for all older adults (along with pneumococcal vaccine), because they are at high risk of complications.",
+  "xa": "المسن يحتاج لقاح الإنفلونزا سنوياً (مع لقاح المكورات الرئوية)."
+ },
+ "10086": {
+  "x": "Skin dimpling (retraction) is a classic sign of a possible malignant mass pulling on breast tissue and must be documented and reported immediately.",
+  "xa": "تنقّر جلد الثدي (dimpling) علامة خطيرة لاحتمال السرطان ويجب توثيقها فوراً.",
+  "q": "An elderly woman comes to the clinic for breast self-examination teaching. Which finding must be documented immediately?"
+ },
+ "10088": {
+  "x": "In primary hyperthyroidism, high T3/T4 suppress the pituitary through negative feedback, so TSH is low.",
+  "xa": "فرط الدرقية: T3/T4 مرتفعة و TSH منخفض."
+ },
+ "10089": {
+  "x": "In primary hypothyroidism, low T3/T4 remove negative feedback so TSH rises; this is the baseline pattern before levothyroxine corrects it.",
+  "xa": "قصور الدرقية: TSH مرتفع و T3/T4 منخفضة."
+ },
+ "10091": {
+  "x": "A collaborative style involves shared decision-making, such as interdisciplinary team discussion during daily rounds, rather than one person deciding alone.",
+  "xa": "الأسلوب التعاوني = نقاش جماعي للفريق مثل جولات المرور اليومية."
+ },
+ "10092": {
+  "x": "A sharps container is a puncture-resistant box for safe disposal of needles and other sharps to prevent needlestick injuries.",
+  "xa": "صندوق الأدوات الحادة (sharps container) للتخلص الآمن من الإبر."
+ },
+ "10093": {
+  "x": "A red, bulging tympanic membrane is the typical finding of acute otitis media (middle ear infection); otitis externa affects the ear canal.",
+  "xa": "طبلة أذن حمراء ومنتفخة = التهاب الأذن الوسطى (otitis media)."
+ },
+ "10094": {
+  "x": "Better outcomes such as lower mortality and readmission rates and higher patient satisfaction indicate improved safety and quality.",
+  "xa": "مؤشر تحسّن الجودة: انخفاض الوفيات وإعادة الدخول وزيادة رضا المرضى."
+ },
+ "10095": {
+  "x": "N95 respirators filter tiny airborne particles and are used for airborne infections such as TB, measles and varicella; surgical masks suffice for droplet spread.",
+  "xa": "قناع N95 للأمراض المنقولة بالهواء مثل السل (TB)."
+ },
+ "10096": {
+  "x": "IRB members should be chosen for their relevant experience and expertise so they can competently review research ethics and protect participants.",
+  "xa": "أعضاء لجنة أخلاقيات البحث (IRB) يُختارون حسب خبرتهم."
+ },
+ "10097": {
+  "x": "Blaming and humiliating a colleague is workplace bullying and should be reported to the supervisor through proper channels.",
+  "xa": "اللوم والإهانة في العمل تنمّر ويُبلّغ عنه للمشرف."
+ },
+ "10098": {
+  "x": "Nurses working in a foreign country most commonly face a language barrier, which affects communication with patients and colleagues; 'isotonic' was an unrelated option.",
+  "xa": "الممرض الأجنبي يواجه غالباً حاجز اللغة (language barrier).",
+  "a": 0,
+  "o": [
+   "Language barrier",
+   "Higher salary only",
+   "Professional isolation",
+   "Technical difficulties"
+  ]
+ },
+ "10100": {
+  "x": "An occupational health wellness program for female employees should address workplace factors that increase injury risk for women, which is directly relevant to their work health.",
+  "xa": "برنامج الصحة المهنية للموظفات يركّز على عوامل خطر الإصابة في بيئة العمل."
+ },
+ "10101": {
+  "x": "Sleep is promoted by a cool, comfortable room, but a cold room causes discomfort and hypothermia risk in older adults, so this statement needs correction; avoiding naps, reading and avoiding caffeine are correct.",
+  "xa": "غرفة باردة جداً غير مناسبة للمسن؛ الأفضل غرفة معتدلة البرودة ومريحة.",
+  "q": "A 72-year-old man has insomnia. Which statement by the patient indicates a need for further teaching?"
+ },
+ "10102": {
+  "x": "Pneumococcal vaccine is recommended for adults 65 and older to prevent pneumonia and invasive pneumococcal disease; rotavirus, BCG and OPV are childhood vaccines.",
+  "xa": "لقاح المكورات الرئوية (pneumococcal) مهم لكبار السن."
+ },
+ "10103": {
+  "x": "Older adults should receive pneumococcal vaccine and yearly influenza vaccine because they are at high risk of severe respiratory infections.",
+  "xa": "لكبار السن: لقاح المكورات الرئوية والإنفلونزا."
+ },
+ "10104": {
+  "x": "Hearing and vision loss make communication and going out difficult, which commonly leads to social isolation in older adults.",
+  "xa": "ضعف السمع والنظر عند المسن يؤدي غالباً للعزلة الاجتماعية."
+ },
+ "10105": {
+  "x": "Functional status describes a person's ability to perform activities of daily living independently.",
+  "xa": "القدرة على أداء الأنشطة اليومية (ADLs) = الحالة الوظيفية (functional status)."
+ },
+ "10106": {
+  "x": "Home health visits allow the nurse to assess barriers at home, support self-care and maintain follow-up for an older adult who misses appointments.",
+  "xa": "المسن الذي يهمل نفسه ومواعيده نحوّله للزيارات المنزلية."
+ },
+ "10107": {
+  "x": "Weight-bearing exercise such as walking puts stress on bone, stimulating osteoblasts and slowing bone loss; swimming, cycling and bed exercises are non-weight-bearing.",
+  "xa": "المشي (تمارين حمل الوزن) يقوي العظام في هشاشة العظام."
+ },
+ "10108": {
+  "x": "The wife is the sole caregiver and is stressed, so the nurse should listen to her feelings and support her to prevent caregiver burnout and allow home death.",
+  "xa": "ندعم الزوجة مقدمة الرعاية ونستمع لمشاعرها لتجنّب الإرهاق."
+ },
+ "10109": {
+  "x": "Needing to sit upright on several pillows to breathe at night is orthopnea, typical of pulmonary edema and heart failure.",
+  "xa": "النوم على عدة وسائد بسبب ضيق النفس = orthopnea."
+ },
+ "10110": {
+  "x": "Leakage with coughing or lifting is stress incontinence, and Kegel exercises strengthen the pelvic floor to reduce it.",
+  "xa": "سلس البول الإجهادي يتحسن بتمارين كيجل (Kegel)."
+ },
+ "10111": {
+  "x": "Breast self-examination is done monthly, ideally at the same time each month, regardless of how long it was skipped.",
+  "xa": "فحص الثدي الذاتي (BSE) يُعمل شهرياً."
+ },
+ "10112": {
+  "x": "A small sample size limits reliability, so the nurse should look for more research evidence before changing practice.",
+  "xa": "عينة البحث الصغيرة = نبحث عن أدلة إضافية قبل التطبيق."
+ },
+ "10113": {
+  "x": "Vitamin A is essential for the retina and corneal health; deficiency causes night blindness and dry eyes (xerophthalmia).",
+  "xa": "فيتامين A مهم لصحة العين ونقصه يسبب جفاف العين والعشى الليلي."
+ },
+ "10114": {
+  "x": "Her false belief that vomiting removes stomach bacteria reflects an altered health perception (how she views and manages her health) in Gordon's patterns.",
+  "xa": "اعتقادها الخاطئ عن فائدة التقيؤ يمثل خللاً في إدراك الصحة (health perception)."
+ },
+ "10116": {
+  "x": "Patient information for research cannot be shared without the patient's informed consent (and ethics approval), even with hospital staff.",
+  "xa": "لا نعطي معلومات المريض لبحث إلا بموافقته."
+ },
+ "10117": {
+  "x": "Anovulation means the ovary does not release an egg during a menstrual cycle.",
+  "xa": "Anovulation تعني عدم حدوث الإباضة."
+ },
+ "10118": {
+  "x": "Filtered apple juice is a clear liquid allowed on a clear liquid diet; orange juice with pulp and milk are full liquids, and soda is usually avoided.",
+  "xa": "عصير التفاح المصفّى من السوائل الصافية (clear liquids).",
+  "q": "Which beverage is allowed on a clear liquid diet?"
+ },
+ "10120": {
+  "x": "Anticipating and avoiding problems or detecting them early to prevent disability describes prevention of health problems.",
+  "xa": "توقّع المشاكل واكتشافها مبكراً لمنع الإعاقة = الوقاية من المشاكل الصحية."
+ },
+ "10122": {
+  "x": "Rovsing's sign is pain felt in the right lower quadrant when the left lower quadrant is pressed, suggesting appendicitis.",
+  "xa": "علامة روفسنغ: ألم في الربع السفلي الأيمن عند الضغط على الأيسر."
+ },
+ "10123": {
+  "x": "CT scan of the abdomen is the most accurate imaging to confirm appendicitis in adults; ultrasound is preferred mainly in children and pregnancy.",
+  "xa": "الأشعة المقطعية (CT) هي الأدق لتأكيد التهاب الزائدة عند البالغين.",
+  "a": 3
+ },
+ "10124": {
+  "x": "The obturator sign is tested by flexing the right hip and knee and internally rotating the hip; pain suggests appendicitis. The psoas sign uses hip extension.",
+  "xa": "فحص ثني الركبة والورك مع التدوير الداخلي = علامة obturator."
+ },
+ "10125": {
+  "x": "Pain in the RLQ when the LLQ is pressed is Rovsing's sign; McBurney's point tenderness is direct RLQ pain.",
+  "xa": "ألم الربع الأيمن عند الضغط على الأيسر = Rovsing's sign."
+ },
+ "10126": {
+  "x": "Among these options, ultrasound is the best non-invasive imaging to confirm appendicitis (CT is the most accurate if available); X-ray and colonoscopy are not used.",
+  "xa": "من الخيارات المتاحة، الألتراساوند يُستخدم لتأكيد التهاب الزائدة."
+ },
+ "10128": {
+  "x": "MS patients benefit from moderate, low-impact exercise such as yoga, swimming and stretching, which improve strength without overheating or fatigue.",
+  "xa": "مريض التصلب اللويحي (MS) يناسبه يوغا وسباحة وتمارين إطالة."
+ },
+ "10133": {
+  "x": "Ascites is most commonly caused by liver cirrhosis due to portal hypertension and low albumin.",
+  "xa": "الاستسقاء (ascites) مرتبط غالباً بتليّف الكبد."
+ },
+ "10135": {
+  "x": "Assessing the ability to perform ADLs is a functional assessment.",
+  "xa": "تقييم القدرة على العناية الذاتية (ADLs) = تقييم وظيفي."
+ },
+ "10136": {
+  "x": "A nursing assistant cannot assess or give medications, so severe pain (8/10) must be reported to the RN promptly.",
+  "xa": "مساعد التمريض يبلّغ الممرضة المسؤولة (RN) عن ألم المريض.",
+  "a": 3
+ },
+ "10137": {
+  "x": "Asthma causes narrowed airways producing high-pitched wheezing, mainly on expiration.",
+  "xa": "صوت الربو هو الصفير (wheezing)."
+ },
+ "10139": {
+  "x": "The DTaP-containing (hexavalent) vaccine dose is given at 6 months in the routine schedule; MMR is at 12 months, BCG at birth and varicella after 1 year.",
+  "xa": "في عمر 6 أشهر يُعطى لقاح DTaP ضمن اللقاح السداسي.",
+  "o": [
+   "MMR",
+   "Varicella",
+   "DTaP",
+   "BCG"
+  ]
+ },
+ "10140": {
+  "x": "Unusual or unexpected events are documented on an incident report, not in the routine shift report or Kardex.",
+  "xa": "الحدث غير المعتاد يُوثّق في تقرير الحادث (incident report)."
+ },
+ "10141": {
+  "x": "The 18-month vaccines are given at 18 months of age as scheduled booster doses.",
+  "xa": "تطعيمات 18 شهراً تُعطى في عمر 18 شهراً."
+ },
+ "10142": {
+  "x": "HPV vaccine is routinely recommended at 11–12 years (it may start at 9), before the onset of sexual activity.",
+  "xa": "لقاح HPV يُعطى روتينياً في عمر 11–12 سنة."
+ },
+ "10144": {
+  "x": "Atherosclerosis commonly narrows the arteries of the lower legs, causing peripheral arterial disease with calf pain (intermittent claudication).",
+  "xa": "تصلب الشرايين يسبب غالباً انسداد شرايين الساق وألم الربلة."
+ },
+ "10146": {
+  "x": "The dorsogluteal site lies near the sciatic nerve, so injections there risk sciatic nerve injury; the vastus lateralis and ventrogluteal sites are safer.",
+  "xa": "الحقن في منطقة الألية الخلفية (dorsogluteal) قد يصيب العصب الوركي (sciatic nerve).",
+  "q": "IM injection into the dorsogluteal site is avoided mainly because of the risk of:",
+  "o": [
+   "Sciatic nerve injury",
+   "Hematoma",
+   "Cellulitis",
+   "Thrombophlebitis"
+  ]
+ },
+ "10147": {
+  "x": "BCG vaccine protects against tuberculosis, especially severe forms in children.",
+  "xa": "لقاح BCG للسل."
+ },
+ "10148": {
+  "x": "BCG is the vaccine given at birth to protect against tuberculosis.",
+  "xa": "لقاح BCG يُعطى للوقاية من السل."
+ },
+ "10149": {
+  "x": "BCG vaccine is used to prevent tuberculosis, particularly TB meningitis in infants.",
+  "xa": "لقاح BCG يمنع السل."
+ },
+ "10152": {
+  "x": "Breast self-examination should be performed monthly, so she should restart monthly BSE.",
+  "xa": "فحص الثدي الذاتي يكون شهرياً.",
+  "q": "An older woman hasn't done breast self-examination (BSE) for 7 years. How often should she do it?",
+  "o": [
+   "Monthly",
+   "Annually",
+   "Quarterly",
+   "Biannually"
+  ]
+ },
+ "10153": {
+  "x": "Maternal hypertension reduces placental blood flow, causing intrauterine growth restriction, prematurity and related respiratory problems.",
+  "xa": "أطفال الأمهات المصابات بالضغط معرضون لتأخر النمو والخداج."
+ },
+ "10154": {
+  "x": "Paronychia is a bacterial infection of the skin fold around the nail; a felon is infection of the fingertip pulp.",
+  "xa": "التهاب الجلد حول الظفر = paronychia."
+ },
+ "10157": {
+  "x": "Beck's triad in cardiac tamponade is hypotension, jugular vein distension and muffled heart sounds.",
+  "xa": "ثلاثي بيك: هبوط الضغط، انتفاخ وريد الرقبة، أصوات قلب مكتومة.",
+  "o": [
+   "Hypotension, jugular vein distension, muffled heart sounds",
+   "Hypertension, tachycardia, fever",
+   "Bradycardia, hyperthermia, edema",
+   "Chest pain, dyspnea, cough"
+  ]
+ },
+ "10158": {
+  "x": "A bed-bound patient is weighed with a hoist (lift) or bed scale; standing and wheelchair scales need the patient to be mobile.",
+  "xa": "المريض طريح الفراش يُوزن بميزان الرافعة (hoist scale)."
+ },
+ "10159": {
+  "x": "The woman should empty her bladder before Leopold maneuvers for comfort and more accurate palpation.",
+  "xa": "قبل مناورات ليوبولد نطلب من المرأة إفراغ المثانة."
+ },
+ "10160": {
+  "x": "Checking for allergies (iodine/contrast, shellfish history) is the priority to prevent anaphylaxis before contrast imaging.",
+  "xa": "قبل الصبغة نسأل عن الحساسية أولاً."
+ },
+ "10162": {
+  "x": "Diuretics can cause electrolyte loss (especially potassium) and affect the kidneys, so potassium and renal function are checked first.",
+  "xa": "قبل المدرّات نفحص البوتاسيوم ووظائف الكلى."
+ },
+ "10164": {
+  "x": "Blood typing and crossmatching are required before any transfusion to prevent hemolytic reactions.",
+  "xa": "قبل نقل الدم لازم فصيلة الدم والتوافق (crossmatch)."
+ },
+ "10166": {
+  "x": "Before starting, the nurse verifies the IV fluid and equipment, including the expiration date, to ensure safety before priming and infusing.",
+  "xa": "قبل تركيب الكانيولا نتأكد من تاريخ انتهاء المحلول."
+ },
+ "10168": {
+  "x": "Locking the bed wheels first prevents the bed from moving and protects the patient and nurse from falls during transfer.",
+  "xa": "قبل نقل المريض من السرير للكرسي نقفل عجلات السرير."
+ },
+ "10170": {
+  "x": "Correct patient identification (using two identifiers such as name and ID) is the most important safety check before venipuncture to prevent sample errors.",
+  "xa": "أهم فحص أمان قبل سحب الدم هو التأكد من هوية المريض.",
+  "a": 0
+ },
+ "10171": {
+  "x": "Alcohol and benzodiazepines are both CNS depressants, and combining them can cause dangerous sedation and respiratory depression.",
+  "xa": "البنزوديازيبينات لا تؤخذ مع الكحول لخطر تثبيط التنفس.",
+  "o": [
+   "Caffeine",
+   "Alcohol",
+   "Food",
+   "Water"
+  ]
+ },
+ "10172": {
+  "x": "Red meat is the richest source of easily absorbed heme iron; dairy actually reduces iron absorption.",
+  "xa": "اللحوم الحمراء أفضل مصدر للحديد في فقر الدم."
+ },
+ "10174": {
+  "x": "When the ED is overcrowded, transferring suitable patients to nearby hospitals keeps care timely; delaying care, closing the ED or mass discharge are unsafe.",
+  "xa": "في ازدحام الطوارئ نحوّل المرضى للمستشفيات القريبة.",
+  "a": 2
+ },
+ "10177": {
+  "x": "Hand hygiene is the single most effective way to prevent healthcare-associated infections.",
+  "xa": "غسل اليدين أهم وسيلة لمنع العدوى."
+ },
+ "10180": {
+  "x": "A mechanical lift safely transfers obese patients and prevents injury to both patient and staff; manual lifting is unsafe.",
+  "xa": "نقل المريض البدين يكون بالرافعة الميكانيكية."
+ }
+}
