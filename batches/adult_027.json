@@ -1,0 +1,347 @@
+{
+ "9295": {
+  "x": "With signs of a transfusion reaction, the first step is to stop the transfusion to limit further exposure to the blood; vital signs, a saline line and notifying the physician come next.",
+  "xa": "أول خطوة عند ردة فعل لنقل الدم: أوقف نقل الدم فوراً."
+ },
+ "9296": {
+  "x": "Chills and dyspnea suggest a transfusion reaction, so the transfusion must be stopped immediately; slowing or continuing exposes the patient to more incompatible blood.",
+  "xa": "القشعريرة وضيق النفس أثناء نقل الدم = أوقف النقل فوراً."
+ },
+ "9297": {
+  "x": "For any suspected transfusion reaction, including allergic signs, the nurse first stops the transfusion, then keeps the IV open with normal saline and gives antihistamines as ordered.",
+  "xa": "عند الحساسية من نقل الدم: أوقف النقل أولاً ثم أعطِ مضاد الهيستامين حسب الأمر."
+ },
+ "9298": {
+  "x": "Itching and rash indicate an allergic transfusion reaction; the first action is to stop the transfusion and then notify the physician and assess the patient.",
+  "xa": "الحكة والطفح أثناء نقل الدم = أوقف النقل أولاً."
+ },
+ "9300": {
+  "x": "When a vesicant extravasates, the infusion must be stopped at once to prevent further tissue damage; then the physician is notified and the specific antidote/compress is applied per protocol.",
+  "xa": "عند تسرب العلاج الكيماوي (extravasation): أوقف التسريب فوراً."
+ },
+ "9301": {
+  "x": "Mannitol is an osmotic diuretic that pulls water out and increases urine output, so prolonged use can cause dehydration and electrolyte loss.",
+  "xa": "المانيتول مدر قوي للبول، واستخدامه الطويل يسبب جفاف (dehydration)."
+ },
+ "9302": {
+  "x": "Prolonged osmotic diuresis with mannitol leads to large fluid losses, making dehydration the most likely complication.",
+  "xa": "أهم مضاعفة للمانيتول على المدى الطويل هي الجفاف."
+ },
+ "9303": {
+  "x": "The heavy diuresis caused by mannitol washes out electrolytes, so potassium (along with sodium) must be monitored closely to detect dangerous imbalances.",
+  "xa": "مع المانيتول راقب الأملاح خاصة البوتاسيوم (potassium)."
+ },
+ "9304": {
+  "x": "Because mannitol causes marked diuresis, the nurse monitors fluid balance (intake, output, weight) to detect dehydration or fluid shifts.",
+  "xa": "مع المانيتول راقب توازن السوائل (intake & output)."
+ },
+ "9305": {
+  "x": "The nebulizer opens airways and loosens secretions first, so chest physiotherapy is done afterward to drain secretions more effectively.",
+  "xa": "العلاج الطبيعي للصدر يكون بعد جلسة البخار (nebulizer)."
+ },
+ "9306": {
+  "x": "Curative care aims to remove the disease and restore health, unlike palliative (comfort), preventive (avoid disease) or rehabilitative (restore function) care.",
+  "xa": "العلاج الذي يهدف للشفاء التام اسمه curative care."
+ },
+ "9307": {
+  "x": "Before any procedure, especially with contrast, the nurse verifies patient identity and confirms informed consent; contrast is only given per order after allergy and kidney checks.",
+  "xa": "قبل الأشعة المقطعية تأكد من هوية المريض والموافقة (consent)."
+ },
+ "9308": {
+  "x": "A contrast-enhanced scan is an invasive procedure with risks, so a signed informed consent must be verified (along with allergy and renal function).",
+  "xa": "قبل الأشعة بالصبغة تأكد من وجود الموافقة الموقّعة (consent)."
+ },
+ "9309": {
+  "x": "A competent patient has the right to refuse; the nurse respects the decision, explores concerns, documents and informs the physician.",
+  "xa": "إذا رفض المريض الإجراء نحترم رفضه ونبلغ الطبيب."
+ },
+ "9311": {
+  "x": "Blood typing and crossmatching are essential to confirm donor–recipient compatibility and prevent a hemolytic reaction.",
+  "xa": "قبل نقل الدم لازم فحص الفصيلة والتوافق (type & crossmatch)."
+ },
+ "9314": {
+  "x": "Spironolactone is a potassium-sparing diuretic, so the patient should avoid potassium-rich foods and potassium-based salt substitutes to prevent hyperkalemia.",
+  "xa": "السبيرونولاكتون يحفظ البوتاسيوم، فتجنب الأطعمة الغنية بالبوتاسيوم وبدائل الملح."
+ },
+ "9315": {
+  "x": "Excess cortisol in Cushing syndrome redistributes fat to the face, producing a moon face; weight gain and hypertension are typical, not loss or hypotension.",
+  "xa": "من علامات كوشينغ الوجه القمري (moon face)."
+ },
+ "9316": {
+  "o": [
+   "Wide pulse pressure",
+   "Dyspnea, fatigue and an S3 gallop (signs of heart failure)",
+   "Bradycardia with flushed skin",
+   "Polyuria"
+  ],
+  "a": 1,
+  "x": "Cardiomyopathy weakens or stiffens the heart muscle and presents with heart-failure signs such as dyspnea, fatigue, edema and an S3 gallop.",
+  "xa": "اعتلال عضلة القلب يظهر بعلامات فشل القلب مثل ضيق النفس وصوت S3."
+ },
+ "9317": {
+  "x": "Homan's sign (calf pain on dorsiflexion) is a classic, though not reliable, sign of DVT; Chvostek suggests hypocalcemia, Kernig meningitis, Murphy cholecystitis.",
+  "xa": "علامة Homan (ألم الساق عند ثني القدم لأعلى) تشير إلى جلطة الساق DVT."
+ },
+ "9318": {
+  "x": "A lumbar puncture obtains CSF for analysis (cells, protein, glucose, culture), which confirms meningitis.",
+  "xa": "تشخيص التهاب السحايا يكون بالبزل القطني (lumbar puncture)."
+ },
+ "9319": {
+  "x": "Hemoglobin electrophoresis identifies HbS and confirms sickle cell disease; the Sickledex is only a screening test.",
+  "xa": "التشخيص المؤكد لفقر الدم المنجلي هو hemoglobin electrophoresis."
+ },
+ "9320": {
+  "x": "A positive Kernig sign (pain/resistance on extending the knee with hip flexed) reflects meningeal irritation and supports meningitis; fever and tachycardia are typical.",
+  "xa": "علامة Kernig الإيجابية تدعم تشخيص التهاب السحايا."
+ },
+ "9321": {
+  "x": "Imaging can show a mass, but only a tissue biopsy confirms whether a tumor is present and malignant.",
+  "xa": "التشخيص المؤكد للورم هو أخذ عينة (biopsy)."
+ },
+ "9322": {
+  "x": "Tonometry measures intraocular pressure, which is raised in glaucoma; ophthalmoscopy and slit lamp examine eye structures.",
+  "xa": "قياس ضغط العين في الجلوكوما يكون بـ tonometry."
+ },
+ "9323": {
+  "x": "Troponin is the most sensitive and specific biomarker of myocardial cell injury, so it is used to confirm myocardial damage.",
+  "xa": "أدق تحليل لإصابة عضلة القلب هو التروبونين (troponin)."
+ },
+ "9324": {
+  "x": "Alcohol adds to the CNS depression of benzodiazepines and can cause dangerous sedation and respiratory depression.",
+  "xa": "مع البنزوديازيبينات يُمنع الكحول لأنه يزيد تثبيط التنفس."
+ },
+ "9325": {
+  "x": "Calcium is best absorbed with vitamin D and should be taken as prescribed, usually in divided doses with food and fluids.",
+  "xa": "الكالسيوم يؤخذ مع فيتامين D وحسب الوصفة."
+ },
+ "9326": {
+  "x": "Vitamin C keeps iron in its ferrous form and increases its absorption from the gut.",
+  "xa": "فيتامين C يزيد امتصاص الحديد."
+ },
+ "9328": {
+  "x": "Prolonged immobility shortens muscles and tendons, causing contractures that prevent full joint extension.",
+  "xa": "عدم الحركة الطويل يسبب تيبس وقصر المفصل (contracture)."
+ },
+ "9329": {
+  "x": "An anxious first-time dialysis patient benefits most from explanation of the procedure and emotional support, which reduces fear and improves cooperation.",
+  "xa": "مريض الغسيل لأول مرة القلق يحتاج شرح ودعم نفسي."
+ },
+ "9330": {
+  "x": "Heat increases fentanyl absorption from the patch and can cause overdose, so heat must be avoided; a cool compress may ease local discomfort.",
+  "xa": "لصقة الفنتانيل: تجنب الحرارة لأنها تزيد امتصاص الدواء."
+ },
+ "9331": {
+  "x": "After brain tumor surgery the priority is neurological assessment (LOC, pupils, motor function) to detect rising ICP or bleeding early.",
+  "xa": "بعد جراحة الدماغ أهم شيء تقييم الوعي والحالة العصبية."
+ },
+ "9332": {
+  "x": "People grieve in different ways; numbness or lack of visible emotion can be a normal early response, so the nurse respects it and stays available.",
+  "xa": "نحترم طريقة المريض في التعامل مع الحزن ولا نجبره على البكاء."
+ },
+ "9333": {
+  "x": "Calmly setting clear limits on the patient's behavior maintains professional boundaries without being punitive.",
+  "xa": "إذا اقترب المريض بشكل مزعج نضع حدود واضحة بهدوء."
+ },
+ "9335": {
+  "x": "Most pacemakers are a contraindication to MRI because the magnetic field can disrupt or damage them, so alternative imaging such as CT or ultrasound is used (unless the device is MRI-conditional).",
+  "xa": "مريض الـ pacemaker لا يعمل MRI غالباً، ونستخدم بديل مثل CT."
+ },
+ "9336": {
+  "x": "Normal saline (0.9% NaCl) is an isotonic solution commonly used for IV fluid replacement.",
+  "xa": "المحلول الملحي العادي (normal saline) يستخدم لتعويض السوائل."
+ },
+ "9337": {
+  "x": "Starting from the patient's usual food habits and involving them in planning makes the diet realistic and improves adherence; rigid or extreme instructions reduce compliance.",
+  "xa": "نبدأ من عادات المريض الغذائية لنزيد التزامه بالحمية."
+ },
+ "9338": {
+  "a": 1,
+  "x": "Redness, warmth and tenderness along the vein are classic signs of phlebitis (vein inflammation); infiltration causes cool, pale swelling.",
+  "xa": "احمرار وحرارة وألم على طول الوريد = التهاب الوريد (phlebitis)."
+ },
+ "9340": {
+  "x": "Isoniazid can cause peripheral neuropathy (prevented with pyridoxine), hepatotoxicity and rashes, so all are possible side effects.",
+  "xa": "الأيزونيازيد يسبب اعتلال الأعصاب وتسمم الكبد وطفح جلدي."
+ },
+ "9341": {
+  "x": "Long-term antipsychotic use can cause tardive dyskinesia, with involuntary repetitive movements; NMS is acute with fever and rigidity.",
+  "xa": "الحركات اللاإرادية بعد استخدام طويل لمضادات الذهان = tardive dyskinesia."
+ },
+ "9343": {
+  "x": "Sudden loss of function such as blindness after severe stress, with normal physical findings, suggests conversion disorder; the symptom is not intentionally produced, unlike malingering.",
+  "xa": "العمى بعد صدمة نفسية مع فحص طبيعي = conversion disorder."
+ },
+ "9344": {
+  "o": [
+   "Restlessness and anxiety",
+   "Severe pain",
+   "Internal bleeding (hemorrhage)",
+   "Infection"
+  ],
+  "a": 2,
+  "x": "Bluish discoloration around the umbilicus (Cullen's sign) indicates retroperitoneal/intra-abdominal bleeding, as in severe pancreatitis, so hemorrhage and shock risk are the priority.",
+  "xa": "الزرقة حول السرة (Cullen's sign) تدل على نزيف داخلي وهو الأولوية."
+ },
+ "9345": {
+  "x": "Severe right lower quadrant pain is the classic presentation of appendicitis; cholecystitis is RUQ and pancreatitis epigastric.",
+  "xa": "ألم شديد أسفل يمين البطن = الزائدة (appendicitis)."
+ },
+ "9346": {
+  "x": "Cirrhosis is chronic liver damage with fibrosis and scarring; Gilbert syndrome is a benign inherited bilirubin disorder without scarring.",
+  "xa": "تليف الكبد (cirrhosis) هو تلف مزمن مع تندب."
+ },
+ "9347": {
+  "x": "Optic neuritis with paresthesias suggests demyelination, so the patient is most likely evaluated for multiple sclerosis.",
+  "xa": "التهاب العصب البصري مع تنميل يشير إلى التصلب المتعدد (MS)."
+ },
+ "9348": {
+  "a": 1,
+  "x": "On the 1+ to 4+ pitting scale, 3+ (about 6 mm) is moderate/deep edema; 4+ is severe.",
+  "xa": "الوذمة +3 تعتبر متوسطة، و +4 شديدة."
+ },
+ "9349": {
+  "x": "Loss of toe movement after an invasive procedure points to peripheral nerve injury, such as damage to the peroneal nerve, rather than fatigue or DVT.",
+  "xa": "عدم القدرة على تحريك أصابع القدم يدل على إصابة عصب طرفي."
+ },
+ "9350": {
+  "x": "Barrel chest results from chronic air trapping and lung hyperinflation, most typical of emphysema.",
+  "xa": "الصدر البرميلي (barrel chest) علامة النفاخ الرئوي (emphysema)."
+ },
+ "9351": {
+  "x": "Strangulation cuts off blood supply to the trapped bowel, causing ischemia and necrosis, so it is a surgical emergency.",
+  "xa": "أخطر مضاعفة للفتق هي الاختناق وانقطاع الدم (strangulation)."
+ },
+ "9352": {
+  "x": "Fever, cough and dyspnea after travel and close contact with an infected person fit a coronavirus infection such as COVID-19.",
+  "xa": "حرارة وكحة وضيق نفس مع سفر ومخالطة = فيروس كورونا."
+ },
+ "9353": {
+  "x": "A smooth red tongue (glossitis) with peripheral numbness is typical of vitamin B12 deficiency, so a B12 level is expected.",
+  "xa": "اللسان الأحمر مع تنميل القدمين = نقص فيتامين B12."
+ },
+ "9354": {
+  "x": "Redness, swelling and discharge suggest infection, so the nurse assesses the wound and manages infection per orders rather than massaging or just covering it.",
+  "xa": "القدم المتورمة مع إفرازات = قيّم وعالج العدوى."
+ },
+ "9357": {
+  "x": "Bright red rectal bleeding comes from the lower GI tract, as in inflammatory bowel disease like Crohn's; gastric ulcers cause melena or hematemesis.",
+  "xa": "الدم الأحمر في البراز يأتي من الأمعاء السفلية مثل مرض كرون."
+ },
+ "9358": {
+  "x": "Rebound tenderness indicates peritoneal irritation and is classic in appendicitis, especially at McBurney's point.",
+  "xa": "ألم الارتداد (rebound tenderness) علامة الزائدة."
+ },
+ "9359": {
+  "x": "RLQ pain on pressing the LLQ is Rovsing's sign, which suggests appendicitis; Murphy's is for cholecystitis and Cullen's for bleeding.",
+  "xa": "ألم أيمن عند الضغط على الأيسر = علامة Rovsing (الزائدة)."
+ },
+ "9361": {
+  "x": "Rheumatoid arthritis typically affects joints symmetrically (bilaterally) with swelling, whereas gout and septic arthritis usually affect one joint.",
+  "xa": "ألم وتورم المفاصل في الجهتين = الروماتويد (rheumatoid arthritis)."
+ },
+ "9362": {
+  "x": "Systolic pressure above 180 mmHg with symptoms such as severe headache is classified as a hypertensive crisis.",
+  "xa": "ضغط فوق 180 مع صداع شديد = أزمة ضغط (hypertensive crisis)."
+ },
+ "9363": {
+  "a": 3,
+  "x": "Brittle, spoon-shaped nails (koilonychia) are a classic sign of iron deficiency anemia.",
+  "xa": "الأظافر الهشة علامة نقص الحديد."
+ },
+ "9364": {
+  "o": [
+   "Muscle strain",
+   "Deep vein thrombosis (DVT)",
+   "Arterial occlusion",
+   "Cellulitis"
+  ],
+  "x": "Unilateral calf pain and swelling are classic signs of DVT, which must be ruled out because of the risk of pulmonary embolism.",
+  "xa": "ألم وتورم الساق = اشتباه جلطة الساق (DVT)."
+ },
+ "9365": {
+  "x": "Troponin is the most specific cardiac marker for MI and stays elevated for days; CK-MB and myoglobin are less specific.",
+  "xa": "أدق تحليل للجلطة القلبية هو التروبونين."
+ },
+ "9366": {
+  "x": "Chronic cough with night sweats and weight loss is the classic triad of tuberculosis.",
+  "xa": "كحة مزمنة وتعرق ليلي ونقص وزن = السل (TB)."
+ },
+ "9367": {
+  "x": "Cavitary lesions on chest X-ray with chronic cough, weight loss and night sweats strongly suggest tuberculosis.",
+  "xa": "تجاويف في أشعة الصدر مع أعراض السل = TB."
+ },
+ "9368": {
+  "x": "Pink frothy sputum with crackles is characteristic of pulmonary edema, where fluid fills the alveoli.",
+  "xa": "بلغم وردي رغوي = وذمة رئوية (pulmonary edema)."
+ },
+ "9370": {
+  "x": "In a dehydrated patient, monitoring intake and output guides fluid replacement and shows whether hydration is improving, which also helps thin respiratory secretions.",
+  "xa": "مع الجفاف راقب السوائل الداخلة والخارجة (I&O)."
+ },
+ "9371": {
+  "x": "Vomiting and diarrhea that lower sodium cause loss of more solute than water, leading to hypotonic dehydration.",
+  "xa": "الإسهال والقيء مع نقص الصوديوم = جفاف منخفض التوتر (hypotonic)."
+ },
+ "9372": {
+  "x": "Dry skin, poor turgor, nausea and dizziness reflect fluid volume deficit (hypovolemia).",
+  "xa": "جفاف الجلد وضعف مرونته ودوخة = نقص حجم السوائل (hypovolemia)."
+ },
+ "9373": {
+  "x": "Barrel chest with dyspnea results from chronic hyperinflation, typical of emphysema.",
+  "xa": "ضيق النفس مع الصدر البرميلي = النفاخ (emphysema)."
+ },
+ "9374": {
+  "x": "For edema from fluid retention, restricting fluid (and sodium) intake reduces fluid volume; diuretics require a physician's order.",
+  "xa": "مع احتباس السوائل نقلل شرب السوائل."
+ },
+ "9375": {
+  "a": 0,
+  "x": "Elevating the edematous area promotes venous return and reduces swelling; giving IV fluids would worsen edema.",
+  "xa": "مع الوذمة نرفع الطرف المصاب لتقليل التورم."
+ },
+ "9376": {
+  "x": "A critical lab value such as severe hyperkalemia can be life-threatening, so the physician must be notified immediately for urgent treatment.",
+  "xa": "القيم الحرجة في التحاليل تُبلغ للطبيب فوراً."
+ },
+ "9378": {
+  "x": "Fever, dry cough, fatigue and diarrhea together are common features of coronavirus infection (COVID-19).",
+  "xa": "حرارة وكحة جافة وتعب وإسهال = كورونا."
+ },
+ "9381": {
+  "x": "Addison disease (adrenal insufficiency) causes fatigue, weight loss and hyperpigmentation due to high ACTH.",
+  "xa": "التعب ونقص الوزن واسمرار الجلد = مرض أديسون (Addison)."
+ },
+ "9383": {
+  "x": "Lack of aldosterone and cortisol in Addison's causes hypotension, hyponatremia and hyperkalemia, and high ACTH causes hyperpigmentation.",
+  "xa": "أديسون: ضغط منخفض، صوديوم منخفض، بوتاسيوم مرتفع، واسمرار الجلد."
+ },
+ "9384": {
+  "x": "Respiratory symptoms combined with notable diarrhea are more typical of COVID-19 than influenza or the common cold.",
+  "xa": "أعراض تنفسية مع إسهال شديد = غالباً COVID-19."
+ },
+ "9385": {
+  "x": "Fever, headache, neck stiffness and a positive Kernig's sign indicate meningeal irritation, typical of meningitis.",
+  "xa": "حرارة وصداع وتيبس الرقبة وعلامة Kernig = التهاب السحايا."
+ },
+ "9386": {
+  "x": "H. pylori infection and stress are major risk factors for peptic ulcer, and hematemesis indicates a bleeding gastric ulcer.",
+  "xa": "جرثومة المعدة مع قيء دموي = قرحة المعدة."
+ },
+ "9388": {
+  "x": "Flank pain and hematuria suggest an obstruction such as a kidney stone, which causes postrenal acute kidney injury.",
+  "xa": "ألم الخاصرة مع دم في البول (حصوة) = فشل كلوي بعد الكلى (postrenal)."
+ },
+ "9389": {
+  "x": "Fluid overload with pulmonary crackles is typical of congestive heart failure, where the failing heart causes fluid to back up into the lungs.",
+  "xa": "زيادة السوائل مع خشخشة الرئة = فشل القلب (CHF)."
+ },
+ "9390": {
+  "x": "Frothy sputum with respiratory distress indicates fluid in the alveoli, i.e., pulmonary edema.",
+  "xa": "بلغم رغوي مع ضيق نفس = وذمة رئوية."
+ },
+ "9392": {
+  "a": 3,
+  "x": "Generalized, widespread edema involving the face, hands and sacrum (anasarca) is the most severe form and is documented as +4.",
+  "xa": "الوذمة العامة في الوجه واليدين والعجز تُسجل +4."
+ }
+}

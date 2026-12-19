@@ -1,0 +1,353 @@
+{
+ "9018": {
+  "x": "Post-dural puncture headache is the most common complication after a lumbar puncture, caused by CSF leaking from the puncture site; it improves when lying flat.",
+  "xa": "أشهر مضاعفة بعد البزل القطني (lumbar puncture) هي الصداع."
+ },
+ "9019": {
+  "x": "Tetany results from low calcium, which increases nerve excitability and causes perioral and fingertip tingling, muscle cramps and hyperactive reflexes, not flaccidity or decreased reflexes.",
+  "xa": "التكزز (tetany) يسبب تنميل حول الفم والأصابع بسبب نقص الكالسيوم."
+ },
+ "9020": {
+  "x": "A baseline CD4 count and viral load are essential before ART to stage the disease and to monitor how well the treatment works.",
+  "xa": "قبل بدء علاج الإيدز نفحص CD4 و viral load."
+ },
+ "9021": {
+  "x": "Small frequent meals, staying upright for about 3 hours after eating and raising the head of the bed reduce reflux; large, fatty or bedtime meals and lying flat worsen it.",
+  "xa": "في الفتق الحجابي: وجبات صغيرة، لا تستلقِ بعد الأكل 3 ساعات، وارفع رأس السرير."
+ },
+ "9022": {
+  "x": "Diabetes insipidus is caused by deficient ADH, which is released from the posterior pituitary gland (or by kidney resistance to ADH).",
+  "xa": "السكري الكاذب (diabetes insipidus) سببه نقص ADH من الغدة النخامية (pituitary)."
+ },
+ "9024": {
+  "a": 3,
+  "x": "Nephrotic syndrome causes heavy proteinuria, hypoalbuminemia, edema and hyperlipidemia, and adults commonly develop hypertension from sodium and fluid retention; bradycardia and abdominal pain are not typical findings.",
+  "xa": "في المتلازمة الكلوية (nephrotic syndrome) نتوقع وذمة وارتفاع ضغط الدم (hypertension)."
+ },
+ "9025": {
+  "x": "Otitis media is a middle-ear infection that typically presents with ear pain, fever and sometimes reduced hearing.",
+  "xa": "التهاب الأذن الوسطى (otitis media) يسبب ألم الأذن وحرارة."
+ },
+ "9026": {
+  "x": "Pancytopenia means low white cells, red cells and platelets, so the patient is at highest risk of infection (neutropenia) and bleeding (thrombocytopenia).",
+  "xa": "نقص كل خلايا الدم (pancytopenia) يزيد خطر العدوى والنزيف."
+ },
+ "9027": {
+  "x": "Paranoid patients feel threatened by closeness, so giving adequate personal space and avoiding touch promotes safety; touching or a closed posture may be seen as a threat.",
+  "xa": "مع مريض الارتياب (paranoia) اترك مسافة شخصية كافية ولا تلمسه."
+ },
+ "9028": {
+  "x": "Renal colic from a ureteral stone causes severe, intermittent, cramping (colicky) pain that radiates from the flank to the groin.",
+  "xa": "المغص الكلوي (renal colic) ألم شديد متقطع على شكل تقلصات."
+ },
+ "9029": {
+  "x": "The nurse should follow policy, clarify what the competent patient actually wants, and involve the physician so the order can be reviewed; the patient's wishes guide the DNR status.",
+  "xa": "إذا اعترض المريض على أمر DNR نوضح رغبته ونتبع سياسة المستشفى."
+ },
+ "9030": {
+  "x": "A trained professional interpreter ensures accurate, confidential communication; family members and gestures risk errors and privacy problems.",
+  "xa": "إذا لم يفهم المريض اللغة نوفر مترجم محترف (interpreter)."
+ },
+ "9031": {
+  "x": "A professional interpreter should be used; children should never translate, and speaking louder or using gestures does not ensure understanding.",
+  "xa": "نستخدم مترجم محترف، ولا نستخدم طفل المريض للترجمة."
+ },
+ "9032": {
+  "a": 2,
+  "x": "A professional interpreter gives accurate and confidential translation; speaking loudly does not help understanding, and family translators may filter information.",
+  "xa": "الصحيح استخدام مترجم محترف (professional interpreter) وليس رفع الصوت."
+ },
+ "9033": {
+  "x": "A professional medical interpreter is the standard for accurate medical communication; family translation, body language or speaking louder are unreliable.",
+  "xa": "الأفضل مترجم طبي محترف."
+ },
+ "9035": {
+  "x": "Arranging a professional interpreter ensures the patient understands care and can give informed consent; gestures, loud speech or family translation are not reliable.",
+  "xa": "إذا لا يفهم المريض العربية نرتب مترجم محترف."
+ },
+ "9036": {
+  "a": 0,
+  "x": "Before a procedure the patient must understand its risks and side effects for informed consent, so the nurse should explain them again (and inform the physician if needed) rather than proceed.",
+  "xa": "إذا لم يفهم المريض الأعراض الجانبية نعيد الشرح قبل الإجراء."
+ },
+ "9037": {
+  "x": "Vitamin B12 is found mainly in animal foods such as meat, eggs and dairy, so people who avoid meat are at risk of B12 deficiency.",
+  "xa": "من لا يأكل اللحوم معرض لنقص فيتامين B12."
+ },
+ "9038": {
+  "x": "Hyperthyroidism raises the metabolic rate, so the patient loses weight despite increased appetite; hypothyroidism causes weight gain.",
+  "xa": "أكل كثير مع نقص الوزن = فرط الغدة الدرقية (hyperthyroidism)."
+ },
+ "9041": {
+  "x": "Head injury can damage the pituitary/hypothalamus and reduce ADH, causing diabetes insipidus with large dilute urine output and excessive thirst; SIADH causes water retention instead.",
+  "xa": "إصابة الرأس مع عطش شديد وتبول كثير = diabetes insipidus."
+ },
+ "9043": {
+  "q": "A patient experiences pain when the abdomen is pressed and then quickly released. What is this sign?",
+  "x": "Rebound tenderness is pain felt when pressure on the abdomen is suddenly released, indicating peritoneal irritation such as in appendicitis.",
+  "xa": "الألم عند رفع اليد بسرعة بعد الضغط = rebound tenderness."
+ },
+ "9044": {
+  "x": "Orthopnea is breathlessness when lying flat that is relieved by sitting up or using several pillows, often seen in heart failure.",
+  "xa": "ضيق النفس عند الاستلقاء والنوم على عدة وسائد = orthopnea."
+ },
+ "9045": {
+  "x": "Anger is a normal reaction to bad news, so the nurse should accept and acknowledge the feelings; false reassurance or changing the subject blocks communication.",
+  "xa": "نتقبل مشاعر غضب المريض بعد الخبر السيئ."
+ },
+ "9046": {
+  "x": "'Tell me more about how you feel' is an open-ended prompt that invites the patient to share freely rather than answer yes or no.",
+  "xa": "عبارة 'أخبرني أكثر عن شعورك' سؤال مفتوح (open-ended)."
+ },
+ "9047": {
+  "x": "Visceral pain comes from internal organs and is deep, dull and poorly localized; somatic pain comes from skin, muscles and bones.",
+  "xa": "الألم العميق في البطن من الأعضاء الداخلية = visceral pain."
+ },
+ "9048": {
+  "x": "In third-degree heart block the atria and ventricles beat independently: regular P waves, a slow regular (often wide) QRS, and no relationship between them.",
+  "xa": "عدم وجود علاقة بين P و QRS = إحصار قلبي كامل (third-degree block)."
+ },
+ "9050": {
+  "a": 3,
+  "x": "After assessing the patient and making them safe, the nurse must notify the physician of any fall even without visible injury, then complete the incident report and add fall-prevention measures.",
+  "xa": "بعد سقوط المريض وتقييمه نبلغ الطبيب حتى لو لا توجد إصابة."
+ },
+ "9051": {
+  "x": "A fall from height with limited movement suggests spinal injury, so the spine must be immobilized first to prevent further cord damage.",
+  "xa": "السقوط من مرتفع مع ضعف الحركة: نثبت العمود الفقري أولاً (spinal immobilization)."
+ },
+ "9052": {
+  "x": "After a fall from a height, spinal injury is assumed, so cervical spine immobilization is done along with the airway as the first action.",
+  "xa": "أول إجراء بعد السقوط من جبل هو تثبيت العمود الفقري."
+ },
+ "9053": {
+  "x": "An unconscious patient after a fall with head trauma must be treated as having a spinal injury, so the spine is immobilized; sitting him up could cause cord damage.",
+  "xa": "مريض فاقد الوعي بعد ضربة رأس: نثبت العمود الفقري ولا نجلسه."
+ },
+ "9055": {
+  "x": "A patient with memory problems needs extra support, so referral to social/support services helps with reminders and follow-up; one-time verbal teaching is not enough.",
+  "xa": "المريض كثير النسيان نحوله لخدمات الدعم الاجتماعي."
+ },
+ "9056": {
+  "x": "Reminders by phone call or text message are a simple, effective way to reduce missed appointments.",
+  "xa": "لتقليل تفويت المواعيد نرسل تذكيرات (اتصال أو رسالة)."
+ },
+ "9057": {
+  "x": "The best first step is to assess the barriers (transport, cost, understanding) and teach why follow-up matters; discharging or ignoring the patient is inappropriate.",
+  "xa": "أولاً نقيّم أسباب تفويت المواعيد ونثقف المريض."
+ },
+ "9059": {
+  "x": "Anuria (no urine output) signals that the transplanted kidney has stopped functioning, which is the most serious sign of acute rejection.",
+  "xa": "انقطاع البول (anuria) بعد زراعة الكلى أخطر علامة للرفض."
+ },
+ "9061": {
+  "x": "A severe post-spinal-tap headache may indicate a CSF leak, so the nurse should notify the physician (while keeping the patient flat and hydrated); a blood patch may be needed.",
+  "xa": "صداع شديد بعد البزل القطني: نبلغ الطبيب."
+ },
+ "9062": {
+  "x": "After an IVP, oral fluids are encouraged to flush the contrast dye out and protect the kidneys; output and allergic reactions are also monitored.",
+  "xa": "بعد IVP نشجع شرب السوائل لطرد الصبغة."
+ },
+ "9063": {
+  "x": "Removal of the sternocleidomastoid (as in radical neck dissection) leaves the carotid artery exposed, so hemorrhage/carotid rupture is the major risk.",
+  "xa": "إزالة عضلة sternocleidomastoid تعرض الشريان السباتي، فالخطر الأكبر النزيف."
+ },
+ "9064": {
+  "x": "Thyroidectomy may damage or remove the parathyroid glands, leading to low PTH and hypocalcemia, which causes tetany.",
+  "xa": "بعد استئصال الغدة الدرقية التكزز سببه نقص الكالسيوم (hypocalcemia)."
+ },
+ "9065": {
+  "x": "Using the JNC 7 classification, 140–159 systolic or 90–99 diastolic is Stage 1 hypertension, so 145/93 is Stage 1.",
+  "xa": "ضغط 145/93 = ارتفاع ضغط مرحلة أولى (Stage 1)."
+ },
+ "9067": {
+  "x": "A high TSH means the pituitary is pushing a failing thyroid gland, which indicates primary hypothyroidism.",
+  "xa": "ارتفاع TSH يدل على قصور الغدة الدرقية (hypothyroidism)."
+ },
+ "9068": {
+  "x": "Type 1 diabetes is an autoimmune destruction of pancreatic beta cells, causing absolute insulin deficiency; insulin resistance is the main problem in type 2.",
+  "xa": "السكري النوع الأول سببه تدمير خلايا بيتا في البنكرياس."
+ },
+ "9070": {
+  "x": "A BMI of 25–29.9 is overweight; 30 or more is obese, so a BMI of 28 is overweight.",
+  "xa": "مؤشر كتلة الجسم 28 = زيادة وزن (overweight)."
+ },
+ "9071": {
+  "x": "Normal CVP is about 2–8 mmHg; 24 mmHg indicates fluid overload or right heart failure, causing JVD, peripheral edema and crackles.",
+  "xa": "CVP مرتفع = زيادة سوائل: انتفاخ أوردة الرقبة ووذمة وخرخرة."
+ },
+ "9072": {
+  "x": "A valid DNR reflects the patient's own decision, so the nurse advocates for patient autonomy and upholds it, while supporting the daughter and involving the physician.",
+  "xa": "نحترم أمر DNR لأنه رغبة المريض حتى لو اعترضت ابنته."
+ },
+ "9073": {
+  "o": [
+   "Prehypertension",
+   "Stage 1 hypertension",
+   "Stage 2 hypertension",
+   "Hypertensive crisis"
+  ],
+  "x": "Using the JNC 7 classification, a reading just above 140/90 (140–159/90–99) is Stage 1 hypertension; Stage 2 starts at 160/100.",
+  "xa": "ضغط فوق 140/90 بقليل = ارتفاع ضغط مرحلة أولى (Stage 1)."
+ },
+ "9074": {
+  "x": "A reading of 145/95 mmHg is above 140/90, which falls in the hypertension range.",
+  "xa": "ضغط 145/95 يعتبر ارتفاع ضغط (hypertension)."
+ },
+ "9075": {
+  "o": [
+   "Mild hypertension",
+   "Moderate hypertension",
+   "Severe hypertension",
+   "Hypertensive crisis"
+  ],
+  "x": "In the mild/moderate/severe classification, readings of 180/110 or higher are severe hypertension; a crisis is usually 180/120 or above or with organ damage.",
+  "xa": "ضغط 196/110 = ارتفاع ضغط شديد (severe hypertension)."
+ },
+ "9077": {
+  "x": "A deviated trachea may indicate tension pneumothorax, a life-threatening emergency, so the physician must be notified immediately.",
+  "xa": "انحراف القصبة الهوائية علامة خطيرة (مثل tension pneumothorax): نبلغ الطبيب فوراً."
+ },
+ "9078": {
+  "x": "High magnesium and high potassium both depress neuromuscular function, causing muscle weakness, reduced deep tendon reflexes and dangerous arrhythmias.",
+  "xa": "ارتفاع المغنيسيوم والبوتاسيوم يسبب ضعف العضلات وضعف المنعكسات واضطراب نظم القلب."
+ },
+ "9079": {
+  "x": "A fruity (acetone) breath odor comes from ketones and is a classic sign of diabetic ketoacidosis.",
+  "xa": "رائحة الفم الفاكهية علامة الحماض الكيتوني السكري (DKA)."
+ },
+ "9080": {
+  "x": "The aortic valve is best heard at the 2nd intercostal space, right sternal border; the pulmonic area is the 2nd left, and the mitral area is the 5th left midclavicular line.",
+  "xa": "صمام الأورطي يُسمع في المسافة الضلعية الثانية يمين القص."
+ },
+ "9081": {
+  "x": "Cardiac output = heart rate × stroke volume = 125 × 88 = 11,000 mL/min (11 L/min).",
+  "xa": "النتاج القلبي = النبض × حجم الضربة = 125 × 88 = 11000 مل/دقيقة."
+ },
+ "9082": {
+  "x": "Hypermagnesemia depresses the nervous system, causing hyporeflexia, bradycardia and respiratory depression, which is the most dangerous complication.",
+  "xa": "ارتفاع المغنيسيوم يسبب تثبيط التنفس (respiratory depression)."
+ },
+ "9083": {
+  "a": 1,
+  "o": [
+   "It reduces stone formation",
+   "It acidifies the urine",
+   "It provides vitamin C",
+   "It increases fluid intake"
+  ],
+  "x": "Cranberry juice acidifies the urine and stops bacteria from sticking to the bladder wall, which helps prevent UTIs and some (alkaline/struvite) stones; it lowers, not raises, urine pH.",
+  "xa": "عصير التوت البري (cranberry) يجعل البول حمضياً ويقلل التهابات البول."
+ },
+ "9084": {
+  "x": "Rheumatic fever can cause rheumatic heart disease, most often scarring the mitral valve (stenosis or regurgitation).",
+  "xa": "الحمى الروماتيزمية تسبب مرض الصمام التاجي (mitral valve)."
+ },
+ "9085": {
+  "x": "Interrupted sutures are commonly used for large lacerations because each stitch is independent, giving secure closure and allowing drainage if one stitch fails.",
+  "xa": "الجروح الكبيرة تُخاط غالباً بغرز منفصلة (interrupted sutures)."
+ },
+ "9086": {
+  "x": "Fever with shivering is treated with an antipyretic to lower the temperature set point; antibiotics are given only when a bacterial cause is confirmed.",
+  "xa": "الحرارة مع الرجفة نعطي خافض حرارة (antipyretic)."
+ },
+ "9087": {
+  "x": "A new stoma must be monitored for color, swelling and bleeding, and abnormalities such as a dark or pale stoma must be reported early.",
+  "xa": "الفغرة الجديدة (stoma) نراقبها ونبلغ عن أي تغير."
+ },
+ "9088": {
+  "x": "MRI uses a strong magnetic field that can disrupt or damage a pacemaker, so it is usually avoided unless the device is MRI-compatible.",
+  "xa": "مريض منظم ضربات القلب (pacemaker) يتجنب الرنين المغناطيسي MRI."
+ },
+ "9089": {
+  "x": "A painless chancre at the site of infection is the hallmark of primary syphilis; rash appears in the secondary stage.",
+  "xa": "القرحة غير المؤلمة (chancre) = الزهري المرحلة الأولى (primary)."
+ },
+ "9090": {
+  "x": "A painless chancre is the typical lesion of primary syphilis, appearing about 3 weeks after exposure.",
+  "xa": "القرحة غير المؤلمة (chancre) تعني الزهري الأولي (primary)."
+ },
+ "9091": {
+  "x": "A partial-thickness loss of the skin (shallow crater or blister) is a Stage 2 pressure ulcer; full-thickness loss is Stage 3 or 4.",
+  "xa": "قرحة بفقدان جزئي للجلد = المرحلة الثانية (Stage 2)."
+ },
+ "9092": {
+  "x": "A penetrating chest wound lets air enter the pleural space (sucking chest wound), causing an open pneumothorax that needs an occlusive dressing.",
+  "xa": "الجرح النافذ في الصدر يسبب استرواح صدري مفتوح (open pneumothorax)."
+ },
+ "9093": {
+  "x": "Infiltration is fluid leaking into tissues, causing swelling, pallor and coolness; redness and warmth suggest phlebitis instead.",
+  "xa": "تسرب المحلول (infiltration): تورم وشحوب وبرودة حول الكانيولا."
+ },
+ "9094": {
+  "x": "A potassium of 7.5 mEq/L is severe hyperkalemia, which can cause fatal arrhythmias such as ventricular fibrillation or cardiac arrest.",
+  "xa": "البوتاسيوم 7.5 خطر لأنه يسبب اضطراب نظم قلب قاتل."
+ },
+ "9095": {
+  "x": "A right-sided stroke often causes left visual field loss and neglect, so objects are placed on the unaffected side where the patient can see them.",
+  "xa": "في الجلطة اليمنى نضع الأغراض في الجهة السليمة."
+ },
+ "9096": {
+  "x": "Each brain hemisphere controls the opposite side, so a right-sided stroke causes left-sided weakness and often left neglect.",
+  "xa": "الجلطة في الجهة اليمنى تسبب ضعف الجهة اليسرى."
+ },
+ "9097": {
+  "x": "A healthy stoma is pink, moist and may be slightly swollen; a dark, dusky or bloody stoma suggests poor blood supply (necrosis) and must be reported.",
+  "xa": "الفغرة الداكنة أو المزرقة (dark stoma) يجب إبلاغ الطبيب فوراً."
+ },
+ "9100": {
+  "x": "A blocked VP shunt raises intracranial pressure, and a decreasing level of consciousness is the most important sign of malfunction.",
+  "xa": "انخفاض الوعي علامة على انسداد الصمام VP shunt."
+ },
+ "9101": {
+  "x": "A pulsating mass near the umbilicus with abdominal pain is the classic sign of an abdominal aortic aneurysm.",
+  "xa": "كتلة نابضة قرب السرة = تمدد الأبهر البطني (AAA)."
+ },
+ "9102": {
+  "x": "An HbA1c target is generally below 7%, so 9% shows poor glucose control over the past 2–3 months.",
+  "xa": "HbA1c بنسبة 9% يعني تحكم ضعيف بالسكر."
+ },
+ "9103": {
+  "x": "Signs of phlebitis require removing the cannula and inserting a new one in a different site, ideally the opposite arm.",
+  "xa": "إذا الكانيولا ملتهبة نزيلها ونركب جديدة في اليد الأخرى."
+ },
+ "9105": {
+  "x": "Avoiding heavy lifting and straining reduces intra-abdominal pressure and prevents the hernia from enlarging or becoming incarcerated.",
+  "xa": "مريض الفتق يتجنب رفع الأشياء الثقيلة."
+ },
+ "9106": {
+  "x": "Hypokalemia causes ventricular irritability with flattened T waves, U waves and irregular rhythms such as PVCs.",
+  "xa": "نقص البوتاسيوم (hypokalemia) يسبب اضطراب نظم القلب وظهور U wave."
+ },
+ "9107": {
+  "x": "Appendicitis causes right lower quadrant pain with rebound tenderness at McBurney's point due to peritoneal irritation.",
+  "xa": "التهاب الزائدة يسبب ألم عند رفع اليد (rebound tenderness)."
+ },
+ "9109": {
+  "x": "Stress such as fasting activates the adrenal cortex to release cortisol, which raises blood glucose through gluconeogenesis.",
+  "xa": "الكورتيزول من استجابة الغدة الكظرية يرفع سكر الدم."
+ },
+ "9110": {
+  "x": "The nurse should first check whether the patient takes the iron correctly (adherence, timing, and avoiding milk, tea or antacids that block absorption).",
+  "xa": "إذا لم يرتفع الهيموجلوبين نتأكد من التزام المريض وطريقة أخذ الحديد."
+ },
+ "9111": {
+  "o": [
+   "Loss of appetite",
+   "Hyperkalemia",
+   "Loss of bowel tone and laxative dependence",
+   "Hypercalcemia"
+  ],
+  "a": 2,
+  "x": "Long-term stimulant laxative use damages colon nerves, causing loss of bowel tone and dependence on laxatives, plus hypokalemia rather than hyperkalemia.",
+  "xa": "الاستخدام الطويل للملينات المنبهة يسبب ضعف الأمعاء والاعتماد على الملين."
+ },
+ "9112": {
+  "x": "Rheumatoid arthritis typically affects small hand joints bilaterally and symmetrically with redness, swelling and tenderness; osteoarthritis is usually asymmetric and not inflamed.",
+  "xa": "ألم مفاصل اليدين في الجهتين مع تورم = التهاب المفاصل الروماتويدي (RA)."
+ },
+ "9113": {
+  "x": "A systolic pressure above 180 mmHg (here 222) is a hypertensive crisis needing urgent treatment.",
+  "xa": "ضغط انقباضي 222 = أزمة ضغط (hypertensive crisis)."
+ }
+}

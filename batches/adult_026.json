@@ -1,0 +1,351 @@
+{
+ "9201": {
+  "x": "As pneumonia resolves, the infection-driven leukocytosis settles, so a WBC count returning to normal is the best sign of recovery. Rising WBC or falling SpO2 would suggest worsening.",
+  "xa": "رجوع كريات الدم البيضاء (WBC) للطبيعي يدل على التحسن من الالتهاب الرئوي."
+ },
+ "9202": {
+  "a": 0,
+  "o": [
+   "Vitamin D",
+   "Vitamin B12",
+   "Vitamin C",
+   "Folate"
+  ],
+  "x": "A patient in a persistent vegetative state is bedbound indoors with no sunlight exposure, so vitamin D deficiency is the main risk. Tube feeding usually supplies the other vitamins.",
+  "xa": "المريض طريح الفراش بدون شمس معرض لنقص فيتامين د (Vitamin D)."
+ },
+ "9203": {
+  "a": 0,
+  "o": [
+   "Reorient the patient and continue monitoring",
+   "Notify physician",
+   "Discharge",
+   "Give food"
+  ],
+  "x": "Temporary disorientation while emerging from anesthesia is common, so the nurse reorients the patient and keeps monitoring. Calling the physician is for worsening or persistent changes; discharge and food are unsafe now.",
+  "xa": "التشوش بعد التخدير شائع: نعيد توجيه المريض (reorient) ونستمر بالمراقبة."
+ },
+ "9204": {
+  "x": "A competent patient has the right to refuse treatment, so the nurse respects the decision and documents it. Pressuring the patient or continuing treatment violates autonomy.",
+  "xa": "نحترم حق المريض في رفض العلاج (autonomy) ونوثق القرار."
+ },
+ "9206": {
+  "x": "Brief disorientation to place after anesthesia is expected during emergence, so the nurse reorients the patient and continues monitoring. It does not need an urgent call, and discharge is premature.",
+  "xa": "التشوش البسيط بعد العملية متوقع: نعيد توجيه المريض ونراقبه."
+ },
+ "9207": {
+  "x": "Severe uncontrolled bleeding can kill within minutes, so stopping the hemorrhage is the priority goal in this trauma patient. Pain relief and infection prevention come later.",
+  "xa": "النزيف الشديد أولوية: نوقف النزيف (control hemorrhage) أولاً."
+ },
+ "9209": {
+  "x": "A dislocated shoulder causes pain, deformity, and loss of normal arm movement, so inability to move the right arm supports the diagnosis. The other findings are normal.",
+  "xa": "خلع الكتف يسبب عدم القدرة على تحريك الذراع."
+ },
+ "9210": {
+  "x": "Stress releases cortisol and catecholamines, which raise blood glucose and heart rate. Warm, flushed, dry skin and hypotension are not typical of the stress response.",
+  "xa": "التوتر يرفع الكورتيزول فيرتفع السكر ويزيد النبض (tachycardia)."
+ },
+ "9211": {
+  "x": "Aldosterone makes the kidneys retain sodium and water, which lowers urine output. It tends to raise, not lower, blood pressure and sodium.",
+  "xa": "الألدوستيرون (aldosterone) يحبس الصوديوم والماء فيقل البول."
+ },
+ "9212": {
+  "x": "All patients, famous or not, have the right to privacy, so the nurse keeps their information strictly confidential. Sharing it with media or colleagues not involved in care is a breach.",
+  "xa": "نحافظ على سرية معلومات المريض (confidentiality) حتى لو كان مشهوراً."
+ },
+ "9213": {
+  "x": "An empty bladder lowers the risk of puncturing it when the peritoneal catheter is inserted, and it makes the patient more comfortable. Peritoneal dialysis does not use vascular access.",
+  "xa": "قبل الغسيل البريتوني (peritoneal dialysis) نطلب من المريض تفريغ المثانة."
+ },
+ "9214": {
+  "x": "During a seizure the nurse turns the patient onto the side to keep the airway clear and protects them from injury. Nothing should be put in the mouth, and the patient should not be restrained.",
+  "xa": "أثناء التشنج: نضع المريض على جنبه ونحميه من الإصابة، ولا نضع شيئاً في فمه."
+ },
+ "9215": {
+  "x": "A professional medical interpreter gives accurate, confidential communication, which is needed for valid consent and a reliable history. Family members and gestures can cause errors.",
+  "xa": "نطلب مترجماً طبياً معتمداً (medical interpreter) للحصول على الموافقة والتاريخ المرضي."
+ },
+ "9217": {
+  "x": "COPD exacerbation typically causes air trapping, worsening dyspnea, and more coughing and sputum, so all of the options apply.",
+  "xa": "تفاقم الانسداد الرئوي (COPD) يسبب احتباس الهواء وضيق النفس والكحة."
+ },
+ "9218": {
+  "x": "Symptomatic bradycardia (HR 48 with dizziness) needs prompt medical evaluation, so the nurse notifies the physician while monitoring the patient. Ignoring it, or giving a drug the nurse is unfamiliar with, is unsafe.",
+  "xa": "بطء النبض مع دوخة (bradycardia) يحتاج إبلاغ الطبيب."
+ },
+ "9219": {
+  "x": "Barbiturates depress the CNS and the respiratory center, so respiratory failure is the most dangerous complication of overdose.",
+  "xa": "جرعة الباربيتورات الزائدة خطرها الأكبر هبوط التنفس (respiratory failure)."
+ },
+ "9220": {
+  "x": "Serum sodium reflects the balance of water to solute, so it rises in dehydration and is a key indicator of hydration status.",
+  "xa": "الصوديوم (Sodium) أهم مؤشر لحالة السوائل والجفاف."
+ },
+ "9221": {
+  "x": "Lack of ADH causes large amounts of dilute urine, intense thirst, and high serum sodium, which is diabetes insipidus. SIADH causes the opposite, and diabetes mellitus causes glycosuria.",
+  "xa": "كثرة البول المخفف والعطش مع ارتفاع الصوديوم = السكري الكاذب (Diabetes insipidus)."
+ },
+ "9222": {
+  "x": "Antithyroid drugs (such as methimazole or PTU) reduce hormone production and control the hypermetabolic state, so giving them is the priority. These patients need a high-calorie diet and tend to have diarrhea, not constipation.",
+  "xa": "في فرط الغدة نعطي أدوية مضادة للغدة الدرقية (anti-thyroid) حسب الوصفة."
+ },
+ "9223": {
+  "x": "Hemodialysis filters out wastes, removes extra fluid, and corrects electrolytes. It replaces kidney function but does not cure kidney disease.",
+  "xa": "الغسيل الدموي (hemodialysis) يزيل السموم والسوائل الزائدة ويوازن الأملاح."
+ },
+ "9224": {
+  "x": "Scoliosis is a sideways (lateral) curve of the spine. Lordosis is an exaggerated inward lumbar curve, and kyphosis is an exaggerated outward thoracic curve.",
+  "xa": "الانحناء الجانبي للعمود الفقري هو الجنف (Scoliosis)."
+ },
+ "9225": {
+  "x": "Drinking plenty of water dilutes the urine and stops stone-forming crystals from building up. Restricting fluid raises the risk.",
+  "xa": "شرب 8–10 أكواب ماء يومياً يقلل حصى الكلى."
+ },
+ "9228": {
+  "q": "A child is brought to the hospital by the mother. What is the first action?",
+  "o": [
+   "Take IV line",
+   "Measure the child’s temperature",
+   "Start medication",
+   "Give fluids"
+  ],
+  "x": "Assessment comes before intervention, so the nurse starts by measuring vital signs such as temperature. IV lines, medication, and fluids need assessment and orders first.",
+  "xa": "التقييم أولاً: نقيس حرارة الطفل قبل أي تدخل."
+ },
+ "9229": {
+  "x": "A comatose patient after an overdose may lose airway reflexes and respiratory drive, so respiratory failure is the priority concern under ABC.",
+  "xa": "في الغيبوبة بعد جرعة زائدة نهتم أولاً بالتنفس (respiratory failure)."
+ },
+ "9230": {
+  "a": 0,
+  "x": "Avoiding the present issues by steering the talk away from current care is resistance. Transference is redirecting feelings about a past person onto the nurse, and regression is going back to earlier developmental behavior.",
+  "xa": "تجنب الحديث عن الوضع الحالي ورفض التركيز = مقاومة (Resistance)."
+ },
+ "9233": {
+  "x": "The nurse explains that conversion disorder involves real symptoms that come from psychological stress, not a physical disease. This corrects the misunderstanding without dismissing the patient.",
+  "xa": "اضطراب التحويل (Conversion) أعراضه حقيقية لكن سببها نفسي وليس عضوياً."
+ },
+ "9234": {
+  "x": "Sitting quietly with the patient (therapeutic silence and presence) shows support and lets the patient share when ready. False reassurance or telling the patient to stop crying shuts down communication.",
+  "xa": "نجلس بهدوء مع المريض ونقدم الدعم (therapeutic presence)."
+ },
+ "9235": {
+  "x": "By the Berlin definition, a PaO2/FiO2 ratio of 100–200 is moderate ARDS. A ratio of 200–300 is mild and ≤100 is severe.",
+  "xa": "نسبة PaO2/FiO2 بين 100 و200 = متلازمة ARDS متوسطة (moderate)."
+ },
+ "9236": {
+  "x": "In acute glomerulonephritis, glomerular inflammation lets blood leak into the urine (hematuria) and lowers filtration, so urine output decreases. Edema and hypertension are also common.",
+  "xa": "التهاب كبيبات الكلى الحاد يسبب دم في البول (hematuria) وقلة البول."
+ },
+ "9237": {
+  "x": "An infection that is present but causes no symptoms is called subclinical (asymptomatic), which is common with chlamydia.",
+  "xa": "العدوى بدون أعراض = عدوى تحت سريرية (Subclinical)."
+ },
+ "9238": {
+  "x": "Excess cortisol causes sodium and water retention, so hypertension is typical of Cushing syndrome. Hypotension and dehydration are seen in Addison disease.",
+  "xa": "كوشينغ (Cushing) يسبب ارتفاع ضغط الدم (Hypertension)."
+ },
+ "9239": {
+  "x": "Raising the affected leg improves venous return and reduces swelling. Massaging the leg can dislodge the clot, and anticoagulants need a prescriber's order.",
+  "xa": "في جلطة الساق (DVT) نرفع الرجل ولا ندلكها أبداً."
+ },
+ "9240": {
+  "x": "Current practice combines anticoagulant therapy with early ambulation once anticoagulation has started, which lowers clot extension and complications. Strict bed rest and fluid restriction increase stasis.",
+  "xa": "علاج DVT: مضادات تخثر (anticoagulants) مع الحركة المبكرة."
+ },
+ "9241": {
+  "x": "Graves' disease causes hyperthyroidism and a high metabolic rate, which leads to weight loss, irritability, and heat intolerance. Weight gain and cold intolerance point to hypothyroidism.",
+  "xa": "مرض جريفز (Graves) يسبب نزول الوزن والعصبية وعدم تحمل الحرارة."
+ },
+ "9242": {
+  "x": "HELLP causes low platelets and a bleeding tendency, so invasive procedures are avoided because of hemorrhage risk. Monitoring BP, labs, and bleeding is appropriate.",
+  "xa": "في متلازمة HELLP الصفائح منخفضة، لذلك نتجنب الإجراءات الجراحية (invasive)."
+ },
+ "9243": {
+  "o": [
+   "CD4 count",
+   "Viral load",
+   "Complete blood count",
+   "HIV antibody titer"
+  ],
+  "x": "The CD4 T-cell count shows how much the immune system has been damaged, and it guides staging and prophylaxis. Viral load measures the amount of virus, not immune status.",
+  "xa": "عدد خلايا CD4 يقيس حالة المناعة عند مريض الإيدز (HIV)."
+ },
+ "9244": {
+  "x": "H. pylori infects the stomach lining and most commonly causes gastritis and peptic ulcers.",
+  "xa": "جرثومة المعدة (H. pylori) تسبب التهاب المعدة (Gastritis) والقرحة."
+ },
+ "9245": {
+  "x": "Vitamin D deficiency reduces bone mineralization, so X-rays show decreased bone density (osteopenia), such as rib and costochondral changes. It does not affect lung tissue.",
+  "xa": "نقص فيتامين د يظهر بالأشعة كنقص كثافة العظام (osteopenia)."
+ },
+ "9246": {
+  "x": "Each hemisphere controls the opposite side of the body, so a right-sided stroke causes left hemiplegia and left visual field loss. Aphasia is linked to left-hemisphere strokes.",
+  "xa": "جلطة النصف الأيمن من الدماغ تسبب شلل الجهة اليسرى."
+ },
+ "9247": {
+  "x": "Atherosclerosis affects arteries, and the coronary arteries are among the most commonly involved, which leads to coronary artery disease. Veins are not affected.",
+  "xa": "تصلب الشرايين يصيب غالباً الشرايين التاجية (Coronary artery)."
+ },
+ "9248": {
+  "x": "Bacterial meningitis is an emergency, and antibiotics should be started immediately, after blood cultures if possible, without waiting for CT or LP. Delay increases mortality.",
+  "xa": "في التهاب السحايا البكتيري نبدأ المضاد الحيوي فوراً."
+ },
+ "9249": {
+  "x": "Chlamydia without symptoms is a subclinical (asymptomatic) infection. It can still be transmitted and cause complications.",
+  "xa": "الكلاميديا بدون أعراض = عدوى تحت سريرية (Subclinical)."
+ },
+ "9251": {
+  "x": "Craniotabes is softening of the skull bones from rickets. It goes with skull changes such as frontal bossing (prominence of the frontal area), not leg swelling or cyanosis.",
+  "xa": "لين عظام الجمجمة (craniotabes) يرتبط بالكساح وبروز الجبهة."
+ },
+ "9252": {
+  "x": "ADH deficiency in diabetes insipidus causes polyuria with very dilute urine (low specific gravity) and extreme thirst. Glycosuria belongs to diabetes mellitus.",
+  "xa": "السكري الكاذب: بول كثير مخفف (low specific gravity) وعطش شديد."
+ },
+ "9253": {
+  "x": "Diverticula usually form in the sigmoid colon, so diverticulitis typically causes left lower quadrant abdominal pain.",
+  "xa": "التهاب الرتوج (diverticulitis) يسبب ألماً في أسفل البطن الأيسر."
+ },
+ "9254": {
+  "x": "Whole grains and soluble fiber help lower LDL cholesterol. Saturated fat, trans fat, and fried or processed foods raise it.",
+  "xa": "الحبوب الكاملة والألياف تخفض الكوليسترول."
+ },
+ "9255": {
+  "x": "Hyperthyroidism speeds up metabolism, which causes weight loss despite a good appetite. Weight gain, cold intolerance, and bradycardia point to hypothyroidism.",
+  "xa": "فرط الغدة الدرقية يسبب نزول الوزن (Weight loss)."
+ },
+ "9256": {
+  "x": "The inferior wall of the left ventricle is usually supplied by the right coronary artery, so an inferior MI points to RCA occlusion. The LAD supplies the anterior wall.",
+  "xa": "احتشاء الجدار السفلي (inferior MI) سببه غالباً الشريان التاجي الأيمن (RCA)."
+ },
+ "9257": {
+  "x": "Vitamin C in orange juice increases iron absorption. Tea, coffee, and milk reduce it.",
+  "xa": "نأخذ الحديد مع عصير البرتقال (Vitamin C) لزيادة الامتصاص."
+ },
+ "9259": {
+  "x": "Left-sided heart failure is failure of the left ventricle to pump effectively, which causes pulmonary congestion.",
+  "xa": "فشل القلب الأيسر يصيب البطين الأيسر (Left ventricle)."
+ },
+ "9260": {
+  "x": "In myopia (nearsightedness), light focuses in front of the retina, so distant objects look blurred and near vision stays clear.",
+  "xa": "قصر النظر (Myopia) يسبب صعوبة رؤية الأشياء البعيدة."
+ },
+ "9261": {
+  "x": "Nephrotic syndrome causes heavy proteinuria and severe edema, including ascites, which can cause abdominal pain or discomfort. Urine output tends to decrease, not increase.",
+  "xa": "المتلازمة الكلوية (nephrotic) تسبب استسقاء وألم في البطن."
+ },
+ "9262": {
+  "x": "Edema and ascites from protein loss in nephrotic syndrome can cause abdominal pain. Severe dehydration and bradycardia are not typical.",
+  "xa": "المتلازمة الكلوية تسبب تورم واستسقاء قد يسبب ألم البطن."
+ },
+ "9263": {
+  "x": "Oliguria means reduced urine output, generally less than 400 mL/day in adults (under 0.5 mL/kg/h). Complete absence of urine is anuria.",
+  "xa": "قلة البول (Oliguria) تعني نقص كمية البول."
+ },
+ "9264": {
+  "x": "Pancytopenia lowers all blood cells: low RBCs cause pallor, and low platelets cause bruising, ecchymosis, and petechial rashes. The other options do not fit.",
+  "xa": "نقص كل خلايا الدم (pancytopenia) يسبب شحوب وكدمات ونزيف تحت الجلد."
+ },
+ "9265": {
+  "x": "Severe, long-standing anemia forces the heart to work harder to deliver oxygen, which can lead to high-output heart failure.",
+  "xa": "فقر الدم الخبيث الشديد قد يسبب فشل القلب (Heart failure)."
+ },
+ "9266": {
+  "x": "Coughing, deep breathing, and good hydration loosen and clear secretions and improve ventilation in pneumonia. Lying flat, restricting fluids, or suppressing cough worsen it.",
+  "xa": "في الالتهاب الرئوي نشجع الكحة والتنفس العميق وشرب السوائل."
+ },
+ "9267": {
+  "x": "High portal pressure, together with low albumin, pushes fluid into the peritoneal cavity, causing ascites.",
+  "xa": "ارتفاع ضغط الوريد البابي يسبب الاستسقاء (Ascites)."
+ },
+ "9268": {
+  "x": "Portal hypertension causes esophageal varices, which can rupture and cause life-threatening bleeding, so the nurse monitors closely for variceal hemorrhage.",
+  "xa": "أخطر مضاعفات ارتفاع الضغط البابي نزيف الدوالي (Variceal bleeding)."
+ },
+ "9269": {
+  "x": "Secondary syphilis causes a generalized rash, often on the palms and soles, with lymphadenopathy. A chancre is the sign of primary syphilis.",
+  "xa": "الزهري الثانوي يسبب طفح جلدي عام وتضخم الغدد اللمفاوية."
+ },
+ "9272": {
+  "x": "Hydration reduces blood viscosity and sickling, and strong analgesia controls vaso-occlusive pain, so both are priorities. Restricting fluids worsens the crisis.",
+  "xa": "في نوبة الأنيميا المنجلية: سوائل ومسكنات للألم."
+ },
+ "9273": {
+  "x": "Anaphylaxis can quickly close the airway, so the nurse secures the airway and gives IM epinephrine at once. Oral antihistamines are too slow.",
+  "xa": "في الحساسية المفرطة (anaphylaxis): نؤمن مجرى الهواء ونعطي الأدرينالين (epinephrine)."
+ },
+ "9274": {
+  "x": "Whole grains are high in fiber, which adds bulk and softens stool. Meat and cheese are low in fiber and can worsen constipation.",
+  "xa": "الحبوب الكاملة غنية بالألياف وتعالج الإمساك."
+ },
+ "9275": {
+  "x": "A conscious hypoglycemic patient needs 15 g of fast-acting carbohydrate (such as juice or glucose tablets) right away. Insulin would worsen hypoglycemia.",
+  "xa": "في هبوط السكر نعطي سكريات سريعة (rapid-acting carbohydrate) فوراً."
+ },
+ "9276": {
+  "x": "Safety comes first, so the patient is placed in a safe environment with close supervision to prevent self-harm. Restraints are a last resort, and leaving the patient alone is dangerous.",
+  "xa": "المريض الذي يهدد بإيذاء نفسه نضعه في مكان آمن تحت المراقبة."
+ },
+ "9277": {
+  "x": "Atropine is an anticholinergic that blocks vagal effects, which increases heart rate and dries secretions.",
+  "xa": "الأتروبين (Atropine) يزيد سرعة القلب ويقلل الإفرازات."
+ },
+ "9278": {
+  "x": "The nurse faces the patient, speaks clearly at a normal pace, and checks hearing and understanding. Shouting distorts speech, and speaking quickly reduces comprehension.",
+  "xa": "مع ضعيف السمع نتكلم بوضوح ونتأكد من فهمه، بدون صراخ."
+ },
+ "9279": {
+  "x": "Keeping the patient supine risks aspiration and airway blockage, so it should be avoided. Protecting the head, timing the seizure, and side-lying positioning are correct.",
+  "xa": "لا نضع مريض التشنج على ظهره (supine) بل على جنبه."
+ },
+ "9280": {
+  "x": "The cerebellum coordinates movement and maintains balance and posture, so damage causes ataxia and poor coordination.",
+  "xa": "المخيخ (Cerebellum) مسؤول عن التوازن وتنسيق الحركة."
+ },
+ "9281": {
+  "x": "Without a DNR order, full resuscitation is required, so the nurse starts chest compressions immediately and calls for help. Delaying causes irreversible brain injury.",
+  "xa": "بدون أمر DNR نبدأ الإنعاش (CPR) فوراً ونطلب المساعدة."
+ },
+ "9282": {
+  "x": "Assertive, supportive communication helps find the reasons for non-compliance and involves the patient in their care. Ignoring or punishing the patient damages trust.",
+  "xa": "مع المريض غير الملتزم نستخدم تواصلاً حازماً وداعماً لفهم الأسباب."
+ },
+ "9285": {
+  "q": "A patient is prescribed 1000 mL of IV fluid to be infused at a rate of 125 mL/hour. How many hours will it take to complete the infusion?",
+  "x": "Time = volume ÷ rate = 1000 mL ÷ 125 mL/h = 8 hours.",
+  "xa": "المدة = 1000 ÷ 125 = 8 ساعات."
+ },
+ "9286": {
+  "x": "Methylergonovine (Methergine) causes vasoconstriction and can raise blood pressure sharply, so BP is monitored, and the drug is withheld if the patient is hypertensive.",
+  "xa": "الميثرجين (Methergine) يرفع الضغط، لذلك نراقب ضغط الدم."
+ },
+ "9287": {
+  "x": "Potassium-sparing diuretics (such as spironolactone) keep potassium in the body, so the nurse monitors for hyperkalemia.",
+  "xa": "مدرات البول الحافظة للبوتاسيوم قد تسبب ارتفاع البوتاسيوم (Hyperkalemia)."
+ },
+ "9288": {
+  "x": "IV intake = 50 mL × 4 = 200 mL, so the remaining allowance = 1400 − 200 = 1200 mL.",
+  "xa": "الباقي = 1400 − (50×4) = 1200 مل."
+ },
+ "9289": {
+  "x": "Atenolol is a beta-blocker that slows the heart, so the nurse checks the apical pulse first and holds the dose if it is below about 60 bpm.",
+  "xa": "قبل الأتينولول (beta-blocker) نقيس النبض."
+ },
+ "9290": {
+  "x": "Barbiturates depress the CNS and respiration, so respiratory status is monitored most closely.",
+  "xa": "الباربيتورات تثبط التنفس، لذلك نراقب التنفس."
+ },
+ "9292": {
+  "x": "Levothyroxine is absorbed best on an empty stomach, so it is taken 30–60 minutes before breakfast. Food reduces its absorption.",
+  "xa": "الليفوثيروكسين يؤخذ على معدة فارغة قبل الفطور بـ 30–60 دقيقة."
+ },
+ "9293": {
+  "x": "Vitamin C in orange juice improves iron absorption. Tea, milk, and antacids interfere with it.",
+  "xa": "الحديد يؤخذ مع عصير البرتقال لا مع الشاي أو الحليب."
+ },
+ "9294": {
+  "x": "Before hanging IV fluid, the nurse checks it against the order for the correct fluid type, expiry date, and integrity, to prevent medication errors and contamination.",
+  "xa": "قبل تركيب المغذي نتأكد من نوع السائل وتاريخ الصلاحية."
+ }
+}

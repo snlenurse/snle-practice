@@ -1,0 +1,349 @@
+{
+ "9115": {
+  "a": 2,
+  "x": "RR 35 with SpO2 88% and chest pain means significant hypoxia, so a non-rebreather mask is used to deliver the highest oxygen concentration (about 60–90%); nasal cannula, simple mask and Venturi give less.",
+  "xa": "نقص الأكسجين الشديد مع ضيق التنفس يحتاج قناع non-rebreather لأعلى تركيز أكسجين."
+ },
+ "9116": {
+  "a": 1,
+  "o": [
+   "Morphine sulfate IV",
+   "Take vital signs",
+   "Start IV",
+   "Skin turgor"
+  ],
+  "x": "The first step with chest pain and diaphoresis is a rapid assessment, starting with vital signs, to guide urgent treatment; IV morphine needs access and an order first, and skin turgor is irrelevant.",
+  "xa": "أول خطوة مع ألم الصدر والتعرق هي قياس العلامات الحيوية (vital signs) للتقييم."
+ },
+ "9117": {
+  "x": "Pain that starts in the chest and spreads down the left arm is described as radiating pain, typical of myocardial ischemia; phantom pain occurs in an amputated limb.",
+  "xa": "الألم اللي يمتد من الصدر للذراع اليسار اسمه ألم منتشر (radiating pain)."
+ },
+ "9118": {
+  "x": "Clear nasal drainage after a spinal/cranial procedure may be CSF leak, which is confirmed by testing it for glucose; the nurse should not ignore it or have the patient blow the nose.",
+  "xa": "السائل الشفاف من الأنف قد يكون CSF، ونتأكد بفحص الجلوكوز فيه."
+ },
+ "9119": {
+  "x": "Constant pain should be treated promptly with the prescribed PRN analgesic and then reassessed; ignoring or delaying relief is inappropriate.",
+  "xa": "الألم المستمر نعالجه بالمسكن الموصوف عند الحاجة (PRN) ونعيد التقييم."
+ },
+ "9120": {
+  "x": "Dark, foul-smelling urine suggests a bacterial urinary tract infection, which is treated with antibacterial agents (antibiotics).",
+  "xa": "البول الغامق كريه الرائحة يدل على التهاب بكتيري (UTI) ويعالج بالمضاد الحيوي."
+ },
+ "9121": {
+  "x": "Islets of Langerhans contain beta cells that make insulin; their destruction causes insulin deficiency and hyperglycemia (type 1 diabetes).",
+  "xa": "تدمير جزر لانجرهانز يوقف الإنسولين فيسبب ارتفاع السكر (hyperglycemia)."
+ },
+ "9123": {
+  "x": "A significant difference in blood pressure between the arms (usually >10–15 mmHg) suggests vascular disease such as subclavian stenosis or aortic dissection and needs evaluation.",
+  "xa": "اختلاف الضغط الواضح بين الذراعين قد يدل على مرض في الأوعية الدموية."
+ },
+ "9124": {
+  "x": "Swallowing depends on coordinated muscle movement controlled by motor nerves, so dysphagia mainly reflects a motor problem; sensory, visual and auditory systems are not primary.",
+  "xa": "صعوبة البلع (dysphagia) مرتبطة بالجهاز الحركي (motor)."
+ },
+ "9125": {
+  "x": "Pink, frothy sputum is the classic sign of acute pulmonary edema as fluid floods the alveoli; low SpO2 is non-specific and pulmonary edema usually causes tachycardia, not bradycardia.",
+  "xa": "البلغم الرغوي (frothy sputum) علامة مميزة لوذمة الرئة الحادة."
+ },
+ "9126": {
+  "x": "Dyspnea means difficulty breathing or shortness of breath; it is a symptom, not chest pain, tachycardia or a measured SpO2 value.",
+  "xa": "Dyspnea يعني صعوبة أو ضيق في التنفس."
+ },
+ "9127": {
+  "x": "Widespread edema involving the face, legs and sacrum indicates severe generalized edema (anasarca), which is graded as the most severe, +4.",
+  "xa": "الوذمة المنتشرة في الوجه والأرجل والعجز تعتبر شديدة (+4)."
+ },
+ "9128": {
+  "x": "Fruity (acetone) breath reflects ketone production from severe hyperglycemia in DKA; hyperglycemia typically causes warm dry skin and tachycardia, not bradycardia.",
+  "xa": "رائحة النفس الفاكهية تدل على ارتفاع السكر مع الكيتونات (DKA)."
+ },
+ "9129": {
+  "x": "High creatinine with small, shrunken kidneys indicates end-stage chronic kidney disease, where renal replacement therapy (dialysis) is the priority; high protein intake would worsen uremia.",
+  "xa": "ارتفاع الكرياتينين مع صغر حجم الكلى يدل على فشل كلوي مزمن نهائي ويحتاج غسيل (dialysis)."
+ },
+ "9130": {
+  "x": "Raised direct (conjugated) bilirubin plus raised alkaline phosphatase points to bile flow obstruction (obstructive jaundice); hemolysis raises indirect bilirubin instead.",
+  "xa": "ارتفاع البيليروبين المباشر و ALP يدل على يرقان انسدادي (obstructive jaundice)."
+ },
+ "9131": {
+  "x": "Excess vitamin D increases calcium absorption and causes hypercalcemia, so dietary calcium should be restricted along with stopping vitamin D supplements.",
+  "xa": "زيادة فيتامين D ترفع الكالسيوم، فنقلل الكالسيوم في الأكل."
+ },
+ "9132": {
+  "x": "Epigastric pain with dyspepsia is most commonly due to gastritis, often caused by H. pylori; appendicitis causes RLQ pain and gallstones RUQ pain.",
+  "xa": "ألم أعلى البطن (epigastric) غالباً من التهاب المعدة بسبب H. pylori."
+ },
+ "9133": {
+  "x": "Hemochromatosis is excessive iron accumulation in organs such as the liver, heart and pancreas; anemia and thalassemia involve hemoglobin problems.",
+  "xa": "تراكم الحديد الزائد في الجسم اسمه Hemochromatosis."
+ },
+ "9134": {
+  "x": "Exophthalmos, tachycardia and heat intolerance are hyperthyroid (Graves) signs, and the life-threatening crisis of uncontrolled hyperthyroidism is thyroid storm; myxedema coma is the hypothyroid crisis.",
+  "xa": "أزمة فرط الغدة الدرقية الخطيرة اسمها Thyroid storm."
+ },
+ "9135": {
+  "x": "Visual symptoms with no organic cause appearing after emotional stress fit conversion disorder, where psychological conflict appears as neurological symptoms.",
+  "xa": "أعراض عصبية بدون سبب عضوي بعد ضغط نفسي = اضطراب تحويلي (conversion disorder)."
+ },
+ "9137": {
+  "x": "Spoon-shaped (koilonychia), brittle nails with fatigue indicate iron deficiency anemia, a nutritional deficiency, so malnutrition is the best choice here.",
+  "xa": "الأظافر الملعقية مع التعب تدل على نقص الحديد بسبب سوء التغذية (malnutrition)."
+ },
+ "9138": {
+  "x": "Easy fatigue with brittle spoon nails (koilonychia) is typical of iron deficiency, which results from poor nutritional intake; vitamin B or E deficiency does not cause koilonychia.",
+  "xa": "الأظافر الملعقية (koilonychia) علامة نقص الحديد الناتج عن سوء التغذية."
+ },
+ "9139": {
+  "x": "Fever, chills, productive rusty sputum, pleuritic chest pain and crackles are classic for bacterial (pneumococcal) pneumonia.",
+  "xa": "البلغم بلون الصدأ مع الحرارة والـ crackles يدل على التهاب رئوي (pneumonia)."
+ },
+ "9140": {
+  "x": "Hematuria with proteinuria indicates damage within the kidney tissue itself, i.e. intrarenal AKI (e.g. glomerulonephritis); prerenal AKI has bland urine.",
+  "xa": "وجود دم وبروتين في البول يدل على إصابة الكلية نفسها (intrarenal AKI)."
+ },
+ "9141": {
+  "x": "Folic acid deficiency impairs DNA synthesis and produces large red cells, i.e. macrocytic (megaloblastic) anemia; iron deficiency causes microcytic anemia.",
+  "xa": "نقص حمض الفوليك يسبب أنيميا كبيرة الخلايا (macrocytic anemia)."
+ },
+ "9142": {
+  "x": "Fruity breath comes from acetone produced by ketosis, which suggests diabetic ketoacidosis (DKA).",
+  "xa": "رائحة النفس الفاكهية تدل على DKA."
+ },
+ "9143": {
+  "x": "With generalized edema, BP should be taken on the least affected arm to get the most accurate reading and avoid further tissue injury.",
+  "xa": "مع الوذمة العامة نقيس الضغط في الذراع الأقل تورماً."
+ },
+ "9144": {
+  "x": "Generalized edema is managed by limiting fluid (and sodium) intake as ordered; extra fluid, sodium or alcohol would worsen it.",
+  "xa": "مع الوذمة العامة نقلل السوائل والملح."
+ },
+ "9145": {
+  "x": "H. pylori infection is the most common cause of chronic gastric ulcers and should be tested for; the other options do not cause ulcers.",
+  "xa": "قرحة المعدة المزمنة نفحص لها جرثومة H. pylori."
+ },
+ "9146": {
+  "x": "Because H. pylori is a major cause of chronic peptic ulcers, eradication therapy (antibiotics plus a PPI) treats the underlying cause and prevents recurrence.",
+  "xa": "علاج القرحة الأساسي هو القضاء على H. pylori بالمضاد الحيوي مع PPI."
+ },
+ "9147": {
+  "x": "Combined hearing and vision loss limits stimulation and communication and is strongly linked to cognitive decline (and confusion), so cognition should be assessed as a priority.",
+  "xa": "ضعف السمع والنظر معاً يرتبط بتراجع الإدراك (cognitive decline) فنقيّمه أولاً."
+ },
+ "9148": {
+  "x": "Raised CVP in a cardiac patient indicates fluid overload, so a diuretic such as furosemide is given; IV fluids or sodium would worsen it.",
+  "xa": "ارتفاع CVP يعني زيادة سوائل، فنعطي مدر بول مثل furosemide."
+ },
+ "9149": {
+  "x": "A realistic short-term mobility goal after hemiplegia is walking short distances with an assistive device; independent long walks are a long-term goal and bed rest causes complications.",
+  "xa": "الهدف القصير للمريض المشلول نصفياً هو المشي مسافات قصيرة باستخدام أداة مساعدة."
+ },
+ "9151": {
+  "x": "For high cholesterol, beans, fish and high-fiber foods help lower LDL, while fried, processed, full-fat and fast foods are high in saturated fat.",
+  "xa": "مريض الكوليسترول ياكل البقوليات والسمك والأكل الغني بالألياف."
+ },
+ "9152": {
+  "x": "In hypocalcemia with vitamin D deficiency the patient needs more calcium, vitamin D and sunlight, so telling them to decrease calcium intake is the inappropriate instruction.",
+  "xa": "مع نقص الكالسيوم وفيتامين D لا نقلل الكالسيوم، بل نزيده."
+ },
+ "9154": {
+  "x": "Itchy or tingling clusters of red vesicles around the lips are typical of herpes simplex (HSV-1); impetigo shows honey-colored crusts.",
+  "xa": "الحويصلات الحمراء حول الفم غالباً هربس (Herpes simplex)."
+ },
+ "9155": {
+  "x": "Jaundice plus ascites reflects liver failure with portal hypertension and low albumin, which is typical of cirrhosis.",
+  "xa": "اليرقان مع الاستسقاء (ascites) يدل على تليف الكبد (cirrhosis)."
+ },
+ "9156": {
+  "x": "Jaundice with red palms (palmar erythema, from impaired estrogen breakdown) is a classic sign of chronic liver disease such as cirrhosis.",
+  "xa": "اليرقان مع احمرار الكفين (palmar erythema) علامة تليف الكبد."
+ },
+ "9157": {
+  "x": "Mild hematuria is expected after lithotripsy as stone fragments pass and the tissue is bruised; severe pain, persistent fever or oliguria need reporting.",
+  "xa": "وجود دم بسيط في البول (hematuria) طبيعي بعد تفتيت الحصى."
+ },
+ "9158": {
+  "x": "The liver metabolizes and clears many drugs, so liver disease impairs drug elimination and raises toxicity risk; 'protein synthesis only' is wrong because many functions are affected.",
+  "xa": "مرض الكبد يضعف التخلص من الأدوية فيزيد خطر السمية."
+ },
+ "9159": {
+  "x": "Low TSH means the pituitary is suppressed by excess thyroid hormone, as in Graves disease (hyperthyroidism); hypothyroidism and Hashimoto usually raise TSH.",
+  "xa": "انخفاض TSH يدل على فرط الغدة مثل مرض Graves."
+ },
+ "9160": {
+  "x": "Platelets are needed for clotting, so a low platelet count (thrombocytopenia) puts the patient at high risk of bleeding.",
+  "xa": "نقص الصفائح الدموية يزيد خطر النزيف (bleeding)."
+ },
+ "9161": {
+  "x": "Hyperkalemia (often with hyponatremia, as in Addison disease) affects cardiac conduction and can cause dangerous dysrhythmias.",
+  "xa": "ارتفاع البوتاسيوم يسبب اضطراب نظم القلب (dysrhythmias)."
+ },
+ "9162": {
+  "x": "Buerger disease (thromboangiitis obliterans) is strongly linked to smoking, and complete smoking cessation is the most important intervention to stop progression.",
+  "xa": "أهم علاج لمرض Buerger هو الإقلاع التام عن التدخين."
+ },
+ "9163": {
+  "x": "Maxillary overgrowth (chipmunk face) with anemia results from bone marrow expansion in beta-thalassemia major.",
+  "xa": "تضخم عظم الفك مع الأنيميا يدل على الثلاسيميا (Beta-thalassemia)."
+ },
+ "9165": {
+  "x": "Night sweats with a chronic (more than 2–3 weeks) cough are classic for pulmonary tuberculosis, often with weight loss and hemoptysis.",
+  "xa": "التعرق الليلي مع الكحة المزمنة يدل على السل (TB)."
+ },
+ "9166": {
+  "x": "Vitamin A is needed for rhodopsin in the retina, so its deficiency causes night blindness.",
+  "xa": "نقص فيتامين A يسبب العشى الليلي (night blindness)."
+ },
+ "9167": {
+  "x": "Fatigue, weight gain and numbness/paresthesia reflect slowed metabolism and nerve involvement in hypothyroidism; hyperthyroidism causes weight loss.",
+  "xa": "التعب وزيادة الوزن والتنميل علامات قصور الغدة (hypothyroidism)."
+ },
+ "9168": {
+  "x": "Pain that begins in the chest and extends down the left arm is radiating pain; referred pain is felt at a distant site without spreading from the origin.",
+  "xa": "الألم اللي يبدأ في الصدر ويمتد للذراع اسمه radiating pain."
+ },
+ "9169": {
+  "x": "Hemorrhoids above the dentate line are internal; they have visceral innervation, so they bleed bright red but are usually painless.",
+  "xa": "البواسير فوق الخط المسنن داخلية (internal) وتنزف بدون ألم."
+ },
+ "9170": {
+  "x": "Pallor and fatigue suggest anemia, so hemoglobin is the most important value to check.",
+  "xa": "الشحوب والتعب يدلان على أنيميا، فنفحص الهيموجلوبين."
+ },
+ "9171": {
+  "o": [
+   "Cerebellum",
+   "Hypothalamus",
+   "Frontal lobe (motor cortex)",
+   "Occipital lobe"
+  ],
+  "x": "Paralysis results from damage to the motor cortex in the frontal lobe, the main motor area; the cerebellum affects coordination and the occipital lobe vision.",
+  "xa": "الشلل ينتج عن إصابة القشرة الحركية في الفص الجبهي (frontal lobe)."
+ },
+ "9172": {
+  "x": "Elevating the edematous limb uses gravity to promote venous and lymphatic return and reduce swelling; keeping it dependent worsens edema.",
+  "xa": "رفع الطرف المتورم يقلل الوذمة."
+ },
+ "9173": {
+  "x": "A falling WBC count shows the infection is responding to the antibiotic; rising temperature or respiratory rate would mean worsening.",
+  "xa": "انخفاض كريات الدم البيضاء (WBC) يدل على تحسن الالتهاب الرئوي."
+ },
+ "9174": {
+  "x": "Chest physiotherapy is done after nebulization because the bronchodilator opens airways and loosens secretions, making them easier to clear.",
+  "xa": "العلاج الطبيعي للصدر يكون بعد البخار (nebulization) لأن البلغم يكون أسهل في الخروج."
+ },
+ "9175": {
+  "x": "Rebound tenderness indicates peritoneal irritation and, especially in the RLQ, suggests appendicitis.",
+  "xa": "الألم الارتدادي (rebound tenderness) يدل على الزائدة الدودية (appendicitis)."
+ },
+ "9176": {
+  "x": "Repeated fractures at the same site require taking a history of previous injuries to look for causes such as abuse, falls or pathological bone disease.",
+  "xa": "الكسور المتكررة في نفس المكان نسأل عن الإصابات السابقة لمعرفة السبب."
+ },
+ "9177": {
+  "x": "RLQ pain with tenderness at McBurney's point and a positive Rovsing's sign are classic findings of appendicitis.",
+  "xa": "ألم أسفل البطن الأيمن مع علامة McBurney يدل على الزائدة."
+ },
+ "9178": {
+  "x": "Biliary obstruction causes conjugated bilirubin to be excreted by the kidneys, making urine dark, tea-colored (stools become clay-colored).",
+  "xa": "انسداد القناة الصفراوية يجعل البول غامق بلون الشاي."
+ },
+ "9179": {
+  "x": "Right-sided hemiparesis with speech difficulty (aphasia) points to disruption of the left middle cerebral artery, which supplies the motor and language areas.",
+  "xa": "ضعف الجهة اليمنى مع صعوبة الكلام يدل على إصابة الشريان الدماغي الأوسط (MCA) الأيسر."
+ },
+ "9180": {
+  "x": "BP 139/85 is elevated/prehypertension, so the first approach is modifying lifestyle risk factors (smoking, inactivity, stress) rather than drugs; stopping smoking alone or activity alone is incomplete.",
+  "xa": "مع ضغط 139/85 وعوامل خطر نبدأ بتعديل نمط الحياة (lifestyle changes)."
+ },
+ "9181": {
+  "x": "Normal saline adds sodium and stays in the extracellular space, worsening severe edema, so it should be avoided unless specifically ordered.",
+  "xa": "مع الوذمة الشديدة نتجنب المحلول الملحي (Normal saline) لأنه يزيد احتباس السوائل."
+ },
+ "9182": {
+  "x": "Long-standing severe anemia forces the heart to pump harder to deliver oxygen, which can lead to high-output heart failure.",
+  "xa": "الأنيميا الشديدة لفترة طويلة تجهد القلب وتسبب فشل القلب."
+ },
+ "9183": {
+  "x": "Orthopnea (needing several pillows) and dyspnea result from pulmonary congestion due to left ventricular failure; right-sided failure causes peripheral edema.",
+  "xa": "ضيق التنفس والنوم على عدة مخدات يدل على فشل البطين الأيسر."
+ },
+ "9184": {
+  "x": "In suspected DKA glucose is needed immediately, so the nurse checks it at the bedside with a glucometer rather than waiting; insulin is never given without a glucose value.",
+  "xa": "مع اشتباه DKA نقيس السكر فوراً بالجهاز عند السرير."
+ },
+ "9186": {
+  "x": "Rhonchi are low-pitched, coarse sounds caused by secretions in the large airways and often clear with coughing.",
+  "xa": "وجود البلغم في الشعب الكبيرة يسبب صوت Rhonchi."
+ },
+ "9187": {
+  "x": "Sudden shortness of breath with marked edema may signal fluid overload or pulmonary edema, so the nurse first assesses vital signs and SpO2; elevating the feet or giving fluids could worsen it.",
+  "xa": "مع ضيق نفس مفاجئ ووذمة نقيس العلامات الحيوية أولاً."
+ },
+ "9188": {
+  "x": "Stridor signals upper airway obstruction, so the nurse must prepare emergency airway equipment (intubation/tracheostomy) as the priority.",
+  "xa": "الـ Stridor يدل على انسداد مجرى الهواء، فنجهز أدوات فتح المجرى."
+ },
+ "9189": {
+  "x": "A comatose overdose patient is at greatest risk of respiratory depression and failure, so airway and breathing are the main concern.",
+  "xa": "مريض الجرعة الزائدة الفاقد للوعي أخطر شي عليه فشل التنفس."
+ },
+ "9190": {
+  "x": "With thrombocytopenia, invasive procedures (IM injections, rectal temperatures, unnecessary sticks) should be avoided because they can cause bleeding.",
+  "xa": "مع نقص الصفائح نتجنب الإجراءات التداخلية (invasive procedures)."
+ },
+ "9191": {
+  "x": "Protein in the urine with raised urea indicates impaired kidney filtration, consistent with kidney failure.",
+  "xa": "وجود بروتين في البول مع ارتفاع اليوريا يدل على فشل كلوي."
+ },
+ "9192": {
+  "x": "Prolonged urinary retention must be relieved first by catheterization to empty the bladder, which also allows a sample for urinalysis before antibiotics.",
+  "xa": "احتباس البول لمدة طويلة نبدأ بتركيب قسطرة لتفريغ المثانة."
+ },
+ "9193": {
+  "x": "The earliest and classic sign of vitamin A deficiency is night blindness; bleeding relates to vitamin K/C and bone pain to vitamin D.",
+  "xa": "نقص فيتامين A يسبب العشى الليلي."
+ },
+ "9194": {
+  "a": 0,
+  "x": "Hyponatremia is graded by serum level: 130–134 mEq/L is mild, 125–129 moderate and below 125 severe, so 130 mEq/L is mild.",
+  "xa": "صوديوم 130 يعتبر نقص خفيف (mild hyponatremia)."
+ },
+ "9195": {
+  "o": [
+   "Diabetes mellitus",
+   "Hyperthyroidism",
+   "Depression",
+   "Malabsorption syndrome"
+  ],
+  "x": "Weight loss despite good appetite together with hyperactivity reflects the high metabolic rate of hyperthyroidism; malabsorption and diabetes do not cause hyperactivity.",
+  "xa": "نزول الوزن مع شهية جيدة ونشاط زائد يدل على فرط الغدة الدرقية."
+ },
+ "9196": {
+  "x": "Weight loss with increased appetite and hyperactivity is typical of hyperthyroidism due to increased metabolic rate.",
+  "xa": "نزول الوزن مع زيادة الشهية والنشاط = فرط الغدة (hyperthyroidism)."
+ },
+ "9197": {
+  "x": "Wheezes are high-pitched, musical sounds produced by air moving through narrowed airways, as in asthma; fluid in alveoli causes crackles.",
+  "xa": "الصفير (wheezing) يدل على ضيق الشعب الهوائية."
+ },
+ "9198": {
+  "x": "White, curd-like patches in the mouth that can be scraped off are oral thrush caused by Candida albicans.",
+  "xa": "البقع البيضاء في الفم سببها فطر Candida."
+ },
+ "9199": {
+  "o": [
+   "Crackles",
+   "Rhonchi",
+   "Wheezes",
+   "Stridor"
+  ],
+  "x": "Yellow purulent sputum in the larger airways produces coarse, low-pitched rhonchi that may clear with coughing.",
+  "xa": "البلغم الأصفر في الشعب الكبيرة يسبب صوت Rhonchi."
+ },
+ "9200": {
+  "x": "Yellow sputum suggests infection such as pneumonia, where fluid and exudate in small airways and alveoli produce crackles.",
+  "xa": "البلغم الأصفر مع الالتهاب الرئوي يصاحبه صوت Crackles."
+ }
+}
