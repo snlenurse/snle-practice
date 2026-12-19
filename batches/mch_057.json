@@ -1,0 +1,480 @@
+{
+ "20346": {
+  "a": 1,
+  "q": "Gracie, the mother of a 3-month-old infant, calls the clinic and states that her child has a diaper rash. What should the nurse advise?",
+  "x": "A barrier diaper cream (e.g., zinc oxide) applied at each change protects the skin from urine and stool; baby wipes with alcohol/fragrance irritate, fewer changes worsen the rash, and a hair dryer can burn.",
+  "xa": "استخدمي كريم الحفاض (barrier cream) مع كل تغيير، وتجنبي المناديل المعطرة."
+ },
+ "20347": {
+  "q": "Which pain assessment scale is most appropriate for a 7-year-old boy who twisted his ankle while playing football?",
+  "x": "The Wong-Baker FACES scale suits children about 3 years and older and is easy for a 7-year-old; numeric scales need number concepts (usually 8+), and FLACC is for preverbal children.",
+  "xa": "طفل عمره 7 سنوات يُقيَّم ألمه بمقياس الوجوه (Wong-Baker FACES)."
+ },
+ "20348": {
+  "q": "A community health nurse reviews the chart shown in a research report. Which vaccine was associated with the greatest reduction in child mortality?",
+  "x": "Based on the chart in the original research report, DTP showed the greatest reduction in child mortality; answer depends on the data shown in that chart.",
+  "xa": "حسب الرسم البياني في السؤال، لقاح DTP ارتبط بأكبر انخفاض في وفيات الأطفال."
+ },
+ "20353": {
+  "x": "It is a broad research question asking about an intervention's effectiveness; it lacks the predicted relationship of a hypothesis and the P-I-C-O-T elements of a PICOT question.",
+  "xa": "هذا سؤال بحثي (Research question) لأنه يسأل ولا يتوقع نتيجة."
+ },
+ "20362": {
+  "x": "Pyloromyotomy (Ramstedt procedure) splits the hypertrophied pyloric muscle without opening the mucosa, relieving the obstruction.",
+  "xa": "علاج تضيق البواب جراحياً هو Pyloromyotomy."
+ },
+ "20364": {
+  "q": "The nurse is assessing an infant with pyloric stenosis. Which of the following is the nurse likely to note?",
+  "x": "Hypertrophy of the pyloric muscle blocks gastric outflow, causing forceful non-bilious projectile vomiting after feeds; currant jelly stool is intussusception.",
+  "xa": "أهم علامة لتضيق البواب (pyloric stenosis) هي القيء المقذوف (projectile vomiting)."
+ },
+ "20366": {
+  "x": "Hemorrhage is the most serious complication after tonsillectomy, especially in the first 24 hours and again 5–10 days later when the scab separates.",
+  "xa": "أخطر مضاعفة بعد استئصال اللوزتين هي النزيف (hemorrhage)."
+ },
+ "20367": {
+  "o": [
+   "Watery diarrhea",
+   "Ribbon-like stools",
+   "Profuse projectile vomiting",
+   "Red currant jelly stool"
+  ],
+  "x": "Intussusception causes bowel ischemia and mucus with blood, producing red currant jelly stools; ribbon-like stools suggest Hirschsprung disease.",
+  "xa": "الانغلاف المعوي (intussusception) يسبب براز يشبه الجيلي الأحمر (currant jelly)."
+ },
+ "20371": {
+  "q": "A term baby boy is diagnosed with Down syndrome. Physical examination reveals a flattened nose, low-set ears, upward-slanting eyes, and a single palmar crease. Which of the following is the most common congenital anomaly associated with this syndrome?",
+  "o": [
+   "Developmental dysplasia of hip (DDH)",
+   "Congenital heart disease",
+   "Hypospadias",
+   "Pyloric stenosis"
+  ],
+  "x": "About 40–50% of children with Down syndrome have congenital heart disease (especially AV septal defect), making it the most common associated anomaly.",
+  "xa": "أشهر عيب خلقي مع متلازمة داون هو أمراض القلب الخلقية (CHD)."
+ },
+ "20373": {
+  "x": "A 10-year-old understands numbers and can rate pain on a 0–10 numeric scale; FLACC and CRIES are for nonverbal infants/neonates.",
+  "xa": "طفل عمره 10 سنوات نستخدم له مقياس الأرقام (Numeric scale)."
+ },
+ "20375": {
+  "x": "Adolescents are very concerned with appearance and peer acceptance, so multiple casts make disturbed body image a priority age-related diagnosis.",
+  "xa": "المراهق يهتم بشكله، فالجبائر تسبب اضطراب صورة الجسم (body image)."
+ },
+ "20376": {
+  "a": 1,
+  "q": "A 4-month-old infant has just returned from the operating room after cleft lip repair. Which of the following nursing interventions should be considered?",
+  "o": [
+   "Place the infant prone",
+   "Apply gentle suction when needed",
+   "Measure temperature",
+   "Allow the infant to suck on a pacifier"
+  ],
+  "x": "After cleft lip repair the airway is kept clear with gentle suctioning as needed, while the infant is never placed prone so the suture line is not rubbed.",
+  "xa": "بعد عملية الشفة الأرنبية: شفط لطيف عند الحاجة، ولا نضع الطفل على بطنه (prone)."
+ },
+ "20378": {
+  "o": [
+   "Use a non-squeezable bottle during feeding",
+   "Feed infant in an upright, sitting position",
+   "Enlarge nipple holes of bottle to allow more milk to pass through",
+   "Feed infant longer than 45 minutes"
+  ],
+  "x": "Feeding upright reduces aspiration and nasal regurgitation; squeezable special bottles, normal-sized nipple holes, and feeds of about 20–30 minutes are recommended.",
+  "xa": "رضاعة طفل الشفة/الحلق المشقوق تكون وهو جالس (upright) لتقليل الشرقة."
+ },
+ "20380": {
+  "q": "A nurse is taking a history from the parents of an infant with suspected intussusception. Which of the following assessment questions would be most helpful?",
+  "x": "Asking about stool appearance helps detect the red currant jelly stool typical of intussusception.",
+  "xa": "نسأل عن شكل البراز لأن الانغلاف يسبب براز يشبه الجيلي (currant jelly)."
+ },
+ "20381": {
+  "q": "A 3-month-old baby is diagnosed with Hirschsprung disease. What is this disease?",
+  "o": [
+   "Symptoms occur after 6 months",
+   "Affects both small and large intestine",
+   "Absence of peristalsis in the distal part of the large intestine (colon)",
+   "Telescoping of the intestine"
+  ],
+  "x": "Hirschsprung disease is absence of ganglion cells in the distal colon, so that segment lacks peristalsis and causes functional obstruction; telescoping is intussusception.",
+  "xa": "مرض هيرشسبرنغ = غياب الخلايا العصبية (ganglion cells) فلا توجد حركة دودية في آخر القولون."
+ },
+ "20382": {
+  "x": "After hypospadias repair, parents should limit activity (no straddle toys or rough play) for about 2 weeks to protect the repair and catheter/stent.",
+  "xa": "بعد عملية hypospadias نقلل نشاط الطفل لمدة أسبوعين تقريباً."
+ },
+ "20383": {
+  "x": "According to Erikson, adolescents (12–18 years) work on identity versus role confusion.",
+  "xa": "مرحلة المراهقة عند إريكسون هي الهوية مقابل تشتت الدور (Identity vs role confusion)."
+ },
+ "20384": {
+  "q": "A 9-month-old child had a cleft palate repair. The nurse is explaining to the mother how to feed the child. Which of the following instructions should be included in the feeding education?",
+  "o": [
+   "Cup feeding",
+   "Teaspoon",
+   "Bottle feeding",
+   "Special bottle feeding"
+  ],
+  "x": "After cleft palate repair, feed with a cup; spoons, straws, and bottle nipples can damage the palatal suture line.",
+  "xa": "بعد عملية الحلق المشقوق نطعم الطفل بالكوب (cup) ونتجنب الملعقة والرضّاعة والمصاصة."
+ },
+ "20387": {
+  "x": "A rectal (suction) biopsy showing absent ganglion cells confirms Hirschsprung disease.",
+  "xa": "تأكيد مرض هيرشسبرنغ يكون بأخذ عينة من المستقيم (rectal biopsy)."
+ },
+ "20388": {
+  "q": "A 49-year-old patient was admitted to the medical ward with pale appearance, loss of appetite, right upper quadrant pain, dark urine, and grey stools. He was diagnosed with hepatitis C and discharged when stable, with advice to take his medication regularly. What should be the nurse's prime focus in discharge teaching?",
+  "x": "Hepatitis C is chronic and needs long-term adherence, avoiding alcohol and preventing blood-borne spread, so the patient's understanding of the disease is the main discharge focus.",
+  "xa": "أهم تثقيف لمريض التهاب الكبد C هو فهم المرض (understanding of the disease)."
+ },
+ "20390": {
+  "o": [
+   "Above bladder level",
+   "Below bladder level",
+   "At the same level as the bladder",
+   "On the child's abdomen"
+  ],
+  "x": "Keeping the drainage bag below bladder level allows gravity drainage and prevents backflow and infection.",
+  "xa": "كيس البول يكون دائماً أسفل مستوى المثانة (below bladder)."
+ },
+ "20391": {
+  "q": "The nurse is caring for a 2-year-old child with a Wilms tumor scheduled for surgery. Which of the following should the nurse avoid?",
+  "x": "Palpating a Wilms tumor can rupture its capsule and spread tumor cells, so abdominal palpation is avoided (sign on the bed).",
+  "xa": "في ورم ويلمز (Wilms tumor) ممنوع جس البطن لتجنب انتشار الورم."
+ },
+ "20397": {
+  "q": "A midwife is discussing preventive measures with a mother whose first baby, now 1 year old, was born with spina bifida. Which measure is necessary if the mother plans another pregnancy?",
+  "o": [
+   "Increase iron and calcium supplements",
+   "Multivitamin and folic acid intake",
+   "Genetic screening",
+   "Immunization before and during pregnancy"
+  ],
+  "x": "Folic acid (with multivitamins) started before conception and in early pregnancy greatly lowers the recurrence risk of neural tube defects like spina bifida.",
+  "xa": "حمض الفوليك (folic acid) قبل الحمل يقلل خطر السنسنة المشقوقة (spina bifida)."
+ },
+ "20399": {
+  "a": 2,
+  "q": "A 19-year-old girl is scheduled for tooth extraction under general anesthesia. Her pre-operative preparation is done and she signed the consent, but she refuses to remove her nail polish and trim her long nails, which is a requirement. What should the nurse do?",
+  "o": [
+   "Cancel the surgery",
+   "Respect the patient's right to refuse",
+   "Record and inform the physician",
+   "Remove them as per protocol"
+  ],
+  "x": "Nail polish and long nails interfere with pulse oximetry and assessment under anesthesia; if the patient refuses, the nurse documents it and informs the physician/anesthetist rather than forcing removal.",
+  "xa": "إذا رفضت المريضة إزالة طلاء الأظافر قبل العملية: نوثق ونبلغ الطبيب."
+ },
+ "20400": {
+  "x": "Cleft lip is usually repaired early, around 2–3 months of age (rule of 10s), to aid feeding, bonding, and appearance.",
+  "xa": "إصلاح الشفة الأرنبية يكون تقريباً بعمر 2–3 أشهر."
+ },
+ "20401": {
+  "x": "Side-lying (or semi-prone) lets blood and secretions drain from the mouth and reduces aspiration after tonsillectomy.",
+  "xa": "بعد استئصال اللوزتين نضع الطفل على جنبه (side lying) لتصريف الإفرازات."
+ },
+ "20402": {
+  "o": [
+   "Meat and rice",
+   "Hot dog and potato chips",
+   "Mashed potatoes and soup",
+   "Cucumbers and tomato salad"
+  ],
+  "x": "Soft, bland, non-irritating foods like mashed potatoes and soup are best; rough, crunchy, or spicy foods can injure the throat and cause bleeding.",
+  "xa": "بعد اللوزتين: أكل لين مثل البطاطس المهروسة والشوربة."
+ },
+ "20404": {
+  "q": "A child diagnosed with Hirschsprung disease is scheduled for surgery. Which of the following is the most common complication expected?",
+  "x": "Enterocolitis is the most serious and common complication of Hirschsprung disease, before and after surgery; watch for fever, distension, and explosive diarrhea.",
+  "xa": "أخطر مضاعفة لمرض هيرشسبرنغ هي التهاب الأمعاء والقولون (enterocolitis)."
+ },
+ "20405": {
+  "q": "A nurse is caring for a newborn with cleft lip. At what age would the nurse expect the doctor to perform the repair?",
+  "o": [
+   "3 months",
+   "10 months",
+   "14 months",
+   "24 months"
+  ],
+  "x": "Cleft lip repair (cheiloplasty) is typically done at about 2–3 months of age, once the infant is gaining weight.",
+  "xa": "عملية الشفة الأرنبية تتم غالباً بعمر 3 أشهر تقريباً."
+ },
+ "20406": {
+  "x": "Pyloric stenosis classically presents with non-bilious projectile vomiting after feeding in infants 2–8 weeks old.",
+  "xa": "تضيق البواب يظهر بقيء مقذوف (projectile vomiting)."
+ },
+ "20409": {
+  "a": 1,
+  "q": "At what age is cleft lip repaired?",
+  "o": [
+   "2 months",
+   "3 months",
+   "4 months",
+   "6 months"
+  ],
+  "x": "Cleft lip is commonly repaired at about 2–3 months (around 10 weeks); 6 months is too late for lip repair and closer to palate repair timing.",
+  "xa": "إصلاح الشفة الأرنبية بعمر 2–3 أشهر، أما الحلق فبعمر 6–12 شهر."
+ },
+ "20413": {
+  "o": [
+   "Peanuts",
+   "Strawberries",
+   "Eggs",
+   "Latex"
+  ],
+  "x": "Children with spina bifida have high latex allergy risk from repeated exposures; hives, itching, and wheezing during hospitalization point to latex.",
+  "xa": "أطفال spina bifida عندهم حساسية عالية من اللاتكس (latex)."
+ },
+ "20414": {
+  "q": "A nursing student training under the supervision of a staff nurse assesses a 3-month-old infant at a routine checkup and finds a pulse of 165 beats/min. What should be done?",
+  "x": "A pulse of 165 is slightly above the usual infant range, so the supervising staff nurse should recheck all vital signs before taking further action.",
+  "xa": "إذا قاس الطالب نبض غير طبيعي، الممرضة المسؤولة تعيد قياس العلامات الحيوية."
+ },
+ "20415": {
+  "q": "The nurse is receiving a child after tonsillectomy. Which of the following nursing actions is suitable for postoperative care?",
+  "o": [
+   "Encourage the child to cough spontaneously",
+   "Observe for subtle signs of hemorrhage",
+   "Place the child in the prone position",
+   "Suction the mouth to clear the airway"
+  ],
+  "x": "Placing the child prone or side-lying promotes drainage of secretions and prevents aspiration; coughing and suctioning can disturb the operative site and cause bleeding.",
+  "xa": "بعد استئصال اللوزتين نضع الطفل على بطنه أو جنبه، ونتجنب الكحة والشفط."
+ },
+ "20416": {
+  "q": "The nurse is receiving a child after tonsillectomy. Which of the following nursing assessments is suitable for postoperative care?",
+  "o": [
+   "Encourage the child to cough spontaneously",
+   "Observe for subtle signs of hemorrhage",
+   "Place the child in the prone position",
+   "Suction the mouth to clear the airway"
+  ],
+  "x": "The key assessment is watching for subtle signs of hemorrhage such as frequent swallowing, restlessness, and rising pulse; coughing and suctioning are avoided.",
+  "xa": "بعد اللوزتين راقب علامات النزيف مثل البلع المتكرر (frequent swallowing)."
+ },
+ "20418": {
+  "x": "Abdominal ultrasound shows the thickened, elongated pylorus and is the diagnostic test of choice without radiation.",
+  "xa": "أفضل فحص لتشخيص تضيق البواب هو الأشعة الصوتية (ultrasound)."
+ },
+ "20419": {
+  "x": "Pyloromyotomy is the definitive cure; fluids and electrolytes are corrected first, but they do not treat the obstruction.",
+  "xa": "العلاج النهائي لتضيق البواب هو عملية Pyloromyotomy."
+ },
+ "20420": {
+  "x": "Tonsillectomy is generally avoided under 3 years because of higher bleeding risk and small blood volume; recurrent infections are indications, not contraindications.",
+  "xa": "عمر أقل من 3 سنوات يعتبر مانع لعملية اللوزتين."
+ },
+ "20421": {
+  "a": 0,
+  "o": [
+   "To prevent body image problems and castration anxiety",
+   "Decrease risk of infection",
+   "Because the child is more cooperative",
+   "Before the penis/urethra is fully developed"
+  ],
+  "x": "Hypospadias is ideally repaired at 6–18 months, before toilet training and before body image concerns and castration anxiety develop.",
+  "xa": "نصلح hypospadias قبل عمر 3 سنوات لتجنب مشاكل صورة الجسم والخوف من الإخصاء."
+ },
+ "20426": {
+  "x": "Children heal faster than adults: about 4 weeks in early childhood, 6–8 weeks in later (school-age) childhood, and 8–12 weeks in adolescents.",
+  "xa": "كسر طفل عمره 10 سنوات يلتئم تقريباً خلال 6–8 أسابيع."
+ },
+ "20427": {
+  "x": "A spiral fracture with old healed fractures strongly suggests abuse; nurses are legally required to report suspected abuse to the proper authorities.",
+  "xa": "كسر لولبي (spiral) مع كسور قديمة = اشتباه إساءة، ويجب التبليغ للجهات المختصة."
+ },
+ "20428": {
+  "x": "Soft, cool, non-irritating foods like mashed potatoes and soup protect the healing throat; crunchy, rough, or acidic foods may cause bleeding.",
+  "xa": "بعد اللوزتين نعطي أكل لين مثل الشوربة والبطاطس المهروسة."
+ },
+ "20429": {
+  "x": "Weighing wet diapers and subtracting dry weight (1 g ≈ 1 mL) is the most accurate noninvasive way to measure infant urine output.",
+  "xa": "أدق طريقة لقياس بول الرضيع: وزن الحفاض المبلل ناقص الحفاض الجاف."
+ },
+ "20430": {
+  "x": "Prone (or side-lying) positioning lets secretions and blood drain out of the mouth and reduces aspiration until the child is fully awake.",
+  "xa": "بعد اللوزتين نضع الطفل على بطنه أو جنبه لتصريف الإفرازات."
+ },
+ "20431": {
+  "x": "Holliday-Segar: 100 mL/kg for first 10 kg (1000) + 50 mL/kg for next 10 kg (500) + 20 mL/kg for remaining 5 kg (100) = 1600 mL/24 h.",
+  "xa": "حساب السوائل لطفل 25 كجم: 1000 + 500 + 100 = 1600 مل يومياً."
+ },
+ "20433": {
+  "a": 2,
+  "x": "A 9-year-old is in later childhood, when long-bone fractures such as the femur usually heal in about 6–8 weeks; 4 weeks fits early childhood.",
+  "xa": "كسر الفخذ لطفل عمره 9 سنوات يلتئم تقريباً خلال 6 أسابيع."
+ },
+ "20435": {
+  "x": "Projectile non-bilious vomiting in an infant is the hallmark of pyloric stenosis.",
+  "xa": "القيء المقذوف عند الرضيع يدل على تضيق البواب (pyloric stenosis)."
+ },
+ "20436": {
+  "x": "Side-lying allows drainage of oral secretions and blood, preventing aspiration after tonsillectomy.",
+  "xa": "الوضعية الأفضل بعد اللوزتين: على الجنب (side-lying)."
+ },
+ "20439": {
+  "x": "Repeated vomiting of hydrochloric acid causes loss of H+ and chloride, leading to hypochloremic metabolic alkalosis.",
+  "xa": "تضيق البواب يسبب قلوية أيضية (metabolic alkalosis) بسبب فقد حمض المعدة."
+ },
+ "20441": {
+  "x": "Palpating the abdomen can rupture the Wilms tumor capsule and seed cancer cells, so palpation is avoided before surgery.",
+  "xa": "قبل عملية ورم ويلمز: لا نجس البطن (avoid palpation)."
+ },
+ "20446": {
+  "x": "Lying on the side opposite the repair (right side for a left repair), never prone, keeps the suture line off the bed and lets secretions drain.",
+  "xa": "بعد إصلاح الشفة من الجهة اليسرى ننيّم الطفل على الجنب الأيمن، وليس على البطن."
+ },
+ "20449": {
+  "x": "Forceful projectile vomiting in a young infant is the classic sign of pyloric stenosis.",
+  "xa": "القيء المقذوف علامة كلاسيكية لتضيق البواب."
+ },
+ "20456": {
+  "x": "Some vomiting in the first 24–48 hours after pyloromyotomy is expected because of edema at the surgical site; feeds are restarted slowly.",
+  "xa": "بعض القيء بعد عملية تضيق البواب في أول 24–48 ساعة يعتبر متوقع."
+ },
+ "20459": {
+  "q": "What is the pre-operative management of pyloric stenosis?",
+  "x": "Before pyloromyotomy the infant is NPO and an NG tube is placed for gastric decompression, along with IV fluid and electrolyte correction.",
+  "xa": "قبل عملية تضيق البواب: أنبوب أنفي معدي (NGT) لتفريغ المعدة (decompression)."
+ },
+ "20461": {
+  "x": "Hirschsprung disease (congenital aganglionic megacolon) is absence of ganglion (nerve) cells in a segment of the colon.",
+  "xa": "مرض هيرشسبرنغ = نقص الخلايا العصبية في القولون."
+ },
+ "20462": {
+  "x": "Treatment is surgical: removal of the aganglionic segment, often with a temporary colostomy followed by a pull-through procedure.",
+  "xa": "علاج هيرشسبرنغ يكون بالجراحة (surgery)."
+ },
+ "20463": {
+  "x": "Airway comes first: post-op edema, secretions, and the altered palate can obstruct breathing, so airway patency and respiratory status are the priority.",
+  "xa": "بعد عملية الشفة والحلق المشقوق الأولوية هي مجرى الهواء (airway)."
+ },
+ "20466": {
+  "q": "A 4-year-old child has a cast. What is the nursing care for the cast?",
+  "o": [
+   "Put it in hot water",
+   "Put it in front of a fan or cooler to dry faster",
+   "Put it in cold water to dry faster",
+   "Put powder on the edges of the cast to prevent itching"
+  ],
+  "x": "A wet plaster cast should air-dry; a fan helps circulate air to dry it evenly, while water softens it and powder can cake under the cast and irritate skin.",
+  "xa": "الجبس المبلل يُترك ليجف بالهواء ويمكن استخدام مروحة، بدون ماء أو بودرة."
+ },
+ "20469": {
+  "x": "The main symptom of pyloric stenosis is projectile vomiting after feeding, often with a hungry infant and weight loss.",
+  "xa": "عرض تضيق البواب الأساسي هو القيء المقذوف."
+ },
+ "20472": {
+  "x": "Pyloromyotomy cuts the thickened pyloric muscle down to the mucosa; fundoplication is for reflux.",
+  "xa": "العملية الجراحية لتضيق البواب هي Pyloromyotomy."
+ },
+ "20473": {
+  "x": "After cleft palate surgery, cup or (side of) spoon feeding avoids suction and pressure on the palate; straws and standard nipples are avoided.",
+  "xa": "بعد عملية الحلق نستخدم الكوب أو الملعقة، ونتجنب المصاصة والرضّاعة."
+ },
+ "20474": {
+  "x": "Rectal biopsy showing absent ganglion cells is the definitive test; barium enema only suggests the diagnosis.",
+  "xa": "الفحص المؤكد لهيرشسبرنغ هو rectal biopsy."
+ },
+ "20477": {
+  "x": "Projectile vomiting is characteristic of pyloric stenosis; bloody (currant jelly) stool suggests intussusception.",
+  "xa": "علامة تضيق البواب: القيء المقذوف."
+ },
+ "20478": {
+  "q": "A nurse is providing health education to the mother of an infant with a cleft palate. What is the most important teaching point regarding feeding?",
+  "x": "Infants with cleft palate swallow much air during feeding, so frequent burping is essential; they should be fed upright, slowly, with special nipples.",
+  "xa": "رضيع الحلق المشقوق يبلع هواء كثير، لذلك نكثر التجشؤ (burping)."
+ },
+ "20479": {
+  "a": 0,
+  "q": "A baby with tracheoesophageal fistula is scheduled for surgery. How should the baby be fed before surgery?",
+  "o": [
+   "Gastrostomy",
+   "Breastfeeding",
+   "NG tube",
+   "Bottle feeding"
+  ],
+  "x": "With esophageal atresia/TEF the infant is NPO before surgery to prevent aspiration; nutrition is given through a gastrostomy (or IV), since oral feeding and an NG tube cannot reach the stomach.",
+  "xa": "قبل عملية TEF الطفل صائم (NPO) والتغذية عن طريق فتحة المعدة (gastrostomy)."
+ },
+ "20480": {
+  "q": "A mother brings her infant to the clinic reporting projectile vomiting after every feeding. Pyloric stenosis is confirmed. What is the surgical procedure for this condition called?",
+  "x": "Pyloromyotomy is the surgery for pyloric stenosis; Nissen fundoplication treats GERD.",
+  "xa": "عملية تضيق البواب اسمها Pyloromyotomy."
+ },
+ "20482": {
+  "q": "A 3-week-old infant with pyloric stenosis has projectile vomiting, weight loss, and decreased urine output. After surgery, which sign can the nurse expect during the first 48 hours?",
+  "x": "Mild vomiting in the first 24–48 hours after pyloromyotomy is common and expected due to swelling at the operative site.",
+  "xa": "بعد عملية تضيق البواب، القيء الخفيف خلال 48 ساعة متوقع."
+ },
+ "20483": {
+  "q": "A 9-year-old girl is seen in the emergency department with a fracture of the right fibula. What is the expected bone healing period for a school-age child?",
+  "o": [
+   "4 weeks",
+   "6 weeks",
+   "8 weeks",
+   "10 weeks"
+  ],
+  "x": "School-age children's fractures typically heal in about 6 weeks (range 6–8), faster than adolescents and adults.",
+  "xa": "كسر طفل في سن المدرسة يلتئم خلال 6 أسابيع تقريباً."
+ },
+ "20484": {
+  "q": "The nurse is assessing an infant with suspected pyloric stenosis. Which of the following is the most likely manifestation the nurse will note?",
+  "x": "Pyloric stenosis causes forceful non-bilious projectile vomiting; currant jelly stool is intussusception.",
+  "xa": "الرضيع المصاب بتضيق البواب يكون عنده قيء مقذوف."
+ },
+ "20485": {
+  "q": "When is surgery typically performed to repair a cleft palate?",
+  "x": "Cleft palate is repaired between 6 months and 1 year, before speech develops, to support normal speech.",
+  "xa": "إصلاح الحلق المشقوق يكون بين 6 أشهر وسنة، قبل بداية الكلام."
+ },
+ "20486": {
+  "q": "The nurse is assigned to care for an 8-year-old child with a basilar skull fracture. The nurse reviews the health care provider's prescriptions and should question which prescription?",
+  "x": "Nasotracheal suctioning is contraindicated in basilar skull fracture because the catheter may enter the brain through the fracture and cause infection.",
+  "xa": "في كسر قاعدة الجمجمة ممنوع الشفط من الأنف (nasotracheal suction)."
+ },
+ "20493": {
+  "q": "A 4-year-old child has a cast. What is the nursing care for the cast?",
+  "o": [
+   "Put it in hot water",
+   "Put it in front of a fan or cooler to dry faster",
+   "Put it in cold water to dry faster",
+   "Put powder on the edges of the cast to prevent itching"
+  ],
+  "x": "A wet plaster cast should be left uncovered to air-dry; a fan can speed even drying, while water damages the cast and powder irritates the skin underneath.",
+  "xa": "الجبس يُجفف بالهواء أو المروحة، ولا نضع ماء أو بودرة."
+ },
+ "20494": {
+  "x": "A firm, olive-shaped mass in the right upper abdomen (the hypertrophied pylorus) is the classic finding; vomiting is non-bilious.",
+  "xa": "في تضيق البواب نجس كتلة تشبه الزيتونة (olive-shaped mass) في البطن."
+ },
+ "20496": {
+  "x": "School-age children learn best with simple, concrete explanations and visual aids like drawings.",
+  "xa": "طفل في سن المدرسة نشرح له بكلام بسيط ورسم توضيحي."
+ },
+ "20498": {
+  "x": "School-age children understand concrete demonstrations; using a doll or model with simple words reduces anxiety, while medical jargon or no explanation increases it.",
+  "xa": "نجهز الطفل للعملية بشرح بسيط ودمية أو نموذج."
+ },
+ "20499": {
+  "x": "Polyuria with dilute urine (SG 1.002), hypernatremia, and thirst after head injury indicate diabetes insipidus from low ADH; SIADH causes low sodium and concentrated urine.",
+  "xa": "بعد إصابة الرأس: بول كثير ومخفف + صوديوم عالي = diabetes insipidus."
+ },
+ "20500": {
+  "a": 2,
+  "x": "A 13-year-old can use the numeric (0–10) scale; FLACC is for preverbal or nonverbal children and CRIES is for neonates.",
+  "xa": "مراهق عمره 13 سنة نستخدم له مقياس الأرقام (Numeric scale)."
+ },
+ "20502": {
+  "x": "Adolescents understand numbers well, so the numeric rating scale is appropriate.",
+  "xa": "المراهق يقيم ألمه بمقياس الأرقام (Numeric)."
+ },
+ "20503": {
+  "x": "After hypospadias repair activity is restricted (no straddle toys or rough play) for about 2 weeks to protect the repair and stent.",
+  "xa": "بعد عملية hypospadias نقلل النشاط لمدة أسبوعين."
+ },
+ "20504": {
+  "x": "Adolescents value autonomy and privacy; explain directly to them with honest, clear information and invite questions.",
+  "xa": "المراهق نشرح له مباشرة بمعلومات صادقة وواضحة ونسمح له بالأسئلة."
+ }
+}
