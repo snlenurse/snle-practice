@@ -1,0 +1,347 @@
+{
+ "16234": {
+  "a": 3,
+  "o": [
+   "20 weeks",
+   "24 weeks",
+   "28 weeks",
+   "35 weeks"
+  ],
+  "x": "Surfactant production starts around 24 weeks, but it is only considered mature (L/S ratio about 2:1) at roughly 34–36 weeks; 16–28 weeks is too early.",
+  "xa": "الـ surfactant يكتمل نضجه تقريباً عند 35 أسبوع."
+ },
+ "16235": {
+  "x": "Routine screening for gestational diabetes is done at 24–28 weeks, when insulin resistance from placental hormones becomes noticeable.",
+  "xa": "فحص سكر الحمل يكون بين 24 و28 أسبوع."
+ },
+ "16236": {
+  "x": "The 50 g one-hour glucose challenge test is scheduled at 24–28 weeks for low-risk women, because placental anti-insulin hormones peak around this time.",
+  "xa": "اختبار 50 جرام للسكر يُعمل بين 24–28 أسبوع."
+ },
+ "16240": {
+  "x": "After fertilization in the fallopian tube, the zygote divides as it travels and reaches the uterine cavity in about 3–4 days, then implants around day 6–10.",
+  "xa": "البويضة الملقحة توصل الرحم بعد 3–4 أيام تقريباً."
+ },
+ "16241": {
+  "x": "The fundus is just above the symphysis at 12 weeks, midway to the umbilicus at about 16 weeks, and at the umbilicus at 20 weeks.",
+  "xa": "قاع الرحم في منتصف المسافة بين العانة والسرة عند 16 أسبوع."
+ },
+ "16242": {
+  "x": "Pain relief such as an epidural is usually given in the active phase of the first stage, when contractions are strong and labor is established, without slowing early labor.",
+  "xa": "يُعطى مسكن الألم غالباً في المرحلة النشطة (active phase) من المرحلة الأولى."
+ },
+ "16243": {
+  "a": 3,
+  "o": [
+   "Medication may have more than one trade name",
+   "Oxytocin causes excessive thirst",
+   "Oxytocin is toxic to the kidneys",
+   "Oxytocin has an antidiuretic effect (risk of water intoxication)"
+  ],
+  "x": "Oxytocin is structurally similar to ADH, so it causes water retention and can lead to water intoxication; strict intake and output monitoring detects this early.",
+  "xa": "الأوكسيتوسين له تأثير مضاد لإدرار البول (antidiuretic) وقد يسبب تسمم مائي، لذلك نراقب I&O."
+ },
+ "16244": {
+  "x": "Epidurals block sympathetic nerves and cause vasodilation and hypotension, so an IV fluid preload is given beforehand to maintain maternal blood pressure and placental perfusion.",
+  "xa": "قبل الـ epidural نعطي سوائل وريدية (preload) لمنع هبوط الضغط."
+ },
+ "16245": {
+  "x": "Before starting oxytocin, the nurse must confirm a reassuring fetal heart rate and a baseline contraction pattern, since oxytocin can cause uterine hyperstimulation and fetal distress.",
+  "xa": "قبل الأوكسيتوسين أهم شيء تقييم نبض الجنين والانقباضات."
+ },
+ "16247": {
+  "x": "Asking the woman to empty her bladder first makes the examination more comfortable and allows more accurate palpation of the fetus.",
+  "xa": "قبل مناورات ليوبولد نطلب من الحامل تفريغ المثانة."
+ },
+ "16248": {
+  "x": "Emptying the bladder before Leopold's maneuvers improves comfort and accuracy of abdominal palpation; the other actions follow afterward.",
+  "xa": "أول خطوة قبل Leopold هي تفريغ المثانة."
+ },
+ "16249": {
+  "x": "An empty bladder is the priority preparation for Leopold's maneuvers so the uterus can be palpated accurately and comfortably.",
+  "xa": "تفريغ المثانة هو الأولوية قبل مناورات Leopold."
+ },
+ "16250": {
+  "x": "Breastfeeding lowers the child's later risk of chronic diseases such as obesity, diabetes and asthma, and protects the mother too; it is not limited to infection protection.",
+  "xa": "الرضاعة الطبيعية تقلل خطر الأمراض المزمنة للطفل والأم."
+ },
+ "16251": {
+  "x": "Small, frequent meals avoid stomach overdistension and reduce reflux; large meals, lying down after eating and drinking with meals worsen heartburn.",
+  "xa": "لحرقة المعدة في الحمل: وجبات صغيرة ومتكررة."
+ },
+ "16253": {
+  "x": "An upright, well-supported sitting position helps the mother relax and position the baby for a good latch; lying flat or prone is not a recommended routine position.",
+  "xa": "أفضل وضعية للأم أثناء الرضاعة الجلوس بشكل مستقيم ومريح."
+ },
+ "16254": {
+  "x": "Maternal blood volume rises by about 40–50% to supply the placenta and protect against blood loss at delivery.",
+  "xa": "حجم الدم يزيد في الحمل بنسبة 40–50% تقريباً."
+ },
+ "16255": {
+  "x": "Frequent, on-demand breastfeeding empties the breasts regularly and prevents milk build-up; limiting feeds or binding the breasts makes engorgement worse.",
+  "xa": "الرضاعة المتكررة تمنع احتقان الثدي (engorgement)."
+ },
+ "16256": {
+  "x": "Babies should be fed on demand, and nipples should be washed with water only because soap removes natural oils and causes cracking; extra water is not needed.",
+  "xa": "الرضاعة حسب الطلب، وبدون صابون على الحلمة."
+ },
+ "16257": {
+  "o": [
+   "Upright (semi-sitting)",
+   "Supine",
+   "Side lying",
+   "Prone"
+  ],
+  "x": "Feeding the infant upright keeps milk from flowing back into the short, horizontal eustachian tube, which helps prevent and avoid worsening otitis media; lying flat increases the risk.",
+  "xa": "الطفل المصاب بالتهاب الأذن الوسطى يرضع وهو في وضع مستقيم (upright)."
+ },
+ "16259": {
+  "x": "Where safe formula is available (developed countries), maternal HIV is a contraindication because the virus passes through breast milk; a cold or fatigue is not a reason to stop.",
+  "xa": "عدوى HIV عند الأم تمنع الرضاعة في الدول المتقدمة."
+ },
+ "16260": {
+  "x": "Early and frequent breastfeeding gives the newborn glucose and helps keep blood sugar stable, preventing neonatal hypoglycemia.",
+  "xa": "الرضاعة المبكرة تحمي المولود من نقص السكر (hypoglycemia)."
+ },
+ "16261": {
+  "x": "Early breastfeeding jaundice is caused by low milk intake and shows up after the first 2–3 days, around day 3–4; jaundice in the first 24 hours is pathologic.",
+  "xa": "صفرة الرضاعة المبكرة تظهر تقريباً بعد اليوم 3–4."
+ },
+ "16262": {
+  "x": "Here the question means late-onset breast milk jaundice, which appears after the first week and peaks at about 2–4 weeks because of substances in breast milk.",
+  "xa": "صفرة حليب الأم المتأخرة تكون تقريباً عند 2–4 أسابيع."
+ },
+ "16263": {
+  "x": "Breastfeeding jaundice develops during the first week of life, usually from inadequate feeding and dehydration; jaundice at birth is pathologic.",
+  "xa": "صفرة الرضاعة تظهر خلال الأسبوع الأول."
+ },
+ "16264": {
+  "x": "Late-onset breast milk jaundice develops after the first week and typically peaks at 2–4 weeks; it is harmless and breastfeeding usually continues.",
+  "xa": "صفرة حليب الأم المتأخرة تظهر عند 2–4 أسابيع."
+ },
+ "16265": {
+  "x": "Nipples should be cleaned with water only; soap, alcohol and lotions dry the skin and cause cracking and soreness.",
+  "xa": "الأم المرضعة تغسل الحلمة بالماء فقط بدون صابون."
+ },
+ "16266": {
+  "x": "Antibodies such as IgA pass to the baby in breast milk, giving natural passive immunity; the baby does not make these antibodies itself.",
+  "xa": "الرضاعة الطبيعية تعطي مناعة سلبية (passive)."
+ },
+ "16267": {
+  "a": 0,
+  "x": "Heavy bright-red bleeding after delivery is most often from uterine atony, so the first action is to check and massage the fundus to make the uterus contract; vital signs and notifying the physician come next.",
+  "xa": "عند نزيف lochia rubra شديد أول إجراء تدليك قاع الرحم (fundal massage)."
+ },
+ "16270": {
+  "x": "Decelerations can mean fetal compromise, so after first-line measures the nurse should notify the physician promptly instead of only documenting or waiting.",
+  "xa": "عند ظهور هبوط في نبض الجنين على CTG نبلغ الطبيب."
+ },
+ "16271": {
+  "x": "Drops in FHR that do not consistently follow the contraction pattern, appearing with contractions and at rest, are variable decelerations and make the trace non-reassuring, needing closer evaluation.",
+  "xa": "الهبوط المتكرر في نبض الجنين مع الانقباضات وبدونها يعتبر non-reassuring."
+ },
+ "16272": {
+  "x": "Some anticonvulsants, including carbamazepine, can interfere with urine hCG tests and give a false-positive pregnancy result.",
+  "xa": "دواء carbamazepine قد يعطي نتيجة حمل إيجابية كاذبة."
+ },
+ "16274": {
+  "x": "Obesity is a major risk factor for hypertensive disorders of pregnancy; regular exercise is protective.",
+  "xa": "السمنة من أهم عوامل خطر ارتفاع الضغط في الحمل."
+ },
+ "16275": {
+  "x": "An overdistended uterus from twins, a large baby or polyhydramnios cannot contract well after delivery, causing atony and postpartum hemorrhage.",
+  "xa": "تمدد الرحم الزائد (توائم أو طفل كبير) يسبب ارتخاء الرحم ونزيف."
+ },
+ "16277": {
+  "x": "The active phase of the first stage of labor covers about 4(–6) to 7 cm dilation, so 6 cm is active labor; transition is 8–10 cm.",
+  "xa": "توسع عنق الرحم 6 سم يعني المرحلة النشطة (active phase)."
+ },
+ "16278": {
+  "x": "Measles and shingles (varicella zoster) are dangerous to a non-immune pregnant woman and her fetus, and C. difficile spores are hard to remove; a pneumonia patient on standard precautions is the safest assignment.",
+  "xa": "الممرضة الحامل تأخذ مريض الالتهاب الرئوي وتتجنب الحصبة والحزام الناري."
+ },
+ "16279": {
+  "x": "A tubal ectopic pregnancy typically causes sharp one-sided lower abdominal pain, with or without spotting; painless bleeding suggests placenta previa.",
+  "xa": "العلامة المميزة للحمل خارج الرحم ألم شديد في جهة واحدة أسفل البطن."
+ },
+ "16281": {
+  "x": "In a complete abortion all products of conception are passed and the cervix closes; partial expulsion is an incomplete abortion.",
+  "xa": "الإجهاض الكامل: خروج كل محتويات الحمل وانغلاق عنق الرحم."
+ },
+ "16282": {
+  "x": "In complete placenta previa the placenta covers the cervical os, so vaginal birth would cause severe hemorrhage and cesarean section is required.",
+  "xa": "المشيمة المنزاحة الكاملة تحتاج ولادة قيصرية."
+ },
+ "16284": {
+  "x": "Home tests are only presumptive; serum beta-hCG and ultrasound showing the gestational sac or fetal heart are used to confirm pregnancy.",
+  "xa": "تأكيد الحمل يكون بتحليل الدم beta-hCG والسونار."
+ },
+ "16285": {
+  "a": 0,
+  "x": "A pregnant (married) minor is treated as an emancipated minor for pregnancy-related care, so she can sign her own consent for the cesarean.",
+  "xa": "الحامل القاصر تعتبر مستقلة (emancipated) وتوقع على الموافقة بنفسها."
+ },
+ "16286": {
+  "q": "When does breast milk jaundice (late-onset jaundice, not early breastfeeding jaundice) typically develop?",
+  "x": "Breast milk jaundice is caused by factors in the milk; it starts after the first week and peaks at about 2–4 weeks, while early breastfeeding jaundice appears in the first days from poor intake.",
+  "xa": "صفرة حليب الأم (breast milk jaundice) تظهر عند 2–4 أسابيع."
+ },
+ "16288": {
+  "x": "Because the placenta lies over or near the cervix, cesarean section is the safe delivery method in placenta previa, especially when it is complete.",
+  "xa": "الولادة في المشيمة المنزاحة تكون قيصرية."
+ },
+ "16289": {
+  "x": "Antenatal corticosteroids such as dexamethasone or betamethasone speed up fetal surfactant production and lung maturity, lowering the risk of respiratory distress syndrome.",
+  "xa": "الديكساميثازون يعطى لتسريع نضج رئة الجنين."
+ },
+ "16292": {
+  "x": "A hard, round, movable (ballotable) mass in the fundus is the fetal head, so the buttocks are down, meaning breech presentation.",
+  "xa": "إذا كان الرأس (صلب ودائري) في قاع الرحم فالمجيء مقعدي (breech)."
+ },
+ "16293": {
+  "x": "The fetal head feels hard, round and movable; the buttocks feel soft and irregular.",
+  "xa": "الجزء الصلب الدائري المتحرك أسفل الرحم هو رأس الجنين."
+ },
+ "16294": {
+  "a": 0,
+  "x": "Cord prolapse happens when the presenting part is high (unengaged, negative station), leaving space for the cord to slip down after rupture of membranes; a low, engaged part blocks the cord.",
+  "xa": "من أسباب هبوط الحبل السري أن يكون الجزء المتقدم عالي (high station)."
+ },
+ "16295": {
+  "x": "Fundal height in centimeters roughly equals gestational weeks from 20–36 weeks, making it the routine way to track fetal growth.",
+  "xa": "قياس ارتفاع قاع الرحم (fundal height) يستخدم لمتابعة نمو الجنين."
+ },
+ "16297": {
+  "x": "Gestational diabetes is among the most common medical disorders in pregnancy, especially in Saudi Arabia; ectopic pregnancy and placenta previa are obstetric complications, not medical disorders.",
+  "xa": "سكر الحمل من أكثر الاضطرابات الطبية شيوعاً في الحمل."
+ },
+ "16299": {
+  "a": 3,
+  "x": "The fundus is at the umbilicus at 20 weeks and rises toward the xiphoid process by about 36 weeks, so a fundus far above the umbilicus best matches 36 weeks.",
+  "xa": "قاع الرحم يصل قرب عظمة القص (xiphoid) عند 36 أسبوع."
+ },
+ "16300": {
+  "x": "Breech presentation means the fetal buttocks or feet are the presenting part over the cervix instead of the head.",
+  "xa": "المجيء المقعدي (breech) يعني الأرداف أو الأرجل تنزل أولاً."
+ },
+ "16301": {
+  "x": "In normal active labor vaginal exams are done about every 4 hours, or when clinically needed, to reduce the risk of infection.",
+  "xa": "الفحص المهبلي في المرحلة النشطة كل 4 ساعات تقريباً."
+ },
+ "16302": {
+  "x": "Routine vaginal examination about every 4 hours in active labor is enough to assess progress while limiting infection risk.",
+  "xa": "الفحص المهبلي كل 4 ساعات في الولادة النشطة."
+ },
+ "16304": {
+  "x": "Midway between the symphysis pubis and the umbilicus corresponds to about 16 weeks, so 18 weeks is the closest option.",
+  "xa": "قاع الرحم في منتصف المسافة بين العانة والسرة يعني حوالي 16–18 أسبوع."
+ },
+ "16305": {
+  "x": "For shoulder dystocia, suprapubic pressure (usually with the McRoberts maneuver) frees the anterior shoulder; fundal pressure is contraindicated because it impacts the shoulder further.",
+  "xa": "في عسر ولادة الكتف نضغط فوق العانة (suprapubic pressure) وليس على قاع الرحم."
+ },
+ "16306": {
+  "x": "A competent patient may refuse any procedure, so the nurse advocates for her right to refuse the episiotomy.",
+  "xa": "نحترم رفض المريضة لشق العجان (episiotomy)."
+ },
+ "16307": {
+  "x": "The turtle sign means shoulder dystocia; suprapubic pressure, together with McRoberts positioning, dislodges the anterior shoulder, while fundal pressure worsens impaction.",
+  "xa": "علامة السلحفاة تعني عسر ولادة الكتف، والإجراء الضغط فوق العانة."
+ },
+ "16308": {
+  "x": "With the head crowning, the nurse supports controlled delivery and the perineum to prevent tears; forceful abdominal pushing is dangerous.",
+  "xa": "إذا ظهر رأس الجنين نساعد في الولادة وندعم العجان (perineum)."
+ },
+ "16309": {
+  "x": "Coaching gentle, controlled pushing and supporting the delivery helps an exhausted mother deliver safely; fundal pressure is not recommended.",
+  "xa": "نشجع الأم على الدفع المنظم وندعم الولادة، بدون ضغط على البطن."
+ },
+ "16310": {
+  "x": "The zygote travels down the fallopian tube and enters the uterus as a morula about 3–4 days after fertilization.",
+  "xa": "البويضة الملقحة تدخل الرحم بعد حوالي 4 أيام."
+ },
+ "16311": {
+  "x": "Surfactant appears around 24 weeks, but enough for mature lungs (L/S ratio 2:1) is reached at about 35–36 weeks, so 36–38 weeks is the best answer.",
+  "xa": "كمية الـ surfactant الكافية تكون تقريباً بعد 35–36 أسبوع."
+ },
+ "16312": {
+  "x": "Decelerations linked to contractions come from contractions affecting fetal circulation, through head compression, cord compression or reduced placental blood flow.",
+  "xa": "الهبوط المرتبط بالانقباضات سببه تأثير الانقباض على دورة دم الجنين."
+ },
+ "16314": {
+  "x": "A stable, normal fetal heart rate during contractions shows good oxygen reserve and a normal fetal response.",
+  "xa": "ثبات نبض الجنين مع الانقباضات يعني استجابة طبيعية."
+ },
+ "16315": {
+  "x": "In the occiput posterior position the fetal head presses on the mother's sacrum, causing severe back pain (back labor).",
+  "xa": "وضع ظهر الجنين جهة عمود الأم (OP) يسبب ألم ظهر شديد."
+ },
+ "16316": {
+  "x": "Each vaginal exam can bring bacteria into the uterus, especially after membranes rupture, so exams should be kept to a minimum but not avoided completely.",
+  "xa": "نقلل الفحص المهبلي قدر الإمكان لتقليل العدوى."
+ },
+ "16318": {
+  "x": "Cocaine use raises the risk of placental abruption, fetal distress and maternal hypertension, so the obstetric team must be told so they can manage care; calling police is not the nurse's role.",
+  "xa": "إذا ذكرت الحامل استخدام الكوكايين نبلغ فريق التوليد."
+ },
+ "16319": {
+  "x": "A high station (−3) means the presenting part is not engaged, so when membranes rupture the cord can slip past it and prolapse.",
+  "xa": "الوضع العالي للجنين (−3) يسبب هبوط الحبل السري."
+ },
+ "16320": {
+  "x": "The first step for fetal bradycardia is maternal repositioning, usually to the left lateral position, to relieve vena cava compression and improve placental blood flow; then oxygen, fluids and notification.",
+  "xa": "أول إجراء لبطء نبض الجنين وضع الأم على جنبها الأيسر."
+ },
+ "16321": {
+  "x": "Late decelerations mean uteroplacental insufficiency, so oxygen is given to improve fetal oxygenation along with lateral (preferably left) positioning; supine positioning and increasing oxytocin make it worse.",
+  "xa": "في late decelerations نعطي أكسجين ونوقف الأوكسيتوسين ونغيّر الوضعية."
+ },
+ "16322": {
+  "x": "V-shaped drops not related to contractions are variable decelerations from cord compression; the first step is changing maternal position to take pressure off the cord.",
+  "xa": "variable decelerations سببها ضغط الحبل السري، والإجراء الأول تغيير وضعية الأم."
+ },
+ "16323": {
+  "x": "Decelerations that suggest fetal hypoxia need prompt medical evaluation, so the nurse notifies the physician after starting intrauterine resuscitation; increasing oxytocin or pushing worsens hypoxia.",
+  "xa": "الهبوط الذي يدل على نقص أكسجين الجنين يستلزم إبلاغ الطبيب."
+ },
+ "16324": {
+  "x": "Station is measured from the ischial spines (0); positive numbers mean the presenting part is below the spines, so +1 is 1 cm below.",
+  "xa": "الوضع +1 يعني الرأس تحت مستوى الشوكتين الإسكيّتين (ischial spines)."
+ },
+ "16326": {
+  "x": "Repositioning the mother to the left lateral position is the first action for a falling FHR because it improves uteroplacental blood flow; increasing oxytocin is harmful.",
+  "xa": "عند هبوط نبض الجنين أول إجراء تغيير وضع الأم للجانب الأيسر."
+ },
+ "16327": {
+  "x": "Labor pain comes from cervical dilation and uterine contractions and is mostly felt in the lower abdomen, pelvis and lower back.",
+  "xa": "ألم الولادة يكون غالباً في الحوض وأسفل الظهر."
+ },
+ "16328": {
+  "x": "At term progesterone falls, removing its relaxing effect on the uterus, and oxytocin rises to stimulate contractions.",
+  "xa": "في الولادة يرتفع الأوكسيتوسين وينخفض البروجستيرون."
+ },
+ "16330": {
+  "x": "A full bladder takes up space in the pelvis and can block fetal descent and reduce contraction effectiveness, so the woman should void about every 2 hours.",
+  "xa": "المثانة الممتلئة تعيق نزول الجنين، لذلك نشجع على التبول المتكرر."
+ },
+ "16331": {
+  "x": "In a normal vertex birth the head crowns and delivers first, then the shoulders and the rest of the body; the placenta comes afterward in the third stage.",
+  "xa": "تسلسل الولادة الطبيعية: الرأس ثم الكتفين ثم الجسم."
+ },
+ "16332": {
+  "x": "Signs of placental separation include lengthening of the cord, a gush of blood, and a uterus that becomes firm and globular, not softer.",
+  "xa": "من علامات انفصال المشيمة استطالة الحبل السري."
+ },
+ "16333": {
+  "x": "Higher clotting factors in pregnancy, along with venous stasis, make the postpartum period high risk for deep vein thrombosis.",
+  "xa": "زيادة التخثر في الحمل تزيد خطر الجلطة الوريدية (DVT) بعد الولادة."
+ },
+ "16334": {
+  "x": "Blood volume rises by about 40–50% in pregnancy, so 50–60% is the closest option; 20–30% or less is too low.",
+  "xa": "حجم الدم يزيد في الحمل حوالي 50%."
+ },
+ "16336": {
+  "x": "Plasma volume and red cell mass together raise total blood volume by about 40–50% to meet placental needs and allow for blood loss at birth.",
+  "xa": "زيادة حجم الدم في الحمل 40–50%."
+ }
+}

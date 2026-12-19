@@ -1,0 +1,343 @@
+{
+ "15960": {
+  "x": "Magnesium toxicity shows as respiratory depression (<12/min) and diminished or absent reflexes, so the infusion must be stopped; 2+ reflexes and 30 mL/h urine output are normal.",
+  "xa": "علامات تسمم المغنيسيوم: هبوط التنفس وضعف المنعكسات، فنوقف المحلول."
+ },
+ "15961": {
+  "x": "Magnesium sulfate is a CNS depressant given in preeclampsia to prevent eclamptic seizures, not to treat blood pressure.",
+  "xa": "المغنيسيوم سلفات يعطى لمنع التشنجات (seizures) في تسمم الحمل."
+ },
+ "15962": {
+  "x": "Loss of deep tendon reflexes is the earliest sign of magnesium toxicity; hyperreflexia suggests worsening preeclampsia instead.",
+  "xa": "فقدان المنعكسات (DTR) أول علامة لتسمم المغنيسيوم."
+ },
+ "15963": {
+  "x": "Absent deep tendon reflexes signal magnesium toxicity, often followed by respiratory depression; increased reflexes point to the disease itself.",
+  "xa": "غياب المنعكسات يدل على تسمم المغنيسيوم."
+ },
+ "15964": {
+  "o": [
+   "Severe headache and blurred vision",
+   "Mild swelling of hands",
+   "Increased urine output",
+   "Low blood pressure"
+  ],
+  "x": "Severe headache and blurred vision reflect cerebral irritability and warn of impending eclamptic seizures; the other findings are not warning signs.",
+  "xa": "الصداع الشديد وتشوش الرؤية علامات قرب حدوث التشنج (eclampsia)."
+ },
+ "15965": {
+  "x": "Antenatal corticosteroids such as dexamethasone speed fetal surfactant production, lowering the risk of respiratory distress syndrome in a preterm birth.",
+  "xa": "الديكساميثازون يسرّع نضوج رئة الجنين (lung maturity)."
+ },
+ "15966": {
+  "x": "A woman laboring after a previous cesarean is at risk of uterine rupture (sudden severe pain, loss of station, fetal distress), which is an emergency.",
+  "xa": "بعد قيصرية سابقة أخطر مضاعفة هي تمزق الرحم (uterine rupture)."
+ },
+ "15968": {
+  "x": "A glucose of 324 mg/dL is markedly high and risks maternal ketoacidosis and fetal harm, so it needs immediate action; mild edema and weight gain are common.",
+  "xa": "سكر 324 مرتفع جداً ويحتاج تدخل فوري."
+ },
+ "15969": {
+  "x": "Seizures in a woman with preeclampsia that have no other cause define eclampsia.",
+  "xa": "التشنجات مع تسمم الحمل تسمى Eclampsia."
+ },
+ "15970": {
+  "x": "Magnesium sulfate is the drug of choice to prevent and treat eclamptic seizures; oxytocin and methylergonovine act on the uterus and terbutaline is a tocolytic.",
+  "xa": "المغنيسيوم سلفات هو دواء منع التشنجات."
+ },
+ "15971": {
+  "x": "Magnesium sulfate is given to prevent eclamptic seizures; it is not a primary antihypertensive.",
+  "xa": "الهدف من المغنيسيوم منع التشنج وليس خفض الضغط."
+ },
+ "15972": {
+  "x": "Sickling in placental vessels reduces oxygen delivery, putting the fetus at risk of hypoxia, growth restriction, preterm birth, and low birth weight.",
+  "xa": "فقر الدم المنجلي يسبب نقص أكسجين الجنين وتأخر نموه (IUGR)."
+ },
+ "15973": {
+  "a": 1,
+  "x": "During a sickle cell crisis, oxygen supports maternal saturation and fetal oxygenation, reducing further sickling; fluids and analgesia are also given, but oxygen most directly protects the fetus.",
+  "xa": "في أزمة الأنيميا المنجلية نعطي أكسجين لحماية الجنين."
+ },
+ "15974": {
+  "x": "Placental hormones increase insulin resistance, so insulin needs usually rise in the second and third trimesters (they may dip in the first); oral agents do not replace insulin in type 1.",
+  "xa": "احتياج الإنسولين يزيد في الثلث الثاني والثالث من الحمل."
+ },
+ "15975": {
+  "x": "Bleeding with a closed cervix and an ongoing pregnancy is a threatened abortion; inevitable abortion has an open os.",
+  "xa": "نزيف مع عنق رحم مغلق = إجهاض منذر (threatened abortion)."
+ },
+ "15976": {
+  "x": "By Naegele's rule (LMP + 7 days − 3 months + 1 year): 18 Sept 2023 becomes 25 June 2024.",
+  "xa": "قاعدة نيجل: أضف 7 أيام واطرح 3 شهور = 25 يونيو 2024."
+ },
+ "15977": {
+  "x": "Plasma volume rises more than red cell mass in pregnancy, diluting the blood (physiologic anemia).",
+  "xa": "زيادة البلازما أكثر من كريات الدم تسبب تخفيف الدم (hemodilution)."
+ },
+ "15978": {
+  "x": "Amniocentesis samples fetal cells for genetic analysis and can diagnose sickle cell disease; NST, BPP, and routine ultrasound assess wellbeing or anatomy, not genes.",
+  "xa": "بزل السائل الأمنيوسي (amniocentesis) يكشف الأمراض الوراثية."
+ },
+ "15979": {
+  "x": "Folic acid deficiency, especially early in pregnancy, increases the risk of neural tube defects such as spina bifida and anencephaly.",
+  "xa": "نقص حمض الفوليك يسبب عيوب الأنبوب العصبي (NTDs)."
+ },
+ "15982": {
+  "x": "The traditional low-risk schedule (monthly to 28 weeks, every 2 weeks to 36, then weekly) gives about 12–14 visits; WHO now recommends at least 8 contacts.",
+  "xa": "الحامل الطبيعية تحتاج تقريباً 12 زيارة متابعة."
+ },
+ "15984": {
+  "x": "The second stage starts at full dilation (10 cm) and ends with birth; the urge to push confirms it.",
+  "xa": "من الفتحة الكاملة 10 سم حتى الولادة = المرحلة الثانية."
+ },
+ "15985": {
+  "x": "First-stage pain comes from cervical dilation and uterine contraction and is felt in the lower abdomen, wrapping around the waist to the back.",
+  "xa": "ألم المرحلة الأولى يكون أسفل البطن وحول الخصر."
+ },
+ "15986": {
+  "x": "Tailor sitting stretches the inner thigh and pelvic muscles and eases low back strain; leg lifting and squatting can increase back stress.",
+  "xa": "جلسة الخياط (tailor sitting) تخفف ألم أسفل الظهر."
+ },
+ "15987": {
+  "x": "Epigastric/RUQ pain in severe preeclampsia comes from liver swelling stretching Glisson's capsule (possible HELLP) and warns of eclampsia or hepatic rupture.",
+  "xa": "ألم أعلى البطن الأيمن في تسمم الحمل الشديد سببه تمدد كبسولة الكبد."
+ },
+ "15988": {
+  "x": "Warmth such as a warm bath or shower, plus a well-fitting supportive bra, eases breast tenderness; going without a bra or using continuous ice is not advised.",
+  "xa": "حمام دافئ وحمالة صدر داعمة يخففان ألم الثدي."
+ },
+ "15989": {
+  "a": 2,
+  "x": "The third stage runs from birth of the baby to delivery of the placenta; the fourth stage is the first 1–4 hours after the placenta is delivered.",
+  "xa": "من ولادة الطفل حتى خروج المشيمة = المرحلة الثالثة."
+ },
+ "15990": {
+  "x": "Prolonged labor followed by fever, uterine tenderness, and foul lochia is classic for postpartum endometritis.",
+  "xa": "حرارة وألم الرحم وإفرازات كريهة بعد الولادة = التهاب بطانة الرحم (endometritis)."
+ },
+ "15992": {
+  "x": "Epidural analgesia is injected into the epidural space of the lumbar spine (usually L3–L4), outside the dura.",
+  "xa": "الإبيدورال يعطى في الفراغ فوق الجافية بأسفل الظهر (lumbar)."
+ },
+ "15993": {
+  "x": "Early labor pain is often felt as low back discomfort that radiates to the lower abdomen; perineal pain comes later in the second stage.",
+  "xa": "ألم بداية الولادة يكون غالباً في أسفل الظهر."
+ },
+ "15994": {
+  "x": "The latent phase covers 0 to about 3–4 cm with mild, irregular contractions, and the woman is usually talkative and excited.",
+  "xa": "الطور الكامن: فتحة 0-3 سم وانقباضات خفيفة والمرأة متحمسة."
+ },
+ "15995": {
+  "x": "At 6 cm with regular contractions every 3–4 minutes she is in the active phase (about 4–7 cm); transition is 8–10 cm.",
+  "xa": "فتحة 6 سم = الطور النشط (active phase)."
+ },
+ "15996": {
+  "x": "Preeclampsia/pregnancy-induced hypertension happens more often in first pregnancies, a well-known risk factor.",
+  "xa": "البكرية أكثر عرضة لارتفاع ضغط الحمل (PIH)."
+ },
+ "15998": {
+  "x": "Contractions every 3–5 minutes lasting under 90 seconds with a reassuring FHR are an adequate, safe response to oxytocin, so the nurse documents and continues.",
+  "xa": "انقباضات طبيعية ونبض جنين طبيعي: سجّل واستمر بالأوكسيتوسين."
+ },
+ "15999": {
+  "x": "Hypertension and proteinuria with seizures is eclampsia; without seizures it would be preeclampsia.",
+  "xa": "ضغط + بروتين + تشنج = Eclampsia."
+ },
+ "16000": {
+  "x": "Severe pain (7/10) warrants effective analgesia, and an epidural can be offered when the woman requests it; distraction alone is not enough for this pain level.",
+  "xa": "الألم الشديد في الولادة يعالج بالإبيدورال عند طلب المريضة."
+ },
+ "16001": {
+  "x": "Pouring warm water over the perineum relaxes the urethral sphincter and triggers voiding, a simple first step before catheterization.",
+  "xa": "سكب ماء دافئ على المنطقة التناسلية يساعد على التبول بعد الولادة."
+ },
+ "16002": {
+  "q": "A primigravida presents to the labor suite at 40 weeks of gestation. Vaginal examination reveals cervical dilation of 9 cm, 100% effacement, and the fetal head at +2 station. The client is irritable, nauseated, and feels an overwhelming urge to defecate. Which phase of labor is this?",
+  "x": "8–10 cm with irritability, nausea, and rectal pressure is the transition phase, the last part of the first stage.",
+  "xa": "فتحة 9 سم مع عصبية وغثيان = مرحلة الانتقال (transition)."
+ },
+ "16003": {
+  "x": "Painless bright red bleeding in the third trimester with the placenta over the internal os is placenta previa; abruption is usually painful.",
+  "xa": "نزيف أحمر بدون ألم = المشيمة المنزاحة (placenta previa)."
+ },
+ "16004": {
+  "x": "After a cesarean, mothers should be supported to breastfeed and care for the baby, with early walking and good fluid intake.",
+  "xa": "بعد القيصرية ندعم الرضاعة الطبيعية ورعاية الطفل."
+ },
+ "16005": {
+  "x": "Each vaginal exam can carry organisms upward, so frequent exams raise the risk of chorioamnionitis, especially after membranes rupture.",
+  "xa": "كثرة الفحص المهبلي تزيد خطر العدوى."
+ },
+ "16006": {
+  "x": "Analgesia is usually given once active labor is established; too early may slow progress and too late may affect the newborn.",
+  "xa": "المسكن يعطى غالباً في الطور النشط من الولادة."
+ },
+ "16008": {
+  "x": "In mastitis, breastfeeding should continue from both breasts, including the affected one, because emptying the breast helps clear the infection and the milk is safe.",
+  "xa": "في التهاب الثدي استمري بالرضاعة من الثديين."
+ },
+ "16009": {
+  "a": 1,
+  "x": "During crowning the nurse coaches the mother on when and how to push to control delivery and protect the perineum; pulling on the baby is dangerous.",
+  "xa": "عند ظهور الرأس الممرضة توجه الأم متى وكيف تدفع."
+ },
+ "16010": {
+  "x": "Interviews about personal experiences give descriptive, non-numerical data, which is qualitative research.",
+  "xa": "المقابلات عن التجارب الشخصية = بيانات نوعية (qualitative)."
+ },
+ "16011": {
+  "x": "Measuring exposure and outcome at a single point in time is a cross-sectional study; cohort and longitudinal designs follow people over time.",
+  "xa": "الدراسة في نقطة زمنية واحدة = cross-sectional."
+ },
+ "16012": {
+  "x": "Communication between people at different levels in different departments is diagonal; horizontal is between peers at the same level.",
+  "xa": "تواصل بين مستويات وأقسام مختلفة = تواصل قطري (diagonal)."
+ },
+ "16013": {
+  "a": 1,
+  "x": "Active genital herpes lesions at term call for cesarean delivery to prevent neonatal herpes from passing through the birth canal.",
+  "xa": "وجود تقرحات هربس نشطة = ولادة قيصرية."
+ },
+ "16014": {
+  "q": "A pregnant woman at 32 weeks' gestation feels dizzy and lightheaded while her fundal height is being measured. Her skin is pale and moist. What is the most appropriate initial nursing action?",
+  "x": "Dizziness, pallor, and moist skin when lying flat are supine hypotensive syndrome from the uterus compressing the vena cava; turning her to the left side restores venous return.",
+  "xa": "هبوط الضغط عند الاستلقاء على الظهر: اقلبي الحامل على جنبها الأيسر."
+ },
+ "16015": {
+  "x": "Bleeding that continues with a firm, contracted uterus suggests a cervical or vaginal laceration, since atony gives a boggy uterus.",
+  "xa": "رحم متماسك مع استمرار النزيف = تمزق في العنق أو المهبل."
+ },
+ "16017": {
+  "x": "Fatigue and pallor after delivery suggest postpartum anemia from blood loss, so hemoglobin is the priority test.",
+  "xa": "تعب وشحوب بعد الولادة: نفحص الهيموجلوبين."
+ },
+ "16018": {
+  "x": "Foul-smelling lochia points to infection; normal lochia has a fleshy, non-offensive odor.",
+  "xa": "رائحة كريهة للنفاس تدل على عدوى."
+ },
+ "16019": {
+  "x": "Heavy bright red bleeding after birth is most often from uterine atony, so the first action is fundal massage to make the uterus contract.",
+  "xa": "النزيف بعد الولادة: أول إجراء تدليك قاع الرحم (fundal massage)."
+ },
+ "16020": {
+  "x": "Birth is imminent, so the nurse must help with the delivery where she is; transferring or waiting would put mother and baby at risk.",
+  "xa": "الولادة وشيكة: الممرضة تساعد في الولادة في الطوارئ."
+ },
+ "16022": {
+  "x": "Folic acid taken before conception and in early pregnancy lowers the risk of orofacial clefts as well as neural tube defects.",
+  "xa": "حمض الفوليك قبل وأثناء الحمل يقلل خطر الشفة الأرنبية."
+ },
+ "16023": {
+  "x": "The second stage begins at full cervical dilation (10 cm) and ends with birth of the baby.",
+  "xa": "المرحلة الثانية: من الفتحة الكاملة حتى خروج الطفل."
+ },
+ "16024": {
+  "x": "In a hydatidiform mole, proliferating trophoblastic tissue makes the uterus grow faster than dates, with very high hCG and a snowstorm ultrasound.",
+  "xa": "الحمل العنقودي: كبر سريع في حجم الرحم."
+ },
+ "16025": {
+  "x": "One-sided lower abdominal pain with bleeding in the first trimester is typical of a ruptured or tubal ectopic pregnancy.",
+  "xa": "ألم بجهة واحدة مع نزيف في بداية الحمل = حمل خارج الرحم (ectopic)."
+ },
+ "16026": {
+  "q": "A woman at 10 weeks of gestation presents with painless, light vaginal spotting. Pelvic examination demonstrates a closed cervical os and ultrasound confirms a viable fetus with cardiac activity. How is this condition diagnosed?",
+  "x": "Light bleeding with a closed os and a live fetus is a threatened miscarriage; the pregnancy may continue.",
+  "xa": "نزيف خفيف مع عنق مغلق وجنين حي = إجهاض منذر."
+ },
+ "16027": {
+  "x": "Uterine size greater than dates, very high hCG, and no fetal heart are hallmarks of molar pregnancy.",
+  "xa": "الحمل العنقودي: رحم أكبر من عمر الحمل وارتفاع hCG."
+ },
+ "16028": {
+  "x": "Hypertension found before 20 weeks is classed as chronic (pre-existing) hypertension; gestational hypertension starts after 20 weeks.",
+  "xa": "ضغط مرتفع قبل الأسبوع 20 = ضغط مزمن (chronic)."
+ },
+ "16029": {
+  "x": "A molar pregnancy typically causes a uterus larger than dates, very high hCG, and often severe nausea (hyperemesis).",
+  "xa": "الحمل العنقودي: الرحم أكبر من المتوقع."
+ },
+ "16030": {
+  "x": "High blood pressure before 20 weeks with otherwise normal labs means chronic hypertension, not a pregnancy-induced disorder.",
+  "xa": "ارتفاع الضغط قبل 20 أسبوع = ضغط مزمن."
+ },
+ "16031": {
+  "x": "Hypertension at 15 weeks (before 20 weeks) with normal findings indicates chronic hypertension.",
+  "xa": "ضغط عالي في الأسبوع 15 = ضغط مزمن."
+ },
+ "16032": {
+  "x": "Type II pneumocytes begin making surfactant around 24 weeks, though amounts are only adequate for breathing by about 34–36 weeks.",
+  "xa": "الرئة تبدأ إفراز السيرفاكتانت حوالي الأسبوع 24."
+ },
+ "16033": {
+  "x": "New hypertension after 20 weeks without proteinuria is classed as gestational hypertension; with protein it would be preeclampsia.",
+  "xa": "ضغط بعد الأسبوع 20 بدون بروتين = ضغط الحمل (gestational)."
+ },
+ "16034": {
+  "x": "New hypertension after 20 weeks with proteinuria, headache, and visual changes is preeclampsia; no seizures rules out eclampsia.",
+  "xa": "ضغط + بروتين بعد 20 أسبوع = تسمم الحمل (preeclampsia)."
+ },
+ "16035": {
+  "x": "Routine visits are monthly to 28 weeks, every 2 weeks from 28 to 36 weeks, then weekly until birth.",
+  "xa": "من 28 إلى 36 أسبوع كل أسبوعين، ثم كل أسبوع."
+ },
+ "16036": {
+  "x": "Threatened abortion is managed conservatively with rest, pelvic rest, and observation; a D&C would end a viable pregnancy.",
+  "xa": "الإجهاض المنذر يعالج بالراحة والمراقبة."
+ },
+ "16037": {
+  "x": "Bleeding with a closed cervix and no pain in early pregnancy is a threatened abortion.",
+  "xa": "نزيف مع عنق مغلق بدون ألم = إجهاض منذر."
+ },
+ "16038": {
+  "a": 1,
+  "o": [
+   "Follow a strict no-salt diet",
+   "Monitor weight daily",
+   "Complete bed rest",
+   "Daily strenuous exercise"
+  ],
+  "x": "At home, mild preeclampsia is managed by daily weight checks (sudden gain shows fluid retention), BP and protein monitoring, and fetal movement counts; strict salt restriction and full bed rest are no longer advised.",
+  "xa": "في تسمم الحمل الخفيف بالبيت: قياس الوزن يومياً."
+ },
+ "16039": {
+  "x": "Dexamethasone speeds fetal surfactant production to reduce respiratory distress if preterm birth happens.",
+  "xa": "الديكساميثازون لنضوج رئة الجنين."
+ },
+ "16040": {
+  "x": "Antenatal corticosteroids speed fetal lung maturity; they do not stop contractions or prevent infection.",
+  "xa": "الكورتيزون قبل الولادة يسرّع نضوج رئة الجنين."
+ },
+ "16041": {
+  "x": "New hypertension after 20 weeks in a woman with normal prior BP and no proteinuria or other signs is gestational hypertension.",
+  "xa": "ضغط جديد بعد 20 أسبوع بدون بروتين = ضغط الحمل."
+ },
+ "16042": {
+  "x": "Dependent edema without hypertension or proteinuria is physiologic and is eased by raising the legs; fluid restriction and lying supine are not helpful.",
+  "xa": "تورم القدمين الطبيعي: ارفعي الرجلين عدة مرات باليوم."
+ },
+ "16043": {
+  "x": "Painless bright red bleeding with the placenta fully covering the internal os is complete (total) placenta previa.",
+  "xa": "المشيمة تغطي عنق الرحم كاملاً = complete placenta previa."
+ },
+ "16044": {
+  "x": "Measuring fundal height (≈ weeks of gestation between 20 and 36) is the routine, noninvasive nursing check of fetal growth.",
+  "xa": "قياس ارتفاع قاع الرحم (fundal height) لتقييم نمو الجنين."
+ },
+ "16045": {
+  "x": "Increased dependency and introversion in late pregnancy are normal psychological adaptations as the woman prepares for birth.",
+  "xa": "اعتماد الحامل العاطفي على أسرتها في آخر الحمل أمر طبيعي."
+ },
+ "16046": {
+  "a": 1,
+  "x": "Both 120 and 160 bpm fall within the normal fetal heart rate range (110–160 bpm), so the nurse can reassure her.",
+  "xa": "نبض الجنين الطبيعي 110-160، فـ 120 طبيعي."
+ },
+ "16047": {
+  "x": "Elevated BP after 20 weeks without proteinuria or other abnormalities is gestational hypertension.",
+  "xa": "ضغط مرتفع فقط بعد 20 أسبوع = ضغط الحمل."
+ },
+ "16048": {
+  "x": "BP ≥160/110 with proteinuria plus headache and visual disturbance is preeclampsia with severe features; no seizure has occurred, so it is not eclampsia.",
+  "xa": "ضغط عالي جداً مع صداع وتشوش رؤية = تسمم حمل شديد."
+ }
+}

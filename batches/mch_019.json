@@ -1,0 +1,393 @@
+{
+ "16141": {
+  "x": "A 'cluster of grapes' (snowstorm) pattern on ultrasound is classic for a hydatidiform mole, caused by swollen fluid-filled chorionic villi.",
+  "xa": "منظر عنقود العنب في السونار يعني الحمل العنقودي (Hydatidiform mole)."
+ },
+ "16142": {
+  "x": "Epidural anesthesia blocks pain sensation from the lower body while the woman stays fully awake and able to take part in the birth.",
+  "xa": "التخدير فوق الجافية (Epidural) يخفف الألم والأم واعية تماماً."
+ },
+ "16143": {
+  "o": [
+   "Nullipara",
+   "Multipara",
+   "Primipara",
+   "Recurrent pregnancy loss (G3 P0)"
+  ],
+  "x": "Three or more consecutive losses before 20 weeks is recurrent pregnancy loss; she has been pregnant three times (G3) but has no births past viability (P0).",
+  "xa": "ثلاث إجهاضات متكررة تُسمّى فقدان الحمل المتكرر (Recurrent pregnancy loss) و G3 P0."
+ },
+ "16144": {
+  "x": "Oral intake before surgery raises aspiration risk under anesthesia, so the anesthesia provider must be told first to decide on timing.",
+  "xa": "إذا أكلت أو شربت قبل العملية نبلغ طبيب التخدير أولاً بسبب خطر الشفط (Aspiration)."
+ },
+ "16145": {
+  "x": "In an incomplete abortion some products of conception remain in the uterus, so D&C is done to remove them and stop bleeding.",
+  "xa": "الإجهاض غير الكامل (Incomplete abortion) يحتاج تنظيف D&C لإزالة البقايا."
+ },
+ "16146": {
+  "a": 1,
+  "o": [
+   "Administer antibiotics",
+   "Check vital signs",
+   "Assess lochia characteristics",
+   "Perform pelvic examination"
+  ],
+  "x": "Late postpartum bleeding can lead to hemorrhagic shock, so the nurse first checks vital signs to judge stability, then assesses lochia and notifies the provider.",
+  "xa": "نزيف بعد الولادة المتأخر: أول شيء نقيس العلامات الحيوية (Vital signs)."
+ },
+ "16148": {
+  "x": "The nurse should first explore the woman's own feelings privately and offer supportive counseling, respecting her autonomy rather than acting on family pressure.",
+  "xa": "نستكشف مشاعر المرأة على انفراد ونقدم لها دعم ونصيحة بدون ضغط من العائلة."
+ },
+ "16149": {
+  "x": "Nurses must give non-judgmental care and not impose personal beliefs; if conscientious objection applies, care is transferred safely, never refused or used to persuade.",
+  "xa": "الممرضة تقدم الرعاية بدون حكم على المريضة مهما كانت قناعاتها الشخصية."
+ },
+ "16150": {
+  "x": "Culturally sensitive care means accepting traditional practices that do no harm, which builds trust with the family.",
+  "xa": "نحترم عادات الأسرة الثقافية ما دامت غير ضارة بالأم."
+ },
+ "16152": {
+  "a": 0,
+  "x": "Para counts births at 20 weeks or more; miscarriages do not count, so she is G4 P0, i.e. nullipara (and a multigravida, not a multipara).",
+  "xa": "الإجهاضات لا تُحسب ولادات، فهي G4 P0 أي لم تلد (Nullipara)."
+ },
+ "16154": {
+  "x": "Multiple uterine scars weaken the wall, so labor after three cesareans carries a high risk of uterine rupture.",
+  "xa": "بعد عدة قيصريات أخطر مضاعفة للولادة الطبيعية هي تمزق الرحم (Uterine rupture)."
+ },
+ "16155": {
+  "x": "The most serious risk of VBAC is rupture of the previous uterine scar, which threatens both mother and fetus.",
+  "xa": "أخطر مضاعفة للولادة الطبيعية بعد القيصرية (VBAC) هي تمزق الرحم."
+ },
+ "16156": {
+  "q": "A woman with a uterine tumor has a radium implant placed in the cervix. To prevent displacement of the implant and radiation exposure, she should:",
+  "x": "Strict bed rest with minimal movement keeps an internal radiation implant from being dislodged.",
+  "xa": "مع زرع الإشعاع داخل عنق الرحم تبقى المريضة في السرير (Bed rest) حتى لا يتحرك الجهاز."
+ },
+ "16157": {
+  "x": "Concealed abruption traps blood behind the placenta, causing a rigid, board-like, tender uterus even without visible bleeding.",
+  "xa": "انفصال المشيمة المخفي يجعل البطن صلباً كاللوح (Board-like) ومؤلماً."
+ },
+ "16158": {
+  "x": "Frequent, complete emptying of the breast by feeding or pumping clears milk stasis and speeds recovery; breastfeeding should continue.",
+  "xa": "في التهاب الثدي (Mastitis) نستمر في الرضاعة وتفريغ الثدي باستمرار."
+ },
+ "16159": {
+  "x": "Assessing blood pressure and vital signs first gives the baseline severity of preeclampsia and guides urgent treatment.",
+  "xa": "أول إجراء مع تسمم الحمل (Preeclampsia) قياس الضغط والعلامات الحيوية."
+ },
+ "16160": {
+  "x": "Preeclampsia is defined by new hypertension after 20 weeks with proteinuria (or signs of organ involvement).",
+  "xa": "تسمم الحمل = ارتفاع الضغط + بروتين في البول (Hypertension + Proteinuria)."
+ },
+ "16161": {
+  "x": "Magnesium toxicity shows as lost reflexes, slow breathing and low urine output, so DTRs, respiratory rate and urine output are monitored closely.",
+  "xa": "مع المغنيسيوم نراقب المنعكسات (DTR) والتنفس وكمية البول."
+ },
+ "16162": {
+  "x": "A severe headache with visual disturbances signals cerebral irritability and warns of an impending eclamptic seizure.",
+  "xa": "الصداع الشديد مع زغللة النظر علامة خطر قرب التشنجات (Eclampsia)."
+ },
+ "16163": {
+  "x": "The nurse explores the woman's feelings and offers non-judgmental counseling so that she can make an informed, free decision.",
+  "xa": "نستكشف مشاعرها ونقدم إرشاد بدون حكم عليها."
+ },
+ "16164": {
+  "x": "After two cesareans, trial of labor carries a real risk of uterine scar rupture, so the woman must be told this clearly.",
+  "xa": "بعد قيصريتين نشرح لها خطر تمزق الرحم مع الولادة الطبيعية."
+ },
+ "16165": {
+  "x": "Kegel exercises strengthen the pelvic floor muscles that support the uterus and help prevent prolapse from worsening.",
+  "xa": "تمارين كيجل (Kegel) تقوي عضلات الحوض وتمنع هبوط الرحم."
+ },
+ "16166": {
+  "o": [
+   "Cow milk only",
+   "Formula with multivitamins",
+   "Expressed (pumped) breast milk",
+   "Water with supplements"
+  ],
+  "x": "Expressing and storing breast milk lets a working mother keep giving breast milk while away; cow's milk and water are unsuitable for infants.",
+  "xa": "الأم العاملة تشفط حليبها وتخزنه (Expressed breast milk) للطفل."
+ },
+ "16167": {
+  "x": "The nurse gives non-judgmental counseling and explains the legal and ethical options so the woman can decide in an informed way.",
+  "xa": "نقدم إرشاد بدون حكم ونوضح لها الخيارات القانونية والأخلاقية."
+ },
+ "16168": {
+  "a": 3,
+  "q": "ABG results: pH 7.37, HCO3 36 mEq/L, PaCO2 45 mmHg. What is the interpretation?",
+  "o": [
+   "Respiratory alkalosis",
+   "Metabolic acidosis",
+   "Respiratory acidosis",
+   "Metabolic alkalosis"
+  ],
+  "x": "The only clearly abnormal value is the high HCO3 (normal 22–26), pointing to a metabolic alkalosis; the PaCO2 at the upper limit and near-normal pH reflect compensation.",
+  "xa": "ارتفاع البيكربونات (HCO3) يعني قلوية أيضية (Metabolic alkalosis) مع تعويض."
+ },
+ "16169": {
+  "a": 3,
+  "q": "An abortion with vaginal bleeding and a negative hCG indicates which type?",
+  "x": "When all products of conception are expelled, bleeding settles and hCG falls to negative, which fits a complete abortion.",
+  "xa": "نزيف مع اختبار حمل سلبي (hCG) يعني إجهاض كامل (Complete abortion)."
+ },
+ "16170": {
+  "x": "Saudi regulations allow termination mainly when continuing the pregnancy endangers the mother's life or health, not on request.",
+  "xa": "في السعودية يُسمح بالإجهاض لإنقاذ حياة الأم."
+ },
+ "16172": {
+  "x": "Severe postpartum hemorrhage is the leading single cause of maternal death worldwide.",
+  "xa": "النزيف بعد الولادة (PPH) هو السبب الأول لوفيات الأمهات عالمياً."
+ },
+ "16173": {
+  "x": "The traditional schedule (monthly to 28 weeks, every 2 weeks to 36 weeks, then weekly) gives roughly 10–12 or more visits.",
+  "xa": "الجدول التقليدي لزيارات الحمل حوالي 10 إلى 12 زيارة."
+ },
+ "16174": {
+  "x": "Current WHO guidance recommends at least 8 antenatal contacts during pregnancy.",
+  "xa": "منظمة الصحة العالمية توصي بـ 8 زيارات حمل على الأقل."
+ },
+ "16175": {
+  "x": "The 2016 WHO model raised the minimum from 4 to 8 antenatal contacts for a positive pregnancy experience.",
+  "xa": "الحد الأدنى حسب WHO هو 8 زيارات (Contacts)."
+ },
+ "16176": {
+  "x": "In the active phase contractions become regular, every 3–5 minutes and lasting about 45–60 seconds.",
+  "xa": "في المرحلة النشطة (Active labor) الطلق كل 3 إلى 5 دقائق."
+ },
+ "16178": {
+  "x": "Fever, foul-smelling lochia and uterine tenderness are the classic signs of endometritis, an infection of the uterine lining.",
+  "xa": "حرارة + إفرازات كريهة + ألم الرحم = التهاب بطانة الرحم (Endometritis)."
+ },
+ "16180": {
+  "x": "An episiotomy is a surgical wound near the anus, so infection of the incision is its main specific risk.",
+  "xa": "بعد شق العجان (Episiotomy) الخطر الأكبر هو التهاب الجرح."
+ },
+ "16181": {
+  "a": 2,
+  "x": "While waiting for the placenta, skin-to-skin contact lets the baby root and suckle, which releases oxytocin to contract the uterus and help placental separation.",
+  "xa": "وضع الطفل على صدر الأم يحفز المص فيفرز الأوكسيتوسين (Oxytocin) ويساعد خروج المشيمة."
+ },
+ "16182": {
+  "x": "Avoiding intercourse for about 2 weeks lets the cervix close and lowers the risk of infection after abortion.",
+  "xa": "بعد الإجهاض تمتنع عن الجماع حوالي أسبوعين لتجنب العدوى."
+ },
+ "16183": {
+  "x": "After the baby is born, contractions continue to separate and expel the placenta, which is the third stage of labor.",
+  "xa": "استمرار الطلق بعد خروج الطفل لإخراج المشيمة (المرحلة الثالثة)."
+ },
+ "16184": {
+  "a": 2,
+  "o": [
+   "Presence of three umbilical cord vessels",
+   "Maternal temperature",
+   "All cotyledons and membranes intact",
+   "Fundal height"
+  ],
+  "x": "Placental integrity is confirmed by checking that all cotyledons and the membranes are complete, since retained pieces cause hemorrhage; the three cord vessels relate to the cord, not completeness.",
+  "xa": "نتأكد من اكتمال المشيمة بفحص الفلقات (Cotyledons) والأغشية."
+ },
+ "16185": {
+  "o": [
+   "Apply ice to the perineum",
+   "Give oral fluids",
+   "Place her in high Fowler's position",
+   "Bimanual compression"
+  ],
+  "x": "When massage and oxytocin fail, bimanual uterine compression is the next step to control atonic bleeding while further help and drugs are arranged.",
+  "xa": "إذا استمر النزيف بعد التدليك والأوكسيتوسين نعمل ضغط ثنائي على الرحم (Bimanual compression)."
+ },
+ "16186": {
+  "x": "A small drop in systolic pressure in a stable woman is within normal postpartum variation, so the nurse documents it and keeps monitoring.",
+  "xa": "انخفاض بسيط في الضغط مع استقرار الحالة طبيعي ويُوثّق."
+ },
+ "16187": {
+  "x": "The placenta is checked for completeness by making sure it is intact with all cotyledons and membranes present.",
+  "xa": "المشيمة الكاملة تكون سليمة مع أغشيتها (Intact with membranes)."
+ },
+ "16188": {
+  "x": "Lochia rubra, dark red, lasts about the first 3 days after delivery, followed by serosa and then alba.",
+  "xa": "في اليوم الثاني الإفرازات حمراء (Lochia rubra)."
+ },
+ "16189": {
+  "x": "Oxytocin contracts the uterus after birth, compressing blood vessels at the placental site to prevent postpartum hemorrhage.",
+  "xa": "الأوكسيتوسين بعد الولادة يقبض الرحم ويمنع النزيف."
+ },
+ "16190": {
+  "x": "If the uterus stays boggy after massage and bladder emptying, the nurse notifies the physician promptly for further treatment of atony.",
+  "xa": "إذا بقي الرحم رخواً بعد التدليك وتفريغ المثانة نبلغ الطبيب فوراً."
+ },
+ "16191": {
+  "x": "A soft, boggy uterus means atony, and fundal massage is the first action to make it contract and reduce bleeding.",
+  "xa": "الرحم الرخو (Boggy) نعمل له تدليك (Fundal massage)."
+ },
+ "16192": {
+  "x": "Soon after delivery the fundus is firm and lies at or near the umbilicus, then descends about 1 cm per day.",
+  "xa": "بعد الولادة يكون قاع الرحم عند السرة (Umbilicus)."
+ },
+ "16193": {
+  "x": "Within the first hours after birth the fundus is found at about the level of the umbilicus and then involutes about 1 cm daily.",
+  "xa": "بعد الولادة الرحم عند مستوى السرة."
+ },
+ "16194": {
+  "o": [
+   "Massage the fundus",
+   "Apply ice to the perineum",
+   "Place her in Trendelenburg position",
+   "Encourage ambulation"
+  ],
+  "x": "An uncontracted uterus is treated first with fundal massage to stimulate contraction and limit bleeding.",
+  "xa": "الرحم غير المنقبض نعمل له تدليك القاع (Fundal massage)."
+ },
+ "16195": {
+  "x": "After placental delivery, vital signs are checked every 15 minutes for the first hour because hemorrhage risk is highest then.",
+  "xa": "بعد خروج المشيمة نقيس العلامات الحيوية كل 15 دقيقة لمدة ساعة."
+ },
+ "16197": {
+  "x": "The fertilized ovum takes about 3–4 days to travel through the fallopian tube and reach the uterus as a morula.",
+  "xa": "البويضة الملقحة تصل الرحم بعد حوالي 4 أيام."
+ },
+ "16198": {
+  "x": "Implantation of the blastocyst into the endometrium happens about 6–12 days after fertilization.",
+  "xa": "الانغراس (Implantation) يحدث بعد 6 إلى 12 يوم من التلقيح."
+ },
+ "16199": {
+  "x": "Avoiding intercourse for about 2 weeks after a miscarriage reduces infection risk while the cervix closes.",
+  "xa": "بعد الإجهاض تمتنع عن الجماع أسبوعين."
+ },
+ "16200": {
+  "x": "Postpartum vital signs are taken every 15 minutes for the first hour, every 30 minutes for the second hour, then hourly as hemorrhage risk falls.",
+  "xa": "العلامات الحيوية: كل 15 دقيقة لساعة، ثم كل 30 دقيقة لساعة، ثم كل ساعة."
+ },
+ "16201": {
+  "x": "Right after the placenta delivers, vital signs are checked every 15 minutes for the first hour to catch early hemorrhage.",
+  "xa": "بعد المشيمة نقيس العلامات كل 15 دقيقة في الساعة الأولى."
+ },
+ "16202": {
+  "x": "In the fourth stage the nurse monitors vital signs, fundal tone and lochia every 15 minutes for the first hour to detect hemorrhage early.",
+  "xa": "في المرحلة الرابعة نراقب العلامات والرحم والإفرازات كل 15 دقيقة."
+ },
+ "16204": {
+  "x": "Once the first 2 hours are stable, vital signs are usually checked every 4 hours for the rest of the first 24 hours.",
+  "xa": "بعد أول ساعتين نقيس العلامات كل 4 ساعات."
+ },
+ "16205": {
+  "x": "Placing the baby on the chest encourages suckling, which releases oxytocin to contract the uterus and help deliver the placenta.",
+  "xa": "المص يفرز الأوكسيتوسين (Oxytocin) ويساعد خروج المشيمة."
+ },
+ "16206": {
+  "q": "All of the following are expected findings of preeclampsia EXCEPT:",
+  "o": [
+   "Proteinuria",
+   "Seizure",
+   "Hypertension",
+   "Onset after 20 weeks of pregnancy"
+  ],
+  "x": "Preeclampsia involves hypertension and proteinuria after 20 weeks; once seizures occur the condition is called eclampsia.",
+  "xa": "إذا ظهرت التشنجات (Seizure) تصبح الحالة Eclampsia وليست Preeclampsia."
+ },
+ "16209": {
+  "x": "Rupturing the membranes when the head is not engaged lets the cord slip down with the fluid gush, causing cord prolapse.",
+  "xa": "تمزيق الأغشية صناعياً (Amniotomy) يزيد خطر هبوط الحبل السري."
+ },
+ "16210": {
+  "x": "RhoGAM must be given within 72 hours of delivery to an Rh-negative unsensitized mother of an Rh-positive baby to prevent antibody formation.",
+  "xa": "إبرة RhoGAM تُعطى خلال 72 ساعة بعد الولادة."
+ },
+ "16212": {
+  "x": "An ectopic pregnancy is implantation outside the uterine cavity, most often in the fallopian tube.",
+  "xa": "الحمل خارج الرحم (Ectopic) غالباً في قناة فالوب."
+ },
+ "16213": {
+  "x": "In total placenta previa the placenta lies over the whole internal cervical os, causing painless bright red bleeding.",
+  "xa": "المشيمة المنزاحة (Placenta previa) تغطي فتحة عنق الرحم."
+ },
+ "16214": {
+  "x": "When the placenta completely covers the internal os it is total (complete) previa; partial covers part, marginal reaches the edge.",
+  "xa": "تغطية فتحة العنق بالكامل = Total placenta previa."
+ },
+ "16215": {
+  "x": "Total placenta previa means the placenta completely covers the internal cervical opening, so vaginal delivery is not possible.",
+  "xa": "المشيمة المنزاحة الكاملة تغطي فتحة العنق كلها وتحتاج قيصرية."
+ },
+ "16216": {
+  "x": "Placenta increta invades into the myometrium; accreta only attaches to it, and percreta goes through it to the serosa or nearby organs.",
+  "xa": "وصول المشيمة داخل عضلة الرحم = Placenta increta."
+ },
+ "16217": {
+  "x": "A tear extending through the anal sphincter complex into the rectal mucosa is a fourth-degree laceration.",
+  "xa": "التمزق الذي يصل إلى بطانة المستقيم = تمزق درجة رابعة (Fourth-degree)."
+ },
+ "16218": {
+  "a": 1,
+  "x": "Using the standard staging, 4–7 cm is the active phase and 8–10 cm is transition, so 7 cm with strong regular contractions is active phase.",
+  "xa": "توسع 7 سم يعني المرحلة النشطة (Active phase)، والانتقالية من 8 إلى 10 سم."
+ },
+ "16219": {
+  "o": [
+   "Placenta previa",
+   "Gestational DM",
+   "Preeclampsia",
+   "Eclampsia"
+  ],
+  "x": "Repeated high blood pressure with 3+ proteinuria indicates (severe) preeclampsia; eclampsia requires seizures.",
+  "xa": "ضغط مرتفع + بروتين في البول بدون تشنجات = Preeclampsia."
+ },
+ "16220": {
+  "x": "Gravida counts all pregnancies including the current one (4), and para counts previous births after 20 weeks (3), so she is G4 P3.",
+  "xa": "الحمل الرابع مع 3 ولادات = G4 P3."
+ },
+ "16221": {
+  "x": "Normal pregnancy lasts about 40 weeks (280 days) from the first day of the last menstrual period.",
+  "xa": "مدة الحمل الطبيعية 40 أسبوع."
+ },
+ "16222": {
+  "x": "Folic acid taken before and in early pregnancy greatly lowers the risk of neural tube defects such as spina bifida.",
+  "xa": "حمض الفوليك (Folic acid) يمنع تشوهات الأنبوب العصبي."
+ },
+ "16223": {
+  "o": [
+   "12 weeks",
+   "15 weeks",
+   "13 weeks",
+   "20 weeks"
+  ],
+  "x": "A 40-week pregnancy split into three gives trimesters of roughly 13 weeks each.",
+  "xa": "كل ثلث من الحمل (Trimester) حوالي 13 أسبوع."
+ },
+ "16224": {
+  "x": "Magnesium sulfate is given in severe preeclampsia to prevent seizures and in eclampsia to treat them; it is not an antihypertensive.",
+  "xa": "سلفات المغنيسيوم تُعطى لمنع أو علاج التشنجات وليست لخفض الضغط."
+ },
+ "16225": {
+  "x": "Four past pregnancies plus the current one make G5; births at 39 and 41 weeks are T2, 36 weeks is P1, one miscarriage is A1, and three living children are L3.",
+  "xa": "الحالة هي G5 T2 P1 A1 L3."
+ },
+ "16226": {
+  "x": "Methylergonovine causes vasoconstriction and can raise blood pressure, so BP is checked first and the drug is held if the woman is hypertensive.",
+  "xa": "قبل الميثرجين (Methylergonovine) نقيس الضغط لأنه يرفعه."
+ },
+ "16227": {
+  "x": "A pregnancy implanted in the fallopian tube is a tubal ectopic pregnancy.",
+  "xa": "الحمل في قناة فالوب = حمل خارج الرحم (Ectopic)."
+ },
+ "16228": {
+  "x": "Placenta accreta is abnormal adherence of the placenta to the myometrium due to a missing or defective decidua basalis.",
+  "xa": "التصاق المشيمة بجدار الرحم بدون طبقة فاصلة = Placenta accreta."
+ },
+ "16229": {
+  "x": "For mothers with gestational diabetes, breastfeeding improves insulin sensitivity and helps return blood glucose to normal after birth.",
+  "xa": "الرضاعة تساعد على ضبط سكر الدم عند أم سكري الحمل."
+ },
+ "16230": {
+  "x": "The zygote reaches the uterine cavity about 3–4 days after fertilization, then implants a few days later.",
+  "xa": "البويضة الملقحة تدخل الرحم بعد حوالي 4 أيام."
+ },
+ "16233": {
+  "x": "At about 36 weeks the fundus reaches its highest point at the xiphoid process, then drops slightly with lightening.",
+  "xa": "في الأسبوع 36 يكون قاع الرحم عند عظمة القص (Xiphoid)."
+ }
+}

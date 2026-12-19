@@ -1,0 +1,338 @@
+{
+ "16049": {
+  "x": "External cephalic version is offered around 36–37 weeks to turn a breech fetus to cephalic; cesarean is not needed immediately and induction or bed rest does not correct the presentation.",
+  "xa": "الجنين المقعدي عند 36 أسبوع: نحاول تدويره من الخارج (ECV)."
+ },
+ "16050": {
+  "x": "At about 36 weeks the fundus reaches its highest point near the xiphoid process; it is at the umbilicus at about 20 weeks.",
+  "xa": "عند 36 أسبوع يكون قاع الرحم عند الزائدة الخنجرية (xiphoid)."
+ },
+ "16051": {
+  "x": "Vaginal candidiasis is treated with antifungals and does not require cesarean; vaginal delivery is appropriate, with treatment to lower the risk of oral thrush in the newborn.",
+  "xa": "فطريات المهبل لا تمنع الولادة الطبيعية، نعالجها فقط."
+ },
+ "16052": {
+  "x": "FHR of 100 bpm is bradycardia; the first step is an intrauterine resuscitation measure such as turning the mother to her left side to improve placental blood flow, then notifying the provider.",
+  "xa": "نبض الجنين 100: أول شيء نقلب الأم على جنبها الأيسر ثم نبلغ الطبيب."
+ },
+ "16053": {
+  "x": "Sudden abdominal pain with a tender, rigid uterus suggests placental abruption, which can be concealed with no visible bleeding; placenta previa causes painless bleeding.",
+  "xa": "ألم مفاجئ ورحم مؤلم بدون نزيف ظاهر = انفصال المشيمة (abruption)."
+ },
+ "16054": {
+  "x": "In late pregnancy the enlarged uterus pushes up on the stomach and progesterone relaxes the lower esophageal sphincter, causing heartburn.",
+  "xa": "الحموضة آخر الحمل بسبب ضغط الرحم على المعدة."
+ },
+ "16055": {
+  "x": "Abdominal pain at term may mean labor has started, so assessing cervical dilation is the priority; glucose, eye exam and ketones are not relevant.",
+  "xa": "ألم البطن في الأسبوع 39: نفحص توسع عنق الرحم."
+ },
+ "16056": {
+  "x": "Tidal volume rises in pregnancy so breathing becomes deeper; heart rate and oxygen demand increase, and BP usually falls slightly in early pregnancy.",
+  "xa": "في الحمل يصير التنفس أعمق ويزيد نبض القلب واستهلاك الأكسجين."
+ },
+ "16058": {
+  "x": "The active phase (about 6–10 cm, by newer criteria) has strong, regular contractions and needs the most active nursing support and intervention.",
+  "xa": "المرحلة النشطة (active phase) تحتاج أكثر دعم وتدخل تمريضي."
+ },
+ "16059": {
+  "x": "Routine prenatal visits are every 4 weeks up to 28 weeks, every 2 weeks from 28–36 weeks, then weekly until birth.",
+  "xa": "زيارات الحمل كل 4 أسابيع حتى 28 أسبوع ثم تزيد."
+ },
+ "16060": {
+  "x": "A total placenta previa covers the internal os completely, so vaginal birth is impossible and cesarean is required when bleeding occurs.",
+  "xa": "المشيمة المنزاحة الكاملة (total previa) تحتاج قيصرية."
+ },
+ "16061": {
+  "x": "Bleeding with ultrasound findings that lead straight to cesarean points to total placenta previa, which blocks the cervical os and rules out vaginal delivery.",
+  "xa": "نزيف + قيصرية طارئة بعد الأشعة = مشيمة منزاحة كاملة."
+ },
+ "16063": {
+  "a": 0,
+  "x": "Classification by weight: under 2500 g is low birth weight and under 1500 g is very low birth weight, so 1800 g is low (small) birth weight; 1800 g at 29 weeks is not small for gestational age.",
+  "xa": "وزن أقل من 2500 جم = وزن منخفض (LBW)، وأقل من 1500 = منخفض جدًا."
+ },
+ "16065": {
+  "x": "Bright red, spurting bleeding with a firm, contracted uterus points to a genital tract laceration; atony causes a boggy uterus.",
+  "xa": "نزيف أحمر فاتح مع رحم متماسك = تمزق (laceration)."
+ },
+ "16066": {
+  "x": "Methylergonovine causes vasoconstriction and can raise blood pressure sharply, so BP is checked first and the drug is withheld if the patient is hypertensive.",
+  "xa": "قبل Methergine نقيس الضغط لأنه يرفع الضغط."
+ },
+ "16067": {
+  "x": "False (Braxton Hicks) contractions are irregular and do not dilate the cervix; the woman can rest, change activity and watch for signs of true labor.",
+  "xa": "الطلق الكاذب: ترتاح وتراقب الأعراض."
+ },
+ "16068": {
+  "x": "Uterine atony, where the uterus fails to contract after birth, is the most common cause of postpartum hemorrhage.",
+  "xa": "أشهر سبب لنزيف ما بعد الولادة هو ارتخاء الرحم (uterine atony)."
+ },
+ "16070": {
+  "x": "Loss of a pregnancy before 20 weeks is a spontaneous abortion (miscarriage); stillbirth refers to fetal death after 20 weeks.",
+  "xa": "فقدان الحمل قبل 20 أسبوع = إجهاض (abortion)."
+ },
+ "16071": {
+  "x": "After a miscarriage, avoiding intercourse (and tampons) for about 2 weeks lowers the risk of infection while the cervix closes.",
+  "xa": "بعد الإجهاض تتجنب الجماع أسبوعين لمنع العدوى."
+ },
+ "16073": {
+  "x": "Once bleeding is controlled and she is stable, the nurse helps her walk to the toilet; emptying the bladder helps the uterus stay contracted, and help is needed in case she feels dizzy.",
+  "xa": "بعد توقف النزيف نساعدها تروح الحمام لتفريغ المثانة."
+ },
+ "16074": {
+  "x": "Her uterus is firm and bleeding has stopped, so she can be helped to the bathroom; a full bladder pushes the uterus aside and can cause atony. A catheter or strict bed rest is not needed.",
+  "xa": "المثانة الممتلئة تسبب ارتخاء الرحم، فنساعدها تمشي للحمام."
+ },
+ "16075": {
+  "x": "A missed period in a woman of childbearing age needs a pregnancy test to rule out pregnancy, whatever she believes, before further treatment or medication.",
+  "xa": "تأخر الدورة يحتاج تحليل حمل حتى لو قالت المريضة لا."
+ },
+ "16076": {
+  "x": "A history of PPH raises the risk of it happening again, so close monitoring of the fundus, lochia and vital signs after delivery is the priority.",
+  "xa": "من عندها تاريخ نزيف بعد الولادة تحتاج مراقبة دقيقة بعد الولادة."
+ },
+ "16077": {
+  "x": "Continuous postpartum assessment of fundal tone, bleeding and vital signs allows early detection and treatment of recurrent hemorrhage.",
+  "xa": "المراقبة المستمرة بعد الولادة تكشف النزيف مبكرًا."
+ },
+ "16078": {
+  "x": "Prolonged labor and prolonged rupture of membranes (over 18–24 hours) let bacteria ascend into the uterus, raising the risk of chorioamnionitis and endometritis.",
+  "xa": "طول الولادة وتمزق الأغشية لفترة طويلة يزيد خطر التهاب الرحم (endometritis)."
+ },
+ "16079": {
+  "x": "Prolonged labor, especially with repeated vaginal exams, increases the risk of uterine infection (endometritis).",
+  "xa": "الولادة الطويلة تزيد خطر العدوى."
+ },
+ "16080": {
+  "x": "Bleeding and cramping with some tissue passed and an open os means an incomplete abortion; in an inevitable abortion no tissue has passed yet.",
+  "xa": "نزيف + خروج جزء من الأنسجة + عنق مفتوح = إجهاض غير كامل (incomplete)."
+ },
+ "16081": {
+  "x": "Para counts births at 20 weeks or more; with only first-trimester losses and no viable birth, she is nullipara (para 0).",
+  "xa": "لم تلد بعد 20 أسبوع أبدًا = nullipara."
+ },
+ "16082": {
+  "x": "Emptying the breast often by breastfeeding or pumping relieves milk stasis and is central to recovery from mastitis, alongside antibiotics when prescribed.",
+  "xa": "في التهاب الثدي: تفريغ الثدي باستمرار بالرضاعة أو الشفط."
+ },
+ "16083": {
+  "x": "New high blood pressure in pregnancy without proteinuria is classified as gestational hypertension (strictly, it should be confirmed with a repeat reading); preeclampsia needs proteinuria or organ involvement.",
+  "xa": "ارتفاع الضغط في الحمل بدون بروتين = ضغط الحمل (gestational hypertension)."
+ },
+ "16084": {
+  "x": "A woman in active labor may deliver soon and should not be moved or made to wait; the nurse prepares for an emergency delivery in the ER.",
+  "xa": "امرأة في ولادة نشطة ولا يوجد غرف: نجهز للولادة في الطوارئ."
+ },
+ "16085": {
+  "x": "At 8 cm delivery could be close, so transferring or sending her away is unsafe; prepare to deliver in the emergency department.",
+  "xa": "8 سم ولا يوجد سرير: نجهز للولادة في الطوارئ."
+ },
+ "16086": {
+  "x": "Vaginal exams raise the risk of infection, so they are kept to a minimum and done only when needed to assess progress or a change.",
+  "xa": "الفحص المهبلي يكون فقط عند الحاجة لتقليل العدوى."
+ },
+ "16087": {
+  "x": "An exhausted mother needs encouragement, rest between contractions and comfort measures; fundal pressure is unsafe and forced pushing worsens fatigue.",
+  "xa": "الأم المتعبة نطمّنها ونوفر لها الراحة."
+ },
+ "16088": {
+  "a": 0,
+  "x": "When a non-reassuring pattern (such as late decelerations) occurs during an oxytocin infusion, the first action is to stop the oxytocin; repositioning, oxygen and fluids come next.",
+  "xa": "إذا ظهر تباطؤ متأخر مع الأوكسيتوسين نوقف الأوكسيتوسين أولًا."
+ },
+ "16089": {
+  "x": "In the second stage the nurse coaches effective breathing and pushing with contractions to help the baby descend and limit maternal exhaustion.",
+  "xa": "في المرحلة الثانية نعلم الأم التنفس والدفع الصحيح."
+ },
+ "16090": {
+  "x": "A pudendal block numbs the perineum and is commonly used for episiotomy and its repair in the second stage of labor.",
+  "xa": "الشق العجاني (episiotomy) يستخدم له pudendal block."
+ },
+ "16091": {
+  "x": "Small, frequent meals and dry crackers (especially before getting up) ease morning sickness; large meals and spicy foods make it worse.",
+  "xa": "غثيان الحمل: وجبات صغيرة متكررة وبسكويت ناشف."
+ },
+ "16093": {
+  "x": "Bleeding, passage of some tissue and an open cervix point to an incomplete abortion; threatened abortion has a closed os.",
+  "xa": "خروج أنسجة + عنق مفتوح = إجهاض غير كامل."
+ },
+ "16094": {
+  "x": "Contractions every 1–2 minutes (tachysystole) with late decelerations mean the fetus is compromised; the oxytocin must be stopped right away.",
+  "xa": "انقباضات متقاربة + تباطؤ متأخر: نوقف الأوكسيتوسين فورًا."
+ },
+ "16095": {
+  "a": 1,
+  "x": "An urge to have a bowel movement in labor usually means the fetal head is pressing on the rectum and the cervix may be fully dilated, so the nurse does a vaginal exam to check progress; she should not go to the toilet.",
+  "xa": "الإحساس بالرغبة في التبرز أثناء الولادة: نفحص مهبليًا لأن الرأس قد نزل."
+ },
+ "16096": {
+  "x": "Decelerations during an oxytocin infusion are a warning sign, so the nurse stops the oxytocin and reassesses mother and fetus.",
+  "xa": "تباطؤ نبض الجنين مع الأوكسيتوسين: نوقفه ونعيد التقييم."
+ },
+ "16097": {
+  "x": "With stable vital signs and early labor, pain relief and support help her relax and labor progress; amniotomy or cesarean is not a nursing decision at this point.",
+  "xa": "ولادة بطيئة مع علامات مستقرة: نخفف الألم وندعم الأم."
+ },
+ "16098": {
+  "x": "Early decelerations mirror contractions and are caused by fetal head compression, common at 8 cm; they are benign and routine monitoring continues.",
+  "xa": "التباطؤ المبكر (early) سببه ضغط الرأس وهو طبيعي."
+ },
+ "16099": {
+  "x": "FHR over 160 bpm is fetal tachycardia and may signal infection or hypoxia, so it needs prompt reporting; the other values are acceptable in labor.",
+  "xa": "نبض الجنين 180 = تسرع، نبلغ الطبيب فورًا."
+ },
+ "16100": {
+  "x": "The first stage is the longest and is often marked by anxiety and pain, so continuous emotional support is most needed then.",
+  "xa": "الدعم النفسي أكثر ما نحتاجه في المرحلة الأولى."
+ },
+ "16101": {
+  "x": "Oxytocin can cause too-frequent contractions and fetal distress, so contractions and FHR are monitored closely.",
+  "xa": "مع الأوكسيتوسين نراقب الانقباضات ونبض الجنين."
+ },
+ "16102": {
+  "x": "Overly strong or frequent contractions from oxytocin risk fetal hypoxia and uterine rupture; stop the infusion first.",
+  "xa": "انقباضات قوية جدًا مع الأوكسيتوسين: نوقفه."
+ },
+ "16103": {
+  "x": "A competent patient has the right to refuse any procedure; the nurse respects her decision and makes sure the physician knows of the refusal.",
+  "xa": "نحترم رفض المريضة لأن لها حق الرفض."
+ },
+ "16105": {
+  "x": "With cord prolapse, the nurse relieves pressure on the cord by lifting the presenting part with a gloved hand and positioning (Trendelenburg or knee-chest); never push the cord back.",
+  "xa": "هبوط الحبل السري: نرفع الرأس عن الحبل ونضع الأم في Trendelenburg."
+ },
+ "16106": {
+  "x": "Fibroids interfere with uterine contraction after birth, raising the risk of atony and postpartum hemorrhage.",
+  "xa": "الأورام الليفية تزيد خطر نزيف ما بعد الولادة."
+ },
+ "16108": {
+  "x": "Antenatal corticosteroids such as dexamethasone or betamethasone speed up surfactant production and fetal lung maturity; they do not stop contractions.",
+  "xa": "الديكساميثازون يسرع نضج رئة الجنين."
+ },
+ "16109": {
+  "x": "At 8 cm with no rooms, birth may be close, so the nurse prepares to deliver in the ED rather than transferring her or telling her to hold back.",
+  "xa": "8 سم ولا يوجد غرف: نولدها في الطوارئ."
+ },
+ "16111": {
+  "x": "Heavy late bleeding, a uterus that is still palpable (subinvolution) and fever weeks after birth suggest retained placental fragments, often with infection.",
+  "xa": "نزيف متأخر + رحم لم يرجع + حرارة = بقايا مشيمة."
+ },
+ "16112": {
+  "x": "A firm uterus above the umbilicus and deviated to one side (usually the right) is a classic sign of a distended bladder; she should void.",
+  "xa": "الرحم مرتفع ومائل لليمين = مثانة ممتلئة."
+ },
+ "16113": {
+  "x": "The uterus is normally no longer palpable abdominally by about 10–14 days postpartum, so this is a normal finding to document.",
+  "xa": "بعد أسبوعين من الولادة الرحم لا يُحس، وهذا طبيعي."
+ },
+ "16114": {
+  "a": 0,
+  "x": "Lochia rubra (dark red) lasts about days 1–3, serosa (pink-brown) about days 4–10, and alba (whitish) after that, so day 3 is still rubra.",
+  "xa": "اليوم 1–3 بعد الولادة الإفرازات حمراء (lochia rubra)."
+ },
+ "16115": {
+  "x": "By day 4 the mother is preparing for or past discharge, so teaching on self-care, warning signs and follow-up visits is most relevant.",
+  "xa": "في اليوم الرابع نعلّمها العناية بعد الولادة والمتابعة."
+ },
+ "16116": {
+  "x": "In early pregnancy (up to 28 weeks) routine prenatal visits are every 4 weeks.",
+  "xa": "في بداية الحمل الزيارة كل 4 أسابيع."
+ },
+ "16117": {
+  "x": "Foul-smelling lochia suggests endometritis; serosa lochia, mild engorgement and fatigue are expected at this time.",
+  "xa": "الإفرازات ذات الرائحة الكريهة علامة عدوى."
+ },
+ "16118": {
+  "x": "A hydatidiform mole is abnormal overgrowth of trophoblastic (placental) tissue that forms grape-like vesicles instead of a normal pregnancy.",
+  "xa": "الحمل العنقودي = نمو زائد لأنسجة المشيمة (trophoblast)."
+ },
+ "16119": {
+  "x": "Uterine prolapse usually causes pelvic heaviness or pressure and a feeling that something is coming down through the vagina.",
+  "xa": "هبوط الرحم: ثقل في الحوض وإحساس بشيء نازل."
+ },
+ "16120": {
+  "x": "Active labor has regular contractions about every 3–5 minutes lasting 40–60 seconds; a strong urge to push is typical of the second stage.",
+  "xa": "الولادة النشطة: انقباضات منتظمة كل 3–5 دقائق."
+ },
+ "16121": {
+  "x": "An urge to defecate in labor usually means the head has descended onto the rectum and the cervix may be fully dilated, so a vaginal exam is needed; she should not go to the toilet.",
+  "xa": "رغبة التبرز أثناء الولادة: نفحص مهبليًا."
+ },
+ "16122": {
+  "o": [
+   "Encourage position changes and breathing techniques",
+   "Restrict movement completely",
+   "Delay breathing exercises",
+   "Keep the patient flat"
+  ],
+  "x": "In the active phase of the first stage, changing position and using breathing techniques ease pain and help labor progress; pushing waits until full dilation and lying flat compresses the vena cava.",
+  "xa": "في المرحلة النشطة نشجع تغيير الوضعية وتمارين التنفس."
+ },
+ "16123": {
+  "x": "Strong regular contractions take effort, so the mother often sweats and feels thirsty; the other options are abnormal or false.",
+  "xa": "مع الانقباضات القوية الأم تتعرق وتعطش."
+ },
+ "16124": {
+  "x": "Once the cervix is fully dilated (second stage), the nurse instructs and coaches the woman to push with contractions.",
+  "xa": "في المرحلة الثانية نطلب من الأم أن تدفع."
+ },
+ "16125": {
+  "x": "Culturally sensitive care respects family traditions while making sure the diet stays safe, balanced and nutritious.",
+  "xa": "نحترم ثقافة العائلة مع غذاء صحي متوازن."
+ },
+ "16126": {
+  "x": "Dark red lochia on days 1–3 is lochia rubra, which is expected on day 2.",
+  "xa": "إفرازات حمراء داكنة يوم 2 = lochia rubra طبيعية."
+ },
+ "16128": {
+  "x": "Losses before 20 weeks count as abortions, not births, so she has never given birth and is nullipara (she is multigravida).",
+  "xa": "إجهاضات فقط بدون ولادة = nullipara."
+ },
+ "16129": {
+  "x": "Gravida counts all pregnancies including the current one: 1 birth + 3 abortions + current = G5, P1, A3.",
+  "xa": "عدد الحمل يشمل الحالي: G5 P1 A3."
+ },
+ "16130": {
+  "x": "Third pregnancy = G3; one term birth = T1; no preterm = P0; one miscarriage = A1; one living child = L1.",
+  "xa": "الحمل الثالث + ولادة مكتملة + إجهاض + طفل حي = G3 T1 P0 A1 L1."
+ },
+ "16131": {
+  "x": "Anticoagulants used to prevent clots (e.g. heparin or enoxaparin) mainly carry a risk of bleeding.",
+  "xa": "مضادات التخثر أهم مضاعفاتها النزيف."
+ },
+ "16132": {
+  "x": "Increasing lochia may signal postpartum hemorrhage and needs urgent assessment; cramping while breastfeeding and mild fatigue are normal.",
+  "xa": "زيادة الإفرازات بعد الولادة تحتاج تقييم عاجل (نزيف)."
+ },
+ "16133": {
+  "o": [
+   "Breast engorgement",
+   "Foul-smelling lochia",
+   "Mild fatigue",
+   "Uterine cramping"
+  ],
+  "x": "Foul-smelling lochia is a sign of uterine infection after cesarean; engorgement, fatigue and mild cramping are expected in the first postpartum week.",
+  "xa": "رائحة الإفرازات الكريهة بعد القيصرية علامة عدوى."
+ },
+ "16134": {
+  "x": "First-trimester losses are abortions, not births, so a woman with no birth at 20 weeks or more is nullipara.",
+  "xa": "ثلاث إجهاضات بدون ولادة = nullipara."
+ },
+ "16135": {
+  "x": "BP of 160/110 or higher (systolic 190 here) with proteinuria meets the criteria for preeclampsia with severe features.",
+  "xa": "ضغط 160 أو أكثر مع بروتين في البول = تسمم حمل شديد."
+ },
+ "16136": {
+  "x": "A ruptured tubal pregnancy can cause rapid, massive intra-abdominal bleeding and hypovolemic shock.",
+  "xa": "الحمل خارج الرحم المنفجر خطره نزيف داخلي شديد."
+ },
+ "16137": {
+  "x": "Sudden one-sided pelvic pain with vaginal bleeding in early pregnancy suggests ectopic pregnancy; placenta previa is painless and happens later.",
+  "xa": "ألم في جهة واحدة من الحوض مع نزيف = حمل خارج الرحم."
+ },
+ "16140": {
+  "x": "Bleeding and pain with an open cervix in early pregnancy indicate an incomplete (or inevitable) abortion; threatened abortion has a closed os and an ectopic does not open the cervix.",
+  "xa": "نزيف + ألم + عنق مفتوح = إجهاض غير كامل."
+ }
+}
