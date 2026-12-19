@@ -13,9 +13,11 @@ create table if not exists public.progress (
   done         jsonb not null default '{}'::jsonb,   -- الاختبارات المنتهية ونتيجتها
   saved        jsonb not null default '[]'::jsonb,   -- أرقام الأسئلة المحفوظة 🔖
   days         jsonb not null default '[]'::jsonb,   -- أيام الستريك 🔥
+  prefs        jsonb not null default '{}'::jsonb,   -- زرعتي (النبتة والحوض) + موعد الاختبار
   created_at   timestamptz not null default now(),
   updated_at   timestamptz not null default now()
 );
+alter table public.progress add column if not exists prefs jsonb not null default '{}'::jsonb;
 
 -- الحماية: كل مستخدم يشوف ويعدّل صفه هو بس
 alter table public.progress enable row level security;

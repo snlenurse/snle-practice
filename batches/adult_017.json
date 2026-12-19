@@ -1,0 +1,493 @@
+{
+ "8212": {
+  "x": "TPN is a concentrated glucose solution, so starting at a slow rate and increasing gradually lets the pancreas adjust insulin output and prevents hyperglycemia; stopping it abruptly is what risks hypoglycemia.",
+  "xa": "نبدأ TPN تدريجياً عشان ما يصير ارتفاع سكر (hyperglycemia)."
+ },
+ "8214": {
+  "x": "Thalassemia patients receive repeated transfusions and already absorb extra iron, so iron supplements must be avoided to prevent iron overload (hemosiderosis).",
+  "xa": "مريض الثلاسيميا يتجنب حبوب الحديد لأن عنده تراكم حديد (iron overload)."
+ },
+ "8216": {
+  "x": "The obturator sign is elicited by flexing the right hip and knee and then internally rotating the hip; pain indicates an inflamed pelvic appendix irritating the obturator internus. Hip extension is the psoas sign, LLQ pressure is Rovsing's sign, and quick release is rebound tenderness.",
+  "xa": "علامة Obturator: نثني الورك الأيمن ونلفه للداخل (internal rotation)."
+ },
+ "8217": {
+  "q": "Which of the following is a main indication for in vitro fertilization (IVF)?",
+  "o": [
+   "Blocked or damaged fallopian tubes",
+   "Availability of a sperm donor",
+   "Complete absence of sperm production",
+   "Immunologic hormone disorder"
+  ],
+  "x": "IVF bypasses the fallopian tubes by fertilizing the egg in the lab, so blocked or damaged tubes are its classic indication. Complete absence of sperm cannot be treated by IVF with the partner's sperm, and donor sperm alone is usually used with simpler insemination.",
+  "xa": "أهم سبب لأطفال الأنابيب (IVF) هو انسداد قنوات فالوب."
+ },
+ "8218": {
+  "x": "The Wassermann test is a blood screening test for syphilis, done in pregnancy to detect and treat it early and prevent congenital syphilis.",
+  "xa": "تحليل Wassermann يكشف عن الزهري (syphilis)."
+ },
+ "8219": {
+  "a": 2,
+  "x": "The most common color blindness is the inherited red-green type, so the client will most likely have trouble distinguishing red (and green). Violet/blue defects are rare.",
+  "xa": "عمى الألوان الأشهر هو أحمر-أخضر، فيصعب عليه تمييز اللون الأحمر."
+ },
+ "8220": {
+  "x": "Rate = (900 mL × 20 gtt/mL) ÷ (6 h × 60 min) = 18,000 ÷ 360 = 50 drops/min.",
+  "xa": "900×20 ÷ 360 دقيقة = 50 نقطة بالدقيقة."
+ },
+ "8222": {
+  "x": "Skene's (paraurethral) glands lie on either side of the female urethra and secrete lubricating mucus. Bartholin's glands are beside the vaginal opening, and Cowper's and the prostate are male glands.",
+  "xa": "الغدد اللي جنب مجرى البول عند المرأة هي Skene's glands."
+ },
+ "8223": {
+  "x": "A normal adult blood pressure is below 120/80 mmHg, so 110/70 is normal; 130/100 is hypertensive and 90/60 or 50/40 are low.",
+  "xa": "الضغط الطبيعي للبالغ أقل من 120/80، مثل 110/70."
+ },
+ "8231": {
+  "x": "Placing a vibrating tuning fork on the top (midline) of the head and asking where the sound is heard is the Weber test, which detects one-sided hearing loss. The Rinne test compares bone and air conduction behind the ear.",
+  "xa": "الشوكة الرنانة على وسط الرأس = اختبار Weber."
+ },
+ "8236": {
+  "o": [
+   "Patient does not care about her",
+   "Patient is confused",
+   "Age-related sensory deficit",
+   "Mental problem"
+  ],
+  "x": "Older adults commonly have age-related hearing loss (presbycusis), so asking for repetition most likely reflects a sensory deficit, not confusion or lack of interest.",
+  "xa": "المسن يطلب الإعادة غالباً بسبب ضعف السمع مع العمر (Presbycusis)."
+ },
+ "8238": {
+  "a": 3,
+  "q": "A patient came to the ER with fever, right-sided abdominal pain and swelling, nausea, vomiting, and a WBC count of 18,000. Which complication should the nurse most expect and watch for?",
+  "o": [
+   "Cholecystitis",
+   "Gastritis",
+   "Colitis",
+   "Peritonitis"
+  ],
+  "x": "These findings suggest acute appendicitis; if the appendix ruptures, infection spreads into the abdominal cavity causing peritonitis (rigid board-like abdomen, worsening pain). Gastritis and colitis do not fit this localized right-sided picture.",
+  "xa": "التهاب الزايدة إذا انفجرت تسبب التهاب الصفاق (peritonitis)."
+ },
+ "8239": {
+  "q": "A patient has a UTI. Which drink is advised to help prevent UTI?",
+  "o": [
+   "Cranberry juice",
+   "Yogurt drink",
+   "Orange juice",
+   "Vegetable juice"
+  ],
+  "x": "Cranberry juice (along with plenty of water) acidifies urine and helps prevent bacteria from sticking to the bladder wall, reducing UTI recurrence.",
+  "xa": "عصير التوت البري (cranberry) مع الماء الكثير يساعد في الوقاية من التهاب المسالك."
+ },
+ "8240": {
+  "q": "A patient with pneumonia completed a course of levofloxacin. Which indicator best shows that the treatment was effective?",
+  "o": [
+   "WBC count returns to normal",
+   "Potassium level",
+   "Platelet count",
+   "Hematocrit (HCT)"
+  ],
+  "x": "Levofloxacin treats the bacterial infection, so a return of the WBC count to normal (with fever resolution and clearer lungs) shows the infection is resolving; K, platelets, and HCT do not reflect infection control.",
+  "xa": "نجاح المضاد الحيوي يبان برجوع كريات الدم البيضاء (WBC) للطبيعي."
+ },
+ "8241": {
+  "x": "The yellow puncture-resistant sharps container is for needles, blades and other sharps to prevent needlestick injuries; gloves and soiled dressings go in infectious waste bags.",
+  "xa": "الصندوق الأصفر للإبر والأدوات الحادة (sharps)."
+ },
+ "8242": {
+  "x": "Corticosteroids (prednisone) are the first-line treatment for nephrotic syndrome because they reduce the glomerular damage causing protein loss; diuretics only control edema.",
+  "xa": "علاج المتلازمة الكلوية (nephrotic syndrome) الأساسي هو الكورتيزون."
+ },
+ "8244": {
+  "x": "The umbilical cord stump should be kept clean and dry and left uncovered (diaper folded below it) to promote drying and separation and prevent infection.",
+  "xa": "السرة تبقى نظيفة وناشفة (clean & dry)."
+ },
+ "8245": {
+  "x": "The umbilical cord normally has two arteries and one vein (AVA); a single artery may be associated with congenital anomalies.",
+  "xa": "الحبل السري فيه شريانين ووريد واحد."
+ },
+ "8249": {
+  "o": [
+   "Vitamin D",
+   "Vitamin C",
+   "Iron",
+   "Riboflavin"
+  ],
+  "x": "Red meat is the main source of easily absorbed heme iron, so vegetarians who avoid it are at highest risk for iron deficiency (and also vitamin B12). Folate and vitamin C are plentiful in plant foods.",
+  "xa": "النباتي اللي ما ياكل لحم أحمر معرض لنقص الحديد (iron)."
+ },
+ "8255": {
+  "q": "Which high-protein food should patients with gout avoid?",
+  "x": "Red meat (and organ meats) is high in purines, which break down into uric acid and trigger gout attacks; eggs and nuts are low-purine protein options.",
+  "xa": "مريض النقرس يتجنب اللحم الأحمر لأنه غني بالبيورين (purines)."
+ },
+ "8260": {
+  "o": [
+   "Valve opening only",
+   "Closure of heart valves at the start of contraction (lub) and relaxation (dub)",
+   "Blood flow turbulence",
+   "Electrical activity"
+  ],
+  "x": "S1 (lub) is closure of the mitral and tricuspid valves at the start of systole, and S2 (dub) is closure of the aortic and pulmonic valves at the start of diastole, so they mark contraction and relaxation. Turbulence causes murmurs.",
+  "xa": "صوت lub-dub هو إغلاق الصمامات مع انقباض وانبساط القلب."
+ },
+ "8266": {
+  "x": "Cyanosis (bluish skin and lips) is a sign of hypoxia; early hypoxia causes tachycardia and restlessness, not bradycardia or flushed skin.",
+  "xa": "الازرقاق (cyanosis) علامة نقص الأكسجين."
+ },
+ "8267": {
+  "x": "Left-sided heart failure backs blood into the lungs, causing pulmonary congestion with crackles and dyspnea; peripheral edema, JVD and hepatomegaly are right-sided signs.",
+  "xa": "فشل القلب الأيسر = احتقان رئة وخشخشة (crackles)."
+ },
+ "8271": {
+  "x": "CT pulmonary angiography is the diagnostic test of choice for pulmonary embolism because it directly shows the clot; chest X-ray and ABGs are nonspecific.",
+  "xa": "أفضل فحص للجلطة الرئوية هو الأشعة المقطعية (CT angiography)."
+ },
+ "8274": {
+  "a": 2,
+  "q": "What is the correct Hepatitis B vaccination schedule for infants (Saudi schedule)?",
+  "o": [
+   "0, 1, 3 months",
+   "0, 1, 6 months",
+   "Birth, then 2, 4, 6 months",
+   "0, 6, 12 months"
+  ],
+  "x": "In the Saudi national schedule, hepatitis B vaccine is given at birth and then at 2, 4 and 6 months (with the combined vaccines). The 0, 1, 6-month series is used for unvaccinated adults.",
+  "xa": "لقاح الكبد B للرضيع: عند الولادة ثم 2، 4، 6 شهور."
+ },
+ "8279": {
+  "x": "Post-lumbar puncture headache is the most common complication, caused by CSF leaking from the puncture site; keeping the patient flat and well hydrated helps.",
+  "xa": "أشهر مضاعفة بعد البزل القطني هي الصداع بسبب تسرب سائل CSF."
+ },
+ "8281": {
+  "x": "Hand hygiene before and after every patient contact is the single most effective way to prevent hospital-acquired infections; gloves do not replace it.",
+  "xa": "غسل اليدين أهم طريقة لمنع عدوى المستشفيات."
+ },
+ "8301": {
+  "x": "Dexamethasone is a corticosteroid that suppresses the immune system and masks fever, so the nurse must monitor closely for infection; it also causes hypertension, weight gain and hyperglycemia.",
+  "xa": "الديكساميثازون يضعف المناعة، فنراقب العدوى (infection)."
+ },
+ "8302": {
+  "x": "Sweating and confusion in a diabetic patient suggest hypoglycemia, so checking the blood glucose first allows immediate treatment.",
+  "xa": "سكري معرق ومشوش = نفحص السكر أول شي (hypoglycemia)."
+ },
+ "8306": {
+  "x": "A professional medical interpreter ensures accurate, confidential communication; speaking loudly does not help understanding, and relying on family may cause errors.",
+  "xa": "إذا المريض يتكلم لغة ثانية نجيب مترجم (interpreter)."
+ },
+ "8307": {
+  "x": "Most severe transfusion reactions occur within the first 15 minutes, so the nurse stays with the patient, infuses slowly and monitors closely during this period.",
+  "xa": "نبقى مع المريض أول 15 دقيقة من نقل الدم لمراقبة التفاعل."
+ },
+ "8308": {
+  "x": "Breast self-exam is best done about a week after the menstrual period ends, when hormonal swelling and tenderness are lowest.",
+  "xa": "فحص الثدي الذاتي بعد الدورة بأسبوع تقريباً."
+ },
+ "8312": {
+  "q": "Where is the best place to locate systematic reviews?",
+  "x": "The Cochrane Library is the main specialized database of high-quality systematic reviews; PubMed, MEDLINE and CINAHL index many types of articles.",
+  "xa": "المراجعات المنهجية (systematic reviews) نلقاها في مكتبة Cochrane."
+ },
+ "8315": {
+  "x": "Troponin is the most specific and sensitive cardiac marker for myocardial injury and stays elevated for up to 2 weeks; CK-MB, LDH and myoglobin are less specific.",
+  "xa": "أدق إنزيم للجلطة القلبية هو التروبونين (Troponin)."
+ },
+ "8316": {
+  "q": "Which condition is commonly associated with finger clubbing?",
+  "o": [
+   "Hypertension",
+   "Diabetes",
+   "Chronic hypoxia / lung disease",
+   "Kidney disease"
+  ],
+  "x": "Finger clubbing develops from long-standing low oxygen levels, as in chronic lung disease (COPD, cystic fibrosis, lung cancer) or cyanotic heart disease.",
+  "xa": "تعجر الأصابع (clubbing) سببه نقص أكسجين مزمن وأمراض الرئة."
+ },
+ "8318": {
+  "x": "Failing kidneys cannot excrete potassium, so hyperkalemia is expected and can cause dangerous arrhythmias; calcium usually falls rather than rises.",
+  "xa": "في الفشل الكلوي يرتفع البوتاسيوم (hyperkalemia)."
+ },
+ "8319": {
+  "x": "Excess cortisol in Cushing syndrome causes fat redistribution with a moon face and buffalo hump, plus weight gain, hypertension and hyperglycemia.",
+  "xa": "كوشينغ = وجه قمري (moon face)."
+ },
+ "8320": {
+  "x": "In Addison disease low cortisol raises ACTH, which stimulates melanocytes and causes bronze hyperpigmentation; patients also have hypotension and hypoglycemia.",
+  "xa": "أديسون = اسمرار الجلد (hyperpigmentation)."
+ },
+ "8322": {
+  "x": "An elevated WBC count (leukocytosis) most strongly indicates infection as the body sends white cells to fight pathogens.",
+  "xa": "ارتفاع كريات الدم البيضاء (WBC) يدل على عدوى."
+ },
+ "8323": {
+  "x": "Red meat is high in purines, which raise uric acid and trigger gout attacks; rice, vegetables and bread are low in purines.",
+  "xa": "مريض النقرس يتجنب اللحم الأحمر."
+ },
+ "8324": {
+  "x": "Progesterone thickens and maintains the endometrium, preparing it for implantation of the fertilized ovum and sustaining early pregnancy.",
+  "xa": "هرمون البروجسترون يجهز الرحم لانغراس البويضة."
+ },
+ "8326": {
+  "o": [
+   "Platelet count and bleeding time",
+   "BUN",
+   "Creatinine",
+   "Serum potassium"
+  ],
+  "x": "Aspirin inhibits platelet aggregation and increases bleeding risk, so platelet count and bleeding time should be monitored.",
+  "xa": "مع الأسبرين نراقب الصفائح ووقت النزف (bleeding time)."
+ },
+ "8328": {
+  "o": [
+   "Complete Blood Count (CBC)",
+   "Reticulocyte Count",
+   "Hemoglobin Electrophoresis",
+   "Serum Iron Levels"
+  ],
+  "x": "Hemoglobin electrophoresis identifies the abnormal hemoglobin S and is the definitive test for sickle cell anemia; CBC and reticulocyte count are only supportive.",
+  "xa": "التشخيص الأكيد للأنيميا المنجلية بتحليل Hemoglobin electrophoresis."
+ },
+ "8329": {
+  "x": "Vitamin C converts iron to a more absorbable form and increases its absorption, while calcium, milk and tea reduce it.",
+  "xa": "فيتامين C يزيد امتصاص الحديد، والشاي والحليب يقللونه."
+ },
+ "8332": {
+  "q": "Which of the following foods is rich in potassium?",
+  "o": [
+   "Banana",
+   "Tofu",
+   "Butter",
+   "Milk"
+  ],
+  "x": "Bananas are a classic high-potassium food; butter contains almost none, and tofu and milk contain smaller amounts.",
+  "xa": "الموز غني بالبوتاسيوم."
+ },
+ "8334": {
+  "x": "Rejection impairs the new kidney's function, so urine output decreases and creatinine and BUN rise, often with fever, graft tenderness and weight gain.",
+  "xa": "علامة رفض الكلية المزروعة: قلة البول وارتفاع الكرياتينين."
+ },
+ "8336": {
+  "x": "Respiratory rate does not reliably reflect fluid status, whereas urine output, skin turgor and capillary refill are used to assess hydration.",
+  "xa": "معدل التنفس ما يعتمد عليه لتقييم السوائل بالجسم."
+ },
+ "8341": {
+  "q": "Which of the following is the leading cause of injury in primary school-age children?",
+  "x": "Motor vehicle accidents (as passengers and pedestrians) are the leading cause of injury and death in school-age children, so seat belt and road safety teaching is key.",
+  "xa": "أهم سبب إصابات لطلاب الابتدائي هو حوادث السيارات."
+ },
+ "8345": {
+  "x": "Condoms act as a physical barrier to body fluids and are the only option listed that prevents STI transmission; oral contraceptives prevent pregnancy only.",
+  "xa": "الواقي الذكري (condom) يمنع انتقال الأمراض الجنسية."
+ },
+ "8346": {
+  "o": [
+   "120/80 mmHg",
+   "110/70 mmHg",
+   "140/90 mmHg",
+   "100/60 mmHg"
+  ],
+  "x": "A blood pressure of 140/90 mmHg or higher is classified as hypertension; the other readings are normal or low.",
+  "xa": "الضغط 140/90 أو أكثر يعتبر ارتفاع ضغط."
+ },
+ "8348": {
+  "q": "The accuracy of which thermometer is affected by eating, drinking and mouth breathing?",
+  "x": "The glass thermometer is traditionally used orally, so recent hot or cold drinks, food or mouth breathing alter the reading; wait 15–30 minutes after intake. Tympanic readings are unaffected by these factors.",
+  "xa": "الأكل والشرب يأثرون على ميزان الحرارة الفموي الزجاجي، ننتظر 15-30 دقيقة."
+ },
+ "8349": {
+  "x": "Vitamin D deficiency has been linked to poor sleep quality and sleep disorders, as vitamin D receptors are found in brain areas regulating sleep.",
+  "xa": "نقص فيتامين D مرتبط باضطرابات النوم."
+ },
+ "8352": {
+  "x": "When the fetus is at a high station (not engaged), there is space for the cord to slip past the presenting part when membranes rupture, raising prolapse risk; oligohydramnios and intact membranes reduce it.",
+  "xa": "الجنين المرتفع وغير النازل (high station) يزيد خطر هبوط الحبل السري."
+ },
+ "8355": {
+  "x": "The varicella vaccine is a live vaccine that prevents chickenpox; MMR covers measles, mumps and rubella and BCG covers TB.",
+  "xa": "لقاح الجديري المائي هو Varicella vaccine."
+ },
+ "8358": {
+  "q": "Who teaches about car and road safety?",
+  "x": "Health education, including injury prevention such as car seats and road safety, is a core nursing role in community and pediatric care.",
+  "xa": "الممرض هو اللي يثقف عن السلامة على الطريق."
+ },
+ "8359": {
+  "o": [
+   "To increase absorption",
+   "To prevent corneal injury",
+   "To block vision temporarily",
+   "To dry the eye surface"
+  ],
+  "x": "Instilling drops into the lower conjunctival sac rather than directly on the cornea avoids injuring the sensitive cornea and reduces discomfort.",
+  "xa": "نحط القطرة في الجفن السفلي عشان ما نأذي القرنية (cornea)."
+ },
+ "8365": {
+  "q": "You find a victim of a car accident unresponsive in the street with clear fluid leaking from the ear, and he needs rescue breathing. How will you open the airway?",
+  "x": "Clear fluid from the ear suggests a skull base fracture with possible spinal injury, so the jaw thrust is used to open the airway without moving the neck; head tilt–chin lift could worsen a cervical injury.",
+  "xa": "إذا نشك بإصابة رقبة أو رأس نفتح مجرى الهواء بـ Jaw thrust."
+ },
+ "8366": {
+  "a": 2,
+  "x": "Frequent errors are a patient-safety risk that needs proper follow-up, so the nurse should report to the supervisor, who can investigate and arrange training; ignoring or public confrontation is inappropriate.",
+  "xa": "إذا زميلك يغلط كثير، بلغ المشرف (supervisor) حفاظاً على سلامة المرضى."
+ },
+ "8367": {
+  "a": 1,
+  "q": "A nurse is caring for a patient who had a cerebrovascular accident with residual right-sided hemiparesis. The nurse places a trochanter roll extending from the patient's iliac crest to the mid-thigh. Which complication is this intended to prevent?",
+  "o": [
+   "Adduction of the leg",
+   "External rotation of the hip",
+   "Muscle spasms in the thigh",
+   "Flexion contractures of the knee"
+  ],
+  "x": "A trochanter roll placed along the outer thigh keeps the weak leg in neutral alignment and prevents external rotation of the hip; it does not prevent knee flexion contractures or spasms.",
+  "xa": "لفافة الـ trochanter roll تمنع لف الورك للخارج (external rotation)."
+ },
+ "8370": {
+  "q": "What is the most definitive diagnostic test for a diaphragmatic hernia?",
+  "x": "A chest X-ray is the main diagnostic test, showing bowel loops or stomach in the chest with mediastinal shift; other imaging is used only for confirmation in unclear cases.",
+  "xa": "تشخيص فتق الحجاب الحاجز بأشعة الصدر (chest X-ray)."
+ },
+ "8371": {
+  "q": "How can a nurse check for jaundice in a patient with dark skin?",
+  "x": "In dark-skinned patients jaundice is best seen in the sclera and hard palate, where pigment does not mask the yellow color; palms and soles can be misleading due to calluses.",
+  "xa": "في البشرة الداكنة نشوف الصفار في بياض العين وسقف الحلق."
+ },
+ "8376": {
+  "q": "An older male presents with sudden weakness (CVA suspected). What is the first action?",
+  "o": [
+   "Start IV fluids",
+   "STAT CT scan",
+   "Give aspirin",
+   "Monitor vitals"
+  ],
+  "x": "A STAT non-contrast CT scan must be done first to distinguish ischemic from hemorrhagic stroke before giving aspirin or thrombolytics.",
+  "xa": "إذا نشك بجلطة دماغية نسوي CT فوراً قبل أي علاج."
+ },
+ "8378": {
+  "x": "A pit about 6 mm deep that lasts more than a minute is graded 3+; 2+ is about 4 mm and resolves in 10–15 seconds, and 4+ is about 8 mm lasting 2–5 minutes.",
+  "xa": "وذمة بعمق 6 ملم وتستمر أكثر من دقيقة = درجة 3+."
+ },
+ "8379": {
+  "x": "Edema in heart failure results from fluid overload, so fluids (and sodium) are restricted and the legs elevated; increasing fluids or sodium would worsen it.",
+  "xa": "تورم القدم في فشل القلب: نقلل السوائل والملح ونرفع الرجل."
+ },
+ "8380": {
+  "x": "The yellow sharps container is puncture-resistant and used only for needles, blades and other sharp objects.",
+  "xa": "الحاوية الصفراء للإبر والأدوات الحادة."
+ },
+ "8381": {
+  "x": "For healthcare workers, an induration of 10 mm or more is a positive tuberculin test, so 12 mm is positive and needs a chest X-ray and follow-up.",
+  "xa": "اختبار السل 10 ملم أو أكثر عند العاملين الصحيين = إيجابي."
+ },
+ "8382": {
+  "x": "The left ventricle pumps oxygenated blood into the aorta and out to the body, which is why it has the thickest muscular wall.",
+  "xa": "البطين الأيسر يضخ الدم المؤكسج للجسم."
+ },
+ "8383": {
+  "q": "A nurse has completed all tasks and is now formally transferring responsibility for the patient's care to the next shift nurse. What is this process called?",
+  "x": "Handoff (handover) is the formal transfer of patient information and responsibility between nurses at shift change; delegation assigns a task while keeping responsibility.",
+  "xa": "تسليم المريض للشفت الثاني اسمه Handover."
+ },
+ "8384": {
+  "q": "A patient has a Body Mass Index (BMI) of 28 kg/m². How should the nurse classify this result?",
+  "o": [
+   "Underweight (<18.5)",
+   "Normal weight (18.5 to 24.9)",
+   "Overweight (25.0 to 29.9)",
+   "Obese (≥30.0)"
+  ],
+  "x": "A BMI of 28 falls in the 25.0–29.9 range, which is classified as overweight.",
+  "xa": "مؤشر كتلة الجسم 28 = زيادة وزن (overweight)."
+ },
+ "8385": {
+  "q": "For a patient with a history of recurrent urinary tract infections (UTI), which of the following is the best advice from the nurse?",
+  "x": "Wiping from front to back prevents fecal bacteria (E. coli) from reaching the urethra, the main cause of UTIs in women; the other measures help but are secondary.",
+  "xa": "المسح من الأمام للخلف أهم نصيحة لمنع التهاب المسالك."
+ },
+ "8386": {
+  "q": "The patient is bedridden and not allowed to walk. How can the nurse accurately measure the patient's weight?",
+  "x": "A bed scale or hoist (lift) scale weighs the patient accurately without requiring them to stand or sit.",
+  "xa": "المريض طريح الفراش نوزنه بميزان السرير (bed scale)."
+ },
+ "8387": {
+  "q": "What is the typical incubation period for chickenpox (varicella) after exposure to the virus?",
+  "x": "Varicella has an incubation period of about 10–21 days (usually 14–16), commonly taught as up to 21 days, which is why exposed people are watched for 21 days.",
+  "xa": "فترة حضانة الجديري المائي حتى 21 يوم."
+ },
+ "8388": {
+  "o": [
+   "0.1 mL",
+   "1 mL",
+   "10 mL",
+   "100 mL"
+  ],
+  "x": "One cubic centimeter (cc) equals exactly one milliliter, so the units are used interchangeably.",
+  "xa": "1 cc = 1 mL."
+ },
+ "8389": {
+  "o": [
+   "1 cc",
+   "2 cc",
+   "5 cc",
+   "10 cc"
+  ],
+  "x": "One milliliter is the same volume as one cubic centimeter (1 mL = 1 cc).",
+  "xa": "1 mL يساوي 1 cc."
+ },
+ "8390": {
+  "q": "A nurse is giving the hepatitis B vaccine series (0, 1, 6) to adult healthcare workers. Over how many months is the series completed?",
+  "x": "Adults receive three doses at 0, 1 and 6 months, so the series is completed over 6 months.",
+  "xa": "لقاح الكبد B للبالغين 0، 1، 6 شهور، يعني يكتمل خلال 6 شهور."
+ },
+ "8405": {
+  "q": "Which vaccine is given at 18 months (Saudi schedule)?",
+  "o": [
+   "Rotavirus",
+   "Hepatitis B",
+   "Hepatitis A",
+   "BCG"
+  ],
+  "x": "In the Saudi schedule, the 18-month visit includes hepatitis A (with DTaP and OPV boosters); rotavirus and hepatitis B are completed in infancy and BCG is given at birth.",
+  "xa": "عند 18 شهر يعطى لقاح الكبد A."
+ },
+ "8413": {
+  "q": "A 2-year-old girl came to the ER with her parent. She has frequent urination and lost 3 kg of weight. Which of the following is the best diagnostic test?",
+  "o": [
+   "CT",
+   "CBC",
+   "Fat level",
+   "Blood glucose level"
+  ],
+  "x": "Polyuria with weight loss in a child suggests type 1 diabetes, so a blood glucose level is the best initial diagnostic test.",
+  "xa": "طفل يكثر التبول وينقص وزنه = نفحص السكر بالدم (سكري النوع الأول)."
+ },
+ "8423": {
+  "q": "Which of the following is a low-pitched adventitious breath sound?",
+  "o": [
+   "Crackles",
+   "Rhonchi",
+   "Wheezing",
+   "Vesicular"
+  ],
+  "x": "Rhonchi are low-pitched, snoring sounds caused by secretions in the large airways that often clear with coughing; wheezes are high-pitched and vesicular sounds are normal.",
+  "xa": "الـ Rhonchi صوت منخفض شبه الشخير بسبب البلغم."
+ },
+ "8427": {
+  "a": 0,
+  "q": "(Picture question) A picture shows a pulmonary artery (Swan-Ganz) catheter in place. What is the purpose of this procedure?",
+  "o": [
+   "Measure pressures inside the heart and pulmonary artery",
+   "Check oxygen in pulmonary embolism",
+   "Drain air or fluid from the pleural space",
+   "Treat pneumothorax"
+  ],
+  "x": "A pulmonary artery (Swan-Ganz) catheter measures cardiac pressures such as pulmonary artery wedge pressure and cardiac output to guide treatment; draining the pleural space or treating pneumothorax is the job of a chest tube.",
+  "xa": "قسطرة Swan-Ganz تقيس الضغوط داخل القلب والشريان الرئوي."
+ },
+ "8428": {
+  "x": "A 14-year-old can understand numbers, so the numeric scale (or the faces scale) is appropriate; FLACC is for infants and non-verbal patients.",
+  "xa": "المراهق 14 سنة نستخدم له مقياس الأرقام أو الوجوه."
+ }
+}

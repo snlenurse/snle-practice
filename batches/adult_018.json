@@ -1,0 +1,347 @@
+{
+ "8430": {
+  "x": "A competent adult aged 18 or older gives her own consent for surgery; neither husband nor parents can consent for her.",
+  "xa": "المريضة البالغة الواعية توقّع الموافقة بنفسها فقط."
+ },
+ "8431": {
+  "x": "An S3 is linked to fluid volume excess, so monitoring intake and output is appropriate; a mild S3 can be physiologic in young adults and does not justify invasive tests.",
+  "xa": "صوت S3 مرتبط بزيادة السوائل، لذلك نراقب الداخل والخارج (I&O)."
+ },
+ "8432": {
+  "x": "Seeing near objects clearly but not distant ones is myopia (nearsightedness); hyperopia and presbyopia blur near vision.",
+  "xa": "يرى القريب ولا يرى البعيد = قصر النظر (Myopia)."
+ },
+ "8433": {
+  "x": "Hyperthyroidism raises metabolic rate, causing weight loss despite increased appetite; hypothyroidism and Addison disease do not cause hyperphagia.",
+  "xa": "فرط نشاط الغدة الدرقية يسبب نقص الوزن مع زيادة الشهية."
+ },
+ "8434": {
+  "a": 1,
+  "q": "A 25-year-old woman presents to the Emergency Room because she woke up this morning unable to see anything. All medical examinations are normal. She reports that two days ago her husband asked for a divorce. What is the most likely disorder?",
+  "o": [
+   "Pain disorder",
+   "Conversion disorder",
+   "Somatization disorder",
+   "Body dysmorphic disorder"
+  ],
+  "x": "A sudden neurological loss (blindness) with no organic cause right after a major stressor is conversion disorder; somatization involves many vague complaints over years.",
+  "xa": "فقدان مفاجئ للبصر بدون سبب عضوي بعد صدمة نفسية = اضطراب التحويل (Conversion)."
+ },
+ "8435": {
+  "x": "HIV antibodies usually become detectable about 3–6 weeks after infection (most people by 3 months), so testing one week after exposure is too early.",
+  "xa": "الأجسام المضادة لـ HIV تظهر عادة بعد 3–6 أسابيع (فترة النافذة Window period)."
+ },
+ "8439": {
+  "x": "Spoon-shaped (concave) nails are koilonychia, typical of iron-deficiency anemia; clubbing is linked to chronic hypoxia.",
+  "xa": "الأظافر الملعقية (Koilonychia) علامة فقر الدم بنقص الحديد."
+ },
+ "8440": {
+  "x": "In young children skin turgor is best assessed by pinching skin over the abdomen (or inner thigh) and watching how quickly it returns.",
+  "xa": "عند الأطفال نفحص مرونة الجلد بقرص جلد البطن."
+ },
+ "8441": {
+  "q": "At what age range is the HPV vaccine routinely recommended?",
+  "o": [
+   "A test must be taken before the vaccine",
+   "Age 9–26",
+   "Age does not matter",
+   "Give the patient information and vaccinate at any age"
+  ],
+  "x": "HPV vaccine is routinely recommended for ages 9–26 (ideally at 11–12); for ages 27–45 it is a shared decision after counseling.",
+  "xa": "لقاح HPV يُعطى روتينياً من عمر 9 إلى 26 سنة."
+ },
+ "8442": {
+  "x": "A generalized rash on the palms and soles with fever and lymphadenopathy weeks after a healed painless chancre is secondary syphilis.",
+  "xa": "طفح في الكفين والقدمين بعد قرحة غير مؤلمة = الزهري الثانوي (Secondary syphilis)."
+ },
+ "8443": {
+  "x": "Regular cranberry juice (2–3 times daily) may reduce recurrent UTIs by preventing bacterial adherence, but it never replaces antibiotics or water intake.",
+  "xa": "عصير التوت البري 2–3 مرات يومياً قد يقلل تكرار التهاب المسالك، ولا يغني عن المضاد الحيوي."
+ },
+ "8444": {
+  "x": "Hyperthyroidism shows increased T3 and T4 (with suppressed TSH).",
+  "xa": "في فرط الدرقية يرتفع T3 و T4 وينخفض TSH."
+ },
+ "8445": {
+  "x": "At 35 she is outside the routine range, but vaccination up to age 45 is possible after shared decision-making, so the nurse first provides information.",
+  "xa": "عمر 35: نعطيها معلومات عن لقاح HPV لتقرر مع الطبيب."
+ },
+ "8446": {
+  "x": "Hib is not routine for healthy adults, so the nurse first checks her immunization history and risk factors (e.g., asplenia) before deciding.",
+  "xa": "قبل إعطاء لقاح Hib للبالغ نراجع سجل التطعيمات السابقة."
+ },
+ "8447": {
+  "x": "Breast self-examination is taught monthly, ideally a few days after menstruation ends.",
+  "xa": "الفحص الذاتي للثدي مرة كل شهر بعد الدورة بأيام."
+ },
+ "8448": {
+  "x": "HPV vaccine is approved up to age 45, so a 35-year-old can still receive it after discussion; saying she is too old or needs a Pap smear first is incorrect.",
+  "xa": "لقاح HPV معتمد حتى عمر 45 سنة."
+ },
+ "8449": {
+  "x": "In any woman of reproductive age with amenorrhea, pregnancy must be ruled out first before FSH testing for premature menopause.",
+  "xa": "أول فحص عند انقطاع الدورة هو اختبار الحمل."
+ },
+ "8450": {
+  "x": "Routine HPV vaccination is recommended between 9 and 26 years of age.",
+  "xa": "العمر الروتيني للقاح HPV من 9 إلى 26 سنة."
+ },
+ "8451": {
+  "x": "Hashimoto's thyroiditis is an autoimmune destruction of the thyroid and is the most common cause of hypothyroidism.",
+  "xa": "مرض هاشيموتو يسبب قصور الغدة الدرقية (Hypothyroidism)."
+ },
+ "8452": {
+  "x": "Nurses are mandated reporters; suspected child abuse must be reported to the proper authorities, not confronted with parents or just observed.",
+  "xa": "عند الشك بإيذاء الطفل يجب التبليغ للجهات المختصة."
+ },
+ "8453": {
+  "x": "Breast self-examination should be done monthly.",
+  "xa": "الفحص الذاتي للثدي شهرياً."
+ },
+ "8455": {
+  "x": "A systolic pressure of 130–139 (or diastolic 80–89) is Stage 1 hypertension; the higher category determines the stage.",
+  "xa": "الضغط الانقباضي 130–139 = ارتفاع ضغط مرحلة أولى (Stage 1)."
+ },
+ "8456": {
+  "x": "HPV vaccine is approved up to age 45, so the nurse can give it to a 40-year-old who requests it after counseling; no screening test is required first.",
+  "xa": "يمكن إعطاء لقاح HPV حتى عمر 45 سنة."
+ },
+ "8457": {
+  "x": "Breast self-examination is recommended monthly.",
+  "xa": "الفحص الذاتي للثدي مرة كل شهر."
+ },
+ "8458": {
+  "x": "Moon face, purple striae, weight gain, hypertension and muscle weakness are classic signs of cortisol excess (Cushing syndrome).",
+  "xa": "وجه القمر والخطوط البنفسجية = متلازمة كوشينغ (Cushing)."
+ },
+ "8460": {
+  "x": "Intermittent claudication in a younger male heavy smoker suggests Buerger's disease (thromboangiitis obliterans); Raynaud's affects fingers with cold.",
+  "xa": "ألم الساق مع المشي عند مدخن شاب = مرض بيرجر (Buerger's)."
+ },
+ "8462": {
+  "x": "High TSH with low T4 and a painless goiter indicates primary hypothyroidism, most commonly from Hashimoto's thyroiditis; the others cause hyperthyroidism.",
+  "xa": "TSH مرتفع و T4 منخفض مع تضخم غير مؤلم = هاشيموتو."
+ },
+ "8465": {
+  "x": "Skin dimpling (retraction) can indicate an underlying malignancy and must be reported; slight asymmetry and everted nipples are normal.",
+  "xa": "تنقّر جلد الثدي (Dimpling) علامة خطر ويجب الإبلاغ عنه."
+ },
+ "8466": {
+  "x": "Dimpling suggests a tumor pulling on breast tissue and needs prompt reporting; mild size difference and everted nipples are normal.",
+  "xa": "تنقّر الثدي قد يدل على ورم ويُبلغ فوراً."
+ },
+ "8467": {
+  "x": "Primary hypothyroidism shows elevated TSH (pituitary compensating) with low free T4.",
+  "xa": "قصور الدرقية الأولي: TSH مرتفع و Free T4 منخفض."
+ },
+ "8468": {
+  "x": "A sustained reading of 130–139/80–89 mmHg is Stage 1 hypertension.",
+  "xa": "134/86 = ارتفاع ضغط مرحلة أولى."
+ },
+ "8469": {
+  "x": "Weight-bearing exercise such as walking stimulates bone formation and helps prevent osteoporosis; swimming is not weight-bearing and calcium should not be reduced.",
+  "xa": "التمارين الحاملة للوزن مثل المشي تقي من هشاشة العظام."
+ },
+ "8470": {
+  "x": "Early morning sputum before eating or drinking is most concentrated with secretions pooled overnight, giving the best yield for AFB.",
+  "xa": "عينة البلغم تؤخذ صباحاً بعد الاستيقاظ وقبل الأكل."
+ },
+ "8471": {
+  "x": "Frequent voiding of small amounts (overflow) indicates the bladder is not emptying, supporting urinary retention; 35 mL/hr is adequate output.",
+  "xa": "التبول بكميات صغيرة ومتكررة علامة احتباس البول."
+ },
+ "8472": {
+  "x": "Sudden severe eye pain, halos, a fixed mid-dilated pupil and cloudy cornea are classic for acute angle-closure glaucoma, an emergency.",
+  "xa": "ألم شديد بالعين مع هالات وحدقة متوسعة ثابتة = جلوكوما الزاوية المغلقة الحادة."
+ },
+ "8473": {
+  "x": "Acute eye pain, blurred vision, raised intraocular pressure and sluggish pupil indicate glaucoma; cataract is painless and gradual.",
+  "xa": "ارتفاع ضغط العين مع ألم وتشوش = الجلوكوما (Glaucoma)."
+ },
+ "8474": {
+  "x": "A professional medical interpreter ensures accurate understanding for informed teaching; family translation and English materials are unreliable.",
+  "xa": "للمريض الذي لا يجيد اللغة نستخدم مترجماً طبياً معتمداً."
+ },
+ "8475": {
+  "a": 2,
+  "x": "Unvaccinated adults with diabetes aged 19–59 are specifically recommended to receive hepatitis B vaccine because of shared glucose-monitoring equipment; influenza is advised for all adults yearly.",
+  "xa": "مريض السكري تحت 60 سنة يحتاج لقاح التهاب الكبد B."
+ },
+ "8476": {
+  "a": 2,
+  "x": "A beefy-red smooth tongue with numbness suggests pernicious anemia, so a serum vitamin B12 level is anticipated; the Schilling test is outdated.",
+  "xa": "اللسان الأحمر الأملس مع تنميل = نقص فيتامين B12، نفحص مستوى B12."
+ },
+ "8477": {
+  "x": "Smooth red tongue, pallor and neurological signs point to vitamin B12 deficiency, confirmed by serum B12 level; folate deficiency lacks neurological signs.",
+  "xa": "الأعراض العصبية مع اللسان الأحمر = نقص B12."
+ },
+ "8479": {
+  "q": "A 65-year-old patient is admitted after an accident. When assessing level of consciousness using the Glasgow Coma Scale, which response is checked first?",
+  "o": [
+   "Eye opening response",
+   "Verbal response",
+   "Motor response",
+   "Pupil size"
+  ],
+  "x": "The Glasgow Coma Scale is assessed in order: eye opening, then verbal response, then motor response.",
+  "xa": "في مقياس غلاسكو (GCS) نبدأ بفتح العينين ثم الكلام ثم الحركة."
+ },
+ "8480": {
+  "x": "Leakage with coughing is stress incontinence caused by weak pelvic floor muscles.",
+  "xa": "تسرب البول مع الكحة سببه ضعف عضلات الحوض (Stress incontinence)."
+ },
+ "8481": {
+  "x": "Kegel exercises strengthen pelvic floor muscles and improve stress incontinence.",
+  "xa": "تمارين كيجل (Kegel) تقوي عضلات الحوض."
+ },
+ "8482": {
+  "x": "Rest pain at night in a diabetic indicates advanced peripheral arterial disease; claudication is only a symptom with activity.",
+  "xa": "ألم الساق أثناء الراحة ليلاً عند السكري = مرض الشرايين الطرفية (PAD)."
+ },
+ "8483": {
+  "x": "Pink frothy sputum with crackles is the hallmark of pulmonary edema.",
+  "xa": "البلغم الوردي الرغوي = وذمة رئوية (Pulmonary edema)."
+ },
+ "8484": {
+  "x": "Adults 65 and older should receive pneumococcal vaccine and yearly influenza vaccine; hepatitis C has no vaccine.",
+  "xa": "فوق 65 سنة: لقاح الإنفلونزا والمكورات الرئوية."
+ },
+ "8486": {
+  "x": "Influenza (yearly) and pneumococcal vaccines are the key vaccines for adults over 65; DTaP, rotavirus and MMR are childhood vaccines.",
+  "xa": "كبار السن يحتاجون لقاح الإنفلونزا والمكورات الرئوية."
+ },
+ "8488": {
+  "x": "6–8 mL/kg × 70 kg gives 420–560 mL; 560 mL corresponds to the upper limit (8 mL/kg), while 700 mL exceeds the range.",
+  "xa": "حجم التنفس = 6–8 مل × 70 كغ = 420–560 مل."
+ },
+ "8489": {
+  "x": "Needing several pillows to breathe while lying down is orthopnea, typical of heart failure; PND is sudden waking with breathlessness.",
+  "xa": "الحاجة لعدة مخدات للتنفس = ضيق النفس الاستلقائي (Orthopnea)."
+ },
+ "8490": {
+  "x": "For a newly diagnosed diabetic, learning to monitor blood glucose is the foundation of self-management.",
+  "xa": "أهم تثقيف لمريض السكري الجديد هو قياس السكر."
+ },
+ "8491": {
+  "x": "When a patient lacks decision-making capacity, a legal surrogate (usually family) makes decisions on the patient's behalf.",
+  "xa": "المريض غير القادر على القرار يقرر عنه الوكيل/الأهل."
+ },
+ "8492": {
+  "x": "Not changing a fentanyl patch after 72 hours lets the effect wear off, causing pain, tachypnea and restlessness; heat would cause overdose with slow breathing.",
+  "xa": "عدم تغيير لصقة الألم بعد 72 ساعة يسبب رجوع الألم والتململ."
+ },
+ "8493": {
+  "x": "Chest pain radiating to the left arm with diaphoresis indicates acute MI, which is the priority regardless of COPD.",
+  "xa": "ألم صدر ينتشر لليد اليسرى مع تعرق = جلطة قلبية (MI) أولوية."
+ },
+ "8494": {
+  "x": "High Fowler's position lowers the diaphragm and improves lung expansion and oxygenation.",
+  "xa": "وضعية فاولر العالية تحسن التنفس."
+ },
+ "8495": {
+  "x": "A PPD test is read 48–72 hours after placement, measuring induration.",
+  "xa": "اختبار السل PPD يُقرأ بعد 48–72 ساعة."
+ },
+ "8497": {
+  "x": "Sudden VP shunt failure is most often due to obstruction (blockage) of the catheter.",
+  "xa": "توقف الشنت VP فجأة سببه غالباً انسداد."
+ },
+ "8498": {
+  "x": "Homan's sign (calf pain on dorsiflexion) is the classic bedside check for DVT, though ultrasound confirms the diagnosis.",
+  "xa": "علامة هومان (Homan's sign) تُفحص عند الشك بجلطة الساق."
+ },
+ "8499": {
+  "x": "Immobility slows peristalsis, causing constipation in bedridden patients.",
+  "xa": "قلة الحركة تبطئ حركة الأمعاء وتسبب الإمساك."
+ },
+ "8500": {
+  "x": "Redness on a dependent side signals early pressure injury; repositioning at least every 2 hours relieves pressure.",
+  "xa": "احمرار الجلد عند طريح الفراش: نغيّر الوضعية كل ساعتين."
+ },
+ "8501": {
+  "x": "A pressure-redistributing air mattress is the most effective option listed; massage over reddened areas causes harm and fluids should not be restricted.",
+  "xa": "الفرشة الهوائية تقي من قرح الفراش."
+ },
+ "8502": {
+  "x": "Repositioning every 2 hours relieves pressure and is the key measure to prevent pressure ulcers.",
+  "xa": "تغيير وضعية المريض كل ساعتين يمنع قرح الفراش."
+ },
+ "8503": {
+  "x": "Back pain and pain at the IV site early in a transfusion suggest a hemolytic reaction, so the transfusion is stopped immediately.",
+  "xa": "ألم الظهر أثناء نقل الدم = أوقف النقل فوراً."
+ },
+ "8504": {
+  "x": "After stopping, keep the IV line open with normal saline through new tubing; the blood bag is sent to the lab, not discarded.",
+  "xa": "بعد إيقاف الدم نشغّل محلول ملحي بأنبوب جديد."
+ },
+ "8505": {
+  "a": 2,
+  "x": "The first action in any suspected transfusion reaction is to stop the transfusion, then keep the line open with saline and notify the physician.",
+  "xa": "أول إجراء عند تفاعل نقل الدم هو إيقاف النقل."
+ },
+ "8506": {
+  "x": "1400 − 200 = 1200.",
+  "xa": "1400 ناقص 200 = 1200."
+ },
+ "8507": {
+  "x": "Sinus bradycardia is a regular sinus rhythm with a rate below 60 bpm.",
+  "xa": "بطء القلب الجيبي: أقل من 60 نبضة مع نظم طبيعي."
+ },
+ "8508": {
+  "x": "Potassium imbalances directly affect cardiac conduction and cause dysrhythmias, so potassium is closely monitored.",
+  "xa": "البوتاسيوم أهم أملاح نراقبها لمرضى القلب."
+ },
+ "8509": {
+  "x": "Frequent access of a central line increases manipulation of hubs, introducing bacteria and causing bloodstream infection.",
+  "xa": "كثرة سحب الدم من الخط المركزي تزيد العدوى."
+ },
+ "8510": {
+  "x": "A mild allergic skin reaction is managed by giving an antihistamine as ordered and reassessing before treatment.",
+  "xa": "الحساسية الجلدية قبل الكيماوي: نعطي مضاد الهيستامين."
+ },
+ "8511": {
+  "x": "Upper-lobe cavitation with night sweats, weight loss and low-grade fever is classic pulmonary tuberculosis.",
+  "xa": "تجاويف في الفص العلوي مع تعرق ليلي = السل."
+ },
+ "8512": {
+  "x": "Upper-lobe infiltrates with cavitation are characteristic of tuberculosis.",
+  "xa": "تجاويف الفص العلوي في الأشعة = السل (TB)."
+ },
+ "8513": {
+  "x": "Addison disease raises ACTH, which causes skin hyperpigmentation; moon face and weight gain belong to Cushing's.",
+  "xa": "اسمرار الجلد علامة مرض أديسون."
+ },
+ "8514": {
+  "x": "Avocado is very high in potassium and brown rice is higher than white rice, so these are avoided in dialysis patients.",
+  "xa": "الأفوكادو غني بالبوتاسيوم ويُتجنب بعد الغسيل الكلوي."
+ },
+ "8515": {
+  "x": "The nurse should provide accurate evidence-based information rather than endorsing or dismissing AI content.",
+  "xa": "الممرض يعطي معلومات مبنية على الدليل العلمي."
+ },
+ "8516": {
+  "x": "Chills and fever early in a transfusion indicate a reaction; stop it first and keep the line open with normal saline, then notify the physician.",
+  "xa": "حرارة ورعشة أثناء نقل الدم: أوقف النقل وشغّل محلول ملحي."
+ },
+ "8517": {
+  "x": "Dyspnea with hives signals a serious allergic reaction, so the transfusion is stopped immediately.",
+  "xa": "حساسية مع ضيق نفس أثناء نقل الدم: أوقف النقل فوراً."
+ },
+ "8518": {
+  "x": "The Mantoux test is read 48–72 hours after injection.",
+  "xa": "اختبار مانتو يُقرأ بعد 48–72 ساعة."
+ },
+ "8519": {
+  "x": "BMI 25–29.9 is overweight; 30 or above is obese.",
+  "xa": "مؤشر كتلة الجسم 28 = زيادة وزن (Overweight)."
+ },
+ "8520": {
+  "x": "A barrel chest results from chronic air trapping and lung hyperinflation in emphysema/COPD.",
+  "xa": "الصدر البرميلي علامة انتفاخ الرئة (COPD)."
+ },
+ "8521": {
+  "x": "Systolic 130–139 or diastolic 80–89 mmHg is Stage 1 hypertension.",
+  "xa": "134/85 = ارتفاع ضغط مرحلة أولى."
+ }
+}

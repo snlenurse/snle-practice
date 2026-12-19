@@ -1,0 +1,341 @@
+{
+ "8608": {
+  "x": "After a DNR decision, the nurse's role shifts to comfort and holistic care, including spiritual and emotional support for the family; finance, legal and medication changes belong to other team members.",
+  "xa": "بعد قرار عدم الإنعاش (DNR) تقدّم الممرضة الدعم الروحي والنفسي للعائلة."
+ },
+ "8609": {
+  "x": "A fan moves air across the skin, carrying heat away by convection; conduction needs direct contact and radiation needs no air movement.",
+  "xa": "المروحة تفقد الحرارة بالحمل الحراري (Convection)."
+ },
+ "8610": {
+  "a": 3,
+  "x": "Fatigue suggests anemia, and hemoglobin is the main value showing the blood's oxygen-carrying capacity, so it is checked first; hematocrit supports it but is less direct.",
+  "xa": "التعب يدل غالبًا على فقر الدم، فأهم قيمة هي الهيموجلوبين (Hemoglobin)."
+ },
+ "8614": {
+  "x": "Giving the patient privacy away from family allows her to speak openly and keeps information confidential.",
+  "xa": "وفّري للمريضة خصوصية بعيدًا عن العائلة حتى تتكلم بحرية."
+ },
+ "8615": {
+  "x": "Hematuria together with proteinuria points to glomerular damage in the kidney, because the lower tract does not leak protein.",
+  "xa": "الدم مع البروتين في البول يدل على مشكلة في الكلية (Glomerulus)."
+ },
+ "8616": {
+  "x": "Respecting gender preference is part of culturally sensitive care, so the nurse informs the charge nurse and tries to arrange a female nurse.",
+  "xa": "احترمي طلبها وأبلغي المسؤولة لتوفير ممرضة أنثى قدر الإمكان."
+ },
+ "8617": {
+  "a": 0,
+  "x": "Placing a sign asking staff to knock respects the patient's cultural and privacy request while care continues; ignoring or refusing the request is inappropriate, and checking the room number does not address it.",
+  "xa": "احترمي طلبها بوضع لافتة على الباب تطلب الطرق قبل الدخول."
+ },
+ "8619": {
+  "x": "Eating a lot without gaining weight suggests an increased metabolic rate, as seen in hyperthyroidism.",
+  "xa": "الأكل الكثير بدون زيادة وزن يدل على زيادة معدل الأيض (مثل فرط الغدة الدرقية)."
+ },
+ "8620": {
+  "x": "Signs such as reduced tears and clammy skin indicate moderate dehydration, and sodium below 130 mEq/L makes it hypotonic.",
+  "xa": "صوديوم أقل من 130 مع علامات متوسطة = جفاف متوسط ناقص التوتر (Hypotonic)."
+ },
+ "8622": {
+  "x": "When vaccination rises as infection falls, the graph shows that vaccination is associated with fewer infections.",
+  "xa": "زيادة التطعيم مع انخفاض العدوى تعني أن التطعيم يقلل العدوى."
+ },
+ "8624": {
+  "x": "An inverse trend between vaccination and mortality means higher vaccine coverage is linked to fewer deaths.",
+  "xa": "كلما زاد التطعيم قلّت الوفيات."
+ },
+ "8625": {
+  "x": "DPT protects against diphtheria, pertussis and tetanus, which were leading killers of young children, so its use sharply lowered childhood mortality.",
+  "xa": "لقاح DPT قلّل وفيات الأطفال بشكل كبير."
+ },
+ "8626": {
+  "x": "If the graph shows mortality falling as vaccination rises, the interpretation is that vaccines decrease mortality.",
+  "xa": "اللقاحات تقلل الوفيات."
+ },
+ "8627": {
+  "a": 2,
+  "x": "A group of people appointed for a specific, time-limited task such as setting up a new unit within a year is a committee (an ad hoc committee or task force), not an ongoing team or department.",
+  "xa": "مجموعة مُعيّنة لمهمة محددة بوقت تسمى لجنة (Committee)."
+ },
+ "8628": {
+  "x": "Professionals from different disciplines working together and sharing decisions about patient care form a multidisciplinary team.",
+  "xa": "فريق من تخصصات مختلفة يعملون معًا = فريق متعدد التخصصات (Multidisciplinary)."
+ },
+ "8629": {
+  "a": 0,
+  "o": [
+   "10–15 degrees with bevel up",
+   "45 degrees",
+   "25 degrees",
+   "90 degrees"
+  ],
+  "x": "The Mantoux test is an intradermal injection given at a 10–15 degree angle with the bevel up so it forms a wheal; 45 and 90 degrees are for subcutaneous and IM injections.",
+  "xa": "اختبار السل (Mantoux) يُعطى داخل الجلد بزاوية 10–15 درجة والفتحة للأعلى."
+ },
+ "8630": {
+  "x": "Fear is best handled by explaining the procedure and giving reassurance; forcing or ignoring it violates patient rights.",
+  "xa": "اشرحي الإجراء وطمئني المريض لتقليل خوفه."
+ },
+ "8631": {
+  "a": 3,
+  "x": "The key aim of home care is teaching the patient and family to manage care on their own and stay independent, so education is its central part.",
+  "xa": "أهم جزء في التمريض المنزلي هو التثقيف الصحي للمريض وعائلته."
+ },
+ "8632": {
+  "x": "Information from a relative should be confirmed with the patient, who is the main source of data when able to respond.",
+  "xa": "تأكدي من المعلومة من المريض نفسه لأنه المصدر الأساسي."
+ },
+ "8633": {
+  "x": "Theophylline commonly irritates the stomach, so taking it with milk or a light snack reduces GI upset.",
+  "xa": "خذ الثيوفيلين (Theophylline) مع الحليب أو البسكويت لتقليل اضطراب المعدة."
+ },
+ "8636": {
+  "x": "Orem's self-care deficit theory guides assessment of how well the patient can perform her own daily activities, which is the problem here.",
+  "xa": "قيّمي قدرتها على العناية بنفسها حسب نظرية أورم (Orem)."
+ },
+ "8637": {
+  "x": "Installing and regularly updating antivirus software protects hospital systems and patient data from malware; sharing passwords and personal USBs increase risk.",
+  "xa": "تثبيت برنامج مكافحة الفيروسات وتحديثه يحمي أنظمة المستشفى."
+ },
+ "8638": {
+  "x": "CDSS gives alerts and evidence-based suggestions that support accurate clinical decisions; it assists clinicians rather than replacing them.",
+  "xa": "نظام دعم القرار السريري (CDSS) يساعد على اتخاذ قرارات صحيحة."
+ },
+ "8639": {
+  "x": "Personal passwords and role-based access protect patient confidentiality by preventing unauthorized people from viewing records.",
+  "xa": "كلمة المرور تحمي سرية معلومات المريض وتمنع الدخول غير المصرح."
+ },
+ "8640": {
+  "o": [
+   "Strategic decision",
+   "Operational decision",
+   "Ethical decision",
+   "Shared governance"
+  ],
+  "x": "Involving staff nurses in decisions and improvement projects about practice, such as reducing pressure ulcers, is shared governance.",
+  "xa": "مشاركة الممرضات في القرارات وتحسين الممارسة = الحوكمة المشتركة (Shared governance)."
+ },
+ "8641": {
+  "x": "The main benefit of CDSS is giving evidence-based alerts and recommendations at the point of care to improve safety.",
+  "xa": "CDSS يقدم تنبيهات وتوصيات مبنية على الدليل."
+ },
+ "8642": {
+  "x": "Unusual events, errors and near misses are documented on an occurrence variance report (OVR/incident report), not in the patient chart.",
+  "xa": "الأخطاء والحوادث تُكتب في تقرير الحوادث (OVR)."
+ },
+ "8643": {
+  "q": "A hospitalized client with a history of alcohol use disorder develops coarse tremors, diaphoresis, hallucinations, and tachycardia 48 hours after the last drink. Which complication is present?",
+  "x": "Tremors, sweating, hallucinations and tachycardia about 48–72 hours after the last drink are typical of delirium tremens; Wernicke and Korsakoff are thiamine-deficiency syndromes.",
+  "xa": "رجفة وتعرق وهلوسة بعد 48 ساعة من آخر شرب = هذيان ارتعاشي (Delirium tremens)."
+ },
+ "8644": {
+  "x": "Choosing one family spokesperson keeps communication consistent, protects confidentiality and saves nursing time.",
+  "xa": "اطلبي من العائلة اختيار شخص واحد لتلقي المستجدات."
+ },
+ "8645": {
+  "x": "A competent patient may leave, so the nurse explains the risks, informs the provider and completes the against-medical-advice (AMA) process; restraint is not allowed.",
+  "xa": "اشرحي المخاطر وأبلغي الطبيب ووقّعي نموذج الخروج ضد النصيحة الطبية (AMA)."
+ },
+ "8646": {
+  "x": "Culturally sensitive care allows personal and religious items such as a scarf when they do not compromise safety.",
+  "xa": "اسمحي لها بلبس الحجاب ما دام آمنًا، احترامًا لثقافتها."
+ },
+ "8647": {
+  "x": "Being present during an X-ray exposes a person to ionizing radiation, a physical hazard.",
+  "xa": "الوجود أثناء الأشعة يعرّض الشخص لخطر الإشعاع (Radiation)."
+ },
+ "8649": {
+  "x": "The nurse compares the result with the normal range and reports abnormal magnesium to the physician, because it can cause dysrhythmias and neuromuscular problems.",
+  "xa": "قارني النتيجة بالطبيعي وأبلغي الطبيب."
+ },
+ "8650": {
+  "x": "An urge to push before full dilation needs a vaginal exam to check cervical dilation and station before deciding on pushing.",
+  "xa": "الشعور بالدفع عند 7 سم يحتاج فحص مهبلي للتأكد من الاتساع."
+ },
+ "8651": {
+  "a": 1,
+  "x": "At crowning, an exhausted mother who is unsure how to push needs the nurse to coach her on when and how to push; forceps and CS are physician decisions and not indicated here.",
+  "xa": "علّمي الأم متى وكيف تدفع أثناء الولادة."
+ },
+ "8652": {
+  "x": "Cocaine use in labor raises the risk of abruption, hypertension and fetal distress, so the obstetric physician must be informed.",
+  "xa": "تعاطي الكوكايين أثناء الولادة يجب إبلاغ طبيب النساء والولادة به."
+ },
+ "8654": {
+  "x": "Following a group forward over time to see who develops a disease is a prospective cohort study.",
+  "xa": "متابعة مجموعة لسنوات لمعرفة من يصاب بالمرض = دراسة أترابية (Cohort)."
+ },
+ "8655": {
+  "x": "A long-term emotional goal is using coping strategies and accepting the changed health status; 3 days is too short and the others are not emotional goals.",
+  "xa": "الهدف بعيد المدى: التكيّف وتقبّل التغير في الحالة الصحية."
+ },
+ "8656": {
+  "x": "Quitting smoking at any time brings real health benefits, so the nurse corrects the belief and encourages cessation.",
+  "xa": "ترك التدخين في أي وقت يحسّن الصحة بشكل كبير."
+ },
+ "8657": {
+  "x": "Resistance to change and lack of research knowledge are major barriers to evidence-based practice, more than time or cost alone.",
+  "xa": "أهم عائق للممارسة المبنية على الدليل (EBP) هو مقاومة التغيير وقلة المعرفة."
+ },
+ "8658": {
+  "x": "Abdominal organs in the chest compress the lungs and heart and shift the mediastinum, reducing cardiac output and breathing.",
+  "xa": "الفتق الحجابي يضغط على القلب والرئة فيقلل نتاج القلب."
+ },
+ "8659": {
+  "x": "Hyperlipidemia promotes atherosclerotic plaque in coronary arteries and is a major CAD risk factor.",
+  "xa": "ارتفاع الدهون (Hyperlipidemia) عامل خطر رئيسي لأمراض الشرايين التاجية."
+ },
+ "8660": {
+  "x": "A hydrocele is a collection of fluid in the sac around the testicle; cord twisting is testicular torsion.",
+  "xa": "القيلة المائية (Hydrocele) تجمّع سوائل حول الخصية."
+ },
+ "8661": {
+  "x": "Burning on urination and nocturia point to a UTI, and the pain is the main problem to address first.",
+  "xa": "حرقان البول يدل على التهاب المسالك، والتشخيص: ألم حاد."
+ },
+ "8662": {
+  "x": "Respecting the patient's gender preference, the nurse tells the charge nurse and arranges a male nurse without leaving care undone.",
+  "xa": "أبلغي المسؤولة ورتّبي ممرضًا ذكرًا له."
+ },
+ "8663": {
+  "x": "When asked directly, the nurse gives honest, compassionate information; avoiding or deferring the question damages trust.",
+  "xa": "كوني صادقة بلطف: أنا آسفة، زوجتك توفيت."
+ },
+ "8664": {
+  "x": "In the stages of change, staying smoke-free for 6 months marks the maintenance stage and successful quitting.",
+  "xa": "النجاح في ترك التدخين بعد 6 أشهر بدون تدخين (مرحلة الاستمرار)."
+ },
+ "8665": {
+  "x": "For one missed combined pill, take it as soon as remembered (even if two pills fall on one day) and continue the usual schedule.",
+  "xa": "إذا نسيت حبة واحدة خذيها فور التذكر واستمري كالمعتاد."
+ },
+ "8666": {
+  "x": "Turner syndrome (gonadal dysgenesis) is one of the most common causes of primary amenorrhea in a 16-year-old.",
+  "xa": "متلازمة تيرنر (Turner) من أشهر أسباب عدم نزول الدورة الأولية."
+ },
+ "8667": {
+  "x": "Itchy scalp infections such as tinea capitis or lice spread through shared items, so combs, hats and pillows must not be shared.",
+  "xa": "التهاب فروة الرأس معدٍ، فلا يشارك المشط أو القبعة أو المخدة."
+ },
+ "8669": {
+  "x": "The nurse acknowledges the mother's concern and involves the doctor, since recurrent UTIs need proper evaluation and herbs may interact or delay treatment.",
+  "xa": "تفهّمي قلق الأم واطلبي رأي الطبيب."
+ },
+ "8670": {
+  "x": "For adolescent obesity, diet, exercise and behavior change come first; medication like Saxenda needs medical evaluation and a prescription.",
+  "xa": "ابدئي بتغيير نمط الحياة قبل أدوية التخسيس مثل Saxenda."
+ },
+ "8671": {
+  "x": "Heavy smoking causes chronic cough that raises abdominal pressure and leads to stress incontinence, a lifestyle-related cause.",
+  "xa": "التدخين يسبب سعالًا مزمنًا يؤدي لتسرب البول، وهو سبب متعلق بنمط الحياة."
+ },
+ "8672": {
+  "x": "The form signed at discharge acknowledging the stay and conditions is the discharge agreement form, not a treatment consent.",
+  "xa": "النموذج الذي يوقّع عند الخروج هو نموذج اتفاقية الخروج."
+ },
+ "8673": {
+  "x": "Drinking more fluids flushes bacteria from the urinary tract; wiping front to back and avoiding tight clothes and irritants also help.",
+  "xa": "زيادة شرب السوائل تقي من التهاب المسالك البولية (UTI)."
+ },
+ "8674": {
+  "x": "Team members working together toward shared patient goals is collaboration.",
+  "xa": "عمل الفريق معًا لتحسين حالة المريض = تعاون (Collaboration)."
+ },
+ "8675": {
+  "x": "Poor financial, social and economic status describes socioeconomic deprivation (poverty), not a physical disability.",
+  "xa": "ضعف الوضع المادي والاجتماعي = فقر (Socioeconomic deprivation)."
+ },
+ "8676": {
+  "x": "Near misses are reported formally so the system can find and fix risks before harm happens; they are not charted in the patient record.",
+  "xa": "الخطأ الذي لم يصل للمريض يُكتب في تقرير Near miss."
+ },
+ "8677": {
+  "x": "Bananas are high in potassium and should be limited in hyperkalemia; apples, carrots and rice are lower.",
+  "xa": "في ارتفاع البوتاسيوم تجنّب الموز."
+ },
+ "8679": {
+  "x": "The cerebellum coordinates movement, balance and posture.",
+  "xa": "المخيخ (Cerebellum) مسؤول عن التوازن."
+ },
+ "8680": {
+  "x": "A stressed new nurse needs support and coping strategies to adjust and stay in the role.",
+  "xa": "ادعمي الممرضة الجديدة وعلميها طرق التعامل مع الضغط."
+ },
+ "8681": {
+  "x": "The preceptor should teach the new nurse about professional boundaries and gift policy before considering formal action.",
+  "xa": "علّمي الممرضة حدود العلاقة المهنية وعدم قبول الهدايا."
+ },
+ "8683": {
+  "x": "Diabetes education helps the patient manage diet, medication and glucose, which reduces complications.",
+  "xa": "التثقيف يساعد مريض السكري على إدارة مرضه وتقليل المضاعفات."
+ },
+ "8684": {
+  "x": "Passwords are personal and must never be shared; the new nurse must wait for her own access.",
+  "xa": "لا تشاركي كلمة المرور، انتظري حتى تحصلي على حسابك."
+ },
+ "8685": {
+  "x": "Documenting care not given is falsification and a safety risk, so it is reported to the nurse manager through the chain of command.",
+  "xa": "تزوير التوثيق يُبلغ عنه لمديرة التمريض."
+ },
+ "8686": {
+  "x": "Learning skills while giving real patient care under supervision is on-the-job training.",
+  "xa": "التعلم أثناء العمل تحت الإشراف = تدريب أثناء العمل (On-the-job)."
+ },
+ "8687": {
+  "x": "A structured orientation with support helps a new nurse adapt safely.",
+  "xa": "قدّمي للممرضة الجديدة برنامج تهيئة ودعم (Orientation)."
+ },
+ "8688": {
+  "x": "Giving professional advice and guidance on family planning to a couple is consultation (counseling).",
+  "xa": "تقديم النصيحة للزوجين = استشارة (Consultation)."
+ },
+ "8690": {
+  "x": "A healthy new stoma is pink to beefy red and moist; pale, dusky, bluish or black means poor blood supply.",
+  "xa": "الفتحة (Stoma) الطبيعية لونها وردي أو أحمر ورطبة."
+ },
+ "8691": {
+  "x": "A privacy breach must be reported at once to the supervisor and IT so it can be contained and handled by policy.",
+  "xa": "أبلغي المشرفة وقسم تقنية المعلومات فورًا عن تسريب المعلومات."
+ },
+ "8692": {
+  "x": "The PPD test is read 48–72 hours after injection by measuring induration.",
+  "xa": "اختبار السل يُقرأ بعد 48–72 ساعة."
+ },
+ "8693": {
+  "x": "Repeated injections into one site irritate and damage the tissue; sites should be rotated or spaced at least 1 inch apart.",
+  "xa": "تكرار الحقن في نفس المكان يسبب تهيّج وأذى للأنسجة."
+ },
+ "8694": {
+  "x": "A tight bandage cuts off arterial flow, causing numbness and coldness from ischemia, so it must be loosened.",
+  "xa": "الضماد الضيق يسبب نقص التروية (Ischemia) مع خدر وبرودة."
+ },
+ "8695": {
+  "x": "Heat over a fentanyl patch speeds drug absorption and can cause respiratory depression.",
+  "xa": "الحرارة فوق لصقة الفنتانيل تزيد امتصاصها وتسبب ضيق التنفس."
+ },
+ "8696": {
+  "x": "An eye patch protects the injured eye from contamination and further injury and limits movement, helping prevent infection.",
+  "xa": "رقعة العين تحميها من العدوى."
+ },
+ "8697": {
+  "x": "A yes/no question is closed-ended because it limits the answer.",
+  "xa": "سؤال بنعم أو لا = سؤال مغلق (Closed-ended)."
+ },
+ "8698": {
+  "x": "Asking how the treatment went checks the outcome of care, which is evaluation.",
+  "xa": "السؤال عن نتيجة العلاج = مرحلة التقييم (Evaluation)."
+ },
+ "8699": {
+  "x": "Excess fluid in the tissues is edema.",
+  "xa": "تجمع السوائل في الأنسجة = وذمة (Edema)."
+ },
+ "8701": {
+  "x": "Coolness, pallor and swelling at the site mean IV fluid has leaked into tissue (infiltration); phlebitis and infection are warm and red.",
+  "xa": "برودة وشحوب وتورم مكان الكانيولا = تسرب السائل (Infiltration)."
+ },
+ "8702": {
+  "x": "Inspecting the color of the lips, mouth and nail beds shows oxygenation; cyanosis signals hypoxia.",
+  "xa": "لون الفم والأظافر يدل على كفاية الأكسجين."
+ }
+}

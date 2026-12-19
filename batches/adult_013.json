@@ -1,0 +1,387 @@
+{
+ "7562": {
+  "a": 2,
+  "x": "ST-segment elevation reflects acute transmural myocardial injury, the hallmark of STEMI; heart block shows PR/conduction changes, not ST elevation.",
+  "xa": "ارتفاع ST في تخطيط القلب يدل على جلطة القلب (MI)."
+ },
+ "7563": {
+  "x": "Breathing problems with low oxygen saturation threaten life (ABC priority), so this client is seen first; the others are stable, minor complaints.",
+  "xa": "ضيق التنفس مع نقص الأكسجين له الأولوية حسب ABC."
+ },
+ "7564": {
+  "x": "Fourth-degree (stage 4) burns extend through all skin layers into fat, muscle and bone; epidermis-only is first degree and epidermis plus dermis is second degree.",
+  "xa": "حروق الدرجة الرابعة تصل إلى العضلات والعظام."
+ },
+ "7567": {
+  "x": "Total body surface area (TBSA) burned, e.g. by the Rule of Nines, measures burn extent and severity and guides fluid resuscitation.",
+  "xa": "نسبة مساحة الجسم المحروقة (TBSA) تقيس شدة الحروق."
+ },
+ "7568": {
+  "x": "Low pH with high PaCO₂ and a normal HCO₃ means CO₂ retention is the cause: uncompensated respiratory acidosis.",
+  "xa": "pH منخفض مع PaCO₂ مرتفع = حماض تنفسي (Respiratory acidosis)."
+ },
+ "7569": {
+  "x": "Flutter (sawtooth) waves are the signature of atrial flutter; atrial fibrillation shows irregular fibrillatory waves without a regular sawtooth pattern.",
+  "xa": "موجات المنشار (flutter waves) تعني الرفرفة الأذينية (Atrial flutter)."
+ },
+ "7570": {
+  "x": "Atrial fibrillation appears as an irregularly irregular rhythm with no distinct P waves, as identified on the strip.",
+  "xa": "الرجفان الأذيني (AF) إيقاع غير منتظم بدون موجات P."
+ },
+ "7571": {
+  "x": "Sawtooth flutter waves replacing normal P waves are characteristic of atrial flutter; AF has chaotic irregular baseline instead.",
+  "xa": "شكل المنشار بدل موجة P يعني Atrial flutter."
+ },
+ "7572": {
+  "x": "Uncompensated respiratory acidosis = low pH from high PaCO₂ while HCO₃ is still normal because the kidneys have not yet compensated.",
+  "xa": "الحماض التنفسي غير المعوض: pH منخفض، PaCO₂ مرتفع، HCO₃ طبيعي."
+ },
+ "7573": {
+  "x": "Cushing's triad is bradycardia, hypertension with widened pulse pressure, and irregular respirations — a late sign of rising ICP.",
+  "xa": "ثلاثية كوشينغ: بطء القلب، ضغط مرتفع مع اتساع فرق الضغط، وتنفس غير منتظم."
+ },
+ "7574": {
+  "x": "A DNR order only means CPR and aggressive resuscitation are withheld if the heart or breathing stops; other treatment and comfort care continue, and the competent patient must be involved in the decision.",
+  "xa": "أمر عدم الإنعاش (DNR) يمنع الإنعاش فقط ولا يوقف باقي العلاج."
+ },
+ "7575": {
+  "x": "DNR withholds CPR and resuscitation in arrest but does not stop other treatments; it is unrelated to organ donation and a competent patient decides for herself.",
+  "xa": "DNR يعني عدم عمل إنعاش (CPR) عند توقف القلب، مع استمرار العلاج الآخر."
+ },
+ "7577": {
+  "q": "ABG results: pH 7.30, PaCO₂ 40 mmHg, HCO₃⁻ 19 mEq/L. What is the interpretation?",
+  "x": "Low pH with a low bicarbonate and normal PaCO₂ indicates a primary metabolic problem: metabolic acidosis.",
+  "xa": "pH منخفض مع HCO₃ منخفض = حماض أيضي (Metabolic acidosis)."
+ },
+ "7578": {
+  "q": "The nurse classifies patients based on severity and medical needs to determine priority of care. What is this process called?",
+  "x": "Triage is sorting patients by severity of illness or injury so the most urgent are treated first.",
+  "xa": "الفرز (Triage) هو ترتيب المرضى حسب شدة الحالة."
+ },
+ "7579": {
+  "x": "Ventricular fibrillation shows a chaotic, irregular wavy baseline with no identifiable P waves, QRS complexes or T waves.",
+  "xa": "الرجفان البطيني (VF) خط عشوائي متموج بدون QRS واضح."
+ },
+ "7580": {
+  "a": 2,
+  "o": [
+   "Fixed and dilated pupils",
+   "Bradycardia",
+   "Sluggish pupils",
+   "A widened pulse pressure"
+  ],
+  "x": "Early signs of rising ICP include changes in level of consciousness, restlessness and sluggish pupil reaction; bradycardia, widened pulse pressure and fixed dilated pupils are late signs.",
+  "xa": "بطء استجابة البؤبؤ (sluggish pupils) علامة مبكرة لارتفاع ضغط الدماغ."
+ },
+ "7581": {
+  "x": "VF produces no effective cardiac output (cardiac arrest), so it requires immediate CPR and defibrillation.",
+  "xa": "الرجفان البطيني (VF) خطير جدًا ويحتاج صدمة كهربائية فورًا."
+ },
+ "7582": {
+  "x": "Sinus tachycardia is a regular sinus rhythm with normal P waves and a rate above 100 bpm; 60–100 is normal sinus rhythm.",
+  "xa": "تسرع القلب الجيبي: إيقاع منتظم وأكثر من 100 نبضة بالدقيقة."
+ },
+ "7583": {
+  "a": 1,
+  "x": "Ventricular fibrillation is cardiac arrest and needs immediate defibrillation; normal sinus rhythm, sinus bradycardia and first-degree block usually need only monitoring.",
+  "xa": "الرجفان البطيني (VF) يحتاج تدخل فوري بالصدمة الكهربائية."
+ },
+ "7584": {
+  "x": "Continuous NG suction removes potassium-rich gastric fluid, causing hypokalemia; tissue trauma and Addison's disease cause hyperkalemia.",
+  "xa": "شفط المعدة المستمر (NG suction) يسبب نقص البوتاسيوم."
+ },
+ "7585": {
+  "x": "A wide-QRS tachycardia at 150–250 bpm without visible P waves is ventricular tachycardia; SVT and sinus tachycardia usually have narrow QRS.",
+  "xa": "تسرع سريع مع QRS عريض وبدون P = تسرع بطيني (VT)."
+ },
+ "7586": {
+  "q": "The nurse reviews an ECG strip of a client with acute myocardial infarction. Which finding is most consistent with this diagnosis?",
+  "o": [
+   "Peaked T waves",
+   "Prolonged PR interval",
+   "ST-segment elevation",
+   "Presence of U waves"
+  ],
+  "x": "ST-segment elevation shows acute myocardial injury in MI; peaked T waves suggest hyperkalemia and U waves hypokalemia.",
+  "xa": "ارتفاع ST هو علامة جلطة القلب الحادة (MI)."
+ },
+ "7587": {
+  "x": "An ABG measures pH, PaCO₂, HCO₃ and PaO₂ to evaluate oxygenation, ventilation and acid-base balance.",
+  "xa": "تحليل غازات الدم (ABG) يقيس الأكسجين والتنفس وتوازن الحمض والقاعدة."
+ },
+ "7588": {
+  "x": "Airway compromise is the top priority under ABC because it can cause death within minutes; the other clients are relatively stable.",
+  "xa": "انسداد مجرى الهواء (Airway) أولوية قصوى."
+ },
+ "7589": {
+  "o": [
+   "Ventricular depolarization",
+   "Atrial depolarization",
+   "Atrial repolarization",
+   "Ventricular repolarization"
+  ],
+  "x": "The P wave represents atrial depolarization; the QRS is ventricular depolarization and the T wave ventricular repolarization.",
+  "xa": "موجة P تمثل إزالة استقطاب الأذينين (Atrial depolarization)."
+ },
+ "7591": {
+  "a": 1,
+  "x": "The pH alone tells whether blood is acidotic (<7.35) or alkalotic (>7.45); PaCO₂ and HCO₃ then show the cause.",
+  "xa": "قيمة pH هي التي تحدد إذا كان المريض حمضي أو قلوي."
+ },
+ "7592": {
+  "x": "pH 7.17 with PaCO₂ 68 and normal HCO₃ is acute uncompensated respiratory acidosis from hypoventilation.",
+  "xa": "pH منخفض مع CO₂ مرتفع و HCO₃ طبيعي = حماض تنفسي."
+ },
+ "7596": {
+  "x": "In DKA, ketone bodies accumulate and consume bicarbonate, producing metabolic acidosis (with compensatory Kussmaul breathing).",
+  "xa": "الحماض الكيتوني السكري (DKA) يسبب حماض أيضي (Metabolic acidosis)."
+ },
+ "7597": {
+  "a": 2,
+  "q": "A patient with burns who needs many plastic surgeries is being assessed. Which statement indicates her stress is reduced?",
+  "x": "Making realistic plans for the future, such as family planning, shows acceptance and effective coping; vague statements or reliance on others do not show the patient's own reduced stress.",
+  "xa": "التخطيط للمستقبل يدل على تأقلم المريضة وقلة التوتر."
+ },
+ "7598": {
+  "q": "What does this ECG show?",
+  "o": [
+   "Sinus rhythm",
+   "Tachycardia",
+   "Bradycardia",
+   "Supraventricular tachycardia (SVT)"
+  ],
+  "x": "The strip shows SVT: a very fast (usually >150 bpm), regular, narrow-QRS rhythm with P waves hidden or not visible.",
+  "xa": "SVT إيقاع سريع جدًا ومنتظم مع QRS ضيق."
+ },
+ "7599": {
+  "x": "Tidal volume is set at about 6–8 mL/kg of ideal (predicted) body weight to protect the lungs from over-distension.",
+  "xa": "حجم النفس (Tidal volume) يُحسب حسب الوزن المثالي (Ideal body weight)."
+ },
+ "7600": {
+  "x": "Cardiac troponin is the most sensitive and specific marker of myocardial damage, more specific than CK-MB.",
+  "xa": "التروبونين (Troponin) أدق تحليل لتأكيد جلطة القلب."
+ },
+ "7602": {
+  "x": "In a trauma emergency, if peripheral IV access fails after two attempts, intraosseous access gives fast, reliable vascular access without delaying resuscitation.",
+  "xa": "بعد فشل محاولتين للكانيولا في الطوارئ نستخدم الإبرة داخل العظم (Intraosseous)."
+ },
+ "7606": {
+  "x": "VT shows a fast, regular rhythm with wide, bizarre QRS complexes and no visible P waves.",
+  "xa": "التسرع البطيني (VT): نبض سريع مع QRS عريض."
+ },
+ "7607": {
+  "q": "Vitamin D enhances the intestinal absorption of which mineral?",
+  "o": [
+   "Iron",
+   "Potassium",
+   "Calcium",
+   "Sodium"
+  ],
+  "a": 2,
+  "x": "Vitamin D (calcitriol) increases intestinal absorption of calcium (and phosphate), which is why it is given with calcium for bone health.",
+  "xa": "فيتامين د يساعد على امتصاص الكالسيوم (Calcium)."
+ },
+ "7609": {
+  "x": "ST elevation indicates acute myocardial injury typical of STEMI; T inversion suggests ischemia.",
+  "xa": "ارتفاع ST يدل على جلطة القلب."
+ },
+ "7610": {
+  "x": "ABGs evaluate acid-base balance (pH, HCO₃), ventilation (PaCO₂) and oxygenation (PaO₂, SaO₂).",
+  "xa": "ABG يقيم توازن الحمض والقاعدة والأكسجين والتهوية."
+ },
+ "7611": {
+  "x": "In hospital emergency codes, Code Red means fire; cardiac arrest is Code Blue and infant abduction Code Pink.",
+  "xa": "كود أحمر (Code Red) يعني حريق."
+ },
+ "7612": {
+  "x": "PICU stands for Pediatric Intensive Care Unit, which cares for critically ill children.",
+  "xa": "PICU هي العناية المركزة للأطفال."
+ },
+ "7613": {
+  "x": "Atrial flutter is a rapid, regular atrial rhythm (about 250–350/min) seen as sawtooth flutter waves.",
+  "xa": "الرفرفة الأذينية: إيقاع أذيني سريع ومنتظم بشكل المنشار."
+ },
+ "7616": {
+  "x": "A fasciotomy leaves an open wound to relieve compartment pressure, so infection is a common complication.",
+  "xa": "أشهر مضاعفة بعد شق اللفافة (Fasciotomy) هي العدوى."
+ },
+ "7617": {
+  "x": "Osteoporosis makes bones porous and fragile, so fractures (hip, wrist, vertebrae) occur with minimal trauma.",
+  "xa": "هشاشة العظام تسبب كسور من إصابات بسيطة."
+ },
+ "7618": {
+  "x": "High magnesium depresses cardiac conduction, causing a prolonged PR interval, widened QRS and bradycardia.",
+  "xa": "ارتفاع المغنيسيوم يسبب إطالة PR."
+ },
+ "7619": {
+  "x": "Neurogenic shock results from loss of sympathetic tone, causing bradycardia with hypotension and warm, dry skin — unlike other shocks with tachycardia.",
+  "xa": "الصدمة العصبية (Neurogenic shock) تسبب بطء القلب وهبوط الضغط."
+ },
+ "7620": {
+  "x": "Cardiogenic shock is pump failure where the heart cannot deliver enough output for tissue needs, often after MI; volume loss is hypovolemic and infection-related vasodilation is septic.",
+  "xa": "الصدمة القلبية: فشل القلب في ضخ الدم الكافي للجسم."
+ },
+ "7621": {
+  "x": "Myocardial ischemia typically causes T-wave inversion (and ST depression); ST elevation signals injury and pathological Q waves signal necrosis.",
+  "xa": "نقص التروية (Ischemia) يظهر بانقلاب موجة T."
+ },
+ "7623": {
+  "x": "Identifying whether a chemical (and which type) caused the eye burn guides urgent irrigation and treatment, so it is asked first.",
+  "xa": "أول سؤال في حرق العين: هل السبب مادة كيميائية؟"
+ },
+ "7624": {
+  "x": "Airway comes first because inhalation injury can cause rapid airway edema and obstruction in burn patients.",
+  "xa": "أول تقييم لمريض الحروق هو مجرى الهواء (Airway)."
+ },
+ "7625": {
+  "x": "Affordable care aims to make quality healthcare accessible and affordable for everyone, not only certain groups.",
+  "xa": "الرعاية الميسرة تعني رعاية صحية متاحة وبتكلفة مناسبة للجميع."
+ },
+ "7626": {
+  "x": "Triage separates urgent from non-urgent patients so those with life-threatening conditions receive care first.",
+  "xa": "هدف الفرز (Triage) تمييز الحالات الطارئة من غير الطارئة."
+ },
+ "7627": {
+  "x": "Atelectasis is the most common early postoperative complication due to anesthesia, shallow breathing and pain; deep breathing and incentive spirometry prevent it.",
+  "xa": "انخماص الرئة (Atelectasis) أشهر مضاعفة بعد العمليات."
+ },
+ "7631": {
+  "x": "ARDS is caused by damage to the alveolar-capillary membrane, increasing permeability so protein-rich fluid floods the alveoli (non-cardiogenic pulmonary edema).",
+  "xa": "سبب ARDS زيادة نفاذية الأغشية في الرئة مما يسبب تجمع سوائل."
+ },
+ "7632": {
+  "q": "Which patient should the triage nurse assess first?",
+  "o": [
+   "Patient with severe chest pain",
+   "Patient with severe active bleeding",
+   "Patient with a minor laceration",
+   "Patient with a sprained ankle"
+  ],
+  "x": "Severe uncontrolled bleeding rapidly leads to hemorrhagic shock and death, so it takes priority; the minor injuries can wait.",
+  "xa": "النزيف الشديد له الأولوية لأنه يهدد الحياة بسرعة."
+ },
+ "7635": {
+  "x": "In metabolic acidosis the lungs compensate by hyperventilating (Kussmaul breathing) to blow off CO₂, so PaCO₂ falls.",
+  "xa": "في الحماض الأيضي ينخفض PaCO₂ بسبب سرعة التنفس التعويضية."
+ },
+ "7636": {
+  "x": "After confirming scene safety, the rescuer checks responsiveness, then calls for help and checks breathing/pulse before starting CPR.",
+  "xa": "بعد التأكد من أمان المكان نتحقق من استجابة المريض."
+ },
+ "7638": {
+  "x": "Triage is prioritizing patients by severity so the most critical receive care first.",
+  "xa": "الفرز (Triage) يعني ترتيب الأولوية حسب شدة الحالة."
+ },
+ "7639": {
+  "q": "What is the abbreviation for ventricular tachycardia?",
+  "x": "Ventricular tachycardia is abbreviated VT; VF is ventricular fibrillation, AF atrial fibrillation and SVT supraventricular tachycardia.",
+  "xa": "اختصار التسرع البطيني هو VT."
+ },
+ "7640": {
+  "a": 0,
+  "x": "The Allen test checks ulnar collateral circulation before radial artery puncture; Trousseau tests for hypocalcemia, Rinne and Weber test hearing.",
+  "xa": "قبل سحب غازات الدم (ABG) نعمل اختبار ألن (Allen test)."
+ },
+ "7643": {
+  "x": "Palliative care focuses on comfort, symptom relief and quality of life when cure is no longer the goal.",
+  "xa": "المريض في المرحلة الأخيرة يحتاج رعاية تلطيفية (Palliative care)."
+ },
+ "7645": {
+  "x": "A transfer report communicates the patient's condition, treatments and needs when moving between units within the hospital.",
+  "xa": "عند نقل المريض من العناية للقسم يرافقه تقرير النقل (Transfer report)."
+ },
+ "7646": {
+  "o": [
+   "Deltoid muscle",
+   "Dorsogluteal",
+   "Vastus lateralis",
+   "Ventrogluteal"
+  ],
+  "x": "The vastus lateralis (anterolateral thigh) is the preferred IM site in newborns because it is well developed and free of major nerves and vessels.",
+  "xa": "فيتامين ك لحديثي الولادة يُعطى في عضلة الفخذ (Vastus lateralis)."
+ },
+ "7647": {
+  "x": "Acute MI typically shows ST-segment elevation; peaked T waves indicate hyperkalemia and U waves hypokalemia.",
+  "xa": "في الجلطة القلبية الحادة يظهر ارتفاع ST."
+ },
+ "7649": {
+  "x": "Atrial flutter shows regular sawtooth flutter waves; an irregular rhythm suggests atrial fibrillation.",
+  "xa": "الرفرفة الأذينية تظهر بموجات المنشار (Saw-tooth)."
+ },
+ "7650": {
+  "x": "Saw-tooth flutter waves, best seen in leads II, III and aVF, identify atrial flutter.",
+  "xa": "موجات المنشار تعني Atrial flutter."
+ },
+ "7652": {
+  "x": "Atrial fibrillation is irregularly irregular with no distinct P waves, only fibrillatory baseline waves.",
+  "xa": "الرجفان الأذيني: إيقاع غير منتظم تمامًا بدون موجات P."
+ },
+ "7653": {
+  "x": "SVT originates above the ventricles, so it gives a rapid, regular rhythm with narrow QRS complexes.",
+  "xa": "SVT: إيقاع سريع منتظم مع QRS ضيق."
+ },
+ "7654": {
+  "q": "Which ECG finding is characterized by chaotic, irregular waves with no identifiable P waves or QRS complexes?",
+  "o": [
+   "Ventricular fibrillation",
+   "Atrial flutter",
+   "First-degree heart block",
+   "Normal sinus rhythm"
+  ],
+  "x": "Ventricular fibrillation shows chaotic, disorganized waves with no recognizable P, QRS or T waves and requires immediate defibrillation.",
+  "xa": "الخط العشوائي بدون P أو QRS هو الرجفان البطيني (VF)."
+ },
+ "7658": {
+  "x": "Hyperkalemia in renal failure can trigger fatal arrhythmias and cardiac arrest, making it the most dangerous complication.",
+  "xa": "ارتفاع البوتاسيوم (Hyperkalemia) أخطر مضاعفة للفشل الكلوي."
+ },
+ "7659": {
+  "x": "Failing kidneys cannot excrete water and sodium, causing fluid volume excess; diabetes insipidus, burns and hyperthyroidism cause fluid loss.",
+  "xa": "الفشل الكلوي يسبب زيادة السوائل في الجسم."
+ },
+ "7660": {
+  "x": "A chest X-ray shows bowel loops in the thoracic cavity with mediastinal shift, confirming congenital diaphragmatic hernia.",
+  "xa": "أشعة الصدر تؤكد الفتق الحجابي الخلقي."
+ },
+ "7661": {
+  "x": "CT pulmonary angiography directly visualizes clots in the pulmonary arteries and is the standard diagnostic test for PE.",
+  "xa": "أفضل فحص لتشخيص الجلطة الرئوية هو CTPA."
+ },
+ "7662": {
+  "x": "Increased ICP can quickly cause brain herniation and death, so it must be reported immediately; the other findings are not acute emergencies.",
+  "xa": "علامات ارتفاع ضغط الدماغ (ICP) تُبلغ للطبيب فورًا."
+ },
+ "7663": {
+  "x": "Burn extent is expressed as % TBSA, commonly estimated with the Rule of Nines; GCS assesses consciousness and APGAR the newborn.",
+  "xa": "قاعدة التسعات (Rule of Nines) لحساب مساحة الحروق."
+ },
+ "7664": {
+  "x": "Major burns trigger a strong stress response with marked rise in cortisol and catecholamines, driving hypermetabolism and hyperglycemia.",
+  "xa": "في الحروق يرتفع هرمون الكورتيزول (Cortisol) بسبب التوتر."
+ },
+ "7665": {
+  "x": "Breast milk provides antibodies and immune factors that protect infants against infection and sepsis; vaccines should not be delayed.",
+  "xa": "الرضاعة الطبيعية تحمي الرضيع من العدوى والتسمم الدموي."
+ },
+ "7666": {
+  "x": "Because an infant's skull sutures are open, rising ICP causes a bulging fontanelle (and increasing head circumference); a sunken fontanelle indicates dehydration.",
+  "xa": "اليافوخ المنتفخ (Bulging fontanelle) علامة ارتفاع ضغط الدماغ عند الرضيع."
+ },
+ "7667": {
+  "x": "Changes in level of consciousness such as restlessness and confusion are the earliest signs of increased ICP; bradycardia, widened pulse pressure and fixed pupils are late.",
+  "xa": "التململ وتغير الوعي أول علامة لارتفاع ضغط الدماغ."
+ },
+ "7668": {
+  "x": "Metabolic alkalosis is defined by high pH with elevated bicarbonate (HCO₃ > 26 mEq/L).",
+  "xa": "في القلاء الأيضي يكون البيكربونات (HCO₃) مرتفع."
+ },
+ "7669": {
+  "x": "Detecting exhaled CO₂ with end-tidal CO₂ monitoring confirms the tube is in the trachea; chest X-ray then confirms depth.",
+  "xa": "قياس ثاني أكسيد الكربون في الزفير (EtCO₂) يؤكد مكان أنبوب التنفس."
+ },
+ "7670": {
+  "q": "Which of the following ECG findings indicates myocardial infarction?",
+  "x": "ST elevation is the key ECG sign of acute myocardial infarction (STEMI); sinus bradycardia and a normal ECG do not indicate MI.",
+  "xa": "ارتفاع ST علامة جلطة القلب."
+ }
+}

@@ -1,0 +1,431 @@
+{
+ "7989": {
+  "x": "Hemoglobin electrophoresis confirms sickle cell anemia by detecting abnormal hemoglobin S; a CBC only shows anemia and cannot identify the hemoglobin type.",
+  "xa": "الفحص المؤكد لأنيميا الخلايا المنجلية هو Hemoglobin electrophoresis."
+ },
+ "7990": {
+  "x": "Closed-ended questions limit the reply to yes/no or a short fact, while open-ended questions invite the patient to explain freely.",
+  "xa": "السؤال المغلق (Closed-ended) جوابه نعم أو لا."
+ },
+ "7992": {
+  "x": "Vitamin D increases intestinal absorption of calcium, which is why it is given with calcium supplements.",
+  "xa": "فيتامين D يساعد على امتصاص الكالسيوم."
+ },
+ "7993": {
+  "q": "At which week of gestation are the fetal lungs (surfactant) mature?",
+  "o": [
+   "20 week",
+   "24 week",
+   "16 week",
+   "35 week"
+  ],
+  "x": "Surfactant production begins around 24 weeks, but the lungs are considered mature (L/S ratio 2:1) at about 35 weeks; before that the baby is at risk of respiratory distress syndrome.",
+  "xa": "الرئة تنضج ويكتمل الـ surfactant تقريباً في الأسبوع 35."
+ },
+ "7995": {
+  "q": "An 18-year-old client with acute lymphocytic leukemia is admitted to the bone marrow transplantation unit. The pharmacist, nurse, doctor and physiotherapist meet to discuss the care plan for the patient. What is the type of care interaction?",
+  "x": "When professionals from different disciplines meet to plan care together for one patient, this is interdisciplinary collaboration.",
+  "xa": "اجتماع تخصصات مختلفة لوضع خطة علاج واحدة يسمى Interdisciplinary."
+ },
+ "7996": {
+  "q": "A patient presents with high fever, headache, vomiting and neck stiffness for the past 3 days. Which of the following is the first diagnostic intervention for this patient?",
+  "o": [
+   "Urine and stool analysis",
+   "Lumbar puncture with CSF aspiration",
+   "Complete blood count",
+   "Chest and abdomen x-ray"
+  ],
+  "x": "Fever, headache, vomiting and neck stiffness suggest meningitis, which is confirmed by lumbar puncture and CSF analysis.",
+  "xa": "أعراض التهاب السحايا (meningitis) تُشخَّص بالبزل القطني Lumbar puncture."
+ },
+ "8001": {
+  "q": "A 20-year-old came to the ER after a motor accident with one of his relatives. All resuscitation attempts failed and the patient died. What is the best action for the relative?",
+  "x": "Allowing the relative to see the deceased helps them accept the reality of the death and begin grieving; checking vital signs or telling them to be patient does not meet their emotional needs.",
+  "xa": "السماح للقريب برؤية المتوفى يساعده على تقبّل الوفاة وبدء الحزن الطبيعي."
+ },
+ "8003": {
+  "q": "A 62-year-old man presents to the clinic complaining of progressive hearing loss in the left ear over the past year. The tympanic membrane is semi-transparent, pale grey and clear of cerumen. A Weber test is performed and the sound lateralizes to the right ear. Which type of hearing loss is suspected?",
+  "x": "In sensorineural loss the Weber sound lateralizes to the better (unaffected) ear; with a normal eardrum and left-sided loss lateralizing right, this is left sensorineural loss (conductive loss would lateralize to the affected ear).",
+  "xa": "في فقدان السمع الحسي العصبي يتجه صوت Weber للأذن السليمة، فهنا الفقدان sensorineural في اليسار."
+ },
+ "8012": {
+  "x": "Mask-like face, drooling, monotone voice, rigidity and reduced arm swing are classic features of Parkinson's disease caused by dopamine loss.",
+  "xa": "الوجه الجامد والتيبّس وقلة حركة اليدين أثناء المشي من علامات مرض باركنسون."
+ },
+ "8019": {
+  "x": "On a 0–10 scale, 1–3 is mild, 4–6 is moderate and 7–10 is severe, so a score of 6 is moderate pain.",
+  "xa": "درجة الألم 6 من 10 تعتبر ألم متوسط (Moderate)."
+ },
+ "8030": {
+  "x": "AI is a support tool that can make errors, so patients should be taught it does not replace advice from qualified healthcare professionals.",
+  "xa": "الذكاء الاصطناعي أداة مساعدة ولا يغني عن استشارة المختص."
+ },
+ "8032": {
+  "x": "Documenting a procedure before it is done is falsification of records, so the nurse should report it to the supervisor rather than ignore it or alter the chart.",
+  "xa": "التوثيق قبل تنفيذ الإجراء مخالفة، ويجب إبلاغ المشرف."
+ },
+ "8037": {
+  "x": "Decerebrate posturing is rigid extension of the arms and legs after a stimulus and indicates brainstem damage; flexion of the arms is decorticate posturing.",
+  "xa": "الوضعية Decerebrate هي تمدد (extension) الأطراف، وهي أخطر من Decorticate."
+ },
+ "8040": {
+  "x": "The cord stump should be kept clean, dry and exposed to air (diaper folded below it) so it dries and falls off; dressings and ointments keep it moist and delay healing.",
+  "xa": "العناية بالسرة: نظيفة وجافة ومكشوفة للهواء."
+ },
+ "8041": {
+  "o": [
+   "Risk for infection due to weakened immunity",
+   "Fluid volume deficit due to frequent diarrhea.",
+   "Anxiety due to disease, fear, and social stigma.",
+   "Weight loss due to higher metabolic rate."
+  ],
+  "x": "HIV destroys CD4 cells, so the most significant problem is risk for opportunistic infection; discharge teaching should focus on infection prevention, while the other problems are secondary.",
+  "xa": "أهم مشكلة لمريض HIV هي خطر العدوى بسبب ضعف المناعة."
+ },
+ "8044": {
+  "x": "If a choking victim becomes unconscious, the rescuer lowers them to the ground and starts CPR beginning with chest compressions, checking the mouth for the object before breaths.",
+  "xa": "إذا فقد المختنق وعيه نبدأ CPR بالضغطات الصدرية."
+ },
+ "8053": {
+  "x": "According to AHA guidelines, systolic 130–139 or diastolic 80–89 mmHg is Stage 1 hypertension, so 139/89 falls in this category.",
+  "xa": "ضغط 139/89 يعتبر ارتفاع ضغط مرحلة أولى (Stage 1)."
+ },
+ "8055": {
+  "x": "Rhonchi are low-pitched, coarse sounds caused by secretions in the large airways and often clear with coughing, which fits a productive cough with sputum.",
+  "xa": "الإفرازات في الشعب الهوائية الكبيرة تعطي صوت Rhonchi."
+ },
+ "8056": {
+  "q": "A patient has red and irritated eyes. The doctor prescribes dexamethasone eye drops. Where should the nurse instill the drops?",
+  "x": "Eye drops are placed in the lower conjunctival sac, not directly on the cornea, to avoid injury and discomfort and to help the drug spread evenly.",
+  "xa": "قطرة العين توضع في الكيس الملتحمي السفلي (Conjunctival sac)."
+ },
+ "8060": {
+  "x": "Excess cortisol in Cushing syndrome causes central obesity, moon face, buffalo hump and hypertension; Addison's disease causes weight loss and hypotension.",
+  "xa": "الوجه القمري والسمنة المركزية وارتفاع الضغط من علامات Cushing."
+ },
+ "8061": {
+  "a": 0,
+  "x": "The Schilling test shows whether vitamin B12 is poorly absorbed because of lack of intrinsic factor, which confirms pernicious anemia; a low B12 level alone shows deficiency but not its cause.",
+  "xa": "فحص Schilling يؤكد الأنيميا الخبيثة (Pernicious anemia) بسبب نقص العامل الداخلي."
+ },
+ "8063": {
+  "x": "Night sweats, chronic cough and weight loss are the classic triad of pulmonary tuberculosis.",
+  "xa": "التعرق الليلي والكحة المزمنة ونقص الوزن من علامات السل (TB)."
+ },
+ "8068": {
+  "x": "Urine output below 400 ml in 24 hours is oliguria, while less than 100 ml in 24 hours is anuria.",
+  "xa": "أقل من 400 مل بول في اليوم يسمى Oliguria."
+ },
+ "8071": {
+  "x": "Tingling around the mouth and fingers is an early sign of hypocalcemia due to increased nerve excitability.",
+  "xa": "التنميل حول الفم والأصابع علامة نقص الكالسيوم (Hypocalcemia)."
+ },
+ "8075": {
+  "x": "High magnesium depresses the nervous system and muscles, causing reduced reflexes, bradycardia and respiratory depression.",
+  "xa": "ارتفاع المغنيسيوم يسبب هبوط التنفس (Respiratory depression)."
+ },
+ "8077": {
+  "o": [
+   "Monitor closely for bleeding and neurological changes",
+   "Give anticoagulants",
+   "Give aspirin immediately",
+   "Place the patient flat in Trendelenburg position"
+  ],
+  "x": "tPA dissolves clots and carries a high risk of bleeding, especially intracranial hemorrhage, so close neuro and bleeding checks are the priority; anticoagulants and aspirin are withheld for 24 hours after tPA.",
+  "xa": "بعد إعطاء tPA أهم شيء مراقبة النزيف والحالة العصبية."
+ },
+ "8078": {
+  "x": "Meningeal irritation commonly causes photophobia, so patients are kept in a dim, quiet room.",
+  "xa": "مريض التهاب السحايا يتحسس من الضوء (Photophobia)."
+ },
+ "8080": {
+  "x": "Splinting the chest with a pillow supports the chest wall, reduces pain and allows a stronger, more effective cough to clear secretions.",
+  "xa": "الضغط على الصدر بمخدة أثناء الكحة يخفف الألم ويساعد على إخراج البلغم."
+ },
+ "8085": {
+  "x": "Infiltration occurs when non-vesicant IV fluid leaks into tissue, making the site cool, pale and swollen; phlebitis causes warmth, redness and pain along the vein.",
+  "xa": "مكان الكانيولا البارد والمنتفخ والشاحب يدل على Infiltration."
+ },
+ "8086": {
+  "x": "When a choking victim becomes unresponsive, CPR is started with chest compressions, which also help push out the object.",
+  "xa": "إذا فقد المختنق وعيه نبدأ الضغطات الصدرية فوراً."
+ },
+ "8087": {
+  "x": "For telephone orders the nurse writes the order and reads it back to the physician to confirm accuracy and prevent errors.",
+  "xa": "الأوامر الهاتفية تُكتب ثم تُقرأ للطبيب للتأكيد (Read back)."
+ },
+ "8090": {
+  "x": "A sphygmomanometer is the cuff-and-gauge device used to measure blood pressure.",
+  "xa": "جهاز Sphygmomanometer يقيس ضغط الدم."
+ },
+ "8091": {
+  "o": [
+   "Macro IV set.",
+   "Micro IV set.",
+   "Blood administration set (macro drip, Y-type with in-line filter).",
+   "Standard tubing without filter."
+  ],
+  "x": "Blood must be given through a special blood set with a large-bore macro drip chamber and an in-line filter (often Y-type for normal saline) to trap clots and debris; micro sets and unfiltered tubing are not used.",
+  "xa": "نقل الدم يكون بجهاز خاص (Blood set) فيه فلتر."
+ },
+ "8093": {
+  "x": "Lentils and other legumes are good plant protein sources suitable for vegetarians, while meat and fish are excluded from a vegetarian diet.",
+  "xa": "العدس مصدر بروتين نباتي مناسب للنباتيين."
+ },
+ "8095": {
+  "q": "A woman having a cardiac event (myocardial ischemia) feels pain in her jaw. What type of pain is this?",
+  "x": "Referred pain is felt in a site away from its origin; cardiac pain is commonly referred to the jaw, neck or left arm, especially in women.",
+  "xa": "ألم القلب الذي يُحس في الفك يسمى ألم منتقل (Referred pain)."
+ },
+ "8097": {
+  "x": "An AED analyzes the rhythm to find shockable rhythms such as ventricular fibrillation (and pulseless VT); it does not shock asystole.",
+  "xa": "جهاز AED يكتشف الإيقاعات القابلة للصدمة مثل VF."
+ },
+ "8098": {
+  "x": "In abdominal assessment, auscultation comes after inspection and before percussion and palpation so that touching does not change bowel sounds.",
+  "xa": "فحص البطن: نظر ثم سماع ثم قرع ثم جس."
+ },
+ "8101": {
+  "x": "Resting tremor, rigidity, bradykinesia and shuffling gait are the cardinal signs of Parkinson's disease.",
+  "xa": "الرعشة وقت الراحة والتيبّس والمشي المتثاقل من علامات باركنسون."
+ },
+ "8103": {
+  "o": [
+   "Hypotension and weight loss",
+   "Hypertension, moon face, buffalo hump",
+   "Bradycardia and hypoglycemia",
+   "Cyanosis and edema"
+  ],
+  "x": "Cortisol excess in Cushing's syndrome causes hypertension, moon face, buffalo hump, central obesity and hyperglycemia.",
+  "xa": "Cushing: ارتفاع الضغط، الوجه القمري، والحدبة (buffalo hump)."
+ },
+ "8104": {
+  "q": "Atropine is indicated to:",
+  "x": "Atropine is an anticholinergic that blocks vagal effects and is used to increase heart rate in symptomatic bradycardia.",
+  "xa": "الأتروبين يرفع نبض القلب في حالات البطء (Bradycardia)."
+ },
+ "8108": {
+  "x": "Hemoglobin electrophoresis identifies hemoglobin S and is the definitive test for sickle cell anemia.",
+  "xa": "أفضل فحص لأنيميا الخلايا المنجلية Hemoglobin electrophoresis."
+ },
+ "8109": {
+  "x": "Per AHA guidelines, BP ≥140/90 mmHg is Stage 2 hypertension, so 145/95 is Stage 2.",
+  "xa": "ضغط 145/95 يعتبر مرحلة ثانية (Stage 2) حسب AHA."
+ },
+ "8114": {
+  "x": "Cranberry juice helps prevent urinary tract infections by reducing bacterial adherence to the bladder wall.",
+  "xa": "عصير التوت البري (Cranberry) يساعد في الوقاية من التهاب المسالك البولية."
+ },
+ "8116": {
+  "x": "Myopia (nearsightedness) means near objects are clear but distant objects are blurred; difficulty seeing near objects is hyperopia.",
+  "xa": "قصر النظر (Myopia) صعوبة رؤية الأشياء البعيدة."
+ },
+ "8121": {
+  "x": "During a code each team member must listen to the leader's directions and carry them out promptly, with closed-loop communication.",
+  "xa": "أثناء الإنعاش ننتبه لتعليمات قائد الفريق وننفذها."
+ },
+ "8123": {
+  "q": "During night shift rounds, a nurse finds that a patient complains of sleep disturbance due to voiding several times at night. Which term best describes the complaint?",
+  "x": "Nocturia is waking at night to urinate; polyuria is large urine volume and dysuria is painful urination.",
+  "xa": "التبول المتكرر ليلاً يسمى Nocturia."
+ },
+ "8127": {
+  "q": "Which transfer device is best for an elderly patient who is unsteady?",
+  "o": [
+   "Gait (transfer) belt",
+   "Board",
+   "Handle",
+   "Mechanical lift"
+  ],
+  "x": "A gait/transfer belt gives the nurse a secure grip to steady a patient who can bear some weight but is unsteady; a mechanical lift is for patients who cannot bear weight.",
+  "xa": "للمريض المسن غير الثابت نستخدم حزام النقل (Gait belt)."
+ },
+ "8130": {
+  "q": "A female patient has abdominal discomfort and watery stool leaking from the rectum. This suggests:",
+  "x": "In fecal impaction, liquid stool seeps around the hard impacted mass, so leakage of watery stool with discomfort suggests impaction, not true diarrhea.",
+  "xa": "تسريب براز مائي مع ألم بطن يدل على انحشار البراز (Fecal impaction)."
+ },
+ "8132": {
+  "x": "Fatty fish and egg yolk are among the few natural food sources of vitamin D.",
+  "xa": "السمك وصفار البيض من مصادر فيتامين D."
+ },
+ "8133": {
+  "o": [
+   "Wipe from front to back",
+   "Avoid perfumed soap in the genital area",
+   "Drink at least 2-3 L of water daily",
+   "Void immediately after sexual intercourse"
+  ],
+  "x": "Wiping from front to back prevents bowel bacteria such as E. coli from reaching the urethra, the main cause of UTIs in women; the other measures also help but are secondary.",
+  "xa": "المسح من الأمام للخلف يمنع وصول البكتيريا للمسالك البولية."
+ },
+ "8134": {
+  "x": "Nocturia is the need to urinate frequently during the night.",
+  "xa": "التبول الليلي المتكرر يسمى Nocturia."
+ },
+ "8136": {
+  "q": "Glands that empty into the urethra and are responsible for lubricating it:",
+  "x": "Cowper's (bulbourethral) glands secrete a clear mucus into the male urethra that lubricates it and neutralizes acidity; Bartholin's glands lubricate the vaginal opening.",
+  "xa": "غدد Cowper تفرز سائل يرطب مجرى البول عند الرجل."
+ },
+ "8137": {
+  "a": 1,
+  "q": "Which type of vaccine are the hepatitis A and hepatitis B vaccines?",
+  "x": "Hepatitis A and B vaccines are inactivated (non-live) vaccines; hepatitis A uses killed virus and hepatitis B uses a recombinant surface antigen, so neither is live.",
+  "xa": "لقاحات التهاب الكبد A و B لقاحات معطّلة (Inactivated) وليست حية."
+ },
+ "8139": {
+  "q": "A patient has a blood pressure of 200/110 mmHg. What is the nurse's action?",
+  "o": [
+   "Give water",
+   "Ignore",
+   "Report immediately to physician",
+   "Start IV fluids"
+  ],
+  "x": "200/110 mmHg is a hypertensive crisis that can damage organs, so it must be reported to the physician at once; IV fluids could worsen it.",
+  "xa": "ضغط 200/110 حالة طارئة ويجب إبلاغ الطبيب فوراً."
+ },
+ "8140": {
+  "x": "Progesterone prepares and maintains the endometrium so the embryo can implant and the pregnancy can continue.",
+  "xa": "هرمون البروجسترون يجهز بطانة الرحم لانغراس الجنين."
+ },
+ "8142": {
+  "q": "A nurse prepares to administer a vitamin K injection to a full-term newborn. The mother wants to know the importance of the injection. Which is the best nurse response?",
+  "o": [
+   "It helps the blood clot and prevents bleeding in the newborn",
+   "It accelerates the growth and development of infants",
+   "It helps maintain a healthy gut and passage of meconium",
+   "It protects the infant from developing severe respiratory distress"
+  ],
+  "x": "Newborns have a sterile gut that cannot yet make vitamin K, so IM vitamin K (0.5–1 mg) at birth is given to prevent vitamin K deficiency bleeding.",
+  "xa": "فيتامين K للمولود يساعد على تجلط الدم ويمنع النزيف."
+ },
+ "8143": {
+  "x": "Diphtheria spreads mainly by respiratory droplets, so droplet precautions are used.",
+  "xa": "الدفتيريا تنتقل عن طريق الرذاذ (Droplet)."
+ },
+ "8144": {
+  "x": "A chest X-ray confirms pneumothorax by showing air in the pleural space and lung collapse.",
+  "xa": "الأشعة السينية للصدر تؤكد الاسترواح الصدري (Pneumothorax)."
+ },
+ "8145": {
+  "x": "The normal umbilical cord has three vessels: two arteries and one vein (AVA).",
+  "xa": "الحبل السري فيه شريانين ووريد واحد."
+ },
+ "8146": {
+  "q": "An adult patient weighing 50 kg has lost 10% of his blood volume. How much blood has been lost?",
+  "o": [
+   "350 ml",
+   "400 ml",
+   "3500 ml",
+   "4000 ml"
+  ],
+  "a": 0,
+  "x": "Adult blood volume is about 70 ml/kg, so 50 × 70 = 3500 ml, and 10% of that is 350 ml (80 ml/kg is used for children).",
+  "xa": "حجم دم البالغ 70 مل/كغ: 50×70=3500 مل، و10% منها = 350 مل."
+ },
+ "8147": {
+  "x": "In dark-skinned patients jaundice is best seen in the sclera and hard palate, where skin pigment does not hide the yellow color.",
+  "xa": "في البشرة الداكنة نفحص اليرقان في سقف الحلق الصلب (Hard palate) والعين."
+ },
+ "8149": {
+  "x": "Caffeine in tea and coffee is a stimulant that worsens tachycardia, nervousness and insomnia, so it is avoided; high-calorie, high-protein meals are encouraged.",
+  "xa": "مريض فرط الغدة الدرقية يتجنب الكافيين مثل الشاي والقهوة."
+ },
+ "8157": {
+  "x": "Elevated T3 and T4 indicate an overactive thyroid, i.e., hyperthyroidism.",
+  "xa": "ارتفاع T3 و T4 يدل على فرط نشاط الغدة الدرقية."
+ },
+ "8158": {
+  "x": "MMR is a live combined vaccine protecting against measles, mumps and rubella.",
+  "xa": "لقاح MMR يحمي من الحصبة والنكاف والحصبة الألمانية."
+ },
+ "8159": {
+  "x": "Malaria is a parasitic disease caused by Plasmodium and spread by the female Anopheles mosquito.",
+  "xa": "الملاريا مرض طفيلي ينقله البعوض."
+ },
+ "8163": {
+  "q": "Rotavirus transmission route:",
+  "x": "Rotavirus spreads by the fecal–oral route, so contact precautions and hand hygiene are required.",
+  "xa": "الروتا فيروس ينتقل بالتلامس (fecal-oral)."
+ },
+ "8165": {
+  "a": 2,
+  "x": "Abstinence is the only 100% effective way to prevent STIs; condoms reduce but do not eliminate the risk, and oral contraceptives give no STI protection.",
+  "xa": "الامتناع (Abstinence) هو الطريقة الوحيدة المضمونة 100% لمنع الأمراض الجنسية."
+ },
+ "8166": {
+  "x": "Tachycardia is an early, important sign of dehydration as the heart compensates for low circulating volume; hypotension appears later.",
+  "xa": "تسارع النبض (Tachycardia) علامة مبكرة ومهمة للجفاف."
+ },
+ "8172": {
+  "a": 1,
+  "q": "A patient is admitted for the first session of chemotherapy. The patient's WBC count is low and the nurse informs the doctor. What does the nurse's action represent?",
+  "x": "Promptly reporting an abnormal lab result to the physician is professional communication that protects the patient; it is the opposite of negligence.",
+  "xa": "إبلاغ الطبيب بنتيجة غير طبيعية يعتبر تواصل مهني (Professional communication)."
+ },
+ "8173": {
+  "a": 1,
+  "q": "A patient is admitted for the first session of chemotherapy. The WBC result is low and the nurse informs the doctor. What does the nurse's action represent?",
+  "x": "Reporting a critical lab value like low WBC before chemotherapy to the doctor is professional communication; autonomy would mean acting independently without consulting.",
+  "xa": "إبلاغ الطبيب بنقص كريات الدم البيضاء يعتبر تواصل مهني (Professional communication)."
+ },
+ "8181": {
+  "q": "An elderly patient with heart disease and hypoxia weighs 70 kg. Which tidal volume should be started?",
+  "x": "Initial tidal volume is 6–8 ml/kg; 70 × 8 = 560 ml, which avoids lung injury from high volumes.",
+  "xa": "حجم التنفس المبدئي 8 مل/كغ تقريباً: 70×8=560 مل."
+ },
+ "8182": {
+  "x": "BP of 200/110 mmHg is a hypertensive crisis requiring immediate reporting to the physician for urgent treatment.",
+  "xa": "ضغط 200/110 يُبلَّغ للطبيب فوراً."
+ },
+ "8187": {
+  "q": "A patient has BP 200/110 mmHg. The nurse should:",
+  "x": "A reading of 200/110 mmHg is a hypertensive emergency risk and must be reported to the physician immediately.",
+  "xa": "ضغط 200/110 طارئ ويجب إبلاغ الطبيب فوراً."
+ },
+ "8194": {
+  "q": "Patients ate contaminated food and were diagnosed with hepatitis A. Which of the following is related to hepatitis A?",
+  "o": [
+   "The disease is transmitted through the blood.",
+   "The disease is transmitted through sexual contact.",
+   "Incubation period 3-5 weeks.",
+   "Incubation period 4-5 months"
+  ],
+  "x": "Hepatitis A spreads by the fecal–oral route and has an incubation period of about 2–6 weeks (average 4); blood and sexual spread and a months-long incubation describe hepatitis B.",
+  "xa": "التهاب الكبد A ينتقل عن طريق الأكل الملوث وحضانته 3-5 أسابيع تقريباً."
+ },
+ "8198": {
+  "q": "Thirty minutes after starting a blood transfusion, a patient develops tachycardia and tachypnea and complains of chills and low back pain. The nurse recognizes these symptoms as characteristic of:",
+  "x": "Low back (flank) pain with chills, tachycardia and tachypnea early in a transfusion indicates an acute hemolytic reaction; the nurse must stop the transfusion immediately.",
+  "xa": "ألم أسفل الظهر مع رجفة أثناء نقل الدم يدل على تفاعل انحلالي (Hemolytic reaction)."
+ },
+ "8199": {
+  "x": "Renal colic comes in severe waves of cramping (colicky) pain from ureteral spasm as the stone moves, often radiating to the groin.",
+  "xa": "ألم المغص الكلوي يأتي على شكل تقلصات متقطعة (Cramping/colicky)."
+ },
+ "8202": {
+  "x": "Rovsing's sign is pain in the right lower quadrant when the left lower quadrant is pressed, indicating appendicitis.",
+  "xa": "علامة Rovsing تدل على التهاب الزائدة الدودية."
+ },
+ "8206": {
+  "q": "Which is a sign of malnutrition?",
+  "x": "Spoon-shaped nails (koilonychia) reflect iron deficiency and poor nutrition; weight gain is not a sign of malnutrition.",
+  "xa": "الأظافر الملعقية (Spoon nails) من علامات سوء التغذية."
+ },
+ "8209": {
+  "q": "0.45% sodium chloride (hypotonic). What is it used for?",
+  "x": "0.45% NaCl is hypotonic, so it moves water into cells to provide cellular hydration; it is avoided where cell swelling is dangerous.",
+  "xa": "محلول 0.45% NaCl منخفض التركيز يُستخدم لترطيب الخلايا."
+ },
+ "8211": {
+  "o": [
+   "AV node",
+   "Bundle of His",
+   "Purkinje fibers",
+   "SA node"
+  ],
+  "x": "The SA node is the heart's natural pacemaker that starts each electrical impulse (60–100/min); the AV node and the rest of the system conduct it.",
+  "xa": "العقدة SA هي منظم ضربات القلب الطبيعي."
+ }
+}

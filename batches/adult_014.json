@@ -1,0 +1,458 @@
+{
+ "7671": {
+  "x": "CTG tracings are classified into three categories; based on the image, this tracing shows abnormal features of Category 3, which predicts abnormal fetal acid-base status and needs prompt intervention.",
+  "xa": "تخطيط الجنين (CTG) الغير طبيعي جداً يصنّف Category 3 ويحتاج تدخل سريع.",
+  "q": "Which category does this CTG tracing belong to? (see image)",
+  "o": [
+   "Normal",
+   "Category 1",
+   "Category 2",
+   "Category 3"
+  ]
+ },
+ "7672": {
+  "x": "Cushing's triad (hypertension with wide pulse pressure, bradycardia and irregular breathing) is a late sign of rising ICP indicating brainstem compression; headache, vomiting and diplopia appear earlier.",
+  "xa": "ثلاثي كوشنغ (Cushing's triad) علامة متأخرة لارتفاع ضغط الدماغ (ICP)."
+ },
+ "7673": {
+  "x": "Atrial fibrillation originates above the ventricles, so it is a supraventricular tachyarrhythmia; VF, VT and asystole are ventricular rhythms or no rhythm.",
+  "xa": "الرجفان الأذيني (AF) من اضطرابات فوق البطين (SVT)."
+ },
+ "7676": {
+  "x": "Cheyne-Stokes breathing (cycles of deepening then shallow breaths with apnea) is the pattern classically linked to increased ICP; Kussmaul breathing is linked to metabolic acidosis such as DKA.",
+  "xa": "تنفس Cheyne-Stokes هو النمط المرتبط بارتفاع ضغط الدماغ."
+ },
+ "7677": {
+  "x": "Loss of circulating volume lowers blood pressure, and the heart compensates by beating faster, so tachycardia with hypotension is typical of hypovolemic shock.",
+  "xa": "صدمة نقص الحجم: تسارع النبض (tachycardia) وهبوط الضغط (hypotension)."
+ },
+ "7678": {
+  "x": "Kernig's and Brudzinski's signs show meningeal irritation and are classic findings in meningitis; Murphy's sign suggests cholecystitis.",
+  "xa": "علامتا Kernig و Brudzinski تدلان على التهاب السحايا."
+ },
+ "7679": {
+  "x": "Recognizing a specific clinical pattern, such as a chemical burn on the skin, comes from hands-on experience, while giving medications on time and recording vitals are routine tasks.",
+  "xa": "التعرف على نمط إصابة مثل حرق كيميائي يدل على خبرة سريرية."
+ },
+ "7680": {
+  "x": "An EEG records the brain's electrical activity and assesses neurological function; ECG is for the heart and CBC for blood cells.",
+  "xa": "تخطيط الدماغ (EEG) يقيم وظيفة الجهاز العصبي."
+ },
+ "7681": {
+  "x": "Lumbar puncture with CSF analysis (cells, protein, glucose, culture) confirms meningitis and helps identify the cause.",
+  "xa": "البزل القطني وتحليل السائل الشوكي (CSF) يؤكد التهاب السحايا."
+ },
+ "7682": {
+  "x": "CT pulmonary angiography is the main test to diagnose pulmonary embolism because it shows clots in the pulmonary arteries directly.",
+  "xa": "تصوير الشرايين الرئوية بالأشعة المقطعية (CTPA) يشخص الجلطة الرئوية."
+ },
+ "7683": {
+  "x": "The Allen test checks that the ulnar artery can supply the hand before puncturing the radial artery; Romberg tests balance and Rinne/Weber test hearing.",
+  "xa": "قبل سحب غازات الدم (ABG) من الشريان الكعبري نعمل Allen test."
+ },
+ "7684": {
+  "x": "In an out-of-hospital collapse, after confirming the scene is safe, the rescuer checks responsiveness and breathing and activates emergency help so CPR and an AED can start quickly.",
+  "xa": "أول خطوة: تقييم الاستجابة والتنفس وطلب المساعدة (الإسعاف)."
+ },
+ "7687": {
+  "x": "The highlighted area in the diagram marks damaged heart muscle from blocked blood flow, which represents a myocardial infarction.",
+  "xa": "المنطقة المظللة تمثل احتشاء عضلة القلب (MI)."
+ },
+ "7688": {
+  "x": "The glomerulus filters blood to form filtrate; reabsorption and secretion take place mainly in the tubules.",
+  "xa": "الكبيبة (glomerulus) وظيفتها ترشيح الدم.",
+  "q": "What is the function of the glomerulus in the kidney?"
+ },
+ "7689": {
+  "x": "Third-degree burns destroy the full skin thickness, giving a charred, white or leathery look, and are often painless because nerve endings are destroyed.",
+  "xa": "حرق الدرجة الثالثة: جلد جلدي أو أبيض أو متفحم وغالباً بدون ألم.",
+  "q": "What is the main characteristic of a third-degree (full-thickness) burn?"
+ },
+ "7690": {
+  "x": "Atrial fibrillation with right ventricular hypertrophy and right axis deviation suggests mitral stenosis with pulmonary hypertension, which is most often caused by rheumatic fever.",
+  "xa": "الحمى الروماتيزمية (rheumatic fever) تسبب تضيق الصمام الميترالي مع AF وتضخم البطين الأيمن.",
+  "a": 1,
+  "q": "A patient presents with palpitations and irregular heartbeats. An electrocardiogram confirms atrial fibrillation, right ventricular hypertrophy and right axis deviation. Which of the following is the most likely origin of the disorder?",
+  "o": [
+   "Hypertension",
+   "Rheumatic fever",
+   "Atherosclerosis",
+   "Hyperthyroidism"
+  ]
+ },
+ "7691": {
+  "x": "A Holter monitor is a portable device that records the heart's electrical activity continuously for 24-48 hours to detect intermittent arrhythmias.",
+  "xa": "جهاز هولتر (Holter) يسجل تخطيط القلب لمدة 24-48 ساعة.",
+  "q": "What is the primary purpose of a Holter monitor?"
+ },
+ "7692": {
+  "x": "IM epinephrine is the first-line treatment for anaphylaxis because it reverses bronchospasm, vasodilation and airway swelling quickly; antihistamines and fluids are only supportive.",
+  "xa": "العلاج الأول للتأق (anaphylaxis) هو الأدرينالين (epinephrine) في العضل.",
+  "q": "What is the primary nursing intervention for a patient experiencing anaphylactic shock?"
+ },
+ "7693": {
+  "x": "In DKA, ketone acids build up and lower the pH and bicarbonate, causing metabolic acidosis.",
+  "xa": "الحماض الكيتوني السكري (DKA) يسبب حماض استقلابي (metabolic acidosis).",
+  "q": "A patient with diabetic ketoacidosis (DKA) is admitted to the emergency department. The nurse anticipates which acid-base imbalance?"
+ },
+ "7694": {
+  "x": "Troponin is the most specific cardiac biomarker; a rising level confirms myocardial injury and supports the diagnosis of MI.",
+  "xa": "تحليل التروبونين (troponin) يؤكد تشخيص الجلطة القلبية.",
+  "q": "An ECG shows ST elevation. To confirm a diagnosis of MI, what test would the nurse expect to be ordered?"
+ },
+ "7695": {
+  "x": "Chaotic, irregular waves with no P waves or QRS complexes in a pulseless, unresponsive client indicate ventricular fibrillation, which needs immediate defibrillation.",
+  "xa": "موجات فوضوية بدون QRS ومريض بلا نبض = رجفان بطيني (VF).",
+  "q": "A client is brought to the emergency department after a motor vehicle accident. The ECG shows chaotic, irregular waves without discernible P waves or QRS complexes. The client is unresponsive and pulseless. What arrhythmia is most likely present?"
+ },
+ "7696": {
+  "x": "A positive Brudzinski's sign (neck flexion causes hip and knee flexion) indicates meningeal irritation; a negative Kernig's sign and absence of neck stiffness argue against meningitis.",
+  "xa": "علامة Brudzinski الإيجابية تدل على التهاب السحايا (meningitis).",
+  "q": "Which of the following findings indicates that the patient has meningitis?",
+  "o": [
+   "Negative Kernig's sign",
+   "Positive Brudzinski's sign",
+   "Absence of nuchal rigidity",
+   "Glasgow Coma Scale of 14 points"
+  ]
+ },
+ "7697": {
+  "x": "The Romberg test checks balance and proprioception: the patient stands with feet together and eyes closed, and swaying or falling is a positive result.",
+  "xa": "اختبار Romberg يقيم التوازن والتناسق.",
+  "q": "What is the purpose of performing a Romberg test?"
+ },
+ "7698": {
+  "x": "Very high body temperature with dehydration and altered mental status fits heat stroke, a failure of the body's heat regulation that is a medical emergency.",
+  "xa": "حرارة عالية جداً مع جفاف وتغير في الوعي = ضربة شمس (heat stroke).",
+  "q": "A patient comes with signs of dehydration, high fever, and altered mental status. What is the most likely diagnosis?"
+ },
+ "7701": {
+  "x": "Full-thickness burns destroy the epidermis and dermis, leaving charred, white or leathery skin that is often painless because the nerves are damaged.",
+  "xa": "حرق الدرجة الثالثة غالباً غير مؤلم بسبب تلف الأعصاب.",
+  "q": "What is the main characteristic of a third-degree (full-thickness) burn?"
+ },
+ "7702": {
+  "x": "GCS = eyes to pain (2) + no verbal response (1) + no motor response (1) = 4, which indicates severe brain injury/deep coma (a score of 8 or less is severe).",
+  "xa": "مجموع غلاسكو: العين للألم 2 + لا كلام 1 + لا حركة 1 = 4 (غيبوبة عميقة).",
+  "q": "An emergency nurse is assessing a trauma client who fell from a height. The client opens eyes to pain and has no verbal or motor response. What is the client's Glasgow Coma Scale (GCS) score?",
+  "o": [
+   "15 (fully alert)",
+   "8 (coma)",
+   "4 (deep coma)",
+   "10 (moderate injury)"
+  ]
+ },
+ "7705": {
+  "x": "Severe hypokalemia (2.8 mEq/L) and ST elevation are dangerous findings that could cause arrhythmias or point to MI, so the surgeon must be told before the surgery goes ahead.",
+  "xa": "نتائج خطيرة قبل العملية (نقص البوتاسيوم وارتفاع ST) لازم تبلغ الجراح فوراً.",
+  "q": "A patient is scheduled for total hip arthroplasty. The chart shows serum potassium 2.8 mEq/L, AB positive blood type, and elevated ST segment on ECG. What is the most appropriate next action?"
+ },
+ "7706": {
+  "x": "Third-degree burns look charred or leathery and are often painless because nerve endings are destroyed; blisters with severe pain describe second-degree burns.",
+  "xa": "حرق الدرجة الثالثة: مظهر جلدي متفحم وبدون ألم غالباً.",
+  "q": "What is the main characteristic of a third-degree (full-thickness) burn?"
+ },
+ "7708": {
+  "x": "A normal ECG shows normal sinus rhythm: a regular rate of 60-100 with a P wave before each QRS.",
+  "xa": "تخطيط القلب الطبيعي = نظم جيبي طبيعي (normal sinus rhythm).",
+  "q": "A patient presents with a normal ECG. What rhythm would you expect to see?"
+ },
+ "7709": {
+  "x": "Second-degree (partial-thickness) burns involve the epidermis and part of the dermis, so they cause blisters, redness and marked pain.",
+  "xa": "حرق الدرجة الثانية: فقاعات (blisters) واحمرار وألم.",
+  "q": "What is the main characteristic of a second-degree (partial-thickness) burn?"
+ },
+ "7710": {
+  "x": "Sudden one-sided facial droop, speech difficulty and weakness on one side are classic stroke signs (FAST); Bell's palsy affects only the face.",
+  "xa": "ارتخاء الوجه وصعوبة الكلام وضعف جهة واحدة = جلطة دماغية (stroke).",
+  "q": "A patient experiences sudden onset of unilateral facial drooping, difficulty speaking, and weakness on one side of the body. What is the most likely medical emergency?"
+ },
+ "7711": {
+  "x": "After trauma, blood loss reduces circulating volume, producing hypotension and compensatory tachycardia, which is hypovolemic shock.",
+  "xa": "بعد الحوادث النزيف يسبب صدمة نقص الحجم (hypovolemic shock).",
+  "q": "A patient is brought to the emergency room after a car accident. The patient is hypotensive and tachycardic. The nurse suspects which type of shock?"
+ },
+ "7712": {
+  "x": "Partial-thickness burns are red, blistered and very painful because nerve endings in the dermis are still intact.",
+  "xa": "حرق الدرجة الثانية: احمرار وفقاعات وألم شديد.",
+  "q": "What is the main characteristic of a second-degree (partial-thickness) burn?"
+ },
+ "7713": {
+  "x": "Tall, peaked T waves are the earliest typical ECG change in hyperkalemia; with higher levels the PR lengthens and the QRS widens.",
+  "xa": "ارتفاع البوتاسيوم (hyperkalemia) يسبب موجات T طويلة ومدببة.",
+  "q": "What ECG change is commonly associated with hyperkalemia?"
+ },
+ "7715": {
+  "x": "Pressure-controlled ventilation delivers each breath until a preset inspiratory pressure is reached, which limits airway pressure and lowers the risk of barotrauma.",
+  "xa": "التنفس الصناعي بالتحكم بالضغط (PCV) يعطي النفس حتى ضغط شهيقي محدد.",
+  "q": "What is the main purpose of Pressure-Controlled Ventilation (PCV)?",
+  "o": [
+   "To ensure a set inspiratory pressure",
+   "To maintain continuous positive pressure only",
+   "To provide minimal respiratory support",
+   "To allow spontaneous breathing only"
+  ]
+ },
+ "7725": {
+  "x": "Fish liver oils (such as cod liver oil) are among the richest food sources of vitamin D; rice, green tea and plain orange juice contain little or none.",
+  "xa": "زيت كبد السمك من أغنى مصادر فيتامين د (vitamin D).",
+  "q": "A 33-year-old woman presented to the ER with general weakness. Laboratory investigation showed vitamin D deficiency. Which of the following should be recommended as a good source of vitamin D?"
+ },
+ "7729": {
+  "x": "A multicultural team can have different values and backgrounds; what unites it is a shared goal and shared objectives at work.",
+  "xa": "الفريق متعدد الثقافات يحتاج هدف مشترك (common goal).",
+  "q": "In a multicultural team working in Saudi Arabia, what is the most important thing for all team members to have?"
+ },
+ "7730": {
+  "x": "Coercive power relies on punishment or discipline to influence behavior, which is what disciplinary evaluation uses.",
+  "xa": "استخدام العقاب والتأديب = سلطة قسرية (coercive power).",
+  "q": "A newly elected nursing supervisor wants to use disciplinary evaluation to control nurses' behavior. What type of power is she using?"
+ },
+ "7731": {
+  "x": "A new director should first assess and evaluate the staff and the current situation before making any changes to people or roles.",
+  "xa": "المدير الجديد يبدأ بتقييم الموظفين والوضع قبل أي تغيير.",
+  "q": "A new nursing director has been assigned to a hospital. What should the director do first?"
+ },
+ "7732": {
+  "x": "For telephone orders, the nurse writes the order down and reads it back to the physician to confirm it before carrying it out, which prevents errors.",
+  "xa": "الأمر الهاتفي: اكتبه ثم اقرأه للطبيب للتأكيد (read back)."
+ },
+ "7735": {
+  "x": "A statement of what the institution aims to achieve, a desired end result toward which effort is directed, describes a goal.",
+  "xa": "عبارة \"تهدف إلى\" تعبّر عن الهدف (goal) للمؤسسة.",
+  "q": "The statement, \"The Holy Spirit Medical Center aims to provide patient-centered care in a total healing environment\" refers to which of the following?"
+ },
+ "7737": {
+  "x": "Breast self-exam is best done a few days after the menstrual period ends, when the breasts are least swollen and tender.",
+  "xa": "فحص الثدي الذاتي يكون بعد انتهاء الدورة بأيام."
+ },
+ "7741": {
+  "x": "Vitamin C changes iron to its more absorbable ferrous form, so it increases iron absorption from the gut.",
+  "xa": "فيتامين سي (vitamin C) يزيد امتصاص الحديد."
+ },
+ "7742": {
+  "x": "Open-ended questions encourage patients to describe their own perceptions in detail, while closed questions give only short answers.",
+  "xa": "الأسئلة المفتوحة (open-ended) تشجع المريض يتكلم بالتفصيل.",
+  "q": "A nurse is interviewing a patient recently admitted to a long-term care facility to obtain information about the patient's health perception. The nurse encourages the patient to elaborate. Which type of question would be the most effective in this situation?"
+ },
+ "7744": {
+  "x": "Fever with right-sided rebound tenderness, guarding and GI symptoms suggests appendicitis with peritoneal irritation; pyloric stenosis is an infant condition.",
+  "xa": "ألم البطن الأيمن مع rebound tenderness وحرارة = التهاب الزائدة (appendicitis)."
+ },
+ "7745": {
+  "x": "Faulty equipment should be taken out of use, tagged as broken and sent for repair so that nobody uses it by mistake.",
+  "xa": "الجهاز الخربان: ضع عليه ملصق \"عطلان\" وأبعده عن الاستخدام.",
+  "q": "During an infusion, the infusion pump malfunctions. What should the nurse do?"
+ },
+ "7748": {
+  "x": "TPN has a high glucose content, so it is started slowly to give the pancreas time to adjust and to avoid hyperglycemia.",
+  "xa": "نبدأ التغذية الوريدية (TPN) تدريجياً لتجنب ارتفاع السكر (hyperglycemia).",
+  "q": "A patient will start TPN. Why should it be started gradually?"
+ },
+ "7749": {
+  "x": "Unity of direction means everyone works toward one common goal under one plan.",
+  "xa": "وحدة التوجيه (unity of direction): كل الفريق يعمل لهدف واحد.",
+  "q": "The manager emphasizes to the team that they need to put their efforts together toward the goals of the program. Which principle does this refer to?"
+ },
+ "7750": {
+  "x": "Unity of command means each employee takes orders from only one superior, which avoids confusion.",
+  "xa": "وحدة الأمر (unity of command): الموظف يتلقى الأوامر من مدير واحد فقط.",
+  "q": "The manager stresses that all employees must follow orders and instructions from him and not from anyone else. Which principle does he refer to?"
+ },
+ "7751": {
+  "x": "A mechanical lift is the safest way to move a heavy patient because it protects both the patient and the nurse from injury.",
+  "xa": "المريض الثقيل ننقله بالرافعة الميكانيكية (mechanical lift).",
+  "q": "The nurse is preparing to transfer a heavy 55-year-old patient to the CT scan unit. The patient is too heavy for the nurse to move alone. Which transfer device is the most appropriate?"
+ },
+ "7752": {
+  "x": "Informed consent for procedures such as contrast CT must follow the organization's policy, which sets who obtains it, when and how.",
+  "xa": "الموافقة على الإجراء تؤخذ حسب سياسة المنشأة.",
+  "q": "Nurses in the male medical unit obtained a patient's signature on the consent form for an abdominal CT with contrast. What is the best nursing practice?",
+  "o": [
+   "Consent should be taken after the procedure",
+   "Verbal consent is acceptable for this procedure",
+   "Consent should be taken from the patient's relatives",
+   "Consent should be taken according to the organization's policy"
+  ]
+ },
+ "7754": {
+  "x": "A pustule is a small raised lesion filled with pus, which gives it a white head; a papule is solid and has no fluid.",
+  "xa": "الحبة ذات الرأس الأبيض هي بثرة (pustule).",
+  "q": "What is a pimple with a white head on the skin called?",
+  "o": [
+   "Macule",
+   "Papule",
+   "Cyst",
+   "Pustule"
+  ]
+ },
+ "7755": {
+  "x": "A persistent chronic cough, often with sputum, is the most common and usually earliest symptom of COPD; dyspnea develops and worsens as the disease progresses.",
+  "xa": "السعال المزمن المستمر من أشهر أعراض COPD.",
+  "q": "What is the most common symptom of COPD?"
+ },
+ "7759": {
+  "x": "Jehovah's Witnesses refuse blood transfusion for religious reasons, and nurses must respect this and explore accepted alternatives.",
+  "xa": "شهود يهوه (Jehovah's Witnesses) يرفضون نقل الدم.",
+  "q": "Which of the following religious groups prohibits blood transfusion?",
+  "o": [
+   "Christians",
+   "Muslims",
+   "Jews",
+   "Jehovah's Witnesses"
+  ]
+ },
+ "7762": {
+  "x": "A sore throat that does not resolve, with mouth lesions, dysphagia and weight loss, suggests a head and neck cancer such as laryngeal cancer.",
+  "xa": "التهاب حلق مستمر مع صعوبة البلع ونقص الوزن يشير لسرطان الحنجرة.",
+  "q": "A patient has a persistent sore throat, mouth lesions that do not heal, dysphagia, and weight loss. What is the expected diagnosis?"
+ },
+ "7764": {
+  "x": "Drying the feet well after washing, especially between the toes, prevents fungal infection and skin breakdown in diabetic patients; open slippers and self-treating injuries are unsafe.",
+  "xa": "مريض السكري يجفف قدميه جيداً بعد الاستحمام خاصة بين الأصابع.",
+  "q": "A 57-year-old patient has diabetes mellitus. The nurse is teaching foot care. Which instruction is appropriate?"
+ },
+ "7766": {
+  "x": "A trained professional interpreter gives accurate and confidential communication; family members, especially children, should not be used as interpreters.",
+  "xa": "نستخدم مترجم رسمي (interpreter) وليس أحد الأقارب.",
+  "q": "A 43-year-old woman comes to the primary health clinic with her son. She speaks a different language from the nurse. What should the nurse do to assess her needs?"
+ },
+ "7768": {
+  "x": "Purpura indicates bleeding under the skin, a serious adverse effect of anticoagulant therapy that needs prompt attention.",
+  "xa": "ظهور كدمات (purpura) مع مميعات الدم علامة نزيف خطيرة.",
+  "q": "A 55-year-old man is admitted with a myocardial infarction and treated with an anticoagulant. Which finding would concern the healthcare provider the most?"
+ },
+ "7769": {
+  "x": "Checking the IV solution, including its expiry date, is a key safety step before starting therapy; the tourniquet goes above the site, not below.",
+  "xa": "قبل تركيب المغذي تأكد من تاريخ انتهاء المحلول.",
+  "o": [
+   "Apply a tourniquet below the site of venipuncture",
+   "Place an arm board at the joint above the venipuncture",
+   "Apply cool compress over the vein to be used for venipuncture",
+   "Inspect the 0.9% normal saline solution expiry date"
+  ]
+ },
+ "7771": {
+  "x": "Agoraphobia is fear of places where escape may be hard, such as crowds, so the person avoids crowded areas; avoiding strangers suggests social anxiety.",
+  "xa": "رهاب الأماكن المفتوحة (agoraphobia): خوف من الأماكن المزدحمة."
+ },
+ "7773": {
+  "x": "Dark skin discoloration with swelling in a patient with varicose veins points to chronic venous insufficiency, which is managed with graduated compression (anti-embolic) stockings to improve venous return.",
+  "xa": "قصور الأوردة المزمن يعالج بالجوارب الضاغطة (compression stockings).",
+  "q": "A patient with severe varicose veins presents to the clinic. Three days ago the right leg became very swollen and the skin darkly discolored. Capillary refill is 3 seconds in the fingers and 4 seconds in the right toes. What is the most appropriate nursing action?",
+  "o": [
+   "Teach the patient self blood glucose monitoring",
+   "Assess the patient for right-sided heart failure",
+   "Encourage the patient to join an exercise class",
+   "Teach the patient how to apply thigh-high anti-embolic stockings"
+  ]
+ },
+ "7775": {
+  "x": "Psoriasis typically shows silvery-white scales over red plaques; scales are secondary lesions made of shed skin.",
+  "xa": "الصدفية (psoriasis) تظهر على شكل قشور فضية (scales).",
+  "q": "A 56-year-old patient presents with psoriasis. Secondary lesions are present on the upper and lower extremities (see image). Which of the following best describes the appearance of psoriasis?"
+ },
+ "7777": {
+  "x": "When a patient disagrees with a DNR order, the nurse follows hospital policy: notifying the physician and the ethics process so the patient's wishes are respected.",
+  "xa": "إذا المريض رفض قرار DNR نتبع سياسة المستشفى ونبلغ الطبيب.",
+  "q": "A doctor writes a DNR order for a patient with end-stage cancer. The patient tells the nurse he wants to be resuscitated. What is the nurse's action?"
+ },
+ "7779": {
+  "x": "Case management coordinates care for a group of patients with the same diagnosis in a setting, using planned pathways to reach set outcomes.",
+  "xa": "إدارة الحالة (case management): رعاية مجموعة مرضى بنفس التشخيص.",
+  "q": "A group of healthcare providers gives care to a group of patients with the same diagnosis in the same setting. What is this care model called?"
+ },
+ "7784": {
+  "x": "Postural drainage is done before meals (or 1-2 hours after) to prevent vomiting and aspiration.",
+  "xa": "التصريف الوضعي (postural drainage) قبل الأكل لتجنب الاستفراغ."
+ },
+ "7786": {
+  "x": "In Lewin's change theory the third stage is refreezing, when the new solutions become part of daily practice.",
+  "xa": "المرحلة الثالثة للتغيير (refreezing) دمج الحلول في العمل اليومي.",
+  "q": "Henry hopes his unit will make a big turnaround in the coming months. Which action shows he has reached the third stage of change?"
+ },
+ "7792": {
+  "x": "Paget's disease involves rapid bone breakdown that releases calcium, so the patient is at risk of hypercalcemia, especially when immobile.",
+  "xa": "مرض باجيت (Paget's) يزيد خطر ارتفاع الكالسيوم (hypercalcemia).",
+  "q": "The nurse is caring for a patient with Paget's disease who complains of bone pain. This patient is at high risk for which condition?"
+ },
+ "7795": {
+  "x": "Corticosteroids lower airway inflammation and swelling in asthma; bronchodilation is the job of beta-agonists.",
+  "xa": "الكورتيزون في الربو يقلل التهاب وتورم الشعب الهوائية."
+ },
+ "7796": {
+  "x": "Isoniazid depletes vitamin B6 (pyridoxine), causing peripheral neuritis, so pyridoxine is often given with it; hepatotoxicity is another key adverse effect.",
+  "xa": "الأيزونيازيد (isoniazid) يسبب التهاب الأعصاب الطرفية ونعطي معه B6.",
+  "a": 2,
+  "q": "What is a side effect of isoniazid?"
+ },
+ "7797": {
+  "x": "In adults the pinna is pulled up and back to straighten the ear canal; in young children it is pulled down and back.",
+  "xa": "عند الكبار نسحب صيوان الأذن للأعلى والخلف."
+ },
+ "7799": {
+  "x": "A high-protein, high-calorie, low-residue diet supports healing and reduces bowel irritation and diarrhea in Crohn's disease.",
+  "xa": "مرض كرون (Crohn's): غذاء عالي البروتين قليل الألياف."
+ },
+ "7800": {
+  "x": "Repeated blood transfusions plus increased iron absorption cause iron overload in thalassemia, which needs chelation therapy.",
+  "xa": "الثلاسيميا تسبب زيادة الحديد (iron overload) بسبب نقل الدم المتكرر."
+ },
+ "7803": {
+  "x": "Pale or light yellow urine shows adequate hydration; dark yellow or amber urine suggests dehydration.",
+  "xa": "البول الأصفر الفاتح يدل على ترطيب جيد.",
+  "q": "Which urine color indicates that the patient is well hydrated?"
+ },
+ "7804": {
+  "x": "Adequate fluid intake thins respiratory secretions, making them easier to cough up and clear from the airway.",
+  "xa": "السوائل تخفف البلغم وتسهل إخراجه.",
+  "q": "While caring for a patient with ineffective airway clearance related to increased mucus production, the nurse should encourage fluids to:",
+  "o": [
+   "Maintain nutrition",
+   "Prevent boredom",
+   "Stimulate coughing",
+   "Thin secretions"
+  ]
+ },
+ "7805": {
+  "x": "Restating the patient's words is a therapeutic technique that shows listening and invites them to share their fears; \"why\" questions sound judgmental.",
+  "xa": "نعيد كلام المريض (restating) لتشجيعه يعبر عن مخاوفه.",
+  "q": "A soldier injured in a war is anxious and talks to the nurse about death. What is the most appropriate action for the nurse?",
+  "o": [
+   "Answer only yes or no",
+   "Ask: \"Why do you say you are dying?\"",
+   "Tell him he will not die",
+   "Restate the patient's words"
+  ]
+ },
+ "7806": {
+  "x": "ST-segment elevation shows acute transmural injury and is the key ECG sign of STEMI.",
+  "xa": "ارتفاع مقطع ST (ST elevation) علامة الجلطة القلبية.",
+  "q": "Which of the following ECG findings indicates MI?"
+ },
+ "7812": {
+  "x": "Hemoglobin electrophoresis separates hemoglobin types and detects HbS, so it diagnoses both sickle cell disease and sickle cell trait.",
+  "xa": "تحليل الهيموجلوبين الكهربائي (Hb electrophoresis) يكشف مرض وحمل الأنيميا المنجلية.",
+  "q": "A mother asks the nurse how sickle cell can be detected. Which test detects sickle cell disease or trait?"
+ },
+ "7813": {
+  "x": "A magnesium level of 1.7 (normal 0.7-1.2 mmol/L) is hypermagnesemia, which depresses the nervous system and can cause respiratory depression and weak reflexes.",
+  "xa": "ارتفاع المغنيسيوم يسبب هبوط التنفس وضعف المنعكسات.",
+  "q": "A nurse reviews a client's blood chemistry: magnesium 1.7 mmol/L (normal 0.7-1.2). For which symptom should the nurse monitor?"
+ },
+ "7814": {
+  "x": "A water-soluble lubricant keeps the nasal mucosa moist and prevents drying and cracking, which lowers the risk of nosebleeds.",
+  "xa": "مرطب مائي للأنف يمنع جفافه ويقلل الرعاف (epistaxis).",
+  "q": "A patient has a history of severe, uncontrolled epistaxis. Blood pressure and platelet count are normal. To minimize bleeding episodes, the nurse should teach the patient to:"
+ },
+ "7818": {
+  "x": "The cerebellum controls balance, posture and coordination of voluntary movements.",
+  "xa": "المخيخ (cerebellum) مسؤول عن التوازن وتناسق الحركة.",
+  "o": [
+   "Brain stem",
+   "Cerebrum",
+   "Diencephalon",
+   "Cerebellum"
+  ]
+ }
+}

@@ -1,0 +1,565 @@
+{
+ "7819": {
+  "q": "Before sending a client for a CT scan with contrast dye, what is the nurse's most important action?",
+  "x": "Contrast dye is iodine-based and can trigger serious allergic reactions, so checking the record for allergies (iodine, shellfish, previous contrast reactions) comes first. Consent and hydration teaching matter but do not prevent a life-threatening reaction.",
+  "xa": "قبل الأشعة بالصبغة (contrast) أهم شيء التأكد من الحساسية (allergy)."
+ },
+ "7821": {
+  "q": "In a computerized order system, what is the primary function of the informatics nurse?",
+  "o": [
+   "System designer",
+   "Software developer",
+   "Liaison",
+   "Purchasing"
+  ],
+  "x": "The informatics nurse acts mainly as a liaison between clinical staff and IT, translating nursing needs into system requirements. Designing software and purchasing are not the core nursing role.",
+  "xa": "ممرض المعلوماتية (informatics nurse) دوره الأساسي حلقة وصل (liaison) بين التمريض والتقنية."
+ },
+ "7822": {
+  "q": "The doctor orders normal saline at 75 mL per hour for 12 hours. How many mL in total should be given?",
+  "x": "Total volume = rate × time = 75 mL/h × 12 h = 900 mL.",
+  "xa": "75 × 12 = 900 مل."
+ },
+ "7823": {
+  "q": "During a tonic-clonic seizure the patient is moving, has difficulty breathing and is cyanotic. What is the appropriate nursing intervention?",
+  "x": "During a seizure the nurse protects the head from injury and keeps the airway clear (turn to side when possible). Restraining limbs or forcing objects between the teeth can cause injury.",
+  "xa": "أثناء التشنج (seizure) نحمي رأس المريض ولا نقيّده ولا نضع شيئاً في فمه."
+ },
+ "7829": {
+  "q": "A patient attends the outpatient clinic with shortness of breath, diarrhea and severe respiratory distress. Which of the following is the most likely diagnosis?",
+  "o": [
+   "MERS-CoV",
+   "Swine flu",
+   "Zika virus",
+   "Hepatitis"
+  ],
+  "x": "MERS-CoV typically presents with fever, cough, shortness of breath progressing to severe respiratory distress, and often GI symptoms such as diarrhea. Zika and hepatitis do not cause severe respiratory distress.",
+  "xa": "ضيق التنفس الشديد مع الإسهال يدل على كورونا الشرق الأوسط (MERS-CoV)."
+ },
+ "7831": {
+  "q": "A patient has been diagnosed with a urinary tract infection. What is the most likely cause of this infection?",
+  "o": [
+   "Staphylococcus aureus",
+   "Neisseria gonorrhoeae",
+   "Escherichia coli",
+   "Beta-hemolytic Streptococcus"
+  ],
+  "x": "E. coli from the bowel flora is the most common cause of UTIs because it easily ascends the urethra. The other organisms are much less common urinary pathogens.",
+  "xa": "أشهر سبب لالتهاب المسالك البولية (UTI) هو E. coli."
+ },
+ "7832": {
+  "q": "Before performing peritoneal dialysis for a patient with chronic renal failure, the nurse should warm the solution to:",
+  "o": [
+   "Promote abdominal muscle relaxation.",
+   "Maintain extra body warmth.",
+   "Encourage the removal of serum urea.",
+   "Stimulate potassium back into body cells."
+  ],
+  "x": "Warming the dialysate to body temperature dilates peritoneal vessels, which increases clearance of urea and also reduces cramping. It does not move potassium into cells or add extra body heat.",
+  "xa": "تدفئة محلول الغسيل البريتوني توسع الأوعية وتزيد إزالة اليوريا (urea)."
+ },
+ "7835": {
+  "q": "Performance appraisal consists of all the following activities except:",
+  "x": "Performance appraisal sets standards, uses agency standards as a guide and identifies strengths and weaknesses; it is a fair overall evaluation, not an activity focused only on correcting behavior (that is discipline).",
+  "xa": "تقييم الأداء (performance appraisal) ليس هدفه فقط تصحيح السلوك، بل تقييم شامل للقوة والضعف."
+ },
+ "7836": {
+  "q": "Which of the following guidelines should be least considered in formulating objectives for nursing care?",
+  "x": "Nursing care objectives are based on the care plan, a holistic approach and prescribed standards; staff preferences should not drive patient care objectives.",
+  "xa": "رغبات الطاقم (staff preferences) أقل شيء نعتمد عليه في وضع أهداف رعاية المريض."
+ },
+ "7837": {
+  "q": "Which of the following is the best guarantee that the patient's priority needs are met?",
+  "x": "Planning care together with the patient ensures that the patient's own priorities are identified and addressed. Relatives, physicians and team members are helpful but the patient knows their needs best.",
+  "xa": "أفضل ضمان لتلبية احتياجات المريض هو عمل خطة الرعاية بالتعاون معه."
+ },
+ "7845": {
+  "q": "The nurse is caring for an adult patient admitted with chest pain that started four hours ago. Which test is most specific in identifying acute heart damage?",
+  "o": [
+   "CPK",
+   "Troponin level",
+   "CK-MB",
+   "Cholesterol level"
+  ],
+  "x": "Troponin is the most specific and sensitive marker of myocardial injury and rises within a few hours. CPK is non-specific, CK-MB is less specific, and cholesterol does not show acute damage.",
+  "xa": "أدق تحليل لتلف عضلة القلب هو التروبونين (Troponin)."
+ },
+ "7846": {
+  "a": 1,
+  "q": "The nurse receiving handover finds that a patient's TPN has been running slower than the prescribed rate for the last 2 hours. What should the nurse do?",
+  "o": [
+   "Ask the doctor to write a new rate",
+   "Return the rate to the prescribed rate",
+   "Keep the slow rate and correct it with the next bottle",
+   "Increase the rate to catch up"
+  ],
+  "x": "TPN should be reset to the prescribed rate and never sped up to catch up, because rapid infusion causes hyperglycemia and fluid overload. Leaving it slow risks hypoglycemia, and no new order is needed.",
+  "xa": "إذا التغذية الوريدية (TPN) متأخرة نرجعها للمعدل الموصوف بدون تسريع للتعويض."
+ },
+ "7848": {
+  "a": 2,
+  "q": "A patient with CRF will perform peritoneal dialysis at home. The nurse instructs the client to warm the dialysate to 37°C. Why should the patient warm the solution before use?",
+  "x": "Warm dialysate dilates the peritoneal blood vessels and improves clearance of urea and other toxins (it also reduces cramping). It has nothing to do with skin integrity.",
+  "xa": "تدفئة المحلول تساعد على إزالة السموم (toxins) واليوريا بشكل أفضل."
+ },
+ "7849": {
+  "q": "The physician prescribes captopril (Capoten) 25 mg PO TID for hypertension. Which adverse reaction can occur with Capoten?",
+  "x": "ACE inhibitors such as captopril cause a dry, persistent cough due to bradykinin buildup. Tinnitus, muscle weakness and diarrhea are not typical.",
+  "xa": "الكحة الجافة المستمرة (dry cough) من أشهر أعراض أدوية ACE inhibitors مثل captopril."
+ },
+ "7854": {
+  "q": "When the bag of waters ruptures, the nurse should watch for which of the following risks?",
+  "o": [
+   "Fetal distress",
+   "Cord prolapse",
+   "Respiratory distress",
+   "Bleeding"
+  ],
+  "x": "After membranes rupture the umbilical cord can slip down ahead of the presenting part, so the nurse checks for cord prolapse (and fetal heart rate) immediately.",
+  "xa": "بعد نزول ماء الرأس نراقب هبوط الحبل السري (cord prolapse)."
+ },
+ "7855": {
+  "a": 3,
+  "q": "Which of the following is the main reason that makes nurses concerned about adolescents' health status?",
+  "o": [
+   "Powerlessness",
+   "They consider themselves adults",
+   "They have more health issues",
+   "Transitional period to adulthood"
+  ],
+  "x": "Adolescence is a transitional period with rapid physical, emotional and social changes, which makes teens vulnerable to risk-taking behaviors. Powerlessness is not the defining concern.",
+  "xa": "المراهقة مرحلة انتقالية (transitional period) للبلوغ ولهذا نهتم بصحتهم."
+ },
+ "7856": {
+  "q": "Which of the following statements describes the function of immunoglobulin G (IgG)?",
+  "o": [
+   "It does not cross the placenta and is present in colostrum and breast milk.",
+   "It protects against gastrointestinal and respiratory system infections.",
+   "It provides temporary immunity to bacteria and toxins to which the mother has developed immunity.",
+   "It protects against gram-negative bacteria and can be found in cord blood."
+  ],
+  "x": "IgG is the only antibody that crosses the placenta, giving the newborn temporary passive immunity to what the mother is immune to. IgA is the one found in colostrum protecting GI and respiratory tracts.",
+  "xa": "IgG يعبر المشيمة ويعطي الطفل مناعة مؤقتة من الأم."
+ },
+ "7857": {
+  "x": "Vitamin C converts iron to a form that is more easily absorbed in the gut, so it is advised with iron supplements.",
+  "xa": "فيتامين C يزيد امتصاص الحديد."
+ },
+ "7858": {
+  "x": "Newborns have low vitamin K and sterile guts, so an IM dose is given at birth to prevent vitamin K deficiency bleeding.",
+  "xa": "فيتامين K للمولود يمنع النزيف (bleeding)."
+ },
+ "7860": {
+  "q": "A woman comes to the ER with her husband, who says she has not talked or eaten voluntarily since their son died in an accident and has isolated herself since seeing his body. What is the long-term care for her?",
+  "x": "Her withdrawal and refusal to eat reflect complicated grief; physical needs are met first in the short term, but long-term care focuses on psychological support and grief counseling.",
+  "xa": "الرعاية طويلة المدى لحالة الحزن الشديد هي الدعم النفسي (psychological care)."
+ },
+ "7861": {
+  "a": 1,
+  "q": "A patient with a history of appendicitis comes to the ER with abdominal pain, change in stool pattern, abdominal distention and diarrhea. What is the most likely diagnosis?",
+  "o": [
+   "Colitis",
+   "Peritonitis",
+   "Gastritis",
+   "None of the above"
+  ],
+  "x": "Peritonitis is the main complication of (ruptured) appendicitis and presents with abdominal pain, distention and altered bowel pattern. Gastritis causes upper epigastric pain, not distention after appendicitis.",
+  "xa": "أهم مضاعفة للزائدة الدودية هي التهاب البريتون (peritonitis)."
+ },
+ "7864": {
+  "a": 1,
+  "q": "A 28-year-old man and his wife were involved in an accident in which his wife was killed. The client is in the intensive care unit for multiple rib fractures and a broken arm and asks which room his wife is in. Which response is most appropriate?",
+  "o": [
+   "\"Your wife is not in the hospital.\"",
+   "\"I'm sorry, but your wife did not survive the accident.\"",
+   "\"I need to get your family so that you can talk about your wife.\"",
+   "\"The doctor will be talking to you about where your wife is.\""
+  ],
+  "x": "The client asked directly, so the nurse should answer honestly and with empathy; avoiding or deferring the question damages trust. The nurse then stays with him and supports him.",
+  "xa": "نجاوب المريض بصدق وتعاطف (honesty) إذا سأل مباشرة عن وفاة قريبه."
+ },
+ "7867": {
+  "q": "A 36-year-old cardiac patient presents with Beck's triad. Which of the following makes up Beck's triad?",
+  "x": "Beck's triad of cardiac tamponade is hypotension, muffled heart sounds and jugular venous distension. The other options describe allergy/anaphylaxis or general hypoxia.",
+  "xa": "ثلاثي بيك (Beck's triad) للـ cardiac tamponade: هبوط ضغط، أصوات قلب مكتومة، انتفاخ وريد الرقبة."
+ },
+ "7869": {
+  "q": "A 53-year-old man is diagnosed HIV positive. He has had on-and-off diarrhea and progressive weakness for the past few months and is scheduled for sigmoidoscopy. Which of the following should the healthcare providers evaluate first?",
+  "o": [
+   "Nutritional status and fluid-electrolyte balance",
+   "Confidentiality and social support system",
+   "Health maintenance and follow-up regimen",
+   "Family screening and prevention of spread of infection"
+  ],
+  "x": "Months of diarrhea and progressive weakness put him at risk of dehydration, electrolyte imbalance and wasting, so nutritional and fluid status is the immediate physiological priority. Support, follow-up and screening come after.",
+  "xa": "مع الإسهال والضعف نقيّم التغذية والسوائل (nutrition & fluids) أولاً."
+ },
+ "7872": {
+  "x": "Pink frothy sputum and air hunger after MI indicate acute pulmonary edema from left-sided failure, heard as crackles. Stridor is upper airway, and rhonchi/diminished sounds are not typical.",
+  "xa": "وذمة الرئة (pulmonary edema) يُسمع فيها خشخشة (crackles)."
+ },
+ "7874": {
+  "q": "A nurse diagnoses a patient with \"readiness for enhanced nutrition.\" This diagnosis is classified within which type of nursing diagnoses?",
+  "x": "Diagnoses starting with \"readiness for enhanced\" are wellness (health-promotion) diagnoses, describing a healthy person wanting to improve. Acute, risk and possible diagnoses describe problems.",
+  "xa": "تشخيص \"readiness for enhanced\" هو تشخيص صحي (wellness diagnosis)."
+ },
+ "7875": {
+  "q": "A nurse has taught a patient with iron deficiency anemia about eating meals that are high in iron. Which of the following meals is low in iron?",
+  "x": "Cheese, pizza dough and pasta with tomato sauce contain little iron, and dairy even reduces iron absorption. Beans, eggs, whole wheat, red meat and spinach are good iron sources.",
+  "xa": "البيتزا بالجبن والمعكرونة فقيرة بالحديد، أما اللحم والسبانخ والبقول غنية به."
+ },
+ "7877": {
+  "q": "A nurse is caring for a client receiving a blood transfusion who develops an allergic reaction and becomes febrile and flushed. What is the first nursing action?",
+  "x": "With any suspected transfusion reaction the first step is to stop the transfusion, then keep the vein open with saline using new tubing, notify the doctor and give ordered medications.",
+  "xa": "أول خطوة في أي تفاعل لنقل الدم: إيقاف النقل (stop transfusion)."
+ },
+ "7882": {
+  "x": "BMI 25–29.9 is overweight; 18.5–24.9 is normal and 30 or more is obese.",
+  "xa": "مؤشر كتلة الجسم 25-29.9 يعني زيادة وزن (overweight)."
+ },
+ "7887": {
+  "x": "Leukemia is a cancer of white blood cell precursors, producing large numbers of abnormal WBCs that crowd out normal cells.",
+  "xa": "اللوكيميا (leukemia) سرطان كريات الدم البيضاء (WBC)."
+ },
+ "7888": {
+  "o": [
+   "Midbrain",
+   "Cerebrum",
+   "Medulla oblongata",
+   "Cerebellum"
+  ],
+  "x": "The cerebrum (cortex) controls thinking, memory and judgment, so cognitive problems point to cerebral damage. The cerebellum controls balance, and the medulla/midbrain control vital and reflex functions.",
+  "xa": "المخ (cerebrum) مسؤول عن التفكير والإدراك."
+ },
+ "7889": {
+  "q": "A patient has pain localized in the chest that now moves down the left arm. What is this type of pain called?",
+  "o": [
+   "Phantom",
+   "Regimented",
+   "Shooting",
+   "Radiating"
+  ],
+  "x": "Pain that starts in one area and spreads to another, like chest pain extending down the left arm, is radiating pain. Phantom pain occurs in an amputated part.",
+  "xa": "الألم الممتد من الصدر للذراع يسمى ألم منتشر (radiating)."
+ },
+ "7893": {
+  "x": "Vitamin B12 is found almost only in animal foods, so strict vegetarians are most at risk of deficiency unless they take supplements.",
+  "xa": "النباتي معرض لنقص فيتامين B12."
+ },
+ "7894": {
+  "q": "What is the order of abdominal examination?",
+  "x": "In the abdomen, auscultation is done before percussion and palpation because touching the abdomen can alter bowel sounds: inspection, auscultation, percussion, palpation.",
+  "xa": "فحص البطن: نظر ثم سماع ثم قرع ثم جس (I-A-P-P)."
+ },
+ "7895": {
+  "x": "After amniotomy, cord prolapse or compression can occur, so the fetal heart rate is checked first.",
+  "xa": "بعد تمزيق الأغشية نراقب نبض الجنين (FHR) أولاً."
+ },
+ "7896": {
+  "q": "BP 145/95 mmHg is which stage of hypertension?",
+  "x": "By ACC/AHA guidelines, a systolic of 140 or more or a diastolic of 90 or more is stage 2 hypertension (stage 1 is 130–139/80–89).",
+  "xa": "ضغط 140/90 فأكثر = ارتفاع ضغط مرحلة ثانية (Stage 2)."
+ },
+ "7898": {
+  "q": "When is the best time for breast self-examination?",
+  "x": "The best time is a few days after the menstrual period ends, when breasts are least swollen and tender.",
+  "xa": "أفضل وقت للفحص الذاتي للثدي بعد الدورة بأيام."
+ },
+ "7900": {
+  "a": 3,
+  "q": "Which of the following is a normal component of cerebrospinal fluid (CSF)?",
+  "x": "Normal CSF contains protein and glucose; RBCs are normally absent (their presence suggests bleeding or traumatic tap), WBCs are absent or minimal, and insulin is not a CSF component.",
+  "xa": "السائل الشوكي (CSF) يحتوي طبيعياً على بروتين (protein) وجلوكوز، وليس فيه RBC."
+ },
+ "7902": {
+  "q": "Complication of diaphragmatic hernia:",
+  "x": "Abdominal organs in the chest compress the lungs and shift the mediastinum, impairing venous return and reducing cardiac output, along with respiratory distress.",
+  "xa": "الفتق الحجابي (diaphragmatic hernia) يضغط على القلب فيقلل نتاج القلب (cardiac output)."
+ },
+ "7903": {
+  "q": "Complication of rheumatic fever:",
+  "x": "Rheumatic fever causes rheumatic heart disease with scarring of the valves, most often mitral stenosis.",
+  "xa": "أهم مضاعفة للحمى الروماتيزمية تلف صمامات القلب (valve stenosis)."
+ },
+ "7906": {
+  "q": "An elderly non-Saudi patient with COPD living in KSA is admitted for treatment and needs a long stay. His family decides to discharge him because they cannot pay the high hospital cost. What is the most common cause forcing the family to take this decision, especially with elderly patients?",
+  "x": "The main problem is the lack of affordable private long-term or geriatric care facilities, so families cannot afford extended hospital stays. The other options are assumptions, not causes.",
+  "xa": "السبب الرئيسي قلة مرافق رعاية المسنين الخاصة بأسعار مناسبة."
+ },
+ "7908": {
+  "q": "Gum and tooth pain is related to which cranial nerve?",
+  "x": "The trigeminal nerve (CN V) carries sensation from the face, teeth and gums. CN VII is mainly facial movement and CN IX is the throat.",
+  "xa": "ألم الأسنان واللثة عن طريق العصب الخامس (trigeminal - CN V)."
+ },
+ "7910": {
+  "q": "Health education about accidents in school is the role of whom?",
+  "o": [
+   "School nurse",
+   "Doctor",
+   "Social worker",
+   "Administration"
+  ],
+  "x": "Health education and injury prevention in schools is a core role of the school nurse. Doctors, social workers and administration support but do not lead health teaching.",
+  "xa": "التثقيف الصحي عن الحوادث في المدرسة دور ممرضة المدرسة (school nurse)."
+ },
+ "7919": {
+  "a": 3,
+  "q": "After inguinal hernia repair, what is the best indicator for discharge?",
+  "o": [
+   "Patient eats very well",
+   "Patient is free of pain",
+   "Patient moves without assistance",
+   "Patient voids adequately (urine output 500 mL)"
+  ],
+  "x": "Urinary retention is a common problem after inguinal hernia repair, so the patient's ability to void adequately is a key discharge criterion. Some pain is expected and eating well is not essential.",
+  "xa": "بعد عملية الفتق الإربي أهم مؤشر للخروج قدرة المريض على التبول (voiding)."
+ },
+ "7920": {
+  "q": "A patient came to the ER after a motor accident and is diagnosed with hemiparesis/hemiplegia. Which level of the spinal cord is affected?",
+  "x": "Weakness of an arm and leg on one side from spinal injury requires damage above the arm nerve roots, i.e. the cervical cord (e.g. Brown-Séquard). Thoracic and lower injuries spare the arms.",
+  "xa": "الشلل النصفي (hemiplegia) من إصابة النخاع يكون في المنطقة العنقية (cervical)."
+ },
+ "7924": {
+  "q": "A patient is diagnosed with vitamin C deficiency. Which group of foods would the nurse most likely instruct the patient to add to the diet?",
+  "o": [
+   "Citrus fruits, strawberries, tomatoes, broccoli",
+   "Legumes, eggs, oats, meat",
+   "Yeast, fish, bananas, nuts",
+   "Milk, liver, rice, beans"
+  ],
+  "x": "Vitamin C is found mainly in fresh fruits and vegetables such as citrus, strawberries, tomatoes and broccoli. The other groups are rich in protein, B vitamins or iron, not vitamin C.",
+  "xa": "مصادر فيتامين C: الحمضيات والفراولة والطماطم والبروكلي."
+ },
+ "7925": {
+  "q": "A patient has a defect of the beta cells of the islets of Langerhans. Which of the following should the nurse most likely expect this patient to exhibit?",
+  "x": "Beta cells produce insulin, so their failure causes insulin deficiency and hyperglycemia (diabetes mellitus).",
+  "xa": "خلايا بيتا (beta cells) تفرز الإنسولين، وتلفها يسبب ارتفاع السكر (hyperglycemia)."
+ },
+ "7931": {
+  "q": "A patient receiving a blood transfusion develops a reaction. The nurse stops the infusion. What should the nurse do next?",
+  "x": "After stopping the blood, the nurse keeps the vein open with normal saline through new tubing so IV access is kept for emergency drugs, then checks vital signs and notifies the physician.",
+  "xa": "بعد إيقاف الدم نبدأ محلول ملحي (normal saline) لإبقاء الوريد مفتوح."
+ },
+ "7932": {
+  "q": "A patient has chest pain radiating to the shoulder with signs of myocardial infarction (MI). What should be the nurse's first intervention?",
+  "x": "Oxygen is given first to improve myocardial oxygen supply (especially if saturation is low), followed by aspirin, nitroglycerin and morphine (MONA).",
+  "xa": "أول تدخل في الجلطة القلبية (MI) إعطاء الأكسجين."
+ },
+ "7934": {
+  "q": "In a patient with leukemia, which blood component is most affected?",
+  "x": "Leukemia is a malignancy of white blood cells; anemia and low platelets occur secondarily as abnormal WBCs crowd the marrow.",
+  "xa": "اللوكيميا تصيب كريات الدم البيضاء (WBC)."
+ },
+ "7935": {
+  "q": "A person works in a factory and is exposed every day to a hazard. What type of hazard is this?",
+  "x": "Factory workers are most commonly exposed to chemical hazards such as fumes, dusts and solvents, which are a classic occupational hazard.",
+  "xa": "العامل في المصنع يتعرض غالباً لمخاطر كيميائية (chemical hazards)."
+ },
+ "7936": {
+  "q": "A person stopped smoking successfully and continues not smoking. Which stage of change has the person achieved?",
+  "o": [
+   "Stopped the change process in the action stage",
+   "Stopped the change process in the preparation stage",
+   "Stopped the change process before the maintenance stage was complete",
+   "Completed the maintenance stage"
+  ],
+  "x": "Sustaining the new behavior over time (usually more than 6 months) means the person has completed the maintenance stage. Action is the early period of change.",
+  "xa": "الاستمرار على ترك التدخين لفترة طويلة يعني مرحلة المحافظة (maintenance)."
+ },
+ "7937": {
+  "x": "Chvostek's sign (facial twitching when the facial nerve is tapped) shows neuromuscular irritability from low calcium.",
+  "xa": "علامة شفوستك (Chvostek) تدل على نقص الكالسيوم (hypocalcemia)."
+ },
+ "7940": {
+  "q": "Which of the following activities is not done by a primary nurse?",
+  "x": "In primary nursing one nurse is responsible for a small group of patients throughout their stay; caring for patients together with a group of nurses describes team nursing.",
+  "xa": "العمل مع مجموعة ممرضين هو team nursing وليس primary nursing."
+ },
+ "7942": {
+  "q": "Registered nurses must be able to measure blood pressure accurately. What could result in a falsely high blood pressure reading?",
+  "o": [
+   "Bladder cuff is too wide",
+   "Cuff is deflated too quickly",
+   "Cuff is wrapped too loosely",
+   "Arm is above the level of the heart"
+  ],
+  "x": "A loosely wrapped (or too narrow) cuff needs more pressure to compress the artery, giving a falsely high reading. A wide cuff, fast deflation and an arm above heart level give falsely low readings.",
+  "xa": "الكفة المربوطة بشكل رخو (loose cuff) تعطي قراءة ضغط مرتفعة خطأ."
+ },
+ "7943": {
+  "q": "A renal failure patient comes for dialysis and the nurse suspects steal syndrome. What is characteristic of steal syndrome?",
+  "x": "Steal syndrome occurs when the AV fistula diverts arterial blood from the hand, causing ischemia: pain, coldness, pallor and numbness distal to the access.",
+  "xa": "متلازمة السرقة (steal syndrome) تسبب ألم وبرودة في اليد."
+ },
+ "7945": {
+  "q": "A crisis is self-limiting. Within what duration is it usually resolved?",
+  "x": "A crisis is self-limiting and usually resolves within about 4–6 weeks, either to a better, same or lower level of functioning.",
+  "xa": "الأزمة (crisis) تنتهي عادة خلال 4-6 أسابيع."
+ },
+ "7946": {
+  "x": "Spoon-shaped nails (koilonychia) are a classic sign of chronic iron deficiency anemia.",
+  "xa": "الأظافر الملعقية (koilonychia) علامة نقص الحديد."
+ },
+ "7948": {
+  "x": "Warm dialysate dilates the peritoneal blood vessels, increasing clearance of urea and waste, and also reduces discomfort. It does not move potassium into cells.",
+  "xa": "تدفئة محلول الغسيل توسع أوعية البريتون وتحسن الغسيل."
+ },
+ "7949": {
+  "q": "A girl presents with diarrhea, vomiting, decreased tears, clammy skin and a sodium level below 130 mEq/L. What type of dehydration is she experiencing?",
+  "x": "Sodium below 130 indicates hypotonic dehydration, and decreased tears with clammy skin indicate moderate severity. Isotonic dehydration has normal sodium (130–150).",
+  "xa": "صوديوم أقل من 130 مع جفاف متوسط = جفاف ناقص التوتر (hypotonic)."
+ },
+ "7950": {
+  "q": "MERS-CoV infection has spread to many persons in a hospital, and affected patients cannot be identified from non-affected ones. What should be done to reduce the risk?",
+  "o": [
+   "Isolate all patients",
+   "Prevent visiting",
+   "Apply standard precautions to all patients",
+   "Wear protective equipment"
+  ],
+  "x": "When infected patients cannot be identified, standard precautions applied to every patient are the basis of infection control, with contact and droplet precautions added for suspected MERS cases.",
+  "xa": "إذا لم نعرف المصاب من غيره نطبق الاحتياطات القياسية (standard precautions) على الجميع."
+ },
+ "7951": {
+  "q": "The nurse begins a morning shift with these patients in the waiting room: 1) hypothyroidism with heart rate 54; 2) hyperthyroidism with heart rate 95; 3) Cushing's syndrome; 4) COPD with saturation 95% on room air. Which patient has priority to see the doctor first?",
+  "o": [
+   "One",
+   "Two",
+   "Three",
+   "Four"
+  ],
+  "x": "Bradycardia of 54 in hypothyroidism may signal worsening toward myxedema and needs prompt attention. A HR of 95 is only mildly raised and 95% saturation is good for a COPD patient.",
+  "xa": "مريض قصور الغدة (hypothyroidism) مع نبض 54 له الأولوية."
+ },
+ "7953": {
+  "a": 0,
+  "x": "Cough, dyspnea, headache and tachycardia during a transfusion suggest a reaction such as circulatory overload, so the first action is to stop the transfusion, then sit the patient up and notify the doctor. Slowing the rate is not enough.",
+  "xa": "أي أعراض أثناء نقل الدم: نوقف النقل فوراً (stop transfusion)."
+ },
+ "7955": {
+  "q": "A patient has fever, nausea, vomiting, rebound tenderness, bloody diarrhea and abdominal pain. What is the most appropriate diagnosis?",
+  "o": [
+   "Lower right pain",
+   "Appendicitis",
+   "Gastroenteritis",
+   "Diverticulitis"
+  ],
+  "x": "Diverticulitis presents with abdominal pain, fever, nausea and vomiting, peritoneal irritation and rectal bleeding/bloody stool. Appendicitis rarely causes bloody diarrhea.",
+  "xa": "ألم البطن مع حرارة وإسهال دموي يدل على التهاب الرتوج (diverticulitis)."
+ },
+ "7957": {
+  "q": "The relationship between organisms and their environment is called:",
+  "o": [
+   "Ecology",
+   "Pathology",
+   "Bacteriology",
+   "Parasitology"
+  ],
+  "x": "Ecology is the study of relationships between organisms and their environment. Pathology studies disease, and bacteriology/parasitology study specific organisms.",
+  "xa": "علم البيئة (ecology) يدرس علاقة الكائن بالبيئة."
+ },
+ "7959": {
+  "q": "Which vaccines are given at 9 months of age (Saudi schedule)?",
+  "x": "In the Saudi schedule, measles vaccine and meningococcal conjugate vaccine (MCV4) are given at 9 months. BCG and hepatitis B are given at birth.",
+  "xa": "في جدول التطعيمات السعودي عند 9 أشهر: الحصبة و MCV4."
+ },
+ "7960": {
+  "q": "What is a disadvantage of the mini-pill (progesterone-only pill)?",
+  "o": [
+   "Irregular menstrual bleeding (spotting)",
+   "Premenstrual syndrome",
+   "Weight loss",
+   "Endometriosis"
+  ],
+  "x": "The most common disadvantage of the progestin-only pill is irregular bleeding and spotting, and it must be taken at the same time each day. It does not cause endometriosis or weight loss.",
+  "xa": "أهم عيب لحبوب البروجسترون (mini pill) النزيف غير المنتظم."
+ },
+ "7962": {
+  "x": "Hemoglobin electrophoresis identifies hemoglobin S and confirms sickle cell disease. CBC, platelets and ESR are not diagnostic.",
+  "xa": "تأكيد فقر الدم المنجلي بفحص الهيموجلوبين الكهربائي (Hb electrophoresis)."
+ },
+ "7964": {
+  "o": [
+   "hCG (human chorionic gonadotropin)",
+   "Estrogen",
+   "ADH",
+   "Progesterone"
+  ],
+  "x": "The trophoblast of the blastocyst secretes hCG, which maintains the corpus luteum and is the hormone detected by pregnancy tests.",
+  "xa": "الكيسة الأريمية (blastocyst) تفرز هرمون الحمل hCG."
+ },
+ "7966": {
+  "q": "What is the main meaning of primary health care?",
+  "x": "Primary health care focuses on people and communities and promoting health, not just treating disease in individuals.",
+  "xa": "الرعاية الصحية الأولية تركز على الناس والصحة وليس المرض فقط."
+ },
+ "7967": {
+  "o": [
+   "Deltoid",
+   "Dorsogluteal",
+   "Ventrogluteal",
+   "Vastus lateralis"
+  ],
+  "x": "The vastus lateralis is the preferred IM site in infants because it is well developed and free of major nerves and vessels. The deltoid is too small and the gluteal muscles are undeveloped.",
+  "xa": "أفضل مكان للإبرة العضلية للرضع عضلة الفخذ (vastus lateralis)."
+ },
+ "7968": {
+  "x": "Abdominal exam is inspection, auscultation, percussion, then palpation, because palpation and percussion can change bowel sounds.",
+  "xa": "ترتيب فحص البطن: نظر، سماع، قرع، جس."
+ },
+ "7972": {
+  "q": "Which diseases are prevented by the MMR vaccine?",
+  "o": [
+   "Mumps, measles, scarlet fever",
+   "Mumps, measles, rotavirus",
+   "Mumps, measles, rabies",
+   "Mumps, measles, German measles (rubella)"
+  ],
+  "x": "MMR protects against measles, mumps and rubella (German measles). Scarlet fever is bacterial, and rotavirus and rabies have separate vaccines.",
+  "xa": "لقاح MMR يحمي من الحصبة والنكاف والحصبة الألمانية (rubella)."
+ },
+ "7978": {
+  "q": "When taking the medical and personal history, the nurse should ask the patient all of the following except:",
+  "x": "Name, religion and race are personal (biographical) data in the history; the review of systems is a separate, organized part of the assessment rather than personal history.",
+  "xa": "البيانات الشخصية تشمل الاسم والدين والعرق، أما مراجعة الأجهزة (system review) جزء منفصل."
+ },
+ "7979": {
+  "x": "Estrogen stimulates growth of breast ductal tissue and fat deposition, causing breast enlargement; prolactin causes milk production and oxytocin causes milk ejection.",
+  "xa": "الإستروجين (estrogen) مسؤول عن تكبير الثدي."
+ },
+ "7981": {
+  "q": "For which of the following conditions would a nurse not administer erythromycin?",
+  "o": [
+   "Campylobacter infection",
+   "Multiple sclerosis",
+   "Legionnaires' disease",
+   "Pneumonia"
+  ],
+  "x": "Erythromycin is an antibiotic used for bacterial infections such as Campylobacter, Legionella and pneumonia; multiple sclerosis is an autoimmune disease and is not treated with antibiotics.",
+  "xa": "الإريثرومايسين مضاد حيوي، لا يُعطى لمرض التصلب المتعدد (MS)."
+ },
+ "7982": {
+  "o": [
+   "Task-oriented: each nurse is assigned specific tasks for all patients",
+   "Involves a group of nurses working together to identify, plan, implement and evaluate patient-centered care",
+   "Ratio of patient care",
+   "Emphasizes continuity of care responsibility"
+  ],
+  "x": "Functional nursing is task-centered: each nurse does one type of task (e.g. medications) for all patients. Group care is team nursing and continuity of responsibility is primary nursing.",
+  "xa": "التمريض الوظيفي (functional nursing) يعتمد على توزيع المهام وليس المرضى."
+ },
+ "7983": {
+  "x": "BUN and creatinine rise in renal failure but stay normal in lower urinary obstruction with healthy kidneys, so they distinguish the two.",
+  "xa": "تحليل اليوريا والكرياتينين (BUN & creatinine) يفرق بين الفشل الكلوي وانسداد مجرى البول."
+ },
+ "7985": {
+  "q": "Which breath sound is normally heard over the lower posterior lung?",
+  "x": "Vesicular sounds (soft, low-pitched) are heard over most peripheral lung fields including the lower posterior lungs. Bronchial sounds are over the trachea and bronchovesicular over the main bronchi.",
+  "xa": "أسفل الرئة من الخلف نسمع أصوات حويصلية (vesicular)."
+ },
+ "7986": {
+  "q": "Which of the following adventitious breath sounds is low-pitched?",
+  "x": "Rhonchi are low-pitched, snoring sounds from secretions in large airways. Wheezes are high-pitched and crackles are discontinuous popping sounds.",
+  "xa": "الصوت المنخفض الطبقة (low-pitched) هو rhonchi."
+ }
+}
