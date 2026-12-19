@@ -1,0 +1,390 @@
+{
+ "17986": {
+  "x": "Absence of bleeding after circumcision is the expected, normal finding; bleeding, not its absence, would need intervention.",
+  "xa": "عدم وجود نزيف بعد الختان (circumcision) شيء طبيعي."
+ },
+ "17987": {
+  "x": "An infant of a diabetic mother who is lethargic and feeding poorly is most likely hypoglycemic, so IV dextrose is anticipated first; insulin would worsen it.",
+  "xa": "طفل الأم السكرية الخامل غالباً عنده هبوط سكر (hypoglycemia) فيحتاج دكستروز (Dextrose)."
+ },
+ "17988": {
+  "x": "Until repair, a myelomeningocele sac is covered with a sterile, saline-moistened, non-adherent dressing to prevent drying, rupture and infection; dry or pressure dressings can damage it.",
+  "xa": "كيس myelomeningocele يُغطى بشاش معقم مبلل بمحلول ملحي (normal saline) حتى العملية."
+ },
+ "17989": {
+  "a": 1,
+  "x": "A tense, bulging fontanelle after craniotomy signals increased intracranial pressure, not normal healing or infection.",
+  "xa": "اليافوخ المنتفخ المشدود يدل على ارتفاع ضغط الدماغ (increased ICP)."
+ },
+ "17991": {
+  "x": "Gonococcal infection acquired during vaginal birth causes ophthalmia neonatorum, which can lead to blindness; hence eye prophylaxis is given at birth.",
+  "xa": "السيلان (gonorrhea) عند الولادة قد يسبب التهاب عين المولود والعمى (blindness)."
+ },
+ "17994": {
+  "x": "After Apgar scoring, the nurse checks vital signs and gives vitamin K IM to prevent hemorrhagic disease; bathing is delayed until the baby is stable.",
+  "xa": "بعد APGAR نقيس العلامات الحيوية ونعطي فيتامين K."
+ },
+ "17995": {
+  "o": [
+   "Overdrainage of CSF",
+   "Rejection of the shunt",
+   "Shunt infection",
+   "Obstruction of the shunt"
+  ],
+  "x": "Signs of increased ICP after VP shunt (bulging fontanel, growing head, irritability, lethargy) most commonly mean the shunt is obstructed.",
+  "xa": "علامات ارتفاع ضغط الدماغ بعد VP shunt تعني غالباً انسداد الشنت (obstruction)."
+ },
+ "17996": {
+  "x": "Mild redness without bleeding after circumcision is a normal part of healing, so routine care continues.",
+  "xa": "احمرار خفيف بدون نزيف بعد الختان طبيعي، نكمل العناية العادية."
+ },
+ "17998": {
+  "x": "Bleeding is the main early complication after circumcision, so parents should watch for it in the hours right after the procedure.",
+  "xa": "أهم شيء بعد الختان مراقبة النزيف (bleeding) مباشرة."
+ },
+ "17999": {
+  "x": "Petroleum jelly applied to the glans with each diaper change protects it and prevents sticking to the diaper; the diaper should be loose and the area kept clean.",
+  "xa": "بعد الختان نضع فازلين (petroleum jelly) مع كل تغيير حفاض."
+ },
+ "18000": {
+  "a": 2,
+  "x": "Once the cord is cut, the priority is drying the baby and preventing heat loss; Apgar is assessed at 1 and 5 minutes and vitamin K comes later.",
+  "xa": "بعد قص الحبل السري الأولوية تجفيف الطفل وتدفئته (thermoregulation)."
+ },
+ "18003": {
+  "x": "Newborns lose heat rapidly, so drying and keeping the infant warm is the priority right after cord cutting.",
+  "xa": "الأولوية بعد الولادة تجفيف المولود والمحافظة على حرارته."
+ },
+ "18005": {
+  "x": "An 18-month-old is too big for a newborn scale, so that is the inappropriate choice; an appropriate scale (or weighing with the parent and subtracting) gives an accurate weight for drug dosing.",
+  "xa": "طفل عمره 18 شهر لا يُوزن على ميزان حديثي الولادة."
+ },
+ "18006": {
+  "x": "In infants with open sutures, increased ICP shows as a bulging anterior fontanel and a high-pitched cry; a sunken fontanel suggests dehydration.",
+  "xa": "ارتفاع ضغط الدماغ عند الرضيع: يافوخ منتفخ وبكاء حاد (high-pitched cry)."
+ },
+ "18007": {
+  "x": "The scenario details are missing; the keyed score of 7 falls in the normal range (7–10).",
+  "xa": "مجموع APGAR من 7 إلى 10 يعتبر طبيعي."
+ },
+ "18009": {
+  "x": "Consistent standard precautions, especially hand hygiene, are the most effective way to prevent infection in NICU infants.",
+  "xa": "أفضل وقاية من العدوى في NICU هي الاحتياطات القياسية (standard precautions) وغسل اليدين."
+ },
+ "18010": {
+  "q": "An infant is admitted with failure to pass meconium within the first 48 hours of life, followed by abdominal distension and ribbon-like, foul-smelling stools. Which diagnostic test provides confirmation?",
+  "x": "Rectal suction biopsy showing absent ganglion cells confirms Hirschsprung disease; X-ray and contrast studies only suggest it.",
+  "xa": "تشخيص Hirschsprung يتأكد بخزعة المستقيم (rectal biopsy)."
+ },
+ "18012": {
+  "x": "Hydrocephalus causes rapid head enlargement with a bulging fontanel because CSF accumulates while the sutures are still open.",
+  "xa": "الاستسقاء الدماغي (hydrocephalus): كبر حجم الرأس ويافوخ منتفخ."
+ },
+ "18015": {
+  "x": "A bulging fontanel with dilated scalp veins and irritability means rising ICP, so the infant should be prepared for surgery without delay.",
+  "xa": "علامات ارتفاع ضغط الدماغ تعني تجهيز الطفل للعملية فوراً."
+ },
+ "18016": {
+  "a": 2,
+  "x": "Frequent breastfeeding increases stooling and bilirubin excretion, so it is encouraged in jaundice; water or formula-only is not needed.",
+  "xa": "في اليرقان (hyperbilirubinemia) نشجع الرضاعة الطبيعية المتكررة."
+ },
+ "18017": {
+  "x": "A palpable olive-shaped mass in the epigastrium is the classic sign of hypertrophic pyloric stenosis.",
+  "xa": "علامة تضيق البواب (pyloric stenosis) هي كتلة بحجم الزيتونة (olive mass)."
+ },
+ "18018": {
+  "x": "Tolerating feeds without vomiting and gaining weight shows improvement; an olive mass or peristaltic waves indicate ongoing disease.",
+  "xa": "تحسن الطفل يظهر بتحمل الرضاعة بدون استفراغ وزيادة الوزن."
+ },
+ "18019": {
+  "x": "A heart rate of 165 is slightly above the normal 110–160 range, so the responsible nurse should personally recheck it before acting or documenting.",
+  "xa": "نبض 165 أعلى من الطبيعي، الممرضة تعيد القياس بنفسها."
+ },
+ "18021": {
+  "x": "Apgar scores of 7–10 are normal, so 7 then 10 indicates a healthy newborn adapting well.",
+  "xa": "APGAR من 7 إلى 10 طبيعي."
+ },
+ "18023": {
+  "a": 1,
+  "x": "An Apgar score of 0–3 indicates severe distress requiring immediate resuscitation, so a score of zero is severe.",
+  "xa": "APGAR صفر يعني ضيق شديد (severe distress) ويحتاج إنعاش."
+ },
+ "18025": {
+  "x": "Drying thoroughly, skin-to-skin contact and a hat prevent heat loss by evaporation, conduction and from the head; bathing increases heat loss.",
+  "xa": "لمنع فقدان الحرارة: تجفيف، تلامس جلد بجلد (skin-to-skin)، وقبعة."
+ },
+ "18026": {
+  "o": [
+   "3",
+   "5",
+   "10",
+   "1"
+  ],
+  "x": "Apgar 7–10 is normal, 4–6 moderate depression and 0–3 severe; so 5 is the moderate score (the original options had no value in the 4–6 range).",
+  "xa": "APGAR من 4 إلى 6 يعتبر متوسط (moderate)."
+ },
+ "18027": {
+  "x": "After initial resuscitation and oxygen, the next stage in NICU is stabilization with continuous monitoring.",
+  "xa": "بعد الإنعاش والأكسجين، المرحلة التالية هي التثبيت والمراقبة (stabilization)."
+ },
+ "18028": {
+  "x": "Redness at the circumcision site is expected during healing, so the nurse reassures the mother and continues routine care.",
+  "xa": "الاحمرار بعد الختان طبيعي، نطمن الأم ونكمل العناية."
+ },
+ "18029": {
+  "x": "During phototherapy the eyes are covered with opaque shields to protect the retina from the lights.",
+  "xa": "في العلاج الضوئي (phototherapy) نغطي عيون الطفل."
+ },
+ "18030": {
+  "x": "The eyes must be shielded during phototherapy to prevent retinal damage; the rest of the skin stays exposed.",
+  "xa": "في العلاج الضوئي نغطي العيون فقط ونترك الجلد مكشوف."
+ },
+ "18031": {
+  "x": "An infant with RDS needs warmth, close oxygen saturation monitoring and infection prevention, so all are priorities.",
+  "xa": "طفل RDS يحتاج تدفئة ومراقبة الأكسجين ومنع العدوى."
+ },
+ "18032": {
+  "x": "Apgar 7 at 1 minute rising to 10 at 5 minutes shows a healthy newborn transitioning normally.",
+  "xa": "APGAR من 7 إلى 10 يعني مولود سليم."
+ },
+ "18036": {
+  "a": 3,
+  "x": "Hirschsprung disease, meconium ileus (cystic fibrosis) and imperforate anus can all cause failure to pass meconium.",
+  "xa": "عدم نزول العقي (meconium) قد يكون بسبب Hirschsprung أو meconium ileus أو انسداد فتحة الشرج."
+ },
+ "18039": {
+  "x": "Bleeding and infection are the main complications after circumcision or hypospadias repair.",
+  "xa": "أهم مضاعفات الختان أو إصلاح hypospadias: النزيف والعدوى."
+ },
+ "18040": {
+  "x": "Poor skin turgor, sunken eyes and a sunken fontanelle in infants are all useful signs of dehydration.",
+  "xa": "علامات الجفاف: ضعف مرونة الجلد، عيون غائرة، يافوخ غائر."
+ },
+ "18046": {
+  "a": 0,
+  "x": "A normal anterior fontanelle is flat and soft; bulging suggests increased ICP and sunken suggests dehydration.",
+  "xa": "اليافوخ الأمامي الطبيعي مسطح ولين (flat and soft)."
+ },
+ "18047": {
+  "x": "Barlow test adducts the hip with backward pressure to see if the femoral head dislocates; Ortolani relocates it with abduction.",
+  "xa": "Barlow يُخرج رأس الفخذ من مكانه، و Ortolani يرجعه."
+ },
+ "18048": {
+  "x": "A visible sac on the lower back indicates an open neural tube defect, most commonly myelomeningocele; spina bifida occulta has no sac, only a dimple or hair tuft.",
+  "xa": "الكيس الظاهر أسفل الظهر غالباً myelomeningocele، أما occulta بدون كيس."
+ },
+ "18049": {
+  "x": "A clunk as the femoral head moves back into the acetabulum during abduction is a positive Ortolani sign, indicating hip dysplasia.",
+  "xa": "صوت clunk عند فتح الفخذ ورجوع الرأس للحق = Ortolani إيجابي."
+ },
+ "18050": {
+  "x": "Heart rate is the key indicator of newborn wellbeing at birth and guides resuscitation; BP, weight and height are not priorities.",
+  "xa": "أول تقييم للمولود هو نبض القلب (heart rate)."
+ },
+ "18051": {
+  "x": "The palmar grasp reflex is elicited by placing a finger in the infant's palm.",
+  "xa": "منعكس القبض (grasp reflex) نختبره بوضع الإصبع في كف الطفل."
+ },
+ "18052": {
+  "x": "PKU screening detects the disorder early so a low-phenylalanine diet can prevent intellectual disability.",
+  "xa": "فحص PKU لاكتشاف مرض استقلابي مبكراً ومنع الإعاقة الذهنية."
+ },
+ "18053": {
+  "x": "From about week 2–3 to week 8 the developing baby is called an embryo; after week 8 it is a fetus.",
+  "xa": "من الأسبوع 2 إلى 8 يسمى جنين مبكر (embryo)."
+ },
+ "18054": {
+  "q": "One minute after birth, a newborn has a heart rate of 110 bpm, slow and irregular respirations with a weak cry, some flexion of the extremities, a grimace when stimulated, and a pink body with blue extremities. What is the Apgar score?",
+  "x": "HR 110 (>100) = 2, slow irregular breathing = 1, some flexion = 1, grimace = 1, acrocyanosis = 1, total 6.",
+  "xa": "مجموع APGAR هنا = 6."
+ },
+ "18055": {
+  "a": 3,
+  "x": "Early breastfeeding stabilizes blood glucose, promotes meconium passage to reduce jaundice, and colostrum provides antibodies against infection.",
+  "xa": "الرضاعة المبكرة تمنع هبوط السكر واليرقان والعدوى."
+ },
+ "18057": {
+  "q": "The nurse plots a newborn's birth weight on the chart shown. The baby was born at 38 weeks of gestation. How should the nurse classify this newborn?",
+  "x": "The chart is not shown; a birth weight above the 90th percentile for gestational age is classified as large for gestational age (LGA).",
+  "xa": "وزن فوق 90 percentile للعمر الحملي = LGA."
+ },
+ "18058": {
+  "x": "Failure to pass meconium is the classic newborn sign of Hirschsprung disease, caused by absent ganglion cells in the colon.",
+  "xa": "عدم نزول العقي علامة مرض Hirschsprung."
+ },
+ "18059": {
+  "x": "Delayed meconium passage beyond 24–48 hours is typical of Hirschsprung disease; pyloric stenosis presents with projectile vomiting.",
+  "xa": "تأخر نزول العقي = Hirschsprung، أما pyloric stenosis فاستفراغ قوي."
+ },
+ "18060": {
+  "x": "Failure to pass meconium suggests Hirschsprung disease; intussusception causes currant-jelly stools and pyloric stenosis causes vomiting.",
+  "xa": "عدم نزول العقي يدل على Hirschsprung."
+ },
+ "18061": {
+  "x": "Not passing meconium within 24–48 hours is characteristic of Hirschsprung disease.",
+  "xa": "عدم نزول العقي خلال 24-48 ساعة = Hirschsprung."
+ },
+ "18062": {
+  "x": "Loosely applied petroleum jelly gauze prevents the dressing from sticking to the glans; tight diapers and alcohol cause trauma.",
+  "xa": "فازلين مع شاش بشكل خفيف يمنع التصاق الضماد بعد الختان."
+ },
+ "18063": {
+  "x": "Caput succedaneum is scalp edema that crosses suture lines; cephalohematoma is blood under the periosteum that does not cross sutures.",
+  "xa": "caput succedaneum تورم يعبر الدروز، و cephalohematoma لا يعبرها."
+ },
+ "18064": {
+  "o": [
+   "“I will keep the area clean.”",
+   "“I will watch for bleeding.”",
+   "“I will apply antibiotic cream to the site even if it is not prescribed.”",
+   "“I will change diapers frequently.”"
+  ],
+  "x": "Applying antibiotic cream without a prescription is wrong and shows a need for more teaching; cleaning, watching for bleeding and frequent diaper changes are correct.",
+  "xa": "استخدام مضاد حيوي بدون وصفة بعد الختان خطأ ويحتاج تثقيف."
+ },
+ "18066": {
+  "x": "Cardiorespiratory status (heart and respiratory rate) is assessed first in a newborn, as these reflect adaptation to extrauterine life.",
+  "xa": "أول تقييم للمولود: نبض القلب والتنفس."
+ },
+ "18067": {
+  "x": "Lumbosacral spina bifida can impair bowel innervation, so delayed meconium passage and neurogenic bowel are expected.",
+  "xa": "السنسنة المشقوقة (spina bifida) قد تسبب تأخر نزول العقي بسبب ضعف أعصاب الأمعاء."
+ },
+ "18068": {
+  "a": 0,
+  "x": "The infant's eyes are covered during phototherapy to protect the retina; feeding is encouraged, not limited.",
+  "xa": "في العلاج الضوئي نغطي العيون ولا نقلل الرضاعة."
+ },
+ "18069": {
+  "q": "For an infant with hydrocephalus, the nurse should plan to monitor for which sign of increased intracranial pressure?",
+  "o": [
+   "High-pitched cry",
+   "Decrease in systolic blood pressure",
+   "Depressed fontanel",
+   "Increase in respirations"
+  ],
+  "x": "A high-pitched cry, bulging fontanel, rising BP and slowed respirations are signs of increased ICP in infants; a depressed fontanel suggests dehydration.",
+  "xa": "البكاء الحاد (high-pitched cry) من علامات ارتفاع ضغط الدماغ عند الرضيع."
+ },
+ "18072": {
+  "q": "Five minutes after birth, a newborn has a heart rate of 140 bpm, a strong, vigorous cry, active motion, cries when stimulated, and a pink body with bluish hands and feet. What is the Apgar score?",
+  "x": "HR 140 = 2, strong cry = 2, active motion = 2, cries when stimulated = 2, acrocyanosis = 1, total 9.",
+  "xa": "مجموع APGAR هنا = 9."
+ },
+ "18075": {
+  "x": "During bathing, water evaporating from wet skin causes heat loss by evaporation, so the baby should be dried quickly.",
+  "xa": "فقدان الحرارة أثناء الاستحمام يكون بالتبخر (evaporation)."
+ },
+ "18076": {
+  "x": "Evaporation is heat lost as moisture leaves wet skin after delivery; cold surfaces are conduction and a cold room is convection/radiation.",
+  "xa": "فقدان الحرارة من الجلد المبلل = تبخر (evaporation)."
+ },
+ "18077": {
+  "x": "The heel prick (newborn screening) test detects metabolic and endocrine disorders such as PKU and congenital hypothyroidism.",
+  "xa": "فحص كعب القدم (heel prick) يكشف أمراض استقلابية مثل PKU."
+ },
+ "18078": {
+  "a": 0,
+  "o": [
+   "At birth, 2 months, 4 months, 6 months",
+   "At birth, 1 month, 6 months",
+   "1 month, 3 months, 6 months",
+   "2 months, 4 months, 6 months"
+  ],
+  "x": "In the Saudi schedule, hepatitis B vaccine is given at birth, then at 2, 4 and 6 months.",
+  "xa": "لقاح الكبد B في السعودية: عند الولادة ثم 2 و 4 و 6 شهور."
+ },
+ "18080": {
+  "q": "A 3-week-old newborn is diagnosed with Hirschsprung disease. Which of the following should be included in the preoperative plan of care?",
+  "o": [
+   "Measuring abdominal girth and monitoring bowel sounds",
+   "Administering a tap water enema",
+   "Inserting a gastrostomy tube",
+   "Using povidone-iodine to prepare the perineum"
+  ],
+  "x": "Preoperatively, abdominal girth and bowel sounds are monitored to detect worsening obstruction or enterocolitis; tap water enemas risk water intoxication and should be avoided.",
+  "xa": "قبل عملية Hirschsprung نراقب محيط البطن وأصوات الأمعاء، ولا نعطي حقنة ماء عادي (tap water enema)."
+ },
+ "18081": {
+  "q": "A 3-day-old newborn is assessed. Which physical finding alerts the nurse to Hirschsprung disease?",
+  "x": "Failure to pass meconium within 24–48 hours alerts the nurse to Hirschsprung disease; a sausage-shaped mass suggests intussusception.",
+  "xa": "عدم نزول العقي خلال 24-48 ساعة ينبه لـ Hirschsprung."
+ },
+ "18082": {
+  "q": "Which finding is characteristic of Hirschsprung disease?",
+  "x": "Failure to pass meconium is characteristic of Hirschsprung disease; projectile vomiting points to pyloric stenosis.",
+  "xa": "من علامات Hirschsprung عدم نزول العقي."
+ },
+ "18083": {
+  "q": "A newborn fails to pass meconium within the first 48 hours of life. What condition is most likely?",
+  "x": "A newborn who has not passed meconium within 48 hours most likely has Hirschsprung disease.",
+  "xa": "عدم نزول العقي خلال 48 ساعة = غالباً Hirschsprung."
+ },
+ "18085": {
+  "x": "Hirschsprung disease presents with failure to pass meconium, chronic constipation and abdominal distension due to an aganglionic bowel segment.",
+  "xa": "أعراض Hirschsprung: عدم نزول العقي، إمساك، وانتفاخ البطن."
+ },
+ "18087": {
+  "x": "The classic presentation of Hirschsprung disease in a newborn is failure to pass meconium.",
+  "xa": "العلامة الأساسية لـ Hirschsprung عدم نزول العقي."
+ },
+ "18089": {
+  "x": "Drying the newborn and wrapping in a warm blanket prevents evaporative and convective heat loss.",
+  "xa": "نمنع انخفاض حرارة المولود بتجفيفه ولفه ببطانية."
+ },
+ "18090": {
+  "x": "Esophageal atresia shows as coughing, choking and cyanosis with the first feeds, plus excessive drooling.",
+  "xa": "رتق المريء (esophageal atresia): كحة واختناق وزرقة أثناء الرضاعة."
+ },
+ "18091": {
+  "x": "Heat is lost by evaporation as amniotic fluid dries from the skin, which is why prompt drying is essential.",
+  "xa": "فقدان الحرارة من سوائل الولادة على الجلد = تبخر (evaporation)."
+ },
+ "18095": {
+  "x": "Chest X-ray showing bowel loops in the chest confirms congenital diaphragmatic hernia after birth.",
+  "xa": "الفتق الحجابي (diaphragmatic hernia) يُشخص بأشعة الصدر (chest X-ray)."
+ },
+ "18096": {
+  "x": "The normal umbilical cord has two arteries and one vein (AVA); a single artery may indicate anomalies.",
+  "xa": "الحبل السري الطبيعي فيه شريانين ووريد واحد."
+ },
+ "18097": {
+  "q": "How many milliliters of formula should a newborn receive per feed in the first few days?",
+  "x": "A newborn's stomach is small, so in the first days formula feeds are about 15–30 ml (≈1 oz) per feed.",
+  "xa": "المولود في أول أيام يرضع حوالي 30 مل (1 oz) في الرضعة."
+ },
+ "18098": {
+  "q": "How often should a mother bathe her newborn?",
+  "x": "Daily bathing is unnecessary and dries the skin; bathing a newborn about two to three times a week with plain water is recommended.",
+  "xa": "يكفي استحمام المولود مرتين بالأسبوع بالماء فقط."
+ },
+ "18099": {
+  "x": "An infant in an incubator wears only a diaper or light clothing so the incubator can control temperature and the skin and leads stay visible.",
+  "xa": "الطفل في الحاضنة (incubator) يلبس حفاض فقط أو لبس خفيف."
+ },
+ "18102": {
+  "x": "Keeping the cord clean and dry promotes natural separation and reduces infection; it should not be covered tightly, oiled, or pulled.",
+  "xa": "العناية بالسرة: نخليها نظيفة وجافة."
+ },
+ "18103": {
+  "o": [
+   "Apply petroleum jelly to the glans with each diaper change",
+   "Keep area dry",
+   "Clean frequently and put diaper on tightly",
+   "Apply antibiotic cream"
+  ],
+  "x": "After circumcision, petroleum jelly is applied to the glans with each diaper change and the area cleaned gently with water; antibiotic cream is not routine.",
+  "xa": "بعد الختان نضع فازلين مع كل تغيير حفاض وننظف بالماء."
+ },
+ "18104": {
+  "o": [
+   "Keep it clean and dry",
+   "Apply antibiotic ointment",
+   "Cover with bandage",
+   "Clean with alcohol frequently"
+  ],
+  "x": "Umbilical cord care is to keep it clean and dry with the diaper folded below it; routine antibiotics, bandages or frequent alcohol are not recommended.",
+  "xa": "العناية بالسرة: نظيفة وجافة بدون ضماد أو مضاد حيوي."
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "17782": {
+  "x": "Infants of diabetic mothers are prone to hypocalcemia, respiratory distress and macrosomia; hyperkalemia is not a typical complication.",
+  "xa": "مولود الأم السكرية معرض لنقص الكالسيوم وضيق التنفس وكبر الحجم، أما ارتفاع البوتاسيوم (Hyperkalemia) فليس من مضاعفاته.",
+  "o": [
+   "Hypocalcemia",
+   "Hypoxia/Respiratory Distress",
+   "Macrosomia",
+   "Hyperkalemia"
+  ]
+ },
+ "17783": {
+  "x": "High fetal insulin delays surfactant production, so infants of diabetic mothers are at risk of respiratory distress; they become hypoglycemic, not hyperglycemic.",
+  "xa": "الإنسولين العالي عند الجنين يؤخر الـ surfactant فيصير المولود معرض لضيق التنفس."
+ },
+ "17784": {
+  "x": "Neonatal hypoglycemia typically shows jitteriness, tremors, poor feeding and lethargy; fruity breath and hyperthermia are not expected.",
+  "xa": "علامة نقص السكر عند المولود هي الرجفة (jitteriness/tremors).",
+  "o": [
+   "Jitteriness and tremors",
+   "Fruity breath odor",
+   "Hypertension",
+   "Hyperthermia"
+  ]
+ },
+ "17785": {
+  "x": "After the cord is cut, the maternal glucose supply stops while the baby's own insulin stays high, causing neonatal hypoglycemia.",
+  "xa": "بعد قطع الحبل السري يبقى إنسولين المولود عالي فيصير عنده نقص سكر (Hypoglycemia)."
+ },
+ "17786": {
+  "x": "Tremors and jitteriness are classic signs of hypoglycemia in a newborn; fruity breath suggests ketoacidosis, which is not seen here.",
+  "xa": "الرجفة (Tremors) من أهم علامات نقص السكر عند المولود."
+ },
+ "17787": {
+  "x": "Maternal fever during labor is transferred to the fetus, so the newborn often has an elevated temperature and must be assessed for sepsis.",
+  "xa": "حرارة الأم تنتقل للجنين، فالمولود غالباً تكون حرارته مرتفعة (Fever)."
+ },
+ "17790": {
+  "x": "Caput succedaneum is scalp edema from pressure during birth and it crosses suture lines; a cephalohematoma is blood under the periosteum that does not cross sutures.",
+  "xa": "الـ Caput succedaneum تورم يعبر خطوط الدروز، أما الـ Cephalohematoma فلا يعبرها."
+ },
+ "17791": {
+  "x": "A barium enema is the non-invasive first test, showing a narrow aganglionic segment with dilated bowel above it; rectal biopsy confirms the diagnosis but is invasive.",
+  "xa": "الفحص الأولي غير الجراحي لمرض هيرشسبرونغ هو Barium enema، والتأكيد يكون بالخزعة."
+ },
+ "17792": {
+  "x": "A bulging fontanel in a quiet infant indicates increased intracranial pressure; a sunken fontanel suggests dehydration.",
+  "xa": "اليافوخ المنتفخ يدل على ارتفاع الضغط داخل الجمجمة (Increased ICP)."
+ },
+ "17794": {
+  "x": "These are signs of a mild viral upper respiratory infection, so care is supportive with an antipyretic and comfort; antibiotics and cough suppressants are not indicated.",
+  "xa": "أعراض زكام فيروسي خفيف تحتاج علاج داعم وخافض حرارة، بدون مضاد حيوي."
+ },
+ "17795": {
+  "x": "Mild fever, sneezing and cough point to a viral cold that needs supportive care and an antipyretic; antibiotics don't treat viruses and cough suppressants are unsafe in infants.",
+  "xa": "الزكام الفيروسي يعالج بخافض حرارة وراحة، والمضاد الحيوي ما ينفع للفيروس."
+ },
+ "17796": {
+  "x": "Projectile non-bilious vomiting with an olive-shaped epigastric mass is classic for hypertrophic pyloric stenosis.",
+  "xa": "القيء القوي مع كتلة بشكل حبة الزيتون علامة تضيق البواب (Pyloric stenosis)."
+ },
+ "17798": {
+  "x": "If measured bilirubin is normal, the yellow appearance is not dangerous hyperbilirubinemia, so the baby needs no phototherapy or exchange transfusion; continue breastfeeding and observe.",
+  "xa": "إذا كان البيليروبين طبيعي فلا حاجة للعلاج الضوئي، استمري بالرضاعة والصفار يختفي تدريجياً."
+ },
+ "17799": {
+  "x": "Newborns have low vitamin K because their gut is sterile, so an IM dose prevents vitamin K deficiency bleeding (hemorrhagic disease of the newborn).",
+  "xa": "فيتامين K يعطى للمولود لمنع النزيف (Hemorrhage)."
+ },
+ "17800": {
+  "x": "Phototherapy light can damage the retina, so protecting the eyes with eye shields is the key nursing intervention; fluids are increased, not restricted.",
+  "xa": "أهم شيء أثناء العلاج الضوئي تغطية عيون المولود لحماية الشبكية."
+ },
+ "17801": {
+  "x": "PKU and other newborn screening samples are collected by heel stick on the lateral side of the heel, after at least 24 hours of feeding.",
+  "xa": "عينة فحص PKU تؤخذ من كعب القدم (Heel stick)."
+ },
+ "17803": {
+  "x": "A portable (transport) incubator keeps the newborn warm, monitored and protected during transfer to the NICU.",
+  "xa": "نقل المولود للعناية المركزة يكون بالحاضنة المتنقلة (Portable incubator)."
+ },
+ "17804": {
+  "x": "Low T3/T4 with high TSH means the thyroid is underactive while the pituitary tries to stimulate it: congenital hypothyroidism.",
+  "xa": "انخفاض T3 وT4 مع ارتفاع TSH يعني قصور الغدة الدرقية (Hypothyroidism)."
+ },
+ "17805": {
+  "x": "Newborns lose heat quickly and cannot shiver well, so a radiant warmer is used to maintain a neutral body temperature.",
+  "xa": "الدفاية (Radiant warmer) هدفها الحفاظ على حرارة جسم المولود."
+ },
+ "17806": {
+  "x": "Hepatitis B vaccine is given at birth (with BCG in Saudi Arabia); MMR, DTaP and varicella are given later in infancy.",
+  "xa": "لقاح الكبد الوبائي B يعطى عند الولادة."
+ },
+ "17807": {
+  "x": "Vitamin K is given IM at birth to prevent hemorrhagic disease of the newborn because newborns lack gut bacteria that make it.",
+  "xa": "فيتامين K يعطى عند الولادة لمنع النزيف."
+ },
+ "17808": {
+  "x": "Milk coming out of the nose during feeding suggests an abnormal connection between the mouth and nasal cavity, most commonly a cleft palate, and needs assessment.",
+  "xa": "خروج الحليب من الأنف أثناء الرضاعة يدل غالباً على شق في سقف الحلق (Cleft palate).",
+  "o": [
+   "Normal finding",
+   "Possible cleft palate",
+   "Infection",
+   "Dehydration"
+  ]
+ },
+ "17809": {
+  "x": "Nasal flaring is a sign of respiratory distress and hypoxia, so supplying oxygen is the first action; suction is used only if secretions are present.",
+  "xa": "رفرفة الأنف علامة ضيق تنفس، وأول إجراء إعطاء أكسجين."
+ },
+ "17810": {
+  "x": "Each Apgar item scores 0 when absent; no heart rate, no breathing, no response, flaccid and pale gives a total score of 0.",
+  "xa": "غياب النبض والتنفس والاستجابة يعني Apgar = صفر."
+ },
+ "17812": {
+  "x": "A chest X-ray after gently passing a catheter shows it coiled in the blind upper esophageal pouch, confirming esophageal atresia.",
+  "xa": "يتأكد تشخيص انسداد المريء بأشعة الصدر (Chest X-ray) وتظهر الأنبوبة ملتفة."
+ },
+ "17813": {
+  "x": "Covering the eyes protects the retina from phototherapy light and is the priority; feeding is maintained and lights stay on.",
+  "xa": "الأولوية في العلاج الضوئي تغطية عيون المولود."
+ },
+ "17814": {
+  "x": "Ortolani's sign is a clunk as a dislocated hip is reduced back into the acetabulum during abduction with upward pressure; Barlow's test dislocates the hip with adduction and backward pressure.",
+  "xa": "صوت الطقة عند إبعاد الورك ورفعه هو علامة Ortolani الإيجابية لخلع الورك."
+ },
+ "17815": {
+  "x": "Phototherapy increases insensible water loss and bilirubin is excreted in stool and urine, so frequent feedings every 2-3 hours are needed; oils can burn the skin and clothing blocks the light.",
+  "xa": "أثناء العلاج الضوئي لازم الرضاعة كل ٢-٣ ساعات لمنع الجفاف وطرد البيليروبين.",
+  "a": 0,
+  "o": [
+   "Maintain hydration by continuing frequent breast milk or formula feedings every 2 to 3 hours",
+   "Apply topical mineral oil across the skin surface to promote light penetration",
+   "Clothe the infant in a full long-sleeve cotton jumpsuit",
+   "Discontinue all enteral nutrition until bilirubin drops below 5 mg/dL"
+  ]
+ },
+ "17816": {
+  "x": "Apgar scores of 8 and 9 show a healthy, vigorous baby, so routine care with skin-to-skin contact and cord clamping is appropriate; no suction or NICU is needed.",
+  "xa": "Apgar 8 و9 يعني مولود سليم، نبدأ ملامسة الجلد للجلد مع الأم ونقطع الحبل السري."
+ },
+ "17818": {
+  "x": "A birth weight under 1000 g is extremely low birth weight; VLBW is under 1500 g and LBW under 2500 g.",
+  "xa": "وزن أقل من ١٠٠٠ غرام يسمى وزن منخفض جداً جداً (Extremely low birth weight).",
+  "o": [
+   "Low birth weight",
+   "Extremely low birth weight",
+   "Normal",
+   "Macrosomia"
+  ]
+ },
+ "17819": {
+  "x": "At term (38 weeks), 1800 g is below the 10th percentile, so the baby is small for gestational age; VLBW means under 1500 g.",
+  "xa": "مولود مكتمل وزنه ١٨٠٠ غرام يعتبر صغير بالنسبة لعمره الحملي (SGA)."
+ },
+ "17820": {
+  "x": "A term baby weighing 1800 g falls below the 10th percentile for gestational age, making it SGA; it is LBW but not VLBW (<1500 g).",
+  "xa": "وزن ١٨٠٠ غرام عند ٣٨ أسبوع يعني SGA."
+ },
+ "17821": {
+  "x": "A 4000 g baby at 32 weeks is large for gestational age, which is linked to maternal obesity and diabetes; smoking and anemia cause small babies.",
+  "xa": "المولود الكبير بالنسبة لعمره (LGA) مرتبط بسمنة الأم والسكري، أما التدخين فيصغر الجنين."
+ },
+ "17822": {
+  "x": "A macrosomic infant of a poorly controlled diabetic mother has high insulin levels and is at greatest immediate risk of hypoglycemia, so glucose is checked early and often.",
+  "xa": "مولود الأم السكرية الكبير لازم نراقب سكره لأنه معرض لنقص السكر (Hypoglycemia)."
+ },
+ "17823": {
+  "x": "Failure to pass meconium in the first 24-48 hours is a classic sign of Hirschsprung disease, caused by absent ganglion cells in the distal bowel.",
+  "xa": "عدم نزول العقي خلال ٢٤-٤٨ ساعة علامة مرض هيرشسبرونغ (Hirschsprung)."
+ },
+ "17824": {
+  "x": "Fetal hyperinsulinemia continues after birth while the maternal glucose supply stops, so hypoglycemia is the most common early problem.",
+  "xa": "مولود الأم السكرية أكثر شيء معرض له بعد الولادة هو نقص السكر."
+ },
+ "17825": {
+  "x": "In the Saudi schedule, hepatitis B vaccine is given at birth and then at 2, 4 and 6 months.",
+  "xa": "لقاح الكبد B في السعودية: عند الولادة ثم ٢ و٤ و٦ شهور.",
+  "o": [
+   "9",
+   "3",
+   "Birth (0), 2, 4, 6",
+   "12"
+  ]
+ },
+ "17826": {
+  "x": "About half of children with Down syndrome have congenital heart disease, most often atrioventricular septal defects.",
+  "xa": "أكثر عيب خلقي مع متلازمة داون هو أمراض القلب الخلقية."
+ },
+ "17827": {
+  "x": "Delayed passage of meconium beyond 24-48 hours is the hallmark of Hirschsprung disease; a sausage-shaped mass suggests intussusception.",
+  "xa": "التأخر في نزول العقي أكثر من ٢٤-٤٨ ساعة علامة هيرشسبرونغ."
+ },
+ "17828": {
+  "x": "Mongolian spots are benign blue-gray pigmentation that fade with time; documenting them prevents them being mistaken for bruises from abuse.",
+  "xa": "البقع المنغولية تصبغ طبيعي، ونوثقها حتى لا تُفهم أنها كدمات إساءة."
+ },
+ "17829": {
+  "x": "Bluish discoloration of the abdomen in NEC suggests bowel necrosis or perforation, an emergency that needs the physician immediately.",
+  "xa": "تغير لون البطن للأزرق في NEC علامة خطر (ثقب أو موت الأمعاء)، نبلغ الطبيب فوراً."
+ },
+ "17831": {
+  "x": "Irritability with a bulging fontanelle in a shunted infant signals increased ICP from shunt blockage or malfunction.",
+  "xa": "التهيج مع انتفاخ اليافوخ يعني ارتفاع ضغط الدماغ أو انسداد الـ shunt."
+ },
+ "17832": {
+  "x": "Redness and swelling along the shunt site are signs of infection, a serious complication that must be reported.",
+  "xa": "الاحمرار والتورم مكان الـ shunt علامة التهاب (Infection)."
+ },
+ "17833": {
+  "x": "Side-lying keeps secretions draining out of the mouth and lowers aspiration risk; placing the baby on the side opposite the cleft avoids pressure on the affected side, while prone is avoided because it rubs the lip.",
+  "xa": "نوم المولود على الجنب يمنع الشفط، ونختار الجهة المعاكسة لشق الشفة."
+ },
+ "17834": {
+  "x": "If a stoma appliance comes off, cover the stoma with a sterile (moist) dressing to protect it until a new appliance is applied.",
+  "xa": "إذا انفصل كيس الفتحة نغطيها بشاش معقم حتى نركب كيس جديد."
+ },
+ "17836": {
+  "x": "Delaying cleft repair keeps the abnormal oral-nasal connection, causing poor suction, feeding difficulty, aspiration and poor weight gain.",
+  "xa": "تأخير إصلاح شق الشفة والحلق يسبب صعوبة رضاعة وخطر شفط."
+ },
+ "17837": {
+  "x": "Feeding upright lets gravity keep milk out of the nose and airway, reducing aspiration and improving intake.",
+  "xa": "رضاعة طفل الشق تكون وهو جالس معتدل (Upright) لمنع الشفط."
+ },
+ "17838": {
+  "x": "An upright position during feeding reduces milk entering the nasal cavity and lowers aspiration risk in cleft lip and palate.",
+  "xa": "وضعية الرضاعة لطفل الشق: معتدل (Upright)."
+ },
+ "17839": {
+  "x": "Upright feeding with special nipples and frequent burping is best for cleft lip and palate, because supine feeding increases aspiration.",
+  "xa": "أفضل وضعية لرضاعة طفل الشق هي الوضعية المعتدلة."
+ },
+ "17840": {
+  "x": "Before repair, the infant may not suck effectively, so parents are taught alternative feeding methods such as cup or special feeders; prone feeding and solids are wrong.",
+  "xa": "نعلم الأم طرق رضاعة بديلة مثل الكوب أو الرضاعات الخاصة لطفل شق الشفة."
+ },
+ "17841": {
+  "x": "Parents must recognize and report feeding problems and aspiration signs such as choking, coughing or cyanosis, because aspiration is the main danger.",
+  "xa": "أهم تعليم للأهل: الإبلاغ فوراً عن صعوبة الرضاعة أو علامات الشفط."
+ },
+ "17843": {
+  "x": "Feeding should not be delayed; a special or large-holed (soft) nipple with the infant upright helps milk flow with less sucking and reduces aspiration.",
+  "xa": "طفل شق الشفة نرضعه وهو معتدل باستخدام حلمة خاصة بفتحة أكبر، وما نأخر الرضاعة."
+ },
+ "17844": {
+  "x": "In diaphragmatic hernia abdominal organs compress the lungs, so immediate intubation and ventilation are the priority, with an NG tube to decompress the stomach.",
+  "xa": "فتق الحجاب الحاجز يحتاج تنبيب وتنفس صناعي فوراً."
+ },
+ "17845": {
+  "x": "Bag-mask ventilation pushes air into the stomach and bowel in the chest, further compressing the lungs, so it is avoided and the infant is intubated.",
+  "xa": "في فتق الحجاب الحاجز نتجنب التنفس بالكمام (bag-mask) ونجهز للتنبيب."
+ },
+ "17846": {
+  "x": "In EA/TEF, milk cannot reach the stomach and may enter the trachea, so the infant chokes, coughs and turns cyanotic with feeds, with excess drooling.",
+  "xa": "طفل الناسور الرغامي المريئي يختنق ويكح ويزرق أثناء الرضاعة."
+ },
+ "17847": {
+  "x": "Group B Streptococcus is the leading cause of early-onset neonatal sepsis, presenting with fever or temperature instability, lethargy and poor feeding.",
+  "xa": "أشهر سبب لتعفن الدم عند المولود هو Group B Streptococcus."
+ },
+ "17848": {
+  "x": "A bulging fontanelle shows rising intracranial pressure, the main sign that a VP shunt is blocked or malfunctioning.",
+  "xa": "انتفاخ اليافوخ علامة على عطل الـ VP shunt."
+ },
+ "17849": {
+  "x": "During phototherapy, eyes are shielded to protect the retina and the genitals are covered with a small diaper, leaving the rest of the skin exposed to the light.",
+  "xa": "في العلاج الضوئي نغطي العيون والأعضاء التناسلية فقط ونترك باقي الجسم مكشوف."
+ },
+ "17850": {
+  "x": "Hypospadias places the urethral opening on the underside of the penis, so the mother should watch urine output and stream; circumcision is avoided because the foreskin is used in repair.",
+  "xa": "في الـ Hypospadias نراقب كمية البول وطريقة خروجه، ولا نسوي ختان قبل الإصلاح."
+ },
+ "17851": {
+  "x": "Imperforate anus often has a fistula to the urinary tract, so meconium in the urine is an important finding to watch for.",
+  "xa": "في انسداد فتحة الشرج نراقب وجود براز (عقي) في البول لأنه يدل على ناسور."
+ },
+ "17854": {
+  "x": "Pyloric stenosis is corrected by pyloromyotomy, which splits the thickened pyloric muscle.",
+  "xa": "علاج تضيق البواب جراحياً هو Pyloromyotomy."
+ },
+ "17855": {
+  "x": "The hypertrophied pylorus blocks stomach outflow, causing forceful projectile, non-bilious vomiting after feeds.",
+  "xa": "العلامة الأساسية لتضيق البواب هي القيء القوي (Projectile vomiting)."
+ },
+ "17856": {
+  "x": "Lack of surfactant lets the alveoli collapse, causing neonatal respiratory distress syndrome, which is common in preterm infants.",
+  "xa": "نقص الـ surfactant يسبب متلازمة الضائقة التنفسية عند المولود (RDS)."
+ },
+ "17857": {
+  "x": "Nasal flaring and retractions indicate respiratory distress, so oxygen should be given promptly; feeding risks aspiration.",
+  "xa": "رفرفة الأنف وسحب الصدر تحتاج إعطاء أكسجين فوراً."
+ },
+ "17859": {
+  "x": "The exposed sac must be protected from rupture, drying and infection with a sterile, moist, non-adherent dressing; supine positioning and diapers over the sac are avoided.",
+  "xa": "نغطي كيس الشوكة المشقوقة بشاش معقم مبلل لحمايته من التمزق والالتهاب."
+ },
+ "17860": {
+  "x": "The prone position keeps pressure off the sac and protects it from injury and contamination before surgery.",
+  "xa": "طفل الشوكة المشقوقة ينوَّم على بطنه (Prone) لحماية الكيس."
+ },
+ "17861": {
+  "x": "Infants with an open spina bifida lesion are kept prone so nothing presses on or contaminates the sac.",
+  "xa": "وضعية طفل الشوكة المشقوقة: على البطن (Prone)."
+ },
+ "17863": {
+  "x": "With suspected TEF, any oral feeding can be aspirated into the lungs, so the infant is kept NPO until the diagnosis is confirmed and surgery done.",
+  "xa": "طفل الناسور الرغامي المريئي يبقى صائم (NPO) قبل العملية."
+ },
+ "17864": {
+  "x": "Before TEF repair, continuous suction of the blind esophageal pouch keeps the airway clear and prevents aspiration pneumonia; no oral feeds are given.",
+  "xa": "قبل عملية الناسور نستمر بالشفط للحفاظ على مجرى الهواء نظيف."
+ },
+ "17865": {
+  "x": "The classic sign of TEF is excessive drooling and frothy saliva, with choking, coughing and cyanosis during feeding.",
+  "xa": "العلامة الكلاسيكية للناسور: سيلان لعاب كثير واختناق أثناء الرضاعة.",
+  "q": "What is the classic sign of a newborn with tracheoesophageal fistula (TEF)?"
+ },
+ "17866": {
+  "x": "In TEF, fluid enters the trachea, so the baby chokes, coughs and becomes cyanotic during feeding.",
+  "xa": "طفل الناسور يختنق أثناء الرضاعة."
+ },
+ "17867": {
+  "x": "NPO status before TEF surgery prevents aspiration of feeds into the lungs through the fistula.",
+  "xa": "أهم أمر قبل عملية الناسور: صيام المولود (NPO)."
+ },
+ "17868": {
+  "x": "An Apgar score of 7-10 means the newborn is adjusting well to life outside the uterus; 4-6 is moderate depression and 0-3 is severe.",
+  "xa": "Apgar من ٧ إلى ١٠ يعني المولود متأقلم بشكل جيد."
+ },
+ "17869": {
+  "x": "Scores of 7 at 1 minute and 10 at 5 minutes fall in the normal range (7-10), so the baby is healthy and needs routine care.",
+  "xa": "Apgar 7 ثم 10 يعني مولود سليم."
+ },
+ "17870": {
+  "x": "Radiation is heat transfer to cooler nearby surfaces without contact, such as walls or windows; convection involves moving air currents.",
+  "xa": "وضع سرير المولود قرب الشباك يسبب فقدان حرارة بالإشعاع (Radiation)."
+ },
+ "17871": {
+  "x": "Apgar assesses five signs: heart rate, respiratory effort, muscle tone, reflex irritability and color, each scored 0-2.",
+  "xa": "Apgar يقيس: النبض، التنفس، شد العضلات، ردود الفعل، واللون."
+ },
+ "17872": {
+  "x": "Apgar scores of 8 and 9 are normal, so the nurse continues routine newborn care; no oxygen or incubator is needed.",
+  "xa": "Apgar 8 و9 طبيعي، نكمل الرعاية الروتينية للمولود."
+ },
+ "17873": {
+  "x": "An Apgar of 0-3 shows severe distress needing resuscitation, while Moro, Babinski and a strong cry are normal findings.",
+  "xa": "Apgar 3 يعني ضيق شديد ويحتاج إنعاش وتدخل طبي."
+ },
+ "17874": {
+  "x": "Infant length increases by about 2.5 cm (1 inch) per month during the first 6 months, then slows to about 1.25 cm per month.",
+  "xa": "يزيد طول الرضيع حوالي ٢.٥ سم كل شهر في أول ٦ شهور.",
+  "a": 2,
+  "o": [
+   "0.5 cm/month",
+   "1.5 cm/month",
+   "2.5 cm/month",
+   "3.5 cm/month"
+  ]
+ },
+ "17875": {
+  "x": "Fetal hyperinsulinemia delays lung maturity and surfactant production, putting infants of diabetic mothers at risk of respiratory distress; hyperglycemia is not expected.",
+  "xa": "مولود الأم السكرية معرض لضيق التنفس لأن الإنسولين يؤخر نضج الرئة."
+ }
+}

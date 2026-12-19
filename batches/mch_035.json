@@ -1,0 +1,360 @@
+{
+ "17877": {
+  "x": "On day one the newborn passes meconium, a thick, sticky, greenish-black tarry stool made of swallowed amniotic fluid, mucus and cells; yellow seedy or brown stools come later.",
+  "xa": "أول براز للمولود هو العقي (meconium) وهو أسود لزج."
+ },
+ "17878": {
+  "x": "Wiping or touching the baby with warm water or a warm cloth transfers heat by direct contact, which is conduction; doing it with warm water prevents conductive heat loss.",
+  "xa": "انتقال الحرارة بالتلامس المباشر اسمه التوصيل (conduction)."
+ },
+ "17879": {
+  "x": "After intradermal BCG a small papule forms, may ulcerate, and heals over weeks into a small, painless (cold) scar; generalized rash, whole-arm swelling or severe bleeding are not expected.",
+  "xa": "لقاح BCG يترك ندبة صغيرة غير مؤلمة مكان الإبرة وهذا طبيعي."
+ },
+ "17880": {
+  "x": "Lanugo is fine, soft, downy hair over the newborn's body (shoulders, back), more abundant in preterm infants, and it disappears within weeks.",
+  "xa": "الزغب (lanugo) شعر ناعم خفيف يغطي جسم المولود."
+ },
+ "17881": {
+  "x": "Redness (erythema) at the cord base, swelling, foul odor or discharge suggest omphalitis; a drying, darkening black stump is normal.",
+  "xa": "احمرار قاعدة السرة علامة التهاب (omphalitis)."
+ },
+ "17882": {
+  "x": "A wet head loses heat as moisture evaporates from the skin; drying the head (and body) right after birth prevents evaporative heat loss.",
+  "xa": "تجفيف المولود يمنع فقدان الحرارة بالتبخر (evaporation)."
+ },
+ "17884": {
+  "x": "A yellowish film over the glans 2–3 days after circumcision is normal healing granulation tissue; it should not be removed, and parents are taught to recognize it versus true signs of infection.",
+  "xa": "الطبقة الصفراء بعد الختان طبيعية (granulation tissue) ولا تُزال."
+ },
+ "17886": {
+  "x": "RDS from surfactant deficiency presents with tachypnea (>60/min), retractions, grunting and nasal flaring; acrocyanosis is normal and barrel chest is not typical.",
+  "xa": "علامات متلازمة الضائقة التنفسية (RDS): تسارع التنفس وانسحاب الصدر."
+ },
+ "17887": {
+  "x": "Tachypnea and chest retractions are early signs of RDS in preterm infants due to lack of surfactant and stiff lungs.",
+  "xa": "تسارع التنفس وانسحاب الصدر من أهم علامات RDS عند الخديج."
+ },
+ "17888": {
+  "x": "BCG is given intradermally, usually in the left upper arm (deltoid area), 0.05 mL for newborns.",
+  "xa": "لقاح BCG يُعطى داخل الجلد (intradermal)."
+ },
+ "17890": {
+  "x": "Evaporative loss happens from wet skin, so keeping the baby dry and wrapped prevents it; avoiding cold objects/walls targets radiation, drafts target convection, and warm surfaces target conduction.",
+  "xa": "لمنع التبخر: جفف المولود ولفه ببطانية."
+ },
+ "17894": {
+  "x": "Nasal flaring and grunting with a respiratory rate of 60 indicate respiratory distress needing prompt intervention; HR 140, pink color and present reflexes are normal.",
+  "xa": "رفرفة الأنف والأنين (grunting) علامات ضيق تنفس تحتاج تدخل فوري."
+ },
+ "17897": {
+  "x": "A bulging, tense anterior fontanel is a key sign of raised ICP in infants because the skull sutures are still open; a sunken fontanel suggests dehydration.",
+  "xa": "انتفاخ اليافوخ (bulging fontanel) علامة ارتفاع ضغط الدماغ عند الرضيع."
+ },
+ "17898": {
+  "o": [
+   "Wearing a mask and gown for every infant contact.",
+   "Performing hand hygiene before and after touching each infant.",
+   "Administering prophylactic antibiotics as prescribed.",
+   "Ensuring all medical equipment is sterilized daily."
+  ],
+  "x": "Hand hygiene before and after each infant contact is the single most effective, first-line measure to prevent nosocomial infection in the NICU; routine gowns/masks and prophylactic antibiotics are not the fundamental measure.",
+  "xa": "غسل اليدين قبل وبعد لمس كل طفل هو أهم وسيلة لمنع العدوى."
+ },
+ "17899": {
+  "x": "Convection is heat loss to moving cooler air, so keeping the newborn away from drafts, open windows and air conditioning vents prevents it.",
+  "xa": "لمنع الحمل الحراري (convection) أبعد المولود عن تيارات الهواء."
+ },
+ "17902": {
+  "x": "Neonates cannot report pain, so behavioral cues such as crying, facial grimacing and body movements (as in NIPS/PIPP scales) are used to assess it.",
+  "xa": "ألم المولود يُقيَّم بالبكاء وتعابير الوجه وحركة الجسم."
+ },
+ "17904": {
+  "o": [
+   "Hirschsprung disease: delayed passage of meconium and constipation; intussusception: intermittent colicky abdominal pain and currant jelly stool",
+   "Hirschsprung disease: currant jelly stool; intussusception: failure to pass meconium",
+   "Both conditions commonly present with respiratory distress",
+   "Both conditions commonly present with excessive urination"
+  ],
+  "x": "Hirschsprung disease (absent ganglion cells) causes failure to pass meconium within 48 hours and chronic constipation, while intussusception causes sudden intermittent colicky pain, vomiting and red currant jelly stools.",
+  "xa": "هيرشسبرونغ: تأخر العقي وإمساك؛ الانغلاف (intussusception): ألم متقطع وبراز يشبه الجيلي الأحمر."
+ },
+ "17906": {
+  "q": "A nurse is educating a mother about reducing the risk of neonatal infection and sepsis. Which intervention is most beneficial?",
+  "x": "Breast milk provides maternal antibodies (IgA), white cells and protective factors that lower the risk of neonatal infection and sepsis; delaying vaccines or restricting fluids increases risk.",
+  "xa": "الرضاعة الطبيعية تحمي المولود من العدوى بالأجسام المضادة."
+ },
+ "17909": {
+  "x": "Fever (or low temperature) in a newborn may signal sepsis and needs immediate medical evaluation; mild jaundice on day 2–3 can be physiologic, and crying before feeds and frequent wet diapers are normal.",
+  "xa": "الحرارة عند المولود علامة خطر تحتاج مراجعة فورية."
+ },
+ "17916": {
+  "x": "On the first day of life the newborn's stomach holds only about 5–7 mL (marble size), increasing to about 22–27 mL by day 3 and roughly 45–60 mL by day 7–10.",
+  "xa": "سعة معدة المولود في اليوم الأول تقريبًا 5–7 مل."
+ },
+ "17917": {
+  "x": "The cord stump should be kept clean and dry, with the diaper folded below it, so it dries and falls off; powders, tight covers and frequent soap washing delay healing or raise infection risk.",
+  "xa": "العناية بالسرة: نظيفة وجافة."
+ },
+ "17922": {
+  "x": "Return demonstration is the best way to evaluate a psychomotor skill like cord care, because it shows the mother can actually perform it correctly.",
+  "xa": "لتقييم مهارة عملية اطلب من الأم أن تطبقها أمامك (return demonstration)."
+ },
+ "17923": {
+  "x": "Convection is heat loss from the skin to cooler surrounding moving air, such as drafts or air conditioning.",
+  "xa": "فقدان الحرارة للهواء البارد المحيط اسمه الحمل الحراري (convection)."
+ },
+ "17925": {
+  "x": "Milia are tiny white papules on the nose, chin and cheeks caused by blocked sebaceous glands; they are harmless and disappear on their own.",
+  "xa": "الحبيبات البيضاء الصغيرة على أنف المولود اسمها milia وهي طبيعية."
+ },
+ "17926": {
+  "x": "Facial grimacing and a high-pitched cry are behavioral signs of pain in newborns during procedures like heel stick; relaxed posture, quiet sucking and sleep suggest comfort.",
+  "xa": "تكشير الوجه والبكاء الحاد علامات ألم عند المولود."
+ },
+ "17928": {
+  "x": "A palpable clunk as the dislocated femoral head moves back into the acetabulum during hip abduction is a positive Ortolani sign, indicating developmental dysplasia of the hip.",
+  "xa": "سماع أو الإحساس بـ clunk أثناء الفحص = Ortolani إيجابي (DDH)."
+ },
+ "17929": {
+  "x": "Mongolian spots are flat blue-gray patches over the lower back and buttocks, common in darker-skinned infants; they are benign, fade over years and must not be mistaken for bruises.",
+  "xa": "البقع الزرقاء الرمادية أسفل الظهر اسمها Mongolian spots وهي طبيعية."
+ },
+ "17930": {
+  "x": "Eye prophylaxis ointment is applied as a ribbon into the lower conjunctival sac from the inner to the outer canthus, avoiding direct contact with the cornea.",
+  "xa": "مرهم العين يوضع في الجفن السفلي من الداخل إلى الخارج."
+ },
+ "17931": {
+  "x": "Bath water touches the baby's skin directly, so warming it to about 38–40°C minimizes heat loss by conduction.",
+  "xa": "الماء الدافئ في الحمام يمنع فقدان الحرارة بالتوصيل (conduction)."
+ },
+ "17932": {
+  "x": "Keeping the cord clean and dry is correct; wet tight bandages, pulling the stump off or applying random creams risk infection and bleeding.",
+  "xa": "الأم فهمت إذا قالت: سأحافظ على السرة نظيفة وجافة."
+ },
+ "17933": {
+  "o": [
+   "Convection and radiation",
+   "Radiation only",
+   "Evaporation only",
+   "Insulation"
+  ],
+  "x": "Uncovering the newborn exposes the skin to cooler room air (convection) and lets body heat radiate to cooler surrounding surfaces (radiation); evaporation needs wet skin and insulation actually prevents loss.",
+  "xa": "إزالة البطانية تسبب فقدان حرارة بالحمل الحراري والإشعاع (convection & radiation)."
+ },
+ "17934": {
+  "x": "Removing the wet blanket underneath stops conductive loss to the cold wet surface and evaporative loss from moisture against the skin.",
+  "xa": "تغيير البطانية المبللة يمنع فقدان الحرارة بالتوصيل والتبخر."
+ },
+ "17935": {
+  "x": "Asking the mother to explain the instructions in her own words (teach-back) best confirms understanding; asking 'did you understand?' or giving only written material does not verify learning.",
+  "xa": "أفضل تقييم للفهم: اطلب من الأم تعيد الشرح بكلماتها (teach-back)."
+ },
+ "17936": {
+  "x": "Drying the newborn promptly and covering with a dry warm blanket prevents evaporative heat loss from wet skin after birth.",
+  "xa": "جفف المولود وغطّه فورًا لمنع التبخر."
+ },
+ "17937": {
+  "x": "Drying and wrapping the newborn in a warm blanket (or skin-to-skin) prevents evaporative and convective heat loss and hypothermia.",
+  "xa": "لمنع انخفاض الحرارة: جفف المولود ولفه ببطانية دافئة."
+ },
+ "17938": {
+  "x": "Infant security rules require verifying staff identity before releasing any baby; without a valid ID badge the baby must not be handed over, and security should be notified per policy to prevent abduction.",
+  "xa": "لا يُسلّم الطفل لأي شخص بدون التحقق من هويته (ID)."
+ },
+ "17939": {
+  "x": "Wrapping the baby and keeping a suitable nursery temperature mainly protect against convective loss to cooler surrounding air.",
+  "xa": "لف المولود وضبط حرارة الغرفة يمنع الحمل الحراري (convection)."
+ },
+ "17940": {
+  "a": 1,
+  "o": [
+   "0, 1, 6 months.",
+   "Birth, then 2, 4 and 6 months.",
+   "Annually.",
+   "Single dose."
+  ],
+  "x": "In the Saudi national immunization schedule, hepatitis B is given at birth, then at 2, 4 and 6 months (with the hexavalent/pentavalent vaccine); a single dose or annual dosing is incorrect.",
+  "xa": "لقاح الكبد B في السعودية: عند الولادة ثم 2 و4 و6 شهور."
+ },
+ "17941": {
+  "x": "Failure to pass meconium within 48 hours with distension and constipation points to Hirschsprung disease, while sudden colicky pain, vomiting and bloody mucus (currant jelly) stool points to intussusception.",
+  "xa": "عدم خروج العقي = هيرشسبرونغ؛ ألم مفاجئ مع براز دموي مخاطي = الانغلاف (intussusception)."
+ },
+ "17942": {
+  "x": "Bleeding is the main early complication after circumcision, so parents should check the diaper regularly for bleeding and also confirm the baby voids normally.",
+  "xa": "بعد الختان راقب الحفاضة باستمرار للنزيف."
+ },
+ "17943": {
+  "x": "The Ortolani (and Barlow) maneuver screens newborns for developmental dysplasia of the hip; Trendelenburg, Thomas and Finkelstein tests are used in older patients for other problems.",
+  "xa": "فحص خلع الورك الولادي عند المولود هو Ortolani."
+ },
+ "17944": {
+  "x": "Chest X-ray confirms congenital diaphragmatic hernia by showing bowel loops in the chest with mediastinal shift; a scaphoid abdomen is a typical clinical clue.",
+  "xa": "أشعة الصدر (Chest X-ray) تؤكد الفتق الحجابي عند المولود."
+ },
+ "17945": {
+  "x": "Airway clearance comes first in a distressed newborn with meconium; suction the mouth before the nose to avoid aspiration if the baby gasps, then support breathing as needed.",
+  "xa": "أول خطوة: تنظيف مجرى الهواء بشفط الفم ثم الأنف."
+ },
+ "17946": {
+  "x": "Baby-friendly care encourages rooming-in to support bonding and on-demand breastfeeding, while helping the mother rest (e.g., sleep when the baby sleeps); formula-only or permanent separation is inappropriate.",
+  "xa": "شجعي بقاء الطفل مع أمه (rooming-in) وادعمي الرضاعة."
+ },
+ "17947": {
+  "x": "A red, inflamed base around the cord (often with swelling, odor or discharge) suggests omphalitis; a dry black stump is normal healing.",
+  "xa": "احمرار حول قاعدة السرة يدل على التهاب."
+ },
+ "17948": {
+  "x": "A macrosomic baby (often from maternal diabetes) is at high risk of hypoglycemia after birth due to high fetal insulin, so blood glucose monitoring is the first priority.",
+  "xa": "المولود كبير الحجم معرض لهبوط السكر فراقب سكر الدم أولًا."
+ },
+ "17949": {
+  "q": "A newborn has a positive Ortolani test. What does this indicate?",
+  "x": "A positive Ortolani test (a clunk as the femoral head relocates) indicates developmental dysplasia of the hip.",
+  "xa": "Ortolani إيجابي = خلع الورك الولادي (DDH)."
+ },
+ "17950": {
+  "x": "Maternal hyperglycemia causes fetal hyperinsulinemia, leading to macrosomia and neonatal hypoglycemia after the cord is cut; low birth weight 'only' is not typical.",
+  "xa": "سكر الأم غير المنضبط يسبب كبر حجم المولود وهبوط السكر بعد الولادة."
+ },
+ "17951": {
+  "x": "Fetal exposure to maternal hyperglycemia and the resulting fetal hyperinsulinism promotes excessive growth, so macrosomia is the classic risk for an infant of a diabetic mother.",
+  "xa": "أهم خطر على مولود الأم السكرية هو كبر الحجم (macrosomia)."
+ },
+ "17952": {
+  "x": "After birth the maternal glucose supply stops but the infant's high insulin levels persist, causing hypoglycemia in the first hours; hypocalcemia (not hypercalcemia) is also a risk.",
+  "xa": "مولود الأم السكرية معرض لهبوط السكر (hypoglycemia) في الساعات الأولى."
+ },
+ "17953": {
+  "x": "Gonorrhea passed during vaginal birth can cause ophthalmia neonatorum, which may lead to blindness; this is why prophylactic eye ointment is given.",
+  "xa": "السيلان عند الأم قد يسبب العمى للمولود (ophthalmia neonatorum)."
+ },
+ "17954": {
+  "x": "NEC can progress to bowel perforation, peritonitis, sepsis and shock with deteriorating consciousness, which are its major life-threatening complications.",
+  "xa": "أخطر مضاعفات NEC: انثقاب الأمعاء والتسمم الدموي (sepsis)."
+ },
+ "17955": {
+  "a": 1,
+  "x": "Preterm infants lose heat very quickly, so a pre-heated (transport) incubator is the most important item to keep the baby warm during transfer; oxygen is given only as needed.",
+  "xa": "أهم شيء عند نقل الخديج: حاضنة مُدفأة مسبقًا (pre-heated incubator)."
+ },
+ "17956": {
+  "a": 0,
+  "x": "On preterm (Fenton) growth charts the median weight at 24 weeks is about 650–700 g, so 1000 g lies at or above the 90th percentile (large for gestational age).",
+  "xa": "وزن 1000 جم عند 24 أسبوع يقع عند أو فوق المئين 90."
+ },
+ "17957": {
+  "a": 2,
+  "x": "With modern intensive neonatal care, survival at 24 weeks' gestation is roughly 50–70%, so about 60% is the best estimate; 90% applies to much later gestations.",
+  "xa": "نسبة نجاة الخديج عند 24 أسبوع تقريبًا 60%."
+ },
+ "17958": {
+  "x": "Prostaglandin inhibitors such as indomethacin (or ibuprofen/paracetamol) are given to close a significant PDA in preterm infants.",
+  "xa": "Indomethacin يُعطى لإغلاق القناة الشريانية (PDA) عند الخديج."
+ },
+ "17959": {
+  "x": "Family-centered care encourages parents to participate in their preterm infant's care with education and support, which reduces anxiety and promotes bonding.",
+  "xa": "شجع الوالدين على المشاركة في رعاية الطفل وعلّمهم."
+ },
+ "17960": {
+  "x": "At 24 weeks the lungs lack surfactant, so respiratory distress syndrome is the most likely and serious problem; ventricular fibrillation is rare in neonates.",
+  "xa": "أهم مشكلة عند خديج 24 أسبوع هي الضائقة التنفسية (RDS)."
+ },
+ "17961": {
+  "o": [
+   "Intramuscular injection",
+   "Oral administration",
+   "Intratracheal via endotracheal tube",
+   "Subcutaneous injection"
+  ],
+  "x": "Surfactant is instilled directly into the lungs intratracheally, usually through an endotracheal tube (or thin catheter); it is never given IM, orally or subcutaneously.",
+  "xa": "السيرفاكتانت يُعطى عن طريق القصبة الهوائية (via ETT)."
+ },
+ "17962": {
+  "x": "An extremely preterm infant with nasal flaring, retractions and distress most likely has RDS from surfactant deficiency; asthma and bronchiolitis are not newborn diagnoses.",
+  "xa": "ضيق التنفس عند خديج 24 أسبوع غالبًا RDS."
+ },
+ "17963": {
+  "a": 0,
+  "x": "At 24 weeks the median preterm weight is about 650–700 g, so 1000 g plots at or above the 90th percentile on a preterm growth chart.",
+  "xa": "1000 جم عند 24 أسبوع تقع عند المئين 90 تقريبًا."
+ },
+ "17964": {
+  "a": 0,
+  "x": "Compared with the expected ~650–700 g median at 24 weeks, a weight of 1000 g plots above the 90th percentile, i.e., large for gestational age.",
+  "xa": "وزن 1000 جم عند 24 أسبوع فوق المئين 90 (LGA)."
+ },
+ "17965": {
+  "x": "For an infant born at 26 weeks, prophylactic artificial surfactant replaces the missing surfactant and prevents or lessens RDS; antenatal steroids help only when given to the mother before birth.",
+  "xa": "السيرفاكتانت الصناعي يمنع RDS عند الخديج."
+ },
+ "17966": {
+  "x": "Preterm infants must be plotted on a preterm-specific chart (e.g., Fenton) using gestational age; term or adult charts are inaccurate for them.",
+  "xa": "الخديج يُقيَّم على منحنى نمو خاص بالخدج (preterm chart)."
+ },
+ "17967": {
+  "x": "Very low birth weight is under 1500 g and extremely low birth weight is under 1000 g, so 1000 g is classified as very low birth weight.",
+  "xa": "الوزن أقل من 1500 جم = وزن منخفض جدًا (VLBW)."
+ },
+ "17969": {
+  "x": "Abdominal distension, bloody stools and feeding intolerance in a preterm infant are classic signs of necrotizing enterocolitis.",
+  "xa": "انتفاخ البطن وبراز دموي عند الخديج = NEC."
+ },
+ "17970": {
+  "x": "Bluish discoloration of the abdominal wall in NEC suggests bowel perforation and peritonitis, an emergency needing immediate notification; currant jelly stool relates to intussusception.",
+  "xa": "ازرقاق جدار البطن في NEC علامة انثقاب ويحتاج إبلاغ فوري."
+ },
+ "17971": {
+  "x": "Feeding intolerance with vomiting and diarrhea in a preterm infant should raise suspicion of NEC; pyloric stenosis causes projectile vomiting in term infants at 2–8 weeks.",
+  "xa": "عدم تحمل الرضاعة مع قيء عند الخديج يدل غالبًا على NEC."
+ },
+ "17973": {
+  "x": "All infants, including preterm graduates, should sleep supine (on the back) on a firm flat surface to reduce SIDS risk; prone or propped side-lying increases risk.",
+  "xa": "نوم الرضيع على الظهر (supine) يقلل خطر الموت المفاجئ (SIDS)."
+ },
+ "17974": {
+  "x": "Supine sleep is recommended at home to prevent SIDS; prone positioning is used only under monitoring in the NICU.",
+  "xa": "في البيت ينام الطفل على ظهره (supine)."
+ },
+ "17975": {
+  "x": "In the monitored NICU setting, prone positioning improves oxygenation and lung mechanics in preterm infants with RDS.",
+  "xa": "وضع الانبطاح (prone) يحسن الأكسجة عند الخديج المصاب بـ RDS داخل العناية."
+ },
+ "17976": {
+  "x": "Keeping the head midline and neutral avoids jugular venous obstruction and pressure swings that can cause IVH; frequent suctioning, rapid moves and stimulation raise intracranial pressure.",
+  "xa": "وضع الرأس في المنتصف يمنع نزيف الدماغ (IVH) عند الخديج."
+ },
+ "17977": {
+  "x": "Retractions after weaning show the infant cannot yet maintain breathing without support, so CPAP should be continued (resumed) rather than stepped down or stopped.",
+  "xa": "إذا ظهر انسحاب الصدر بعد فصل CPAP يجب الاستمرار عليه."
+ },
+ "17978": {
+  "x": "Labored breathing with nasal flaring in a preterm infant without fever or other abnormal signs is most consistent with RDS from surfactant deficiency.",
+  "xa": "ضيق التنفس ورفرفة الأنف عند الخديج = RDS غالبًا."
+ },
+ "17979": {
+  "x": "Preterm infants with RDS need exogenous surfactant given via the endotracheal tube along with respiratory support; oxygen alone does not correct surfactant deficiency.",
+  "xa": "علاج RDS عند الخديج: سيرفاكتانت عن طريق الأنبوب (ETT)."
+ },
+ "17980": {
+  "x": "Delayed cord clamping transfers extra placental blood to the infant, which can raise the RBC count (polycythemia); Rh incompatibility and blood loss lower it.",
+  "xa": "تأخير قطع الحبل السري يزيد كريات الدم الحمراء عند المولود."
+ },
+ "17981": {
+  "x": "A radiant warmer maintains a neutral thermal environment so the preterm infant keeps a normal temperature with minimal oxygen and calorie use; it does not treat jaundice or prevent infection.",
+  "xa": "الدفاية تحافظ على حرارة الخديج بأقل استهلاك للأكسجين والسعرات."
+ },
+ "17982": {
+  "x": "Very preterm infants have thin, immature skin with high transepidermal water loss, so evaporation is the greatest heat-loss risk right after birth.",
+  "xa": "أكبر خطر لفقدان الحرارة عند الخديج هو التبخر (evaporation) لرقة جلده."
+ },
+ "17983": {
+  "x": "Brushing the baby's lips with the nipple triggers the rooting reflex so the baby opens wide and latches; pacifiers or leaving the mother unassisted do not help.",
+  "xa": "لمس شفاه الطفل بالحلمة يحفز منعكس البحث (rooting) ويساعد على الالتقام."
+ },
+ "17985": {
+  "x": "A bulging fontanelle is a reliable sign of increased ICP in infants; a sunken fontanelle indicates dehydration, and high-pitched cry or lethargy alone are less specific.",
+  "xa": "انتفاخ اليافوخ علامة ارتفاع الضغط داخل الجمجمة عند الرضيع."
+ }
+}

@@ -1,0 +1,339 @@
+{
+ "17692": {
+  "x": "A newborn in respiratory distress after meconium-stained fluid needs the standard resuscitation steps: oxygen as indicated and ventilation support. Routine suctioning of every newborn is no longer recommended, and waiting for a cry delays care.",
+  "xa": "عند ضيق التنفس بعد السائل الملوث بالعقي (meconium) نعطي أكسجين وندعم التنفس، بدون شفط روتيني."
+ },
+ "17693": {
+  "x": "Giving antiretroviral prophylaxis to the newborn as prescribed is the key step to lower mother-to-child HIV transmission. Breastfeeding against advice increases risk, and isolation is not needed.",
+  "xa": "أهم شيء لمنع انتقال HIV للمولود هو إعطاء الأدوية المضادة للفيروسات (antiretroviral)."
+ },
+ "17694": {
+  "x": "High maternal glucose causes fetal hyperinsulinism, so after the cord is cut the infant's glucose drops quickly; hypoglycemia is the priority to monitor.",
+  "xa": "مولود الأم السكرية معرض لهبوط السكر (hypoglycemia) بعد الولادة بسبب زيادة الأنسولين عنده."
+ },
+ "17697": {
+  "x": "PKU screening is done after 24 hours of milk feeding, usually between 24 and 72 hours of age, so phenylalanine has time to build up and give an accurate result.",
+  "xa": "فحص PKU يُعمل بين 24 و72 ساعة بعد الولادة بعد بدء الرضاعة."
+ },
+ "17698": {
+  "a": 1,
+  "x": "The first action at birth is to dry the baby immediately to stimulate breathing and prevent heat loss by evaporation; skin-to-skin contact follows once the baby is dried.",
+  "xa": "أول إجراء للمولود هو التجفيف فوراً لمنع فقدان الحرارة وتحفيز التنفس."
+ },
+ "17699": {
+  "x": "An HIV-infected newborn needs antiretroviral therapy started as early as possible to control the virus; antibiotics do not treat HIV and isolation is unnecessary.",
+  "xa": "المولود المصاب بـ HIV نبدأ له العلاج المضاد للفيروسات (antiviral) بسرعة."
+ },
+ "17700": {
+  "x": "Hirschsprung disease is caused by absence of ganglion (nerve) cells in part of the colon, so that segment cannot relax and push stool; obstruction is the result, not the cause.",
+  "xa": "سبب مرض هيرشسبرونغ هو غياب الخلايا العصبية (ganglion cells) في جزء من القولون."
+ },
+ "17701": {
+  "x": "Newborn PKU screening uses capillary blood from a heel stick placed on a filter-paper card; cord, arm vein, or arterial samples are not used routinely.",
+  "xa": "عينة فحص PKU تؤخذ من وخز الكعب (heel stick)."
+ },
+ "17702": {
+  "x": "In TEF, swallowed saliva and milk cannot reach the stomach, causing excessive drooling and choking or coughing with feeds; projectile vomiting suggests pyloric stenosis.",
+  "xa": "ناسور المريء والقصبة (TEF) يسبب سيلان لعاب كثير واختناق أثناء الرضاعة."
+ },
+ "17703": {
+  "x": "A ventricular septal defect is the most common congenital heart defect and is the classic \"hole in the heart\" between the two ventricles.",
+  "xa": "\"ثقب في القلب\" غالباً يقصد به ثقب الحاجز البطيني VSD وهو الأكثر شيوعاً."
+ },
+ "17705": {
+  "o": [
+   "Hyperbilirubinemia (jaundice)",
+   "Hypoglycemia",
+   "Respiratory distress only",
+   "No significant complications"
+  ],
+  "a": 0,
+  "x": "A cephalhematoma is collected blood under the periosteum; as the red cells break down, extra bilirubin is released, so the nurse should watch for jaundice. It lies outside the skull and does not raise intracranial pressure.",
+  "xa": "الورم الدموي الرأسي (cephalhematoma) يزيد خطر اليرقان (jaundice) بسبب تكسر الدم المتجمع."
+ },
+ "17706": {
+  "x": "The trapped blood in a cephalohematoma is broken down over days, raising bilirubin and increasing the risk of significant (pathological) jaundice.",
+  "xa": "الـ cephalohematoma يعرض المولود لليرقان بسبب تكسر خلايا الدم."
+ },
+ "17707": {
+  "x": "Infants with cleft lip and palate cannot create good suction, so special cleft feeding bottles or nipples are used to deliver milk with less effort and less aspiration.",
+  "xa": "رضاعة طفل الشفة الأرنبية وشق الحلق تكون بزجاجة خاصة (special feeding bottle)."
+ },
+ "17708": {
+  "x": "Keeping the infant upright during and after feeds lets milk flow downward instead of into the nose and airway, reducing aspiration; flat or head-down positions increase the risk.",
+  "xa": "طفل شق الحلق نخليه في وضع قائم (upright) أثناء وبعد الرضاعة لمنع الشفط."
+ },
+ "17709": {
+  "x": "Feeding is the main problem with cleft palate (poor suction, aspiration, poor weight gain), so teaching proper feeding techniques is the priority before discharge.",
+  "xa": "أهم تثقيف لأهل طفل شق الحلق هو طريقة الرضاعة الصحيحة."
+ },
+ "17710": {
+  "x": "Coarctation narrows the aorta, so blood flow to the lower body drops, giving weak or absent femoral pulses and higher blood pressure in the arms than the legs.",
+  "xa": "تضيق الأبهر (coarctation) يسبب ضعف نبض الفخذ (femoral pulse)."
+ },
+ "17711": {
+  "x": "The Pavlik harness keeps the infant's hips flexed and abducted so the femoral head stays in the socket; it is the first-line treatment under about 6 months of age.",
+  "xa": "علاج خلع الورك الولادي (DDH) عند الرضع يكون بحزام بافليك (Pavlik harness)."
+ },
+ "17712": {
+  "x": "With esophageal atresia the esophagus ends in a blind pouch, so feeding causes coughing, choking, and cyanosis (the 3 Cs) as milk overflows into the airway.",
+  "xa": "انسداد المريء يسبب الـ 3Cs: سعال، اختناق، وازرقاق أثناء الرضاعة."
+ },
+ "17714": {
+  "x": "A chest X-ray is the standard test for meconium aspiration and shows patchy infiltrates and hyperinflation of the lungs.",
+  "xa": "تشخيص استنشاق العقي (meconium aspiration) يكون بأشعة الصدر (chest X-ray)."
+ },
+ "17715": {
+  "x": "Meconium aspiration syndrome requires meconium in the amniotic fluid, so meconium-stained fluid at delivery supports the diagnosis; it occurs mostly in term or post-term infants.",
+  "xa": "وجود سائل أمنيوسي ملوث بالعقي عند الولادة يدعم تشخيص meconium aspiration."
+ },
+ "17716": {
+  "x": "The meningocele sac must be protected from drying, rupture, and infection by covering it with a sterile, moist (saline) non-adherent dressing; never leave it open or touch it unnecessarily.",
+  "xa": "كيس الـ meningocele نغطيه بشاش معقم مبلل بمحلول ملحي (sterile moist dressing)."
+ },
+ "17717": {
+  "x": "MRI gives the best detail of the spinal cord, nerves, and sac contents in myelomeningocele and also shows related brain problems such as hydrocephalus.",
+  "xa": "أفضل فحص لتقييم الـ myelomeningocele هو الرنين المغناطيسي MRI."
+ },
+ "17718": {
+  "x": "MRI clearly shows soft tissue, so it best defines how much spinal cord and nerve tissue is involved in a myelomeningocele.",
+  "xa": "الـ MRI هو الأفضل لمعرفة مدى عيب الـ myelomeningocele."
+ },
+ "17719": {
+  "x": "Indomethacin (a prostaglandin inhibitor) is used to close a PDA in newborns, especially preterm infants; furosemide and digoxin only treat heart failure symptoms.",
+  "xa": "علاج القناة الشريانية المفتوحة (PDA) بالدواء يكون بالإندوميثاسين (Indomethacin)."
+ },
+ "17721": {
+  "x": "Physiological jaundice appears after the first 24 hours and peaks around days 2–4 in term infants; jaundice on day one is pathological.",
+  "xa": "اليرقان الفسيولوجي يبلغ ذروته في اليوم 2–4، أما اليرقان في أول 24 ساعة فهو مرضي."
+ },
+ "17722": {
+  "x": "In pyloric stenosis the pyloric muscle thickens and blocks the outlet between the stomach and the duodenum.",
+  "xa": "تضيق البواب (pyloric stenosis) يكون بين المعدة والاثني عشر (duodenum)."
+ },
+ "17723": {
+  "x": "The blocked pylorus causes forceful, non-bilious projectile vomiting after feeds, typically starting at 2–8 weeks of age.",
+  "xa": "العرض الأساسي لتضيق البواب هو القيء المقذوف (projectile vomiting) غير الصفراوي."
+ },
+ "17724": {
+  "x": "Prone positioning in newborns with RDS improves lung expansion, ventilation-perfusion matching, and oxygenation (with continuous monitoring in hospital).",
+  "xa": "وضع الانبطاح (prone) يحسن الأكسجة عند مولود متلازمة الضائقة التنفسية RDS تحت المراقبة."
+ },
+ "17725": {
+  "x": "Myelomeningocele is the most severe form because the sac contains spinal cord and nerves; it is covered with sterile moist saline gauze to prevent drying, rupture, and infection.",
+  "xa": "أخطر نوع هو myelomeningocele، ونغطي الكيس بشاش معقم مبلل لمنع العدوى."
+ },
+ "17726": {
+  "x": "A dry, fragile sac can crack and become infected, so it should be covered with a moist sterile dressing; leaving it open, massaging, or heating it is harmful.",
+  "xa": "الكيس الجاف الهش نغطيه بضماد معقم مبلل لحمايته من التشقق والعدوى."
+ },
+ "17727": {
+  "x": "Spina bifida occulta is a hidden defect with intact skin over it, often marked only by a dimple or hair tuft; there is no open lesion or CSF leak.",
+  "xa": "في spina bifida occulta يكون الجلد سليماً فوق العيب (غالباً بقعة شعر أو نقرة)."
+ },
+ "17728": {
+  "x": "Covering the exposed sac with a sterile saline-moistened dressing prevents drying, rupture, and infection; the infant is kept prone, not supine, to avoid pressure on the sac.",
+  "xa": "نغطي الكيس بضماد معقم مبلل بالمحلول الملحي ونخلي الطفل على بطنه وليس على ظهره."
+ },
+ "17729": {
+  "x": "A sac containing neural tissue (myelomeningocele) exposes the spinal cord, so infection such as meningitis and further nerve damage are the main concerns.",
+  "xa": "أكبر خطر في الكيس المكشوف هو العدوى وتلف الأعصاب المكشوفة."
+ },
+ "17730": {
+  "x": "Most infants with myelomeningocele develop hydrocephalus, often due to the Chiari II malformation blocking CSF flow, so head circumference is monitored.",
+  "xa": "السنسنة المشقوقة (spina bifida) غالباً تصاحبها استسقاء الرأس (hydrocephalus)."
+ },
+ "17732": {
+  "x": "Low maternal folic acid before and in early pregnancy increases the risk of neural tube defects such as spina bifida.",
+  "xa": "نقص حمض الفوليك (folic acid) عند الأم يزيد خطر السنسنة المشقوقة."
+ },
+ "17733": {
+  "x": "Protecting the open sac with a sterile moist dressing is the priority to prevent infection and damage; the infant is positioned prone, not supine.",
+  "xa": "الأولوية تغطية الكيس بضماد معقم مبلل، والطفل يكون على بطنه."
+ },
+ "17735": {
+  "x": "Any oral feeding in TEF can enter the lungs and cause aspiration pneumonia, so the infant is kept NPO with the head raised and suction available until surgery.",
+  "xa": "طفل الـ TEF يبقى صائماً (NPO) لمنع دخول الحليب للرئة."
+ },
+ "17736": {
+  "x": "Before TEF repair the infant is kept NPO to prevent aspiration, with the head of the bed raised and the upper pouch suctioned continuously.",
+  "xa": "قبل عملية الـ TEF نخلي الطفل NPO ونرفع الرأس ونشفط الإفرازات."
+ },
+ "17737": {
+  "x": "Because milk passes into the trachea through the fistula, feeding causes choking, coughing, and cyanosis in TEF.",
+  "xa": "الرضاعة عند طفل الـ TEF تسبب اختناق وازرقاق (cyanosis)."
+ },
+ "17738": {
+  "x": "Keeping the infant NPO is the priority before TEF surgery to prevent aspiration; feeding is given IV instead.",
+  "xa": "أهم رعاية قبل عملية الـ TEF هي إبقاء الطفل صائماً NPO."
+ },
+ "17739": {
+  "x": "Milia are tiny white spots from blocked sebaceous glands on the newborn's nose, chin, and face; they are harmless and disappear without treatment.",
+  "xa": "البقع البيضاء الصغيرة على وجه المولود هي الـ Milia وتختفي لحالها."
+ },
+ "17740": {
+  "x": "Heat loss from amniotic fluid drying off wet skin is evaporation; conduction is contact with cold surfaces, convection is air currents, and radiation is loss to nearby cold objects.",
+  "xa": "فقدان الحرارة من الجلد المبلل بالسائل الأمنيوسي يسمى تبخر (evaporation)."
+ },
+ "17741": {
+  "x": "Early, frequent feeding (breastfeeding promptly) raises a hypoglycemic newborn's glucose; IV dextrose is used if glucose stays low. Withholding feeds worsens the problem.",
+  "xa": "علاج هبوط السكر عند المولود يبدأ بالرضاعة المبكرة فوراً."
+ },
+ "17742": {
+  "x": "Drying the newborn removes moisture from the skin and so prevents heat loss by evaporation.",
+  "xa": "تجفيف المولود يمنع فقدان الحرارة بالتبخر (evaporation)."
+ },
+ "17743": {
+  "a": 0,
+  "x": "A large infant of a diabetic mother is at high risk of hypoglycemia, so early feeding (with glucose checks) is the priority; routine NICU transfer is not required and insulin would worsen hypoglycemia.",
+  "xa": "المولود الكبير لأم سكرية نبدأ رضاعته مبكراً لمنع هبوط السكر."
+ },
+ "17744": {
+  "x": "If a newborn is apneic or breathing poorly despite stimulation, positive-pressure ventilation is the priority within the first minute; compressions start only if the heart rate stays below 60 despite effective ventilation.",
+  "xa": "المولود اللي ما يتنفس جيداً بعد التحفيز نبدأ له تهوية بالضغط الإيجابي (PPV)."
+ },
+ "17745": {
+  "x": "When a wet newborn is not dried, heat is lost as the fluid on the skin evaporates.",
+  "xa": "عدم تجفيف المولود يسبب فقدان الحرارة بالتبخر (evaporation)."
+ },
+ "17746": {
+  "x": "Lanugo is fine, soft hair seen mainly on the back, shoulders, and upper arms, and it is more abundant in preterm infants.",
+  "xa": "الزغب (lanugo) يكون غالباً على الظهر والكتفين."
+ },
+ "17747": {
+  "x": "Tiny white papules on the nose and face of a healthy newborn are milia, caused by blocked sebaceous glands; they need no treatment.",
+  "xa": "الحبيبات البيضاء على أنف المولود السليم هي Milia وهي طبيعية."
+ },
+ "17748": {
+  "x": "Inhaled nitric oxide relaxes the pulmonary blood vessels, lowering pulmonary vascular resistance and improving oxygenation, e.g. in persistent pulmonary hypertension of the newborn.",
+  "xa": "أكسيد النيتريك (Nitric oxide) يوسع أوعية الرئة ويحسن الأكسجة."
+ },
+ "17749": {
+  "x": "The eyes must be covered with opaque patches during phototherapy to protect the retina from light damage; this is the key safety measure.",
+  "xa": "أهم إجراء أثناء العلاج الضوئي هو تغطية العينين لحماية الشبكية."
+ },
+ "17750": {
+  "x": "Covering the infant's eyes during phototherapy prevents retinal injury; the skin should remain exposed (diaper only) for the light to work.",
+  "xa": "الأولوية في العلاج الضوئي (phototherapy) هي تغطية العينين."
+ },
+ "17751": {
+  "x": "Newborns have low vitamin K levels, so a vitamin K injection is given to prevent vitamin K deficiency bleeding (hemorrhagic disease of the newborn).",
+  "xa": "إبرة فيتامين K للمولود تمنع النزيف (hemorrhage)."
+ },
+ "17752": {
+  "x": "Removing a wet blanket stops heat loss by evaporation (moisture) and by conduction (direct contact with the cold, wet surface).",
+  "xa": "إزالة البطانية المبللة تمنع فقدان الحرارة بالتبخر والتوصيل (evaporation و conduction)."
+ },
+ "17753": {
+  "x": "PKU screening is done between 24 and 72 hours of age, after protein feeding has started; testing too early can give a false-negative result.",
+  "xa": "فحص PKU يكون بين 24 و72 ساعة من العمر، والفحص المبكر قد يعطي نتيجة خاطئة."
+ },
+ "17755": {
+  "x": "BCG vaccine is given at birth to protect against tuberculosis, especially severe forms such as TB meningitis.",
+  "xa": "لقاح BCG يحمي من السل (tuberculosis)."
+ },
+ "17756": {
+  "x": "A rectal biopsy showing absent ganglion cells confirms Hirschsprung disease; imaging can suggest it but is not confirmatory.",
+  "xa": "التشخيص المؤكد لمرض هيرشسبرونغ هو خزعة المستقيم (rectal biopsy)."
+ },
+ "17757": {
+  "x": "Failure to pass meconium within 24–48 hours of birth is a classic early sign of Hirschsprung disease.",
+  "xa": "عدم نزول العقي (meconium) خلال 24–48 ساعة علامة على هيرشسبرونغ."
+ },
+ "17758": {
+  "x": "Delayed passage of meconium beyond 48 hours is the most characteristic newborn finding of Hirschsprung disease; projectile vomiting points to pyloric stenosis.",
+  "xa": "أهم علامة لهيرشسبرونغ هي تأخر نزول العقي أكثر من 48 ساعة."
+ },
+ "17759": {
+  "x": "A chest X-ray confirms congenital diaphragmatic hernia by showing bowel loops in the chest and a shifted mediastinum.",
+  "xa": "فتق الحجاب الحاجز الخلقي يُؤكد بأشعة الصدر (chest X-ray)."
+ },
+ "17760": {
+  "x": "Chest X-ray is the main postnatal test for diaphragmatic hernia, showing gas-filled bowel in the thorax.",
+  "xa": "أنسب فحص لفتق الحجاب الحاجز عند المولود هو أشعة الصدر."
+ },
+ "17761": {
+  "x": "After birth, diaphragmatic hernia is confirmed by chest X-ray showing abdominal contents in the chest cavity.",
+  "xa": "التأكيد يكون بأشعة الصدر اللي تبين الأمعاء داخل الصدر."
+ },
+ "17762": {
+  "x": "Esophageal atresia classically presents with coughing, choking, and cyanosis during feeding, plus excessive drooling.",
+  "xa": "انسداد المريء علاماته: سعال، اختناق، ازرقاق (3Cs)."
+ },
+ "17763": {
+  "x": "Excess CSF in hydrocephalus enlarges the infant's head because the sutures are still open, so increasing head circumference supports the diagnosis.",
+  "xa": "استسقاء الرأس (hydrocephalus) يسبب زيادة محيط الرأس."
+ },
+ "17764": {
+  "x": "A rapidly increasing head circumference, often with a bulging fontanelle, is the expected sign of hydrocephalus in a newborn.",
+  "xa": "العلامة المتوقعة لاستسقاء الرأس هي كبر محيط الرأس."
+ },
+ "17765": {
+  "x": "MRI best confirms spina bifida and shows the spinal cord and nerve involvement; chest X-ray, ECG, and colonoscopy are unrelated.",
+  "xa": "أفضل فحص لتأكيد السنسنة المشقوقة هو MRI."
+ },
+ "17766": {
+  "o": [
+   "Projectile vomiting",
+   "Excessive drooling with choking and coughing during feeding",
+   "Bloody stools",
+   "Hyperactive bowel sounds"
+  ],
+  "a": 1,
+  "x": "The hallmark of TEF is excessive frothy drooling with choking, coughing, and cyanosis during feeds, because secretions and milk cannot pass to the stomach and enter the airway. Projectile vomiting points to pyloric stenosis.",
+  "xa": "أهم علامة لـ TEF هي سيلان اللعاب الكثير مع اختناق وسعال أثناء الرضاعة."
+ },
+ "17767": {
+  "x": "Projectile, non-bilious vomiting after feeding is the main symptom of pyloric stenosis.",
+  "xa": "العرض الرئيسي لتضيق البواب هو القيء المقذوف."
+ },
+ "17768": {
+  "x": "Rectal biopsy confirms Hirschsprung disease by showing no ganglion cells in the bowel wall.",
+  "xa": "خزعة المستقيم (rectal biopsy) تؤكد مرض هيرشسبرونغ."
+ },
+ "17769": {
+  "x": "A portable (transport) incubator keeps the newborn warm, monitored, and supplied with oxygen during transfer to the NICU.",
+  "xa": "نقل المولود للعناية المركزة يكون بحاضنة متنقلة (portable incubator)."
+ },
+ "17770": {
+  "x": "Eye protection is the priority under phototherapy lights to prevent retinal damage; feeding should continue, not be limited.",
+  "xa": "الأولوية تحت العلاج الضوئي هي تغطية عيون المولود."
+ },
+ "17771": {
+  "x": "Phototherapy increases insensible water loss and causes loose stools, so the infant must be watched for dehydration (weight, wet diapers, fontanelle).",
+  "xa": "العلاج الضوئي يعرض المولود للجفاف (dehydration) فنراقب السوائل والوزن."
+ },
+ "17772": {
+  "x": "Evaporative heat loss happens mainly because the skin is wet with amniotic fluid after delivery; cold surfaces cause conduction.",
+  "xa": "سبب فقدان الحرارة بالتبخر هو الجلد المبلل بعد الولادة."
+ },
+ "17773": {
+  "x": "Covering the newborn with a warm, dry blanket (and a hat) limits heat loss; leaving uncovered or bathing early increases it.",
+  "xa": "لمنع فقدان الحرارة نغطي المولود ببطانية دافئة."
+ },
+ "17775": {
+  "x": "Drying and wrapping the newborn at once in a dry blanket removes moisture and stops evaporative heat loss; fans and early bathing increase it.",
+  "xa": "لمنع التبخر نجفف المولود ونلفه فوراً ببطانية جافة."
+ },
+ "17776": {
+  "x": "For a newborn with hypospadias, parents are taught to keep the area clean with plain water and avoid ointments and powders, and also to avoid circumcision because the foreskin may be needed for surgical repair.",
+  "xa": "في hypospadias نتجنب المراهم والبودرة ونؤجل الختان لأن الجلد يُستخدم في العملية."
+ },
+ "17777": {
+  "a": 1,
+  "x": "Teaching for hypospadias includes simple cleaning without ointments or powders and no circumcision, since the foreskin is saved for later surgical repair.",
+  "xa": "تثقيف أم طفل hypospadias: تجنب المراهم والبودرة وعدم الختان."
+ },
+ "17778": {
+  "x": "High fetal insulin delays surfactant production, so infants of diabetic mothers are at increased risk of respiratory distress syndrome even near term (along with hypoglycemia and hypocalcemia).",
+  "xa": "مولود الأم السكرية معرض لضيق التنفس RDS لأن الأنسولين يؤخر إنتاج السورفاكتانت."
+ },
+ "17779": {
+  "x": "Jitteriness and a weak cry in a macrosomic infant of a diabetic mother suggest hypoglycemia, so a heel-stick blood glucose is the priority assessment.",
+  "xa": "الرعشة والبكاء الضعيف عند مولود الأم السكرية تعني نفحص السكر بوخز الكعب فوراً."
+ },
+ "17780": {
+  "x": "If the infant will not feed, glucose must still be provided by oral feeding or supplementation (oral gel or IV dextrose) as ordered to prevent hypoglycemia.",
+  "xa": "إذا رفض المولود الرضاعة نعطيه حليب أو جلوكوز حسب الطلب لمنع هبوط السكر."
+ }
+}
