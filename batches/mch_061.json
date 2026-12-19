@@ -1,0 +1,392 @@
+{
+ "20791": {
+  "x": "After meningocele repair, the priority is watching for hydrocephalus (rising head circumference, bulging fontanel, irritability), which often appears once the sac is closed. Covering the sac with a sterile moist dressing is pre-operative care.",
+  "xa": "بعد إصلاح القيلة السحائية (meningocele) الأولوية مراقبة علامات استسقاء الرأس (hydrocephalus).",
+  "a": 2
+ },
+ "20792": {
+  "x": "A toddler who cannot reliably stand still is weighed accurately on an infant (pediatric) scale, unclothed, at the same time each day. Adult scales and subtracting the parent's weight are less accurate.",
+  "xa": "يوزن الطفل الصغير على ميزان الأطفال (infant scale) للحصول على وزن دقيق."
+ },
+ "20794": {
+  "x": "Intussusception causes bowel ischemia, so blood and mucus mix to form red currant jelly stool. Clay-colored stool suggests biliary obstruction and black tarry stool suggests upper GI bleeding.",
+  "xa": "براز يشبه هلام الكشمش الأحمر (currant jelly stool) علامة الانغلاف المعوي (intussusception)."
+ },
+ "20795": {
+  "x": "The hallmark of pyloric stenosis is forceful projectile vomiting after feeds; it is non-bilious because the obstruction is above the bile duct entry.",
+  "xa": "العلامة الأساسية لتضيق البواب (pyloric stenosis) هي القيء المقذوف (projectile vomiting)."
+ },
+ "20797": {
+  "x": "After cleft palate repair the child is placed side-lying (or prone) so oral secretions drain out and aspiration is prevented; supine increases aspiration risk.",
+  "xa": "بعد إصلاح الحنك المشقوق يوضع الطفل على جنبه (lateral) لتصريف الإفرازات ومنع الشفط."
+ },
+ "20798": {
+  "x": "Vomiting, which becomes projectile and non-bilious, is the characteristic symptom of pyloric stenosis; diarrhea and fever are not typical.",
+  "xa": "القيء هو العرض المميز لتضيق البواب (pyloric stenosis)."
+ },
+ "20802": {
+  "x": "Cleft lip is usually repaired at about 2–3 months of age (rule of tens) when the infant is big enough for surgery and to support bonding and feeding.",
+  "xa": "إصلاح الشفة المشقوقة (cleft lip) يتم عادة عمر 3 أشهر تقريباً."
+ },
+ "20804": {
+  "x": "Holding the infant upright and using a special squeezable feeder lets gravity keep milk out of the nasopharynx and lets the caregiver control flow. Supine or head-down positions increase aspiration.",
+  "xa": "يُرضع طفل الحنك المشقوق وهو بوضع مستقيم (upright) باستخدام رضّاعة خاصة قابلة للضغط."
+ },
+ "20805": {
+  "x": "Infants with cleft palate swallow a lot of air while feeding, so frequent burping is essential; they should be fed upright, with special nipples, and slowly.",
+  "xa": "طفل الحنك المشقوق يبلع هواء كثير، لذلك يجب تجشئته (burping) بشكل متكرر."
+ },
+ "20808": {
+  "x": "Cleft lip repair is typically done at 2–3 months of age, while cleft palate is repaired later (6–18 months) before speech develops.",
+  "xa": "عملية الشفة المشقوقة تتم عمر 2–3 أشهر."
+ },
+ "20811": {
+  "x": "The 3 Cs (coughing, choking, cyanosis) with the first feeding strongly suggest tracheoesophageal fistula/esophageal atresia, as milk enters the airway.",
+  "xa": "الكحة والاختناق والازرقاق مع أول رضعة تدل على الناسور الرغامي المريئي (TEF)."
+ },
+ "20813": {
+  "x": "Intussusception causes sudden, intermittent severe colicky pain in which the child screams and draws the knees to the chest, then may be calm between episodes.",
+  "xa": "الطفل المصاب بالانغلاف يصرخ بشدة ويسحب ركبتيه إلى صدره."
+ },
+ "20814": {
+  "x": "Drawing the knees up to the abdomen during episodes of colicky pain is classic for intussusception; neck extension with high-pitched cry suggests meningitis/raised ICP.",
+  "xa": "سحب الركبتين للصدر أثناء نوبات الألم مميز للانغلاف (intussusception)."
+ },
+ "20815": {
+  "x": "The stoma and appliance should not be constricted, as pressure can impair stoma blood supply; the pouch opening should be just slightly larger than the stoma, and the stoma cleaned with mild soap and water, not alcohol.",
+  "xa": "لا تضغط على الفتحة (stoma) ولا تشد الكيس عليها، وتنظف بالماء والصابون."
+ },
+ "20816": {
+  "x": "Some vomiting is the most common problem after pyloromyotomy, usually mild and settling within 24–48 hours as feeds are advanced.",
+  "xa": "القيء هو أشهر مضاعفة بعد عملية تضيق البواب (pyloromyotomy)."
+ },
+ "20819": {
+  "x": "Red, gelatinous currant jelly stool (blood and mucus) is a classic late sign of intussusception in infants.",
+  "xa": "البراز الهلامي الأحمر علامة كلاسيكية للانغلاف (intussusception)."
+ },
+ "20820": {
+  "x": "Pyloric stenosis is treated surgically with pyloromyotomy after fluid and electrolyte correction; IV fluids alone do not relieve the obstruction.",
+  "xa": "علاج تضيق البواب جراحي بعملية (pyloromyotomy)."
+ },
+ "20821": {
+  "x": "Tingling (paresthesia) of the fingers and around the mouth is a classic sign of hypocalcemia, due to increased neuromuscular excitability.",
+  "xa": "التنميل في الأصابع علامة نقص الكالسيوم (hypocalcemia).",
+  "a": 3,
+  "q": "A patient is experiencing symptoms including tingling in the fingers. Which deficiency could be the cause?",
+  "o": [
+   "Sodium",
+   "Potassium",
+   "Magnesium",
+   "Calcium"
+  ]
+ },
+ "20822": {
+  "x": "After cleft lip repair the infant is kept off the abdomen (never prone) to protect the suture line; an elevated semi-Fowler's/infant-seat position or supine/side-lying is used.",
+  "xa": "بعد إصلاح الشفة المشقوقة لا يوضع الطفل على بطنه، ويفضّل رفع الرأس (semi-Fowler)."
+ },
+ "20823": {
+  "x": "Pyloromyotomy (splitting the hypertrophied pyloric muscle) is the definitive treatment for hypertrophic pyloric stenosis.",
+  "xa": "أفضل علاج لتضيق البواب هو عملية (pyloromyotomy)."
+ },
+ "20824": {
+  "x": "Intussusception, the telescoping of one bowel segment into another, is a form of bowel obstruction in infants.",
+  "xa": "الانغلاف المعوي يسبب انسداد الأمعاء (bowel obstruction)."
+ },
+ "20826": {
+  "x": "Daily weight and strict intake/output (urine output) are the best indicators of fluid status in a dehydrated infant with pyloric stenosis.",
+  "xa": "في نقص السوائل نراقب الوزن اليومي وكمية البول (urine output)."
+ },
+ "20828": {
+  "x": "Abdominal ultrasound is the diagnostic test of choice for pyloric stenosis, showing a thickened, elongated pylorus.",
+  "xa": "الأشعة الصوتية (ultrasound) هي فحص التشخيص لتضيق البواب."
+ },
+ "20829": {
+  "x": "Pyloric stenosis presents with projectile, non-bilious vomiting soon after feeding in a hungry infant; bilious vomiting suggests obstruction below the duodenum.",
+  "xa": "تضيق البواب يسبب قيء مقذوف بدون عصارة صفراء (non-bilious)."
+ },
+ "20830": {
+  "x": "Repeated vomiting of stomach contents loses hydrochloric acid, producing hypochloremic metabolic alkalosis.",
+  "xa": "القيء المتكرر في تضيق البواب يسبب قلاء استقلابي (metabolic alkalosis)."
+ },
+ "20832": {
+  "x": "Successful reduction is indicated by passage of normal brown stool (and barium/contrast), showing the bowel is patent again; currant jelly stool is a sign of the disease itself.",
+  "xa": "خروج براز بني طبيعي يدل على نجاح علاج الانغلاف.",
+  "o": [
+   "Persistent constipation.",
+   "Passage of normal brown stool.",
+   "Continued abdominal distention.",
+   "Absence of bowel sounds."
+  ]
+ },
+ "20833": {
+  "x": "Placing the infant supine keeps the face off the mattress so the repaired lip cannot be rubbed; prone positioning is what allows rubbing and must be avoided.",
+  "xa": "بعد إصلاح الشفة المشقوقة يوضع الطفل على ظهره (supine) لمنع احتكاك الوجه بالفراش.",
+  "a": 1
+ },
+ "20834": {
+  "x": "Checking circulation distal to the cast (capillary refill, color, warmth, sensation, movement) is the priority to detect compartment syndrome or a tight cast.",
+  "xa": "الأولوية بعد الجبس فحص الدورة الدموية (capillary refill) للأصابع."
+ },
+ "20835": {
+  "x": "Abdominal ultrasound is the primary, non-invasive diagnostic test for intussusception (target sign); a contrast/air enema is used mainly for reduction.",
+  "xa": "يتم تشخيص الانغلاف بالأشعة الصوتية (ultrasound)."
+ },
+ "20838": {
+  "x": "Frequent swallowing and restlessness after tonsillectomy are early signs of hemorrhage, which threatens the airway and must be acted on immediately.",
+  "xa": "البلع المتكرر بعد استئصال اللوزتين يدل على نزيف قد يسد مجرى الهواء."
+ },
+ "20839": {
+  "x": "Intestinal perforation leaks bowel contents into the peritoneum, causing peritonitis and sepsis, the major life-threatening risk.",
+  "xa": "ثقب الأمعاء أخطر مضاعفاته الإنتان (sepsis)."
+ },
+ "20840": {
+  "x": "Opioid analgesics depress the respiratory center and are the leading cause of slowed breathing in post-op children; fever and anxiety increase respiratory rate.",
+  "xa": "المسكنات الأفيونية (opioids) هي السبب الرئيسي لبطء التنفس بعد العملية."
+ },
+ "20841": {
+  "x": "Currant jelly stool (blood and mucus) is the expected finding in intussusception.",
+  "xa": "براز يشبه الهلام الأحمر (currant jelly) متوقع في الانغلاف."
+ },
+ "20842": {
+  "x": "Restlessness and crying after surgery most often signal pain, so assessing with a pediatric pain scale and managing pain is the main intervention; restraints are inappropriate.",
+  "xa": "البكاء والتململ بعد العملية غالباً بسبب الألم، فالأولوية التحكم بالألم."
+ },
+ "20845": {
+  "x": "Maternal folic acid deficiency is linked to orofacial clefts (and neural tube defects), so folic acid supplementation is advised before and during pregnancy.",
+  "xa": "نقص حمض الفوليك (folic acid) عامل خطر لشق الشفة والحنك."
+ },
+ "20846": {
+  "x": "Maternal hyperglycemia causes fetal hyperinsulinemia, which promotes excessive growth and macrosomia.",
+  "xa": "سكري الحمل يسبب كبر حجم الجنين (macrosomia)."
+ },
+ "20847": {
+  "x": "Keeping a favorite toy or comfort object provides security and reduces separation anxiety; family presence should be encouraged, not restricted.",
+  "xa": "اللعبة المفضلة تقلل قلق الانفصال عند الطفل في المستشفى."
+ },
+ "20848": {
+  "x": "In congenital diaphragmatic hernia, bag-mask ventilation forces air into the stomach and intestines in the chest, further compressing the lungs; the infant should be intubated instead.",
+  "xa": "في الفتق الحجابي الخلقي نتجنب التهوية بالقناع والكيس (bag-mask) ونقوم بالتنبيب."
+ },
+ "20849": {
+  "x": "Elbow restraints (no-nos) keep the child's hands away from the lip suture line; thumb sucking, pacifiers and prone positioning can damage the repair.",
+  "xa": "بعد إصلاح الشفة تستخدم قيود الكوع (elbow restraints) لمنع لمس الجرح.",
+  "o": [
+   "Apply elbow restraints (no-nos) as prescribed",
+   "Place the child prone at all times",
+   "Encourage thumb sucking",
+   "Use a pacifier frequently"
+  ]
+ },
+ "20850": {
+  "x": "Encouraging the patient to express her feelings is therapeutic communication that lets the nurse understand and address her worry; 'don't worry' is false reassurance.",
+  "xa": "شجّع المريضة على التعبير عن مشاعرها بدل قول لا تقلقي."
+ },
+ "20851": {
+  "x": "Elbow restraints should be removed periodically (about every 2 hours, one arm at a time under supervision) to check skin and circulation and allow movement.",
+  "xa": "تُفك قيود الكوع كل ساعتين لفحص الجلد والدورة الدموية تحت المراقبة."
+ },
+ "20852": {
+  "x": "After cleft lip repair the infant is kept supine or side-lying and never prone, to keep the suture line from rubbing on the bed.",
+  "xa": "بعد إصلاح الشفة يوضع الطفل على ظهره أو جنبه وليس على بطنه.",
+  "o": [
+   "Supine or side-lying (never prone)",
+   "Supine flat with arms free",
+   "Trendelenburg",
+   "Prone"
+  ]
+ },
+ "20853": {
+  "x": "Supine positioning keeps the repaired lip away from the mattress; prone is avoided after cleft lip repair.",
+  "xa": "بعد إصلاح الشفة المشقوقة يوضع الطفل على ظهره (supine)."
+ },
+ "20854": {
+  "x": "Elbow restraints stop the infant from bending the arms to touch or rub the lip suture line.",
+  "xa": "هدف قيود الكوع منع الطفل من لمس خط الخياطة."
+ },
+ "20855": {
+  "x": "Crying puts tension on the lip suture line, so the nurse anticipates needs and comforts the infant to minimize crying.",
+  "xa": "بعد إصلاح الشفة نمنع بكاء الطفل لتقليل الشد على الجرح."
+ },
+ "20856": {
+  "x": "After cleft lip repair the infant is positioned supine or side-lying (or upright in an infant seat), never prone, to protect the suture line.",
+  "xa": "بعد إصلاح الشفة يوضع الطفل على ظهره أو جنبه وليس على بطنه.",
+  "o": [
+   "Supine or side-lying",
+   "Prone",
+   "Trendelenburg",
+   "Prone with head turned to the side"
+  ]
+ },
+ "20857": {
+  "x": "Parents should prevent excessive crying and anything that strains the lip suture line; straws and hard foods are avoided.",
+  "xa": "تجنب البكاء والشد على خط الخياطة بعد إصلاح الشفة."
+ },
+ "20859": {
+  "x": "The prone position is avoided after cleft lip repair because the infant can rub the face on the bed and disrupt the sutures.",
+  "xa": "تجنب وضع الطفل على بطنه بعد إصلاح الشفة المشقوقة."
+ },
+ "20860": {
+  "x": "After a left-sided cleft lip repair, the infant is placed on the back or on the right (unaffected) side so the repair does not touch the bed.",
+  "xa": "بعد إصلاح الشفة من الجهة اليسرى يوضع الطفل على ظهره أو الجهة اليمنى.",
+  "o": [
+   "On the back or on the right (unaffected) side",
+   "Left lateral",
+   "Trendelenburg",
+   "Prone"
+  ]
+ },
+ "20861": {
+  "x": "Feeding in an upright position reduces aspiration and keeps milk from pooling near the repair.",
+  "xa": "يُطعم الطفل بعد العملية وهو جالس بشكل مستقيم (upright)."
+ },
+ "20862": {
+  "x": "The infant lies on the side opposite the repair so the suture line is not pressed or rubbed.",
+  "xa": "يوضع الطفل على الجهة المعاكسة للعملية."
+ },
+ "20863": {
+  "x": "Airway maintenance comes first; gentle suctioning of the mouth and nose as needed clears secretions, taking care not to touch the suture line.",
+  "xa": "الأولوية بعد العملية فتح مجرى الهواء بالشفط عند الحاجة (suction)."
+ },
+ "20864": {
+  "x": "Side-lying lets secretions drain from the mouth and reduces aspiration risk after cleft repair.",
+  "xa": "وضع الطفل على جنبه يقلل خطر الشفط (aspiration)."
+ },
+ "20865": {
+  "x": "After cleft palate repair the child drinks from a cup; straws, spoons, pacifiers and other objects in the mouth can damage the palate.",
+  "xa": "بعد إصلاح الحنك يشرب الطفل من كوب، ويُمنع المصاصة والملعقة واللهاية."
+ },
+ "20866": {
+  "x": "An open cup is used after palate repair; bottle nipples, straws and pacifiers create suction or pressure on the healing palate.",
+  "xa": "بعد إصلاح الحنك يشرب الطفل من كوب مفتوح (open cup)."
+ },
+ "20867": {
+  "x": "Cleft palate is usually repaired between 6 and 18 months, before speech develops, to promote normal speech.",
+  "xa": "إصلاح الحنك المشقوق يتم بين 6 و18 شهر قبل تعلم الكلام.",
+  "q": "When is cleft palate repair typically performed?"
+ },
+ "20869": {
+  "x": "After cleft palate repair (lip not involved), prone or side-lying positioning helps drain oral secretions and prevents aspiration.",
+  "xa": "بعد إصلاح الحنك فقط يوضع الطفل على بطنه أو جنبه لتصريف الإفرازات."
+ },
+ "20870": {
+  "x": "Hard or sharp objects in the mouth (spoons, straws, pacifiers, utensils) can injure the palate repair and must be avoided.",
+  "xa": "بعد إصلاح الحنك يُمنع إدخال أي أدوات صلبة في الفم."
+ },
+ "20871": {
+  "x": "Milk coming back and cyanosis with feeding signals aspiration through a tracheoesophageal fistula/esophageal atresia, not normal regurgitation.",
+  "xa": "الازرقاق وخروج الحليب أثناء الرضاعة يدل على الناسور الرغامي المريئي (TEF)."
+ },
+ "20872": {
+  "x": "Right after VP shunt placement, the infant is usually kept flat on the non-operated side to prevent too-rapid CSF drainage and pressure on the valve; head elevation is increased gradually only as ordered.",
+  "xa": "بعد عملية الصمام (VP shunt) يوضع الطفل مسطحاً على الجهة غير المعملة.",
+  "a": 0,
+  "o": [
+   "Flat (supine), turned to the non-operated side",
+   "Prone",
+   "Sitting",
+   "Semi-Fowler's"
+  ]
+ },
+ "20874": {
+  "x": "Weight loss reflects loss of body fluid; edema and hypertension indicate overload, and dehydration causes tachycardia rather than bradycardia.",
+  "xa": "نقص الوزن علامة نقص السوائل."
+ },
+ "20875": {
+  "x": "Vomiting with resulting fluid and electrolyte imbalance can occur after pyloromyotomy, so feeds are advanced slowly and I&O and electrolytes are monitored.",
+  "xa": "بعد عملية البواب قد يحدث قيء واختلال في الأملاح."
+ },
+ "20876": {
+  "x": "After a left-sided cleft lip repair, placing the infant on the right (unaffected) side lets secretions drain and avoids pressure on the repair; prone is avoided after lip repair.",
+  "xa": "بعد إصلاح الشفة اليسرى يوضع الطفل على الجهة اليمنى لمنع الشفط وحماية الجرح.",
+  "a": 2,
+  "q": "After repair of a left-sided cleft lip, which position should the nurse place the baby in to prevent aspiration?",
+  "o": [
+   "Prone",
+   "On stomach",
+   "Right lateral",
+   "Left lateral"
+  ]
+ },
+ "20877": {
+  "x": "Before closure, a spina bifida sac is covered with sterile moist (saline) gauze to prevent drying and infection; after repair the incision is kept clean and protected from stool and urine.",
+  "xa": "يغطى كيس السنسنة المشقوقة بشاش معقم مبلل (moist sterile gauze)."
+ },
+ "20878": {
+  "x": "After cleft lip repair the infant is placed supine or side-lying, never prone, to protect the suture line.",
+  "xa": "بعد إصلاح الشفة يوضع الطفل على ظهره أو جنبه."
+ },
+ "20879": {
+  "x": "Hemorrhage is the main post-tonsillectomy risk; frequent swallowing is its early sign and must be closely watched.",
+  "xa": "بعد استئصال اللوزتين نراقب النزيف والبلع المتكرر."
+ },
+ "20880": {
+  "x": "Frequent swallowing suggests bleeding from the tonsil bed, so the nurse should assess and report it promptly to the surgeon.",
+  "xa": "البلع المتكرر بعد استئصال اللوزتين يجب الإبلاغ عنه لاحتمال نزيف."
+ },
+ "20881": {
+  "x": "Prolonged vomiting in pyloric stenosis loses gastric hydrochloric acid, causing hypochloremic metabolic alkalosis, not acidosis.",
+  "xa": "تضيق البواب يسبب قلاء استقلابي (metabolic alkalosis) بسبب فقد حمض المعدة.",
+  "a": 2
+ },
+ "20883": {
+  "x": "Some vomiting in the first 24 hours after pyloromyotomy is common and expected due to edema at the surgical site; persistent projectile vomiting is not.",
+  "xa": "القيء الخفيف خلال أول 24 ساعة بعد العملية متوقع."
+ },
+ "20884": {
+  "x": "After left-sided cleft lip repair the infant lies on the back or the right (unaffected) side so the repair is not pressed or rubbed.",
+  "xa": "بعد إصلاح الشفة اليسرى يوضع الطفل على ظهره أو جنبه الأيمن."
+ },
+ "20885": {
+  "x": "Circumcision is contraindicated in hypospadias because the foreskin may be needed for surgical repair.",
+  "xa": "الختان (circumcision) ممنوع في الإحليل التحتي (hypospadias) لأن القلفة تستخدم في الإصلاح.",
+  "o": [
+   "Diaper changes",
+   "Bathing",
+   "Breastfeeding",
+   "Circumcision"
+  ]
+ },
+ "20886": {
+  "x": "Projectile vomiting after feeding in an infant is classic for pyloric stenosis.",
+  "xa": "القيء المقذوف بعد الرضاعة يدل على تضيق البواب."
+ },
+ "20887": {
+  "x": "Before repair, a newborn with myelomeningocele is placed prone (hips slightly flexed) to keep pressure off the sac and protect it from injury.",
+  "xa": "الطفل المصاب بالقيلة النخاعية السحائية يوضع على بطنه (prone) لحماية الكيس."
+ },
+ "20888": {
+  "x": "With TEF, the infant is kept NPO, the upper esophageal pouch is suctioned continuously, and the head is elevated to prevent aspiration of secretions and gastric reflux.",
+  "xa": "في الناسور الرغامي المريئي يمنع الأكل (NPO) مع الشفط ورفع الرأس.",
+  "o": [
+   "Feed the infant small, frequent meals",
+   "Keep NPO, suction the upper pouch, and elevate the head",
+   "Encourage oral fluids to prevent dehydration",
+   "Place flat in prone position for drainage"
+  ]
+ },
+ "20889": {
+  "x": "Forceful projectile vomiting after feeding with weight loss and dehydration in an infant points to pyloric stenosis.",
+  "xa": "القيء المقذوف مع نقص الوزن والجفاف يدل على تضيق البواب."
+ },
+ "20890": {
+  "x": "Projectile non-bilious vomiting supports pyloric stenosis; green (bilious) vomit suggests a lower obstruction.",
+  "xa": "القيء المقذوف يدعم تشخيص تضيق البواب."
+ },
+ "20891": {
+  "x": "Before surgery the infant is kept NPO with a nasogastric tube to decompress the stomach while IV fluids correct dehydration and electrolytes.",
+  "xa": "قبل عملية تضيق البواب يوقف الإرضاع ويوضع أنبوب أنفي معدي (NG tube)."
+ },
+ "20892": {
+  "x": "Projectile vomiting is the most common and characteristic manifestation of pyloric stenosis.",
+  "xa": "القيء المقذوف هو أشهر علامة لتضيق البواب.",
+  "q": "An infant is diagnosed with pyloric stenosis. What is the most common manifestation?"
+ },
+ "20893": {
+  "x": "Projectile vomiting is expected in pyloric stenosis, often with a palpable olive-shaped mass; currant jelly stool belongs to intussusception.",
+  "xa": "نتوقع قيء مقذوف في تضيق البواب."
+ },
+ "20894": {
+  "x": "Pyloric stenosis causes projectile non-bilious vomiting because the obstruction lies above where bile enters the duodenum.",
+  "xa": "تضيق البواب يسبب قيء مقذوف بدون صفراء (non-bilious)."
+ }
+}

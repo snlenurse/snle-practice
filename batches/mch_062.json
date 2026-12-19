@@ -1,0 +1,371 @@
+{
+"20895": {
+"x": "Pyloric stenosis obstructs gastric outflow, causing forceful projectile non-bilious vomiting after feeds; diarrhea and bloody stools suggest other conditions.",
+"xa": "العلامة الرئيسية لـ pyloric stenosis هي الترجيع القوي (projectile vomiting)."
+},
+"20896": {
+"x": "The infant is first kept NPO with IV fluids to correct dehydration and electrolytes before surgery; oral feeding would only cause more vomiting.",
+"xa": "أول إجراء: صيام NPO مع سوائل وريدية قبل العملية."
+},
+"20897": {
+"x": "An NG tube decompresses the stomach and prevents vomiting and aspiration before pyloromyotomy; feeding is withheld.",
+"xa": "قبل العملية نركّب NG tube لتفريغ المعدة ومنع الشفط."
+},
+"20898": {
+"o": [
+"Saclike protrusion over the lumbosacral spine",
+"Clubbing of fingers",
+"Enlarged liver",
+"Cyanosis"
+],
+"x": "Myelomeningocele presents as a visible sac on the back containing meninges and spinal nerves; a hair tuft without a sac suggests spina bifida occulta.",
+"xa": "myelomeningocele يظهر ككيس بارز على أسفل الظهر."
+},
+"20900": {
+"x": "Fever, lethargy, GI upset and respiratory distress together reflect a systemic infection, so sepsis is most likely in an infant.",
+"xa": "الحرارة مع الخمول وضيق التنفس عند الرضيع تدل على تسمم الدم (sepsis)."
+},
+"20902": {
+"x": "Projectile non-bilious vomiting with an olive-shaped RUQ mass is classic for hypertrophic pyloric stenosis.",
+"xa": "ترجيع قوي مع كتلة زيتونية = pyloric stenosis."
+},
+"20903": {
+"x": "Projectile vomiting shortly after feeding is the hallmark of pyloric stenosis; GER causes effortless spitting up.",
+"xa": "الترجيع القوي بعد الرضاعة يدل على pyloric stenosis."
+},
+"20904": {
+"x": "Persistent projectile vomiting leads to dehydration and weight loss, typical of pyloric stenosis.",
+"xa": "ترجيع قوي مع جفاف ونقص وزن = pyloric stenosis."
+},
+"20905": {
+"x": "An olive-shaped mass is the thickened pylorus, confirming pyloric stenosis; intussusception gives a sausage-shaped mass.",
+"xa": "الكتلة الزيتونية (olive-shaped) علامة pyloric stenosis."
+},
+"20906": {
+"x": "The olive-shaped RUQ mass is the hypertrophied pyloric muscle, making pyloric stenosis the diagnosis.",
+"xa": "كتلة زيتونية في أعلى يمين البطن = pyloric stenosis."
+},
+"20907": {
+"x": "Projectile vomiting causing dehydration in a young infant points to pyloric stenosis.",
+"xa": "ترجيع قوي وجفاف عند الرضيع = pyloric stenosis."
+},
+"20908": {
+"x": "A palpable olive-shaped mass is characteristic of pyloric stenosis; a sausage-shaped mass suggests intussusception.",
+"xa": "pyloric stenosis = كتلة زيتونية، intussusception = كتلة على شكل سجق."
+},
+"20909": {
+"x": "Coughing, choking and milk coming through the nose during feeds suggest a tracheoesophageal fistula connecting the airway and esophagus.",
+"xa": "الكحة والاختناق أثناء الرضاعة تدل على TEF."
+},
+"20910": {
+"x": "A firm olive-shaped epigastric/RUQ mass is the enlarged pylorus and confirms hypertrophic pyloric stenosis.",
+"xa": "الكتلة الزيتونية الصلبة تؤكد pyloric stenosis."
+},
+"20911": {
+"x": "Decreased breath sounds after TEF repair may indicate pneumothorax, atelectasis or anastomotic leak and must be reported.",
+"xa": "نقص أصوات التنفس بعد عملية TEF علامة مضاعفات."
+},
+"20912": {
+"x": "Keeping the infant NPO with continuous/intermittent suction of the upper pouch prevents aspiration pneumonia; the head is elevated, not flat.",
+"xa": "قبل عملية TEF: صيام NPO وشفط الإفرازات لمنع الشفط للرئة."
+},
+"20913": {
+"x": "Measuring head circumference after shunt surgery monitors whether CSF is draining effectively; the infant should not lie on the shunt side or be pumped routinely.",
+"xa": "بعد عملية shunt نقيس محيط الرأس لمتابعة التصريف."
+},
+"20914": {
+"x": "Tight diapers rub and pressure the stoma; parents should keep the diaper loose below the stoma and protect the surrounding skin.",
+"xa": "مع الكولوستومي نتجنب الحفاض الضيق على البطن."
+},
+"20915": {
+"x": "Pyloromyotomy (Ramstedt procedure) splits the hypertrophied pyloric muscle to relieve the obstruction.",
+"xa": "عملية pyloric stenosis اسمها pyloromyotomy."
+},
+"20916": {
+"x": "The NG tube decompresses the stomach, preventing distension, vomiting and aspiration before surgery.",
+"xa": "هدف NG tube تفريغ المعدة ومنع الشفط."
+},
+"20917": {
+"a": 2,
+"x": "Repeated vomiting of gastric contents loses hydrochloric acid, causing hypochloremic metabolic alkalosis.",
+"xa": "ترجيع حمض المعدة يسبب metabolic alkalosis."
+},
+"20918": {
+"x": "NG decompression with NPO and IV fluids is the priority before pyloromyotomy; oral feeds worsen vomiting.",
+"xa": "الأولوية قبل العملية: NG tube لتفريغ المعدة."
+},
+"20919": {
+"o": [
+"A large feeding",
+"Colostomy supplies",
+"NG tube",
+"Laxatives"
+],
+"x": "An NG tube is prepared to decompress the stomach preoperatively; feeds and laxatives are inappropriate.",
+"xa": "نجهّز NG tube لطفل pyloric stenosis."
+},
+"20921": {
+"x": "With persistent vomiting the infant is kept NPO with an NG tube and IV fluids until surgery.",
+"xa": "قبل العملية: NPO مع NG tube."
+},
+"20922": {
+"o": [
+"Immediate feeding",
+"Suctioning of oral and upper-pouch secretions",
+"Monitor respiration",
+"Intubation"
+],
+"x": "Frequent suctioning of secretions from the mouth and blind upper pouch prevents aspiration, the main danger in TEF; feeding is withheld.",
+"xa": "الأولوية في TEF شفط الإفرازات لمنع الشفط للرئة."
+},
+"20923": {
+"x": "TEF causes coughing, choking and cyanosis during feeding because fluid enters the airway; projectile vomiting suggests pyloric stenosis.",
+"xa": "عرض TEF: كحة واختناق أثناء الرضاعة."
+},
+"20924": {
+"x": "Cleft palate is repaired around 9–12 months, before speech develops, which roughly matches when the infant begins using a cup; at birth and 3 months are too early, after 2 years too late.",
+"xa": "إصلاح شق الحلق يكون قبل الكلام تقريبًا عند 9–12 شهر."
+},
+"20925": {
+"q": "A patient presents with abdominal pain, fever, and tenderness in the right lower quadrant. What is the most likely diagnosis?",
+"x": "RLQ pain with fever and tenderness (McBurney's point) is classic for appendicitis.",
+"xa": "ألم أسفل يمين البطن مع حرارة = appendicitis."
+},
+"20926": {
+"x": "Of the options, 6 months best fits standard timing: lip repair around 3 months and palate repair by about 6–12 months, before speech.",
+"xa": "عمليات الشفة والحلق تكون في السنة الأولى قبل الكلام."
+},
+"20927": {
+"a": 2,
+"o": [
+"At birth",
+"When the infant can hold a cup",
+"At 2–3 months of age",
+"After eruption of teeth"
+],
+"x": "Cleft lip is usually repaired at about 2–3 months (rule of 10s) to aid feeding and bonding; cup-holding age relates to palate repair.",
+"xa": "إصلاح الشفة الأرنبية يكون عند 2–3 شهور."
+},
+"20928": {
+"x": "Cleft lip repair is commonly done at 2–3 months once the infant is gaining weight (rule of 10s).",
+"xa": "إصلاح الشفة الأرنبية عند 2–3 شهور."
+},
+"20929": {
+"x": "Cleft lip is typically repaired at 2–3 months of age when the infant is healthy and gaining weight.",
+"xa": "عملية cleft lip عند 2–3 شهور."
+},
+"20931": {
+"x": "Cleft lip repair is generally performed in early infancy, around 3 months, which falls in the 3–6 month option.",
+"xa": "إصلاح الشفة الأرنبية في الشهور الأولى (حوالي 3 شهور)."
+},
+"20933": {
+"x": "An NG tube decompresses and empties the stomach, reducing vomiting and aspiration risk before pyloromyotomy.",
+"xa": "قبل pyloromyotomy نركّب NG tube لتفريغ المعدة."
+},
+"20934": {
+"x": "The child with diaphragmatic hernia is kept NPO (with gastric decompression) to avoid gut distension compressing the lungs; high-pressure ventilation is avoided.",
+"xa": "قبل عملية diaphragmatic hernia: صيام NPO."
+},
+"20935": {
+"x": "Bleeding is the main risk of tonsillectomy, so coagulation studies (PT/PTT) are most important preoperatively.",
+"xa": "قبل استئصال اللوزتين نتأكد من فحص التخثر PT/PTT."
+},
+"20936": {
+"a": 2,
+"q": "A neurosurgery nurse is positioning a child after hydrocephalus shunt placement. What position should the nurse use?",
+"x": "After shunt insertion the child lies flat on the non-operative side to protect the valve and avoid too-rapid CSF drainage; HOB is raised only if ICP rises.",
+"xa": "بعد عملية shunt يُوضع الطفل مسطحًا على الجهة غير المعمولة."
+},
+"20940": {
+"a": 1,
+"x": "Low/semi-Fowler's position after appendectomy eases breathing and incision tension and helps localize any peritoneal drainage.",
+"xa": "بعد استئصال الزائدة وضعية semi/low Fowler's."
+},
+"20945": {
+"x": "The child must be NPO before cleft lip surgery to prevent aspiration during anesthesia.",
+"xa": "أهم تحضير قبل العملية: صيام NPO."
+},
+"20946": {
+"x": "Airway obstruction from edema, hematoma or laryngeal nerve injury can occur after thyroidectomy, so a tracheostomy set must be at the bedside.",
+"xa": "بعد استئصال الغدة الدرقية نجهز tracheostomy set بجانب السرير."
+},
+"20948": {
+"x": "After cleft lip repair the infant is placed supine or side-lying to protect the suture line; prone is avoided.",
+"xa": "بعد عملية الشفة: على الظهر أو الجنب وليس على البطن."
+},
+"20954": {
+"x": "An absent distal pulse signals vascular compromise or compartment syndrome and must be reported to the physician immediately.",
+"xa": "غياب النبض بعد الكسر يُبلَّغ للطبيب فورًا."
+},
+"20955": {
+"a": 3,
+"x": "A humerus fracture may present with swelling, tenderness, deformity and crepitus, so all listed signs apply.",
+"xa": "علامات الكسر: تورم، ألم، تشوه، وطقطقة (crepitus)."
+},
+"20960": {
+"x": "Intussusception causes intermittent colicky pain where the child draws the knees to the chest, with currant-jelly stools.",
+"xa": "في intussusception الطفل يسحب ركبه لصدره من الألم."
+},
+"20961": {
+"x": "Esophageal atresia/TEF causes choking, coughing and cyanosis during feeding as milk enters the airway.",
+"xa": "TEF = اختناق أثناء الرضاعة."
+},
+"20962": {
+"x": "Parents must learn suctioning, tube care and emergency actions such as tube dislodgement or obstruction before discharge.",
+"xa": "نعلّم الأهل الشفط والتصرف في الطوارئ للـ tracheostomy."
+},
+"20963": {
+"x": "Pyloric stenosis classically causes projectile non-bilious vomiting and a palpable olive-shaped mass.",
+"xa": "ترجيع قوي بدون صفراء وكتلة زيتونية = pyloric stenosis."
+},
+"20964": {
+"q": "During a home visit, an infant stops sucking and milk leaks from the nose. What does the nurse suspect?",
+"x": "Milk escaping through the nose and poor sucking result from the open connection between mouth and nasal cavity in cleft palate.",
+"xa": "خروج الحليب من الأنف يدل على شق الحلق (cleft palate)."
+},
+"20966": {
+"a": 0,
+"x": "After cleft lip repair the infant is positioned supine (or on the side) so the suture line is not rubbed; prone is contraindicated.",
+"xa": "بعد عملية الشفة نضع الطفل على ظهره وليس على بطنه."
+},
+"20967": {
+"x": "Cleft lip is usually repaired around 10 weeks of age (rule of 10s: 10 weeks, 10 lb, Hb 10).",
+"xa": "إصلاح الشفة الأرنبية عند حوالي 10 أسابيع."
+},
+"20968": {
+"x": "Elbow restraints are removed every 1–2 hours to check skin and circulation and allow movement, one limb at a time.",
+"xa": "نفك قيود الكوع ونفحصها كل ساعتين."
+},
+"20969": {
+"a": 2,
+"x": "Infants with cleft palate feed best with special bottles/nipples (e.g., squeeze bottles) held upright; straws and open cups are not suitable for young infants.",
+"xa": "رضاعة طفل cleft palate بزجاجة خاصة."
+},
+"20971": {
+"a": 1,
+"x": "Preventing crying reduces tension on the lip suture line; pacifiers and prone positioning are avoided after cleft lip repair.",
+"xa": "نقلل بكاء الطفل بعد العملية لتخفيف الضغط على الجرح."
+},
+"20972": {
+"x": "A Pavlik harness keeps the hips flexed and abducted and is the standard treatment for DDH in infants under 6 months.",
+"xa": "علاج DDH عند الرضع بـ Pavlik harness."
+},
+"20973": {
+"x": "Rectal biopsy showing absent ganglion cells is the definitive diagnostic test for Hirschsprung disease.",
+"xa": "تشخيص Hirschsprung المؤكد بخزعة المستقيم (rectal biopsy)."
+},
+"20976": {
+"x": "A small olive-shaped RUQ mass is the hypertrophied pylorus of pyloric stenosis.",
+"xa": "كتلة زيتونية = pyloric stenosis."
+},
+"20977": {
+"x": "A sacral dimple with a hair tuft and no sac or neurological deficit indicates spina bifida occulta.",
+"xa": "خصلة شعر وغمازة بدون كيس = spina bifida occulta."
+},
+"20978": {
+"x": "Bag-mask ventilation forces air into the herniated bowel in the chest, worsening lung compression; immediate intubation with gastric decompression is used instead.",
+"xa": "في diaphragmatic hernia نتجنب bag-mask ونعمل intubation."
+},
+"20979": {
+"q": "An infant with developmental dysplasia of the hip (DDH) is treated with a Pavlik harness. Which is the most severe form of DDH?",
+"o": [
+"Hip instability",
+"Acetabular dysplasia",
+"Subluxation",
+"Dislocation"
+],
+"x": "DDH ranges from acetabular dysplasia to subluxation to complete dislocation, where the femoral head lies outside the acetabulum; dislocation is the most severe.",
+"xa": "أشد درجات DDH هو الخلع الكامل (dislocation)."
+},
+"20982": {
+"q": "The nurse needs to assess the pain of a 5-year-old child after surgery. Which pain assessment tool is most appropriate?",
+"x": "The Wong-Baker FACES scale suits children about 3 years and older who cannot reliably use numbers or written descriptions.",
+"xa": "للطفل 5 سنوات نستخدم مقياس الوجوه Wong-Baker FACES."
+},
+"20983": {
+"x": "Special bottles/nipples, upright positioning and frequent burping reduce aspiration and air swallowing in cleft lip and palate.",
+"xa": "رضاعة بزجاجة خاصة ووضعية قائمة وتجشؤ متكرر."
+},
+"20984": {
+"x": "Abdominal ultrasound is the preferred first-line test for intussusception (target sign); it is quick and radiation-free.",
+"xa": "أول فحص لـ intussusception هو ultrasound."
+},
+"20985": {
+"x": "Gentle suctioning when needed and careful feeding protect the lip suture; prone position, straws and crying stress the incision.",
+"xa": "نحمي الجرح بالشفط اللطيف والرضاعة بحذر."
+},
+"20988": {
+"x": "Cleft palate repair is done before speech develops (by about 12 months) to support normal speech.",
+"xa": "إصلاح الحلق قبل أن يبدأ الطفل الكلام."
+},
+"20989": {
+"x": "Drawing the legs up reflects abdominal pain and distension from the functional obstruction in Hirschsprung disease.",
+"xa": "الطفل يسحب رجليه بسبب ألم وانتفاخ البطن."
+},
+"20990": {
+"x": "Surgery removes the aganglionic bowel segment, often with a temporary ostomy before final pull-through.",
+"xa": "العملية تزيل الجزء الخالي من الأعصاب وقد تعمل فتحة (ostomy)."
+},
+"20991": {
+"x": "Hirschsprung disease is congenital absence of ganglion cells in part of the colon, causing functional obstruction.",
+"xa": "Hirschsprung = غياب الخلايا العصبية (ganglion cells) في القولون."
+},
+"20992": {
+"x": "Absent ganglion cells mean the affected colon cannot relax or propel stool, producing obstruction.",
+"xa": "السبب غياب ganglion cells في القولون."
+},
+"20993": {
+"x": "Hirschsprung disease results from congenital lack of ganglion cells in the colon, not infection or secretions.",
+"xa": "Hirschsprung سببه نقص ganglion cells."
+},
+"20994": {
+"x": "The bowel segment lacking ganglion (nerve) cells cannot perform peristalsis, causing obstruction.",
+"xa": "نقص الخلايا العصبية في الأمعاء هو السبب."
+},
+"20995": {
+"x": "Anorectal manometry is non-invasive and shows failure of the internal anal sphincter to relax; biopsy is invasive.",
+"xa": "الفحص غير التدخلي لـ Hirschsprung هو anorectal manometry."
+},
+"20998": {
+"x": "A sterile moist saline dressing keeps the sac from drying, rupturing and becoming infected; the infant lies prone.",
+"xa": "نغطي كيس myelomeningocele بشاش معقم مبلل بمحلول ملحي."
+},
+"20999": {
+"o": [
+"Rectal biopsy",
+"Abdominal X-ray",
+"CT scan",
+"Ultrasound"
+],
+"x": "Rectal biopsy confirms Hirschsprung disease by showing absent ganglion cells; imaging only supports the diagnosis.",
+"xa": "التأكيد بخزعة المستقيم (rectal biopsy)."
+},
+"21002": {
+"x": "The abnormal urethral opening in hypospadias predisposes to urinary infection and bacteriuria.",
+"xa": "hypospadias يزيد خطر التهاب البول (bacteriuria)."
+},
+"21003": {
+"x": "Residual anesthetic agents depress the respiratory center, the most common cause of a low respiratory rate right after surgery.",
+"xa": "انخفاض التنفس بعد العملية مباشرة غالبًا بسبب التخدير."
+},
+"21004": {
+"x": "Side-lying or prone positioning lets blood and secretions drain from the mouth and prevents aspiration after tonsillectomy.",
+"xa": "بعد استئصال اللوزتين: على الجنب أو البطن لتصريف الإفرازات."
+},
+"21005": {
+"x": "Reduced abdominal distension (with less vomiting and weight gain) shows the obstruction is resolving.",
+"xa": "التحسن: نقص انتفاخ البطن."
+},
+"21006": {
+"x": "Hirschsprung disease produces ribbon-like, foul-smelling stools due to the narrowed aganglionic segment.",
+"xa": "براز Hirschsprung شريطي (ribbon-like)."
+},
+"21007": {
+"x": "Gastric peristaltic waves move from left to right across the upper abdomen as the stomach pushes against the obstructed pylorus.",
+"xa": "موجات المعدة تتحرك من اليسار لليمين."
+},
+"21008": {
+"x": "Pyloric stenosis is a narrowing of the pylorus between the stomach and duodenum.",
+"xa": "الانسداد بين المعدة والاثنا عشر (pylorus)."
+}
+}

@@ -1,0 +1,369 @@
+{
+ "20697": {
+  "x": "Hemorrhage is the most serious early risk after tonsillectomy, so assessing for bleeding (frequent swallowing, fresh blood, rising pulse) comes first.",
+  "xa": "أهم شي بعد استئصال اللوز (tonsillectomy) هو مراقبة النزيف."
+ },
+ "20698": {
+  "x": "Bleeding is the priority assessment after tonsillectomy because it can quickly threaten the airway and circulation; pain, appetite and sleep are secondary.",
+  "xa": "الأولوية بعد عملية اللوز هي تقييم النزيف (bleeding)."
+ },
+ "20699": {
+  "x": "Platelet count (with coagulation studies) is essential before tonsillectomy because the surgical bed is highly vascular and bleeding is the main risk.",
+  "xa": "قبل عملية اللوز أهم تحليل هو الصفائح الدموية (platelets) بسبب خطر النزيف."
+ },
+ "20701": {
+  "x": "Rectal biopsy showing absent ganglion cells is the definitive (gold standard) test for Hirschsprung disease; barium enema only suggests it.",
+  "xa": "التشخيص الأكيد لمرض هيرشسبرونغ (Hirschsprung) هو خزعة المستقيم (rectal biopsy)."
+ },
+ "20702": {
+  "x": "Cyanosis, choking and coughing with feeding are classic for tracheoesophageal fistula, as milk enters the airway.",
+  "xa": "الزرقة والكحة أثناء الرضاعة تدل على ناسور المريء والقصبة (TEF)."
+ },
+ "20703": {
+  "x": "Prone or side-lying positioning lets secretions and blood drain from the mouth, preventing aspiration after adenotonsillectomy.",
+  "xa": "بعد عملية اللوز واللحمية نضع الطفل على بطنه أو جنبه لتصريف الإفرازات."
+ },
+ "20706": {
+  "x": "Pyloromyotomy relieves the pyloric obstruction, so the projectile vomiting should resolve; feeding is advanced gradually, not immediately normal.",
+  "xa": "بعد عملية تضيق البواب (pyloric stenosis) يختفي القيء القذفي."
+ },
+ "20707": {
+  "x": "After cleft palate repair, correct feeding (cup or side of spoon, no straws or nipples in the mouth) is the most important teaching to protect the suture line.",
+  "xa": "أهم تعليم بعد إصلاح شق الحلق هو طريقة الرضاعة/التغذية الصحيحة."
+ },
+ "20708": {
+  "x": "Double diapering keeps the stent draining into the outer diaper and protects the repair from stool; straddling toys and swimming are avoided.",
+  "xa": "بعد إصلاح الإحليل التحتي (hypospadias) نستخدم طريقة الحفاض المزدوج (double diaper)."
+ },
+ "20710": {
+  "x": "Currant jelly stool (blood and mucus) is a classic sign of intussusception and its return suggests recurrence.",
+  "xa": "عودة البراز الشبيه بالجيلي الأحمر تدل على رجوع الانغلاف (intussusception)."
+ },
+ "20711": {
+  "x": "A mild low-grade fever is a common, expected response after surgery; severe vomiting or cyanosis are abnormal and need reporting.",
+  "xa": "الحرارة الخفيفة بعد عملية البواب متوقعة وطبيعية."
+ },
+ "20712": {
+  "x": "Stopping antibiotics when the child feels better is wrong; the full course must be completed to clear the infection and prevent resistance.",
+  "xa": "لازم يكمل الطفل كورس المضاد الحيوي كامل حتى لو تحسن."
+ },
+ "20713": {
+  "x": "Hemorrhage is the most dangerous complication after tonsillectomy, especially in the first 24 hours and again around days 5–10 when the scab separates.",
+  "xa": "أخطر مضاعفة بعد عملية اللوز هي النزيف (hemorrhage)."
+ },
+ "20714": {
+  "x": "Prone or side-lying allows blood and secretions to drain out of the mouth and prevents aspiration until the child is fully awake.",
+  "xa": "نضع الطفل على بطنه أو جنبه بعد عملية اللوز لمنع الشفط (aspiration)."
+ },
+ "20715": {
+  "x": "Ear pain after tonsillectomy is usually referred pain through shared nerves (glossopharyngeal/vagus) and is common and expected.",
+  "xa": "ألم الأذن بعد عملية اللوز ألم منتقل (referred pain) وهو شائع."
+ },
+ "20716": {
+  "x": "Fever with warmth and tenderness along the shunt tract indicates shunt infection, a serious complication most common in the first months after insertion.",
+  "xa": "الحرارة والألم والاحمرار على مسار الصمام (VP shunt) تدل على التهاب."
+ },
+ "20717": {
+  "x": "Side-lying lets blood drain out of the mouth and protects the airway; then the surgeon is notified. Coughing and cold drinks may worsen bleeding.",
+  "xa": "إذا نزف الطفل بعد عملية اللوز نضعه على جنبه ونبلغ الطبيب."
+ },
+ "20718": {
+  "x": "Clear, non-acidic fluids such as apple juice are soothing; citrus juices (orange, pineapple) irritate the throat.",
+  "xa": "بعد عملية اللوز نعطي سوائل غير حمضية مثل عصير التفاح."
+ },
+ "20719": {
+  "x": "An actively vomiting post-tonsillectomy child should be turned side-lying so blood drains out and is not aspirated; supine and Fowler's raise aspiration risk.",
+  "xa": "إذا تقيأ الطفل دم بعد عملية اللوز نضعه على جنبه (side-lying).",
+  "a": 2
+ },
+ "20720": {
+  "x": "Before Hirschsprung surgery the bowel is cleansed with repeated isotonic saline enemas; tap water is avoided because it can cause water intoxication.",
+  "xa": "قبل عملية هيرشسبرونغ نسوي حقنة شرجية بمحلول ملحي (normal saline) وليس ماء عادي.",
+  "o": [
+   "Repeated isotonic (normal saline) enemas",
+   "Restrict all fluids",
+   "Force oral feeding",
+   "Bed rest only"
+  ]
+ },
+ "20721": {
+  "x": "Preoperative care includes bowel cleansing with isotonic saline enemas (plus fluids and antibiotics as ordered); plain water enemas risk water intoxication.",
+  "xa": "تحضير هيرشسبرونغ للعملية يكون بحقن شرجية بمحلول ملحي (saline enemas).",
+  "o": [
+   "IV fluids only",
+   "Isotonic (normal saline) enemas",
+   "Surgery immediately without prep",
+   "Oral antibiotics only"
+  ]
+ },
+ "20722": {
+  "x": "Hirschsprung disease is confirmed by rectal biopsy showing absence of ganglion cells in the affected bowel.",
+  "xa": "يتأكد تشخيص هيرشسبرونغ بخزعة المستقيم (rectal biopsy)."
+ },
+ "20723": {
+  "x": "Bowel preparation with enemas is the key preoperative step to empty the colon before Hirschsprung surgery.",
+  "xa": "أهم تحضير قبل عملية هيرشسبرونغ هو الحقن الشرجية لتنظيف الأمعاء."
+ },
+ "20726": {
+  "x": "Wilms tumor can secrete renin and cause hypertension, so blood pressure is closely monitored; the abdomen must never be palpated.",
+  "xa": "في ورم ويلمز (Wilms tumor) نراقب ضغط الدم ولا نلمس البطن."
+ },
+ "20727": {
+  "x": "Fever, redness and swelling around the shunt site point to shunt infection rather than mechanical malfunction.",
+  "xa": "الحرارة والاحمرار والتورم حول الصمام تدل على التهاب الصمام (shunt infection)."
+ },
+ "20728": {
+  "x": "Rising ICP in a child with a VP shunt most often means the shunt is obstructed and CSF is not draining.",
+  "xa": "ارتفاع ضغط الدماغ (ICP) مع وجود صمام يعني غالباً انسداد الصمام."
+ },
+ "20729": {
+  "x": "Vomiting and papilledema are signs of increased ICP, which in a shunted child suggests shunt blockage first.",
+  "xa": "القيء وتورم العصب البصري (papilledema) يدلان على انسداد الصمام."
+ },
+ "20731": {
+  "x": "The priority for a fracture is immobilizing the limb and checking neurovascular status (pulse, color, sensation, movement) to prevent compartment syndrome; elevation and ice are supportive.",
+  "xa": "أهم تدخل للكسر هو تثبيت الطرف ومراقبة الدورة الدموية والأعصاب (neurovascular).",
+  "a": 1
+ },
+ "20732": {
+  "x": "Children cope better when procedures are explained to them honestly in simple, age-appropriate words, not medical jargon.",
+  "xa": "نشرح الإجراء للطفل بكلمات بسيطة تناسب عمره."
+ },
+ "20737": {
+  "x": "Nutrition is the priority because the cleft prevents effective sucking, putting the infant at risk of poor weight gain and aspiration.",
+  "xa": "الأولوية في شق الشفة والحلق هي التغذية (nutrition)."
+ },
+ "20738": {
+  "x": "Cleft lip and palate commonly causes speech and language delay because the palate is needed to form sounds; frequent ear infections add to it.",
+  "xa": "شق الشفة والحلق يسبب تأخر الكلام واللغة."
+ },
+ "20739": {
+  "x": "Repair is timed before speech develops so the child learns normal speech sounds; delaying it leads to speech problems.",
+  "xa": "إصلاح الشق يكون قبل بداية الكلام."
+ },
+ "20741": {
+  "x": "Cleft lip is usually repaired early, around 2–3 months (rule of 10s: about 10 weeks, 10 lb, Hb 10 g/dL), to help feeding and bonding.",
+  "xa": "إصلاح شق الشفة يكون تقريباً بعمر 2–3 شهور.",
+  "a": 0
+ },
+ "20742": {
+  "x": "Cleft palate disturbs Eustachian tube function, leading to recurrent otitis media and hearing loss.",
+  "xa": "شق الحلق يزيد التهابات الأذن ومشاكل السمع."
+ },
+ "20743": {
+  "x": "Cleft palate is usually repaired between 6 and 12 months, before speech develops.",
+  "xa": "إصلاح شق الحلق يكون بين 6–12 شهر قبل الكلام."
+ },
+ "20744": {
+  "x": "Elbow restraints stop the child from putting hands or objects in the mouth and disrupting the palate repair.",
+  "xa": "بعد إصلاح شق الحلق نستخدم مثبتات الكوع (elbow restraints)."
+ },
+ "20745": {
+  "x": "Cerebral edema after craniotomy is reduced with osmotic diuretics such as mannitol (corticosteroids like dexamethasone may also be used).",
+  "xa": "لعلاج وذمة الدماغ بعد فتح الجمجمة نعطي مدر بول مثل المانيتول (mannitol)."
+ },
+ "20746": {
+  "x": "Esophageal atresia with TEF presents with the 3 Cs: choking, coughing and cyanosis with feeding, plus excessive drooling.",
+  "xa": "علامات TEF: كحة واختناق وزرقة أثناء الرضاعة."
+ },
+ "20747": {
+  "x": "In an infant with hydrocephalus and a shunt, measuring head circumference detects shunt malfunction and rising ICP.",
+  "xa": "نقيس محيط الرأس (head circumference) للطفل اللي عنده صمام."
+ },
+ "20748": {
+  "x": "After shunt surgery the priority is watching for shunt obstruction and increased ICP (irritability, vomiting, bulging fontanel, high-pitched cry).",
+  "xa": "بعد عملية الصمام نراقب علامات الانسداد وارتفاع ضغط الدماغ."
+ },
+ "20749": {
+  "x": "Some yellowish discharge can be part of normal healing; the site should be cleaned gently and watched for signs of infection.",
+  "xa": "الإفراز الأصفر الخفيف ننظفه بلطف ونراقبه."
+ },
+ "20750": {
+  "x": "Intussusception causes sudden colicky pain, making the child cry and draw the knees up to the chest.",
+  "xa": "طفل الانغلاف يبكي فجأة ويضم ركبه على بطنه."
+ },
+ "20751": {
+  "x": "Intussusception causes severe intermittent abdominal pain, so pain assessment and management is the main nursing priority among the options.",
+  "xa": "الأولوية في الانغلاف هي تقييم الألم وعلاجه."
+ },
+ "20752": {
+  "x": "Classic intussusception features are colicky pain with knees drawn up and red currant jelly stool.",
+  "xa": "الانغلاف يسبب براز جيلي أحمر (currant jelly) وضم الركب للبطن."
+ },
+ "20753": {
+  "x": "Ultrasound is the preferred first-line test for intussusception, showing a target sign; it is fast and radiation-free.",
+  "xa": "التشخيص المفضل للانغلاف هو السونار (ultrasound)."
+ },
+ "20754": {
+  "x": "Ongoing currant jelly stool after reduction means the bowel is still telescoped, so surgery may be needed; a normal brown stool signals success.",
+  "xa": "استمرار البراز الجيلي بعد العلاج يعني فشل العلاج."
+ },
+ "20755": {
+  "x": "An olive-shaped mass in the right upper abdomen is characteristic of the hypertrophied pylorus in pyloric stenosis.",
+  "xa": "في تضيق البواب نحس بكتلة شكلها زيتونة (olive-shaped)."
+ },
+ "20756": {
+  "x": "Palpation reveals a firm olive-shaped mass; a sausage-shaped mass suggests intussusception.",
+  "xa": "كتلة زيتونية = تضيق البواب، كتلة نقانق = انغلاف."
+ },
+ "20757": {
+  "x": "Once fluids and electrolytes are corrected, the definitive treatment is pyloromyotomy.",
+  "xa": "بعد تعويض السوائل العلاج هو عملية شق عضلة البواب (pyloromyotomy)."
+ },
+ "20758": {
+  "x": "After rehydration and electrolyte correction, surgical pyloromyotomy is performed to relieve the obstruction.",
+  "xa": "العلاج النهائي لتضيق البواب هو pyloromyotomy."
+ },
+ "20759": {
+  "x": "Vomiting causes dehydration and metabolic alkalosis, which must be corrected before the child is safe for surgery.",
+  "xa": "أول خطوة في تضيق البواب هي تصحيح السوائل والأملاح."
+ },
+ "20760": {
+  "x": "Pyloric stenosis causes projectile, non-bilious vomiting because the blockage is above the bile duct entry.",
+  "xa": "تضيق البواب يسبب قيء قذفي بدون صفراء."
+ },
+ "20762": {
+  "x": "An NG tube decompresses the stomach, relieving distension and vomiting before surgery.",
+  "xa": "أنبوب الأنف المعدي (NG tube) لتفريغ المعدة ومنع القيء."
+ },
+ "20763": {
+  "x": "Red currant jelly stool (blood and mucus) is a hallmark of intussusception.",
+  "xa": "البراز الجيلي الأحمر علامة الانغلاف (intussusception)."
+ },
+ "20765": {
+  "x": "Preoperatively the infant is kept NPO with the head elevated (and the pouch suctioned) to prevent aspiration of secretions and gastric reflux.",
+  "xa": "قبل عملية TEF: صيام (NPO) ورفع الرأس."
+ },
+ "20766": {
+  "x": "Elevating the head and continuous suction of the blind esophageal pouch are the priority to prevent aspiration; oral feeding and supine position are dangerous.",
+  "xa": "الأولوية قبل عملية TEF رفع الرأس وشفط الإفرازات لمنع الشفط.",
+  "a": 0,
+  "o": [
+   "Elevate the head of the bed and continuously suction the upper pouch",
+   "Oral feeding",
+   "Sedatives",
+   "Antibiotic therapy"
+  ]
+ },
+ "20767": {
+  "x": "Cyanosis in TEF is usually due to secretions in the airway, so suctioning to clear it is the priority.",
+  "xa": "إذا ازرق طفل TEF نشفط مجرى الهواء فوراً."
+ },
+ "20768": {
+  "x": "Delayed cleft repair interferes with forming speech sounds, causing speech and language difficulty; cognition is not affected.",
+  "xa": "تأخير إصلاح الشق يسبب صعوبة في الكلام واللغة.",
+  "o": [
+   "Speech and language difficulty",
+   "Cognitive impairment",
+   "Visual impairment",
+   "Excessive weight gain"
+  ]
+ },
+ "20769": {
+  "x": "The palate is needed for normal speech, so delayed repair leads to speech and language problems.",
+  "xa": "تأخير عملية شق الحلق يسبب مشاكل في الكلام."
+ },
+ "20770": {
+  "x": "When parents disagree, the procedure (if not an emergency) should not proceed; the nurse holds it and reports the conflict to the surgeon and management.",
+  "xa": "إذا رفض أحد الوالدين العملية نوقفها ونبلغ الطبيب والإدارة."
+ },
+ "20771": {
+  "x": "Myelomeningocele is the most severe and most common type, where the meninges, CSF and spinal cord protrude through the defect; meningocele contains no nerve tissue.",
+  "xa": "القيلة السحائية النخاعية (myelomeningocele) فيها الحبل الشوكي مع السحايا.",
+  "q": "Which type of spina bifida involves protrusion of the meninges, cerebrospinal fluid and spinal cord through the vertebral defect?"
+ },
+ "20772": {
+  "x": "Palpating a Wilms tumor can rupture the capsule and spread cancer cells, so a 'Do not palpate abdomen' sign is posted.",
+  "xa": "في ورم ويلمز نعلق لوحة: لا تلمس البطن."
+ },
+ "20773": {
+  "x": "Holding the infant upright lets gravity keep milk away from the nasal cavity and airway, reducing aspiration.",
+  "xa": "نرضع طفل شق الحلق وهو بوضعية قائمة (upright)."
+ },
+ "20774": {
+  "x": "Cleft lip is repaired early, but the palate is usually closed around 12 months, before speech develops, so full repair is completed after about 1 year.",
+  "xa": "إصلاح شق الحلق يكون تقريباً بعد عمر سنة قبل الكلام."
+ },
+ "20775": {
+  "x": "Feeding upright reduces milk flow into the nose and prevents aspiration; special nipples or feeders help.",
+  "xa": "طفل شق الشفة والحلق نرضعه وهو قاعد (upright)."
+ },
+ "20776": {
+  "x": "Cleft lip is typically repaired around 2–3 months once the baby meets weight and health criteria (rule of 10s).",
+  "xa": "إصلاح شق الشفة يكون بعمر 2–3 شهور تقريباً."
+ },
+ "20777": {
+  "x": "Cleft lip repair is usually done around 2–3 months of age to support feeding, appearance and bonding.",
+  "xa": "عملية شق الشفة عادة بعمر 2–3 شهور.",
+  "o": [
+   "Immediate repair is done within the first 24 hours of life",
+   "Surgical repair is typically performed around 2 to 3 months of age",
+   "Repair must be delayed until 5 years of age",
+   "Cleft lip repair is only performed during adolescence"
+  ]
+ },
+ "20778": {
+  "x": "Projectile non-bilious vomiting after feeds is the classic sign of pyloric stenosis.",
+  "xa": "العلامة الأساسية لتضيق البواب هي القيء القذفي."
+ },
+ "20779": {
+  "x": "Feeding is the main challenge with cleft palate, so teaching proper feeding techniques (upright, special nipple, frequent burping) is the priority.",
+  "xa": "أهم تعليم لأم طفل شق الحلق هو طريقة الرضاعة.",
+  "o": [
+   "Positioning techniques",
+   "Feeding techniques",
+   "Breathing exercises",
+   "Wound care"
+  ]
+ },
+ "20780": {
+  "x": "The barrier opening should be just slightly larger than the stoma and centered, protecting skin without constricting the stoma.",
+  "xa": "فتحة لاصق الكيس تكون أكبر قليلاً من الفتحة (stoma) وفي الوسط."
+ },
+ "20781": {
+  "x": "Offering a concrete way to check on her child addresses the cause of her distress; false reassurance and dismissing feelings are non-therapeutic.",
+  "xa": "نساعد الأم تتطمن على طفلها بالاتصال بدل الطمأنة الكاذبة."
+ },
+ "20782": {
+  "x": "Weight loss is the most reliable indicator of fluid deficit in infants; daily weights track hydration.",
+  "xa": "نقص الوزن أفضل مؤشر على الجفاف عند الرضيع."
+ },
+ "20783": {
+  "x": "Protecting the lip suture line (no rubbing, no prone position, avoid crying and hard objects) is the key discharge teaching.",
+  "xa": "بعد إصلاح شق الشفة أهم شي حماية مكان الغرز."
+ },
+ "20784": {
+  "x": "Small amounts of discharge may be normal, but increasing discharge with redness, swelling or fever suggests infection and needs medical review.",
+  "xa": "إذا زاد الإفراز مع احمرار أو حرارة تتصل الأم بالطبيب."
+ },
+ "20785": {
+  "x": "After palate repair, utensils such as spoons, straws and pacifiers are kept out of the mouth because they can damage the suture line; a cup is used.",
+  "xa": "بعد إصلاح شق الحلق لا نستخدم الملعقة أو الشفاط، نستخدم الكوب."
+ },
+ "20786": {
+  "x": "Prolonged crying puts tension on the lip repair, so the infant should be comforted and crying minimized.",
+  "xa": "نتجنب بكاء الطفل الطويل لأنه يضغط على غرز الشفة.",
+  "o": [
+   "Letting the infant cry for long periods",
+   "Feeding in an upright position",
+   "Surgical repair",
+   "Burping frequently during feeds"
+  ]
+ },
+ "20787": {
+  "x": "Blood in the stool of a young formula-fed infant is most often due to cow's milk protein allergy (allergic proctocolitis).",
+  "xa": "الدم في براز الرضيع غالباً بسبب حساسية بروتين حليب البقر."
+ },
+ "20788": {
+  "x": "Milk escaping through the nose during feeding indicates an opening between the mouth and nasal cavity, i.e. cleft palate.",
+  "xa": "خروج الحليب من الأنف أثناء الرضاعة يدل على شق الحلق (cleft palate)."
+ },
+ "20789": {
+  "x": "Honest, simple, age-appropriate explanation before surgery reduces fear and builds trust; lying or hiding it increases anxiety.",
+  "xa": "نشرح للطفل العملية بصدق وبكلمات بسيطة."
+ },
+ "20790": {
+  "x": "Local anesthesia only numbs a small area and does not affect thinking, so her belief shows she misunderstood the teaching.",
+  "xa": "التخدير الموضعي ما يأثر على التفكير، فالأم فهمت غلط."
+ }
+}
