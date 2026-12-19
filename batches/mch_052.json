@@ -1,0 +1,449 @@
+{
+ "19749": {
+  "x": "When rectal measurement is not used, the tympanic route is quick, accurate and well tolerated in children; oral readings need a cooperative older child and axillary readings are less accurate.",
+  "xa": "عند عدم استخدام الشرج، قياس الحرارة من الأذن (Tympanic) سريع ودقيق للطفل."
+ },
+ "19750": {
+  "x": "A generalized rash of fluid-filled vesicles appearing in crops is typical of chickenpox; measles and rubella cause maculopapular rashes and scarlet fever causes a sandpaper rash.",
+  "xa": "الطفح الذي فيه فقاعات مائية هو جدري الماء (Varicella)."
+ },
+ "19751": {
+  "x": "In hydrocephalus, blurred vision results from rising intracranial pressure pressing on the optic nerve (papilledema) and must be reported promptly.",
+  "xa": "تشوش الرؤية مع استسقاء الرأس علامة على ارتفاع الضغط داخل الجمجمة (ICP)."
+ },
+ "19752": {
+  "a": 3,
+  "x": "Children's bones heal faster than adults'; in later childhood (about 6–12 years) a fracture usually heals in roughly 6–8 weeks, so 8 weeks is the best choice.",
+  "xa": "عظام الطفل في عمر 9 سنوات تلتئم تقريباً خلال 6–8 أسابيع."
+ },
+ "19753": {
+  "a": 0,
+  "q": "Both parents are carriers of sickle cell trait (HbAS). What is the chance their child will have sickle cell anemia?",
+  "x": "Sickle cell anemia is autosomal recessive; when both parents are carriers, each pregnancy has a 25% chance of an affected child, 50% chance of a carrier and 25% chance of an unaffected child.",
+  "xa": "إذا كان الأب والأم حاملين للمرض (Carriers) فاحتمال إصابة الطفل 25%."
+ },
+ "19754": {
+  "x": "If both parents are homozygous HbSS, each can only pass the sickle gene, so every child (100%) will have sickle cell disease.",
+  "xa": "إذا كان الأبوان مصابين (HbSS) فكل الأطفال مصابون 100%."
+ },
+ "19757": {
+  "x": "A breech presentation at term is most safely delivered by cesarean section, which avoids head entrapment and cord prolapse; oxytocin and vaginal delivery increase risk.",
+  "xa": "الطفل المقعدي (Breech) الأفضل له الولادة القيصرية (CS)."
+ },
+ "19758": {
+  "x": "Normal capillary refill in children is 2 seconds or less; a longer time suggests poor perfusion or dehydration.",
+  "xa": "إعادة امتلاء الشعيرات الطبيعي عند الطفل ≤ 2 ثانية."
+ },
+ "19759": {
+  "o": [
+   "Support breathing and give naloxone (Narcan) as ordered",
+   "Give midazolam",
+   "Document and monitor",
+   "Notify physician"
+  ],
+  "x": "Cyanosis with slowed breathing after morphine signals opioid respiratory depression, so the first action is to support the airway/breathing and give the opioid antagonist naloxone; midazolam would worsen depression and documenting or calling first delays care.",
+  "xa": "هبوط التنفس بعد المورفين علاجه الفوري دعم التنفس وإعطاء النالوكسون (Naloxone)."
+ },
+ "19760": {
+  "q": "A 2-year-old child has acute otitis media. Which sign observed by the nurse supports the diagnosis?",
+  "o": [
+   "Otorrhea",
+   "Rolls head from side to side",
+   "Diarrhea",
+   "Skin dryness"
+  ],
+  "x": "Toddlers who cannot describe ear pain show it by rolling the head side to side, pulling or rubbing the ear and irritability; otorrhea appears only if the eardrum perforates.",
+  "xa": "الطفل الصغير المصاب بالتهاب الأذن الوسطى يحرك رأسه يميناً ويساراً ويشد أذنه."
+ },
+ "19762": {
+  "x": "A heart rate of about 120 beats/min is within the normal range for a young child, so a drop from 160 to 120 shows improvement and needs no intervention.",
+  "xa": "نبض 120 طبيعي للطفل، فالانخفاض من 160 إلى 120 يعني تحسن."
+ },
+ "19763": {
+  "q": "How should pain be measured in a 7-year-old child?",
+  "o": [
+   "FLACC scale",
+   "Wong-Baker FACES scale",
+   "Numeric rating scale",
+   "CRIES scale"
+  ],
+  "x": "The Wong-Baker FACES scale suits children about 3–7 years who can point to a face; FLACC is for nonverbal children, CRIES for neonates, and numeric scales for older children who understand numbers.",
+  "xa": "لقياس الألم عند طفل 7 سنوات نستخدم مقياس الوجوه (Wong-Baker FACES)."
+ },
+ "19766": {
+  "x": "Eye drops are instilled into the lower conjunctival sac (by pulling down the lower lid), never directly onto the cornea.",
+  "xa": "قطرة العين توضع في الكيس الملتحمي السفلي (Conjunctival sac)."
+ },
+ "19767": {
+  "o": [
+   "Sweet fruity (acetone) smell",
+   "Ammonia smell",
+   "Metallic smell",
+   "No specific smell"
+  ],
+  "x": "Severe hyperglycemia with ketoacidosis produces ketones that give the breath a sweet, fruity acetone odor; ammonia odor suggests liver or kidney failure.",
+  "xa": "رائحة النفس الفواكهية (Fruity) علامة الحماض الكيتوني السكري (DKA)."
+ },
+ "19768": {
+  "x": "First-line treatment of hyperthyroidism in children is an antithyroid drug such as methimazole; radioactive iodine and thyroidectomy are reserved for failure of medical therapy.",
+  "xa": "أول علاج لفرط الغدة الدرقية عند الطفل هو دواء Methimazole."
+ },
+ "19769": {
+  "a": 1,
+  "q": "A child under 2 years old has diarrhea and is treated at home with ORS (WHO Plan A: 50–100 ml after each loose stool). About how much ORS is needed per day?",
+  "x": "WHO Plan A gives a child under 2 years 50–100 ml of ORS after each loose stool, which is about 500 ml per day (about 1000 ml/day for ages 2–10).",
+  "xa": "الطفل أقل من سنتين المصاب بالإسهال يحتاج تقريباً 500 مل محلول ORS يومياً."
+ },
+ "19770": {
+  "x": "Increased metabolism in hyperthyroidism causes a large appetite with continued weight loss, along with heat intolerance and nervousness; hypothyroidism and Cushing syndrome cause weight gain.",
+  "xa": "شهية كبيرة مع نقص الوزن تدل على فرط نشاط الغدة الدرقية (Hyperthyroidism)."
+ },
+ "19771": {
+  "x": "In an unconscious child with head trauma, airway comes first; open it with a jaw thrust while keeping the cervical spine in line, then assess neurological status and arrange imaging.",
+  "xa": "الطفل الفاقد للوعي بعد إصابة الرأس: أولاً تأمين مجرى التنفس (Airway) مع حماية الرقبة."
+ },
+ "19772": {
+  "o": [
+   "Tell him to play basketball",
+   "Encourage regular exercise such as swimming, with the reliever inhaler before activity if prescribed",
+   "Avoid all physical activities",
+   "Stay indoors always"
+  ],
+  "x": "Children with asthma should stay active; swimming (warm, humid air) is well tolerated and pre-exercise bronchodilator use prevents attacks, while avoiding activity or staying indoors is unnecessary.",
+  "xa": "الطفل المصاب بالربو يُشجع على الرياضة مثل السباحة مع استخدام البخاخ قبلها."
+ },
+ "19773": {
+  "q": "In a child, nasal flaring is a sign of:",
+  "o": [
+   "Pneumonia only",
+   "Asthma only",
+   "Respiratory distress (increased work of breathing)",
+   "Bronchiolitis only"
+  ],
+  "x": "Nasal flaring is a nonspecific sign of increased work of breathing that can occur with any cause of respiratory distress, including pneumonia, asthma and bronchiolitis.",
+  "xa": "اتساع فتحتي الأنف (Nasal flaring) علامة على ضيق التنفس عند الطفل."
+ },
+ "19774": {
+  "x": "Involving parents in care such as holding and diapering promotes bonding and reduces stress for both child and parents; restricting contact is harmful.",
+  "xa": "نشجع الأهل على المشاركة في رعاية الطفل في العناية المركزة مثل الحمل وتغيير الحفاض."
+ },
+ "19775": {
+  "x": "Used insulin needles must go uncapped directly into a sharps container to prevent needlestick injuries; recapping is unsafe.",
+  "xa": "إبرة الأنسولين بعد الاستخدام توضع مباشرة في صندوق الأدوات الحادة (Sharps container)."
+ },
+ "19776": {
+  "o": [
+   "Acute otitis media",
+   "Otitis media with effusion",
+   "Mastoiditis",
+   "Sinusitis"
+  ],
+  "x": "Irritability, crying and rolling the head side to side are classic signs of ear pain from acute otitis media in young children; otitis media with effusion is usually painless.",
+  "xa": "الطفل العصبي الذي يبكي ويحرك رأسه يميناً ويساراً غالباً عنده التهاب الأذن الوسطى الحاد."
+ },
+ "19777": {
+  "x": "School-age children around 7 years can reliably use the Wong-Baker FACES scale; behavioral scales are for nonverbal children.",
+  "xa": "الطفل من 7 سنوات يُقيّم ألمه بمقياس الوجوه (Wong-Baker)."
+ },
+ "19778": {
+  "x": "A 10-year-old can learn to self-inject insulin with supervision, so the nurse should teach correct injection technique.",
+  "xa": "الطفل في عمر 10 سنوات يمكن تعليمه حقن الأنسولين بنفسه."
+ },
+ "19782": {
+  "o": [
+   "Use it before exercise or when wheezing starts",
+   "Give snack before use",
+   "Use only when sleeping",
+   "Avoid physical activity"
+  ],
+  "x": "Albuterol is a short-acting reliever used at the onset of wheezing or before exercise to prevent bronchospasm; it does not require food and activity should not be avoided.",
+  "xa": "بخاخ الألبوتيرول (Albuterol) يستخدم عند الأزيز أو قبل الرياضة."
+ },
+ "19783": {
+  "x": "Holliday-Segar: 10 kg × 100 = 1000 ml, plus 10 kg × 50 = 500 ml, plus 5 kg × 20 = 100 ml, total 1600 ml per day.",
+  "xa": "طفل وزنه 25 كجم يحتاج 1000+500+100 = 1600 مل سوائل يومياً."
+ },
+ "19784": {
+  "q": "A child with 3 episodes of vomiting and diarrhea has decreased tears. What degree of dehydration is this?",
+  "o": [
+   "Mild dehydration",
+   "Moderate dehydration",
+   "Severe hypertonic dehydration",
+   "No dehydration"
+  ],
+  "x": "Decreased tears with dry mucosa indicate moderate dehydration; mild dehydration keeps tears normal, while severe dehydration shows absent tears, lethargy and poor perfusion.",
+  "xa": "قلة الدموع عند الطفل المصاب بالإسهال والقيء تدل على جفاف متوسط (Moderate)."
+ },
+ "19785": {
+  "x": "Children with ADHD benefit from structured, suitable physical activities that channel their energy; punishment, isolation and restriction worsen behavior.",
+  "xa": "الطفل المصاب بفرط الحركة (ADHD) نوفر له أنشطة بدنية مناسبة."
+ },
+ "19787": {
+  "x": "HIV spreads through blood, so razors and toothbrushes must not be shared; casual contact is safe and the child can attend school without isolation.",
+  "xa": "طفل الإيدز (HIV) لا يشارك فرشاة الأسنان أو الشفرات، ويذهب للمدرسة عادي."
+ },
+ "19789": {
+  "x": "Marasmus is severe deficiency of both calories and protein causing wasting; kwashiorkor is protein deficiency with relatively adequate calories.",
+  "xa": "المراسموس (Marasmus) نقص في البروتين والسعرات معاً."
+ },
+ "19790": {
+  "x": "Tachypnea and tachycardia indicate respiratory distress; sitting upright lowers the diaphragm and eases breathing, while supine and Trendelenburg worsen it.",
+  "xa": "الطفل الذي يعاني من سرعة التنفس يوضع في وضع الجلوس (Upright)."
+ },
+ "19791": {
+  "x": "Knee-chest (squatting) position during a hypercyanotic 'tet' spell raises systemic vascular resistance, pushing more blood to the lungs and reducing cyanosis.",
+  "xa": "نوبة الزرقة في رباعية فالو (TOF) نضع الطفل في وضع الركبة للصدر (Knee-chest)."
+ },
+ "19792": {
+  "x": "Exercise lowers blood glucose, so a diabetic child should eat a carbohydrate snack before sports to prevent hypoglycemia.",
+  "xa": "الطفل السكري يأكل وجبة خفيفة قبل الرياضة لتجنب هبوط السكر."
+ },
+ "19796": {
+  "o": [
+   "Rib fracture",
+   "Pulmonary contusion",
+   "Cardiac tamponade",
+   "Pneumothorax"
+  ],
+  "x": "A child's flexible chest wall transmits force to the lungs without breaking ribs, so pulmonary contusion is the most common injury after blunt chest trauma.",
+  "xa": "أشهر إصابة عند الطفل بعد ضربة على الصدر هي كدمة الرئة (Pulmonary contusion)."
+ },
+ "19799": {
+  "a": 1,
+  "x": "Cyanosis means poor oxygenation, so the nurse should give oxygen first and then assess the cause; an NG tube does not treat hypoxia and CPR is only for absent breathing or pulse.",
+  "xa": "الطفل المزرق (Cyanosis) نعطيه أكسجين أولاً."
+ },
+ "19800": {
+  "x": "Vitamin D is made in the skin by sunlight and is needed for calcium absorption and tooth and bone development, so increased sun exposure is advised.",
+  "xa": "نقص فيتامين د (Vitamin D) ننصح بالتعرض لأشعة الشمس."
+ },
+ "19802": {
+  "x": "Insulin needles are discarded in a puncture-resistant sharps container and never reused or thrown in the household trash.",
+  "xa": "إبرة الأنسولين تُرمى في صندوق الأدوات الحادة (Sharps container)."
+ },
+ "19804": {
+  "a": 2,
+  "x": "A tuft of hair, dimple or skin mark over the lower back is the classic sign of spina bifida occulta, which can cause neurological signs if the cord is tethered; meningocele and myelomeningocele show a visible sac.",
+  "xa": "خصلة شعر أسفل الظهر علامة السنسنة المشقوقة المخفية (Spina bifida occulta)."
+ },
+ "19807": {
+  "x": "Chickenpox lesions are concentrated on the trunk and back and also appear on the face and scalp, as itchy vesicles in different stages.",
+  "xa": "جدري الماء (Chickenpox) طفحه يكثر على الظهر والجذع والوجه."
+ },
+ "19808": {
+  "x": "Chickenpox commonly presents with a mild fever and an itchy rash concentrated on the trunk and face; a first exposure in a non-immune child typically causes it.",
+  "xa": "طفح على الوجه والجذع مع حرارة خفيفة يدل غالباً على جدري الماء (Chickenpox)."
+ },
+ "19809": {
+  "o": [
+   "History of influenza",
+   "Recent Streptococcus pharyngitis",
+   "Head trauma",
+   "Kidney infection"
+  ],
+  "x": "Rheumatic fever is an autoimmune reaction that follows group A beta-hemolytic streptococcal pharyngitis by about 2–6 weeks, so a recent strep throat is expected in the history.",
+  "xa": "الحمى الروماتيزمية تأتي بعد التهاب الحلق البكتيري (Strep throat)."
+ },
+ "19812": {
+  "x": "Before surgery the priority is keeping the sac intact to prevent rupture, CSF leak and infection (meningitis), so the nurse checks it frequently.",
+  "xa": "في السنسنة المشقوقة (Spina bifida) أهم شيء التأكد أن الكيس سليم (Intact)."
+ },
+ "19813": {
+  "o": [
+   "Airborne transmission",
+   "Direct contact with an infected person or shared combs and hats",
+   "Vector-borne transmission",
+   "Waterborne transmission"
+  ],
+  "x": "Tinea capitis is a fungal scalp infection spread by direct contact and by sharing combs, brushes, hats or pillows, so these items should not be shared.",
+  "xa": "فطريات فروة الرأس (Tinea capitis) تنتقل باللمس ومشاركة الأمشاط والقبعات."
+ },
+ "19814": {
+  "x": "Repeated transfusions in beta-thalassemia cause iron overload, so adherence to chelation therapy with deferoxamine is essential; iron supplements must be avoided.",
+  "xa": "طفل الثلاسيميا يلتزم بدواء إزالة الحديد Deferoxamine (Desferal)."
+ },
+ "19817": {
+  "q": "A child with congenital heart disease develops clubbing of the fingers. This manifestation is primarily a result of:",
+  "x": "Clubbing develops from chronic hypoxia in peripheral tissues, which is common in cyanotic congenital heart disease.",
+  "xa": "تعجر الأصابع (Clubbing) سببه نقص الأكسجين المزمن."
+ },
+ "19818": {
+  "x": "Spina bifida occulta is a hidden vertebral defect covered by skin, with no protruding sac, often marked only by a dimple or hair tuft.",
+  "xa": "السنسنة المشقوقة المخفية عيب في العمود الفقري مغطى بالجلد."
+ },
+ "19819": {
+  "x": "Nephrotic syndrome causes edema, so salt is limited, while protein is kept at a normal (moderate) level because high protein does not help and may stress the kidneys.",
+  "xa": "طفل المتلازمة الكلوية (Nephrotic) غذاؤه قليل الملح وبروتين معتدل."
+ },
+ "19820": {
+  "x": "After gastroenteritis, the mother must recognize signs of dehydration (fewer wet diapers, dry mouth, lethargy) and know when to seek care, because infants dehydrate quickly.",
+  "xa": "أهم تعليم للأم بعد النزلة المعوية: معرفة علامات الجفاف ومتى تراجع المستشفى."
+ },
+ "19821": {
+  "q": "A mother brings her 6-year-old child to the clinic. The child has a low-grade fever and a skin rash made of fluid-filled blisters. What is the most likely diagnosis?",
+  "x": "Low-grade fever with an itchy vesicular rash is typical of chickenpox; measles and rubella cause maculopapular rashes, and smallpox has been eradicated.",
+  "xa": "حرارة خفيفة مع فقاعات مائية على الجلد تدل على جدري الماء (Varicella)."
+ },
+ "19823": {
+  "x": "About half of children with Down syndrome have congenital heart defects, especially atrioventricular septal defect.",
+  "xa": "متلازمة داون مرتبطة بعيوب القلب الخلقية."
+ },
+ "19825": {
+  "x": "During an outbreak, keeping an unvaccinated or very young child away from crowds and sick people limits exposure; antibiotics do not prevent viral measles and routine vaccine is not given at 3 months.",
+  "xa": "وقت انتشار الحصبة نُبقي الطفل في البيت بعيداً عن العدوى."
+ },
+ "19826": {
+  "x": "Most soft murmurs in healthy, normally growing children are innocent (functional) and need no restriction; they do not mean heart disease or rheumatic fever.",
+  "xa": "معظم النفخات القلبية عند الأطفال الأصحاء بريئة (Innocent) وغير خطيرة."
+ },
+ "19827": {
+  "x": "Resonance over all lung fields is the normal percussion note of air-filled lungs; dullness would suggest consolidation or fluid.",
+  "xa": "صوت الرنين (Resonance) على الرئتين طبيعي."
+ },
+ "19828": {
+  "x": "Solid (pureed) foods are recommended at around 6 months alongside milk, when the infant has head control and the gut is mature.",
+  "xa": "نبدأ الأكل المهروس للرضيع عند عمر 6 أشهر تقريباً."
+ },
+ "19829": {
+  "x": "Pediatric chest compressions are delivered on the lower half of the sternum, avoiding the xiphoid, ribs and abdomen.",
+  "xa": "الضغط على الصدر في إنعاش الطفل يكون على عظمة القص (Sternum)."
+ },
+ "19830": {
+  "x": "In children under 3 the ear canal points upward, so the pinna is pulled down and back to straighten it; older children and adults need up and back.",
+  "xa": "قطرة الأذن للطفل أقل من 3 سنوات: نسحب الأذن للأسفل وللخلف."
+ },
+ "19831": {
+  "o": [
+   "0.5 inch",
+   "1 inch",
+   "1.5 inches (4 cm)",
+   "3 inches"
+  ],
+  "x": "Infant compressions should be at least one-third of chest depth, about 1.5 inches (4 cm); children need about 2 inches (5 cm).",
+  "xa": "عمق الضغط في إنعاش الرضيع حوالي 1.5 إنش (4 سم)."
+ },
+ "19833": {
+  "o": [
+   "1 cm",
+   "1.5 cm",
+   "2 cm",
+   "2.5 cm"
+  ],
+  "x": "During the first 6 months an infant grows about 2.5 cm (1 inch) in length each month, then about 1.25 cm per month until 12 months.",
+  "xa": "يزيد طول الرضيع حوالي 2.5 سم كل شهر في أول 6 أشهر."
+ },
+ "19835": {
+  "o": [
+   "Administer antibiotics as a primary intervention.",
+   "Encourage breastfeeding to promote bonding and immunity.",
+   "Discontinue antibiotics after a few days.",
+   "Stop breastfeeding and start infant formula."
+  ],
+  "x": "Where safe formula is available, as in Saudi Arabia, breastfeeding is avoided because HIV passes through breast milk, so formula feeding is recommended; antibiotics do not treat HIV.",
+  "xa": "إذا كان الرضيع أو الأم مصاب بالإيدز (HIV) نوقف الرضاعة الطبيعية ونستخدم الحليب الصناعي."
+ },
+ "19837": {
+  "x": "In infants under 1 year the short, fat neck makes the carotid hard to feel, so the brachial pulse on the inner upper arm is checked.",
+  "xa": "في الرضيع أقل من سنة نفحص النبض العضدي (Brachial)."
+ },
+ "19838": {
+  "x": "Right after the head is delivered, secretions are cleared (mouth first, then nose) so the baby can breathe and cry well once born; slapping and bathing are inappropriate.",
+  "xa": "بعد خروج رأس المولود نشفط الإفرازات من الفم ثم الأنف."
+ },
+ "19840": {
+  "a": 0,
+  "q": "What is the lowest possible Glasgow Coma Scale (GCS) score in a pediatric trauma patient?",
+  "x": "Each GCS component has a minimum of 1 (eye 1, verbal 1, motor 1), so the lowest possible score is 3/15, indicating deep coma; 8 or less means severe injury.",
+  "xa": "أقل درجة في مقياس غلاسكو (GCS) هي 3 من 15."
+ },
+ "19842": {
+  "x": "Leaving the diaper off during sleep exposes the skin to air and keeps it dry, helping diaper rash heal; scented wipes can irritate the skin.",
+  "xa": "لعلاج التسلخات نترك الطفل بدون حفاض وقت النوم ليتعرض الجلد للهواء."
+ },
+ "19845": {
+  "o": [
+   "Use standard precautions and give antiretroviral therapy as prescribed",
+   "Stop breastfeeding",
+   "Give antibiotics",
+   "Isolate the child"
+  ],
+  "x": "A child with HIV needs standard precautions and adherence to antiretroviral therapy; isolation is not required and antibiotics do not treat the virus.",
+  "xa": "الطفل المصاب بالإيدز (HIV) نستخدم معه الاحتياطات القياسية (Standard precautions) وأدوية ARV."
+ },
+ "19847": {
+  "o": [
+   "0, 2, 4, 6 months",
+   "0, 2, 6 months",
+   "0, 1, 4 months",
+   "0, 1, 6 months"
+  ],
+  "a": 0,
+  "x": "In the Saudi schedule, hepatitis B vaccine is given at birth and then at 2, 4 and 6 months with the combined vaccines.",
+  "xa": "لقاح الكبد ب (Hepatitis B) في السعودية: عند الولادة ثم 2 و4 و6 أشهر."
+ },
+ "19849": {
+  "x": "Regular meals and snacks matched to insulin doses keep glucose steady and prevent hypoglycemia; skipping meals or extra insulin causes it.",
+  "xa": "نمنع هبوط السكر عند الطفل السكري بالأكل المنتظم."
+ },
+ "19851": {
+  "x": "Hand hygiene and up-to-date immunizations are the main measures to prevent infections that lead to sepsis; routine antibiotics cause resistance.",
+  "xa": "نقي الأطفال من التسمم الدموي (Sepsis) بغسل اليدين والتطعيمات."
+ },
+ "19852": {
+  "x": "Separation anxiety is reduced by keeping parents with the child through open or long visiting and consistent caregivers.",
+  "xa": "لتقليل قلق الانفصال عند الطفل المنوم نسمح للأهل بالزيارة لفترات طويلة."
+ },
+ "19853": {
+  "x": "Spina bifida occulta is usually invisible except for a skin sign over the lower spine such as a hair tuft, dimple or birthmark; there is no open sac.",
+  "xa": "السنسنة المخفية تظهر غالباً كخصلة شعر أسفل الظهر."
+ },
+ "19854": {
+  "x": "Spina bifida is usually detected prenatally by ultrasound, often after an elevated maternal serum alpha-fetoprotein (AFP).",
+  "xa": "تُشخص السنسنة المشقوقة أثناء الحمل بالأشعة الصوتية (Ultrasound)."
+ },
+ "19855": {
+  "x": "A 7-year-old can point to faces that show how they feel, so the Wong-Baker FACES scale is appropriate; FLACC is for infants and nonverbal children.",
+  "xa": "ألم الطفل ذي 7 سنوات يُقاس بمقياس الوجوه (Wong-Baker FACES)."
+ },
+ "19856": {
+  "a": 2,
+  "x": "Fractures in later childhood (about 6–12 years) usually heal in about 6–8 weeks; 2–5 weeks is typical only for infants and toddlers.",
+  "xa": "العظم عند طفل 9 سنوات يلتئم تقريباً في 6–8 أسابيع."
+ },
+ "19858": {
+  "x": "Chickenpox is contagious until all lesions have crusted over (usually about 5–7 days after the rash starts), so isolation continues until then.",
+  "xa": "عزل طفل جدري الماء يستمر حتى تجف كل الحبوب وتتقشر (Crusted)."
+ },
+ "19859": {
+  "x": "Head circumference increases about 2 cm per month from birth to 3 months, then about 1 cm per month from 4 to 6 months.",
+  "xa": "يزيد محيط رأس الرضيع حوالي 2 سم كل شهر من الولادة حتى 3 أشهر."
+ },
+ "19860": {
+  "a": 1,
+  "q": "Between 3 and 6 months of age, about how much does an infant's head circumference increase per month?",
+  "o": [
+   "0.5 cm",
+   "1 cm",
+   "2 cm",
+   "3 cm"
+  ],
+  "x": "Head circumference grows about 2 cm per month in months 0–3, about 1 cm per month in months 4–6, and about 0.5 cm per month from 6 to 12 months.",
+  "xa": "من 3 إلى 6 أشهر يزيد محيط الرأس حوالي 1 سم كل شهر."
+ },
+ "19861": {
+  "x": "An infant gains about 2.5 cm in length per month in the first 6 months, about 15 cm in total, which falls in the 10–15 cm range.",
+  "xa": "يزيد طول الرضيع حوالي 15 سم في أول 6 أشهر."
+ },
+ "19863": {
+  "x": "Daily full baths are not needed and can dry the skin; bathing about two to three times a week with warm water (and mild soap only if needed) is enough, while alkaline soap irritates the skin.",
+  "xa": "يكفي استحمام الرضيع مرتين في الأسبوع بماء دافئ."
+ },
+ "19864": {
+  "x": "The sac is covered with a sterile, moist, non-adherent saline dressing to keep it from drying, cracking and becoming infected until surgery.",
+  "xa": "كيس السنسنة المشقوقة يُغطى بشاش معقم مبلل بمحلول ملحي (Saline)."
+ },
+ "19865": {
+  "x": "For children over 3 years, as for adults, the pinna is pulled up and back to straighten the ear canal before instilling drops.",
+  "xa": "قطرة الأذن لطفل 10 سنوات: نسحب الأذن للأعلى وللخلف."
+ }
+}

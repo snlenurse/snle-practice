@@ -1,0 +1,394 @@
+{
+ "19983": {
+  "x": "Palpating a Wilms tumor can rupture the encapsulated mass and spread tumor cells, so the abdomen must not be palpated; a sign is often posted on the bed.",
+  "xa": "ممنوع جس البطن في ورم ويلمز (Wilms tumor) لتجنب انتشار الورم."
+ },
+ "19986": {
+  "q": "A mother is worried that her son took an unknown amount of children's chewable vitamins at an unknown time. In the ED, the child is alert and asymptomatic. What information should be directly stated to the physician?",
+  "x": "Iron is the dangerous ingredient in children's vitamins; iron poisoning can be fatal even when the child looks well early, so the physician must know the vitamins contain iron.",
+  "xa": "أهم معلومة للطبيب أن الفيتامينات فيها حديد (iron) لأن تسممه خطير."
+ },
+ "19987": {
+  "q": "The mother of a 14-year-old client receiving chemotherapy for leukemia calls the unit because her other child has chickenpox. Which action will the nurse anticipate next?",
+  "x": "An immunosuppressed child exposed to varicella needs varicella-zoster immune globulin (VZIG) promptly to prevent severe, disseminated infection.",
+  "xa": "الطفل المثبط مناعياً المعرض للجديري يُعطى VZIG."
+ },
+ "19988": {
+  "q": "The mother of a child with nephrotic syndrome asks why her child must be weighed each morning. The nurse's response should be based on the fact that this is important to determine the:",
+  "x": "Daily weight is the most sensitive indicator of fluid (water) retention and edema in nephrotic syndrome.",
+  "xa": "الوزن اليومي في المتلازمة الكلوية (nephrotic syndrome) لمتابعة احتباس السوائل."
+ },
+ "19989": {
+  "q": "A 3-month-old infant is admitted with a diagnosis of ventricular septal defect. The physical assessment for this infant would reveal:",
+  "x": "Blood shunting through a VSD produces a loud, harsh holosystolic murmur at the left sternal border.",
+  "xa": "ثقب البطين (VSD) يسبب نفخة قلبية خشنة (harsh murmur)."
+ },
+ "19990": {
+  "q": "As part of the treatment of a child with leukemia, the child is placed on reverse barrier (protective) isolation to:",
+  "x": "Leukemia and chemotherapy cause neutropenia, so protective isolation shields the child from infectious agents.",
+  "xa": "العزل العكسي يحمي طفل اللوكيميا من العدوى."
+ },
+ "19991": {
+  "q": "An 11-year-old girl with a history of asthma arrives at the primary health clinic with shortness of breath, audible wheezing, nasal flaring and mild lip cyanosis. Your immediate nursing action is to:",
+  "o": [
+   "Assess respiratory distress and peak expiratory flow rate",
+   "Take a blood sample to assess CO2 levels",
+   "Instruct the parents to take the child immediately to hospital",
+   "Sit the child comfortably and offer 2 puffs of Ventolin stat"
+  ],
+  "a": 3,
+  "x": "With wheezing, nasal flaring and cyanosis the child is in an acute attack, so the immediate action is upright positioning and a rapid-acting bronchodilator (salbutamol); peak flow testing would delay treatment and is unreliable in severe distress.",
+  "xa": "في نوبة الربو مع زرقة: أجلس الطفل وأعطه فنتولين (salbutamol) فوراً."
+ },
+ "19992": {
+  "q": "An 8-month-old infant is diagnosed with communicating hydrocephalus. The nurse notices that his intracranial pressure is increasing from which changes in his vital signs?",
+  "x": "Rising ICP produces Cushing's response: bradycardia, hypertension with widening pulse pressure, and temperature elevation from hypothalamic pressure.",
+  "xa": "ارتفاع الضغط داخل الجمجمة (ICP): بطء النبض وارتفاع الضغط والحرارة."
+ },
+ "19993": {
+  "q": "Whenever a child with thalassemia comes for blood transfusion, he is given deferoxamine (Desferal). The action of this drug is to:",
+  "x": "Deferoxamine is an iron-chelating agent that binds excess iron from repeated transfusions so it is excreted in urine.",
+  "xa": "الديسفرال (Desferal) يطرد الحديد الزائد من الجسم."
+ },
+ "19994": {
+  "q": "The charge nurse receives a call from the pediatrician wanting to admit an 8-year-old child with rubeola (measles). Which of the following is of most concern in deciding whether to admit the child to the unit?",
+  "x": "Measles is airborne and requires a negative-pressure (airborne infection isolation) room; without one the child cannot be safely admitted.",
+  "xa": "الحصبة (measles) تنتقل بالهواء وتحتاج غرفة ضغط سلبي (negative pressure)."
+ },
+ "19996": {
+  "q": "RSV is what type of infection?",
+  "o": [
+   "Viral",
+   "Bacterial",
+   "Fungal",
+   "Parasitic"
+  ],
+  "x": "Respiratory syncytial virus is a virus and is the leading cause of bronchiolitis in infants; it spreads by contact.",
+  "xa": "RSV عدوى فيروسية (viral) وتحتاج عزل تلامسي."
+ },
+ "19997": {
+  "x": "Raising side rails and removing nearby objects prevents falls and injury, which is a safety measure.",
+  "xa": "رفع حواجز السرير وإبعاد الأشياء من إجراءات السلامة (safety)."
+ },
+ "19998": {
+  "q": "Calculate the 24-hour maintenance fluid requirement for a 25-kg child (Holliday-Segar method).",
+  "x": "100 mL/kg for the first 10 kg (1000 mL) + 50 mL/kg for the next 10 kg (500 mL) + 20 mL/kg for the remaining 5 kg (100 mL) = 1600 mL/24 h.",
+  "xa": "سوائل طفل 25 كجم = 1000 + 500 + 100 = 1600 مل يومياً."
+ },
+ "19999": {
+  "q": "RhoGAM is most often given to a mother who is ___ and has an infant who is ___?",
+  "x": "RhoGAM is given to an Rh-negative mother who delivers an Rh-positive infant to prevent maternal sensitization (anti-D antibody formation).",
+  "xa": "الروجام (RhoGAM) للأم Rh سالب وطفلها Rh موجب."
+ },
+ "20000": {
+  "q": "Rotavirus vaccine schedule?",
+  "o": [
+   "At birth only",
+   "0, 2, 4 months",
+   "0, 1, 6 months",
+   "2, 4 months only"
+  ],
+  "a": 3,
+  "x": "Oral rotavirus vaccine (Rotarix) in the Saudi schedule is given at 2 and 4 months; it is never given at birth.",
+  "xa": "لقاح الروتا (Rotavirus) فموي بعمر شهرين و4 أشهر."
+ },
+ "20002": {
+  "q": "Parents of a child diagnosed with seizures should be instructed to:",
+  "x": "During a seizure the priority is to protect the child from injury; never restrain the child or put anything in the mouth.",
+  "xa": "أثناء التشنج: احمِ الطفل من الإصابة ولا تضع شيئاً في فمه."
+ },
+ "20003": {
+  "q": "Parents of a child with seizures should be taught to:",
+  "x": "Parents should move hard objects away, cushion the head and turn the child to the side; restraining or inserting objects can cause injury.",
+  "xa": "الأهم في التشنجات حماية الطفل من الإصابة (injury)."
+ },
+ "20004": {
+  "x": "A child's Eustachian tube is shorter, wider and more horizontal, letting pharyngeal secretions reach the middle ear and causing otitis media.",
+  "xa": "قناة استاكيوس القصيرة العريضة عند الطفل تسبب التهاب الأذن الوسطى (otitis media)."
+ },
+ "20006": {
+  "x": "Epiglottitis presents with the 4 Ds: drooling, dysphagia, dysphonia and distressed breathing; a barking cough suggests croup instead.",
+  "xa": "التهاب لسان المزمار (epiglottitis): سيلان لعاب وصعوبة بلع وضيق تنفس."
+ },
+ "20007": {
+  "x": "Malnutrition shows as dry hair, brittle nails, poor growth, fatigue, low weight and irritability; obesity and rapid growth are not signs of undernutrition.",
+  "xa": "سوء التغذية: شعر جاف وأظافر هشة وتأخر نمو ونقص وزن."
+ },
+ "20009": {
+  "x": "Spina bifida occulta is usually hidden, but the typical external clue is a tuft of hair (or dimple/lipoma) over the lower spine.",
+  "xa": "علامة الشوكة المشقوقة المخفية (occulta) خصلة شعر أسفل الظهر."
+ },
+ "20010": {
+  "x": "Kwashiorkor (protein deficiency) causes diarrhea, wasting and depigmented reddish hair, typically with edema; marasmus causes severe wasting without hair color change.",
+  "xa": "الكواشيوركور (Kwashiorkor) نقص بروتين مع شعر محمر وإسهال."
+ },
+ "20011": {
+  "q": "A child has sudden weight gain, feeding intolerance, and edema. Likely diagnosis?",
+  "x": "Sudden weight gain from fluid retention, edema and poor feeding (fatigue during feeds) are classic signs of congestive heart failure in infants.",
+  "xa": "زيادة الوزن المفاجئة والوذمة وصعوبة الرضاعة علامات فشل القلب (CHF)."
+ },
+ "20013": {
+  "a": 0,
+  "x": "A grand multipara (many pregnancies) is at high physical risk, such as postpartum hemorrhage, uterine atony, anemia and malpresentation, so physical health is the priority.",
+  "xa": "الأم كثيرة الولادة (grand multipara) الأولوية لصحتها الجسدية لخطر النزيف."
+ },
+ "20014": {
+  "q": "According to Maslow's hierarchy of needs, which nursing diagnosis has the lowest priority for a client admitted to the intensive care unit with congestive heart failure?",
+  "x": "Body image relates to self-esteem, a higher Maslow level, and is only a 'risk' diagnosis, so it has the lowest priority compared with airway and elimination needs.",
+  "xa": "حسب ماسلو أقل أولوية هي خطر اضطراب صورة الجسم (body image)."
+ },
+ "20015": {
+  "q": "Which prenatal test is most useful in diagnosing spina bifida?",
+  "x": "Elevated maternal serum alpha-fetoprotein (AFP) screens for open neural tube defects such as spina bifida.",
+  "xa": "ارتفاع AFP عند الأم يدل على عيب الأنبوب العصبي مثل spina bifida."
+ },
+ "20016": {
+  "x": "Spina bifida is incomplete closure of the vertebral arches, with or without protrusion of the spinal cord and meninges.",
+  "xa": "الشوكة المشقوقة هي عدم اكتمال انغلاق الفقرات والحبل الشوكي."
+ },
+ "20017": {
+  "x": "Spina bifida results from failure of the neural tube to close in early pregnancy, making it a neural tube defect.",
+  "xa": "الشوكة المشقوقة عيب في الأنبوب العصبي (neural tube defect)."
+ },
+ "20018": {
+  "x": "A tuft of hair over the lumbosacral area is the classic outward sign of spina bifida occulta.",
+  "xa": "خصلة الشعر أسفل الظهر علامة spina bifida occulta."
+ },
+ "20019": {
+  "x": "In spina bifida occulta the vertebral defect is hidden under intact skin with no protrusion of the cord or meninges.",
+  "xa": "النوع المخفي (occulta) عيب في الفقرات والجلد سليم فوقه."
+ },
+ "20020": {
+  "x": "Spina bifida occulta has intact skin over the defect, no CSF leak and usually no neurological deficit.",
+  "xa": "في occulta الجلد سليم فوق العيب."
+ },
+ "20021": {
+  "x": "Spina bifida occulta is a hidden vertebral defect covered by skin, unlike meningocele or myelomeningocele which form a visible sac.",
+  "xa": "occulta عيب مخفي في العمود الفقري مغطى بالجلد."
+ },
+ "20022": {
+  "x": "Prenatal diagnosis uses maternal serum AFP screening, confirmed by detailed ultrasound and amniocentesis (amniotic AFP).",
+  "xa": "يُشخص قبل الولادة بتحليل AFP والسونار وبزل السائل الأمنيوسي."
+ },
+ "20023": {
+  "x": "In the Ballard square window test, a full-term infant's wrist flexes completely to 0 degrees; preterm infants show larger angles (up to 90 degrees).",
+  "xa": "اختبار النافذة المربعة (square window) للمولود المكتمل = 0 درجة."
+ },
+ "20024": {
+  "q": "When starting IV TPN for a child, the highest priority is:",
+  "o": [
+   "Sterile technique",
+   "Monitor blood glucose regularly",
+   "Weigh the child weekly",
+   "Fast infusion"
+  ],
+  "x": "TPN contains concentrated dextrose, so regular blood glucose monitoring is essential to detect hyperglycemia; infusing fast is dangerous.",
+  "xa": "أهم شيء مع التغذية الوريدية (TPN) متابعة سكر الدم."
+ },
+ "20025": {
+  "q": "A study on children from 2 to 6 years old that assigns them to groups to compare an intervention is which design?",
+  "x": "Assigning participants to groups that receive different interventions and comparing outcomes is an experimental (clinical) trial.",
+  "xa": "تقسيم المشاركين لمجموعات مع تدخل يسمى تجربة (trial)."
+ },
+ "20026": {
+  "q": "Sudden infant death syndrome (SIDS) is one of the most common causes of death in infants. To prevent it, in which position should the nurse keep infants inside incubators?",
+  "x": "The supine (back) position is the main recommendation to reduce SIDS risk; prone and side-lying increase it.",
+  "xa": "لتقليل موت المهد (SIDS) يُنوَّم الرضيع على ظهره."
+ },
+ "20031": {
+  "x": "By WHO/IMCI criteria, sunken eyes with restlessness and thirst indicate some (moderate) dehydration; severe dehydration adds lethargy and very slow skin pinch.",
+  "xa": "العيون الغائرة علامة جفاف متوسط (some dehydration)."
+ },
+ "20032": {
+  "x": "Spinal cord involvement in spina bifida causes motor weakness, sensory loss and bladder/bowel dysfunction below the defect.",
+  "xa": "أعراض الشوكة المشقوقة: ضعف حركي وفقد إحساس ومشاكل المثانة والأمعاء."
+ },
+ "20033": {
+  "q": "In a baby with tracheoesophageal fistula (TEF), what should be reported?",
+  "a": 3,
+  "x": "TEF causes aspiration, so choking, cyanosis (especially with feeding) and absent/diminished breath sounds must all be reported immediately.",
+  "xa": "في الناسور الرغامي المريئي (TEF) أبلغ عن الاختناق والزرقة وغياب أصوات التنفس."
+ },
+ "20034": {
+  "q": "In a child with tracheoesophageal fistula (TEF), what intervention is needed?",
+  "a": 3,
+  "x": "Preoperative TEF care includes keeping the infant NPO, frequent suctioning of the upper pouch, and elevating the head to prevent aspiration.",
+  "xa": "رعاية TEF: صيام (NPO) وشفط الإفرازات ورفع الرأس."
+ },
+ "20035": {
+  "q": "A child with tetralogy of Fallot (TOF) becomes cyanotic. What position?",
+  "x": "The knee-chest position raises systemic vascular resistance and reduces right-to-left shunting, improving oxygenation during a hypercyanotic spell.",
+  "xa": "في نوبة الزرقة (TOF) ضع الطفل بوضعية الركبة للصدر (knee-chest)."
+ },
+ "20036": {
+  "q": "A child is receiving TPN. What should be checked?",
+  "a": 3,
+  "x": "TPN requires monitoring of blood glucose, electrolytes and lipid (triglyceride) levels to detect metabolic complications.",
+  "xa": "مع TPN نراقب السكر والأملاح والدهون."
+ },
+ "20037": {
+  "q": "When teaching a group of mothers, the most important food for children's growth is:",
+  "x": "Protein provides the building blocks for tissue growth and repair, which is essential during childhood.",
+  "xa": "البروتين (protein) أهم غذاء لنمو الطفل."
+ },
+ "20038": {
+  "x": "Small frequent snacks throughout the day keep blood glucose stable and prevent hypoglycemia; skipping meals causes it.",
+  "xa": "لتجنب هبوط السكر يُعطى الطفل وجبات خفيفة على مدار اليوم."
+ },
+ "20039": {
+  "q": "Clubbing of the fingers in a child with tetralogy of Fallot occurs due to:",
+  "x": "Chronic hypoxia from right-to-left shunting stimulates tissue growth at the fingertips, causing clubbing.",
+  "xa": "تعجر الأصابع (clubbing) في TOF سببه نقص الأكسجين المزمن."
+ },
+ "20040": {
+  "q": "A child suddenly gains weight, has edema and decreased activity. What should the nurse expect as the cause?",
+  "x": "Sudden weight gain from fluid retention, edema and activity intolerance point to heart failure.",
+  "xa": "زيادة الوزن المفاجئة مع وذمة وتعب تدل على فشل القلب (heart failure)."
+ },
+ "20041": {
+  "x": "MMR is a live vaccine given subcutaneously (IM is also acceptable), with the anterolateral thigh preferred in young children.",
+  "xa": "لقاح MMR تحت الجلد (subcutaneous) في الفخذ عند الصغار."
+ },
+ "20042": {
+  "x": "Wilms tumor typically presents with a firm abdominal mass, and hypertension from renin secretion is a common associated finding.",
+  "xa": "ورم ويلمز (Wilms) يصاحبه غالباً ارتفاع ضغط الدم."
+ },
+ "20043": {
+  "x": "The nurse should acknowledge the family's anxiety and refer prognosis questions to the physician, who is responsible for discussing the medical outlook.",
+  "xa": "طمئن الأسرة ووجّه أسئلة التوقعات (prognosis) للطبيب."
+ },
+ "20044": {
+  "q": "The child's immune system reaches a normal, fully mature level at what age?",
+  "a": 0,
+  "x": "Immunoglobulin levels mature gradually, with IgA the last to reach adult levels in late childhood (around 10 years); at 12 months the system is still immature.",
+  "xa": "المناعة تكتمل تقريباً بعمر 10 سنوات وليس بعمر سنة."
+ },
+ "20047": {
+  "x": "Rotavirus is the most common cause of severe gastroenteritis and diarrhea in young children worldwide.",
+  "xa": "الروتا فيروس (Rotavirus) أشهر سبب للإسهال عند الأطفال."
+ },
+ "20048": {
+  "a": 0,
+  "x": "At 2 months, sepsis is usually late-onset and urinary tract infection is the most common source; infection acquired during labor causes early-onset sepsis in the first days.",
+  "xa": "أشهر مصدر للتسمم (sepsis) عند رضيع شهرين هو التهاب المسالك البولية (UTI)."
+ },
+ "20049": {
+  "x": "Most infants with myelomeningocele develop hydrocephalus, often from an associated Chiari II malformation.",
+  "xa": "أشهر مضاعفة للشوكة المشقوقة هي استسقاء الرأس (hydrocephalus)."
+ },
+ "20051": {
+  "x": "Kawasaki disease causes vasculitis that can lead to coronary artery aneurysms, the main cause of death; IVIG and aspirin reduce this risk.",
+  "xa": "أخطر مضاعفة لمرض كاواساكي تمدد الشريان التاجي (coronary aneurysm)."
+ },
+ "20052": {
+  "q": "The mother of a child diagnosed with leukemia asks the nurse not to tell the child about the diagnosis. What should the nurse do?",
+  "o": [
+   "Say, \"Okay, I will not tell the child.\"",
+   "Say, \"No, I will tell the child.\"",
+   "Encourage the mother to talk about her feelings and concerns",
+   "Say, \"Tell me why you don't want your son to know.\""
+  ],
+  "x": "The nurse should neither agree nor refuse but explore the mother's feelings therapeutically; asking 'why' can sound judgmental.",
+  "xa": "شجّع الأم على التعبير عن مشاعرها بدل الموافقة أو الرفض."
+ },
+ "20053": {
+  "x": "Girls should wipe from front to back to avoid moving fecal bacteria to the urethra, so the mother's statement needs correction.",
+  "xa": "المسح من الأمام للخلف يمنع التهاب المسالك البولية (UTI)."
+ },
+ "20054": {
+  "x": "Strenuous activity like hiking increases oxygen demand and dehydration, which promote sickling and a vaso-occlusive crisis.",
+  "xa": "المجهود الشديد يسبب نوبة انسداد (vaso-occlusive crisis) في الأنيميا المنجلية."
+ },
+ "20055": {
+  "x": "Dehydration and extreme exertion trigger sickling, so the child should stay well hydrated and avoid overexertion, with regular follow-up.",
+  "xa": "مريض الأنيميا المنجلية يتجنب الجفاف والمجهود الشديد."
+ },
+ "20056": {
+  "x": "Low oxygen at high altitude causes hemoglobin S to sickle, which can precipitate a vaso-occlusive crisis.",
+  "xa": "المرتفعات تقلل الأكسجين فتسبب نوبة انسداد في المنجلية."
+ },
+ "20057": {
+  "x": "Preterm infants (e.g. 34 weeks) usually still have abundant lanugo, which decreases as they approach term; dry peeling skin is typical of post-term babies.",
+  "xa": "المولود الخديج عنده شعر زغبي كثير (lanugo)."
+ },
+ "20059": {
+  "x": "Scoliosis causes uneven shoulders, scapulae and hips, and a rib hump on forward bending.",
+  "xa": "الجنف (scoliosis): عدم تساوي الكتفين ولوحي الكتف."
+ },
+ "20060": {
+  "x": "FLACC (Face, Legs, Activity, Cry, Consolability) is a behavioral pain scale for infants and nonverbal children (about 2 months to 7 years).",
+  "xa": "مقياس FLACC للألم يستخدم للرضع والأطفال غير القادرين على الكلام."
+ },
+ "20062": {
+  "a": 0,
+  "x": "Desaturation during weaning means the infant is not tolerating it, so the nurse stops weaning, returns to prior support and notifies the physician; continuing or changing CPAP independently is inappropriate.",
+  "xa": "إذا هبط الأكسجين أثناء الفطام من التنفس الصناعي أوقف الفطام وأبلغ الطبيب."
+ },
+ "20064": {
+  "a": 2,
+  "x": "Iron stores from birth are depleted by about 6 months and breast milk is low in iron, so an exclusively breastfed 6-month-old is at highest risk of iron deficiency; iron-rich foods should be introduced.",
+  "xa": "الرضيع على الرضاعة الطبيعية فقط معرض لنقص الحديد (iron) بعمر 6 أشهر."
+ },
+ "20065": {
+  "x": "A semi-Fowler's (head-elevated) position allows safe swallowing and reduces aspiration when giving oral medication to an infant.",
+  "xa": "يُعطى الرضيع الدواء الفموي بوضعية نصف جلوس (semi-Fowler)."
+ },
+ "20066": {
+  "x": "MMR is a live attenuated vaccine given subcutaneously in the upper arm or anterolateral thigh.",
+  "xa": "لقاح MMR يُعطى تحت الجلد (subcutaneous)."
+ },
+ "20067": {
+  "x": "Varicella is contagious until all lesions have crusted, so the child should stay isolated until then; antibiotics do not treat this virus.",
+  "xa": "طفل الجديري يُعزل حتى تجف كل الحبوب (crusted)."
+ },
+ "20068": {
+  "x": "Common, expected reactions to measles vaccine are low-grade fever and mild local swelling or tenderness; seizures or widespread vesicles are not typical.",
+  "xa": "الآثار الشائعة للقاح الحصبة: حرارة خفيفة وتورم مكان الإبرة."
+ },
+ "20069": {
+  "x": "Vitamin C (orange juice) increases iron absorption, while milk reduces it; liquid iron should be followed by brushing to prevent tooth staining.",
+  "xa": "يُعطى الحديد مع عصير البرتقال (vitamin C) لزيادة الامتصاص."
+ },
+ "20070": {
+  "x": "Weighing the parent holding the child and subtracting the parent's weight gives an accurate weight while reducing the toddler's fear.",
+  "xa": "لوزن طفل خائف: زِن الأم مع الطفل ثم اطرح وزن الأم."
+ },
+ "20073": {
+  "q": "A child with ADHD. What is the appropriate nursing intervention?",
+  "x": "Structured physical activity provides a safe outlet for excess energy in ADHD; isolation, sedation and restraint are inappropriate.",
+  "xa": "طفل فرط الحركة (ADHD) يُشجَّع على الأنشطة البدنية."
+ },
+ "20074": {
+  "x": "Clubbing in tetralogy of Fallot results from chronic hypoxia caused by right-to-left shunting of unoxygenated blood.",
+  "xa": "تعجر الأصابع في TOF بسبب نقص الأكسجين (hypoxia)."
+ },
+ "20075": {
+  "x": "Putting anything in the mouth during a seizure can break teeth or block the airway, so this statement shows a dangerous misunderstanding.",
+  "xa": "ممنوع وضع أي شيء في فم الطفل أثناء التشنج."
+ },
+ "20076": {
+  "q": "A child is suspected to have diabetes. Which complaint would most likely prompt parents to take their school-aged child for evaluation?",
+  "x": "New-onset bedwetting in a previously toilet-trained child reflects polyuria and is often the first sign parents notice in type 1 diabetes.",
+  "xa": "التبول الليلي الجديد (bedwetting) علامة مبكرة للسكري عند الطفل."
+ },
+ "20078": {
+  "x": "Nurses are legally required to report suspected child abuse; the bruises raised that suspicion.",
+  "xa": "الممرض ملزم بالإبلاغ عند الاشتباه بإساءة الطفل (child abuse)."
+ },
+ "20079": {
+  "x": "A 10-year-old is in Erikson's industry vs. inferiority stage, so the unfavorable outcome is a sense of inferiority.",
+  "xa": "طفل 10 سنوات في مرحلة الاجتهاد مقابل الشعور بالنقص (inferiority)."
+ },
+ "20080": {
+  "x": "Vitamin C in orange juice enhances iron absorption, while milk and tea inhibit it.",
+  "xa": "عصير البرتقال يزيد امتصاص الحديد."
+ },
+ "20082": {
+  "x": "A firm, bare crib without loose blankets, pillows or toys, with the infant on the back, reduces suffocation and SIDS risk.",
+  "xa": "لمنع موت المهد أزل البطانيات والوسائد والألعاب من السرير."
+ },
+ "20083": {
+  "x": "Giving oral iron with orange juice (vitamin C) improves absorption; milk and tea decrease it.",
+  "xa": "يُعطى الحديد مع عصير البرتقال لتحسين الامتصاص."
+ }
+}

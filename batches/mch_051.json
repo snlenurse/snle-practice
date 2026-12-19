@@ -1,0 +1,352 @@
+{
+ "19655": {
+  "x": "The vastus lateralis is the preferred IM site for infants and toddlers because it is large and well developed with no major nerves nearby; the dorsogluteal site risks sciatic nerve injury and the deltoid is too small.",
+  "xa": "أفضل مكان للإبرة العضلية عند الطفل الصغير هو عضلة الفخذ (vastus lateralis)."
+ },
+ "19656": {
+  "x": "In the despair stage the child stops crying and becomes quiet, withdrawn and uninterested in surroundings; protest is loud crying and searching for the parent.",
+  "xa": "الطفل الهادئ المنسحب بعد الفصل عن أمه في مرحلة اليأس (Despair)."
+ },
+ "19657": {
+  "x": "A toddler's basic needs are physiological and safety needs: adequate nutrition, sleep, and protection from injury, since toddlers are mobile and curious; the other options are incomplete.",
+  "xa": "احتياجات الطفل الأساسية: تغذية ونوم وأمان من الإصابات."
+ },
+ "19658": {
+  "x": "The best reassurance is factual: vaccines protect babies from serious, potentially deadly diseases, and their benefits far outweigh the usually mild side effects.",
+  "xa": "طمّن الأهل بأن اللقاحات تحمي الطفل من أمراض خطيرة."
+ },
+ "19660": {
+  "x": "A white pupillary reflex (leukocoria) is detected and evaluated with the red reflex (Bruckner) test using an ophthalmoscope; it may indicate retinoblastoma or cataract.",
+  "xa": "البؤبؤ الأبيض يُفحص بفحص الانعكاس الأحمر (Red reflex test)."
+ },
+ "19661": {
+  "a": 1,
+  "x": "A large (macrosomic) baby overdistends the uterus, causing uterine atony and postpartum hemorrhage, which is the most likely maternal complication; uterine rupture is rare and mainly linked to a previous uterine scar.",
+  "xa": "الطفل الكبير يمطط الرحم فيزيد خطر نزيف ما بعد الولادة (PPH)."
+ },
+ "19662": {
+  "x": "A person in uniform without hospital ID trying to take a baby is a possible abduction; the nurse must not release the infant and should immediately alert security and activate Code Pink.",
+  "xa": "شخص بدون بطاقة يحاول أخذ الطفل: اتصل بالأمن وفعّل Code Pink فوراً."
+ },
+ "19663": {
+  "x": "A woman who has given birth five or more times is termed a grand multipara; multipara is 2–4 births, nullipara is no births.",
+  "xa": "المرأة التي ولدت ٥ مرات أو أكثر تسمى Grand multipara."
+ },
+ "19664": {
+  "x": "The first step is to check the person's hospital identification and identity; the baby is released only to verified staff with matching ID, and security is called if she cannot be identified.",
+  "xa": "أول خطوة: اطلب بطاقة الهوية قبل تسليم الطفل لأي شخص."
+ },
+ "19665": {
+  "x": "Folic acid taken before conception and in early pregnancy greatly lowers the risk of neural tube defects; women with a previous affected child need a higher dose (about 4 mg daily).",
+  "xa": "حمض الفوليك (Folic acid) قبل الحمل يقي من عيوب الأنبوب العصبي مثل spina bifida."
+ },
+ "19666": {
+  "x": "Gravida counts pregnancies (two previous plus the current one = 3, twins count as one pregnancy) and para counts births after viability (2), so she is G3P2.",
+  "xa": "حملين سابقين + الحمل الحالي = G3، وولادتين = P2، والتوائم تحسب حمل واحد."
+ },
+ "19667": {
+  "a": 0,
+  "x": "Ear pain from acute otitis media makes young children cry, rub or pull the ear and roll the head side to side; otitis media with effusion is usually painless.",
+  "xa": "بكاء الطفل وتحريك رأسه يمين ويسار يدل على التهاب الأذن الوسطى الحاد (AOM)."
+ },
+ "19668": {
+  "x": "Erikson's stage for preschoolers (3–6 years) is initiative vs guilt; autonomy vs shame is toddlers and industry vs inferiority is school-age.",
+  "xa": "مرحلة طفل ما قبل المدرسة عند إريكسون: Initiative vs guilt."
+ },
+ "19669": {
+  "x": "Structured asthma education for the family (trigger avoidance, correct inhaler use, action plans) is proven to reduce attacks and hospital visits; activity restriction and routine antibiotics are not recommended.",
+  "xa": "تثقيف الأسرة عن الربو يحسّن السيطرة عليه."
+ },
+ "19672": {
+  "o": [
+   "Severe abdominal pain",
+   "Headache",
+   "Increased appetite",
+   "Dry cough"
+  ],
+  "x": "After sigmoidoscopy the nurse watches for perforation and bleeding; severe abdominal pain and distension are key warning signs of bowel perforation.",
+  "xa": "بعد منظار القولون راقب ألم البطن الشديد لأنه علامة ثقب الأمعاء (perforation)."
+ },
+ "19673": {
+  "x": "Scrotal swelling with bluish discoloration after hydrocele repair suggests bleeding and hematoma formation, which must be reported; infection usually shows redness, warmth and fever.",
+  "xa": "تورم وتغير لون الصفن بعد العملية يدل على نزيف (hematoma)."
+ },
+ "19674": {
+  "x": "Toddlers gain about 2–3 kg per year, so over 5 months the gain is roughly 1–1.5 kg, much slower than in infancy.",
+  "xa": "بعد السنة الأولى يزيد وزن الطفل ببطء، حوالي ١–١.٥ كغ كل ٥ أشهر."
+ },
+ "19675": {
+  "o": [
+   "2.5 cm",
+   "5 cm",
+   "7.5 cm",
+   "10 cm"
+  ],
+  "x": "During the toddler years height increases by about 7.5 cm per year, slower than the roughly 25 cm gained in the first year.",
+  "xa": "بعد السنة الأولى يزيد طول الطفل حوالي ٧.٥ سم في السنة."
+ },
+ "19679": {
+  "a": 1,
+  "x": "Sunken eyes and slowly returning skin turgor without lethargy or inability to drink indicate moderate (some) dehydration; severe dehydration adds lethargy, very poor drinking and weak pulses.",
+  "xa": "العيون الغائرة وبطء رجوع الجلد بدون خمول = جفاف متوسط (Moderate)."
+ },
+ "19680": {
+  "a": 2,
+  "x": "RSV spreads mainly by direct contact with secretions and contaminated surfaces, so contact precautions (gown and gloves) are required.",
+  "xa": "فيروس RSV يحتاج عزل تلامسي (Contact)."
+ },
+ "19681": {
+  "x": "Bottle feeding while lying flat lets milk pool and enter the Eustachian tube, raising the risk of otitis media; upright breastfeeding and vaccines are protective.",
+  "xa": "الرضاعة بالقارورة والطفل مستلقي تزيد خطر التهاب الأذن الوسطى."
+ },
+ "19682": {
+  "x": "Breast milk is low in vitamin D, so prolonged exclusive breastfeeding without vitamin D supplements, solids or sun exposure leads to rickets.",
+  "xa": "حليب الأم فقير بفيتامين د، فالرضاعة الطبيعية فقط بدون مكملات تسبب الكساح (Rickets)."
+ },
+ "19683": {
+  "x": "Among these choices, easily digested bland foods such as banana and rice are best while continuing feeding; breastfeeding should not be stopped and high-fat foods worsen diarrhea.",
+  "xa": "مع الإسهال أعطِ أطعمة خفيفة مثل الموز والرز واستمر بالرضاعة."
+ },
+ "19684": {
+  "x": "By the Holliday-Segar method the first 10 kg need 100 mL/kg/day, so 8 kg × 100 = 800 mL/day.",
+  "xa": "سوائل الطفل ٨ كغ = ٨ × ١٠٠ = ٨٠٠ مل باليوم."
+ },
+ "19685": {
+  "x": "Holliday-Segar gives 100 mL/kg/day for the first 10 kg, so an 8-kg infant needs 8 × 100 = 800 mL/day.",
+  "xa": "حسب Holliday-Segar: ١٠٠ مل لكل كغ لأول ١٠ كغ، يعني ٨٠٠ مل."
+ },
+ "19686": {
+  "x": "Diabetes insipidus results from deficient ADH (vasopressin), which is released by the posterior pituitary, causing large amounts of dilute urine.",
+  "xa": "السكري الكاذب (DI) سببه نقص هرمون ADH من الغدة النخامية الخلفية."
+ },
+ "19687": {
+  "x": "At 18 months the schedule includes booster doses such as DTaP and MMR (with OPV, varicella and hepatitis A in the Saudi schedule); BCG and hepatitis B birth dose are given at birth.",
+  "xa": "عند ١٨ شهر يأخذ الطفل جرعات منشطة مثل DTaP و MMR."
+ },
+ "19688": {
+  "x": "Lethargy, sunken eyes, inability to drink and capillary refill of 4 seconds mean severe dehydration, which needs immediate IV fluids; oral fluids are for mild-moderate cases.",
+  "xa": "الجفاف الشديد مع خمول وعدم القدرة على الشرب يحتاج سوائل وريدية (IV) فوراً."
+ },
+ "19689": {
+  "x": "Excessive cow's milk is low in iron, displaces iron-rich foods and can cause intestinal blood loss, making it the classic cause of iron deficiency anemia in toddlers.",
+  "xa": "كثرة حليب البقر سبب شائع لفقر الدم بنقص الحديد عند الأطفال."
+ },
+ "19691": {
+  "x": "Croup is usually caused by parainfluenza virus, which causes subglottic swelling leading to a barking cough and inspiratory stridor; supraglottic H. influenzae infection is epiglottitis.",
+  "xa": "الخانوق (Croup) سببه فيروس parainfluenza ويسبب كحة نباحية."
+ },
+ "19692": {
+  "x": "A sudden blow to the chest at a vulnerable point of the cardiac cycle can trigger ventricular fibrillation (commotio cordis), which may cause sudden death.",
+  "xa": "ضربة قوية على الصدر قد تسبب اضطراب نبض قلب خطير (commotio cordis)."
+ },
+ "19693": {
+  "q": "An 18-year-old girl who is underweight and malnourished (height 163 cm, weight 45 kg) is admitted to the female medical ward. On the second day, the nurse observes her inducing vomiting after dinner. When asked, she says vomiting helps clear bacteria from her stomach. Which functional health pattern is altered?",
+  "x": "Her false belief that vomiting cleans the stomach reflects a distorted understanding of health and how to maintain it, an alteration in the health perception-health management pattern.",
+  "xa": "اعتقادها الخاطئ أن الترجيع ينظف المعدة يدل على خلل في إدراك الصحة (Health perception)."
+ },
+ "19694": {
+  "x": "Placing the infant on the right side after feeding helps the stomach empty into the duodenum and reduces aspiration risk if the infant regurgitates.",
+  "xa": "بعد الرضاعة ضع الطفل على جنبه الأيمن لتسهيل تفريغ المعدة."
+ },
+ "19695": {
+  "x": "Penicillin is the primary treatment because it eradicates group A streptococcus and is continued as prophylaxis to prevent recurrence; aspirin only relieves joint inflammation.",
+  "xa": "علاج الحمى الروماتيزمية الأساسي هو البنسلين (Penicillin)."
+ },
+ "19696": {
+  "x": "For blood transfusion, use the largest-gauge catheter the vein can safely accommodate to allow adequate flow and prevent hemolysis of red cells.",
+  "xa": "لنقل الدم استخدم أكبر كانيولا تناسب الوريد."
+ },
+ "19697": {
+  "a": 1,
+  "x": "Repeated transfusions in beta-thalassemia cause iron overload (hemosiderosis), so adherence to iron chelation therapy (e.g. deferoxamine) is most important; iron supplements must be avoided.",
+  "xa": "أهم شيء لمريض الثلاسيميا الالتزام بعلاج إزالة الحديد الزائد (chelation)."
+ },
+ "19698": {
+  "x": "Antiretroviral therapy suppresses the virus, reduces transmission risk and improves outcomes for HIV-exposed infants; the other drugs do not treat HIV.",
+  "xa": "علاج HIV للأم والطفل هو مضادات الفيروسات القهقرية (ART)."
+ },
+ "19699": {
+  "x": "Antiretroviral therapy is the essential treatment to lower HIV transmission and control infection; antibiotics, antifungals and steroids do not act on HIV.",
+  "xa": "العلاج الأساسي لـ HIV هو Antiretroviral therapy."
+ },
+ "19700": {
+  "x": "Deliberately avoiding meals (e.g. sleeping through mealtimes) to restrict food intake is typical of anorexia nervosa; bulimia involves bingeing and purging.",
+  "xa": "تجنب الأكل عمداً علامة فقدان الشهية العصبي (Anorexia nervosa)."
+ },
+ "19701": {
+  "x": "A butterfly (malar) rash across the nose and cheeks, photosensitivity and joint pain are classic features of systemic lupus erythematosus.",
+  "xa": "الطفح على شكل فراشة مع حساسية الشمس وألم المفاصل = الذئبة (SLE)."
+ },
+ "19702": {
+  "x": "Avoiding reminders of a traumatic event, with behavioral problems such as running away, is characteristic of post-traumatic stress disorder.",
+  "xa": "تجنب ما يذكّر بحدث صادم علامة اضطراب ما بعد الصدمة (PTSD)."
+ },
+ "19703": {
+  "x": "Asking the adolescent about fears and concerns respects their need for control and privacy and allows the nurse to address worries about repeated transfusions.",
+  "xa": "اسأل المراهق عن مخاوفه قبل نقل الدم."
+ },
+ "19704": {
+  "x": "All household contacts of an active TB case, especially an elderly person, should be screened (TST/IGRA, chest X-ray) to detect infection early.",
+  "xa": "عند وجود حالة سل في البيت يجب فحص كل أفراد الأسرة."
+ },
+ "19705": {
+  "a": 1,
+  "x": "At 30 weeks the average birth weight is about 1.4–1.5 kg, so 1500 g falls between the 10th and 90th percentiles, meaning appropriate for gestational age (AGA).",
+  "xa": "وزن ١٥٠٠ غ عند ٣٠ أسبوع طبيعي للعمر (AGA) بين المئين ١٠ و ٩٠."
+ },
+ "19706": {
+  "x": "Moist lung sounds in the first hours after birth are normal because retained lung fluid is still being absorbed, especially after cesarean delivery without labor squeezing the chest.",
+  "xa": "أصوات رطبة في الرئة بعد القيصرية بساعات أمر طبيعي بسبب بقايا سوائل الرئة."
+ },
+ "19707": {
+  "x": "The fetus of a diabetic mother produces high insulin; after birth the maternal glucose supply stops while insulin stays high, causing neonatal hypoglycemia.",
+  "xa": "طفل الأم السكرية معرّض لهبوط السكر (Hypoglycemia) بعد الولادة."
+ },
+ "19708": {
+  "x": "Fetal hyperinsulinism persists after the cord is cut, so infants of diabetic mothers are at greatest risk of hypoglycemia; they tend toward hypocalcemia, not hypercalcemia.",
+  "xa": "أهم خطر على طفل الأم السكرية هو هبوط السكر."
+ },
+ "19709": {
+  "x": "Convection is heat loss to moving air, such as a draft from an air conditioner; a cold surface is conduction, a wet sheet is evaporation and a cold window is radiation.",
+  "xa": "فقدان الحرارة بتيار الهواء (المكيف) يسمى Convection."
+ },
+ "19710": {
+  "x": "Persistent crying and refusing contact with the mother reflect disturbed parent-infant bonding, best described as impaired attachment.",
+  "xa": "رفض الطفل للتواصل مع أمه = اضطراب الارتباط (Impaired attachment)."
+ },
+ "19711": {
+  "x": "Acrocyanosis is bluish hands and feet caused by immature peripheral circulation and cold, and is normal in newborns; central cyanosis affects lips and trunk.",
+  "xa": "زرقة اليدين والقدمين عند المولود بسبب البرد تسمى Acrocyanosis وهي طبيعية."
+ },
+ "19712": {
+  "x": "Caput succedaneum is scalp edema from pressure during birth; it crosses suture lines and resolves on its own within a few days without treatment.",
+  "xa": "ورم الرأس (Caput succedaneum) يختفي خلال أيام بدون علاج."
+ },
+ "19713": {
+  "x": "Cough and sneezing in infants are usually viral colds; saline drops and gentle bulb suction clear the nose and ease feeding, while antibiotics and antivirals are not indicated.",
+  "xa": "للزكام عند الرضيع استخدم قطرة ملحية وشفاط الأنف."
+ },
+ "19714": {
+  "x": "Constipation with abdominal distension and refusal to feed may signal intestinal obstruction (e.g. Hirschsprung disease), so the infant needs urgent emergency evaluation.",
+  "xa": "إمساك مع انتفاخ ورفض الرضاعة يحتاج طوارئ فوراً."
+ },
+ "19715": {
+  "x": "Severe dehydration requires rapid IV fluid replacement through a cannula to restore circulation; oral rehydration is for mild to moderate dehydration.",
+  "xa": "الجفاف الشديد علاجه سوائل وريدية (IV)."
+ },
+ "19716": {
+  "x": "Crying with rolling the head side to side or pulling at the ear is a typical sign of ear pain from acute otitis media in infants.",
+  "xa": "تحريك الرأس يمين ويسار مع البكاء علامة التهاب الأذن الوسطى."
+ },
+ "19717": {
+  "x": "RDS from surfactant deficiency causes signs of increased work of breathing: tachypnea, nasal flaring, grunting and retractions.",
+  "xa": "علامات متلازمة الضائقة التنفسية (RDS): سرعة التنفس وتوسع فتحتي الأنف."
+ },
+ "19718": {
+  "a": 0,
+  "x": "Failure to thrive describes weight and growth persistently below expected for age; when no organic disease is found it is called non-organic FTT, often from feeding or psychosocial problems.",
+  "xa": "عدم زيادة الوزن والنمو بدون سبب عضوي = فشل النمو (Failure to thrive)."
+ },
+ "19719": {
+  "x": "Vitamin C enhances iron absorption, so iron is best given with citrus juice between meals; milk reduces absorption.",
+  "xa": "أعطِ الحديد مع عصير غني بفيتامين C ولا تعطه مع الحليب."
+ },
+ "19720": {
+  "q": "An infant presents with a white pupillary reflex (leukocoria). Which diagnostic test is most appropriate to confirm the cause?",
+  "x": "Ocular ultrasound shows intraocular masses and calcifications typical of retinoblastoma, the most serious cause of leukocoria, without radiation.",
+  "xa": "البؤبؤ الأبيض يُؤكَّد سببه بالأشعة الصوتية للعين لاستبعاد retinoblastoma."
+ },
+ "19721": {
+  "x": "Projectile vomiting after feeds in an infant suggests pyloric stenosis, a gastric outlet obstruction; reflux causes effortless spitting up.",
+  "xa": "الترجيع القوي بعد الرضاعة يدل على تضيق البواب (Pyloric stenosis)."
+ },
+ "19722": {
+  "x": "For suspected pyloric stenosis, stop oral feeds, decompress the stomach with an NG tube, correct dehydration and electrolytes with IV fluids, then prepare for pyloromyotomy.",
+  "xa": "تضيق البواب: أنبوب أنفي معدي وسوائل وريدية ثم تجهيز للعملية."
+ },
+ "19723": {
+  "x": "Abdominal ultrasound is the diagnostic test of choice for pyloric stenosis, showing a thickened, elongated pylorus.",
+  "xa": "تشخيص تضيق البواب بالأشعة الصوتية للبطن (Ultrasound)."
+ },
+ "19724": {
+  "x": "Rotavirus is the leading cause of severe dehydrating gastroenteritis in infants and young children, and is prevented by oral rotavirus vaccine.",
+  "xa": "أشهر سبب للنزلة المعوية الشديدة عند الرضع فيروس الروتا (Rotavirus)."
+ },
+ "19725": {
+  "x": "Mild fever and slight redness or swelling at the injection site are common, expected reactions to DTaP and can be managed with antipyretics and cool compresses.",
+  "xa": "الحرارة الخفيفة والتورم مكان الإبرة بعد التطعيم أمر طبيعي."
+ },
+ "19727": {
+  "x": "Mild dehydration is treated with oral rehydration solution while continuing breastfeeding; plain water and fruit juice do not replace electrolytes and juice can worsen diarrhea.",
+  "xa": "الجفاف الخفيف: محلول الإرواء الفموي (ORS) مع استمرار الرضاعة الطبيعية."
+ },
+ "19728": {
+  "x": "Loud crying, searching for the parent and rejecting others' comfort characterize the protest stage, the first stage of separation anxiety.",
+  "xa": "البكاء الشديد والبحث عن الأم هو مرحلة الاحتجاج (Protest)."
+ },
+ "19729": {
+  "x": "RDS is identified by signs of respiratory distress such as tachypnea, grunting, nasal flaring and retractions, supported by chest X-ray findings.",
+  "xa": "تشخيص RDS بصعوبة التنفس مع الأنين وانسحاب الصدر."
+ },
+ "19730": {
+  "x": "Indomethacin inhibits prostaglandin synthesis, which promotes constriction and closure of the patent ductus arteriosus; prostaglandin E1 keeps it open.",
+  "xa": "دواء Indomethacin يساعد على إغلاق القناة الشريانية (PDA)."
+ },
+ "19731": {
+  "x": "Cyanosis in tracheoesophageal fistula is often due to secretions pooling and being aspirated, so frequent suctioning to clear the airway is the priority; oral feeding is withheld.",
+  "xa": "طفل TEF مع زرقة: الأولوية شفط الإفرازات بشكل متكرر."
+ },
+ "19732": {
+  "o": [
+   "Continuous pulse oximetry (SpO2)",
+   "Core rectal temperature",
+   "Serial head circumference",
+   "Capillary blood glucose"
+  ],
+  "x": "Continuous pulse oximetry gives real-time oxygen saturation and quickly detects hypercyanotic (tet) spells triggered by agitation.",
+  "xa": "مراقبة الأكسجين المستمرة (Pulse oximetry) أهم شيء لطفل Tetralogy of Fallot."
+ },
+ "19734": {
+  "x": "Weight-loss injections are not routinely recommended for children of this age; management focuses on diet, physical activity and family lifestyle changes under medical supervision.",
+  "xa": "إبر التنحيف غير موصى بها للأطفال، والعلاج بتغيير نمط الحياة."
+ },
+ "19737": {
+  "a": 0,
+  "x": "Iron-fortified cereal such as oat cereal is a suitable first complementary food at 6 months; cow's milk should not be given before 12 months because it is low in iron and can cause anemia.",
+  "xa": "أول أكل للطفل عند ٦ أشهر حبوب مدعمة بالحديد، وحليب البقر بعد السنة."
+ },
+ "19738": {
+  "x": "Solid foods are introduced at about 6 months, when iron stores decline and the infant has head control and loss of the tongue-thrust reflex.",
+  "xa": "يبدأ الطفل الأكل الصلب عند عمر ٦ أشهر."
+ },
+ "19739": {
+  "x": "WHO recommends exclusive breastfeeding for 6 months, then introducing complementary foods while continuing breastfeeding.",
+  "xa": "تبدأ الأطعمة التكميلية عند ٦ أشهر مع استمرار الرضاعة."
+ },
+ "19740": {
+  "x": "An infant of a diabetic mother who cannot feed is at high risk of hypoglycemia, so glucose must be maintained with IV dextrose; waiting or force feeding is unsafe.",
+  "xa": "طفل الأم السكرية الذي لا يرضع يحتاج دكستروز وريدي لمنع هبوط السكر."
+ },
+ "19744": {
+  "x": "A servo-controlled (transport) incubator keeps a stable thermal environment and allows close observation and oxygen support for a distressed baby during transport.",
+  "xa": "لنقل الطفل المصاب بضيق تنفس استخدم حاضنة servo-controlled."
+ },
+ "19745": {
+  "q": "An infant's vital signs are normal before digoxin administration. What should the nurse do?",
+  "x": "Digoxin is given to an infant if the apical heart rate is above about 90–100 bpm; it is held below that because bradycardia signals toxicity.",
+  "xa": "أعطِ الديجوكسين للرضيع إذا النبض فوق ٩٠–١٠٠."
+ },
+ "19746": {
+  "x": "The axillary route is safe and recommended for routine temperature measurement in newborns and young infants, avoiding the risk of rectal perforation; oral and tympanic are unsuitable at this age.",
+  "xa": "قياس الحرارة للرضيع عمر شهر يكون تحت الإبط (Axillary)."
+ },
+ "19747": {
+  "x": "A 3-year-old cannot use numbers or abstract scales reliably, so a faces scale (e.g. Wong-Baker) is most appropriate.",
+  "xa": "أفضل مقياس ألم لطفل ٣ سنوات هو مقياس الوجوه (Faces scale)."
+ },
+ "19748": {
+  "a": 0,
+  "x": "Fowler's or semi-Fowler's position (often with knees flexed) eases abdominal pain and keeps any infection localized in the lower abdomen if the appendix ruptures.",
+  "xa": "أفضل وضعية لطفل الزائدة: Fowler's (شبه جالس)."
+ }
+}

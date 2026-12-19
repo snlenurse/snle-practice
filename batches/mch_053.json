@@ -1,0 +1,387 @@
+{
+ "19866": {
+  "x": "Pediatric assessment moves from least to most invasive (observe, auscultate, then palpate and do painful procedures last) so the child stays calm and findings stay accurate.",
+  "xa": "فحص الطفل يبدأ من الأقل إزعاجاً إلى الأكثر (least to most invasive)."
+ },
+ "19867": {
+  "x": "A radiograph (X-ray) is the most reliable way to confirm NG tube position in a child; auscultation, aspirate appearance or pH alone are not definitive.",
+  "xa": "أدق طريقة للتأكد من مكان أنبوب المعدة (NGT) هي الأشعة X-ray."
+ },
+ "19869": {
+  "x": "Hand hygiene before and after every patient contact is the single most effective way to prevent spread of infection within a unit.",
+  "xa": "غسل اليدين قبل وبعد لمس المريض أهم طريقة لمنع انتشار العدوى."
+ },
+ "19871": {
+  "x": "Hydrocephalus is excess CSF in the ventricles; in infants with open sutures this causes an enlarging head circumference.",
+  "xa": "استسقاء الرأس (Hydrocephalus) يسبب كبر حجم الرأس."
+ },
+ "19872": {
+  "x": "Accumulating CSF in hydrocephalus raises intracranial pressure, which is its main and most dangerous complication.",
+  "xa": "أهم مضاعفة لاستسقاء الرأس هي ارتفاع ضغط الدماغ (increased ICP)."
+ },
+ "19873": {
+  "o": [
+   "Risk for injury (safety)",
+   "Growth",
+   "Nutrition",
+   "Immunization"
+  ],
+  "x": "Hyperactive children are impulsive and easily distracted, so safety and risk for injury is the priority concern; growth and nutrition matter but are secondary.",
+  "xa": "أولوية الطفل كثير الحركة (hyperactivity) هي السلامة ومنع الإصابة."
+ },
+ "19874": {
+  "x": "Dehydration is corrected with isotonic fluids (normal saline or Ringer's lactate) that expand intravascular volume without shifting water abnormally.",
+  "xa": "جفاف الطفل يُعالج بمحلول متساوي التوتر (Isotonic) مثل Normal saline."
+ },
+ "19875": {
+  "x": "Sickle cell disease is autosomal recessive; if both parents have the disease (SS), every child inherits two sickle genes, so 100% are affected.",
+  "xa": "إذا كان الأب والأم مصابين بالأنيميا المنجلية فكل الأطفال مصابون (100%)."
+ },
+ "19876": {
+  "x": "Maternal intrapartum fever suggests infection (e.g., chorioamnionitis), so the newborn is at risk of sepsis and may present with fever or temperature instability.",
+  "xa": "حرارة الأم قبل الولادة تعني احتمال عدوى، فقد يصاب المولود بالحرارة (sepsis)."
+ },
+ "19877": {
+  "q": "During CPR of a patient in cardiac arrest, a family member asks to be at the bedside to say final words. The nurse explains the scene may be disturbing, but the family member still insists on witnessing the resuscitation. What is the most appropriate action by the nurse?",
+  "o": [
+   "Allow the family member to be present with a staff member to support and explain",
+   "Wait and ask permission from the team leader",
+   "Call security to escort the family member out",
+   "Insist that the family member wait outside"
+  ],
+  "x": "Evidence supports offering family presence during resuscitation when a designated staff member stays with them to explain and support; removing them or calling security is not appropriate.",
+  "xa": "يُسمح للأهل بالحضور أثناء الإنعاش بشرط وجود ممرض يرافقهم ويشرح لهم."
+ },
+ "19879": {
+  "x": "In Wilms tumor the abdomen must not be palpated because pressure can rupture the encapsulated tumor and spread cancer cells.",
+  "xa": "في ورم ويلمز (Wilms tumor) ممنوع جس البطن."
+ },
+ "19880": {
+  "x": "A change in level of consciousness (irritability, lethargy) is the earliest sign of increased ICP; fixed pupils, posturing and respiratory arrest are late signs.",
+  "xa": "أول علامة لارتفاع ضغط الدماغ هي تغير مستوى الوعي (LOC)."
+ },
+ "19881": {
+  "a": 2,
+  "x": "With a meningocele/myelomeningocele the nurse first assesses neurological function below the lesion, such as lower-extremity movement and reflexes (along with sac integrity); orthopnea is unrelated.",
+  "xa": "في الشق الشوكي (spina bifida) نقيّم الأعصاب وردود الفعل (reflexes) في الأطراف السفلية."
+ },
+ "19882": {
+  "x": "Polyuria in a toilet-trained school-age child often appears as new bedwetting (enuresis), which is what usually brings parents in for evaluation.",
+  "xa": "التبول الليلي (bedwetting) عند طفل المدرسة قد يكون أول علامة للسكري."
+ },
+ "19883": {
+  "x": "Infants with esophageal atresia cannot swallow secretions, which pool and cause choking and cyanosis; suctioning clears the airway.",
+  "xa": "في انسداد المريء (esophageal atresia) نشفط الإفرازات عند ظهور الزرقة (cyanosis)."
+ },
+ "19884": {
+  "x": "Nephrotic syndrome results from increased glomerular permeability, causing massive proteinuria, hypoalbuminemia and edema.",
+  "xa": "المتلازمة الكلوية (nephrotic syndrome) سببها زيادة نفاذية الكبيبات وفقد البروتين."
+ },
+ "19886": {
+  "x": "PDA is an acyanotic left-to-right shunt that overloads the lungs and heart, producing tachycardia, tachypnea and a machinery murmur rather than cyanosis.",
+  "xa": "القناة الشريانية المفتوحة (PDA) تسبب سرعة القلب والتنفس بدون زرقة."
+ },
+ "19887": {
+  "x": "Exposing the diaper area to air keeps skin dry and promotes healing; scented or alcohol baby wipes can irritate the rash.",
+  "xa": "لعلاج طفح الحفاض نترك المنطقة مكشوفة للهواء وتبقى جافة."
+ },
+ "19888": {
+  "o": [
+   "5 cm",
+   "10 cm",
+   "15 cm",
+   "20 cm"
+  ],
+  "x": "Infants grow about 2.5 cm per month in the first 6 months, giving roughly 15 cm by six months.",
+  "xa": "الرضيع يطول تقريباً 2.5 سم كل شهر، يعني 15 سم في أول 6 أشهر."
+ },
+ "19890": {
+  "x": "All infants, including those discharged from ICU, should sleep on the back (supine) to reduce the risk of SIDS.",
+  "xa": "الرضيع ينام على ظهره (supine) لتقليل خطر SIDS."
+ },
+ "19892": {
+  "x": "Infants born to HIV-positive mothers receive antiretroviral prophylaxis (e.g., zidovudine) soon after birth to lower transmission risk; isolation is not needed.",
+  "xa": "مولود الأم المصابة بـ HIV يأخذ دواء مضاد للفيروس بعد الولادة مباشرة."
+ },
+ "19894": {
+  "x": "After a bath, water on the skin evaporates and removes heat, so the infant should be dried immediately.",
+  "xa": "فقد الحرارة بعد الحمام يكون بالتبخر (evaporation)، لذلك ننشف الطفل فوراً."
+ },
+ "19896": {
+  "q": "An infant keeps moving (rolling) the head from side to side and crying. What is the likely diagnosis?",
+  "x": "Infants with otitis media show ear pain by rolling the head, pulling or rubbing the ear and crying; meningitis presents with neck stiffness and fever.",
+  "xa": "الرضيع المصاب بالتهاب الأذن الوسطى (otitis media) يحرك رأسه ويشد أذنه ويبكي."
+ },
+ "19897": {
+  "x": "Fetal hyperinsulinemia from maternal hyperglycemia continues after birth when the glucose supply stops, so the newborn develops hypoglycemia.",
+  "xa": "مولود الأم السكرية معرض لانخفاض السكر (hypoglycemia)."
+ },
+ "19899": {
+  "x": "Rectal temperature is the most accurate core measurement in young infants; oral is unsafe and tympanic is unreliable in this age.",
+  "xa": "في الرضيع أقل من شهر الحرارة الأدق من الشرج (rectal)."
+ },
+ "19900": {
+  "x": "An infant diagnosed with HIV should start antiretroviral therapy as early as possible, as early treatment greatly reduces illness and death.",
+  "xa": "الرضيع المصاب بـ HIV يبدأ العلاج المضاد للفيروس (ART) مبكراً."
+ },
+ "19903": {
+  "o": [
+   "Advise mother to give oral fluids",
+   "Give IV isotonic fluids (normal saline or Ringer's lactate)",
+   "Give medications only",
+   "Wait and observe"
+  ],
+  "x": "Severe dehydration needs rapid IV isotonic fluid replacement; oral fluids are for mild to moderate dehydration.",
+  "xa": "الجفاف الشديد يحتاج سوائل وريدية (IV isotonic fluids)."
+ },
+ "19904": {
+  "x": "Parents are responsible for supervising a newly diagnosed child's insulin, so they must learn administration; the 12-year-old can learn too but should not self-manage unsupervised right away.",
+  "xa": "في بداية تشخيص السكري نعلّم الأهل إعطاء الأنسولين لأنهم المسؤولون عن الإشراف."
+ },
+ "19907": {
+  "x": "Kwashiorkor (protein deficiency) causes edema, diarrhea, and reddish depigmented hair; marasmus is overall calorie deficiency with severe wasting.",
+  "xa": "الشعر الأحمر مع الإسهال علامة لنقص البروتين (Kwashiorkor)."
+ },
+ "19909": {
+  "x": "For children aged 1–8 years, each suction pass should last no longer than about 10 seconds to prevent hypoxia.",
+  "xa": "مدة الشفط للطفل من 1 إلى 8 سنوات لا تزيد عن 10 ثواني."
+ },
+ "19910": {
+  "x": "Older children and adolescents (8 years and above) can tolerate suction passes of up to 10–15 seconds, similar to adults.",
+  "xa": "مدة الشفط للطفل 8 سنوات وأكبر لا تزيد عن 15 ثانية."
+ },
+ "19911": {
+  "x": "Infants under 1 year have small oxygen reserves, so each suction pass should last 5 seconds or less.",
+  "xa": "مدة الشفط للرضيع أقل من سنة لا تزيد عن 5 ثواني."
+ },
+ "19914": {
+  "x": "Babies born by cesarean miss the vaginal squeeze that clears lung fluid, so moist crackles in the first hours are a normal transient finding.",
+  "xa": "الأصوات الرطبة في رئة المولود بعد القيصرية طبيعية في الساعات الأولى."
+ },
+ "19915": {
+  "a": 0,
+  "x": "Maternal serum AFP is only a screening test; a detailed (level II) ultrasound is what confirms the spinal defect prenatally.",
+  "xa": "AFP فحص مبدئي فقط، والتشخيص الأكيد للشق الشوكي يكون بالأشعة الصوتية (ultrasound)."
+ },
+ "19918": {
+  "x": "In WHO terms, disability is the restriction or lack of ability to perform an activity; impairment is the loss of structure or function and handicap is the social disadvantage.",
+  "xa": "الإعاقة (Disability) هي عدم القدرة على أداء نشاط."
+ },
+ "19919": {
+  "x": "The social model sees disability as created by social barriers, stigma and discrimination rather than by the person's condition.",
+  "xa": "النموذج الاجتماعي (Social Model) يعتبر الإعاقة نتيجة الظلم والتمييز في المجتمع."
+ },
+ "19920": {
+  "q": "How should a used needle be disposed of?",
+  "x": "Used needles go directly into a puncture-resistant sharps container without recapping, bending or breaking to prevent needlestick injuries.",
+  "xa": "الإبرة المستعملة توضع مباشرة في علبة الأدوات الحادة (sharps container) بدون إرجاع الغطاء."
+ },
+ "19924": {
+  "x": "Daily head circumference measurement is a simple, non-invasive way to detect the rising head size of developing hydrocephalus early.",
+  "xa": "قياس محيط الرأس يومياً يكشف استسقاء الرأس مبكراً."
+ },
+ "19925": {
+  "x": "A wet mask loses its filtering ability, so it must be removed and replaced right away to maintain airborne protection against varicella.",
+  "xa": "الكمام المبلول لا يحمي، لازم نغيره فوراً."
+ },
+ "19926": {
+  "q": "Which question best assesses a 17-year-old girl's relationship with her family?",
+  "x": "Asking whether family members visit is an open, non-judgmental way to assess family relationships and support.",
+  "xa": "نسأل المراهقة عن زيارات الأهل لنقيّم علاقتها بعائلتها."
+ },
+ "19931": {
+  "a": 2,
+  "x": "A cuff that is too large (adult cuff on a 1-year-old) gives a falsely low reading; a cuff that is too small gives a falsely high reading.",
+  "xa": "الكفة الكبيرة تعطي قراءة ضغط منخفضة كاذبة، والصغيرة تعطي قراءة مرتفعة."
+ },
+ "19933": {
+  "q": "What is the recommended duration for suctioning in a child?",
+  "x": "Each suction pass in a child should be under 10 seconds to avoid hypoxia and vagal bradycardia.",
+  "xa": "مدة الشفط للطفل أقل من 10 ثواني."
+ },
+ "19934": {
+  "x": "PKU is an inborn error of metabolism in which phenylalanine cannot be converted to tyrosine and builds up.",
+  "xa": "مرض PKU هو اضطراب في الأيض (metabolism)."
+ },
+ "19935": {
+  "x": "PKU newborn screening uses a heel-stick blood sample taken after the baby has had protein feeds.",
+  "xa": "فحص PKU يكون بعينة دم من الكعب (heel-stick)."
+ },
+ "19936": {
+  "o": [
+   "Respect parent's wishes and give no information",
+   "Explain to the parents the importance of age-appropriate teaching for the child",
+   "Wait until child is 18 years old",
+   "Give detailed medical explanation"
+  ],
+  "x": "A 7-year-old needs simple, age-appropriate information to cooperate with diabetes care, so the nurse should explain this to the parents and involve them rather than withhold all teaching.",
+  "xa": "نشرح للأهل أهمية تعليم الطفل معلومات بسيطة تناسب عمره عن السكري."
+ },
+ "19937": {
+  "x": "Shock and denial is the usual first reaction to a serious diagnosis such as Wilms tumor.",
+  "xa": "أول رد فعل للأهل عند سماع تشخيص خطير هو الإنكار (Denial)."
+ },
+ "19938": {
+  "x": "According to Kübler-Ross, denial is the first stage parents go through after hearing a cancer diagnosis.",
+  "xa": "المرحلة الأولى حسب كوبلر روس هي الإنكار (Denial)."
+ },
+ "19939": {
+  "x": "Shock and disbelief describe denial, the first Kübler-Ross stage, followed by anger, bargaining, depression and acceptance.",
+  "xa": "الصدمة وعدم التصديق تعني مرحلة الإنكار (Denial)."
+ },
+ "19940": {
+  "x": "Families caring for a child with schizophrenia need teaching on coping strategies, symptom management and medication adherence.",
+  "xa": "نعلّم الأهل طرق التعامل مع أعراض الفصام في البيت."
+ },
+ "19941": {
+  "x": "Prone (stomach) sleeping carries the highest SIDS risk; infants should be placed supine.",
+  "xa": "النوم على البطن (prone) أعلى خطر لموت الرضيع المفاجئ SIDS."
+ },
+ "19942": {
+  "x": "Corticosteroids are controller drugs that reduce airway inflammation and swelling; they do not provide immediate bronchodilation.",
+  "xa": "الكورتيزون في الربو يقلل الالتهاب والتورم في الشعب الهوائية."
+ },
+ "19944": {
+  "x": "Current guidelines recommend starting antiretroviral therapy immediately in any HIV-positive infant, without waiting.",
+  "xa": "الرضيع المصاب بـ HIV يبدأ العلاج المضاد للفيروس فوراً."
+ },
+ "19945": {
+  "x": "Cow's milk–based infant formula is the standard choice for healthy term infants; soy is reserved for specific indications.",
+  "xa": "الحليب الصناعي المصنوع من حليب البقر هو الخيار المناسب للرضيع السليم."
+ },
+ "19946": {
+  "x": "The nurse respects the couple's reproductive decision and supports it with genetic counseling so they can make an informed choice.",
+  "xa": "نحترم قرار الأهل ونحولهم للاستشارة الوراثية (genetic counseling)."
+ },
+ "19947": {
+  "x": "Genetic counseling gives parents the facts about recurrence risk and options without the nurse imposing a decision.",
+  "xa": "الأهل اللي عندهم طفل بمرض خلقي يحتاجون استشارة وراثية."
+ },
+ "19948": {
+  "o": [
+   "Avoid pregnancy",
+   "Genetic counseling",
+   "Proceed with pregnancy",
+   "Wait until older"
+  ],
+  "x": "With a 50% recurrence risk, genetic counseling is recommended so parents understand the risk and options before deciding.",
+  "xa": "مع احتمال 50% للمرض الوراثي ننصح بالاستشارة الوراثية."
+ },
+ "19949": {
+  "x": "Repeated congenital anomalies may have a genetic cause, so referral for genetic counseling is the best response.",
+  "xa": "عند تكرار التشوهات الخلقية نحول الأهل للاستشارة الوراثية."
+ },
+ "19950": {
+  "x": "Parents in denial benefit from clear information and education about the diagnosis, which helps them move toward acceptance.",
+  "xa": "الأهل الرافضين للتشخيص نعطيهم معلومات وتثقيف."
+ },
+ "19951": {
+  "x": "Children need adequate protein for growth and tissue repair, so a protein-rich diet is the key emphasis.",
+  "xa": "غذاء الطفل لازم يكون غني بالبروتين للنمو."
+ },
+ "19952": {
+  "x": "Health information about a minor is shared only with parents or legal guardians, so the nurse keeps confidentiality and directs relatives to them.",
+  "xa": "نحافظ على السرية ونحول الأقارب لسؤال الوالدين."
+ },
+ "19953": {
+  "x": "A planned education session lets the nurse teach the family thoroughly and check their understanding before discharge.",
+  "xa": "نرتب جلسة تثقيف للأهل عن الربو قبل الخروج."
+ },
+ "19954": {
+  "x": "Fever at home is managed with prescribed antipyretics and temperature monitoring while maintaining fluids; ice on skin and fluid restriction are harmful.",
+  "xa": "الحرارة في البيت تُعالج بخافض الحرارة الموصوف ومراقبة الحرارة."
+ },
+ "19955": {
+  "x": "Hyperthyroidism raises metabolic rate, so children need more calories and periods of rest to prevent weight loss and fatigue.",
+  "xa": "في فرط الغدة الدرقية نقلل النشاط ونزيد السعرات."
+ },
+ "19956": {
+  "x": "Explaining the benefits of vaccines respectfully helps parents make an informed decision; threatening or dismissive statements are not therapeutic.",
+  "xa": "نشرح للأهل أن التطعيم يحمي الطفل من مضاعفات خطيرة."
+ },
+ "19957": {
+  "x": "Weight loss, hyperactivity, insomnia and irritability reflect the high metabolic state of hyperthyroidism.",
+  "xa": "نقص الوزن وفرط الحركة والأرق علامات فرط الغدة الدرقية (Hyperthyroidism)."
+ },
+ "19958": {
+  "o": [
+   "Ignore",
+   "Treat only",
+   "Educate about prevention",
+   "Refer only"
+  ],
+  "x": "A key nursing role is health education, teaching families how to prevent and recognize infection.",
+  "xa": "دور الممرض تثقيف الأهل عن الوقاية من العدوى."
+ },
+ "19959": {
+  "x": "Parents of a child with congenital anomalies need counseling and emotional support to cope and plan care.",
+  "xa": "أهل الطفل المصاب بتشوهات خلقية يحتاجون دعم واستشارة."
+ },
+ "19965": {
+  "x": "Start with the least invasive steps (observation, auscultation, then palpation) and leave distressing procedures for last.",
+  "xa": "نبدأ فحص الطفل بالأقل إزعاجاً: الملاحظة ثم السماعة ثم الجس."
+ },
+ "19966": {
+  "x": "Infectious diarrhea spreads by the fecal-oral route through contact with contaminated hands and surfaces, so contact precautions apply.",
+  "xa": "إسهال الأطفال ينتقل بالتلامس (Contact)."
+ },
+ "19968": {
+  "x": "In an unconscious child with head trauma, cervical spine injury is assumed, so the spine is stabilized first while the airway is opened with a jaw-thrust.",
+  "xa": "في إصابة الرأس نثبت الرقبة (cervical spine) أولاً مع فتح مجرى الهواء."
+ },
+ "19970": {
+  "o": [
+   "Increase iron intake",
+   "Expose child to sunlight",
+   "Reduce physical activity",
+   "Avoid dairy products"
+  ],
+  "x": "Sunlight exposure lets the skin make vitamin D; dairy (often fortified) should be encouraged, not avoided.",
+  "xa": "لنقص فيتامين د نعرض الطفل لأشعة الشمس."
+ },
+ "19971": {
+  "q": "A mother asks why her 10-month-old son keeps getting ear infections. What is the main reason that infants and young children develop acute otitis media more often than adults?",
+  "x": "Children's eustachian tubes are short, wide and horizontal, letting nasopharyngeal secretions reach the middle ear easily.",
+  "xa": "قناة استاكيوس عند الطفل قصيرة وعريضة وأفقية، لذلك تكثر التهابات الأذن."
+ },
+ "19972": {
+  "q": "A child has severe dehydration. Which IV solution should be given?",
+  "x": "Severe dehydration is treated with isotonic fluid boluses (0.9% saline or Ringer's lactate) to restore circulating volume.",
+  "xa": "الجفاف الشديد يُعالج بمحلول Isotonic مثل Normal saline أو Ringer's lactate."
+ },
+ "19974": {
+  "x": "Knee-chest (squatting) position raises systemic vascular resistance and reduces right-to-left shunting, improving oxygenation during hypercyanotic spells.",
+  "xa": "وضعية الركبة للصدر (knee-chest) تحسن الأكسجين في نوبات الزرقة."
+ },
+ "19975": {
+  "x": "Elevating the head of the bed (semi-Fowler's, 30–45°) improves ventilation and lowers the risk of aspiration and ventilator-associated pneumonia.",
+  "xa": "الطفل على جهاز التنفس يوضع بوضعية نصف جلوس (Semi-Fowler's)."
+ },
+ "19976": {
+  "x": "RSV spreads mainly by direct contact with secretions and contaminated surfaces, so contact precautions are used.",
+  "xa": "فيروس RSV عزله تلامسي (Contact)."
+ },
+ "19977": {
+  "q": "A 4-month-old infant received the DTaP vaccine. Hours later, the mother reports redness and swelling at the injection site. The nurse instructs the mother to do which of the following?",
+  "o": [
+   "Apply a cold compress to the injection site",
+   "Apply a hot compress",
+   "Report to the clinic for a repeat injection on the other site",
+   "Stop all future vaccines"
+  ],
+  "x": "Local redness and swelling after DTaP are common and are relieved with a cool compress; heat, repeat injections or stopping vaccines are not indicated.",
+  "xa": "الاحمرار والتورم بعد تطعيم DTaP نعالجه بكمادات باردة."
+ },
+ "19979": {
+  "x": "Babies of diabetic mothers produce excess insulin in utero and become hypoglycemic after the cord is cut.",
+  "xa": "مولود الأم السكرية معرض لانخفاض السكر (hypoglycemia)."
+ },
+ "19980": {
+  "x": "Preterm infants lose heat quickly due to thin skin and little fat, so maintaining temperature under a radiant warmer is the priority.",
+  "xa": "أولوية المولود الخديج المحافظة على حرارته تحت الدفاية (warmer)."
+ },
+ "19981": {
+  "x": "Prevalence depends on incidence and duration; a higher prevalence in under-5s mainly reflects a higher incidence (more new cases) in that age group.",
+  "xa": "ارتفاع الانتشار عند الأطفال تحت 5 سنوات سببه ارتفاع حالات الإصابة الجديدة (incidence)."
+ }
+}
