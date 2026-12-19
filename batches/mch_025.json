@@ -1,0 +1,380 @@
+{
+ "16800": {
+  "x": "COPD causes chronic hypoxia and pulmonary vasoconstriction, leading to pulmonary hypertension and right-sided heart failure (cor pulmonale), its classic complication.",
+  "xa": "مرض الانسداد الرئوي المزمن COPD يسبب فشل الجهة اليمنى من القلب (Cor pulmonale).",
+  "o": [
+   "Pulmonary embolism",
+   "Cor pulmonale",
+   "Pneumonia",
+   "Lung cancer"
+  ]
+ },
+ "16801": {
+  "x": "In incomplete abortion part of the products of conception is expelled while some tissue (often placenta) stays in the uterus, causing continued bleeding; a closed cervix describes threatened abortion.",
+  "xa": "الإجهاض غير الكامل (Incomplete abortion): ينزل جزء من الحمل ويبقى جزء داخل الرحم.",
+  "a": 1
+ },
+ "16802": {
+  "x": "The second stage of labor runs from full cervical dilation (10 cm) to the birth of the baby; dilation is stage one and placental delivery is stage three.",
+  "xa": "المرحلة الثانية من الولادة: من الفتحة الكاملة 10 سم إلى خروج الطفل."
+ },
+ "16803": {
+  "x": "A nullipara is a woman who has never given birth to a viable fetus (past 20 weeks); a primipara has given birth once.",
+  "xa": "Nullipara هي المرأة التي لم تلد أبداً."
+ },
+ "16804": {
+  "x": "The hCG test detects human chorionic gonadotropin, the hormone made by the trophoblast/placenta in pregnancy.",
+  "xa": "تحليل HCG يكشف هرمون الحمل."
+ },
+ "16805": {
+  "x": "CTG stands for cardiotocography, which records the fetal heart rate together with uterine contractions.",
+  "xa": "CTG تعني Cardiotocography: تسجيل نبض الجنين مع الطلق."
+ },
+ "16806": {
+  "x": "The antepartum period covers the whole pregnancy, from conception until labor begins.",
+  "xa": "فترة Antepartum هي فترة الحمل من الإخصاب حتى بداية الولادة."
+ },
+ "16807": {
+  "x": "Stage two of labor begins at full dilation and ends with delivery of the baby.",
+  "xa": "المرحلة الثانية: من الفتحة الكاملة حتى ولادة الطفل."
+ },
+ "16808": {
+  "x": "Unpasteurized (raw-milk) cheese can carry Listeria, which can cause miscarriage, stillbirth or neonatal infection; pasteurized dairy is safe.",
+  "xa": "الجبن غير المبستر قد ينقل بكتيريا الليستيريا (Listeria) فيجب تجنبه في الحمل."
+ },
+ "16809": {
+  "x": "Soft cheeses (often unpasteurized, e.g., brie, feta) carry a risk of Listeria and should be limited or avoided in pregnancy.",
+  "xa": "الأجبان الطرية خطر عدوى الليستيريا (Listeria) على الحامل."
+ },
+ "16812": {
+  "x": "After placental delivery, estrogen and progesterone fall sharply, allowing prolactin to act and rise with suckling to start milk production.",
+  "xa": "بعد الولادة يرتفع هرمون الحليب البرولاكتين (Prolactin)."
+ },
+ "16814": {
+  "x": "Progesterone, supported by estrogen, prepares and maintains the endometrium (decidua) so the fertilized ovum can implant.",
+  "xa": "البروجستيرون مع الإستروجين يجهزان بطانة الرحم لانغراس البويضة."
+ },
+ "16815": {
+  "x": "Artificial rupture of membranes (amniotomy) when the presenting part is not engaged lets fluid gush out and can sweep the cord down, causing cord prolapse.",
+  "xa": "تمزيق الأغشية (Amniotomy) قبل نزول رأس الجنين يزيد خطر هبوط الحبل السري.",
+  "o": [
+   "Amniotomy",
+   "Amniocentesis",
+   "Cordocentesis",
+   "External version"
+  ]
+ },
+ "16817": {
+  "x": "Dependent leg edema in pregnancy is relieved by elevating the legs, lying on the left side and avoiding prolonged standing; fluids should not be restricted.",
+  "xa": "لتورم الساقين في الحمل: ارفعي الساقين وتجنبي الوقوف الطويل.",
+  "o": [
+   "Stand while doing all activities",
+   "Elevate the legs when resting and avoid prolonged standing",
+   "Exercise vigorously",
+   "Restrict fluid intake"
+  ]
+ },
+ "16818": {
+  "x": "Leopold maneuvers are four abdominal palpations used mainly to determine fetal presentation (also lie and position).",
+  "xa": "مناورات ليوبولد (Leopold) لتحديد وضعية ومجيء الجنين."
+ },
+ "16819": {
+  "x": "A hydatidiform mole typically gives a uterus larger than expected for dates with no fetal heart tones, plus very high hCG and dark vaginal bleeding.",
+  "xa": "الحمل العنقودي: رحم أكبر من عمر الحمل وبدون نبض جنين."
+ },
+ "16820": {
+  "x": "The non-stress test is external, needle-free monitoring of fetal heart rate response to movement, so it carries no risk; amniocentesis, cordocentesis and CVS are invasive.",
+  "xa": "فحص NST غير جراحي وآمن للأم والجنين."
+ },
+ "16822": {
+  "x": "Lochia rubra normally lasts about 1–3 days; persistence beyond about a week suggests subinvolution or retained fragments. Small clots early and a fleshy odor are normal.",
+  "xa": "استمرار الدم الأحمر (Lochia rubra) أكثر من أسبوع غير طبيعي.",
+  "q": "Lochia rubra is considered abnormal if it:",
+  "o": [
+   "Lasts 1–3 days",
+   "Lasts more than 7 days",
+   "Contains a few small clots on the first day",
+   "Has a fleshy, earthy odor"
+  ]
+ },
+ "16823": {
+  "x": "Threatened abortion is managed conservatively with rest or reduced activity, pelvic rest and monitoring of bleeding.",
+  "xa": "في الإجهاض المهدد (Threatened abortion): الراحة وتقليل النشاط."
+ },
+ "16826": {
+  "x": "Missed abortion is death of the embryo/fetus with retention of the products in the uterus and a closed cervix.",
+  "xa": "الإجهاض المنسي (Missed abortion): وفاة الجنين وبقاؤه داخل الرحم."
+ },
+ "16827": {
+  "x": "Heavy postpartum bleeding from a bleeding disorder can quickly reduce circulating volume and lead to hypovolemic shock, the most dangerous complication.",
+  "xa": "أخطر مضاعفة للنزيف بعد الولادة هي صدمة نقص الحجم (Hypovolemic shock)."
+ },
+ "16831": {
+  "x": "Ectopic pregnancy occurs in about 1–2% of all pregnancies, most often in the fallopian tube.",
+  "xa": "الحمل خارج الرحم يحدث في حوالي 1–2% من الحمل."
+ },
+ "16832": {
+  "x": "The uterus grows from about 60 g before pregnancy to roughly 1000 g at term.",
+  "xa": "وزن الرحم عند نهاية الحمل حوالي 1 كجم."
+ },
+ "16834": {
+  "x": "The traditional schedule (monthly to 28 weeks, every 2 weeks to 36 weeks, then weekly) gives about 12 prenatal visits in a normal pregnancy.",
+  "xa": "متوسط زيارات الحمل حوالي 12 زيارة."
+ },
+ "16837": {
+  "x": "If diet and exercise fail, insulin is the preferred drug for gestational diabetes because it does not cross the placenta; short-acting insulin controls after-meal glucose spikes.",
+  "xa": "علاج سكري الحمل الأفضل هو الإنسولين (Insulin)."
+ },
+ "16838": {
+  "x": "Daily weighing helps detect sudden weight gain from fluid retention, an early sign that preeclampsia is worsening; strict bed rest and salt restriction are no longer advised.",
+  "xa": "مريضة تسمم الحمل تراقب وزنها يومياً لاكتشاف احتباس السوائل."
+ },
+ "16840": {
+  "x": "Placenta previa classically causes sudden painless bright red vaginal bleeding; painful bleeding with a tender abdomen suggests abruption.",
+  "xa": "المشيمة المنزاحة (Placenta previa): نزيف بدون ألم."
+ },
+ "16841": {
+  "x": "On day 2 the discharge is lochia rubra, which is red; serosa (pink-brown) follows around days 4–10 and alba (yellow-white) later.",
+  "xa": "في اليوم الثاني بعد الولادة يكون النفاس أحمر (Lochia rubra)."
+ },
+ "16843": {
+  "x": "WHO recommends at least 8 antenatal contacts in a normal pregnancy, so 8–10 visits is correct.",
+  "xa": "منظمة الصحة العالمية توصي بـ 8 زيارات حمل على الأقل."
+ },
+ "16844": {
+  "x": "Antepartum means the period of pregnancy from its start/diagnosis until birth (labor); 40 days after delivery is the postpartum period.",
+  "xa": "Antepartum من بداية الحمل حتى الولادة."
+ },
+ "16848": {
+  "x": "Early decelerations mirror contractions and are caused by fetal head compression; they are benign and need no intervention apart from continued monitoring.",
+  "xa": "التباطؤ المبكر (Early deceleration) طبيعي ولا يحتاج تدخل.",
+  "a": 3,
+  "o": [
+   "Change position",
+   "Oxygen",
+   "Stop oxytocin",
+   "No intervention; continue monitoring"
+  ]
+ },
+ "16849": {
+  "x": "The latent phase is early labor with slow cervical change (0–3 cm traditionally, up to 6 cm in newer guidelines) and mild irregular contractions.",
+  "xa": "المرحلة الكامنة (Latent phase) بداية الولادة مع توسع بطيء لعنق الرحم."
+ },
+ "16850": {
+  "x": "Folic acid is needed for neural tube closure in early pregnancy and prevents defects like spina bifida and anencephaly.",
+  "xa": "حمض الفوليك (Folic acid) يمنع تشوهات الأنبوب العصبي."
+ },
+ "16851": {
+  "x": "Prolonged labor exhausts the uterine muscle so it cannot contract well after delivery, which leads to atony and hemorrhage.",
+  "xa": "الولادة الطويلة تتعب عضلة الرحم فيرتخي وينزف (Uterine atony)."
+ },
+ "16852": {
+  "x": "The myometrium is the smooth muscle layer of the uterus; its contractions dilate the cervix, expel the fetus and clamp vessels after birth.",
+  "xa": "طبقة Myometrium هي العضلة التي تنقبض أثناء الولادة."
+ },
+ "16853": {
+  "x": "An ambivalent, anxious mother asking about ending the pregnancy first needs emotional support, reassurance and counseling; nutrition and family planning come later, and induction is not indicated.",
+  "xa": "الأم القلقة الرافضة للحمل تحتاج أولاً الدعم والطمأنة والإرشاد.",
+  "q": "A 13-week pregnant multigravida woman with five children is anxious and apprehensive and is not willing to continue with this pregnancy. She is underweight, malnourished and overworked (BMI 17 kg/m²). What intervention is desired immediately?"
+ },
+ "16854": {
+  "x": "Side-lying (Sims') position after delivery is comfortable, takes pressure off the perineum and allows lochia to drain.",
+  "xa": "وضعية سيمز (Sims) بعد الولادة للراحة وتسهيل نزول الإفرازات."
+ },
+ "16855": {
+  "x": "The placenta is inspected to confirm all cotyledons and membranes are complete, because retained pieces cause postpartum hemorrhage and infection.",
+  "xa": "نفحص المشيمة للتأكد أنها كاملة (Cotyledons) لمنع النزيف."
+ },
+ "16856": {
+  "x": "Indomethacin, a prostaglandin inhibitor, is used as a tocolytic to suppress preterm contractions (usually before 32 weeks).",
+  "xa": "الإندوميثاسين (Indomethacin) يوقف طلق الولادة المبكرة."
+ },
+ "16859": {
+  "x": "Most fetuses near term are in a longitudinal lie with vertex presentation, usually occiput anterior.",
+  "xa": "الوضع الأشيع للجنين قبل الولادة: الرأس لأسفل (Vertex, OA)."
+ },
+ "16860": {
+  "x": "Endometritis (infection of the uterine lining) is the most common postpartum infection, especially after cesarean birth.",
+  "xa": "التهاب بطانة الرحم (Endometritis) أشيع عدوى بعد الولادة."
+ },
+ "16861": {
+  "x": "Regular antenatal care detects and treats complications early, which is the most effective way to lower maternal deaths.",
+  "xa": "متابعة الحمل المنتظمة أهم شيء لتقليل وفيات الأمهات."
+ },
+ "16863": {
+  "x": "Postpartum hemorrhage is the leading cause of maternal death, so bleeding is the most important thing to monitor after birth.",
+  "xa": "أهم مضاعفة نراقبها بعد الولادة هي النزيف."
+ },
+ "16865": {
+  "x": "Vitamin B9 (folic acid) prevents neural tube defects; iron prevents anemia and calcium supports bones.",
+  "xa": "فيتامين B9 (حمض الفوليك) يمنع تشوهات الأنبوب العصبي."
+ },
+ "16866": {
+  "x": "Recommended gain depends on pre-pregnancy BMI: about 11.5–16 kg for normal weight, 5–9 kg for obese, so 5–16 kg covers the normal range.",
+  "xa": "زيادة الوزن الطبيعية في الحمل تقريباً بين 5 و16 كجم حسب الوزن قبل الحمل."
+ },
+ "16867": {
+  "x": "Pregnancy tests detect the beta subunit of hCG, which is specific to pregnancy; the alpha subunit is shared with LH, FSH and TSH.",
+  "xa": "فحص الحمل الإيجابي يعتمد على Beta HCG.",
+  "a": 1
+ },
+ "16868": {
+  "x": "The standard pregnancy test measures hCG in urine or blood.",
+  "xa": "تحليل الحمل هو HCG."
+ },
+ "16871": {
+  "x": "With cord prolapse the nurse lifts the presenting part off the cord, places the mother knee-chest or Trendelenburg, and prepares for emergency cesarean; never push the cord back.",
+  "xa": "عند هبوط الحبل السري: ارفع الجزء النازل عن الحبل وجهزي لقيصرية طارئة."
+ },
+ "16872": {
+  "x": "In the fourth stage the priority is checking the fundus and massaging it if boggy to prevent hemorrhage from uterine atony.",
+  "xa": "في المرحلة الرابعة: تدليك قاع الرحم (Fundal massage) لمنع النزيف."
+ },
+ "16873": {
+  "x": "Ruptured ectopic pregnancy causes major internal bleeding, so after surgery fluid volume deficit (circulation) takes priority over pain, anxiety or infection risk.",
+  "xa": "الأولوية بعد عملية الحمل خارج الرحم: نقص حجم السوائل (Fluid volume deficit).",
+  "a": 3
+ },
+ "16876": {
+  "x": "Leopold's maneuvers are abdominal palpations that identify fetal presentation, position and lie; they do not deliver or repair anything.",
+  "xa": "مناورات ليوبولد لتحديد مجيء ووضع واتجاه الجنين."
+ },
+ "16877": {
+  "x": "Antenatal corticosteroids such as dexamethasone speed fetal surfactant production and lung maturity before a preterm or early cesarean birth.",
+  "xa": "الديكساميثازون (Dexamethasone) لإنضاج رئة الجنين."
+ },
+ "16879": {
+  "x": "Methylergonovine is an ergot alkaloid that causes sustained uterine contraction to prevent or treat postpartum hemorrhage; it is avoided in hypertension.",
+  "xa": "الميثرجين (Methergine) يقبض الرحم لعلاج نزيف ما بعد الولادة."
+ },
+ "16880": {
+  "x": "The Brodie-Trendelenburg test checks valve competence in the superficial (saphenous) and perforator veins to diagnose varicose veins.",
+  "xa": "اختبار Brodie-Trendelenburg لتشخيص الدوالي (Varicose veins).",
+  "o": [
+   "DVT",
+   "Varicose vein",
+   "Valvular disorder",
+   "Thrombophlebitis"
+  ]
+ },
+ "16881": {
+  "x": "WHO's 2016 model recommends at least 8 antenatal contacts in a normal pregnancy, so 8–10 visits is the best answer.",
+  "xa": "عدد زيارات الحمل الموصى بها 8 زيارات على الأقل (WHO).",
+  "a": 2
+ },
+ "16883": {
+  "x": "WHO recommends 8 antenatal contacts for a normal pregnancy, replacing the older 4-visit model.",
+  "xa": "منظمة الصحة العالمية توصي بـ 8 زيارات حمل."
+ },
+ "16885": {
+  "x": "The current WHO recommendation is a minimum of 8 antenatal contacts.",
+  "xa": "عدد زيارات الحمل الموصى بها 8."
+ },
+ "16886": {
+  "x": "The routine schedule (monthly to 28 weeks, every 2 weeks to 36, then weekly until birth) gives about 10–12 visits.",
+  "xa": "الجدول الروتيني لزيارات الحمل يعطي حوالي 10–12 زيارة."
+ },
+ "16887": {
+  "x": "Clomiphene citrate is an ovulation-inducing drug for anovulatory infertility; multiple pregnancy is a side effect, not its purpose.",
+  "xa": "الكلوميفين (Clomiphene) يستخدم لتحفيز التبويض.",
+  "a": 1,
+  "q": "What is clomiphene citrate used for?"
+ },
+ "16888": {
+  "x": "Right after birth the uterus weighs about 1000 g and shrinks to about 60 g by around 6 weeks through involution.",
+  "xa": "وزن الرحم بعد الولادة مباشرة حوالي 1 كجم."
+ },
+ "16889": {
+  "x": "In the second stage the mother pushes and the baby is born; dilation is stage one, placenta stage three, recovery stage four.",
+  "xa": "في المرحلة الثانية يولد الطفل."
+ },
+ "16891": {
+  "x": "A severe headache can signal preeclampsia and should be reported, so this statement shows understanding; vision changes are never normal.",
+  "xa": "الصداع الشديد في الحمل علامة خطر يجب التبليغ عنها."
+ },
+ "16892": {
+  "x": "Ginger, plus small frequent meals, is a safe remedy proven to ease pregnancy nausea; coffee, spicy food and alcohol make it worse or are harmful.",
+  "xa": "الزنجبيل (Ginger) يخفف الغثيان في الحمل."
+ },
+ "16894": {
+  "x": "A foul smell of lochia suggests infection such as endometritis and must be reported; normal lochia smells fleshy.",
+  "xa": "الرائحة الكريهة للنفاس تدل على عدوى."
+ },
+ "16895": {
+  "x": "In stage two the nurse coaches pushing with each contraction, monitors the fetal heart and prepares for birth.",
+  "xa": "في المرحلة الثانية: شجعي الأم على الدفع مع الطلق وجهزي للولادة."
+ },
+ "16897": {
+  "x": "The fourth stage of labor is the first 1–4 hours after placental delivery, when the mother recovers and is watched for hemorrhage.",
+  "xa": "الساعة الأولى بعد الولادة هي المرحلة الرابعة."
+ },
+ "16898": {
+  "x": "The overall purpose of the first postpartum assessment is to confirm the mother is physically stable; fundus, lochia and vital signs are parts of that goal.",
+  "xa": "الهدف من أول تقييم بعد الولادة هو التأكد أن الأم مستقرة جسدياً."
+ },
+ "16899": {
+  "x": "In the fourth stage the nurse closely monitors vital signs, fundus and bleeding to catch postpartum hemorrhage early.",
+  "xa": "في المرحلة الرابعة: راقبي العلامات الحيوية والنزيف."
+ },
+ "16902": {
+  "x": "Unexplained injuries (especially to the abdomen, breasts or face), inconsistent explanations and late care are signs that should raise suspicion of abuse; ideally all pregnant women are screened privately.",
+  "xa": "اشتبهي بالعنف عند ملاحظة علامات جسدية غير مبررة."
+ },
+ "16903": {
+  "x": "A fetal scalp electrode is attached directly to the fetal scalp, which is only possible after the membranes have ruptured and the cervix is dilated (about 2–3 cm).",
+  "xa": "قطب رأس الجنين يحتاج تمزق الأغشية وتوسع عنق الرحم."
+ },
+ "16904": {
+  "x": "Late-onset (breast milk) jaundice appears after the first week, peaks at about 2 weeks and may last several weeks, so 2–4 weeks fits best.",
+  "xa": "يرقان حليب الأم المتأخر (Breast milk jaundice) يظهر بعد الأسبوع الأول ويبلغ ذروته حوالي أسبوعين."
+ },
+ "16905": {
+  "x": "Placental hormones that cause insulin resistance rise in the second half of pregnancy, so GDM usually appears in the 2nd–3rd trimester (screened at 24–28 weeks).",
+  "xa": "سكري الحمل يظهر غالباً في الثلث الثاني والثالث."
+ },
+ "16907": {
+  "x": "Early breastfeeding jaundice, caused by poor intake, usually appears around days 2–4 after birth.",
+  "xa": "يرقان الرضاعة المبكر يظهر حوالي اليوم 2–4 بعد الولادة."
+ },
+ "16909": {
+  "x": "Type II pneumocytes begin producing surfactant around 24 weeks' gestation, but enough for mature lungs is reached only around 34–36 weeks.",
+  "xa": "إنتاج السيرفاكتانت (Surfactant) يبدأ حوالي الأسبوع 24.",
+  "a": 1,
+  "o": [
+   "21 weeks",
+   "24 weeks",
+   "28 weeks",
+   "16 weeks"
+  ]
+ },
+ "16911": {
+  "x": "Routine GDM screening with a glucose challenge test is done at 24–28 weeks, when insulin resistance appears.",
+  "xa": "فحص سكري الحمل الروتيني بين الأسبوع 24 و28."
+ },
+ "16912": {
+  "x": "Surfactant levels are usually sufficient for mature lungs (L/S ratio ≥ 2:1) by about 35–36 weeks.",
+  "xa": "السيرفاكتانت يكتمل تقريباً عند الأسبوع 36."
+ },
+ "16913": {
+  "x": "Analgesia, especially epidural or opioids, is best given once labor is well established (active phase), to avoid slowing early labor.",
+  "xa": "أفضل وقت للمسكن عندما يكون الطلق منتظماً وثابتاً (Active labor)."
+ },
+ "16914": {
+  "x": "With placenta previa a vaginal exam can disturb the placenta and cause massive hemorrhage, so it is contraindicated.",
+  "xa": "ممنوع الفحص المهبلي في المشيمة المنزاحة (Placenta previa)."
+ },
+ "16915": {
+  "x": "Perineal care is done gently from front to back (urethra toward anus) to avoid carrying fecal bacteria to the vagina and urethra.",
+  "xa": "تنظيف العجان يكون من الأمام للخلف.",
+  "o": [
+   "Use circular motions around the vulva",
+   "Cleanse from front to back (urethra toward anus)",
+   "Cleanse from back to front to avoid contamination",
+   "Use soap and scrub vigorously"
+  ]
+ },
+ "16916": {
+  "x": "The neural tube closes by about 4 weeks after conception, so folic acid should start before conception and continue through the first trimester.",
+  "xa": "حمض الفوليك يبدأ قبل الحمل ويستمر في الثلث الأول."
+ }
+}

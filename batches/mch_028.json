@@ -1,0 +1,516 @@
+{
+ "17123": {
+  "q": "A pregnant woman is admitted to the gynecology ward with vaginal bleeding and a closed (undilated) cervix. The bleeding stopped before with bed rest and returned with effort. She is diagnosed with threatened abortion. What treatment should the nurse expect?",
+  "x": "Threatened abortion (bleeding with a closed cervix) is managed conservatively with bed rest and avoiding strenuous activity; D&C, induction or surgery are for inevitable, incomplete or missed abortion.",
+  "xa": "الإجهاض المهدد (threatened abortion) علاجه الراحة في السرير (bed rest)."
+ },
+ "17124": {
+  "a": 2,
+  "q": "A pregnant woman tells the nurse, \"I feel I depend on my husband and my family.\" How should the nurse interpret this?",
+  "x": "Increased dependency on the partner and family is a normal psychological change of pregnancy, especially as it progresses; it does not indicate a problem with self-esteem or ambivalence.",
+  "xa": "الاعتماد على الزوج والأهل أثناء الحمل شيء طبيعي (normal)."
+ },
+ "17125": {
+  "q": "A woman is in labor, and her fetal heart rate (FHR) is 150 bpm. What should the nurse do?",
+  "x": "Normal FHR is 110–160 bpm, so 150 bpm is reassuring and is simply recorded; no emergency action is needed.",
+  "xa": "نبض الجنين الطبيعي 110–160، فـ150 طبيعي ويُسجَّل فقط."
+ },
+ "17126": {
+  "q": "A client at 6 weeks' gestation presents with severe lower abdominal pain, vaginal spotting, and shoulder pain. Ultrasound is pending. Which finding is indicative of an ectopic pregnancy?",
+  "x": "Ectopic pregnancy means implantation outside the uterine cavity, most often in the fallopian tube; shoulder pain suggests intraperitoneal bleeding from rupture.",
+  "xa": "الحمل خارج الرحم (ectopic) غالباً يكون في قناة فالوب (fallopian tube)."
+ },
+ "17127": {
+  "q": "A postpartum woman is depressed, lacks support, and is from a different culture. What should the nurse include in the plan of care?",
+  "x": "Involving the husband and family provides support and respects her cultural values, which helps in postpartum depression; isolating her or giving generic teaching does not.",
+  "xa": "إشراك الزوج والعائلة يدعم الأم المكتئبة ويحترم ثقافتها."
+ },
+ "17129": {
+  "q": "Mastitis is a breast infection. What is the first-line treatment?",
+  "x": "Mastitis is treated with antibiotics while breastfeeding continues, because emptying the breast helps clear the infection; drainage is only for an abscess.",
+  "xa": "التهاب الثدي (mastitis): مضاد حيوي مع الاستمرار في الرضاعة."
+ },
+ "17131": {
+  "q": "For a pregnant woman in active labor, how often should the midwife perform vaginal examinations?",
+  "x": "Vaginal examinations should be limited (about every 4 hours or when clinically indicated) because frequent exams increase the risk of infection, especially after membrane rupture.",
+  "xa": "الفحص المهبلي يكون محدوداً لتقليل خطر العدوى."
+ },
+ "17132": {
+  "q": "A midwife is counseling a mother whose 1-year-old was born with spina bifida. The mother plans another pregnancy. What is the most important measure the midwife should recommend?",
+  "x": "Folic acid taken before conception and in early pregnancy greatly reduces the recurrence of neural tube defects such as spina bifida.",
+  "xa": "حمض الفوليك (folic acid) قبل الحمل يقلل تكرار عيوب الأنبوب العصبي."
+ },
+ "17134": {
+  "o": [
+   "Early postpartum hemorrhage",
+   "Late postpartum hemorrhage",
+   "Primary postpartum hemorrhage",
+   "Normal lochia rubra"
+  ],
+  "q": "A female patient comes to the ER two weeks postpartum with hemorrhage. What type of postpartum hemorrhage is the nurse expecting?",
+  "x": "Bleeding after the first 24 hours and up to 6–12 weeks postpartum is late (secondary) PPH; early (primary) PPH occurs within 24 hours, and heavy bleeding at 2 weeks is not normal lochia.",
+  "xa": "النزيف بعد 24 ساعة من الولادة = نزيف متأخر (late/secondary PPH)."
+ },
+ "17135": {
+  "q": "A 36-week pregnant woman is experiencing irregular contractions and has a closed cervix. What would be the appropriate advice during contractions?",
+  "x": "Irregular contractions with a closed cervix are false (Braxton Hicks) labor, which usually eases with walking or a change of activity; bed rest and pain medication are not needed.",
+  "xa": "الطلق الكاذب (false labor) يخف غالباً مع المشي."
+ },
+ "17137": {
+  "q": "A pregnant patient admits to using cocaine during pregnancy. What should the nurse do?",
+  "x": "Cocaine use in pregnancy risks placental abruption, preterm labor and fetal harm, so the nurse notifies the physician for evaluation and care; ignoring it or calling security is inappropriate.",
+  "xa": "استخدام الكوكايين أثناء الحمل خطير، فيجب إبلاغ الطبيب."
+ },
+ "17138": {
+  "q": "A multiparous client at her prenatal visit tells the nurse, \"I truly cherish my kids, but I honestly didn't plan or wish to expand our family further.\" How should the nurse interpret this statement?",
+  "x": "Mixed feelings about an unplanned pregnancy are ambivalence, which is common especially in early pregnancy; it is not denial, psychosis or postpartum depression.",
+  "xa": "المشاعر المختلطة تجاه حمل غير مخطط = تردد (ambivalence)، وهو شائع."
+ },
+ "17139": {
+  "q": "A pregnant woman presents to the emergency unit with vaginal bleeding and is diagnosed with an incomplete abortion. Which assessment finding matches this diagnosis?",
+  "x": "In incomplete abortion part of the products of conception is expelled while some tissue remains in the uterus, usually with an open cervix; complete expulsion is complete abortion.",
+  "xa": "الإجهاض غير الكامل (incomplete): خروج جزء من الحمل وبقاء أنسجة في الرحم."
+ },
+ "17141": {
+  "q": "A patient scheduled for lithotripsy tells the nurse she is two months pregnant. Which action should the nurse take?",
+  "x": "Lithotripsy (shock waves and fluoroscopy) is contraindicated in pregnancy, so the nurse holds the procedure and informs the physician.",
+  "xa": "تفتيت الحصى (lithotripsy) ممنوع في الحمل، أوقف الإجراء وبلّغ الطبيب."
+ },
+ "17143": {
+  "o": [
+   "Lochia pink",
+   "Sign of abnormal hemoglobin",
+   "Infection",
+   "Bleeding"
+  ],
+  "q": "A postpartum woman has lochia with a foul smell during the first three to ten postpartum days. The nurse should suspect:",
+  "x": "Normal lochia has a fleshy, non-offensive odor; a foul smell indicates uterine infection (endometritis).",
+  "xa": "رائحة كريهة للنفاس (lochia) تدل على عدوى (infection)."
+ },
+ "17144": {
+  "q": "A pregnant woman wants to be awake and participate in her C-section delivery and also have pain control. Which method would satisfy her needs?",
+  "x": "Epidural (regional) anesthesia blocks pain while the mother stays awake to experience the birth; general anesthesia makes her unconscious and a pudendal block is not enough for surgery.",
+  "xa": "الإبرة فوق الجافية (epidural) تسكّن الألم والأم صاحية."
+ },
+ "17145": {
+  "q": "Where is the best place to locate systematic reviews?",
+  "x": "The Cochrane Library specializes in high-quality systematic reviews; PubMed, MEDLINE and CINAHL are general databases of individual studies.",
+  "xa": "أفضل مكان للمراجعات المنهجية (systematic reviews) هو Cochrane Library."
+ },
+ "17157": {
+  "q": "Which vitamin supplement can decrease the incidence of neural tube defects such as anencephaly and spina bifida in the newborn?",
+  "x": "Folic acid supplementation before and during early pregnancy prevents most neural tube defects.",
+  "xa": "حمض الفوليك (folic acid) يمنع عيوب الأنبوب العصبي."
+ },
+ "17159": {
+  "q": "While caring for a neonate with meningococcal meningitis, the nurse should avoid positioning the child on the:",
+  "x": "Neonates with meningitis are usually positioned side-lying, which is more comfortable for neck stiffness and lowers aspiration risk with vomiting; the supine position is avoided.",
+  "xa": "طفل التهاب السحايا يوضع على جنبه، ونتجنب وضعه على ظهره."
+ },
+ "17160": {
+  "q": "A nurse is preparing to administer RhoGAM to an Rh-negative woman who delivered an Rh-positive newborn. What does this intervention prevent?",
+  "x": "RhoGAM given within 72 hours prevents the mother from producing anti-Rh antibodies (sensitization), protecting future Rh-positive pregnancies from hemolytic disease.",
+  "xa": "RhoGAM يمنع جسم الأم من تكوين أجسام مضادة (antibodies)."
+ },
+ "17162": {
+  "q": "A nurse in the postnatal ward is caring for a multiparous patient who just delivered a healthy newborn. When should the nurse take the patient's vital signs?",
+  "x": "During the fourth stage of labor, vital signs and fundus are checked every 15 minutes for the first hour to detect hemorrhage early.",
+  "xa": "العلامات الحيوية بعد الولادة كل 15 دقيقة في الساعة الأولى."
+ },
+ "17163": {
+  "q": "A newborn is admitted to the NICU with tracheoesophageal fistula (TEF). Which nursing intervention should be included?",
+  "x": "Before surgical repair the infant with TEF is kept NPO with the head elevated to prevent aspiration of secretions and gastric reflux into the lungs; any feeding risks aspiration.",
+  "xa": "الناسور الرغامي المريئي (TEF): رفع الرأس وصيام تام (NPO)."
+ },
+ "17165": {
+  "q": "In determining the one-minute APGAR score of a male infant, the nurse finds a heart rate of 120/min and respiratory rate of 44/min. He has some flexion with slight resistance to straightening, a loud cry, and acrocyanosis. What is the APGAR score?",
+  "x": "Heart rate >100 = 2, good respirations with loud cry = 2, some flexion = 1, vigorous cry (reflex) = 2, acrocyanosis = 1, total 8.",
+  "xa": "مجموع أبغار (APGAR) هنا 8: نقص نقطة للتوتر العضلي ونقطة للون."
+ },
+ "17167": {
+  "q": "A gravida 3 para 2 presents to the Maternity Triage Unit after her membranes ruptured at home with clear fluid. The head is engaged, contractions are every 5–7 minutes lasting 60–90 seconds, the cervix is 4 cm dilated and 90% effaced, and she rates pain 7/10. Which finding is most indicative of true labor?",
+  "x": "Progressive cervical dilatation and effacement is the definitive sign of true labor; pain, contractions and engagement can occur in false labor too.",
+  "xa": "أهم علامة للطلق الحقيقي هي توسع وانمحاء عنق الرحم (dilatation & effacement)."
+ },
+ "17168": {
+  "q": "During vaginal examination, the nurse palpates the posterior fontanel in the right upper (anterior) quadrant of the maternal pelvis. What is the fetal position?",
+  "x": "The posterior fontanel marks the occiput; occiput on the mother's right side and toward the front (anterior) is right occiput anterior (ROA).",
+  "xa": "اليافوخ الخلفي يمين وأمام = ROA."
+ },
+ "17169": {
+  "q": "A nurse documented a newborn assessment: heart rate less than 100/min; respiratory rate 28/min, irregular; minimal flexion of extremities; grimace on stimulation; body pink, extremities blue. What is the total Apgar score?",
+  "x": "HR <100 = 1, slow irregular breathing = 1, some flexion = 1, grimace = 1, acrocyanosis = 1, total 5.",
+  "xa": "كل بند أخذ نقطة واحدة، فمجموع أبغار = 5."
+ },
+ "17170": {
+  "o": [
+   "3",
+   "5",
+   "7",
+   "10"
+  ],
+  "a": 1,
+  "q": "Which APGAR score indicates moderate depression (moderate risk) at the first and fifth minutes of assessment?",
+  "x": "APGAR 7–10 is normal, 4–6 is moderate depression, and 0–3 is severe depression needing resuscitation, so 5 indicates moderate depression.",
+  "xa": "أبغار 4–6 = اكتئاب متوسط (moderate)، 7–10 طبيعي."
+ },
+ "17171": {
+  "q": "A neonate after delivery has a normal heart rate and respiratory rate, pink skin, active reflexes, and a lusty cry. What is the most appropriate Apgar score?",
+  "x": "All five signs are at their best (normal HR and breathing, active, lusty cry, completely pink), giving the maximum score of 10.",
+  "xa": "كل العلامات ممتازة، فأبغار = 10."
+ },
+ "17172": {
+  "q": "A 30-week preterm neonate admitted to the NICU 2 hours ago starts to have grunting and nasal flaring. How should the nurse interpret these signs?",
+  "x": "Grunting, nasal flaring and retractions in a preterm infant are classic signs of respiratory distress syndrome caused by surfactant deficiency and need prompt action.",
+  "xa": "الأنين (grunting) ورفرفة الأنف في الخديج تدل على RDS."
+ },
+ "17174": {
+  "q": "A 5-week-old infant is admitted to the pediatric ward with pyloric stenosis, weight loss, and projectile vomiting after feeding. Which organs are directly affected?",
+  "x": "The pylorus is the outlet between the stomach and duodenum; its hypertrophy obstructs flow from the stomach into the duodenum.",
+  "xa": "تضيق البواب (pyloric stenosis) يصيب المعدة والاثني عشر."
+ },
+ "17175": {
+  "o": [
+   "Immobilization",
+   "Administration of proper analgesia until the infant's discomfort resolves",
+   "Start full feeding immediately after surgery",
+   "Vomiting is uncommon in the first 24–48 hours"
+  ],
+  "a": 1,
+  "q": "A 5-week-old infant with pyloric stenosis, weight loss, and projectile vomiting is scheduled for surgical repair. Which postoperative intervention is appropriate?",
+  "x": "After pyloromyotomy, adequate pain relief is a key nursing intervention; feeding is restarted gradually with small amounts a few hours later, and some vomiting is common in the first 24–48 hours.",
+  "xa": "بعد عملية البواب: تسكين الألم جيداً، والرضاعة تبدأ تدريجياً."
+ },
+ "17176": {
+  "o": [
+   "Activate code blue immediately",
+   "Turn on the radiant warmer",
+   "Do nothing; it will resolve in 3–4 days",
+   "Administer oxygen by nasal cannula"
+  ],
+  "q": "A nurse in the newborn nursery is assessing a 2-hour-old newborn and observes a caput succedaneum. Which intervention has the highest priority?",
+  "x": "Caput succedaneum is scalp edema from pressure during birth that crosses suture lines and resolves on its own within a few days, so no treatment is required.",
+  "xa": "الورم الرأسي (caput succedaneum) يختفي وحده خلال أيام."
+ },
+ "17177": {
+  "o": [
+   "Radiation",
+   "Conduction",
+   "Convection",
+   "Evaporation"
+  ],
+  "q": "A nurse in the well-baby nursery wraps the baby in a blanket and keeps the nursery temperature suitable. Which type of heat loss is the nurse preventing?",
+  "x": "Convection is heat loss to moving cooler air; wrapping the baby and keeping a warm, draft-free room prevents it.",
+  "xa": "لف الطفل وتدفئة الغرفة يمنع فقد الحرارة بالحمل الحراري (convection)."
+ },
+ "17178": {
+  "q": "A nurse is monitoring a 2-month-old infant with hydrocephalus. Which sign indicates increased intracranial pressure?",
+  "x": "In infants with open fontanels, tense bulging fontanels are the key sign of rising ICP, whether or not head circumference has increased yet.",
+  "xa": "انتفاخ اليوافيخ (bulging fontanels) علامة ارتفاع ضغط الدماغ عند الرضيع."
+ },
+ "17180": {
+  "q": "Five minutes after birth, a neonate has a heart rate of 98, irregular breathing, actively moves all extremities, has bluish hands and feet, and a weak cry. What is the correct APGAR score?",
+  "x": "HR <100 = 1, irregular breathing = 1, active motion = 2, acrocyanosis = 1, weak cry = 1, total 6.",
+  "xa": "مجموع أبغار هنا = 6."
+ },
+ "17182": {
+  "q": "A woman has been in labor for three hours after spontaneous rupture of membranes. The nurse notes the amniotic fluid is meconium-stained. What is the best interpretation?",
+  "x": "Meconium passage in utero (in a term fetus) is a sign of possible fetal hypoxia/distress, so the FHR must be monitored closely.",
+  "xa": "السائل الأمنيوسي الملوث بالعقي (meconium) يدل على نقص أكسجين الجنين."
+ },
+ "17183": {
+  "q": "A newborn is delivered by the midwife and the umbilical cord is cut using aseptic technique. Which intervention is most important next?",
+  "x": "Immediately after birth the priority after airway is preventing heat loss by drying the baby and keeping it warm; cold stress raises oxygen need and causes hypoglycemia.",
+  "xa": "بعد الولادة مباشرة: تجفيف الطفل والحفاظ على حرارته."
+ },
+ "17184": {
+  "q": "A 2-day-old newborn is in the nursery. During oral feeding, the milk returns through the nose and mouth and the infant becomes cyanotic. Which condition does the newborn most likely have?",
+  "x": "The 3 Cs (coughing, choking, cyanosis) with milk returning during feeding are classic signs of esophageal atresia with tracheoesophageal fistula.",
+  "xa": "رجوع الحليب مع اختناق وزرقة أثناء الرضاعة = TEF."
+ },
+ "17186": {
+  "q": "A healthy baby is born vaginally, and in the newborn unit the nurse gives vitamin K intramuscularly. Which site is recommended?",
+  "x": "The vastus lateralis is the preferred IM site in newborns because it is well developed and free of major nerves and vessels; the gluteal and deltoid muscles are too small.",
+  "xa": "إبرة فيتامين K للمولود في عضلة الفخذ (vastus lateralis)."
+ },
+ "17188": {
+  "o": [
+   "Breech presentation in utero",
+   "Caesarean section",
+   "Small infant size",
+   "Single fetus"
+  ],
+  "q": "A newborn is diagnosed with developmental dysplasia of the hip (DDH) and is treated with a Pavlik harness. Which mechanical factor is associated with DDH?",
+  "x": "Mechanical factors that restrict fetal movement, especially breech presentation, oligohydramnios, a large baby and first pregnancy, increase the risk of DDH.",
+  "xa": "المجيء المقعدي (breech) من أهم أسباب خلع الورك الولادي (DDH)."
+ },
+ "17189": {
+  "o": [
+   "He is appropriate for gestational age",
+   "He is extremely low birth weight",
+   "He is small for gestational age",
+   "He is large for gestational age"
+  ],
+  "q": "A newborn is delivered by elective caesarean section under general anesthesia at 30 weeks of pregnancy. He weighs 1340 g and is at the 20th percentile on the intrauterine growth chart. He is admitted to the NICU. How is this newborn classified according to the intrauterine growth chart?",
+  "x": "A weight between the 10th and 90th percentile for gestational age is appropriate for gestational age (AGA); SGA is below the 10th and LGA above the 90th percentile.",
+  "xa": "الوزن بين 10 و90 percentile = مناسب لعمر الحمل (AGA)."
+ },
+ "17190": {
+  "q": "A nurse is assessing a 2-day-old full-term male neonate after circumcision and notes a large amount of fresh blood at the site. HR 110/min, RR 40/min, temperature 36.6 °C. Which action should the nurse take first?",
+  "x": "Active bleeding after circumcision is first controlled by applying gentle pressure with sterile gauze; the provider is notified if it continues.",
+  "xa": "نزيف الختان: اضغط بلطف بشاش معقم (sterile gauze)."
+ },
+ "17191": {
+  "q": "A nurse is assessing a newborn delivered by a mother infected with Neisseria gonorrhoeae. Which complication can occur in the newborn?",
+  "x": "Gonococcal ophthalmia neonatorum can cause corneal damage and blindness, which is why prophylactic eye ointment is given at birth.",
+  "xa": "السيلان (gonorrhea) يسبب التهاب عين المولود وقد يسبب العمى (blindness)."
+ },
+ "17195": {
+  "q": "Which action should the nurse include when caring for a newborn receiving phototherapy?",
+  "x": "The eyes must be covered with opaque shields during phototherapy to protect the retina; the skin is exposed and position changed about every 2 hours.",
+  "xa": "أثناء العلاج الضوئي (phototherapy) غطِّ عيون الطفل."
+ },
+ "17197": {
+  "o": [
+   "Acetabular dysplasia",
+   "Dislocation",
+   "Preluxation",
+   "Subluxation"
+  ],
+  "q": "In babies and children with developmental dysplasia of the hip (DDH), the hip joint has not formed normally. Which is the most common form of DDH?",
+  "x": "Subluxation (partial dislocation, where the femoral head stays in contact with the acetabulum but is displaced) is the most common form of DDH.",
+  "xa": "أشهر شكل لـ DDH هو الخلع الجزئي (subluxation)."
+ },
+ "17198": {
+  "q": "A 3-week-old infant is diagnosed with Hirschsprung disease. Which preoperative measure should be included in the plan of care?",
+  "x": "Before surgery the bowel is prepared with clear fluids/low-residue intake and normal saline (isotonic) enemas; tap water enemas are avoided because they can cause water intoxication.",
+  "xa": "قبل عملية هيرشسبرونغ: سوائل صافية، وممنوع حقنة الماء العادي (tap water)."
+ },
+ "17199": {
+  "o": [
+   "Pneumothorax",
+   "Hyperglycemia",
+   "Atelectasis",
+   "Hypoglycemia"
+  ],
+  "q": "A diabetic mother delivered a full-term neonate by caesarean section. The infant is admitted to the NICU for observation. This infant is at risk of which complication?",
+  "x": "The fetus of a diabetic mother produces extra insulin; after the cord is cut the glucose supply stops while insulin stays high, causing neonatal hypoglycemia.",
+  "xa": "طفل الأم السكرية معرض لهبوط السكر (hypoglycemia)."
+ },
+ "17200": {
+  "o": [
+   "He is appropriate for gestational age",
+   "He is large for gestational age",
+   "He is small for gestational age",
+   "He is very low birth weight"
+  ],
+  "q": "A newborn is delivered by elective caesarean section under general anesthesia at 28 weeks of pregnancy. He weighs 850 g and is at the 20th percentile on the intrauterine growth chart. He is admitted to the NICU. How is this newborn classified according to the intrauterine growth chart?",
+  "x": "At the 20th percentile (between the 10th and 90th) he is appropriate for gestational age; his weight of 850 g also makes him extremely low birth weight, not very low birth weight.",
+  "xa": "الوزن بين 10 و90 percentile = AGA."
+ },
+ "17201": {
+  "q": "A newborn fails to pass meconium within 48 hours. What is the most likely condition?",
+  "x": "Failure to pass meconium within 24–48 hours is a classic sign of Hirschsprung disease (aganglionic colon).",
+  "xa": "عدم خروج العقي (meconium) خلال 48 ساعة يدل على هيرشسبرونغ (Hirschsprung)."
+ },
+ "17204": {
+  "q": "A newborn has a mild fever, cough, poor feeding, sneezing, crying, and restlessness. What advice should the nurse give the mother?",
+  "x": "Among the options, symptomatic relief with an appropriate antipyretic for mild fever is the safe choice; antibiotics or antivirals need a prescription and cough suppressants are not used in infants. Any fever in a newborn still needs medical evaluation.",
+  "xa": "خافض حرارة مناسب للحمى الخفيفة، مع مراجعة الطبيب لأي حرارة عند المولود."
+ },
+ "17206": {
+  "o": [
+   "Discourage the parents from touching the infant",
+   "Highlight the infant's normal and positive features",
+   "Reassure the parents that the child will be normal after surgery",
+   "Give the parents verbal and written information about the defect"
+  ],
+  "a": 1,
+  "q": "A newborn with a myelomeningocele was admitted to the NICU 4 hours ago. What should the nurse do when the parents see the child for the first time?",
+  "x": "Pointing out the infant's normal and positive features helps parents bond and cope at the first visit; false reassurance is wrong and detailed information is better given later.",
+  "xa": "عند أول زيارة: أبرز الصفات الطبيعية والجميلة في الطفل لتعزيز الترابط."
+ },
+ "17208": {
+  "q": "A nurse is caring for a female newborn born with an imperforate anus. The nurse should notify the doctor immediately if the newborn's urine contains which of the following?",
+  "x": "Meconium in the urine indicates a fistula between the rectum and the urinary tract, a common association with imperforate anus that needs surgical attention.",
+  "xa": "وجود العقي في البول يدل على ناسور (fistula) مع انسداد الشرج."
+ },
+ "17209": {
+  "q": "A nurse is caring for a full-term newborn delivered five minutes ago. The Apgar score was 8 at one minute and 10 at five minutes. Which action has the highest priority?",
+  "x": "With good Apgar scores the airway and breathing are adequate, so preventing heat loss becomes the priority; oxygen is not needed.",
+  "xa": "أبغار ممتاز، فالأولوية منع فقد الحرارة."
+ },
+ "17210": {
+  "q": "A nurse performing a physical examination finds that a newborn has a cephalohematoma. This baby is at risk of which complication?",
+  "x": "As the blood in a cephalohematoma breaks down, extra bilirubin is released, increasing the risk of jaundice (hyperbilirubinemia).",
+  "xa": "الورم الدموي (cephalohematoma) يزيد خطر الصفار (jaundice)."
+ },
+ "17211": {
+  "o": [
+   "It prevents bleeding, because newborns lack the vitamin K needed for blood clotting",
+   "It accelerates the growth and development of infants",
+   "It helps maintain a healthy gut and passage of meconium",
+   "It protects the infant from severe respiratory distress"
+  ],
+  "q": "A nurse prepares to give a vitamin K injection to a full-term newborn, and the mother asks why it is important. What is the best response?",
+  "x": "Newborns have a sterile gut and low vitamin K stores, so the injection prevents vitamin K deficiency bleeding (hemorrhagic disease of the newborn).",
+  "xa": "فيتامين K يمنع النزيف عند المولود لأنه ضروري للتجلط."
+ },
+ "17216": {
+  "o": [
+   "Despair",
+   "Denial",
+   "Protest",
+   "Anxiety"
+  ],
+  "q": "A hospitalized child screams, shouts, and cries when his mother leaves. Which stage of separation anxiety is this?",
+  "x": "Protest is the first stage of separation anxiety, with loud crying, screaming and clinging to the parent; despair (withdrawn, sad) and detachment follow.",
+  "xa": "البكاء والصراخ عند ذهاب الأم = مرحلة الاحتجاج (protest)."
+ },
+ "17217": {
+  "q": "How often should a newborn be bathed?",
+  "x": "Newborns need only about two to three baths a week; daily bathing can dry the delicate skin, while daily cleaning of the face and diaper area is enough.",
+  "xa": "يُحمَّم المولود تقريباً مرتين في الأسبوع."
+ },
+ "17218": {
+  "q": "How can heat loss by evaporation be prevented in a neonate after delivery?",
+  "x": "Evaporation is heat loss as amniotic fluid evaporates from wet skin, so drying the baby immediately and covering it prevents it; drafts relate to convection and cold surfaces to conduction.",
+  "xa": "تجفيف المولود وتغطيته يمنع فقد الحرارة بالتبخر (evaporation)."
+ },
+ "17219": {
+  "a": 1,
+  "o": [
+   "High risk for fall",
+   "Ineffective thermoregulation related to environmental factors",
+   "Risk for imbalanced fluid volume related to weak sucking reflex",
+   "Risk for injury related to immature defense mechanisms"
+  ],
+  "q": "Immediately after the birth of a full-term newborn, which is the priority nursing diagnosis?",
+  "x": "Right after birth the newborn moves from a warm uterus to a cold room and loses heat quickly, so ineffective thermoregulation is the priority diagnosis after airway; fall risk is not the main concern.",
+  "xa": "الأولوية بعد الولادة مباشرة: تنظيم الحرارة (thermoregulation)."
+ },
+ "17224": {
+  "o": [
+   "Dorsogluteal muscle.",
+   "Rectus femoris muscle.",
+   "Vastus lateralis muscle.",
+   "Deltoid muscle."
+  ],
+  "q": "The LPN is preparing to administer an injection of vitamin K to the newborn. The nurse should administer the injection in the:",
+  "x": "The vastus lateralis is the recommended IM site in newborns; the dorsogluteal site risks sciatic nerve injury and the deltoid is too small.",
+  "xa": "حقن فيتامين K للمولود في vastus lateralis."
+ },
+ "17225": {
+  "q": "A patient is scheduled for an abdominal aortic aneurysm repair. What type of surgical intervention is this?",
+  "x": "Aneurysm repair removes or fixes the diseased segment to correct the problem, making it curative (reconstructive) surgery, not diagnostic or palliative.",
+  "xa": "إصلاح تمدد الشريان (aneurysm repair) جراحة علاجية (curative)."
+ },
+ "17226": {
+  "q": "The nurse assesses a neonate after delivery using the Apgar score: spontaneous respiration, prompt response, limited cry, pulse 98, pink body except the hands. What is the expected score?",
+  "x": "Respiration 2, reflex/prompt response 2, limited cry/tone 1, HR <100 = 1, acrocyanosis 1, total 7.",
+  "xa": "مجموع أبغار = 7."
+ },
+ "17228": {
+  "o": [
+   "Wash the sac with betadine every shift",
+   "Expose the defect to room air",
+   "Apply antibiotic cream every 24 hours",
+   "Cover the sac with a moist sterile saline dressing"
+  ],
+  "q": "A neonate is admitted to the NICU with a meningomyelocele. HR 130, RR 38, temperature 36.7 °C. Which action should the nurse take to prevent infection of the meningomyelocele sac?",
+  "x": "The sac is covered with a sterile, moist, non-adherent saline dressing to keep it from drying, cracking and becoming infected; it is not left exposed or scrubbed.",
+  "xa": "كيس القيلة السحائية يُغطّى بشاش معقم مبلل بمحلول ملحي."
+ },
+ "17230": {
+  "q": "Which sign should the nurse expect when assessing a preterm newborn?",
+  "x": "In preterm females the labia minora are prominent because the labia majora have little fat; well-formed ear cartilage, deep sole creases and more fat are signs of a term baby.",
+  "xa": "في الخديجة الشفرين الصغيرين بارزين والكبيرين صغيرين."
+ },
+ "17231": {
+  "q": "When the nurse accidentally bumps the bassinet, the neonate throws out its arms, opens its hands, and begins to cry. Which reflex is this?",
+  "x": "A sudden jolt or noise causing arm extension with open hands followed by crying is the startle (Moro) reflex.",
+  "xa": "رمي اليدين وفتحها مع بكاء عند الاهتزاز = منعكس مورو (Moro/startle)."
+ },
+ "17232": {
+  "q": "Which is the preferred method of taking a newborn's temperature?",
+  "x": "Axillary temperature is preferred in newborns because it is safe and accurate enough; the rectal route risks perforation and oral/tympanic are unsuitable.",
+  "xa": "الحرارة للمولود تؤخذ من الإبط (axillary)."
+ },
+ "17233": {
+  "q": "Which sign is characteristic of Hirschsprung disease in a newborn?",
+  "x": "Failure to pass meconium in the first 24–48 hours suggests Hirschsprung disease; projectile vomiting and olive mass are pyloric stenosis and currant jelly stool is intussusception.",
+  "xa": "هيرشسبرونغ: عدم خروج العقي خلال 24–48 ساعة."
+ },
+ "17234": {
+  "q": "A newborn is admitted to the NICU with tracheoesophageal fistula (TEF). Which nursing intervention should be included?",
+  "x": "Before repair, the infant with TEF is kept NPO with the head elevated to prevent aspiration; oral or NG feeding is unsafe.",
+  "xa": "TEF: رفع الرأس وصيام تام (NPO)."
+ },
+ "17237": {
+  "q": "A nurse is assessing a newborn whose mother had gestational diabetes during pregnancy. Which finding should the nurse anticipate?",
+  "x": "High fetal insulin delays lung maturity and surfactant production, so infants of diabetic mothers are at risk of RDS (along with macrosomia and hypoglycemia, not low birth weight).",
+  "xa": "طفل الأم السكرية معرض لضيق التنفس (RDS) بسبب تأخر نضج الرئة."
+ },
+ "17238": {
+  "q": "A pregnant woman has a family history of sickle cell anemia. Which test does the nurse expect for the newborn after delivery?",
+  "x": "Hemoglobin electrophoresis identifies abnormal hemoglobin (HbS) and confirms sickle cell disease or trait; a CBC cannot distinguish it.",
+  "xa": "فحص فقر الدم المنجلي يكون بـ hemoglobin electrophoresis."
+ },
+ "17239": {
+  "q": "The nurse assesses a neonate after delivery using the Apgar score: spontaneous respiration, prompt response, limited cry, pulse 98, pink body except the hands. What is the expected score?",
+  "x": "Respiration 2, prompt response 2, limited cry/tone 1, HR <100 = 1, acrocyanosis 1, total 7.",
+  "xa": "مجموع أبغار = 7."
+ },
+ "17240": {
+  "q": "A 3-day-old newborn is diagnosed with Hirschsprung disease. Which physical examination finding would alert the nurse to this disease?",
+  "x": "Absence of ganglion cells in the colon prevents peristalsis, so the newborn fails to pass meconium within 24–48 hours; a sausage-shaped mass suggests intussusception.",
+  "xa": "هيرشسبرونغ: عدم خروج العقي خلال 24–48 ساعة."
+ },
+ "17245": {
+  "q": "A 6-month-old infant with hydrocephalus has a ventriculoperitoneal (VP) shunt inserted. Which early sign of shunt malfunction should the nurse monitor for?",
+  "x": "A bulging, tense fontanelle is an early sign of increased ICP from shunt blockage in an infant; pupillary changes are late signs.",
+  "xa": "انتفاخ اليافوخ علامة مبكرة لانسداد الصمام (VP shunt)."
+ },
+ "17253": {
+  "q": "A neonate is diagnosed with tracheoesophageal fistula/esophageal atresia one day after birth. Which finding should the nurse monitor for?",
+  "x": "Because saliva cannot pass the blind esophageal pouch, the infant has excessive drooling and frothy secretions with choking, coughing and cyanosis during feeding.",
+  "xa": "TEF: سيلان لعاب زائد واختناق أثناء الرضاعة."
+ },
+ "17255": {
+  "q": "A newborn is evaluated with the APGAR score immediately after birth, scoring 7 out of 10. What is the significance of measuring the APGAR score immediately after birth?",
+  "x": "The 1-minute APGAR shows the baby's immediate condition and serves as a baseline for comparison with the 5-minute score to judge adaptation and response to care.",
+  "xa": "أبغار الدقيقة الأولى أساس للمقارنة مع الدقيقة الخامسة."
+ },
+ "17256": {
+  "q": "A newborn born to a mother with gestational diabetes is at increased risk for which complication during the first hours after birth?",
+  "x": "Fetal hyperinsulinism continues after birth when the maternal glucose supply stops, causing hypoglycemia in the first hours.",
+  "xa": "طفل الأم السكرية معرض لهبوط السكر (hypoglycemia) في الساعات الأولى."
+ },
+ "17257": {
+  "a": 0,
+  "q": "A newborn has a good Apgar score and good skin color. What is the nurse's next action?",
+  "x": "A vigorous, pink newborn needs no incubator; delayed cord clamping and immediate skin-to-skin contact keep the baby warm and promote bonding and breastfeeding.",
+  "xa": "المولود السليم: قص الحبل السري ووضعه على صدر أمه (skin-to-skin)."
+ },
+ "17265": {
+  "q": "A newborn of a diabetic mother is at risk of:",
+  "x": "Infants of diabetic mothers have high insulin levels at birth, so they are at risk of hypoglycemia once maternal glucose is cut off.",
+  "xa": "طفل الأم السكرية معرض لهبوط السكر (hypoglycemia)."
+ },
+ "17266": {
+  "o": [
+   "Rash over the body",
+   "Formation of a scar",
+   "Severe pain",
+   "Swelling of the limb"
+  ],
+  "q": "A newborn receives BCG vaccination. What is the expected local reaction at the injection site?",
+  "x": "BCG normally causes a small papule that may ulcerate and then heals over weeks leaving a small scar; generalized rash or limb swelling is not expected.",
+  "xa": "لقاح السل (BCG) يترك ندبة صغيرة (scar) وهذا طبيعي."
+ },
+ "17267": {
+  "q": "A newborn has a screening test before discharge. The nurse explains that the PKU (phenylketonuria) test is mainly used to detect:",
+  "x": "PKU is an inherited metabolic disorder in which phenylalanine cannot be broken down; early detection allows a special diet to prevent intellectual disability.",
+  "xa": "فحص PKU يكشف مرضاً استقلابياً (metabolic disease)."
+ }
+}

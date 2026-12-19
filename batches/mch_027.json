@@ -1,0 +1,436 @@
+{
+ "17013": {
+  "x": "Abruptio placentae is premature separation of a normally implanted placenta after 20 weeks, often with heavy bleeding and pain; placenta previa is abnormal low implantation, not separation.",
+  "xa": "انفصال المشيمة المبكر (Abruptio placentae) هو انفصال مشيمة في مكانها الطبيعي قبل الولادة."
+ },
+ "17014": {
+  "x": "An anterior placenta is simply a normal placental location on the front uterine wall; ectopic pregnancy, placenta previa and eclampsia are all emergencies.",
+  "xa": "المشيمة الأمامية (Placenta anterior) وضع طبيعي وليست حالة طارئة."
+ },
+ "17015": {
+  "x": "A first-time mother (primipara) has an untested, less stretchable perineum, making her the most prone to perineal lacerations; the multiparas listed had normal-length labors.",
+  "xa": "البكرية (Primipara) أكثر عرضة لتمزقات العجان أثناء الولادة.",
+  "a": 0,
+  "q": "Which of the following mothers is most susceptible to laceration during labor?",
+  "o": [
+   "Para 1 mother with an 11-hour delivery",
+   "Para 3 mother with a 6-hour delivery",
+   "Para 2 mother with a 9-hour delivery",
+   "Para 2 mother with a 6-hour delivery"
+  ]
+ },
+ "17016": {
+  "x": "Chronic hypertension becomes more common with advancing maternal age and is a major pregnancy risk factor linked to older mothers.",
+  "xa": "ارتفاع الضغط (Hypertension) من أهم المخاطر المرتبطة بتقدم عمر الأم في الحمل.",
+  "q": "Which of the following is a pregnancy risk factor associated with advanced maternal age?",
+  "o": [
+   "Hypertension",
+   "Multipara aged 50",
+   "Age 16 or younger",
+   "Anemia"
+  ]
+ },
+ "17020": {
+  "x": "Staphylococcus aureus from the infant's mouth or mother's skin entering through cracked nipples is the most common cause of mastitis.",
+  "xa": "أشهر سبب لالتهاب الثدي (Mastitis) هو Staphylococcus aureus."
+ },
+ "17022": {
+  "x": "C. difficile spreads by contact and does not harm the fetus when contact precautions are followed, whereas measles, shingles (varicella zoster) and some pneumonias pose fetal risk.",
+  "xa": "الممرضة الحامل تستطيع رعاية مريض C. difficile بأمان مع احتياطات التلامس."
+ },
+ "17023": {
+  "x": "Complete placental abruption cuts off fetal oxygen and causes severe maternal hemorrhage, so it requires an immediate cesarean section.",
+  "xa": "الانفصال الكامل للمشيمة يحتاج قيصرية فورية."
+ },
+ "17024": {
+  "x": "The gynecoid pelvis is the typical female pelvis with a round inlet and wide diameters, making it most favorable for vaginal birth.",
+  "xa": "الحوض الأنثوي الطبيعي هو Gynecoid وهو الأنسب للولادة الطبيعية."
+ },
+ "17026": {
+  "x": "Signs of uterine rupture (severe pain, shock, heavy bleeding) are life-threatening; fatigue, small clots in rubra and breast fullness are normal postpartum.",
+  "xa": "علامات تمزق الرحم (Uterine rupture) حالة طارئة تحتاج تدخل فوري."
+ },
+ "17027": {
+  "x": "Lochia rubra that persists or is excessive suggests hemorrhage, retained tissue or subinvolution and requires evaluation; serosa, alba and mild fatigue are normal.",
+  "xa": "استمرار Lochia rubra بكثرة يستدعي رجوع الأم للمستشفى."
+ },
+ "17028": {
+  "x": "Persistent lochia rubra beyond the expected first few days may indicate retained fragments or subinvolution and should be reported; the other findings are normal.",
+  "xa": "استمرار Lochia rubra لفترة طويلة يجب إبلاغ الطبيب عنه."
+ },
+ "17030": {
+  "x": "A 34-year-old woman with many previous pregnancies is high-risk because of high parity and increasing age, which raise risks such as hemorrhage and malpresentation.",
+  "xa": "تعدد الولادات مع تقدم العمر يجعل الحامل عالية الخطورة (High-risk)."
+ },
+ "17032": {
+  "x": "Among these women, the 33-year-old G4P3 has the highest parity and age, increasing the risk of complications like postpartum hemorrhage.",
+  "xa": "كثرة الحمل مع تقدم العمر (G4P3, 33 سنة) تزيد خطر المضاعفات."
+ },
+ "17033": {
+  "x": "Occupational exposure to chemicals can harm the pregnancy and fetus, making the factory worker highest risk.",
+  "xa": "التعرض للمواد الكيميائية في العمل يزيد خطورة الحمل."
+ },
+ "17034": {
+  "x": "Advanced maternal age (over 35) combined with hypertension greatly increases risk of preeclampsia, abruption and growth restriction.",
+  "xa": "عمر فوق 35 مع ارتفاع الضغط يجعل الحامل الأعلى خطورة."
+ },
+ "17035": {
+  "x": "Adolescent mothers (18 and under) have higher risks of preeclampsia, anemia, preterm birth and low birth weight; 33 years and fourth pregnancy are not high-risk by themselves.",
+  "xa": "حمل المراهقات (18 سنة وأقل) يعتبر عالي الخطورة."
+ },
+ "17036": {
+  "x": "Regular fundal assessment and massage keep the uterus contracted, preventing atony, the main cause of postpartum hemorrhage.",
+  "xa": "فحص قاع الرحم وتدليكه (Fundal massage) يمنع نزيف ما بعد الولادة."
+ },
+ "17037": {
+  "x": "In concealed abruption blood is trapped behind the placenta, producing a rigid, board-like, tender uterus; painless bright red bleeding suggests placenta previa.",
+  "xa": "البطن الصلب مثل اللوح (Board-like) علامة النزيف المخفي في Abruptio placentae."
+ },
+ "17038": {
+  "x": "Signs of placental separation include lengthening of the umbilical cord, a sudden gush of blood and a rising, globular uterus; fetal movement is irrelevant after birth.",
+  "xa": "طول الحبل السري (Lengthening of cord) علامة انفصال المشيمة.",
+  "a": 1
+ },
+ "17039": {
+  "x": "Bloody show or rupture of membranes, together with regular contractions, signals the onset of true labor; back pain or mild discomfort alone does not.",
+  "xa": "نزول الدم المخاطي (Bloody show) أو نزول الماء علامة بداية الولادة الحقيقية."
+ },
+ "17041": {
+  "x": "The transition phase (8–10 cm) is the shortest but most intense part of the first stage, so the mother needs maximum support.",
+  "xa": "مرحلة Transition قصيرة لكنها الأشد وتحتاج دعم كبير للأم."
+ },
+ "17042": {
+  "x": "In incomplete abortion part of the products of conception is expelled while some remain, causing continued bleeding and cramping.",
+  "xa": "الإجهاض غير الكامل (Incomplete) هو خروج جزء من الحمل وبقاء جزء في الرحم."
+ },
+ "17043": {
+  "x": "Folic acid supplementation before and during early pregnancy reduces the risk of neural tube defects such as spina bifida.",
+  "xa": "حمض الفوليك (Folic acid) يمنع تشوهات الأنبوب العصبي (Neural tube defects)."
+ },
+ "17044": {
+  "x": "Mild dependent edema is common in pregnancy; severe headache, blurred vision and epigastric pain are warning signs of preeclampsia that must be reported.",
+  "xa": "التورم الخفيف طبيعي في الحمل، أما الصداع الشديد وزغللة النظر وألم المعدة فهي علامات خطر (Preeclampsia).",
+  "a": 0
+ },
+ "17046": {
+  "x": "Daily folic acid (400 mcg) and iron are recommended to prevent neural tube defects and anemia; high-dose vitamin A is teratogenic.",
+  "xa": "الحامل تحتاج يومياً Folic acid 400 mcg وحديد (Iron)."
+ },
+ "17048": {
+  "x": "Ultrasound visualization of the gestational sac or fetal heartbeat is a positive (confirmatory) sign of pregnancy, while an hCG test is only a probable sign.",
+  "xa": "السونار (Ultrasound) هو الذي يؤكد الحمل، أما تحليل HCG فهو علامة محتملة فقط.",
+  "a": 1
+ },
+ "17049": {
+  "x": "Spontaneous abortion (miscarriage) is pregnancy loss that occurs naturally before 20 weeks without intervention.",
+  "xa": "الإجهاض التلقائي (Spontaneous) يحدث طبيعياً قبل 20 أسبوع."
+ },
+ "17050": {
+  "x": "Lochia serosa is pinkish-brown and follows lochia rubra, usually from about day 4 to day 10.",
+  "xa": "Lochia serosa لونها وردي بني وتأتي بعد Lochia rubra."
+ },
+ "17051": {
+  "x": "Lochia rubra is the dark red discharge of the first 1–3 days postpartum containing blood and decidua.",
+  "xa": "Lochia rubra حمراء وتكون في أول 3 أيام بعد الولادة.",
+  "o": [
+   "Lochia alba",
+   "Lochia serosa",
+   "Lochia rubra",
+   "Lochia purulenta"
+  ]
+ },
+ "17052": {
+  "x": "Ice pica (pagophagia) is linked to iron deficiency and displaces nutritious food intake, compromising nutrients available for fetal growth.",
+  "xa": "أكل الثلج (Pica) مرتبط بنقص الحديد ونقص التغذية للجنين.",
+  "o": [
+   "Soil",
+   "Clay",
+   "Laundry soap",
+   "Ice"
+  ]
+ },
+ "17053": {
+  "x": "Methylergonovine causes vasoconstriction and can dangerously raise blood pressure, so it is contraindicated in hypertension or preeclampsia.",
+  "xa": "Methergine ممنوع مع ارتفاع الضغط أو تسمم الحمل لأنه يرفع الضغط."
+ },
+ "17054": {
+  "x": "Folic acid deficiency in early pregnancy is the main nutritional cause of neural tube defects.",
+  "xa": "نقص حمض الفوليك (Folic acid) يسبب تشوهات الأنبوب العصبي."
+ },
+ "17055": {
+  "x": "Vitamin B9 (folic acid) is essential for neural tube closure in early pregnancy.",
+  "xa": "فيتامين B9 هو حمض الفوليك ويمنع تشوهات الأنبوب العصبي."
+ },
+ "17056": {
+  "x": "Obesity is a major risk factor for gestational hypertension and preeclampsia.",
+  "xa": "السمنة (Obesity) تزيد خطر ارتفاع الضغط في الحمل."
+ },
+ "17057": {
+  "x": "A sudden gush of blood, cord lengthening and a globular rising uterus indicate normal placental separation.",
+  "xa": "تدفق مفاجئ للدم (Sudden gush) علامة انفصال المشيمة الطبيعي.",
+  "q": "While teaching students about normal placental separation, which sign indicates it?"
+ },
+ "17058": {
+  "x": "A competent adult patient gives her own informed consent for delivery and procedures.",
+  "xa": "المريضة نفسها هي التي توقع الموافقة (Consent) على الولادة."
+ },
+ "17060": {
+  "x": "Magnesium sulfate is a CNS depressant given in preeclampsia mainly to prevent eclamptic seizures, not to lower blood pressure.",
+  "xa": "يعطى Magnesium sulfate لمنع التشنجات (Seizures) في تسمم الحمل."
+ },
+ "17062": {
+  "x": "Left lateral positioning moves the uterus off the vena cava, improving venous return and placental perfusion, which prevents fetal hypoxia.",
+  "xa": "النوم على الجهة اليسرى يحسن تدفق الدم للمشيمة ويمنع نقص الأكسجين للجنين."
+ },
+ "17063": {
+  "x": "Blood volume expands in pregnancy and the fetus builds iron stores, so iron prevents maternal anemia and supports fetal growth.",
+  "xa": "الحديد (Iron) يمنع فقر الدم ويدعم نمو الجنين."
+ },
+ "17064": {
+  "x": "Inspecting the placenta ensures it is complete; retained fragments can cause postpartum hemorrhage and infection.",
+  "xa": "فحص المشيمة للتأكد أنها كاملة يمنع بقاء أجزاء تسبب نزيف."
+ },
+ "17065": {
+  "x": "Magnesium sulfate is given in pregnancy to prevent seizures in preeclampsia/eclampsia; it relaxes the uterus rather than inducing contractions.",
+  "xa": "Magnesium sulfate يعطى للحامل لمنع التشنجات في تسمم الحمل.",
+  "o": [
+   "To prevent seizures in preeclampsia",
+   "To induce labor",
+   "To reduce blood glucose levels",
+   "To increase uterine contractions"
+  ]
+ },
+ "17066": {
+  "x": "The main purpose of magnesium sulfate in preeclampsia is seizure prophylaxis by depressing neuromuscular excitability.",
+  "xa": "الهدف من Magnesium sulfate هو منع التشنجات (Seizures)."
+ },
+ "17068": {
+  "x": "A vaginal exam can disrupt a low-lying placenta over the cervix and provoke severe hemorrhage, so it is avoided in placenta previa.",
+  "xa": "يمنع الفحص المهبلي في Placenta previa لأنه قد يسبب نزيف شديد."
+ },
+ "17069": {
+  "x": "Left lateral positioning relieves aortocaval compression, preventing supine hypotension and fetal distress.",
+  "xa": "وضع الحامل على اليسار يمنع هبوط الضغط وضيق الجنين.",
+  "o": [
+   "To prevent maternal hypotension and fetal distress",
+   "To increase contractions",
+   "To reduce nausea",
+   "No specific reason"
+  ]
+ },
+ "17070": {
+  "x": "Clots suggest a boggy uterus needing fundal massage, and the abnormal urine finding needs medical evaluation, so both actions are required.",
+  "xa": "مع وجود جلطات ومشكلة في البول: نعمل تدليك للرحم ونبلغ الطبيب معاً."
+ },
+ "17071": {
+  "x": "Clots with normal urine point to uterine atony, so the first action is fundal massage to firm the uterus.",
+  "xa": "الجلطات بعد الولادة تحتاج أولاً تدليك قاع الرحم (Fundal massage)."
+ },
+ "17072": {
+  "x": "A BMI of 29 is overweight, so the first-line approach is a healthy diet and gradual exercise; medication or surgery is not indicated.",
+  "xa": "مؤشر كتلة 29 يعني زيادة وزن، والعلاج حمية ورياضة."
+ },
+ "17073": {
+  "x": "An increasing pulse (tachycardia) is the earliest compensatory sign of blood loss and progression toward hypovolemic shock; hemoglobin and hematocrit lag behind acute bleeding.",
+  "xa": "تسارع النبض (Tachycardia) أول علامة على النزيف وبداية الصدمة.",
+  "q": "How can the nurse differentiate hypovolemic shock from postpartum hemorrhage early?",
+  "o": [
+   "Hemoglobin",
+   "Hematocrit",
+   "Cold clammy skin",
+   "Increased pulse"
+  ]
+ },
+ "17074": {
+  "x": "Frequent, effective breastfeeding empties the breasts and is the best way to prevent engorgement; stopping or binding the breasts worsens it.",
+  "xa": "الرضاعة المتكررة (Frequent breastfeeding) تمنع احتقان الثدي.",
+  "o": [
+   "Stop breastfeeding",
+   "Apply cold compress",
+   "Frequent breastfeeding",
+   "Wear a tight bra"
+  ]
+ },
+ "17075": {
+  "x": "About 2 days after birth lochia should still be rubra; lochia serosa normally starts around day 4, so seeing it this early is unexpected. Mild cramps and a firm fundus are normal.",
+  "xa": "في اليوم الثاني بعد الولادة الطبيعي Lochia rubra، أما serosa فتبدأ تقريباً من اليوم الرابع.",
+  "q": "A woman gave birth and the nurse visits her 2 days later. Which finding is abnormal?"
+ },
+ "17077": {
+  "x": "A patient with an intracavitary cervical/vaginal radiation implant stays on strict bed rest with limited movement to prevent dislodging the implant.",
+  "xa": "مريضة زرعة الإشعاع المهبلية تبقى على راحة تامة في السرير (Bed rest) حتى لا تتحرك الزرعة.",
+  "q": "A woman with a uterine tumor has a radiation implant near the cervix/vagina. To prevent complications, the nurse should ensure:",
+  "o": [
+   "Walk every 2 hours",
+   "Lower extremity exercises every 4 hours",
+   "Turn side to side",
+   "Strict bed rest"
+  ]
+ },
+ "17078": {
+  "x": "McRoberts maneuver (hyperflexing the thighs onto the abdomen) is the first-line action for shoulder dystocia; fundal pressure worsens impaction.",
+  "xa": "أول تدخل في عسر خروج الكتف (Shoulder dystocia) هو McRoberts maneuver.",
+  "q": "A woman in labor has shoulder dystocia after the head delivers. What is the appropriate action?"
+ },
+ "17080": {
+  "x": "A working mother can express and store milk to continue breastfeeding, or wean gradually to avoid engorgement and mastitis.",
+  "xa": "الأم العاملة تقدر تشفط الحليب وتكمل الرضاعة أو توقفها تدريجياً."
+ },
+ "17081": {
+  "x": "The fertilized ovum travels down the tube and reaches the uterus as a morula/blastocyst around day 4–5, implanting about day 6–7.",
+  "xa": "البويضة المخصبة توصل للرحم تقريباً في اليوم 4–5.",
+  "q": "When does the zygote reach the uterus after fertilization?"
+ },
+ "17084": {
+  "x": "Interdisciplinary collaboration coordinates planning among departments, removing communication gaps that delay discharges.",
+  "xa": "التعاون بين الأقسام (Interdisciplinary collaboration) يحل تأخير خروج المرضى.",
+  "q": "A clinical nurse manager identifies persistent delays in patient discharges caused by poor communication and lack of coordinated planning among allied health departments. What is the most effective leadership intervention?"
+ },
+ "17085": {
+  "x": "Threatened abortion presents with light bleeding and a closed cervix while the pregnancy may continue; inevitable and incomplete abortions have a dilated cervix.",
+  "xa": "نزيف خفيف مع عنق رحم مغلق = إجهاض منذر (Threatened abortion).",
+  "q": "A pregnant woman presents with light vaginal bleeding and a closed cervix. What type of abortion is this?"
+ },
+ "17087": {
+  "x": "A uterus that stays boggy despite massage and an empty bladder needs prompt medical management (uterotonics), so the physician must be informed.",
+  "xa": "إذا بقي الرحم رخو بعد التدليك وتفريغ المثانة نبلغ الطبيب فوراً.",
+  "q": "A postpartum mother has a boggy uterus and heavy lochia despite fundal massage and bladder emptying. What is the most appropriate next nursing action?"
+ },
+ "17088": {
+  "x": "Cardiotocography records the fetal heart rate together with uterine contractions to assess fetal well-being.",
+  "xa": "جهاز CTG يراقب نبض الجنين وانقباضات الرحم.",
+  "q": "Cardiotocography (CTG) is primarily used to monitor which of the following?"
+ },
+ "17089": {
+  "x": "Cocaine use near delivery raises risks of abruption and neonatal effects, so the nurse reports it to the obstetric physician for management.",
+  "xa": "استخدام الكوكايين أثناء الحمل يبلغ عنه طبيب النساء لتجهيز الرعاية المناسبة.",
+  "q": "A 36-week pregnant woman in labor states that she uses cocaine. Who should the nurse report this to?"
+ },
+ "17091": {
+  "x": "Lochia serosa is a normal stage of postpartum discharge; the mother should watch for foul odor, fever or heavy bleeding, which suggest infection. Tampons are avoided.",
+  "xa": "Lochia serosa طبيعية، وراقبي الرائحة الكريهة أو الحرارة.",
+  "q": "A postpartum patient is experiencing lochia serosa. What is the most appropriate nursing advice?"
+ },
+ "17092": {
+  "x": "In Saudi Arabia abortion is permitted only for medical reasons, mainly when continuing the pregnancy threatens the mother's life or health.",
+  "xa": "في السعودية يسمح بالإجهاض فقط إذا كانت حياة الأم في خطر.",
+  "q": "A pregnant Saudi woman requests an induced abortion. What is the policy regarding abortion in Saudi Arabia?"
+ },
+ "17093": {
+  "x": "Delivery is imminent in advanced labor, so the safest action is to prepare an emergency bed and manage the birth there rather than delay or transfer.",
+  "xa": "الولادة الوشيكة نجهز لها سرير طوارئ فوراً ولا نؤخرها.",
+  "q": "A client in advanced active labor arrives at maternity triage, but all delivery suites are occupied. What is the most appropriate and safe priority action?"
+ },
+ "17094": {
+  "x": "Excess cortisol in Cushing syndrome causes moon face, truncal obesity, hypertension and hyperglycemia.",
+  "xa": "متلازمة كوشينج (Cushing) تسبب وجه القمر (Moon face) وسمنة الجذع.",
+  "q": "A client is admitted with Cushing syndrome. Which physical assessment finding should the nurse anticipate?"
+ },
+ "17095": {
+  "x": "Labor increases oxygen demand and hypoxia can trigger sickling, so supplemental oxygen protects both mother and fetus.",
+  "xa": "في الولادة مع أنيميا منجلية (Sickle cell) الأولوية إعطاء الأكسجين.",
+  "q": "A pregnant mother with sickle cell anemia is in labor. What is the priority nursing intervention to ensure fetal safety?"
+ },
+ "17096": {
+  "x": "A large fibroid can prevent effective uterine contraction after delivery, raising the risk of atony and postpartum hemorrhage.",
+  "xa": "الورم الليفي (Fibroid) يزيد خطر نزيف ما بعد الولادة (PPH).",
+  "q": "After a vaginal delivery, a multiparous woman with a large uterine fibroid (leiomyoma) is transferred to the postpartum unit. The nurse must be most vigilant for which complication?"
+ },
+ "17098": {
+  "x": "Both high magnesium and high potassium depress neuromuscular and cardiac function, causing muscle weakness, reduced reflexes and arrhythmias.",
+  "xa": "ارتفاع المغنيسيوم والبوتاسيوم يسبب ضعف عضلات ونقص المنعكسات واضطراب نبض القلب.",
+  "q": "A patient has hypermagnesemia and hyperkalemia. The nurse knows these imbalances are likely to cause:"
+ },
+ "17100": {
+  "x": "Mothers with mastitis should continue breastfeeding or pumping to drain the breast; stopping causes stasis and worsens infection, so this statement needs correction.",
+  "xa": "مع التهاب الثدي (Mastitis) لا توقف الأم الرضاعة بل تستمر.",
+  "a": 3,
+  "q": "A nurse is teaching a mother who has mastitis. Which statement indicates a need for further teaching?",
+  "o": [
+   "I should feel better within 24–48 hours of starting antibiotics.",
+   "I can use analgesics to help relieve some of the discomfort.",
+   "I need to wear a supportive bra to relieve the discomfort.",
+   "I need to stop breastfeeding until this condition resolves."
+  ]
+ },
+ "17101": {
+  "x": "After the initial frequent checks of the first hours, a stable postpartum client usually has vital signs every 4 hours for the rest of the first 24 hours.",
+  "xa": "بعد الولادة الطبيعية المستقرة تقاس العلامات الحيوية كل 4 ساعات في أول 24 ساعة.",
+  "q": "A postpartum client delivered vaginally without complications 6 hours ago and is stable with minimal lochia. How frequently should the nurse assess vital signs during the first 24 hours?"
+ },
+ "17103": {
+  "x": "Describing the needle as a small pinch is honest reassurance; promising no pain at all or dismissing her fear is a false or non-therapeutic statement.",
+  "xa": "نطمئن المريضة بكلام صادق مثل \"تحسين بوخزة بسيطة\" بدون وعود كاذبة.",
+  "a": 2,
+  "q": "A nurse is preparing a laboring patient for an epidural, and the patient expresses fear. What is the most reassuring statement?"
+ },
+ "17104": {
+  "x": "Hypoxia in labor can trigger sickling and reduce fetal oxygenation, so oxygen administration is the priority for fetal safety.",
+  "xa": "في الولادة مع الأنيميا المنجلية نعطي الأكسجين لحماية الجنين.",
+  "q": "A pregnant mother with sickle cell anemia is in labor. What should the nurse do to ensure the safety of the infant?",
+  "o": [
+   "Control pain",
+   "Administer oxygen",
+   "Monitor fetal heart rate",
+   "Monitor maternal vital signs"
+  ]
+ },
+ "17105": {
+  "x": "With good latch and no infection or engorgement, a well-fitting supportive bra relieves breast discomfort; switching to bottle-feeding is unnecessary.",
+  "xa": "ألم الثدي بدون التهاب أو احتقان يخف بلبس حمالة صدر داعمة.",
+  "q": "A new mother complains of sharp breast pain during breastfeeding. The infant latches well and there are no signs of infection or engorgement. What is the best advice to relieve the pain?"
+ },
+ "17109": {
+  "x": "FHR below 100/min is fetal bradycardia; the first nursing action is intrauterine resuscitation by turning the mother to the left lateral position, then notifying the provider.",
+  "xa": "إذا نزل نبض الجنين أقل من 100 أول إجراء نقلب الأم على جنبها الأيسر ثم نبلغ الطبيب.",
+  "a": 2,
+  "q": "During a routine antenatal check, the nurse finds the fetal heart rate below 100/min by Doppler. What should the nurse do first?"
+ },
+ "17110": {
+  "x": "Giving prescribed analgesia and then reassessing its effectiveness is the primary intervention for acute pain.",
+  "xa": "علاج الألم الحاد: نعطي المسكن الموصوف ونقيم فعاليته.",
+  "q": "What is the primary nursing intervention for a patient with acute pain?"
+ },
+ "17114": {
+  "x": "HIV spreads through blood, vaginal secretions, semen and breast milk, but not through saliva in normal contact.",
+  "xa": "فيروس HIV لا ينتقل عن طريق اللعاب (Saliva).",
+  "a": 1,
+  "q": "HIV can be transmitted through all of the following EXCEPT:"
+ },
+ "17115": {
+  "x": "Steady bright red bleeding with a firm, contracted uterus indicates a laceration of the birth canal rather than atony.",
+  "xa": "نزيف أحمر مستمر مع رحم صلب = تمزق في قناة الولادة (Laceration).",
+  "q": "Immediately after delivery, the nurse notices a steady trickle of bright red blood from the vagina. The uterus is firm and at the level of the umbilicus. What is the most likely cause?"
+ },
+ "17116": {
+  "x": "Maternal hyperglycemia crosses the placenta and stimulates fetal insulin, causing excessive growth (macrosomia).",
+  "xa": "سكر الأم العالي يسبب كبر حجم الجنين (Macrosomia).",
+  "q": "A pregnant client with pre-gestational diabetes asks about fetal risks. The nurse should educate her about which fetal complication linked to maternal hyperglycemia?"
+ },
+ "17117": {
+  "x": "The second stage of labor begins with complete cervical dilation (10 cm) and ends with birth of the baby.",
+  "xa": "المرحلة الثانية من الولادة تبدأ من التوسع الكامل (10 سم) وتنتهي بخروج الطفل.",
+  "q": "A patient asks the nurse to explain the second stage of labor. Which statement is correct?"
+ },
+ "17118": {
+  "x": "A fetal scalp electrode requires ruptured membranes, adequate cervical dilation and a presenting part that is accessible; it is contraindicated in placenta previa.",
+  "xa": "قطب فروة رأس الجنين (Fetal scalp electrode) يحتاج أغشية منفجرة وعنق رحم متوسع.",
+  "q": "When can a fetal scalp electrode be used?"
+ },
+ "17120": {
+  "x": "Reallocating supplies between departments ensures equitable distribution and reduces waste, which is good resource management.",
+  "xa": "توزيع المستلزمات بين الأقسام بعدل يقلل الهدر.",
+  "q": "The head nurse notices extra unused supplies in one department while another is short. What should the nurse do?",
+  "o": [
+   "Transfer the supplies to the department that is short",
+   "Throw away the extra supplies",
+   "Report the shortage to the hospital administration",
+   "Reallocate resources between departments to ensure equitable distribution and reduce waste"
+  ]
+ },
+ "17121": {
+  "x": "Edema, hypertension, distended neck veins and dyspnea during transfusion indicate circulatory overload, so excess fluid volume is the priority diagnosis.",
+  "xa": "هذه علامات زيادة السوائل (Fluid overload) أثناء نقل الدم.",
+  "q": "During a packed red blood cell transfusion, the client develops edema, hypertension, tachycardia, distended neck veins and shortness of breath. Which nursing diagnosis is most concerning?"
+ }
+}

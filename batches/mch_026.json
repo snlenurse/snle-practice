@@ -1,0 +1,361 @@
+{
+ "16917": {
+  "x": "Routine GDM screening (e.g., 50 g glucose challenge) is done at 24–28 weeks, when placental insulin-resistant hormones peak; high-risk women may also be screened at the first visit.",
+  "xa": "فحص سكر الحمل يكون بين الأسبوع 24 و28."
+ },
+ "16918": {
+  "x": "Glucose screening for gestational diabetes is performed between 24 and 28 weeks because insulin resistance rises in the second trimester.",
+  "xa": "فحص سكر الحمل (GDM) بين 24–28 أسبوع."
+ },
+ "16919": {
+  "x": "An internal fetal scalp electrode can only be placed when the presenting part is engaged and accessible, along with ruptured membranes and some cervical dilation (about 2–3 cm).",
+  "xa": "جهاز المراقبة الداخلي يحتاج أن يكون الجزء المتقدم نازل (engaged) مع تمزق الأغشية."
+ },
+ "16920": {
+  "x": "Gestational diabetes screening is routinely done around 24–28 weeks, so 28 weeks is the best choice.",
+  "xa": "فحص سكر الحمل حوالي الأسبوع 28 (24–28)."
+ },
+ "16921": {
+  "x": "Testing for GDM is done at 24–28 weeks; 16 weeks is too early for routine screening and 36 weeks is too late to intervene effectively.",
+  "xa": "اختبار سكر الحمل عند 24–28 أسبوع."
+ },
+ "16923": {
+  "x": "Vaginal examination is contraindicated in placenta previa because the examining finger can disrupt the low-lying placenta and cause severe hemorrhage.",
+  "xa": "في المشيمة المنزاحة (placenta previa) نتجنب الفحص المهبلي لأنه يسبب نزيف."
+ },
+ "16926": {
+  "x": "Station is measured relative to the ischial spines; positive numbers mean the presenting part is below the spines, so +1 is 1 cm below them.",
+  "xa": "المحطة +1 تعني الرأس تحت الشوكين الوركيين (ischial spines) بـ1 سم."
+ },
+ "16929": {
+  "x": "Pharmacologic analgesia such as an epidural is typically given in the active phase of labor, when contractions are established and pain intensifies, without stalling early labor.",
+  "xa": "تسكين الألم في الولادة يعطى غالباً في المرحلة النشطة (active phase)."
+ },
+ "16930": {
+  "o": [
+   "Between the bladder (anteriorly) and the rectum (posteriorly)",
+   "Posterior to the rectum",
+   "Outside the pelvis",
+   "In the abdominal cavity above liver"
+  ],
+  "x": "The uterus lies in the true pelvis behind the urinary bladder and in front of the rectum.",
+  "xa": "الرحم يقع بين المثانة من الأمام والمستقيم من الخلف."
+ },
+ "16931": {
+  "x": "After delivery the fundus is at the umbilicus and descends about 1 cm (one fingerbreadth) per day, so on day 2 it is roughly 1–2 cm below the umbilicus.",
+  "xa": "قاع الرحم ينزل حوالي 1 سم يومياً بعد الولادة."
+ },
+ "16932": {
+  "x": "Breastfeeding stimulates oxytocin release, which contracts the uterus and promotes involution; immobility and fluid restriction do not help.",
+  "xa": "الرضاعة الطبيعية تفرز الأوكسيتوسين وتساعد الرحم يرجع لحجمه."
+ },
+ "16933": {
+  "x": "Applying expressed breast milk to the nipples protects and heals the skin, reducing cracks that allow bacteria to cause mastitis; binding and stopping feeding promote milk stasis.",
+  "xa": "دهن الحلمة بحليب الأم يحميها من التشقق ويمنع التهاب الثدي (mastitis)."
+ },
+ "16934": {
+  "x": "Combining behavioral counseling with appropriate support (and medication when needed) is the most effective approach to quitting smoking in pregnancy.",
+  "xa": "العلاج السلوكي مع الدعم هو الأفضل لترك التدخين أثناء الحمل."
+ },
+ "16935": {
+  "x": "Saturating more than one pad per hour indicates excessive bleeding; with a firm uterus this suggests a birth canal laceration rather than atony. Firm uterus and red lochia alone are normal.",
+  "xa": "تشبع أكثر من فوطة بالساعة يدل على نزيف قد يكون من تمزق قناة الولادة."
+ },
+ "16936": {
+  "x": "Preeclampsia is defined by new hypertension after 20 weeks with proteinuria (or other end-organ signs).",
+  "xa": "تسمم الحمل = ضغط مرتفع + بروتين في البول."
+ },
+ "16937": {
+  "x": "In concealed abruption blood is trapped behind the placenta, causing a rigid, board-like, tender uterus with little or no visible bleeding.",
+  "xa": "انفصال المشيمة المخفي يسبب بطن صلب مثل الخشب (board-like)."
+ },
+ "16938": {
+  "x": "True labor contractions become progressively more frequent, stronger, and longer, and do not stop with walking or rest.",
+  "xa": "طلق الولادة الحقيقي يزيد في التكرار والقوة والمدة."
+ },
+ "16939": {
+  "o": [
+   "Hyperglycemia",
+   "Hypoglycemia",
+   "Hypercalcemia",
+   "Bradycardia"
+  ],
+  "x": "Fetal hyperinsulinemia from maternal hyperglycemia continues after birth when the glucose supply is cut, causing neonatal hypoglycemia.",
+  "xa": "مولود الأم السكرية معرض لهبوط السكر (hypoglycemia)."
+ },
+ "16940": {
+  "x": "Placenta previa is a contraindication to vaginal examination because it can provoke massive bleeding from the low-lying placenta.",
+  "xa": "لا فحص مهبلي في المشيمة المنزاحة (placenta previa)."
+ },
+ "16941": {
+  "x": "Gestational diabetes is one of the most common medical complications of pregnancy, more frequent than ectopic pregnancy or placenta previa.",
+  "xa": "سكر الحمل من أكثر مضاعفات الحمل شيوعاً."
+ },
+ "16942": {
+  "x": "Primigravidity is a major risk factor for pregnancy-induced hypertension/preeclampsia, which is therefore more common in first pregnancies.",
+  "xa": "ارتفاع ضغط الحمل أكثر في الحمل الأول (primigravida)."
+ },
+ "16944": {
+  "x": "Placenta previa should not be examined vaginally because digital examination can cause hemorrhage.",
+  "xa": "المشيمة المنزاحة ممنوع فيها الفحص المهبلي."
+ },
+ "16945": {
+  "x": "Preeclampsia is hypertension arising after 20 weeks' gestation with proteinuria; seizures define eclampsia and hypertension before 20 weeks is chronic.",
+  "xa": "تسمم الحمل: ضغط بعد الأسبوع 20 مع بروتين بالبول."
+ },
+ "16948": {
+  "x": "Rectal examination is limited in pregnancy because it is uncomfortable and offers little benefit, while palpation, ultrasound, and BP checks are safe routine assessments.",
+  "xa": "الفحص الشرجي يُقلل منه أثناء الحمل، أما السونار والضغط آمنة."
+ },
+ "16949": {
+  "x": "Breastfeeding releases oxytocin, which contracts the uterus and speeds involution; multiparity and bed rest slow it.",
+  "xa": "الرضاعة تساعد على رجوع الرحم (involution)."
+ },
+ "16950": {
+  "x": "About 99% of fetuses are in a longitudinal lie at term, mostly cephalic.",
+  "xa": "أشهر وضعية للجنين هي الطولية (longitudinal) والرأس لتحت."
+ },
+ "16951": {
+  "o": [
+   "Cephalic",
+   "Occiput anterior",
+   "Transverse",
+   "Vertex"
+  ],
+  "x": "A transverse lie (shoulder presentation) is abnormal and cannot deliver vaginally; cephalic, vertex, and occiput anterior are normal.",
+  "xa": "الوضع العرضي (transverse) غير طبيعي للجنين."
+ },
+ "16952": {
+  "q": "Which fetal structure closes after birth due to increased left atrial pressure?",
+  "x": "When the lungs expand, left atrial pressure rises above right atrial pressure, pushing the flap of the foramen ovale shut.",
+  "xa": "الثقب البيضاوي (foramen ovale) يقفل بعد الولادة بسبب زيادة ضغط الأذين الأيسر."
+ },
+ "16953": {
+  "x": "The ductus arteriosus constricts after birth as oxygen levels rise and prostaglandins fall, establishing adult circulation; the other options are not fetal shunts.",
+  "xa": "القناة الشريانية (ductus arteriosus) تقفل بعد الولادة."
+ },
+ "16954": {
+  "x": "Progressive cervical dilation is the definitive sign that distinguishes true labor from false labor.",
+  "xa": "توسع عنق الرحم هو الفرق بين الطلق الحقيقي والكاذب."
+ },
+ "16955": {
+  "x": "Eclampsia is preeclampsia plus seizures; hypertension, proteinuria, and edema occur in both.",
+  "xa": "الفرق بين تسمم الحمل والارتعاج (eclampsia) هو التشنجات."
+ },
+ "16956": {
+  "x": "A sudden gush of blood, along with cord lengthening and a globular, rising uterus, signals placental separation.",
+  "xa": "اندفاع دم مفاجئ من علامات انفصال المشيمة."
+ },
+ "16957": {
+  "x": "Lengthening of the umbilical cord at the introitus is a classic sign that the placenta has separated and descended.",
+  "xa": "طول الحبل السري يدل على انفصال المشيمة."
+ },
+ "16958": {
+  "x": "Hyperreflexia reflects CNS irritability and warns of impending eclampsia, a severe feature; BP 150/96, 300 mg protein, and mild edema fit preeclampsia without severe features.",
+  "xa": "زيادة ردود الفعل (hyperreflexia) علامة تسمم حمل شديد."
+ },
+ "16959": {
+  "x": "Cervical dilation and effacement confirm true labor; irregular contractions relieved by rest without cervical change indicate false labor.",
+  "xa": "توسع وترقق عنق الرحم يدل على ولادة حقيقية."
+ },
+ "16960": {
+  "x": "Cord prolapse is identified by seeing or feeling the cord in the vagina, often with sudden fetal bradycardia.",
+  "xa": "هبوط الحبل السري: الحبل ظاهر في المهبل."
+ },
+ "16962": {
+  "x": "The classic signs of preeclampsia are hypertension with proteinuria after 20 weeks.",
+  "xa": "تسمم الحمل: ضغط + بروتين."
+ },
+ "16963": {
+  "x": "Placenta previa typically presents with painless, bright red vaginal bleeding; pain and a rigid uterus suggest abruption.",
+  "xa": "المشيمة المنزاحة: نزيف بدون ألم."
+ },
+ "16964": {
+  "x": "Painless bright red bleeding in the second half of pregnancy is the hallmark of placenta previa, unlike the painful bleeding of abruption.",
+  "xa": "علامة المشيمة المنزاحة نزيف بدون ألم."
+ },
+ "16965": {
+  "x": "Cervical dilation and effacement is the most reliable sign of true labor.",
+  "xa": "أهم علامة للولادة الحقيقية تغيّر عنق الرحم."
+ },
+ "16966": {
+  "x": "More than one saturated pad per hour signals excessive bleeding; when the uterus is firm, a birth canal laceration is the likely source.",
+  "xa": "نزيف كثير مع رحم متماسك يدل على تمزق في قناة الولادة."
+ },
+ "16967": {
+  "x": "Pasteurized cheese is safe; unpasteurized cheese, raw eggs, and raw seafood carry Listeria, Salmonella, and other infection risks.",
+  "xa": "الجبن المبستر آمن للحامل."
+ },
+ "16968": {
+  "x": "Unpasteurized milk can carry Listeria and other pathogens that can cause miscarriage or fetal infection.",
+  "xa": "الحامل تتجنب الحليب غير المبستر."
+ },
+ "16970": {
+  "x": "Unpasteurized soft cheeses are a main source of Listeria monocytogenes, which crosses the placenta.",
+  "xa": "الجبن الطري غير المبستر يسبب الليستيريا (listeriosis)."
+ },
+ "16971": {
+  "x": "Unpasteurized dairy risks listeriosis and high-mercury fish (shark, swordfish, king mackerel) can harm the fetal nervous system.",
+  "xa": "تجنبي الألبان غير المبسترة والأسماك عالية الزئبق."
+ },
+ "16972": {
+  "x": "Oxytocin is made in the hypothalamus but stored and released by the posterior pituitary.",
+  "xa": "الأوكسيتوسين يفرز من الغدة النخامية الخلفية (posterior pituitary)."
+ },
+ "16973": {
+  "x": "Labor is triggered as progesterone's relaxing effect falls while prostaglandins (and oxytocin sensitivity) rise, stimulating contractions.",
+  "xa": "الولادة تبدأ بنقص البروجسترون وزيادة البروستاجلاندين."
+ },
+ "16974": {
+  "x": "A fall in progesterone with a rise in prostaglandins removes uterine quiescence and initiates contractions.",
+  "xa": "نقص البروجسترون وزيادة البروستاجلاندين يبدأ الطلق."
+ },
+ "16975": {
+  "x": "hCG is produced by the trophoblast after implantation and its detection confirms pregnancy.",
+  "xa": "هرمون hCG يؤكد الحمل."
+ },
+ "16976": {
+  "x": "Progesterone maintains the endometrium and develops breast alveoli during pregnancy; oxytocin and prolactin act mainly in labor and lactation.",
+  "xa": "البروجسترون يحافظ على بطانة الرحم ويكبر الثدي."
+ },
+ "16977": {
+  "x": "Urine and blood pregnancy tests detect hCG.",
+  "xa": "اختبار الحمل يكشف hCG."
+ },
+ "16978": {
+  "x": "Pregnancy tests detect human chorionic gonadotropin (hCG).",
+  "xa": "تحليل الحمل يقيس hCG."
+ },
+ "16979": {
+  "x": "hCG is called the pregnancy hormone because it appears only in pregnancy and is the basis of pregnancy tests.",
+  "xa": "هرمون الحمل هو hCG."
+ },
+ "16980": {
+  "x": "Estrogen stimulates growth of uterine muscle and breast ductal tissue during pregnancy.",
+  "xa": "الإستروجين مسؤول عن نمو الرحم والثدي."
+ },
+ "16981": {
+  "x": "Progesterone prepares the secretory endometrium so the blastocyst can implant.",
+  "xa": "البروجسترون يجهز بطانة الرحم لانغراس البويضة."
+ },
+ "16983": {
+  "x": "Progesterone (from the corpus luteum, then placenta) maintains early pregnancy by keeping the endometrium and quieting the uterus.",
+  "xa": "البروجسترون يحافظ على الحمل المبكر."
+ },
+ "16984": {
+  "o": [
+   "Insulin",
+   "Oxytocin",
+   "Progesterone",
+   "Thyroxine"
+  ],
+  "x": "The placenta secretes progesterone (as well as estrogen, hCG, and hPL); insulin, oxytocin, and thyroxine come from other glands.",
+  "xa": "المشيمة تفرز البروجسترون."
+ },
+ "16985": {
+  "x": "Progesterone maintains pregnancy by sustaining the endometrium and reducing uterine contractility.",
+  "xa": "البروجسترون هو هرمون تثبيت الحمل."
+ },
+ "16986": {
+  "x": "hCG from the syncytiotrophoblast keeps the corpus luteum alive so it continues making progesterone until the placenta takes over.",
+  "xa": "hCG يحافظ على الجسم الأصفر (corpus luteum) في بداية الحمل."
+ },
+ "16987": {
+  "x": "Estrogen and progesterone build and prepare the endometrium for implantation.",
+  "xa": "الإستروجين والبروجسترون يجهزان الرحم للانغراس."
+ },
+ "16988": {
+  "x": "Estrogen thickens the endometrium and progesterone matures and maintains it to support pregnancy.",
+  "xa": "الإستروجين والبروجسترون مسؤولان عن بطانة الرحم والحمل."
+ },
+ "16989": {
+  "x": "After implantation, estrogen and progesterone (first from the corpus luteum, then the placenta) sustain the pregnancy.",
+  "xa": "الإستروجين والبروجسترون يحافظان على الحمل."
+ },
+ "16990": {
+  "x": "Progesterone and estrogen together maintain the endometrium and stimulate breast development in pregnancy.",
+  "xa": "البروجسترون والإستروجين يحافظان على البطانة وينمّيان الثدي."
+ },
+ "16991": {
+  "x": "Kegel exercises strengthen the pelvic floor muscles that support the uterus, helping prevent prolapse.",
+  "xa": "تمارين كيجل (Kegel) تقوي قاع الحوض وتمنع هبوط الرحم."
+ },
+ "16993": {
+  "x": "In the second stage the nurse coaches breathing and pushing with each contraction; routine shaving and enemas are not recommended.",
+  "xa": "في المرحلة الثانية: علّمي الأم التنفس والدفع مع كل طلقة."
+ },
+ "16994": {
+  "x": "Irregular contractions that stop with rest describe false labor, so this statement is not true of true labor.",
+  "xa": "الطلق غير المنتظم الذي يتوقف بالراحة هو طلق كاذب."
+ },
+ "16995": {
+  "x": "Edema of the hands and face (non-dependent edema) is a classic sign of PIH, whereas ankle edema is common in normal pregnancy.",
+  "xa": "تورم اليدين والوجه علامة لارتفاع ضغط الحمل (PIH)."
+ },
+ "16996": {
+  "x": "Ectopic pregnancy typically presents with lower abdominal pain, often one-sided, plus vaginal bleeding after a missed period.",
+  "xa": "الحمل خارج الرحم: ألم بطن مع نزيف مهبلي."
+ },
+ "16997": {
+  "x": "The longitudinal lie, with the fetal spine parallel to the mother's, is by far the most common.",
+  "xa": "الوضع الطولي هو الأشيع للجنين."
+ },
+ "16998": {
+  "x": "The transition phase (8–10 cm) is the shortest but most intense phase of the first stage, so the mother needs strong emotional support.",
+  "xa": "المرحلة الانتقالية (transition) الأقصر وتحتاج دعم نفسي."
+ },
+ "16999": {
+  "x": "Preconception screening includes blood group/Rh, rubella immunity, HIV, and hepatitis B to detect risks that can be managed before pregnancy.",
+  "xa": "فحوصات ما قبل الحمل: فصيلة الدم، الحصبة الألمانية، HIV، والتهاب الكبد B."
+ },
+ "17001": {
+  "x": "Oxytocin (Pitocin) stimulates uterine contractions; magnesium sulfate and terbutaline relax the uterus and betamethasone matures fetal lungs.",
+  "xa": "الأوكسيتوسين يحفز انقباضات الرحم."
+ },
+ "17003": {
+  "o": [
+   "Magnesium sulfate",
+   "Oxytocin",
+   "Terbutaline",
+   "Nifedipine"
+  ],
+  "x": "Oxytocin stimulates uterine contractions, while magnesium sulfate, terbutaline, and nifedipine are tocolytics that stop them.",
+  "xa": "الأوكسيتوسين يزيد الطلق، أما المغنيسيوم والتيربوتالين يوقفونه."
+ },
+ "17004": {
+  "x": "A primipara has an unstretched, rigid perineum, making her the most prone to perineal laceration during birth.",
+  "xa": "البكرية (أول ولادة) أكثر عرضة لتمزق العجان."
+ },
+ "17005": {
+  "x": "Coaching pushing, continuous FHR monitoring, and assessing contractions all protect mother and fetus in the second stage.",
+  "xa": "كل هذه الإجراءات مهمة في المرحلة الثانية من الولادة."
+ },
+ "17006": {
+  "x": "Routine episiotomy is not recommended because it increases trauma and severe tears without benefit; the other practices are evidence-based.",
+  "xa": "شق العجان الروتيني (episiotomy) غير موصى به."
+ },
+ "17007": {
+  "x": "Ectopic pregnancy is implantation outside the uterine cavity, most often in the fallopian tube.",
+  "xa": "الحمل خارج الرحم غالباً في قناة فالوب."
+ },
+ "17009": {
+  "x": "Cervical effacement and dilation indicate true labor; contractions relieved by walking or irregular ones suggest false labor.",
+  "xa": "ترقق وتوسع عنق الرحم علامة ولادة حقيقية."
+ },
+ "17010": {
+  "q": "Which of the following interventions by the assisting midwife is best?",
+  "o": [
+   "Exert pressure on the abdomen to aid in childbirth",
+   "Increase the rate of intravenous medication",
+   "Wipe the mother's face with a wet towel and hold her hands",
+   "Instruct the mother to push harder"
+  ],
+  "a": 2,
+  "x": "Comfort measures and emotional support are the best supportive care; fundal pressure is harmful, IV rates need an order, and forceful pushing is discouraged in favor of pushing with contractions.",
+  "xa": "الدعم والراحة (مسح الوجه ومسك اليد) أفضل من الضغط على البطن."
+ },
+ "17012": {
+  "x": "A singleton pregnancy carried normally is considered normal; twins, preterm labor, and precipitous labor are high-risk.",
+  "xa": "الحمل بجنين واحد هو الحمل الطبيعي."
+ }
+}
