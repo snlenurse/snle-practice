@@ -1,0 +1,349 @@
+{
+ "12566": {
+  "x": "A sudden stop in speech mid-thought, as if the thought vanished, is thought blocking. Pressure of speech and flight of ideas are rapid, excessive speech, and word salad is a jumble of unrelated words.",
+  "xa": "توقف المريض فجأة عن الكلام وسط الجملة اسمه thought blocking.",
+  "o": [
+   "Thought blocking",
+   "Pressure of speech",
+   "Flight of ideas",
+   "Word salad"
+  ]
+ },
+ "12567": {
+  "x": "A sudden lift in mood with giving away belongings in a depressed patient often means a suicide decision has been made, so suicide risk is the priority. It is not true recovery.",
+  "xa": "تحسن مفاجئ مع توزيع الأغراض علامة خطر انتحار عالي (suicide risk)."
+ },
+ "12568": {
+  "x": "A broken device can become a weapon or cause injury, so it should be removed from the room right away to keep the environment safe.",
+  "xa": "أي جهاز مكسور في غرفة المريض النفسي يُشال فوراً حفاظاً على السلامة."
+ },
+ "12569": {
+  "x": "Refusing to accept a cancer diagnosis is denial, the first Kübler-Ross stage, which protects the person from overwhelming news.",
+  "xa": "رفض تصديق التشخيص هو مرحلة الإنكار (Denial)."
+ },
+ "12570": {
+  "x": "Gently redirecting the patient to rest and come back later limits the ritual without punishing her; abruptly stopping or restraining raises anxiety.",
+  "xa": "مع مريض OCD نوجهه بلطف لأخذ استراحة بدل منعه بالقوة."
+ },
+ "12571": {
+  "x": "Wandering away with loss of personal identity suggests a dissociative (fugue) disorder, often linked to trauma, so explaining this to the family is most appropriate.",
+  "xa": "فقدان الهوية والتجوال بعيداً من اضطرابات التفكك (dissociative) ومرتبط غالباً بصدمة."
+ },
+ "12572": {
+  "x": "BATHE stands for Background, Affect, Trouble, Handling and Empathy; the Handling step asks how the person is coping with the situation.",
+  "xa": "حرف H في BATHE يعني Handling: كيف تتعامل مع الموقف؟"
+ },
+ "12573": {
+  "x": "Psychotherapy, which helps the person process trauma and integrate memories, is the main treatment for dissociative disorders; drugs only treat associated symptoms.",
+  "xa": "العلاج الأساسي لاضطرابات التفكك هو العلاج النفسي (psychotherapy)."
+ },
+ "12575": {
+  "x": "Bipolar disorder is a mood disorder with alternating episodes of mania (or hypomania) and depression.",
+  "xa": "الاضطراب ثنائي القطب = نوبات هوس (mania) تتناوب مع اكتئاب."
+ },
+ "12576": {
+  "x": "Displacement is shifting feelings from the real, threatening source (the manager) onto a safer target (the family).",
+  "xa": "تفريغ الغضب على شخص أضعف بدل المصدر الحقيقي اسمه Displacement."
+ },
+ "12578": {
+  "x": "With an aggressive manic patient, safety comes first: reduce stimulation, stay calm, and set firm, consistent limits. Competitive games and frequent visits increase stimulation.",
+  "xa": "أولوية مريض الهوس العدواني هي السلامة وبيئة هادئة وحدود واضحة."
+ },
+ "12580": {
+  "x": "Manic patients are too active to sit for meals, so give high-calorie finger foods and drinks they can eat while moving. Force feeding or restriction is inappropriate.",
+  "xa": "مريض الهوس نعطيه أكل خفيف عالي السعرات (finger foods) يقدر ياكله وهو يتحرك.",
+  "o": [
+   "Force feeding",
+   "Ignore patient",
+   "Provide high-calorie finger foods that can be eaten while moving",
+   "Restrict food completely"
+  ]
+ },
+ "12581": {
+  "x": "Family support in schizophrenia means learning about the illness, promoting medication adherence and recognizing early relapse signs; arguing about delusions or stopping meds worsens outcomes.",
+  "xa": "الأهل يتعلمون عن المرض ويشجعون على الدواء ويراقبون علامات الانتكاس."
+ },
+ "12583": {
+  "x": "Binge eating followed by self-induced vomiting from guilt is bulimia nervosa; anorexia is mainly restriction with very low weight.",
+  "xa": "أكل بشراهة ثم استفراغ متعمد = الشره المرضي (Bulimia nervosa)."
+ },
+ "12585": {
+  "x": "Vernix caseosa is a normal protective coating that keeps the newborn's skin moist and protects it; it is not a sign of infection and need not be scrubbed off.",
+  "xa": "المادة البيضاء (vernix caseosa) طبيعية وتحمي جلد المولود من الجفاف."
+ },
+ "12586": {
+  "x": "A history of suicide attempts and self-harm makes safety the priority, so suicide precautions are started at once.",
+  "xa": "المريض اللي عنده محاولات انتحار سابقة نبدأ معه احتياطات الانتحار فوراً."
+ },
+ "12588": {
+  "x": "A nurse who stopped her antidepressants may be unsafe for herself and patients, so the colleague should report it to the head nurse who can arrange support.",
+  "xa": "إذا زميلة وقفت دواء الاكتئاب نبلّغ رئيسة التمريض لسلامتها وسلامة المرضى."
+ },
+ "12592": {
+  "x": "Checking at random, unpredictable times prevents the patient from learning the routine and using the gap to self-harm; leaving them alone or relying on family is unsafe.",
+  "xa": "مراقبة مريض الانتحار تكون في أوقات عشوائية غير متوقعة."
+ },
+ "12593": {
+  "x": "Delirium improves with a calm, low-stimulation environment and soft, consistent lighting; loud TV or sounds add confusion.",
+  "xa": "مريض الهذيان (delirium) يحتاج إضاءة هادئة وتقليل المثيرات."
+ },
+ "12594": {
+  "x": "Kübler-Ross stages in order are Denial, Anger, Bargaining, Depression and Acceptance (DABDA).",
+  "xa": "مراحل الحزن بالترتيب: إنكار، غضب، مساومة، اكتئاب، تقبّل (DABDA)."
+ },
+ "12595": {
+  "x": "Sitting quietly with a depressed patient shows acceptance and availability without demanding energy they lack; large groups are too much early on.",
+  "xa": "مع مريض الاكتئاب نجلس معه بهدوء ونوفر الدعم."
+ },
+ "12596": {
+  "x": "For hallucinations, stay calm, do not argue, and present reality (e.g., 'I don't hear voices, but I see you're scared') while keeping the environment calm.",
+  "xa": "مع الهلوسة لا نجادل، نحافظ على الهدوء ونوضح الواقع (reality orientation)."
+ },
+ "12598": {
+  "x": "Insisting the diagnosis belongs to someone else is refusal to accept reality, which is denial.",
+  "xa": "قول المريض إن التشخيص غلط ويخص مريض ثاني هو إنكار (Denial)."
+ },
+ "12599": {
+  "x": "Acknowledging the mother's fear and then teaching practical support strategies addresses both her feelings and her knowledge needs; written material alone is not enough.",
+  "xa": "نتقبل مشاعر الأم ثم نعلّمها طرق دعم ابنها."
+ },
+ "12600": {
+  "x": "Depressed patients have low energy and trouble deciding, so helping them plan simple, achievable daily activities builds structure and success.",
+  "xa": "مريض الاكتئاب نساعده يرتب أنشطة يومية بسيطة."
+ },
+ "12603": {
+  "x": "Delirium has an acute onset with fluctuating consciousness and poor attention and is usually reversible; dementia is gradual, progressive and with normal alertness.",
+  "xa": "الهذيان بداية مفاجئة مع تذبذب الوعي، والخرف تدريجي ودائم."
+ },
+ "12604": {
+  "x": "Hallucinations are a positive symptom of schizophrenia; obsessions, compulsions and phobias belong to anxiety/OCD disorders.",
+  "xa": "الهلوسة (hallucinations) من أعراض الفصام."
+ },
+ "12608": {
+  "x": "Vitamin D increases intestinal absorption of calcium, so it is often given together with calcium supplements.",
+  "xa": "فيتامين D يزيد امتصاص الكالسيوم."
+ },
+ "12609": {
+  "x": "Bulimia is recurrent binge eating followed by compensatory behaviors like vomiting, laxatives or excessive exercise, often at near-normal weight.",
+  "xa": "الشره المرضي = نوبات أكل ثم تعويض مثل الاستفراغ المتعمد."
+ },
+ "12610": {
+  "x": "Delirium is usually reversible once the cause (infection, drugs, electrolytes) is treated, whereas Alzheimer's, vascular and frontotemporal dementias are progressive.",
+  "xa": "الهذيان (delirium) قابل للعلاج والرجوع، عكس أنواع الخرف."
+ },
+ "12611": {
+  "x": "Aggressive confrontation violates others' rights and is the aggressive style; assertive expression and empathetic listening are therapeutic.",
+  "xa": "المواجهة العدوانية (aggressive confrontation) هي الأسلوب العدواني.",
+  "q": "A nurse is training on therapeutic communication with aggressive clients. The scenario involves a client yelling demands. Which technique represents aggressive behavior?"
+ },
+ "12612": {
+  "x": "'I will stay here with you' offers the nurse's presence and time without conditions, which is offering self.",
+  "xa": "جملة 'بجلس معك' أسلوب تقديم الذات (Offering self)."
+ },
+ "12613": {
+  "x": "Taking anger at the manager out on the family is displacement onto a less threatening target.",
+  "xa": "تفريغ غضب المديرة على الأهل هو Displacement."
+ },
+ "12615": {
+  "x": "Before acting, the nurse should assess and confirm whether the patient is really hallucinating (observe and ask directly); medication and restraint need an order and indication.",
+  "xa": "أول خطوة نتأكد بالتقييم إن المريض فعلاً عنده هلوسة."
+ },
+ "12616": {
+  "x": "'I'm here listening to you' offers the nurse's time and presence; the other choices are blocking, dismissive or false reassurance.",
+  "xa": "'أنا هنا أسمعك' مثال على Offering self."
+ },
+ "12618": {
+  "x": "Anorexia nervosa is self-starvation leading to severe malnutrition; binge eating is bulimia, and bulimia has many complications such as electrolyte imbalance and dental erosion.",
+  "xa": "فقدان الشهية العصبي (anorexia) يسبب سوء تغذية شديد بسبب التجويع."
+ },
+ "12619": {
+  "x": "Dissociative disorders are treated mainly with psychotherapy to process trauma; ECT and medication are not primary treatments.",
+  "xa": "علاج اضطراب التفكك هو العلاج النفسي (psychotherapy)."
+ },
+ "12621": {
+  "x": "Marked agitation, sweating and restless, purposeless activity reflect severe anxiety with a greatly narrowed perceptual field; panic adds loss of control and disorganization.",
+  "xa": "التهيج والتعرق وعدم الاستقرار علامات قلق شديد (severe anxiety)."
+ },
+ "12622": {
+  "x": "After ECT the patient receives anesthesia and must not drive, so the first thing is to check that transportation home has been arranged.",
+  "xa": "بعد ECT المريض ما يسوق، نتأكد إن عنده وسيلة توصيل."
+ },
+ "12623": {
+  "x": "Rapid deep breathing blows off CO2, causing respiratory alkalosis with dizziness and tingling.",
+  "xa": "فرط التنفس (hyperventilation) يسبب قلاء تنفسي (respiratory alkalosis)."
+ },
+ "12624": {
+  "x": "Preoccupation with an imagined defect in a normal-looking feature is body dysmorphic disorder.",
+  "xa": "الانشغال بعيب وهمي في الشكل = Body dysmorphic disorder."
+ },
+ "12627": {
+  "x": "Since sedation for ECT makes driving unsafe, the nurse first asks whether transportation after the procedure is arranged before deciding anything else.",
+  "xa": "أول إجراء نسأل المريض إذا رتب أحد يوصله بعد ECT."
+ },
+ "12628": {
+  "x": "Defending the doctor dismisses the patient's concern and blocks communication, a non-therapeutic technique.",
+  "xa": "الدفاع عن الطبيب أسلوب غير علاجي (Defending)."
+ },
+ "12629": {
+  "x": "Repetitive handwashing that interferes with daily life is a compulsion typical of OCD.",
+  "xa": "غسل اليدين المتكرر اللي يعطل الحياة = الوسواس القهري (OCD)."
+ },
+ "12630": {
+  "x": "Refusing to acknowledge an illness despite clear symptoms is denial.",
+  "xa": "إنكار المرض رغم الأعراض الواضحة هو Denial."
+ },
+ "12631": {
+  "x": "Feeling detached from one's own body is depersonalization, part of depersonalization/derealization disorder; identity is intact, unlike DID or amnesia.",
+  "xa": "الإحساس بالانفصال عن الجسم = Depersonalization."
+ },
+ "12632": {
+  "x": "In lithium toxicity the drug is held immediately and the physician notified for levels and treatment; increasing the dose is dangerous.",
+  "xa": "في تسمم الليثيوم نوقف الدواء ونبلغ الطبيب فوراً."
+ },
+ "12633": {
+  "x": "Tremor, rigidity and slow movement from antipsychotics are drug-induced parkinsonism, an extrapyramidal effect; tardive dyskinesia is late involuntary facial movements and akathisia is restlessness.",
+  "xa": "الرعشة والتيبس والبطء من haloperidol = Pseudo-parkinsonism."
+ },
+ "12634": {
+  "x": "OCD responds best to combined psychotherapy (CBT with exposure and response prevention) and medication such as SSRIs.",
+  "xa": "أفضل علاج للوسواس القهري هو العلاج النفسي مع الأدوية."
+ },
+ "12635": {
+  "x": "Letting a paranoid patient choose and open sealed foods respects their fear and builds trust while ensuring nutrition; arguing or tasting the food does not resolve the delusion.",
+  "xa": "مريض الشك (paranoid) نعطيه أكل مغلف يفتحه بنفسه."
+ },
+ "12636": {
+  "x": "Alcohol adds to benzodiazepine CNS depression and can cause dangerous sedation and respiratory depression.",
+  "xa": "مع البنزوديازيبين يُمنع الكحول لأنه يزيد تثبيط الجهاز العصبي."
+ },
+ "12638": {
+  "x": "Disorganized schizophrenia is marked by incoherent, disorganized speech and behavior with flat or inappropriate affect.",
+  "xa": "الفصام غير المنتظم يتميز بكلام غير مترابط (incoherent speech)."
+ },
+ "12640": {
+  "x": "Suicide is the main danger in major depression, so asking directly about suicidal thoughts comes first.",
+  "xa": "أهم سؤال لمريض الاكتئاب: هل عندك أفكار انتحارية؟"
+ },
+ "12643": {
+  "x": "Believing one is the most powerful person in the world is a fixed false belief of greatness, a grandiose delusion.",
+  "xa": "الاعتقاد إنه أقوى شخص في العالم = Grandiose delusion."
+ },
+ "12644": {
+  "x": "A previous suicide attempt is the strongest risk factor for future suicide, making risk for self-directed violence the priority diagnosis.",
+  "xa": "محاولة انتحار سابقة تجعل الأولوية Risk for self-directed violence."
+ },
+ "12646": {
+  "x": "Bipolar II involves hypomanic episodes alternating with major depressive episodes, without full mania.",
+  "xa": "هوس خفيف (hypomania) مع اكتئاب شديد = Bipolar II."
+ },
+ "12647": {
+  "x": "Denial is its own stage, usually the first in Kübler-Ross's model.",
+  "xa": "مرحلة الإنكار اسمها Denial وهي أول مرحلة."
+ },
+ "12649": {
+  "x": "During a panic attack the patient cannot process much, so the nurse stays, moves them to a quiet place and guides slow breathing.",
+  "xa": "في نوبة الهلع ننقل المريض لمكان هادئ ونساعده يبطّئ تنفسه."
+ },
+ "12651": {
+  "x": "Asking how the patient plans to do it assesses the method and its lethality, which is the key to judging immediate risk; 'why' questions and dismissing feelings are non-therapeutic.",
+  "xa": "نسأل المريض عن طريقة الانتحار (how) لتقييم الخطورة.",
+  "a": 0
+ },
+ "12652": {
+  "x": "Whether the patient has a specific suicide plan (method, means, timing) is the strongest indicator of immediate risk.",
+  "xa": "أهم تقييم هو وجود خطة انتحار (suicide plan)."
+ },
+ "12653": {
+  "x": "Denial, anger, bargaining, depression and acceptance are the normal Kübler-Ross stages of grief, not signs of mental illness.",
+  "xa": "هذه مراحل الحزن الطبيعية حسب Kübler-Ross."
+ },
+ "12654": {
+  "x": "People with ADHD get distracted easily, so giving one clear task at a time in a calm setting improves completion.",
+  "xa": "مريض ADHD نعطيه مهمة وحدة في كل مرة."
+ },
+ "12655": {
+  "x": "Self-induced vomiting after binge eating is the classic compensatory behavior in bulimia nervosa.",
+  "xa": "الاستفراغ المتعمد بعد الأكل علامة متوقعة في Bulimia."
+ },
+ "12656": {
+  "x": "Psychodynamic theory explains behavior through unconscious conflicts and early experiences.",
+  "xa": "النظرية التي تفسر السلوك باللاوعي هي Psychodynamic theory."
+ },
+ "12658": {
+  "x": "After a suicide attempt the patient needs continuous close observation, day and night, since risk stays high.",
+  "xa": "بعد محاولة الانتحار نراقب المريض باستمرار حتى في الليل."
+ },
+ "12659": {
+  "x": "Autistic people do best with simple single instructions and a predictable routine; frequent change and noisy crowds cause distress.",
+  "xa": "مريض التوحد يحتاج تعليمة وحدة وروتين ثابت."
+ },
+ "12661": {
+  "x": "Major depression plus at least one hypomanic episode and no full mania defines Bipolar II.",
+  "xa": "اكتئاب شديد مع hypomania بدون هوس كامل = Bipolar II."
+ },
+ "12662": {
+  "x": "Mild mania (hypomania) alternating with major depression is Bipolar II; Bipolar I requires full mania.",
+  "xa": "هوس خفيف مع اكتئاب شديد = Bipolar II."
+ },
+ "12663": {
+  "x": "Alternating periods of mania and depression describe bipolar disorder.",
+  "xa": "تناوب الهوس والاكتئاب = Bipolar disorder."
+ },
+ "12664": {
+  "x": "Frothy pink sputum with severe dyspnea and anxiety is classic acute pulmonary edema, usually from left heart failure.",
+  "xa": "البلغم الوردي الرغوي علامة الوذمة الرئوية الحادة (pulmonary edema)."
+ },
+ "12666": {
+  "x": "Low vitamin D is linked to muscle weakness, fatigue, bone pain and low mood, so the deficiency here is vitamin D.",
+  "xa": "نقص فيتامين D يسبب تعب العضلات والاكتئاب.",
+  "q": "A patient has symptoms of vitamin deficiency including depression and muscle fatigue. Which vitamin deficiency causes these symptoms?",
+  "o": [
+   "Vitamin D",
+   "Vitamin B12",
+   "Vitamin C",
+   "Vitamin A"
+  ]
+ },
+ "12668": {
+  "x": "Choosing words by their sound (rhymes) rather than meaning is clang association, common in mania.",
+  "xa": "الكلمات المسجوعة بدون معنى = Clang association."
+ },
+ "12669": {
+  "x": "Hearing voices that give commands is an auditory (command) hallucination, the most common type in schizophrenia.",
+  "xa": "سماع أصوات = هلوسة سمعية (auditory)."
+ },
+ "12670": {
+  "x": "Hyperactivity, euphoria and reduced need for sleep indicate a manic episode of bipolar disorder.",
+  "xa": "نشاط زائد وفرح مفرط وقلة نوم = هوس ثنائي القطب (Bipolar)."
+ },
+ "12671": {
+  "x": "Hallucinations are positive symptoms (added to normal experience); negative symptoms are losses such as flat affect and withdrawal.",
+  "xa": "الهلوسة من الأعراض الإيجابية (positive symptoms)."
+ },
+ "12672": {
+  "x": "'This can't be happening to me' is a classic statement of denial.",
+  "xa": "'مستحيل يصير لي' = مرحلة الإنكار (Denial)."
+ },
+ "12673": {
+  "x": "A flat, low-voiced 'I'm fine' can mask hopelessness or a decision to self-harm, so the nurse should assess further for suicidal ideation.",
+  "xa": "'أنا بخير' بصوت منخفض ممكن يخفي أفكار انتحارية، نقيّم أكثر."
+ },
+ "12674": {
+  "x": "A meaningless jumble of words is word salad, seen in severe disorganized thinking; dysarthria is a motor problem with articulation, and nystagmus is an eye movement.",
+  "xa": "الكلام غير المفهوم والكلمات المتلخبطة = Word salad.",
+  "o": [
+   "Aphasia",
+   "Nystagmus",
+   "Word salad",
+   "Hallucination"
+  ]
+ },
+ "12675": {
+  "x": "Patients admitted against their will commonly feel loss of control and react with anger or aggression toward staff.",
+  "xa": "المريض المنوّم إجبارياً غالباً يكون غاضب أو عدواني."
+ },
+ "12676": {
+  "x": "Psychotherapy helps the patient process trauma and develop coping, making it the main treatment for dissociative disorders; the other options treat unrelated conditions.",
+  "xa": "علاج اضطراب التفكك بعد الصدمة هو العلاج النفسي."
+ }
+}

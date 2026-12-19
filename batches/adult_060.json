@@ -1,0 +1,339 @@
+{
+ "12860": {
+  "x": "Magnesium toxicity depresses the respiratory center, so oxygen saturation (with respiratory rate) must be monitored closely; glucose, platelets and liver enzymes are not affected.",
+  "xa": "تسمم المغنيسيوم يثبط التنفس، فنراقب تشبع الأكسجين (O2 sat)."
+ },
+ "12861": {
+  "x": "In severe agitation that threatens safety, a rapid-acting antipsychotic such as haloperidol calms the patient; restraints are a last resort, and ignoring or leaving the patient is unsafe.",
+  "xa": "الهياج الشديد في الفصام يُعالج بمضاد ذهان سريع مثل Haloperidol، والتقييد آخر حل."
+ },
+ "12862": {
+  "x": "Hallucinations (false perceptions) and delusions (fixed false beliefs) are the hallmark positive symptoms of schizophrenia; the other options are not characteristic.",
+  "xa": "أهم أعراض الفصام: الهلاوس (hallucinations) والأوهام (delusions)."
+ },
+ "12863": {
+  "x": "Tremors and rigidity in a patient on antipsychotics are extrapyramidal side effects caused by dopamine blockade in the motor pathways.",
+  "xa": "الرعشة والتيبس مع مضادات الذهان هي أعراض خارج هرمية (EPS)."
+ },
+ "12866": {
+  "x": "Hallucinations are an excess or distortion of normal function, so they are positive symptoms; negative symptoms are losses such as flat affect and avolition.",
+  "xa": "الهلاوس من الأعراض الإيجابية (positive symptoms) للفصام."
+ },
+ "12867": {
+  "a": 1,
+  "x": "Hallucinations are linked to excess dopamine activity, so antipsychotics (dopamine antagonists) treat them; stimulants and dopamine agonists raise dopamine and worsen psychosis.",
+  "xa": "الهلاوس تُعالج بمضادات الدوبامين (antipsychotics)، والمنشطات تزيدها سوءاً."
+ },
+ "12869": {
+  "x": "Calm, simple, non-threatening communication is the first step in de-escalating an agitated patient; arguing provokes, ignoring is unsafe, and immediate restraint is not the least restrictive option.",
+  "xa": "مع المريض الهائج نتكلم بهدوء وبجمل بسيطة أولاً."
+ },
+ "12870": {
+  "x": "Seclusion is a non-drug intervention that reduces stimulation and is less restrictive than physical restraints; sedation is pharmacological and ignoring is unsafe.",
+  "xa": "العزل (seclusion) تدخل غير دوائي وأقل تقييداً من الربط."
+ },
+ "12871": {
+  "x": "A calm, low-stimulation environment with verbal de-escalation is the most appropriate first approach; confrontation escalates and restraint is a last resort.",
+  "xa": "نوفر بيئة هادئة ونستخدم التهدئة اللفظية (de-escalation)."
+ },
+ "12872": {
+  "x": "The nurse should not agree with or ignore hallucinations but should present reality and support medication adherence, which controls the symptoms.",
+  "xa": "مع الهلاوس: لا نوافق عليها، نوضح الواقع ونشجع على أخذ الدواء."
+ },
+ "12873": {
+  "x": "Hallucinations are positive symptoms because they add abnormal experiences to normal function.",
+  "xa": "الهلاوس أعراض إيجابية (positive symptoms)."
+ },
+ "12874": {
+  "x": "Clozapine is an atypical (second-generation) antipsychotic; haloperidol, chlorpromazine and thioridazine are typical (first-generation) agents.",
+  "xa": "Clozapine مضاد ذهان غير نمطي (atypical)، والباقي نمطية."
+ },
+ "12875": {
+  "x": "Clang association is choosing words by their sound or rhyme rather than meaning; echolalia is repeating others' words and neologisms are invented words.",
+  "xa": "الكلام بكلمات مقفاة بدون معنى اسمه clang association."
+ },
+ "12877": {
+  "a": 0,
+  "x": "The patient is verbally aggressive but not physically violent, so the least restrictive first step is to approach calmly and explore the reason (verbal de-escalation); team response, sedation or restraints are used only if he becomes dangerous.",
+  "xa": "نبدأ بالكلام الهادئ وفهم السبب، والمهدئ أو التقييد فقط إذا صار خطيراً."
+ },
+ "12878": {
+  "x": "An acute psychotic episode typically presents with hallucinations and delusions; the other findings are not features of psychosis.",
+  "xa": "النوبة الذهانية الحادة تظهر بهلاوس وأوهام."
+ },
+ "12879": {
+  "x": "The best response acknowledges the patient's fear without arguing about the delusion and offers a practical choice like sealed food; arguing, challenging or asking 'why' is not therapeutic.",
+  "xa": "لا نجادل في الوهم، نتعاطف ونعطيه أكل مغلف (sealed food)."
+ },
+ "12880": {
+  "x": "Hand mittens are a less restrictive way to protect the IV line than physical restraints or high-dose sedation, so they are tried first.",
+  "xa": "نستخدم القفازات (mittens) كحل أقل تقييداً لحماية الكانيولا."
+ },
+ "12881": {
+  "x": "Hearing voices that are not present is an auditory hallucination, best described by the diagnosis of altered (disturbed) sensory perception.",
+  "xa": "سماع أصوات غير موجودة = اضطراب الإدراك الحسي (altered sensory perception)."
+ },
+ "12882": {
+  "x": "The statement jumps between unrelated ideas with no logical link, which is loose association; flight of ideas has rapid speech with some connection between topics.",
+  "xa": "أفكار غير مترابطة منطقياً = loose associations."
+ },
+ "12883": {
+  "x": "Pacing with visible agitation but no aggression or loss of control fits moderate agitation; severe agitation involves threats or violence.",
+  "xa": "الهياج مع المشي المتكرر بدون عنف = هياج متوسط (moderate)."
+ },
+ "12884": {
+  "x": "Linking going to the gym with eating fish and drinking milk shows ideas with no logical connection, which is loose association.",
+  "xa": "ربط أفكار بلا علاقة منطقية = loose association."
+ },
+ "12885": {
+  "x": "Anhedonia is a loss of normal pleasure and interest, so it is a negative symptom of schizophrenia.",
+  "xa": "فقدان المتعة (anhedonia) من الأعراض السلبية للفصام."
+ },
+ "12886": {
+  "x": "Schizotypal personality disorder features odd beliefs, magical thinking and ideas of reference without true psychosis; option A describes schizoid and option D borderline personality.",
+  "xa": "الشخصية الفصامية النمط (schizotypal): تفكير سحري وغريب وأفكار مرجعية."
+ },
+ "12887": {
+  "x": "ECT passes a controlled current through the brain under general anesthesia and a muscle relaxant to produce a brief therapeutic seizure; option B describes TMS and option C vagus nerve stimulation.",
+  "xa": "ECT: تيار كهربائي تحت تخدير عام ومرخي عضلات لإحداث نوبة قصيرة."
+ },
+ "12888": {
+  "x": "Expressing a wish to die together with a plan indicates suicidal ideation with high risk, requiring immediate safety measures.",
+  "xa": "الرغبة بالموت مع خطة = أفكار انتحارية (suicidal ideation)."
+ },
+ "12889": {
+  "x": "Severe, especially treatment-resistant or life-threatening depression responds well to electroconvulsive therapy; antipsychotics and benzodiazepines are not primary treatments.",
+  "xa": "الاكتئاب الشديد المقاوم يُعالج بالجلسات الكهربائية (ECT)."
+ },
+ "12890": {
+  "x": "Asking directly about suicidal plans is the first step in assessing risk and does not increase the risk; ignoring or changing the subject is unsafe.",
+  "xa": "نسأل مباشرة عن الانتحار والخطة، وهذا لا يزيد الخطر."
+ },
+ "12892": {
+  "x": "A sudden improvement in mood and energy in severe depression may mean the patient has decided on suicide and now has the energy to act, so risk increases.",
+  "xa": "التحسن المفاجئ في الاكتئاب الشديد قد يعني زيادة خطر الانتحار."
+ },
+ "12893": {
+  "x": "Pseudoephedrine is a sympathomimetic that, combined with an MAOI, can trigger a hypertensive crisis; saline spray, hydrocortisone cream and antacids are safe.",
+  "xa": "مع MAOI نتجنب مزيلات الاحتقان مثل pseudoephedrine لخطر ارتفاع الضغط الحاد."
+ },
+ "12895": {
+  "x": "In moderate Alzheimer's, frequent supervision and a safe environment prevent falls and wandering; restraints, isolation and sedation increase confusion and harm.",
+  "xa": "مريض الزهايمر يحتاج مراقبة مستمرة وبيئة آمنة، لا تقييد."
+ },
+ "12896": {
+  "x": "Asking how the patient would do it assesses the presence and lethality of a plan, which is essential to determine suicide risk; 'why' questions and false reassurance are not helpful.",
+  "xa": "نسأل عن الخطة (كيف) لتقييم خطورة الانتحار."
+ },
+ "12897": {
+  "x": "When grief cannot be expressed verbally, encouraging symbolic expression (writing, drawing, rituals) helps release feelings; forcing, ignoring or medicating is not appropriate.",
+  "xa": "نشجع التعبير عن الحزن بطرق رمزية مثل الكتابة أو الرسم."
+ },
+ "12899": {
+  "o": [
+   "Mild anxiety",
+   "Moderate anxiety",
+   "Severe anxiety",
+   "Panic level anxiety"
+  ],
+  "x": "Agitation, sweating and aggressive acting-out (hitting someone) with a narrowed focus indicate severe anxiety; panic involves total loss of control, disorganization and inability to function.",
+  "xa": "الهياج والتعرق والعدوانية = قلق شديد (severe anxiety)."
+ },
+ "12900": {
+  "x": "Drug testing requires the patient's own informed consent after asking her directly; testing secretly, assuming abuse, or getting consent from the husband violates her autonomy.",
+  "xa": "نسأل المريضة مباشرة ونأخذ موافقتها هي قبل فحص المخدرات."
+ },
+ "12901": {
+  "x": "Lorazepam, a fast-acting benzodiazepine, rapidly treats acute agitation and insomnia; clozapine and fluoxetine are slow and not for emergencies.",
+  "xa": "Lorazepam سريع المفعول للهياج الحاد والأرق في الطوارئ."
+ },
+ "12902": {
+  "x": "A calm, non-threatening approach is the first step with an agitated patient; immediate restraint is a last resort and ignoring or leaving is unsafe.",
+  "xa": "مع المريض الهائج نتعامل بهدوء أولاً."
+ },
+ "12903": {
+  "x": "Suicidal ideation with access to a firearm is an immediate, life-threatening risk and takes the bed first; the other conditions are not urgent.",
+  "xa": "المراهق اللي عنده أفكار انتحارية ومعه سلاح هو الأولوية."
+ },
+ "12904": {
+  "x": "Seeking repeated tests and procedures for imagined illness exposes the client to complications, so the main risk is injury from multiple interventions.",
+  "xa": "كثرة الفحوصات والإجراءات بدون داعي تعرض المريض لخطر الإصابة (injury)."
+ },
+ "12905": {
+  "x": "Believing that the environment (trees, radio) is sending special coded messages meant only for him is a delusion of reference.",
+  "xa": "الاعتقاد أن الأشياء ترسل له رسائل خاصة = وهم مرجعي (delusion of reference)."
+ },
+ "12906": {
+  "x": "Anhedonia is a loss of normal emotional experience and is classified as a negative symptom, not a positive one or a sign of mania.",
+  "xa": "فقدان المتعة (anhedonia) عرض سلبي."
+ },
+ "12907": {
+  "x": "Removing the angry client to a quieter area protects the client and others and reduces stimulation; immediate restraint or medication without an order is inappropriate.",
+  "xa": "نبعد المريض الغاضب بأمان من المكان لتقليل الإثارة وحماية الآخرين."
+ },
+ "12908": {
+  "x": "High fever, lead-pipe rigidity, altered consciousness and unstable blood pressure on an antipsychotic indicate neuroleptic malignant syndrome, a medical emergency.",
+  "xa": "حرارة عالية وتيبس شديد مع مضاد ذهان = NMS حالة طارئة."
+ },
+ "12909": {
+  "x": "A recent suicide attempt is the strongest predictor of future suicide, so risk for suicide is the priority nursing diagnosis.",
+  "xa": "محاولة انتحار سابقة = تشخيص أولوية: خطر الانتحار (risk for suicide)."
+ },
+ "12910": {
+  "a": 1,
+  "x": "Sitting quietly nearby respects the client's wish while offering presence and building trust; pushing to talk or ignoring the client is not therapeutic.",
+  "xa": "نجلس بهدوء قريب منه لنعطيه إحساس بوجودنا بدون ضغط."
+ },
+ "12911": {
+  "x": "Inability to experience pleasure (anhedonia) is a negative symptom of schizophrenia.",
+  "xa": "عدم الشعور بالمتعة عرض سلبي (negative symptom)."
+ },
+ "12912": {
+  "x": "OCD involves both obsessions (intrusive thoughts) and compulsions (rituals) that the person recognizes as distressing, while OCPD is a rigid perfectionistic personality style without true obsessions and compulsions.",
+  "xa": "الوسواس القهري (OCD) فيه أفكار وسواسية وأفعال قهرية معاً."
+ },
+ "12913": {
+  "x": "Restraints are removed as soon as the client is calm and no longer a danger, not at a fixed time or at the staff's convenience.",
+  "xa": "نفك التقييد أول ما يهدأ المريض ويصير آمن."
+ },
+ "12914": {
+  "x": "In psychiatric care, safety comes first, then physiological needs such as nutrition and sleep, and social needs last.",
+  "xa": "الأولوية: الأمان أولاً ثم الاحتياجات الجسدية ثم الاجتماعية."
+ },
+ "12915": {
+  "x": "Severe headache and hypertension after eating tyramine-rich cheese on an MAOI suggest hypertensive crisis, so the drug is held and the provider notified at once.",
+  "xa": "صداع وارتفاع ضغط بعد الجبن مع MAOI: نوقف الدواء ونبلغ الطبيب."
+ },
+ "12916": {
+  "x": "Assessing what triggered the aggression guides de-escalation and is the first step before more restrictive measures like restraints or security.",
+  "xa": "نقيم سبب العدوانية (trigger) أولاً قبل أي تقييد."
+ },
+ "12917": {
+  "x": "Restraint is a restrictive intervention that needs a physician's order (obtained promptly in emergencies), so the nurse should not restrain or sedate without one.",
+  "xa": "التقييد يحتاج أمر الطبيب، ما نقيد أو نعطي مهدئ بدون أمر."
+ },
+ "12918": {
+  "x": "Removing the other patients from the group protects them from harm and lowers stimulation for the aggressive patient.",
+  "xa": "نبعد باقي المرضى عن المريض العدواني لحمايتهم."
+ },
+ "12919": {
+  "x": "A disruptive patient should be removed from the group to protect the group process and reduce stimulation; ignoring or encouraging more participation worsens it.",
+  "xa": "المريض المزعج في العلاج الجماعي نخرجه من المجموعة أولاً."
+ },
+ "12920": {
+  "x": "Identifying the cause of increasing agitation allows early de-escalation before it escalates; restraint and isolation are not first-line.",
+  "xa": "نحدد سبب الهياج أولاً عشان نتدخل مبكراً."
+ },
+ "12921": {
+  "x": "Psychiatric documentation should include both normal and abnormal behaviors to give a complete picture of the patient's status and progress.",
+  "xa": "نوثق السلوك الطبيعي وغير الطبيعي للمريض."
+ },
+ "12922": {
+  "x": "Tasting the food in front of the patient can reduce suspicion and encourage eating without arguing about the delusion; forcing or ignoring is inappropriate.",
+  "xa": "نتذوق الأكل قدامه عشان يطمئن ويأكل."
+ },
+ "12923": {
+  "x": "Believing others are targeting and planning to harm him is a paranoid (persecutory) delusion.",
+  "xa": "اعتقاد أن الناس يبون يقتلونه = وهم اضطهادي (paranoid)."
+ },
+ "12924": {
+  "x": "Reassuring the patient and tasting the food in front of him builds trust and promotes intake without confronting the delusion.",
+  "xa": "نطمئنه ونتذوق الأكل قدامه."
+ },
+ "12926": {
+  "x": "Safety (preventing harm to self or others) comes first, then physiological needs (eating, then sleep), and psychosocial care last, following Maslow.",
+  "xa": "حسب ماسلو: الأمان أولاً ثم الأكل ثم النوم ثم الدعم النفسي."
+ },
+ "12927": {
+  "x": "Dry mouth is a common anticholinergic side effect of many psychiatric drugs such as antipsychotics and tricyclic antidepressants.",
+  "xa": "جفاف الفم غالباً عرض جانبي للأدوية النفسية (anticholinergic)."
+ },
+ "12928": {
+  "x": "Cyclothymic disorder is at least two years of fluctuating hypomanic and mild depressive symptoms that never meet full criteria for mania or major depression.",
+  "xa": "تقلبات خفيفة بين هوس خفيف واكتئاب خفيف لسنوات = cyclothymia."
+ },
+ "12929": {
+  "x": "Neologisms are new words invented by the patient that have meaning only to him; echolalia is repeating words and perseveration is sticking to one idea.",
+  "xa": "اختراع كلمات جديدة لها معنى عنده فقط = neologism."
+ },
+ "12931": {
+  "x": "Repeated cleaning driven by a persistent belief that it is still dirty is an obsession with compulsive behavior, typical of OCD.",
+  "xa": "التنظيف المتكرر بسبب فكرة أنه ما زال وسخ = وسواس قهري (OCD)."
+ },
+ "12932": {
+  "a": 0,
+  "x": "Abruptly interrupting a compulsion raises severe anxiety, so meeting the other patient's urgent need by directing them to another bathroom is most appropriate; forcing or confronting the OCD patient is not therapeutic.",
+  "xa": "ما نقطع طقوس مريض الوسواس فجأة، نوجه المريض الثاني لحمام ثاني."
+ },
+ "12934": {
+  "x": "Activated charcoal binds many ingested drugs and limits absorption; induced vomiting is not recommended due to aspiration risk, and lavage is reserved for specific cases.",
+  "xa": "في بلع حبوب كثيرة نعطي الفحم النشط (activated charcoal)، وما نحفز الاستفراغ."
+ },
+ "12935": {
+  "x": "Stating what is real in response to the patient's misinterpretation is presenting reality; voicing doubt expresses uncertainty about the patient's view.",
+  "xa": "توضيح الحقيقة للمريض = presenting reality."
+ },
+ "12937": {
+  "x": "Focusing on the details of hallucinations reinforces them, so the nurse should guide the students to stop and redirect to reality-based topics.",
+  "xa": "التركيز على تفاصيل الهلاوس يقويها، فنوقف الطلاب ونحول الحديث للواقع."
+ },
+ "12939": {
+  "x": "Explaining why seclusion was needed and educating the family reduces their distress and supports trust; ignoring or deflecting them is inappropriate.",
+  "xa": "نشرح للأهل سبب العزل ونثقفهم."
+ },
+ "12940": {
+  "x": "Improvement caused by the patient's belief in a substance with no pharmacological action is the placebo effect.",
+  "xa": "تحسن بسبب الاعتقاد فقط بدون مفعول دوائي = placebo effect."
+ },
+ "12941": {
+  "x": "Symptom relief that comes from the patient's expectation rather than the drug's action is the placebo effect.",
+  "xa": "تأثير الدواء بسبب اعتقاد المريض = placebo."
+ },
+ "12942": {
+  "x": "Assessing why the patient refuses to eat and involving nutrition services addresses the cause and meets nutritional needs; force feeding or ignoring is inappropriate.",
+  "xa": "نقيم سبب رفض الأكل ونستشير التغذية."
+ },
+ "12943": {
+  "x": "When less restrictive measures fail and the patient keeps pulling out IV lines, restraints may be used as a last resort with an order and close monitoring.",
+  "xa": "التقييد آخر حل إذا فشلت البدائل وظل يشيل الكانيولا."
+ },
+ "12944": {
+  "x": "Repeating a word spoken by another person is echolalia.",
+  "xa": "تكرار كلام الآخرين = echolalia."
+ },
+ "12945": {
+  "q": "A psychiatric patient repeats the last word the nurse says. This is called:",
+  "o": [
+   "Perseveration",
+   "Echolalia",
+   "Word salad",
+   "Circumstantiality"
+  ],
+  "x": "Echolalia is the automatic repetition of another person's words; perseveration is repeating one's own idea and word salad is a jumble of unrelated words.",
+  "xa": "تكرار آخر كلمة يقولها الشخص الثاني = echolalia."
+ },
+ "12946": {
+  "x": "Believing others are watching and want to kill him is a persecutory delusion.",
+  "xa": "الاعتقاد أن الناس يبون يقتلونه = وهم اضطهادي (persecutory)."
+ },
+ "12947": {
+  "x": "Directly asking about a suicide plan and intent is the priority to assess risk and plan safety; leaving the patient or changing the subject is dangerous.",
+  "xa": "نسأل عن خطة الانتحار ونيته فوراً."
+ },
+ "12948": {
+  "x": "Believing that writing on the television is sending personal messages to him is an idea of reference.",
+  "xa": "الاعتقاد أن التلفزيون يرسل له رسائل = idea of reference."
+ },
+ "12949": {
+  "x": "Interpreting television words as having special personal meaning about him is a delusion of reference.",
+  "xa": "تفسير كلام التلفزيون أنه عنه شخصياً = delusion of reference."
+ },
+ "12950": {
+  "x": "Of the options, gently exploring the patient's belief is best because it does not argue with the delusion and keeps communication open; telling him he is wrong or forcing medication is non-therapeutic.",
+  "xa": "ما نجادل في الوهم، نفتح المجال يعبر عن شعوره."
+ },
+ "12951": {
+  "x": "Clang association is speech driven by rhyme or sound rather than logical meaning.",
+  "xa": "كلمات مقفاة بلا معنى منطقي = clang association."
+ }
+}

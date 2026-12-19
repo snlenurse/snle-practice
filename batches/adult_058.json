@@ -1,0 +1,336 @@
+{
+ "12677": {
+  "x": "Hebephrenic (disorganized) schizophrenia is marked by disorganized speech and behavior with inappropriate, silly affect such as giggling for no reason; coherent thought is absent, and delusions/hallucinations are less prominent than in paranoid type.",
+  "xa": "الفصام غير المنتظم (hebephrenic) يتميز بانفعال غير مناسب وضحك سخيف بدون سبب.",
+  "o": [
+   "Coherent thought",
+   "Inappropriate (silly) affect with laughter",
+   "Delusions",
+   "Hallucinations"
+  ]
+ },
+ "12678": {
+  "x": "Smoke inhalation causes carbon monoxide poisoning and airway injury, so the brain gets too little oxygen; new confusion and agitation are early signs of hypoxia.",
+  "xa": "التشوش والهيجان بعد استنشاق الدخان علامة مبكرة لنقص الأكسجين (hypoxia)."
+ },
+ "12679": {
+  "x": "The core feature of anorexia nervosa is an intense fear of gaining weight or becoming fat despite being underweight; laxative misuse and vomiting can occur but are more typical of bulimia.",
+  "xa": "الخوف الشديد من زيادة الوزن هو السمة الأساسية لفقدان الشهية العصبي (anorexia)."
+ },
+ "12680": {
+  "x": "Dissociative disorders usually develop as a defense against severe psychological trauma, especially childhood abuse, rather than from infection, drugs or genetics.",
+  "xa": "سبب الاضطرابات التفارقية (dissociative) غالباً صدمة نفسية شديدة."
+ },
+ "12681": {
+  "x": "Schizotypal personality disorder (cluster A) shows eccentric behavior, magical thinking and odd beliefs; impulsivity, attention-seeking and grandiosity belong to other cluster B disorders.",
+  "xa": "اضطراب الشخصية الفصامية النمط (schizotypal) يتميز بالتفكير السحري والمعتقدات الغريبة."
+ },
+ "12685": {
+  "x": "Open-ended questions invite the grieving patient to talk freely about feelings, whereas closed, yes/no and leading questions limit expression.",
+  "xa": "الأسئلة المفتوحة (open-ended) تشجع المريض على التعبير عن مشاعره."
+ },
+ "12686": {
+  "x": "Hyperactivity, decreased need for sleep, pressured speech and grandiosity are the classic signs of a manic episode in bipolar disorder.",
+  "xa": "فرط النشاط وقلة النوم والكلام السريع والعظمة علامات الهوس (mania) في الاضطراب ثنائي القطب."
+ },
+ "12687": {
+  "x": "Dissociative fugue is memory loss for personal identity combined with sudden, unplanned travel away from home; DID involves separate identities, and delirium is an acute organic confusion.",
+  "xa": "فقدان الذاكرة مع السفر المفاجئ بعيداً عن البيت يسمى dissociative fugue."
+ },
+ "12688": {
+  "x": "During a panic attack the nurse stays with the patient in a calm, low-stimulus place and uses short simple statements, because the patient cannot process complex information; leaving them alone or adding stimulation worsens anxiety.",
+  "xa": "أثناء نوبة الهلع ابقَ مع المريض في مكان هادئ وتكلم بجمل قصيرة وبسيطة."
+ },
+ "12689": {
+  "x": "Panic causes hyperventilation, which blows off CO2 and leads to respiratory alkalosis.",
+  "xa": "نوبة الهلع تسبب فرط التنفس فيحدث قلاء تنفسي (respiratory alkalosis)."
+ },
+ "12690": {
+  "x": "Rejecting the diagnosis and insisting that others are wrong is the denial stage, used to protect the person from overwhelming news.",
+  "xa": "رفض التشخيص والقول إن الجميع مخطئون هو مرحلة الإنكار (denial)."
+ },
+ "12691": {
+  "x": "Withdrawal and isolation after the loss of a spouse reflect a depressive grief reaction to a situational loss, not psychosis or substance abuse.",
+  "xa": "الانعزال بعد وفاة الزوجة يدل على اكتئاب مرتبط بالحزن والفقد."
+ },
+ "12693": {
+  "x": "The most serious MAOI side effects are cardiovascular: orthostatic hypotension and, with tyramine, hypertensive crisis.",
+  "xa": "أخطر آثار MAOI على الجهاز القلبي الوعائي مثل نوبة ارتفاع الضغط وانخفاض الضغط الوضعي."
+ },
+ "12694": {
+  "x": "Alcohol is a CNS depressant that adds to the sedative and respiratory-depressant effects of benzodiazepines and can be fatal.",
+  "xa": "يجب تجنب الكحول مع البنزوديازيبينات لأنه يزيد تثبيط الجهاز العصبي والتنفس."
+ },
+ "12695": {
+  "x": "Vitamin C (ascorbic acid) keeps iron in the absorbable ferrous form and increases absorption, while milk, antacids and calcium reduce it.",
+  "xa": "فيتامين C يزيد امتصاص الحديد، والحليب ومضادات الحموضة تقلله."
+ },
+ "12696": {
+  "x": "Aged cheese is rich in tyramine, which with an MAOI can trigger a hypertensive crisis; fresh fruits, rice and vegetables are safe.",
+  "xa": "الجبن المعتّق غني بالتيرامين (tyramine) ويجب تجنبه مع MAOI."
+ },
+ "12697": {
+  "x": "MAOIs prevent breakdown of tyramine, so tyramine-rich foods (aged cheese, cured meats, wine, soy) must be avoided to prevent hypertensive crisis.",
+  "xa": "مع MAOI يجب تجنب الأطعمة الغنية بالتيرامين (tyramine)."
+ },
+ "12698": {
+  "x": "Dried fruits such as raisins contain more tyramine than fresh fruit and should be avoided with MAOIs; fresh apples, rice and boiled potatoes are safe.",
+  "xa": "الزبيب والفواكه المجففة تحتوي على تيرامين فتُتجنب مع MAOI."
+ },
+ "12699": {
+  "x": "Agitation, confusion and hallucinations are psychotic symptoms, which antipsychotics are meant to treat; their persistence suggests an ongoing psychotic disorder.",
+  "xa": "الهيجان والتشوش والهلوسة أعراض اضطراب ذهاني (psychotic)."
+ },
+ "12700": {
+  "x": "Antipsychotics work mainly by blocking dopamine (D2) receptors in the brain, reducing positive psychotic symptoms.",
+  "xa": "مضادات الذهان تعمل بغلق مستقبلات الدوبامين (dopamine)."
+ },
+ "12701": {
+  "x": "Lithium levels rise when sodium or fluid falls, so the patient should keep a steady normal sodium intake and drink about 2–3 L of fluid daily.",
+  "xa": "مع الليثيوم حافظ على كمية ثابتة من الملح والسوائل لتجنب التسمم."
+ },
+ "12702": {
+  "x": "MAOIs mainly affect the cardiovascular system, causing orthostatic hypotension and risk of hypertensive crisis.",
+  "xa": "آثار MAOI الجانبية الأهم على القلب والأوعية الدموية."
+ },
+ "12703": {
+  "x": "MAOIs block the breakdown of tyramine, which then releases norepinephrine and can cause a sudden, dangerous rise in blood pressure (hypertensive crisis).",
+  "xa": "التيرامين مع MAOI يسبب نوبة ارتفاع ضغط (hypertensive crisis)."
+ },
+ "12704": {
+  "x": "Pepperoni is a cured, fermented meat high in tyramine, so wanting pepperoni pizza shows the patient needs more teaching; avoiding aged cheese and checking labels are correct.",
+  "xa": "البيبروني لحم مُعالج غني بالتيرامين، فهذا القول يحتاج تعليم إضافي."
+ },
+ "12705": {
+  "x": "Alcohol potentiates benzodiazepine sedation and respiratory depression, so it must be avoided completely.",
+  "xa": "الكحول ممنوع مع البنزوديازيبينات لخطر تثبيط التنفس."
+ },
+ "12706": {
+  "x": "Lithium is handled by the kidney like sodium; low sodium makes the body retain lithium and causes toxicity, so sodium is the key electrolyte to monitor.",
+  "xa": "أهم إلكتروليت مع الليثيوم هو الصوديوم (sodium)."
+ },
+ "12707": {
+  "x": "A consistent sodium and fluid intake keeps lithium levels stable; restricting sodium raises lithium and risks toxicity.",
+  "xa": "مع الليثيوم يجب أن يكون الملح والسوائل ثابتين بدون تقليل."
+ },
+ "12708": {
+  "x": "Body dysmorphic disorder is a preoccupation with an imagined or slight defect in appearance that the person sees as abnormal.",
+  "xa": "الانشغال بعيب متخيل في الشكل يسمى Body Dysmorphic Disorder."
+ },
+ "12709": {
+  "x": "Persistent fear of having a serious disease despite normal tests and reassurance is hypochondriasis (illness anxiety disorder).",
+  "xa": "الخوف المستمر من مرض خطير رغم سلامة الفحوصات هو توهم المرض (hypochondriasis)."
+ },
+ "12710": {
+  "x": "Saying \"this cannot be happening to me\" is refusal to accept the news, which is the denial stage.",
+  "xa": "قول «هذا لا يمكن أن يحدث لي» هو مرحلة الإنكار (denial)."
+ },
+ "12712": {
+  "x": "Furosemide wastes potassium; muscle weakness, hyporeflexia, flat T waves, ST depression and U waves are classic hypokalemia.",
+  "xa": "اللازكس يسبب نقص البوتاسيوم، وموجة U وتسطح T علامات hypokalemia."
+ },
+ "12713": {
+  "x": "Aged cheese contains tyramine, which with an MAOI can cause a hypertensive crisis, so the patient's belief is unsafe.",
+  "xa": "الجبن المعتّق مع MAOI قد يسبب نوبة ارتفاع ضغط خطيرة."
+ },
+ "12715": {
+  "x": "SSRIs must be continued as prescribed even after symptoms improve, because stopping early causes relapse and discontinuation symptoms; any change is done gradually by the prescriber.",
+  "xa": "يجب الاستمرار على SSRI حسب الوصفة حتى بعد التحسن وعدم إيقافه فجأة."
+ },
+ "12717": {
+  "x": "Severe lithium toxicity (usually >2 mEq/L) causes confusion, seizures, ataxia and coma; mild tremor and nausea occur at lower levels.",
+  "xa": "التشوش والتشنجات علامات تسمم الليثيوم الشديد."
+ },
+ "12718": {
+  "x": "Lithium patients should keep a consistent, normal sodium intake; low sodium raises lithium levels and high sodium lowers them.",
+  "xa": "مع الليثيوم يجب الحفاظ على كمية ملح ثابتة."
+ },
+ "12719": {
+  "x": "Nystagmus, hallucinations and other marked neurological signs indicate severe lithium toxicity, not a therapeutic level.",
+  "xa": "الرأرأة (nystagmus) والهلوسة تدل على تسمم شديد بالليثيوم."
+ },
+ "12720": {
+  "x": "Polyuria with dehydration and hypotension raises the risk of lithium toxicity, so the nurse should hold lithium and notify the provider (and check a level); increasing the dose would be dangerous.",
+  "xa": "الجفاف مع الليثيوم يرفع خطر التسمم، فيجب إيقاف الليثيوم وإبلاغ الطبيب.",
+  "a": 1
+ },
+ "12721": {
+  "x": "Adequate, consistent sodium intake prevents lithium retention and toxicity; calcium, potassium and magnesium do not control lithium levels.",
+  "xa": "الحفاظ على الصوديوم (sodium) الكافي يمنع تسمم الليثيوم.",
+  "a": 2
+ },
+ "12722": {
+  "x": "Hallucinations, confusion and severe neurological signs such as seizures reflect severe lithium toxicity, which is a medical emergency.",
+  "xa": "الهلوسة والتشوش والأعراض العصبية الشديدة تعني تسمم ليثيوم شديد.",
+  "o": [
+   "Mild toxicity",
+   "Moderate toxicity",
+   "Severe toxicity",
+   "Therapeutic level"
+  ]
+ },
+ "12724": {
+  "x": "Sodium and fluid balance directly affect lithium levels, so they are monitored along with serum lithium.",
+  "xa": "مع الليثيوم يجب مراقبة توازن الصوديوم والسوائل."
+ },
+ "12725": {
+  "x": "A fixed false belief that others want to harm or poison the patient is a persecutory delusion.",
+  "xa": "الاعتقاد بأن الآخرين يريدون قتله أو تسميمه هو ضلال الاضطهاد (persecutory delusion)."
+ },
+ "12726": {
+  "x": "Bulimia nervosa is binge eating followed by compensatory purging such as self-induced vomiting; binge-eating disorder has no purging.",
+  "xa": "الأكل بشراهة ثم التقيؤ هو الشره العصبي (bulimia nervosa)."
+ },
+ "12727": {
+  "x": "Pepperoni and red wine are high in tyramine and can trigger a hypertensive crisis with MAOIs, so the nurse must warn the patient right away.",
+  "xa": "البيبروني والنبيذ الأحمر مع MAOI قد يسببان نوبة ارتفاع ضغط خطيرة."
+ },
+ "12729": {
+  "x": "Dissociative disorders are strongly linked to childhood trauma and abuse within the family, so the family and early-life history is the key information to obtain.",
+  "xa": "مع الاضطراب التفارقي مهم أخذ التاريخ العائلي والطفولة لوجود صدمات أو إساءة."
+ },
+ "12730": {
+  "x": "Low vitamin D levels are associated with depressed mood, fatigue and poor concentration.",
+  "xa": "نقص فيتامين D مرتبط بالاكتئاب وتغيرات المزاج."
+ },
+ "12731": {
+  "x": "Hallucinations, delusions and disorganized speech are added abnormal experiences, i.e. positive symptoms of schizophrenia; negative symptoms are losses such as flat affect and anhedonia.",
+  "xa": "الهلوسة والضلالات والكلام غير المنتظم أعراض إيجابية للفصام (positive symptoms)."
+ },
+ "12733": {
+  "x": "Pseudoparkinsonism is an extrapyramidal effect of dopamine blockade, causing tremor, rigidity, shuffling gait and mask-like face.",
+  "xa": "الباركنسونية الكاذبة تسبب رجفة وتصلب في العضلات."
+ },
+ "12735": {
+  "x": "Clozapine is an atypical (second-generation) antipsychotic; it requires WBC monitoring because of agranulocytosis risk.",
+  "xa": "الكلوزابين (clozapine) من مضادات الذهان غير النمطية (atypical)."
+ },
+ "12736": {
+  "x": "Lead-pipe rigidity, high fever, altered mental status and autonomic instability after haloperidol indicate neuroleptic malignant syndrome; malignant hyperthermia follows anesthetic agents.",
+  "xa": "التصلب الشديد والحرارة العالية بعد الهالوبيريدول علامات NMS."
+ },
+ "12737": {
+  "x": "Sublimation redirects a difficult feeling or impulse into a socially acceptable activity; here the patient channels coping with pain into alternative, acceptable methods instead of medication.",
+  "xa": "التسامي (sublimation) هو توجيه المشاعر الصعبة إلى نشاط مقبول."
+ },
+ "12738": {
+  "x": "Repeatedly checking a lock despite confirmation stems from a recurrent intrusive thought (obsession) relieved by a compulsion, as seen in OCD.",
+  "xa": "تكرار التأكد من القفل ناتج عن أفكار وسواسية (obsession)."
+ },
+ "12739": {
+  "x": "Echolalia is the automatic repetition of another person's words; perseveration is repeating one's own idea.",
+  "xa": "تكرار كلام الآخرين حرفياً يسمى echolalia."
+ },
+ "12740": {
+  "x": "Repeatedly checking results and insisting on a mistake is refusal to accept reality, the denial stage of Kübler-Ross.",
+  "xa": "مراجعة النتائج والإصرار على وجود خطأ هي مرحلة الإنكار (denial)."
+ },
+ "12741": {
+  "x": "Echolalia is repeating words spoken by others; palilalia is repeating one's own words, and clang association links words by sound.",
+  "xa": "تكرار كلمات الآخرين هو echolalia."
+ },
+ "12742": {
+  "x": "Anhedonia, the loss of pleasure, is a negative symptom of schizophrenia (also seen in depression).",
+  "xa": "فقدان المتعة (anhedonia) من الأعراض السلبية للفصام."
+ },
+ "12743": {
+  "x": "Feeling detached from oneself and one's surroundings with intact reality testing describes depersonalization (with derealization).",
+  "xa": "الشعور بالانفصال عن النفس والمحيط يسمى depersonalization."
+ },
+ "12744": {
+  "x": "Feeling detached from one's own body while knowing it is not real is depersonalization; delusions and hallucinations involve lost reality testing.",
+  "xa": "الشعور بالانفصال عن الجسد يسمى تبدد الشخصية (depersonalization)."
+ },
+ "12745": {
+  "x": "Feeling \"not fully in one's body\" is depersonalization, which can occur after stressful events such as surgery or anesthesia.",
+  "xa": "الشعور بأنه ليس داخل جسده بالكامل هو depersonalization."
+ },
+ "12748": {
+  "x": "Hearing voices is an auditory hallucination; command hallucinations to self-harm are a safety priority.",
+  "xa": "سماع أصوات تأمر بإيذاء النفس هلوسة سمعية (auditory) وخطيرة."
+ },
+ "12749": {
+  "x": "Insomnia is a physiological stress response and unemployment is a psychological stressor, so both types are present.",
+  "xa": "الأرق ضغط جسدي والبطالة ضغط نفسي، فالنوعان موجودان."
+ },
+ "12750": {
+  "x": "Unemployment causes psychological stress and insomnia is its physiological effect, so the stress is both psychological and physiological.",
+  "xa": "البطالة ضغط نفسي والأرق ضغط جسدي، إذن نفسي وجسدي معاً."
+ },
+ "12751": {
+  "x": "Repeated requests for cosmetic surgery without any real defect are typical of body dysmorphic disorder.",
+  "xa": "طلب عمليات التجميل المتكررة بدون عيب حقيقي يدل على Body Dysmorphic Disorder."
+ },
+ "12752": {
+  "x": "Reflecting the patient's feeling (worry about their own death) shows empathy and invites more discussion; the other replies dismiss or change the subject.",
+  "xa": "عكس مشاعر المريض (reflection) هو أفضل رد علاجي."
+ },
+ "12753": {
+  "x": "Believing weight gain will ruin one's life reflects an intense fear of becoming fat, the key feature of anorexia nervosa.",
+  "xa": "الخوف من زيادة الوزن (fear of becoming fat) سمة أساسية في anorexia."
+ },
+ "12754": {
+  "x": "\"This cannot be happening to me\" expresses disbelief and refusal to accept the diagnosis, which is denial.",
+  "xa": "عبارة «هذا لا يمكن أن يحدث لي» تعني الإنكار (denial)."
+ },
+ "12755": {
+  "x": "Believing that people on TV are chasing and will kill him is a false belief of being harmed, a persecutory delusion.",
+  "xa": "الاعتقاد بأن أحداً يلاحقه ليقتله هو ضلال الاضطهاد (persecutory)."
+ },
+ "12756": {
+  "x": "The patient holds fixed false beliefs of being targeted (persecutory) and of being special and powerful (grandiose), so these are delusions.",
+  "xa": "اعتقاد أن الآخرين يريدون قتله وأنه قوي ومميز ضلالات اضطهاد وعظمة."
+ },
+ "12757": {
+  "x": "Believing one's thoughts are being transmitted for others to hear is a delusion of thought broadcasting, a thought-control delusion seen in schizophrenia.",
+  "xa": "الاعتقاد بأن أفكاره تُبث للناس يسمى thought broadcasting."
+ },
+ "12758": {
+  "x": "Seeing oneself as fat while underweight is the distorted body image typical of anorexia nervosa.",
+  "xa": "رؤية النفس سمينة رغم النحافة تشوه صورة الجسد في anorexia."
+ },
+ "12759": {
+  "x": "Saying the results belong to someone else is refusing to accept reality, which is denial.",
+  "xa": "قول «هذه النتائج ليست لي» هو الإنكار (denial)."
+ },
+ "12760": {
+  "x": "Rapidly jumping from one idea or wish to another with only loose connections is flight of ideas, common in mania.",
+  "xa": "الانتقال السريع من فكرة لأخرى يسمى flight of ideas."
+ },
+ "12761": {
+  "x": "Alcohol combined with benzodiazepines causes additive CNS and respiratory depression and must be avoided.",
+  "xa": "يُمنع الكحول مع البنزوديازيبينات."
+ },
+ "12762": {
+  "x": "Lithium patients need adequate, consistent sodium (about 2–3 g/day) because sodium loss increases lithium retention and toxicity.",
+  "xa": "مريض الليثيوم يحتاج صوديوم كافياً وثابتاً لمنع التسمم."
+ },
+ "12763": {
+  "x": "Tyramine with an MAOI causes a large norepinephrine release that leads to hypertensive crisis.",
+  "xa": "تجنب التيرامين مع MAOI لمنع نوبة ارتفاع الضغط."
+ },
+ "12764": {
+  "x": "Pepperoni is a cured meat high in tyramine, so this statement shows the patient misunderstands the MAOI diet.",
+  "xa": "الرغبة في أكل البيبروني مع MAOI تحتاج تعليم إضافي."
+ },
+ "12765": {
+  "x": "Pepperoni pizza contains tyramine from cured meat and aged cheese, so planning to eat it means more teaching is needed; the other statements are correct.",
+  "xa": "بيتزا البيبروني غنية بالتيرامين فتُمنع مع MAOI."
+ },
+ "12766": {
+  "x": "Severe occipital headache, high blood pressure and palpitations after eating aged cheese on an MAOI indicate hypertensive crisis.",
+  "xa": "صداع شديد وارتفاع ضغط بعد الجبن المعتّق مع MAOI يعني hypertensive crisis."
+ },
+ "12767": {
+  "x": "Eating tyramine-rich food on an MAOI causes hypertensive crisis, whose earliest warning sign is a severe throbbing (occipital) headache.",
+  "xa": "أول علامة لنوبة ارتفاع الضغط مع MAOI صداع شديد."
+ },
+ "12768": {
+  "x": "Aged cheese is high in tyramine, which with an MAOI causes hypertensive crisis.",
+  "xa": "الجبن المعتّق مع MAOI يسبب hypertensive crisis."
+ },
+ "12769": {
+  "x": "Severe rigidity, high fever, altered mental status and autonomic instability on antipsychotics indicate neuroleptic malignant syndrome, a life-threatening emergency.",
+  "xa": "التصلب والحرارة العالية وتغير الوعي مع مضادات الذهان علامات NMS."
+ }
+}

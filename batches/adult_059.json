@@ -1,0 +1,329 @@
+{
+ "12770": {
+  "x": "Sudden neck stiffness and muscle spasms soon after starting an antipsychotic is acute dystonia, an early extrapyramidal effect; tardive dyskinesia appears after long-term use and NMS presents with fever and rigidity.",
+  "xa": "تشنج الرقبة المفاجئ بعد بدء مضاد الذهان = خلل التوتر الحاد (Acute dystonia)."
+ },
+ "12771": {
+  "x": "Jaw and neck spasms with difficulty speaking early in treatment are classic acute dystonia, treated urgently with anticholinergics such as benztropine or diphenhydramine.",
+  "xa": "تشنج الفك والرقبة بداية العلاج = Acute dystonia ويعالج بـ anticholinergic."
+ },
+ "12772": {
+  "x": "Lithium levels rise when sodium falls, so the patient should keep a normal, balanced and consistent salt intake rather than restricting or overloading salt.",
+  "xa": "مريض الليثيوم يأكل ملح بكمية طبيعية وثابتة (balanced)."
+ },
+ "12773": {
+  "x": "Nystagmus, hallucinations and oliguria reflect lithium levels above about 2 mEq/L, i.e. severe toxicity; mild toxicity causes only GI upset and fine tremor.",
+  "xa": "الرأرأة والهلاوس وقلة البول = تسمم ليثيوم شديد (Severe toxicity)."
+ },
+ "12774": {
+  "x": "These neurological and renal signs (nystagmus, hallucinations, oliguria) indicate severe lithium toxicity requiring stopping the drug and urgent treatment.",
+  "xa": "هذه الأعراض العصبية والكلوية = تسمم ليثيوم شديد."
+ },
+ "12775": {
+  "x": "Hallucinations are a CNS sign of severe lithium toxicity, not a normal or therapeutic effect; the drug should be held and the level checked.",
+  "xa": "الهلاوس مع الليثيوم = تسمم شديد (Severe toxicity)."
+ },
+ "12776": {
+  "x": "Because sodium changes alter lithium clearance, patients must keep sodium and fluid intake consistent; complete restriction or fluid avoidance can cause toxicity.",
+  "xa": "مريض الليثيوم يحافظ على كمية صوديوم ثابتة (consistent sodium)."
+ },
+ "12777": {
+  "x": "Tyramine-rich foods such as aged cheese, red wine and cured meats can trigger a hypertensive crisis in patients taking MAOIs, presenting with severe headache and very high blood pressure.",
+  "xa": "الأكل الغني بالتيرامين مع MAOIs يسبب أزمة ارتفاع ضغط (Hypertensive crisis).",
+  "q": "A patient taking monoamine oxidase inhibitors (MAOIs) for refractory depression attends a family dinner. The patient inadvertently consumes aged cheddar cheese, red wine, and cured salami. Which life-threatening emergency should the nurse monitor for?"
+ },
+ "12779": {
+  "x": "After ECT the patient receives anesthesia and may have short-term confusion and memory loss, so the nurse must confirm a responsible adult will take them home and support them; driving alone is unsafe.",
+  "xa": "بعد ECT تأكد من وجود شخص يوصل المريض ويرعاه، ولا يسوق بنفسه."
+ },
+ "12780": {
+  "x": "Humor is a mature defense mechanism that turns a stressful or unacceptable situation into something tolerable and socially acceptable, unlike denial or repression.",
+  "xa": "الدعابة (Humor) آلية دفاع ناضجة تجعل الموقف الصعب مقبولاً اجتماعياً."
+ },
+ "12781": {
+  "x": "Using humor lets the patient express painful feelings in a socially acceptable way; it is a healthy, adaptive defense rather than denial or irresponsibility.",
+  "xa": "الدعابة تعبّر عن المشاعر بطريقة مقبولة اجتماعياً."
+ },
+ "12782": {
+  "x": "Kübler-Ross described the grief stages in the order denial, anger, bargaining, depression and acceptance, although people may move back and forth between them.",
+  "xa": "مراحل الحزن: إنكار، غضب، مساومة، اكتئاب، تقبل (DABDA)."
+ },
+ "12783": {
+  "x": "Repeated handwashing until the skin is damaged is a compulsion driven by obsessive fears of contamination, typical of obsessive-compulsive disorder.",
+  "xa": "غسل اليدين المتكرر حتى تتضرر البشرة = الوسواس القهري (OCD)."
+ },
+ "12785": {
+  "x": "Cyclothymic disorder involves at least 2 years of fluctuating hypomanic and mild depressive symptoms that never meet full criteria for mania or major depression.",
+  "xa": "تناوب الهوس الخفيف مع اكتئاب بسيط = Cyclothymic disorder."
+ },
+ "12786": {
+  "x": "Refusing to believe the diagnosis is denial, the first stage of grief, which protects the person from overwhelming news.",
+  "xa": "\"ما أصدق التشخيص\" = مرحلة الإنكار (Denial)."
+ },
+ "12788": {
+  "x": "Flashbacks, nightmares and avoidance lasting more than a month after a traumatic event are the hallmark features of PTSD.",
+  "xa": "كوابيس وذكريات متكررة وتجنب بعد حادث = اضطراب ما بعد الصدمة (PTSD)."
+ },
+ "12790": {
+  "x": "Impulsivity and poor attention in ADHD make it hard for the patient to stay in isolation, so the main concern is spread of infection from not following isolation instructions.",
+  "xa": "مريض ADHD مع كورونا: الخطر الأكبر عدم الالتزام بالعزل."
+ },
+ "12792": {
+  "x": "Confused patients with Alzheimer's benefit from a consistent routine and orientation cues like clocks and calendars; frequent room changes and arguing increase confusion.",
+  "xa": "مريض الزهايمر يحتاج روتين ثابت وساعة وتقويم للتوجيه."
+ },
+ "12793": {
+  "x": "Repeated falls show the current plan is not working, so the nurse should evaluate and revise the goals and interventions; restraints increase injury and agitation.",
+  "xa": "تكرار السقوط يعني تعديل الخطة والأهداف (Revise care plan)."
+ },
+ "12794": {
+  "x": "Memory loss, poor judgment and wandering put Alzheimer's patients at high risk of falls and accidents, making risk for injury the priority diagnosis.",
+  "xa": "أولوية مريض الزهايمر: خطر الإصابة (Risk for injury)."
+ },
+ "12795": {
+  "x": "Regular, gradual ambulation such as walking a few steps each shift rebuilds strength and mobility; bed rest and restraints worsen immobility complications.",
+  "xa": "المشي التدريجي المنتظم كل شفت يحسّن حركة المريض."
+ },
+ "12796": {
+  "x": "Manic patients are easily overstimulated, so a calm, low-stimulation environment reduces agitation and promotes rest; group activities and long talks increase stimulation.",
+  "xa": "مريض الهوس يحتاج بيئة هادئة قليلة المنبهات."
+ },
+ "12797": {
+  "x": "Explaining the individualized plan and the safety purpose of seclusion reduces family anxiety and maintains trust; vague or blaming answers increase fear.",
+  "xa": "اشرح للأهل خطة العلاج وسبب العزل (seclusion) بوضوح."
+ },
+ "12798": {
+  "x": "Patients with dissociative identity disorder may have alters that self-harm, so continuous monitoring and ensuring safety is the priority.",
+  "xa": "أولوية مريض تعدد الشخصيات: المراقبة والسلامة."
+ },
+ "12800": {
+  "x": "Histrionic personality disorder is marked by dramatic, emotional and attention-seeking behavior; withdrawal and suspiciousness belong to other personality disorders.",
+  "xa": "الشخصية الهستيرية (Histrionic) = سلوك درامي ولفت انتباه."
+ },
+ "12801": {
+  "x": "The nurse should calmly set limits so the other patient's needs are met, while allowing the OCD patient scheduled time for the ritual to avoid intense anxiety.",
+  "xa": "ضع حدود بلطف، خلّ المريض الآخر يستخدم الحمام، وأعطِ مريض OCD وقت محدد للتنظيف."
+ },
+ "12802": {
+  "x": "OCD is best managed with combined medication and psychotherapy, and both should continue after improvement to prevent relapse.",
+  "xa": "بعد تحسن OCD استمر بالدواء والعلاج النفسي معاً."
+ },
+ "12803": {
+  "x": "Improvement means the treatment is working, so it should be continued with follow-up; stopping early commonly leads to relapse.",
+  "xa": "تحسن OCD = استمر بالعلاج ولا توقفه."
+ },
+ "12804": {
+  "x": "Abruptly stopping a compulsion raises anxiety, so the immediate action is to redirect the other patient to another bathroom while the ritual is gradually limited.",
+  "xa": "وجّه المريض الآخر لحمام ثاني ولا توقف مريض OCD فجأة."
+ },
+ "12805": {
+  "x": "Trauma recovery relies on gradually and safely processing the traumatic memory, such as through structured exposure-based therapy; avoidance keeps PTSD symptoms going.",
+  "xa": "علاج PTSD: التحدث التدريجي عن الحدث الصادم (exposure therapy)."
+ },
+ "12806": {
+  "x": "Schizotypal personality disorder features odd thinking such as ideas of reference and magical beliefs, without true memory loss or disorientation.",
+  "xa": "الشخصية الفصامية (Schizotypal) = أفكار مرجعية (ideas of reference)."
+ },
+ "12807": {
+  "x": "Schizotypal patients show eccentric behavior, odd beliefs and social discomfort; violating others' rights fits antisocial and dependence fits dependent personality.",
+  "xa": "Schizotypal = معتقدات غريبة وسلوك شاذ."
+ },
+ "12808": {
+  "x": "Prolonged vomiting removes gastric acid, causing metabolic alkalosis (high pH and HCO3), and the low respiratory rate reflects compensatory hypoventilation.",
+  "xa": "القيء المستمر يسبب قلاء استقلابي: pH و HCO3 مرتفعين."
+ },
+ "12810": {
+  "x": "Manipulative antisocial patients need clear, firm and consistent limits first; isolation and ECT are not indicated for this behavior.",
+  "xa": "مريض الشخصية المعادية للمجتمع: ضع حدود حازمة (firm limits)."
+ },
+ "12812": {
+  "x": "Antipsychotics have anticholinergic effects that commonly cause dry mouth, constipation and blurred vision, so the drug is the most likely cause.",
+  "xa": "جفاف الفم عرض جانبي شائع لمضادات الذهان (anticholinergic)."
+ },
+ "12813": {
+  "x": "A prior suicide attempt is the strongest predictor of future suicide, so the priority is suicide precautions with close observation.",
+  "xa": "محاولة انتحار سابقة = احتياطات انتحار ومراقبة لصيقة."
+ },
+ "12814": {
+  "x": "Repeated suicide attempts place the patient at very high risk, so close monitoring and a safe environment come before any other intervention.",
+  "xa": "تكرار محاولات الانتحار: الأولوية المراقبة والسلامة."
+ },
+ "12815": {
+  "x": "During panic, rapid breathing blows off CO2, lowering PaCO2 and causing respiratory alkalosis.",
+  "xa": "فرط التنفس (Hyperventilation) في نوبة الهلع يسبب قلاء تنفسي."
+ },
+ "12817": {
+  "x": "Anorexia nervosa is defined by restriction of food intake, intense fear of weight gain and significantly low body weight.",
+  "xa": "فقدان الشهية العصبي = تقييد الأكل ونقص الوزن الشديد."
+ },
+ "12818": {
+  "x": "Seeing oneself as fat despite being underweight reflects the distorted body image central to anorexia nervosa.",
+  "xa": "\"أنا أسمن من صديقاتي\" مع النحافة = صورة جسم مشوهة."
+ },
+ "12819": {
+  "x": "Antisocial patients test boundaries, so all staff must set clear limits and enforce them consistently; negotiating or ignoring rules reinforces manipulation.",
+  "xa": "ضع حدود واضحة والتزم بها دائماً مع المريض المتلاعب."
+ },
+ "12820": {
+  "x": "Systematic desensitization pairs relaxation with gradual, step-by-step exposure to feared triggers, whereas flooding exposes the patient to the full stimulus at once.",
+  "xa": "التعرض التدريجي للمخاوف = Systematic desensitization.",
+  "o": [
+   "Cognitive restructuring",
+   "Systematic desensitization",
+   "Flooding therapy",
+   "Relaxation training"
+  ]
+ },
+ "12821": {
+  "x": "Finding something funny in a stressful situation to ease tension is the defense mechanism called humor.",
+  "xa": "استخدام النكتة للتأقلم مع التوتر = آلية Humor."
+ },
+ "12822": {
+  "x": "Lithium is handled by the kidneys like sodium, so adequate fluids and a consistent sodium intake prevent toxic levels.",
+  "xa": "مع الليثيوم: سوائل كافية وصوديوم ثابت (Sodium)."
+ },
+ "12823": {
+  "x": "Mania presents with elevated energy, decreased need for sleep, pressured speech and hyperactivity; slow speech and withdrawal suggest depression.",
+  "xa": "الهوس = طاقة زائدة وقلة نوم."
+ },
+ "12824": {
+  "x": "Manic patients rarely sit to eat, so portable high-calorie finger foods like a sandwich and juice are best.",
+  "xa": "مريض الهوس يُعطى أكل يُمسك باليد (finger food) مثل ساندويتش وعصير."
+ },
+ "12825": {
+  "x": "ECT uses general anesthesia and causes temporary confusion, so the patient must not drive and should arrange for someone to take them home.",
+  "xa": "بعد ECT لا تسوق، رتّب أحد يوصلك."
+ },
+ "12826": {
+  "x": "Bipolar II involves major depressive episodes with hypomania but never full mania; Bipolar I requires at least one manic episode.",
+  "xa": "اكتئاب مع هوس خفيف بدون هوس كامل = Bipolar II."
+ },
+ "12827": {
+  "x": "Of the listed options, sexual dysfunction is a recognized adverse effect of mood stabilizer therapy, while these drugs tend to cause weight gain rather than weight loss.",
+  "xa": "من آثار مثبتات المزاج الجانبية: الضعف الجنسي."
+ },
+ "12828": {
+  "x": "Coarse tremor, persistent vomiting, diarrhea and confusion are signs of lithium toxicity, unlike the fine tremor seen at therapeutic levels.",
+  "xa": "رعشة خشنة وقيء وإسهال وتشوش = تسمم ليثيوم."
+ },
+ "12829": {
+  "x": "Bipolar medications can cause sexual dysfunction, whereas blindness, deafness and fractures are not typical effects.",
+  "xa": "أدوية الاضطراب ثنائي القطب قد تسبب ضعف جنسي."
+ },
+ "12830": {
+  "x": "Viewing people as all good or all bad is splitting, a typical defense in borderline personality disorder.",
+  "xa": "وصف شخص بالملاك وآخر بالشرير = Splitting."
+ },
+ "12831": {
+  "x": "Praising one nurse and criticizing others is splitting, so the whole team must follow the same plan and set consistent limits.",
+  "xa": "مع الشخصية الحدية: كل الفريق يطبق نفس الخطة والحدود."
+ },
+ "12832": {
+  "x": "Bulimia nervosa involves recurrent binge eating followed by compensatory purging such as vomiting or laxatives, often with near-normal weight.",
+  "xa": "الشره العصبي (Bulimia) = أكل بشراهة ثم تقيؤ/تطهير."
+ },
+ "12833": {
+  "x": "Delirium is managed by frequent reorientation in a calm, well-lit setting and treating the cause; darkness and isolation worsen confusion and restraints are a last resort.",
+  "xa": "مريض الهذيان: أعد توجيهه في بيئة هادئة ومضاءة."
+ },
+ "12834": {
+  "x": "SSRIs are first-line antidepressants because they have fewer and milder side effects than TCAs and MAOIs; NSAIDs are not antidepressants.",
+  "xa": "الـ SSRIs أقل مضادات الاكتئاب في الآثار الجانبية."
+ },
+ "12835": {
+  "x": "Vitamin D deficiency is linked to depressed mood along with muscle aches and weakness.",
+  "xa": "نقص فيتامين D يسبب ألم وضعف العضلات ومرتبط بالاكتئاب."
+ },
+ "12836": {
+  "x": "Sitting with a withdrawn depressed patient shows acceptance and builds trust, encouraging expression; forcing group activity is overwhelming.",
+  "xa": "اجلس مع المريض المكتئب وشجعه يعبّر عن مشاعره."
+ },
+ "12837": {
+  "x": "Short, frequent contacts build trust without overwhelming a withdrawn depressed patient; forcing activity or leaving them alone is not therapeutic.",
+  "xa": "زيارات قصيرة ومتكررة للمريض المكتئب المنعزل."
+ },
+ "12838": {
+  "x": "Gently encouraging participation in simple activities reduces isolation and promotes recovery; leaving the patient alone or ordering them to stop is not helpful.",
+  "xa": "شجّع المريض المكتئب على المشاركة في الأنشطة."
+ },
+ "12839": {
+  "x": "Spending short, frequent periods with the patient builds a trusting relationship as the first step before encouraging activities.",
+  "xa": "اجلس مع المريض فترات قصيرة ومتكررة."
+ },
+ "12840": {
+  "x": "SSRIs are preferred because they are safer and better tolerated than MAOIs and TCAs, with less risk in overdose.",
+  "xa": "الـ SSRI هو المفضل لقلة آثاره الجانبية."
+ },
+ "12841": {
+  "x": "Every depressed patient must be assessed for suicide risk because depression is a major risk factor for suicide.",
+  "xa": "كل مريض اكتئاب يُقيّم لخطر الانتحار."
+ },
+ "12842": {
+  "x": "Sexual dysfunction is a common SSRI side effect; agranulocytosis is linked to clozapine, tardive dyskinesia to antipsychotics, and cheese reactions to MAOIs.",
+  "xa": "الضعف الجنسي عرض شائع للـ SSRIs."
+ },
+ "12843": {
+  "x": "Psychotherapy is the main treatment for dissociative disorders, helping integrate memories and identity; medications only treat accompanying symptoms.",
+  "xa": "علاج الاضطراب التفارقي الأساسي = العلاج النفسي (Psychotherapy)."
+ },
+ "12844": {
+  "x": "Continuous observation helps the nurse assess dissociative episodes and keep the patient safe; isolation and restraints are not first-line.",
+  "xa": "المراقبة المستمرة لسلوك المريض التفارقي أولاً."
+ },
+ "12845": {
+  "x": "Dissociative identity disorder is defined by two or more distinct personality states with gaps in memory.",
+  "xa": "تعدد الشخصيات = وجود هويتين أو أكثر."
+ },
+ "12846": {
+  "x": "Itching with a white powdery skin deposit is uremic frost from very high urea, suggesting renal failure (hepatorenal syndrome), so BUN/urea should be checked.",
+  "xa": "البودرة البيضاء على الجلد (uremic frost) = ارتفاع اليوريا BUN."
+ },
+ "12848": {
+  "x": "Episodes of hypomania alternating with major depression fit Bipolar II disorder.",
+  "xa": "هوس خفيف مع اكتئاب = Bipolar II."
+ },
+ "12849": {
+  "x": "Offering to sit with the patient frequently builds trust and shows acceptance, which is the first step with a withdrawn depressed patient.",
+  "xa": "اعرض الجلوس مع المريض المكتئب بشكل متكرر."
+ },
+ "12850": {
+  "x": "A sudden surge of energy with reduced sleep soon after starting antidepressants can signal a switch to mania (possible bipolar disorder) and must be reported; antidepressants take weeks to work.",
+  "xa": "طاقة مفاجئة وقلة نوم بعد بدء مضاد الاكتئاب = علامة تحول لهوس."
+ },
+ "12851": {
+  "x": "SSRIs take about 2-4 weeks or more to show benefit, so patients must keep taking them and not stop early or expect immediate results.",
+  "xa": "الـ SSRI يحتاج أسابيع ليظهر مفعوله، لا توقفه."
+ },
+ "12852": {
+  "x": "Manic patients need a structured, calm environment and help maintaining nutrition because hyperactivity burns calories and they often skip meals.",
+  "xa": "مريض الهوس يحتاج بيئة منظمة وتغذية كافية."
+ },
+ "12853": {
+  "x": "Word salad is a jumble of unrelated words with no meaning; echolalia repeats others' words and neologisms are invented words.",
+  "xa": "كلام مفكك بدون معنى = Word salad."
+ },
+ "12854": {
+  "x": "Hyperventilation lowers PaCO2 and raises pH, producing respiratory alkalosis.",
+  "xa": "فرط التنفس = قلاء تنفسي (Respiratory alkalosis)."
+ },
+ "12855": {
+  "x": "Believing others are plotting to harm him is a persecutory delusion, the hallmark of paranoid schizophrenia.",
+  "xa": "الاعتقاد بأن الآخرين يتآمرون عليه = ضلالات الاضطهاد."
+ },
+ "12856": {
+  "x": "Hopelessness plus previous suicide attempts makes risk for self-harm the priority diagnosis.",
+  "xa": "اليأس ومحاولات انتحار سابقة = خطر إيذاء النفس."
+ },
+ "12857": {
+  "x": "Listening calmly and acknowledging feelings without touching or arguing reduces anxiety in paranoid patients; touch may be seen as a threat.",
+  "xa": "مع المريض المرتاب: استمع بهدوء واعترف بمشاعره بدون لمس."
+ },
+ "12858": {
+  "x": "Paranoid schizophrenia is characterized mainly by delusions (often persecutory) and auditory hallucinations.",
+  "xa": "الفصام البارانويدي = ضلالات (Delusions)."
+ },
+ "12859": {
+  "x": "Offering sealed or packaged food respects the patient's fear while ensuring nutrition and building trust; force-feeding increases paranoia.",
+  "xa": "المريض الخائف من التسمم يُعطى أكل مغلّف ومختوم."
+ }
+}
