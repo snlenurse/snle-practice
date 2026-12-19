@@ -1,0 +1,361 @@
+{
+ "15484": {
+  "x": "Urinary frequency and suprapubic pain suggest a postpartum UTI, so a urine culture is collected first, before antibiotics start, to identify the organism.",
+  "xa": "أول خطوة في التهاب المسالك بعد الولادة هي أخذ عينة بول للزراعة (urine culture) قبل المضاد الحيوي."
+ },
+ "15485": {
+  "x": "Fever, pelvic/uterine pain and foul, purulent lochia a few days after birth are classic signs of puerperal endometritis (infection of the uterine lining).",
+  "xa": "الحرارة مع ألم الحوض والنفاس كريه الرائحة تعني التهاب بطانة الرحم (endometritis)."
+ },
+ "15486": {
+  "x": "With mastitis, breastfeeding should continue from both breasts because emptying the breast helps clear the infection; the milk is not harmful to the baby.",
+  "xa": "في التهاب الثدي (mastitis) تستمر الرضاعة من الثديين لأن تفريغ الثدي يساعد على الشفاء."
+ },
+ "15488": {
+  "x": "During the first hour after delivery (fourth stage), vital signs, fundus and bleeding are checked every 15 minutes to detect hemorrhage early.",
+  "xa": "في الساعة الأولى بعد الولادة تُقاس العلامات الحيوية كل 15 دقيقة."
+ },
+ "15490": {
+  "x": "The first stage of labor lasts from the onset of true labor to full cervical dilation (10 cm); 6 cm is the active phase of the first stage.",
+  "xa": "اتساع عنق الرحم 6 سم يعني المرحلة الأولى من الولادة (first stage)."
+ },
+ "15491": {
+  "x": "Dorsiflexing the foot with the knee straight stretches the calf muscle and relieves the cramp; pointing the toes (plantar flexion) makes it worse.",
+  "xa": "لتشنج عضلة الساق: اسحبي القدم للأعلى نحو الساق (dorsiflexion) مع فرد الركبة."
+ },
+ "15492": {
+  "x": "Painless bright red bleeding in late pregnancy suggests placenta previa, so a digital vaginal exam is contraindicated because it can cause massive hemorrhage.",
+  "xa": "النزيف الأحمر غير المؤلم يدل على المشيمة المنزاحة (placenta previa)، ويُمنع الفحص المهبلي."
+ },
+ "15493": {
+  "x": "A stable mother and fetus at 37 weeks need no intervention; the pregnancy is monitored and allowed to continue until spontaneous labor.",
+  "xa": "إذا كانت الأم والجنين مستقرين عند 37 أسبوعًا نتابع ونترك الحمل يستمر حتى الولادة الطبيعية."
+ },
+ "15494": {
+  "q": "A pregnant client at 38 weeks of gestation arrives at the labor unit stating her membranes ruptured one hour ago. She is not experiencing uterine contractions. What is the priority nursing action?",
+  "x": "After rupture of membranes the priority is to check the fetal heart rate and look for cord prolapse, which is an emergency; pushing or walking is not appropriate before assessment.",
+  "xa": "بعد نزول ماء الرأس الأولوية فحص نبض الجنين والتأكد من عدم هبوط الحبل السري (cord prolapse)."
+ },
+ "15495": {
+  "x": "Unilateral pelvic pain, spotting and hypotension at 9 weeks point to a ruptured ectopic pregnancy, which needs urgent ultrasound and surgery.",
+  "xa": "ألم في جهة واحدة مع نزيف وهبوط ضغط في بداية الحمل يعني حمل خارج الرحم منفجر (ruptured ectopic) ويحتاج جراحة عاجلة."
+ },
+ "15497": {
+  "x": "Fibroids interfere with uterine contraction after delivery, so the main postpartum risk is hemorrhage from uterine atony.",
+  "xa": "الأورام الليفية (fibroids) تزيد خطر نزيف ما بعد الولادة بسبب ارتخاء الرحم (uterine atony)."
+ },
+ "15500": {
+  "x": "The statement is incorrect: some herbs are uterine stimulants or teratogens and can cause miscarriage, so herbs should be checked with the provider.",
+  "xa": "ليست كل الأعشاب آمنة في الحمل، فبعضها قد يسبب الإجهاض."
+ },
+ "15501": {
+  "x": "Regional (spinal or epidural) anesthesia blocks pain while the mother stays awake and is the preferred choice for most cesarean sections.",
+  "xa": "التخدير النصفي (spinal أو epidural) يسمح للأم أن تبقى مستيقظة أثناء القيصرية."
+ },
+ "15502": {
+  "x": "Eclampsia is defined by seizures, so the priority concern is risk for (further) seizures and injury; magnesium sulfate and seizure precautions are needed.",
+  "xa": "في تسمم الحمل (eclampsia) الأولوية هي خطر التشنجات (seizures)."
+ },
+ "15503": {
+  "o": [
+   "Ingest both iron and calcium supplements concurrently with whole milk",
+   "Separate the administration of iron and calcium supplements by at least 2 hours to avoid binding and impaired absorption",
+   "Discontinue the iron supplement permanently",
+   "Double the iron dosage without clinical consultation"
+  ],
+  "x": "Calcium binds iron and reduces its absorption, so the two supplements should be taken at least 2 hours apart (iron preferably with vitamin C, not milk).",
+  "xa": "يجب الفصل بين الحديد والكالسيوم بساعتين على الأقل لأن الكالسيوم يقلل امتصاص الحديد."
+ },
+ "15504": {
+  "x": "Bleeding gums and petechiae in severe preeclampsia suggest low platelets or DIC (e.g., HELLP syndrome), a serious coagulation complication.",
+  "xa": "نزيف اللثة والنمشات في تسمم الحمل تدل على مشكلة تخثر مثل HELLP أو DIC."
+ },
+ "15505": {
+  "x": "A new generalized seizure in a woman with preeclampsia, without another cause, is eclampsia.",
+  "xa": "حدوث تشنجات مع تسمم الحمل (preeclampsia) يسمى eclampsia."
+ },
+ "15506": {
+  "a": 2,
+  "x": "She is pregnant now plus 3 births and 1 abortion, so G5; two term births (40 and 39 weeks), one preterm (35 weeks), one abortion and three living children give G5 T2 P1 A1 L3.",
+  "xa": "الحمل الحالي يُحسب، فتكون G5 T2 P1 A1 L3."
+ },
+ "15509": {
+  "x": "Normal fetal heart rate is 110–160 bpm; a baseline of 100 bpm is fetal bradycardia and must be reported immediately regardless of parity.",
+  "xa": "نبض الجنين الطبيعي 110–160، و100 نبضة يعتبر بطء (bradycardia) ويجب إبلاغ الطبيب فورًا."
+ },
+ "15511": {
+  "x": "A pregnant nurse should avoid infectious patients, especially rubella (teratogenic) and TB; a healthy postnatal patient is the safe assignment.",
+  "xa": "الممرضة الحامل تعتني بمريضة سليمة بعد الولادة وتتجنب الحصبة الألمانية (rubella) والسل."
+ },
+ "15512": {
+  "x": "Measles, TB and shingles (varicella zoster) are risky for a pregnant nurse; a patient with (bacterial) pneumonia under standard care is the safest choice.",
+  "xa": "الأكثر أمانًا للممرضة الحامل هو مريض الالتهاب الرئوي (pneumonia)، وتتجنب الحصبة والسل والحزام الناري."
+ },
+ "15514": {
+  "x": "Painless vaginal bleeding in the second half of pregnancy is the classic sign of placenta previa; abruption is usually painful.",
+  "xa": "النزيف غير المؤلم في الحمل المتأخر يدل على المشيمة المنزاحة (placenta previa)."
+ },
+ "15515": {
+  "x": "High blood pressure with proteinuria after 20 weeks is preeclampsia; blurred vision is a warning sign, and there are no seizures so it is not eclampsia.",
+  "xa": "ارتفاع الضغط مع بروتين في البول بعد 20 أسبوعًا يعني preeclampsia."
+ },
+ "15516": {
+  "a": 0,
+  "x": "Heartburn in pregnancy is mainly caused by hormonal change: progesterone relaxes the lower esophageal sphincter, letting acid reflux (slowed peristalsis and uterine pressure add to it).",
+  "xa": "حرقة المعدة في الحمل سببها هرمون البروجسترون (progesterone) الذي يرخي صمام المريء."
+ },
+ "15517": {
+  "x": "Disclosed abuse must be acted on and reported when the woman's home is unsafe, so that a safety plan and protection can be arranged.",
+  "xa": "عند الإفصاح عن العنف الأسري يجب الإبلاغ إذا كان المنزل غير آمن لحماية المرأة."
+ },
+ "15518": {
+  "x": "Culturally competent care means incorporating the patient's cultural preferences into the care plan as long as they are safe.",
+  "xa": "الرعاية الثقافية تعني احترام وإدخال تفضيلات المريضة في خطة الرعاية."
+ },
+ "15519": {
+  "x": "Sudden weight gain (fluid retention) can signal preeclampsia, so the nurse first measures blood pressure before reporting.",
+  "xa": "زيادة الوزن المفاجئة قد تدل على تسمم الحمل، فنقيس الضغط أولًا."
+ },
+ "15520": {
+  "x": "BP of 160/110 or higher with proteinuria meets criteria for severe preeclampsia; without seizures it is not eclampsia.",
+  "xa": "ضغط 160/110 أو أكثر مع بروتين في البول يعني severe preeclampsia."
+ },
+ "15521": {
+  "x": "Elevated BP in pregnancy without proteinuria or abnormal labs (and no history of hypertension) fits gestational hypertension.",
+  "xa": "ارتفاع الضغط بدون بروتين أو تحاليل غير طبيعية يعني ارتفاع ضغط الحمل (gestational hypertension)."
+ },
+ "15522": {
+  "x": "Sodium and especially potassium imbalances disturb cardiac conduction, so the nurse monitors for arrhythmias.",
+  "xa": "اضطراب الصوديوم والبوتاسيوم قد يسبب اضطراب نظم القلب (arrhythmia)."
+ },
+ "15523": {
+  "x": "Irregular contractions with a closed cervix suggest false (Braxton Hicks) labor; walking usually eases false contractions, while true labor continues.",
+  "xa": "الطلق الكاذب مع عنق رحم مغلق: ننصح بالمشي لأنه يخفف الانقباضات الكاذبة."
+ },
+ "15525": {
+  "x": "Folic acid is needed for neural tube closure in early pregnancy, so its deficiency can cause neural tube defects such as spina bifida.",
+  "xa": "نقص حمض الفوليك (folic acid) قد يسبب عيوب الأنبوب العصبي."
+ },
+ "15526": {
+  "x": "Variable decelerations reflect cord compression, so the first action is to change the mother's position to relieve pressure on the cord.",
+  "xa": "التباطؤ المتغير (variable decelerations) سببه ضغط الحبل السري، فأول إجراء تغيير وضعية الأم."
+ },
+ "15528": {
+  "x": "Tonic-clonic seizures in a woman with hypertension and proteinuria classify the condition as eclampsia.",
+  "xa": "التشنجات مع ارتفاع الضغط والبروتين في البول تعني eclampsia."
+ },
+ "15530": {
+  "x": "Low maternal BP can reduce placental perfusion, so the priority is to assess fetal well-being and maternal perfusion.",
+  "xa": "انخفاض ضغط الحامل قد يقلل تروية المشيمة، فالأولوية تقييم الجنين والتروية."
+ },
+ "15531": {
+  "x": "Blood pressure of 160/110 or higher in pregnancy is severe; 222/120 is consistent with severe pregnancy-induced hypertension.",
+  "xa": "ضغط 222/120 في الحمل يعتبر ارتفاع ضغط شديد مرتبط بالحمل."
+ },
+ "15532": {
+  "x": "With vaginal bleeding the first concern is fetal status, so fetal heart rate is assessed first (along with maternal vital signs).",
+  "xa": "مع نزيف الحامل نقيس نبض الجنين أولًا."
+ },
+ "15534": {
+  "o": [
+   "Headache and blurred vision",
+   "Dependent edema",
+   "Increased urine output",
+   "No symptoms"
+  ],
+  "x": "Headache and visual disturbances show central nervous system involvement and are features of severe preeclampsia; dependent edema is common and urine output falls rather than rises.",
+  "xa": "الصداع وتشوش الرؤية من علامات تسمم الحمل الشديد (severe preeclampsia)."
+ },
+ "15537": {
+  "x": "Reassuring a frightened mother about her baby's safety meets safety and security needs on Maslow's hierarchy.",
+  "xa": "طمأنة الأم على سلامة طفلها تلبي حاجة الأمان (safety needs) في هرم ماسلو."
+ },
+ "15539": {
+  "x": "Abdominal trauma in pregnancy can shear the placenta off the uterine wall, so the major concern is placental abruption.",
+  "xa": "الخطر الأهم بعد إصابة بطن الحامل هو انفصال المشيمة (placental abruption)."
+ },
+ "15540": {
+  "x": "Placental abruption is the main complication after trauma in pregnancy and can be silent at first, so refusal of assessment is concerning.",
+  "xa": "بعد الحوادث نخاف من انفصال المشيمة (placental abruption)."
+ },
+ "15541": {
+  "x": "Clay (geophagia) binds minerals such as potassium and iron, causing electrolyte disturbance that can upset acid-base balance; ice and starch mainly displace nutrients.",
+  "xa": "أكل الطين (clay) قد يسبب اضطراب الأملاح والتوازن الحمضي القاعدي."
+ },
+ "15542": {
+  "x": "Abdominal pain with vaginal bleeding after trauma suggests placental abruption, the most common serious traumatic complication.",
+  "xa": "ألم البطن مع النزيف بعد إصابة يدل على انفصال المشيمة (placental abruption)."
+ },
+ "15543": {
+  "x": "A 19-year-old is a competent adult, so she signs her own consent; the husband or parents cannot sign for her.",
+  "xa": "المريضة البالغة الواعية توقع على موافقتها بنفسها."
+ },
+ "15544": {
+  "x": "Hypertension found before 20 weeks of gestation is considered chronic (pre-existing) hypertension.",
+  "xa": "ارتفاع الضغط قبل 20 أسبوعًا من الحمل يعتبر ضغط مزمن (chronic hypertension)."
+ },
+ "15546": {
+  "x": "A fully dilated woman will deliver imminently and cannot be transferred safely, so the nurse assists with delivery in the ED.",
+  "xa": "إذا كان الاتساع كاملًا (10 سم) نساعد في الولادة في الطوارئ فورًا."
+ },
+ "15547": {
+  "o": [
+   "Send her to the parking lot to wait",
+   "Assess maternal and fetal status and prepare for imminent delivery",
+   "Give her deep breathing exercises and transport upstairs",
+   "Discharge her home to wait"
+  ],
+  "x": "At 8 cm she is in active labor and may deliver soon, so the nurse assesses mother and fetus and prepares for delivery; sending her away is unsafe.",
+  "xa": "عند اتساع 8 سم نقيّم الأم والجنين ونستعد للولادة فورًا."
+ },
+ "15548": {
+  "x": "A woman in active labor must be cared for; she cannot be transferred, delayed or discharged, so the nurse assists with delivery.",
+  "xa": "الحامل في طلق نشط نساعدها في الولادة ولا نحولها أو نؤخرها."
+ },
+ "15549": {
+  "x": "Active labor is an emergency that must be managed where she is; the priority is to assist with delivery.",
+  "xa": "في الولادة النشطة الأولوية مساعدة الأم في الولادة."
+ },
+ "15550": {
+  "x": "For an emergency cesarean, blood is prepared and cross-matched in case of hemorrhage; consent comes from the competent patient herself, not relatives.",
+  "xa": "قبل القيصرية الطارئة نجهز الدم ونعمل cross-match."
+ },
+ "15551": {
+  "x": "A laboring woman must not be sent away or delayed; if no maternity bed is available she is admitted and cared for in the emergency department.",
+  "xa": "إذا لم يتوفر سرير في الولادة نستقبل الحامل في الطوارئ ولا نرسلها للمنزل."
+ },
+ "15552": {
+  "x": "Unexplained bruises in a pregnant woman, especially with the partner present, should raise suspicion of intimate partner violence; screen her privately.",
+  "xa": "الكدمات عند الحامل مع وجود الزوج قد تدل على عنف أسري، ونسألها على انفراد."
+ },
+ "15553": {
+  "x": "In a life-threatening emergency with an unconscious patient, consent is implied, so treatment proceeds without waiting for the husband.",
+  "xa": "في الطوارئ والمريضة فاقدة الوعي تكون الموافقة ضمنية (implied consent)."
+ },
+ "15554": {
+  "x": "Chest pain suggests poor oxygen supply to the heart, so the priority is to give oxygen while further assessment is done.",
+  "xa": "مع ألم الصدر نعطي الأكسجين أولًا."
+ },
+ "15555": {
+  "x": "For a woman with normal BMI, recommended total weight gain is about 11–16 kg (11.5–16 kg).",
+  "xa": "الزيادة الطبيعية في الوزن أثناء الحمل 11–16 كجم."
+ },
+ "15556": {
+  "o": [
+   "5–8 kg",
+   "11.5–16 kg",
+   "18–20 kg",
+   ">25 kg"
+  ],
+  "x": "Women with a normal pre-pregnancy BMI are advised to gain 11.5–16 kg; 5–9 kg applies to obese women.",
+  "xa": "صاحبة الوزن الطبيعي تزيد 11.5–16 كجم في الحمل."
+ },
+ "15557": {
+  "x": "The recommended gain for normal BMI is about 11.5–16 kg, so 12–16 kg is the best answer.",
+  "xa": "الزيادة المناسبة للحامل بوزن طبيعي حوالي 12–16 كجم."
+ },
+ "15558": {
+  "x": "The traditional schedule (monthly to 28 weeks, every 2 weeks to 36, then weekly) gives about 10–12 visits; WHO now recommends at least 8 contacts.",
+  "xa": "عدد زيارات المتابعة في الحمل الطبيعي حوالي 10–12 زيارة."
+ },
+ "15559": {
+  "x": "Ultrasound measures fetal biometry directly and is the most accurate way to assess fetal growth; fundal height and maternal weight are only estimates.",
+  "xa": "أدق طريقة لتقييم نمو الجنين هي الأشعة الصوتية (ultrasound)."
+ },
+ "15560": {
+  "x": "Anemia (largely physiologic/iron deficiency) is the most common medical condition in pregnancy, more common than hypertensive disorders or diabetes.",
+  "xa": "فقر الدم (anemia) هو أشيع حالة طبية في الحمل."
+ },
+ "15561": {
+  "x": "The WHO antenatal care model recommends a minimum of 8 contacts during pregnancy.",
+  "xa": "منظمة الصحة العالمية توصي بـ 8 زيارات على الأقل أثناء الحمل."
+ },
+ "15562": {
+  "x": "Breastfeeding during a healthy pregnancy is generally safe; it may need to stop if there is risk of preterm labor or bleeding.",
+  "xa": "الرضاعة أثناء الحمل غالبًا آمنة إلا إذا وُجدت مضاعفات مثل خطر الولادة المبكرة."
+ },
+ "15563": {
+  "x": "Average recommended weight gain in a healthy pregnancy (normal BMI) is about 11–16 kg.",
+  "xa": "متوسط زيادة الوزن في الحمل الصحي 11–16 كجم."
+ },
+ "15564": {
+  "x": "A balanced diet with extra protein supports fetal growth and maternal tissue; skipping meals, high sugar and cutting all fats are harmful.",
+  "xa": "الحامل تحتاج غذاء متوازن غني بالبروتين."
+ },
+ "15565": {
+  "x": "Full term is 39 0/7 to 40 6/7 weeks; 37–38 weeks is early term and 41 weeks is late term.",
+  "xa": "الحمل مكتمل (full term) من 39 إلى 40 أسبوعًا."
+ },
+ "15566": {
+  "x": "She should go to the hospital when contractions become regular, strong and closer together (true labor), or if membranes rupture or bleeding occurs.",
+  "xa": "تذهب للمستشفى عند انقباضات منتظمة وقوية."
+ },
+ "15567": {
+  "x": "Routine screening for gestational diabetes with a glucose challenge test is done at 24–28 weeks.",
+  "xa": "فحص سكر الحمل يكون بين 24–28 أسبوعًا."
+ },
+ "15568": {
+  "x": "Undercooked meat and high-mercury or raw fish should be avoided because of toxoplasmosis, Listeria and mercury risk.",
+  "xa": "تتجنب الحامل اللحم غير المطبوخ جيدًا وبعض الأسماك الغنية بالزئبق."
+ },
+ "15569": {
+  "x": "Labor begins as progesterone falls (removing its calming effect on the uterus) and prostaglandins and oxytocin sensitivity rise.",
+  "xa": "تبدأ الولادة بانخفاض البروجسترون وارتفاع البروستاجلاندين (prostaglandins)."
+ },
+ "15570": {
+  "x": "Progesterone relaxes smooth muscle including the lower esophageal sphincter, allowing gastric acid to reflux and cause heartburn.",
+  "xa": "حرقة المعدة في الحمل سببها ارتخاء صمام المريء بسبب البروجسترون."
+ },
+ "15571": {
+  "x": "Folic acid taken before and in early pregnancy prevents neural tube defects such as spina bifida and anencephaly.",
+  "xa": "حمض الفوليك يمنع عيوب الأنبوب العصبي (neural tube defects)."
+ },
+ "15572": {
+  "o": [
+   "Appendicitis",
+   "Ruptured ectopic pregnancy",
+   "Gestational trophoblastic disease",
+   "Miscarriage"
+  ],
+  "x": "Unilateral lower abdominal pain, vaginal bleeding and dizziness (blood loss) in early pregnancy suggest a ruptured ectopic pregnancy.",
+  "xa": "ألم أسفل البطن من جهة واحدة مع نزيف ودوخة في بداية الحمل يدل على حمل خارج الرحم (ectopic pregnancy)."
+ },
+ "15573": {
+  "x": "Bleeding with a closed cervix and a viable pregnancy is a threatened abortion; an open cervix would mean inevitable abortion.",
+  "xa": "نزيف مع عنق رحم مغلق وجنين حي يعني إجهاض منذر (threatened abortion)."
+ },
+ "15574": {
+  "x": "Persistent severe vomiting with dehydration and weight loss is hyperemesis gravidarum, not ordinary morning sickness.",
+  "xa": "القيء الشديد مع الجفاف ونقص الوزن يعني hyperemesis gravidarum."
+ },
+ "15576": {
+  "x": "Hypertension present before 20 weeks of pregnancy indicates chronic (pre-existing) hypertension.",
+  "xa": "ارتفاع الضغط قبل 20 أسبوعًا يعني ضغط مزمن (chronic hypertension)."
+ },
+ "15577": {
+  "x": "Gestational hypertension and preeclampsia appear after 20 weeks, so high BP at 15 weeks is chronic hypertension.",
+  "xa": "ارتفاع الضغط في الأسبوع 15 يعتبر ضغط مزمن (chronic hypertension)."
+ },
+ "15579": {
+  "x": "Elevated blood pressure that is chronic or found before 20 weeks is classified as chronic hypertension.",
+  "xa": "الضغط المرتفع قبل 20 أسبوعًا يعتبر chronic hypertension."
+ },
+ "15580": {
+  "x": "Seizures are what distinguish eclampsia from severe preeclampsia; hypertension, proteinuria and edema occur in both.",
+  "xa": "الفرق بين eclampsia والتسمم الشديد هو حدوث التشنجات (seizures)."
+ },
+ "15581": {
+  "x": "Bleeding with some products of conception still retained in the uterus is an incomplete abortion.",
+  "xa": "بقاء أجزاء من الحمل داخل الرحم مع النزيف يعني إجهاض غير كامل (incomplete abortion)."
+ },
+ "15582": {
+  "o": [
+   "Gestational diabetes",
+   "Chronic hypertension",
+   "Pre-eclampsia",
+   "Anemia"
+  ],
+  "x": "High blood pressure before 20 weeks is chronic hypertension; preeclampsia develops after 20 weeks.",
+  "xa": "ارتفاع الضغط قبل 20 أسبوعًا يعتبر ضغط مزمن (chronic hypertension) وليس تسمم حمل."
+ }
+}

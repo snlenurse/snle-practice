@@ -1,0 +1,357 @@
+{
+ "15393": {
+  "x": "A postpartum CBC mainly checks hemoglobin and hematocrit to estimate blood loss and detect anemia after delivery.",
+  "xa": "فحص CBC بعد الولادة لمعرفة الهيموجلوبين وكمية الدم المفقود."
+ },
+ "15394": {
+  "x": "A firm fundus with a steady trickle of bright red blood points to a cervical or vaginal laceration, since atony would give a boggy uterus.",
+  "xa": "رحم متماسك مع نزيف أحمر مستمر = تمزق (laceration) في عنق الرحم أو المهبل.",
+  "q": "A postpartum client 4 hours after a normal spontaneous vaginal delivery has a firm fundus, but a continuous trickle of bright red vaginal blood is noted. What is the most likely cause of this bleeding?"
+ },
+ "15395": {
+  "x": "A fundus above the umbilicus and deviated to one side usually means a full bladder, so helping the client void comes first.",
+  "xa": "الرحم المرتفع والمائل لجهة يدل على مثانة ممتلئة، فأول شيء نساعدها تفرغ المثانة.",
+  "q": "A postpartum client 6 hours after delivery has a firm fundus located 2 cm above the umbilicus and deviated to the right side. What is the nurse's first action?"
+ },
+ "15396": {
+  "x": "Once the uterus is firm and vitals are stable, the nurse keeps reassessing vital signs, fundus, and lochia frequently to catch recurrence.",
+  "xa": "بعد ما يتماسك الرحم نتابع العلامات الحيوية والـ lochia بشكل متكرر."
+ },
+ "15397": {
+  "x": "Breast fullness with tenderness and fever is managed by continuing to breastfeed or pump to empty the breast, with cold compresses for comfort.",
+  "xa": "مع ألم واحتقان الثدي تستمر الرضاعة أو الشفط مع كمادات باردة."
+ },
+ "15398": {
+  "x": "Heavy vaginal bleeding suggests the uterus is not contracting well and calls for immediate fundal massage; a firm uterus is normal.",
+  "xa": "النزيف المهبلي الشديد يحتاج تدليك الرحم (fundal massage) فوراً."
+ },
+ "15399": {
+  "x": "Mastitis is not a reason to stop; the mother should keep breastfeeding from both breasts, as frequent emptying helps clear the infection.",
+  "xa": "في التهاب الثدي (mastitis) تستمر الرضاعة من الثديين.",
+  "o": [
+   "Continue breastfeeding from both breasts as tolerated",
+   "Breastfeed only from the left breast and pump the right breast",
+   "Stop breastfeeding completely until infection resolves",
+   "Switch to formula feeding temporarily for 48 hours"
+  ]
+ },
+ "15401": {
+  "x": "With signs of depression, asking directly about thoughts of harming herself or the baby comes first because safety is the priority.",
+  "xa": "الأولوية نسأل عن أفكار إيذاء النفس أو الطفل."
+ },
+ "15402": {
+  "x": "Saying no hygiene is needed is wrong; perineal care should be done regularly to keep the area clean and dry.",
+  "xa": "العناية بمنطقة العجان (perineal care) مطلوبة دائماً."
+ },
+ "15403": {
+  "x": "Side-lying (lateral) breastfeeding lets the mother rest and is the most comfortable at night, especially after an episiotomy or cesarean.",
+  "xa": "وضعية الجنب (side-lying) هي الأريح للرضاعة بالليل."
+ },
+ "15404": {
+  "x": "Engorgement is relieved by frequent breastfeeding to empty the breasts; stopping feeds or binding makes it worse in nursing mothers.",
+  "xa": "احتقان الثدي يُعالج بالرضاعة المتكررة."
+ },
+ "15405": {
+  "x": "Frequent breastfeeding empties the breasts and is the main way to relieve postpartum breast tenderness; cold packs between feeds only add comfort.",
+  "xa": "الرضاعة المتكررة أفضل طريقة لتخفيف ألم الثدي بعد الولادة.",
+  "a": 1
+ },
+ "15407": {
+  "x": "With a history of preeclampsia and antihypertensive use, close vital sign (especially BP) monitoring is the priority after delivery.",
+  "xa": "مع تاريخ تسمم الحمل (preeclampsia) نراقب العلامات الحيوية والضغط عن قرب."
+ },
+ "15408": {
+  "x": "In mastitis the mother continues breastfeeding from both breasts and completes the prescribed antibiotics; milk is safe for the baby.",
+  "xa": "في mastitis: استمري بالرضاعة من الثديين مع المضاد الحيوي."
+ },
+ "15409": {
+  "x": "Baby blues are mild, short-lived mood swings and tearfulness in the first two weeks, unlike depression or psychosis.",
+  "xa": "الـ baby blues تقلبات مزاج وبكاء خفيف ومؤقت."
+ },
+ "15410": {
+  "x": "Redness and pain suggest early mastitis or blocked duct, so the nurse encourages continued breastfeeding and assesses further before treatment.",
+  "xa": "احمرار وألم الثدي: نشجع الرضاعة ونقيّم احتمال mastitis."
+ },
+ "15411": {
+  "x": "Classic nursing care for acute DVT is rest with the leg elevated, and the calf must never be massaged because it can dislodge the clot.",
+  "xa": "في الجلطة (DVT) ارفعي الساق ولا تدلكيها أبداً."
+ },
+ "15412": {
+  "x": "At discharge the key teaching is to report danger signs such as foul-smelling lochia, heavy bleeding, or fever.",
+  "xa": "علّميها تبلّغ عن رائحة كريهة أو نزيف شديد أو حرارة."
+ },
+ "15414": {
+  "x": "Normal lochia changes from red (rubra) to pink (serosa) to white (alba), so describing this progression shows understanding.",
+  "xa": "الـ lochia يتغير من أحمر إلى وردي ثم أبيض.",
+  "o": [
+   "Bleeding changes from red to pink, then to white",
+   "Bleeding stops immediately",
+   "Clots never occur",
+   "Color changes are irrelevant"
+  ]
+ },
+ "15417": {
+  "x": "With mastitis the mother should keep breastfeeding from both breasts, including the affected one, to empty it and speed recovery.",
+  "xa": "في mastitis تستمر الرضاعة من الثديين حتى المصاب.",
+  "o": [
+   "Stop breastfeeding completely",
+   "Continue breastfeeding from both breasts, including the affected one",
+   "Increase antibiotic use only",
+   "Avoid fluids"
+  ]
+ },
+ "15418": {
+  "x": "Redness at the base of the cord is a sign of omphalitis (infection); a dry, darkening stump is normal.",
+  "xa": "احمرار قاعدة الحبل السري علامة التهاب."
+ },
+ "15419": {
+  "x": "Immediately after birth the uterus weighs about 1000 g and shrinks to about 60 g by six weeks.",
+  "xa": "وزن الرحم بعد الولادة مباشرة حوالي 1000 جرام."
+ },
+ "15420": {
+  "x": "Foul-smelling lochia is abnormal and suggests infection; gradual decrease and red-to-pink change are normal.",
+  "xa": "الـ lochia ذات الرائحة الكريهة غير طبيعية وتدل على التهاب."
+ },
+ "15421": {
+  "x": "Slightly low urine output early after birth can be watched if all else is normal, whereas heavy bleeding, severe pain, or hypertension need action.",
+  "xa": "قلة البول المؤقتة ممكن نراقبها إذا باقي العلامات طبيعية."
+ },
+ "15422": {
+  "x": "Once bleeding is controlled and vitals are normal, the oxytocin infusion is slowed to a maintenance rate rather than stopped abruptly.",
+  "xa": "إذا استقرت الحالة نخفف سرعة الـ oxytocin بدل إيقافه فجأة."
+ },
+ "15423": {
+  "x": "Continuous bright red bleeding with a firm, midline fundus indicates an unrepaired laceration, not atony.",
+  "xa": "نزيف أحمر مع رحم متماسك = تمزق (laceration)."
+ },
+ "15424": {
+  "x": "Two hours after delivery lochia rubra is dark red, which is normal.",
+  "xa": "بعد الولادة بساعتين الـ lochia rubra لونها أحمر غامق وهذا طبيعي."
+ },
+ "15426": {
+  "x": "A distended bladder displaces the uterus, so helping the woman void naturally comes first; catheterize only if she cannot.",
+  "xa": "أول شيء نساعدها تتبول، والقسطرة فقط إذا ما قدرت."
+ },
+ "15427": {
+  "x": "Assisting the patient to void empties the bladder so the uterus can return to midline and contract.",
+  "xa": "نساعدها تفرغ المثانة عشان الرحم يرجع مكانه ويتقلص."
+ },
+ "15428": {
+  "x": "If bleeding persists after massage and bladder emptying, the physician must be notified immediately for further treatment.",
+  "xa": "إذا استمر النزيف بعد التدليك وتفريغ المثانة نبلغ الطبيب فوراً."
+ },
+ "15429": {
+  "x": "Uterine atony is the commonest cause of postpartum bleeding, so uterine tone is assessed first.",
+  "xa": "أول تقييم في النزيف بعد الولادة هو تماسك الرحم (uterine tone)."
+ },
+ "15430": {
+  "x": "Mastitis does not require stopping; the mother continues breastfeeding from both breasts.",
+  "xa": "في mastitis تستمر الرضاعة من الجهتين."
+ },
+ "15431": {
+  "x": "Multiparity stretches and weakens uterine muscle, making atony more likely; a small fetus and short labor are not risk factors.",
+  "xa": "تعدد الولادات (multiparity) من أهم أسباب ارتخاء الرحم."
+ },
+ "15432": {
+  "x": "Prolonged labor exhausts the uterine muscle and is a major risk for atony.",
+  "xa": "الولادة الطويلة (prolonged labor) تسبب ارتخاء الرحم."
+ },
+ "15433": {
+  "x": "If the uterus becomes boggy again after massage and voiding, the nurse gives a prescribed uterotonic such as oxytocin or methylergonovine.",
+  "xa": "إذا رجع الرحم رخو نعطي دواء مقوي للانقباض (uterotonic) حسب الأمر."
+ },
+ "15434": {
+  "x": "Continuous bleeding with a firm uterus points to a cervical or vaginal laceration.",
+  "xa": "رحم متماسك مع نزيف مستمر = تمزق عنق الرحم."
+ },
+ "15436": {
+  "x": "A soft, boggy uterus with bleeding is treated first with fundal massage to make it contract.",
+  "xa": "الرحم الرخو مع نزيف: أول إجراء تدليك الرحم."
+ },
+ "15437": {
+  "x": "When the uterus stays boggy despite massage, the nurse calls the physician immediately for medication or further management.",
+  "xa": "إذا الرحم ظل رخو بعد التدليك نتصل بالطبيب فوراً."
+ },
+ "15438": {
+  "x": "Heavy bleeding soon after birth is usually atony, so the first action is to assess and massage the fundus.",
+  "xa": "نزيف شديد بعد الولادة: أول خطوة تدليك الرحم."
+ },
+ "15439": {
+  "x": "Persistent bleeding despite massage and voiding needs prompt physician notification.",
+  "xa": "استمرار النزيف رغم التدليك يحتاج إبلاغ الطبيب."
+ },
+ "15440": {
+  "x": "When enoxaparin is prescribed for DVT, the nurse's main role is to give the anticoagulant safely and monitor for bleeding.",
+  "xa": "دور الممرضة إعطاء مضاد التخثر (enoxaparin) الموصوف ومراقبة النزيف.",
+  "a": 0
+ },
+ "15441": {
+  "x": "A boggy, enlarged uterus with heavy bleeding is classic uterine atony.",
+  "xa": "رحم رخو ومتضخم مع نزيف = ارتخاء الرحم (uterine atony)."
+ },
+ "15442": {
+  "x": "Lochia serosa is a normal pinkish-brown stage (usually days 4–10); the mother should just watch for foul odor or fever and avoid tampons.",
+  "xa": "الـ lochia serosa مرحلة طبيعية، راقبي الرائحة والحرارة."
+ },
+ "15443": {
+  "x": "After hemorrhage the woman is at risk of orthostatic fainting, so she should sit first and then stand slowly with help.",
+  "xa": "بعد النزيف تجلس أولاً ثم تقوم ببطء بمساعدة لتجنب الدوخة."
+ },
+ "15444": {
+  "x": "Standard care for DVT includes rest, leg elevation, and warm moist heat; walking during the acute phase and massage are avoided and cold is not used.",
+  "xa": "في DVT نستخدم كمادات دافئة (heat) ولا ندلك الساق.",
+  "a": 3
+ },
+ "15445": {
+  "x": "Uterotonics like methylergonovine raise blood pressure, so BP must be checked first.",
+  "xa": "قبل الأدوية المقوية للرحم مثل Methergine نقيس الضغط."
+ },
+ "15446": {
+  "x": "Heavy bright red bleeding with a firm, contracted fundus means a genital tract laceration.",
+  "xa": "نزيف أحمر مع رحم صلب = تمزق في القناة التناسلية.",
+  "q": "A postpartum woman 2 hours after vaginal delivery has persistent, heavy, bright red vaginal bleeding. On palpation, the uterine fundus is rock-firm, contracted, and midline at the umbilicus. What etiology should the nurse suspect?"
+ },
+ "15447": {
+  "x": "A diet with milk and high protein supports tissue healing and lactation after delivery.",
+  "xa": "بعد الولادة يُنصح بالحليب والبروتين."
+ },
+ "15448": {
+  "x": "Once bleeding has stopped and she is stable, the nurse assists her to the bathroom to void and prevent falls.",
+  "xa": "إذا كانت مستقرة نساعدها تروح الحمام."
+ },
+ "15449": {
+  "x": "Postpartum breast enlargement and tenderness come from milk production stimulated by prolactin after estrogen and progesterone fall.",
+  "xa": "تضخم الثدي بعد الولادة سببه هرمون الحليب prolactin.",
+  "o": [
+   "Estrogen",
+   "Progesterone",
+   "Prolactin",
+   "Oxytocin"
+  ],
+  "a": 2
+ },
+ "15450": {
+  "x": "Severe headache and blurred vision after delivery suggest postpartum preeclampsia/hypertensive crisis, so BP must be checked urgently.",
+  "xa": "صداع شديد وزغللة بعد الولادة = ارتفاع ضغط خطير (preeclampsia).",
+  "a": 1
+ },
+ "15451": {
+  "x": "Afterpains (contractions) after birth are a normal part of uterine involution.",
+  "xa": "تقلصات الرحم بعد الولادة طبيعية وتدل على رجوع الرحم (involution)."
+ },
+ "15452": {
+  "x": "On day 2 lochia should still be rubra; early serosa is unexpected and should be reported, while fatigue, midline fundus, and breast fullness are normal.",
+  "xa": "في اليوم الثاني المفروض الـ lochia rubra، فظهور serosa مبكر يُبلّغ."
+ },
+ "15453": {
+  "x": "Methylergonovine causes vasoconstriction and can raise BP, so blood pressure is checked before giving it.",
+  "xa": "قبل Methergine نقيس ضغط الدم لأنه يرفعه."
+ },
+ "15454": {
+  "x": "Fever and chills after birth suggest puerperal sepsis (postpartum infection).",
+  "xa": "الحرارة والرعشة بعد الولادة تدل على puerperal sepsis."
+ },
+ "15455": {
+  "x": "With heavy bleeding the first step is to assess fundal tone, since atony is the most common cause.",
+  "xa": "أول خطوة مع النزيف تقييم تماسك الرحم."
+ },
+ "15456": {
+  "x": "Uterine massage stimulates contraction and is the first intervention for postpartum uterine bleeding.",
+  "xa": "تدليك الرحم أول تدخل للنزيف بعد الولادة."
+ },
+ "15457": {
+  "x": "Heavy blood loss most directly leads to anemia from reduced hemoglobin.",
+  "xa": "النزيف الشديد يسبب فقر الدم (anemia).",
+  "a": 3
+ },
+ "15458": {
+  "x": "A BMI of 29 is overweight, so a healthy diet and gradual physical activity are advised.",
+  "xa": "BMI 29 زيادة وزن، ننصح بأكل صحي ونشاط بدني."
+ },
+ "15459": {
+  "x": "DVT is managed with leg elevation and prescribed anticoagulants; massage and a dependent leg are avoided.",
+  "xa": "DVT: رفع الساق مع مضاد تخثر."
+ },
+ "15460": {
+  "x": "Atony not responding to oxytocin, massage, and voiding needs the physician urgently.",
+  "xa": "إذا ما استجاب الرحم للعلاج نبلغ الطبيب."
+ },
+ "15462": {
+  "x": "The nurse first assesses fundal consistency to find the cause (usually atony) and massage if boggy, then calls for help.",
+  "xa": "أول شيء نقيّم تماسك الرحم (fundal assessment)."
+ },
+ "15463": {
+  "x": "Foul-smelling lochia is a sign of uterine infection (endometritis).",
+  "xa": "رائحة الـ lochia الكريهة تدل على التهاب."
+ },
+ "15464": {
+  "x": "Heavy bleeding with a firm uterus suggests a laceration, here perineal, not atony.",
+  "xa": "نزيف مع رحم متماسك = تمزق (laceration)."
+ },
+ "15465": {
+  "x": "Heavy foul-smelling lochia indicates postpartum infection.",
+  "xa": "lochia كثيرة وكريهة الرائحة = التهاب."
+ },
+ "15466": {
+  "x": "Lochia rubra that lasts too long suggests subinvolution, where the uterus is not shrinking normally.",
+  "xa": "استمرار lochia rubra يدل على subinvolution."
+ },
+ "15467": {
+  "x": "Methylergonovine (Methergine) is used to promote uterine contraction in subinvolution.",
+  "xa": "يُعطى Methergine لعلاج subinvolution."
+ },
+ "15468": {
+  "x": "DVT care uses rest, elevation, and warm moist heat with anticoagulants; walking in the acute phase, massage, and cold are avoided.",
+  "xa": "في DVT نستخدم الحرارة الدافئة ولا ندلك.",
+  "a": 3
+ },
+ "15469": {
+  "x": "When heparin is prescribed for DVT, the nurse's primary role is to administer it and monitor coagulation and bleeding.",
+  "xa": "الدور الأساسي إعطاء الـ heparin الموصوف ومراقبة النزيف.",
+  "a": 2
+ },
+ "15470": {
+  "x": "High-protein, vitamin C-rich diet supports healing and immunity in puerperal sepsis, along with antibiotics and fluids.",
+  "xa": "في puerperal sepsis ننصح بغذاء عالي البروتين وفيتامين C."
+ },
+ "15472": {
+  "x": "Lochia that turns bright red again after lightening suggests late hemorrhage and needs immediate attention.",
+  "xa": "رجوع الـ lochia أحمر فاتح يحتاج مراجعة فورية."
+ },
+ "15473": {
+  "x": "Bright red bleeding that continues despite a firm fundus supports a genital tract laceration.",
+  "xa": "نزيف أحمر مستمر رغم رحم متماسك = تمزق."
+ },
+ "15474": {
+  "x": "Heavy bleeding with a firm uterus is most likely from a cervical or vaginal laceration.",
+  "xa": "نزيف مع رحم متماسك = تمزق عنق الرحم أو المهبل."
+ },
+ "15475": {
+  "x": "In the fourth stage the priority is regular fundal checks (massage if needed) and monitoring of bleeding.",
+  "xa": "في المرحلة الرابعة نراقب الرحم والنزيف."
+ },
+ "15476": {
+  "x": "The main focus in the fourth stage is keeping the uterus firm to prevent hemorrhage.",
+  "xa": "التركيز في المرحلة الرابعة على تماسك الرحم لمنع النزيف."
+ },
+ "15477": {
+  "x": "In the taking-hold phase the mother becomes independent, eager to learn and care for her baby.",
+  "xa": "في مرحلة taking-hold الأم تصير مستقلة وتهتم بطفلها."
+ },
+ "15478": {
+  "x": "Methergine is contraindicated in hypertension, so BP is checked before giving it.",
+  "xa": "قبل Methergine نقيس الضغط."
+ },
+ "15479": {
+  "x": "Referral to support resources helps a mother with depressive signs; ignoring or isolating her is harmful.",
+  "xa": "نحوّلها لمجموعات دعم ولا نتجاهل الأعراض."
+ },
+ "15480": {
+  "x": "Try noninvasive measures such as a bedpan or bathroom first; catheterize only if these fail.",
+  "xa": "نبدأ بالـ bedpan قبل القسطرة."
+ },
+ "15483": {
+  "x": "Bleeding from 24 hours up to 6–12 weeks after birth is secondary (late) postpartum hemorrhage.",
+  "xa": "النزيف بعد 24 ساعة من الولادة = نزيف متأخر (secondary PPH)."
+ }
+}

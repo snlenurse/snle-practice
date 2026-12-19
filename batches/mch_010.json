@@ -1,0 +1,351 @@
+{
+ "15285": {
+  "a": 3,
+  "x": "Late decelerations signal uteroplacental insufficiency, so the nurse stops oxytocin, turns the mother to her left side, and gives oxygen to improve fetal oxygenation; all listed actions are correct.",
+  "xa": "مع late decelerations: أوقفي oxytocin، غيّري وضع الأم لجنبها الأيسر، وأعطي أكسجين."
+ },
+ "15289": {
+  "x": "A vaginal exam can disrupt a placenta lying over the cervix and cause massive hemorrhage, so it is contraindicated in placenta previa; the other conditions do not prohibit it.",
+  "xa": "الفحص المهبلي ممنوع في placenta previa لأنه قد يسبب نزيف شديد."
+ },
+ "15290": {
+  "x": "In placenta previa the placenta covers or nears the cervical os, and a vaginal exam may provoke severe bleeding; diabetes, hypertension, and anemia are not contraindications.",
+  "xa": "لا يُعمل فحص مهبلي مع نزيف وplacenta previa."
+ },
+ "15291": {
+  "x": "A pudendal block is injected through the vaginal wall near the ischial spines to numb the pudendal nerve, giving perineal anesthesia for the second stage and episiotomy.",
+  "xa": "pudendal block يُعطى عبر جدار المهبل قرب العصب الفرجي (pudendal nerve)."
+ },
+ "15292": {
+  "a": 2,
+  "x": "Telling her honestly that most women feel only a small pinch addresses her fear without false promises; saying she will feel no pain at all or that 'it is the safest option' is false reassurance.",
+  "xa": "الطمأنة الصادقة أفضل: أغلب المريضات يحسون بوخزة بسيطة، بدون وعود كاذبة."
+ },
+ "15294": {
+  "x": "Complete placenta previa covers the cervical os, so vaginal birth is impossible and a cesarean section is required; the other conditions are usually managed medically first.",
+  "xa": "placenta previa الكاملة تحتاج ولادة قيصرية (C-section)."
+ },
+ "15296": {
+  "q": "A nurse is providing discharge instructions to a client who just underwent a spontaneous abortion. To prevent infection and complications, which of the following instructions should the nurse include?",
+  "o": [
+   "Resume normal sexual activity as soon as the bleeding stops.",
+   "Avoid sexual intercourse and the use of tampons for at least 2 weeks.",
+   "You may soak in a bathtub to relieve pelvic cramping.",
+   "High-intensity exercise can be resumed within 24 hours."
+  ],
+  "x": "While the cervix is still open, anything placed in the vagina (intercourse, tampons, tub baths) can introduce infection, so these are avoided for about 2 weeks; strenuous exercise should also be delayed.",
+  "xa": "بعد الإجهاض: لا جماع ولا tampons لمدة أسبوعين تقريباً لمنع العدوى."
+ },
+ "15297": {
+  "x": "Breastfeeding is not a reliable contraceptive (lactational amenorrhea works only under strict conditions), so this statement needs correction; the other statements are true.",
+  "xa": "الرضاعة ليست وسيلة موثوقة لمنع الحمل، فهذه العبارة تحتاج تصحيح."
+ },
+ "15298": {
+  "x": "At 39 weeks labor is imminent, so teaching about labor pain management is the most timely topic; weaning and newborn immunizations can be taught later.",
+  "xa": "في الأسبوع 39 أهم تثقيف هو التعامل مع ألم الولادة."
+ },
+ "15301": {
+  "x": "All recorded rates (150, 130, 110 bpm) fall within the normal FHR range of 110–160 bpm, so the nurse documents them and continues routine monitoring.",
+  "xa": "نبض الجنين الطبيعي 110–160، فكل القراءات طبيعية."
+ },
+ "15303": {
+  "x": "Uterine atony (Tone) causes most postpartum hemorrhages, roughly 70–80%, which is why fundal massage and uterotonics are first-line.",
+  "xa": "أشهر سبب لنزيف ما بعد الولادة هو ارتخاء الرحم (uterine atony)."
+ },
+ "15306": {
+  "x": "A normal-weight woman is expected to gain roughly 11–16 kg, mostly in the second and third trimesters; restricting gain to 5 kg or doubling calories are both wrong.",
+  "xa": "الزيادة الطبيعية بالوزن في الحمل تقريباً 11–16 كجم، وأغلبها في الثلث الثاني والثالث."
+ },
+ "15308": {
+  "x": "The transition phase (8–10 cm) is the shortest phase of the first stage, yet it has the strongest, closest contractions and the mother often feels she cannot cope.",
+  "xa": "مرحلة transition هي الأقصر لكن انقباضاتها الأقوى."
+ },
+ "15309": {
+  "x": "The standard prenatal schedule is every 4 weeks until 28 weeks, every 2 weeks until 36 weeks, and then weekly until birth.",
+  "xa": "زيارات الحمل: كل 4 أسابيع حتى 28، كل أسبوعين حتى 36، ثم كل أسبوع."
+ },
+ "15311": {
+  "x": "Oxytocin is made in the hypothalamus and transported to the posterior pituitary, which stores and releases it; the posterior pituitary does not synthesize it.",
+  "xa": "oxytocin يُصنع في hypothalamus ويُفرز من posterior pituitary."
+ },
+ "15312": {
+  "x": "hCG is secreted by the trophoblast (syncytiotrophoblast) cells of the developing embryo; it keeps the corpus luteum producing progesterone.",
+  "xa": "hCG يُفرز من trophoblast."
+ },
+ "15314": {
+  "x": "hCG comes from the trophoblast layer of the blastocyst after implantation; the corpus luteum responds to hCG rather than producing it.",
+  "xa": "hCG يُفرز من طبقة trophoblast في blastocyst."
+ },
+ "15317": {
+  "x": "Having no contractions after 42 weeks means a post-term pregnancy, which carries risks of placental insufficiency and fetal compromise and needs evaluation; the other findings are common discomforts.",
+  "xa": "تجاوز 42 أسبوع بدون ولادة (post-term) يستدعي مراجعة المستشفى."
+ },
+ "15318": {
+  "x": "Postpartum vaginal bleeding can quickly turn into life-threatening hemorrhage, so this patient is seen first; the others are stable.",
+  "xa": "نزيف ما بعد الولادة أولوية لأنه قد يهدد الحياة."
+ },
+ "15319": {
+  "x": "Any bleeding with placenta previa can suddenly become heavy and endanger mother and fetus, so she takes priority over stable or routine patients.",
+  "xa": "أي نزيف مع placenta previa أولوية."
+ },
+ "15321": {
+  "x": "Leopold's maneuvers are abdominal palpations that identify fetal lie, presentation, and position, and help locate the best spot to auscultate the FHR.",
+  "xa": "Leopold's maneuvers لتحديد وضع الجنين ومجيئه (position & presentation)."
+ },
+ "15322": {
+  "x": "A fetal scalp electrode is attached to the presenting part, so the membranes must be ruptured (and the cervix partly dilated) first; full dilation is not required.",
+  "xa": "لازم تكون الأغشية مفتوحة (ruptured membranes) قبل تركيب fetal scalp electrode."
+ },
+ "15323": {
+  "x": "Emptying both breasts often prevents milk stasis and abscess; the milk is safe for the baby while she takes dicloxacillin, so weaning or discarding milk is unnecessary.",
+  "xa": "في mastitis استمري بالرضاعة من الثديين لتفريغ الحليب."
+ },
+ "15325": {
+  "x": "An ectopic pregnancy is implantation of the fertilized ovum outside the uterine cavity, most often in the fallopian tube.",
+  "xa": "الحمل خارج الرحم (ectopic) غالباً يكون في قناة فالوب."
+ },
+ "15326": {
+  "x": "A home visit whose purpose is to evaluate the mother and fetus is an assessment visit.",
+  "xa": "زيارة البيت لتقييم الأم والجنين تسمى assessment visit."
+ },
+ "15327": {
+  "a": 1,
+  "x": "Tachysystole from oxytocin can cause fetal hypoxia and abruption, but the most serious potential complication is uterine rupture, which threatens both lives.",
+  "xa": "أخطر مضاعفة لفرط انقباض الرحم بسبب oxytocin هي تمزق الرحم (uterine rupture)."
+ },
+ "15328": {
+  "x": "A molar pregnancy causes the uterus to grow faster than expected for dates, along with very high hCG and severe nausea.",
+  "xa": "الحمل العنقودي (molar pregnancy): الرحم يكبر بسرعة وhCG عالي جداً."
+ },
+ "15329": {
+  "x": "She should keep feeding from both breasts, starting on the unaffected side to trigger let-down, then emptying the infected breast to prevent stasis.",
+  "xa": "في mastitis رضّعي من الثديين، وابدئي بالسليم."
+ },
+ "15330": {
+  "x": "Daily kick counts are a simple way to judge fetal well-being; reduced movement should be reported.",
+  "xa": "عدّ حركات الجنين (kick counts) لتقييم سلامته."
+ },
+ "15331": {
+  "x": "Folic acid taken before conception and in early pregnancy greatly lowers the risk of neural tube defects such as spina bifida.",
+  "xa": "حمض الفوليك (folic acid) يمنع عيوب الأنبوب العصبي (neural tube defects)."
+ },
+ "15332": {
+  "x": "Exposure to chemicals (teratogens) can harm fetal development; diet, exercise, and hydration are healthy behaviors.",
+  "xa": "التعرض للمواد الكيميائية خطر على الجنين (teratogens)."
+ },
+ "15333": {
+  "x": "CTG records the fetal heart rate and uterine contractions at the same time to assess fetal well-being during labor.",
+  "xa": "CTG يراقب نبض الجنين والطلق."
+ },
+ "15334": {
+  "x": "A home visit to evaluate the condition of the mother and fetus is an assessment visit.",
+  "xa": "زيارة تقييم الأم والجنين = assessment visit."
+ },
+ "15335": {
+  "x": "The zygote travels down the tube and reaches the uterus as a blastocyst, implanting about 6 days after fertilization, so 4–6 days is the best choice.",
+  "xa": "الانغراس يحدث تقريباً بعد 6 أيام من الإخصاب."
+ },
+ "15336": {
+  "x": "Labor goes from the latent phase to the active phase to transition (stage 1), then birth of the baby (stage 2), delivery of the placenta (stage 3), and recovery (stage 4).",
+  "xa": "الترتيب: latent ثم active ثم transition، ثم ولادة الطفل، ثم المشيمة، ثم recovery."
+ },
+ "15337": {
+  "x": "Labor begins as progesterone falls and prostaglandins (with oxytocin and estrogen) rise, making the uterus more irritable and helping the cervix ripen.",
+  "xa": "الولادة تبدأ بنقص progesterone وزيادة prostaglandins."
+ },
+ "15338": {
+  "x": "Infection with fever, tachycardia, leukocytosis, hypotension that persists after fluids, and lactate above 4 mmol/L defines septic shock.",
+  "xa": "عدوى مع ضغط منخفض رغم السوائل وlactate عالي = septic shock."
+ },
+ "15339": {
+  "x": "A missed abortion is a dead fetus retained in the uterus: the pregnancy test may still be positive, but there is no heartbeat.",
+  "xa": "missed abortion: الجنين متوفى وباقي داخل الرحم بدون نبض."
+ },
+ "15340": {
+  "x": "These symptoms suggest supine hypotensive syndrome from the uterus compressing the vena cava; turning her to the left side restores venous return.",
+  "xa": "supine hypotension: لفّي الحامل على جنبها الأيسر فوراً."
+ },
+ "15341": {
+  "x": "A grape-like cluster of vesicles on ultrasound with early bleeding is typical of a hydatidiform (molar) pregnancy.",
+  "xa": "شكل عنقود العنب في السونار = hydatidiform mole."
+ },
+ "15342": {
+  "x": "Magnesium sulfate is an anticonvulsant used to prevent and control eclamptic seizures; it is not mainly an antihypertensive.",
+  "xa": "magnesium sulfate يُعطى لمنع التشنجات (seizures)."
+ },
+ "15344": {
+  "x": "Most first-trimester spontaneous abortions result from chromosomal or congenital abnormalities of the fetus.",
+  "xa": "أغلب الإجهاض المبكر سببه تشوهات كروموسومية بالجنين."
+ },
+ "15345": {
+  "x": "The key teaching for mastitis is to empty the breasts often by feeding or pumping, which prevents milk stasis and abscess; stopping breastfeeding makes it worse.",
+  "xa": "أهم شيء في mastitis تفريغ الثدي باستمرار."
+ },
+ "15346": {
+  "x": "For threatened abortion the traditional advice is rest with reduced activity, plus avoiding intercourse, while watching the bleeding.",
+  "xa": "في threatened abortion: راحة وتقليل النشاط."
+ },
+ "15347": {
+  "x": "A T-piece (Briggs adaptor) gives humidified oxygen through the endotracheal tube during spontaneous breathing trials while weaning from the ventilator.",
+  "xa": "أثناء الفطام من جهاز التنفس يُستخدم T-piece."
+ },
+ "15348": {
+  "x": "Among these options only the vaginal exam carries procedural risk, and it is avoided or minimized given HELLP's bleeding tendency from low platelets; BP and fetal monitoring and IV fluids are essential.",
+  "xa": "في HELLP الصفائح منخفضة، فنتجنب الفحص المهبلي غير الضروري."
+ },
+ "15350": {
+  "x": "Placenta previa is managed with bed rest (pelvic rest) to reduce bleeding; vaginal exams and abdominal massage are contraindicated.",
+  "xa": "placenta previa: راحة بالسرير، ولا فحص مهبلي."
+ },
+ "15351": {
+  "x": "Total (complete) placenta previa covers the whole cervical os, causes the heaviest bleeding, and always requires cesarean birth.",
+  "xa": "أخطر نوع هو total placenta previa."
+ },
+ "15352": {
+  "x": "With total placenta previa the placenta blocks the birth canal, so cesarean section is the only safe delivery method.",
+  "xa": "total placenta previa تحتاج C-section."
+ },
+ "15353": {
+  "x": "Lactated Ringer's has an osmolality close to plasma, making it an isotonic crystalloid.",
+  "xa": "Lactated Ringer محلول متساوي التوتر (isotonic)."
+ },
+ "15354": {
+  "x": "Of the options, only checking medications (including allergies and anticoagulants) is relevant before an epidural; coagulation status and hydration are also assessed.",
+  "xa": "قبل epidural راجعي الأدوية والحساسية والتجلط."
+ },
+ "15355": {
+  "a": 0,
+  "x": "Reflexes of +2 are normal, and 100 mL in 3 hours (about 33 mL/hr) meets the minimum of 30 mL/hr, so magnesium sulfate can continue with close monitoring.",
+  "xa": "reflexes +2 طبيعي والبول تقريباً 33 مل/ساعة (فوق 30)، فنستمر بـ magnesium sulfate."
+ },
+ "15356": {
+  "o": [
+   "Ectopic pregnancy",
+   "Hydatidiform mole",
+   "Placenta previa",
+   "Abruptio placentae"
+  ],
+  "x": "Grape-like clusters of fluid-filled vesicles are the hallmark of a hydatidiform mole (gestational trophoblastic disease).",
+  "xa": "عناقيد تشبه العنب = hydatidiform mole."
+ },
+ "15357": {
+  "x": "An incomplete abortion causes heavy bleeding with cramping because part of the products of conception stays in the uterus; a threatened abortion usually causes only light spotting.",
+  "xa": "incomplete abortion: نزيف واضح مع بقاء جزء من الحمل داخل الرحم."
+ },
+ "15358": {
+  "q": "A patient in labor shows late decelerations on the fetal monitor. What is the priority intervention?",
+  "x": "Late decelerations reflect uteroplacental insufficiency; besides turning the mother to her left side and stopping oxytocin, giving oxygen is the listed priority to improve fetal oxygenation.",
+  "xa": "مع late decelerations نعطي أكسجين للأم ونغيّر وضعها."
+ },
+ "15360": {
+  "x": "A respiratory rate below 12/min is a sign of magnesium toxicity; the nurse stops the infusion, notifies the physician, and keeps calcium gluconate ready.",
+  "xa": "تنفس أقل من 12 مع magnesium = سمية، أوقفي وبلّغي الطبيب (calcium gluconate هو الترياق)."
+ },
+ "15361": {
+  "q": "A patient receiving an oxytocin infusion begins experiencing frequent, continuous uterine contractions. The nurse discontinues the oxytocin infusion. What is the most likely consequence of this uterine activity?",
+  "o": [
+   "Umbilical cord prolapse",
+   "Placental abruption",
+   "Decreased time for exchange of oxygen and waste products in the placenta",
+   "Increased maternal blood pressure"
+  ],
+  "x": "Placental exchange happens when the uterus relaxes between contractions; continuous contractions cut that time, so the fetus receives less oxygen.",
+  "xa": "الانقباضات المستمرة تقلل وقت تبادل الأكسجين في المشيمة فيتأثر الجنين."
+ },
+ "15362": {
+  "x": "For mastitis, warm compresses plus continued feeding or emptying of the breast relieve stasis and pain; stopping breastfeeding raises the risk of an abscess.",
+  "xa": "mastitis: كمادات دافئة والاستمرار في الرضاعة."
+ },
+ "15363": {
+  "x": "A non-rebreather mask with a reservoir bag delivers the highest FiO₂ of these devices (about 60–90%).",
+  "xa": "أعلى نسبة أكسجين تُعطى بـ non-rebreather mask."
+ },
+ "15365": {
+  "x": "Fetal heart rate decelerations during induction may mean uterine hyperstimulation or fetal compromise and must be reported at once; the other findings are expected.",
+  "xa": "أي هبوط في نبض الجنين أثناء الطلق الصناعي يُبلّغ فوراً."
+ },
+ "15366": {
+  "x": "Infection (endometritis) is the most common complication after D&C for an incomplete abortion; bleeding and perforation are less common.",
+  "xa": "أشهر مضاعفة بعد D&C هي العدوى (infection)."
+ },
+ "15367": {
+  "a": 0,
+  "x": "Complete placenta previa blocks the cervical os, so cesarean section is the only possible delivery and becomes urgent once labor or bleeding starts; eclampsia is stabilized first and vaginal birth may still be possible.",
+  "xa": "placenta previa الكاملة تستلزم قيصرية، خاصة مع بدء الطلق أو النزيف."
+ },
+ "15368": {
+  "x": "Where safe formula and clean water are available, as in Saudi Arabia, mothers with HIV are advised to formula-feed only to avoid transmitting HIV through breast milk.",
+  "xa": "الأم المصابة بـ HIV ترضع طفلها حليب صناعي فقط."
+ },
+ "15369": {
+  "x": "An abnormal CTG pattern (e.g., late decelerations, reduced variability) points to fetal distress or hypoxia.",
+  "xa": "CTG غير طبيعي يدل على fetal distress."
+ },
+ "15373": {
+  "a": 0,
+  "x": "Home care for mild preeclampsia includes daily weights to catch fluid retention, along with BP checks, urine protein tests, and kick counts; checking weight only weekly is too infrequent.",
+  "xa": "preeclampsia خفيفة في البيت: وزن يومي مع متابعة الضغط."
+ },
+ "15374": {
+  "x": "The classic complication and presenting sign of placenta previa is sudden painless bright red vaginal bleeding in the second half of pregnancy.",
+  "xa": "placenta previa = نزيف مهبلي بدون ألم."
+ },
+ "15375": {
+  "x": "Placenta previa typically causes bright red vaginal bleeding without pain; painful bleeding with a rigid abdomen suggests abruption.",
+  "xa": "placenta previa: نزيف بدون ألم."
+ },
+ "15376": {
+  "x": "Painless vaginal bleeding is the hallmark of placenta previa, while painful bleeding points to placental abruption.",
+  "xa": "نزيف بدون ألم = previa، نزيف مع ألم = abruption."
+ },
+ "15377": {
+  "x": "Placental abruption causes painful bleeding with a tender, rigid, board-like uterus because blood collects behind the placenta.",
+  "xa": "abruptio placentae: بطن متصلب كاللوح مع ألم."
+ },
+ "15378": {
+  "x": "Women with a history of PPH should receive active management of the third stage (oxytocin, controlled cord traction, uterine massage) to prevent recurrence.",
+  "xa": "مع تاريخ نزيف سابق: active management للمرحلة الثالثة."
+ },
+ "15379": {
+  "x": "Magnesium sulfate is given to prevent seizures, so the absence of seizures shows it is working; scotomas and increased clonus mean worsening disease.",
+  "xa": "فعالية magnesium sulfate = عدم حدوث تشنجات."
+ },
+ "15380": {
+  "x": "Preeclampsia is new hypertension (≥140/90) after 20 weeks with proteinuria or signs of organ dysfunction.",
+  "xa": "preeclampsia = ضغط مرتفع + بروتين في البول (proteinuria)."
+ },
+ "15384": {
+  "x": "Lactated Ringer's is an isotonic fluid that replaces extracellular fluid and electrolytes lost in diarrhea, restoring circulating volume.",
+  "xa": "Ringer lactate لتعويض السوائل وزيادة حجم الدم."
+ },
+ "15385": {
+  "q": "A patient with umbilical cord prolapse should be managed by:",
+  "x": "Cord prolapse is an emergency: relieve pressure on the cord, cover the exposed cord with sterile saline-moistened gauze (never push it back), and prepare for immediate delivery.",
+  "xa": "cord prolapse: غطي الحبل بشاش معقم مبلل بمحلول ملحي وجهّزي لولادة طارئة."
+ },
+ "15387": {
+  "q": "The nurses in the Male Medical Unit obtained a patient's signature on the consent form for an abdominal CT with contrast. What is the best nursing practice?",
+  "x": "Informed consent must be obtained before the procedure according to the organization's policies, which state who consents, when, and how.",
+  "xa": "الموافقة (consent) تؤخذ حسب سياسة المؤسسة وقبل الإجراء."
+ },
+ "15388": {
+  "x": "In complete placenta previa the placenta covers the internal cervical os entirely; partial coverage is partial previa, and separation from the wall is abruption.",
+  "xa": "complete previa: المشيمة تغطي عنق الرحم بالكامل."
+ },
+ "15389": {
+  "x": "A placenta that completely covers the cervical opening is a complete (total) placenta previa.",
+  "xa": "تغطية كاملة لفتحة عنق الرحم = complete placenta previa."
+ },
+ "15390": {
+  "x": "Complete coverage of the internal os defines complete placenta previa; marginal previa only reaches the edge of the os.",
+  "xa": "تغطية كاملة = complete previa، الوصول للحافة فقط = marginal."
+ },
+ "15391": {
+  "x": "When ultrasound shows the placenta fully covering the cervical os, the diagnosis is complete placenta previa.",
+  "xa": "complete placenta previa = تغطية كاملة لعنق الرحم."
+ },
+ "15392": {
+  "x": "Oxytocin (Pitocin) is the IV drug used to induce labor; Cervidil and Cytotec are vaginal or oral cervical ripening agents, and Cytoxan is a chemotherapy drug.",
+  "xa": "الدواء الوريدي لتحريض الولادة هو oxytocin."
+ }
+}

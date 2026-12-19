@@ -1,0 +1,355 @@
+{
+ "15177": {
+  "x": "Before Leopold maneuvers the nurse provides privacy and explains the procedure to reduce anxiety and gain cooperation; the woman lies supine (ideally with an empty bladder), not standing or with a full bladder.",
+  "xa": "قبل مناورات ليوبولد (Leopold) نوفر الخصوصية ونشرح الإجراء للأم."
+ },
+ "15178": {
+  "a": 1,
+  "x": "Most postpartum hemorrhage is caused by uterine atony, so regular fundal checks with massage of a boggy uterus are the key preventive intervention; IV fluids treat blood loss but do not prevent it.",
+  "xa": "فحص قاع الرحم (fundus) وتدليكه هو أهم وقاية من نزيف ما بعد الولادة."
+ },
+ "15179": {
+  "x": "Evidence no longer supports routine episiotomy, enemas, or restricting mobility in labor, so reducing unnecessary episiotomies improves maternal outcomes.",
+  "xa": "الممارسة المبنية على الدليل تقلل شق العجان (episiotomy) غير الضروري."
+ },
+ "15180": {
+  "a": 3,
+  "x": "The first trimester is the period of organogenesis, so teaching about work hazards and teratogen exposure is the priority; coping with parenthood and mode of delivery are better addressed later in pregnancy.",
+  "xa": "في الثلث الأول أهم شي التثقيف عن مخاطر العمل والمواد الضارة لأن أعضاء الجنين تتكون فيه."
+ },
+ "15181": {
+  "x": "In the first few days after birth lochia rubra is red and may contain small clots, which is a normal finding; large clots or heavy bleeding would be abnormal.",
+  "xa": "وجود جلطات صغيرة مع الدم (lochia rubra) في أول يومين بعد الولادة طبيعي."
+ },
+ "15182": {
+  "x": "Breast pain from engorgement on day 3 is relieved by continuing frequent breastfeeding and expressing milk to empty the breasts; stopping feeds worsens engorgement.",
+  "xa": "ألم الثدي بعد الولادة يعالج بالاستمرار في الرضاعة وشفط الحليب."
+ },
+ "15183": {
+  "x": "Exclusive breastfeeding means the infant receives only breast milk, with no water, juice, or formula, except prescribed vitamins or medicines.",
+  "xa": "الرضاعة الطبيعية الحصرية تعني حليب الأم فقط بدون ماء أو حليب صناعي."
+ },
+ "15185": {
+  "x": "Foul-smelling lochia indicates a puerperal infection such as endometritis; normal lochia has a fleshy, non-offensive odor.",
+  "xa": "الإفرازات (lochia) ذات الرائحة الكريهة علامة على التهاب الرحم بعد الولادة."
+ },
+ "15186": {
+  "x": "Lochia rubra should change to serosa by about day 4, so bright red lochia on day 15 suggests subinvolution and requires checking uterine size and position.",
+  "xa": "استمرار الدم الأحمر (lochia rubra) في اليوم 15 يدل على تأخر رجوع الرحم، فنفحص حجم الرحم ومكانه."
+ },
+ "15187": {
+  "x": "Bright red lochia at 15 days postpartum is abnormal and points to subinvolution or retained tissue, so uterine size and position must be evaluated.",
+  "xa": "الدم الأحمر بعد 15 يوم من الولادة غير طبيعي ويستدعي فحص حجم الرحم ومكانه."
+ },
+ "15188": {
+  "x": "Cold compresses between feedings reduce swelling and pain of engorgement; frequent feeding also helps but should not be the only measure, and tight binding is used only for non-breastfeeding mothers.",
+  "xa": "الكمادات الباردة بين الرضعات تخفف احتقان الثدي (engorgement)."
+ },
+ "15189": {
+  "a": 2,
+  "o": [
+   "Treat maternal hypertension",
+   "Prevent post-partum hemorrhage",
+   "Accelerate the maturation of the fetal lungs",
+   "Increase fetal weight gain"
+  ],
+  "x": "Antenatal corticosteroids such as dexamethasone stimulate fetal surfactant production, accelerating lung maturity and reducing respiratory distress syndrome in preterm babies.",
+  "xa": "الديكساميثازون (Dexamethasone) قبل الولادة المبكرة يسرّع نضج رئة الجنين."
+ },
+ "15190": {
+  "x": "Mastitis is treated with prescribed antibiotics while continuing to breastfeed from both breasts, because emptying the affected breast speeds recovery and the milk is safe for the baby.",
+  "xa": "في التهاب الثدي (mastitis) نكمل الرضاعة مع المضاد الحيوي."
+ },
+ "15191": {
+  "x": "Breast milk does not transmit COVID-19, so the mother can breastfeed while wearing a mask and practicing hand hygiene; the benefits outweigh the risks.",
+  "xa": "الأم المصابة بكورونا ترضع طفلها مع لبس الكمامة وغسل اليدين."
+ },
+ "15192": {
+  "a": 0,
+  "o": [
+   "Walk regularly",
+   "Stop all prescribed anticoagulants",
+   "Complete bed rest",
+   "Massage the affected leg"
+  ],
+  "x": "Once anticoagulation is started, early regular ambulation is encouraged to improve venous return; massaging the leg can dislodge the clot and anticoagulants must not be stopped.",
+  "xa": "مريضة جلطة الساق (DVT) تمشي بانتظام مع أدوية السيولة، وممنوع تدليك الساق."
+ },
+ "15193": {
+  "x": "Postpartum depression needs emotional support, screening for safety, and referral to mental health services; ignoring symptoms or discharging her is unsafe.",
+  "xa": "اكتئاب ما بعد الولادة يحتاج دعم نفسي وتحويل لأخصائي."
+ },
+ "15194": {
+  "a": 2,
+  "x": "Recurrence of puerperal sepsis is reduced by prophylactic antibiotics (e.g., at cesarean or with risk factors) together with aseptic technique; breastfeeding, immunoglobulin, and steroids do not prevent maternal sepsis.",
+  "xa": "للوقاية من تكرار تعفن الدم بعد الولادة نعطي مضاد حيوي وقائي (prophylactic antibiotics)."
+ },
+ "15195": {
+  "x": "A mother with COVID-19 should continue breastfeeding while using a mask and hand hygiene, since the virus is not transmitted through breast milk.",
+  "xa": "تكمل الأم المصابة بكورونا الرضاعة مع إجراءات منع العدوى."
+ },
+ "15196": {
+  "x": "In mastitis the mother takes the prescribed antibiotics and continues breastfeeding to keep the breast emptied; milk does not need to be discarded.",
+  "xa": "التهاب الثدي: مضاد حيوي مع الاستمرار في الرضاعة."
+ },
+ "15197": {
+  "x": "After two previous cesarean sections the scarred uterus carries a higher risk of rupture during labor, so a repeat cesarean is usually advised.",
+  "xa": "بعد عمليتين قيصريتين يزيد خطر تمزق الرحم (uterine rupture) مع الولادة الطبيعية."
+ },
+ "15198": {
+  "x": "The first stage of labor lasts from onset of regular contractions to full dilation (10 cm), so 6 cm dilation is stage 1 (active phase).",
+  "xa": "توسع 6 سم يعني المرحلة الأولى من الولادة (stage 1)."
+ },
+ "15199": {
+  "x": "The transition phase of the first stage covers dilation from about 8 to 10 cm, so 9 cm is the transition phase.",
+  "xa": "توسع 8–10 سم هو المرحلة الانتقالية (transition phase)."
+ },
+ "15200": {
+  "x": "Any serious adverse response to oxytocin, such as abnormal ECG changes, requires stopping the infusion immediately and then notifying the physician.",
+  "xa": "إذا ظهرت مضاعفات مع الأوكسيتوسين (Oxytocin) نوقف المحلول فورًا."
+ },
+ "15202": {
+  "q": "A mother is 2 days post normal vaginal delivery and has a fully saturated pad with blood. What is the first nursing action?",
+  "x": "Before acting, the nurse must quantify the bleeding by asking how many pads were saturated and over what time; one saturated pad on day 2 may be normal, while more than one per hour indicates hemorrhage.",
+  "xa": "أول شي نقيّم كمية النزيف بسؤال الأم كم فوطة غيرت خلال اليوم."
+ },
+ "15203": {
+  "x": "Frequent, on-demand breastfeeding keeps the breasts emptied and is the best way to prevent engorgement.",
+  "xa": "الرضاعة المتكررة تمنع احتقان الثدي."
+ },
+ "15204": {
+  "x": "The uterus descends about 1 cm per day and is no longer palpable abdominally by about 10–14 days, so this is a normal finding.",
+  "xa": "عدم الإحساس بالرحم من البطن بعد أسبوعين من الولادة شيء طبيعي."
+ },
+ "15205": {
+  "x": "Foul-smelling lochia is a sign of infection, so a mother who says she will report it shows correct understanding.",
+  "xa": "لازم الأم تبلغ إذا صار للإفرازات (lochia) رائحة كريهة."
+ },
+ "15206": {
+  "x": "A fatigued laboring woman benefits from emotional support, encouragement, and rest between contractions, along with adequate hydration.",
+  "xa": "الأم المتعبة أثناء الولادة نعطيها دعم نفسي وفترات راحة."
+ },
+ "15207": {
+  "x": "Bright red lochia rubra on day 15 is abnormal and suggests subinvolution, so uterine size and position need further evaluation.",
+  "xa": "lochia rubra في اليوم 15 تستدعي فحص حجم ومكان الرحم."
+ },
+ "15208": {
+  "a": 3,
+  "x": "Bleeding occurring more than 24 hours up to 12 weeks after delivery is late (secondary) postpartum hemorrhage, often from subinvolution or retained fragments.",
+  "xa": "النزيف بعد أسبوعين من الولادة يسمى نزيف متأخر (late postpartum hemorrhage)."
+ },
+ "15210": {
+  "x": "FHR below 100 bpm calls for immediate intrauterine resuscitation, starting with left lateral positioning to relieve vena cava compression, then notifying the provider.",
+  "xa": "إذا نبض الجنين أقل من 100 أول شي نقلب الأم على جنبها الأيسر."
+ },
+ "15211": {
+  "x": "With two previous infants affected by an autosomal recessive disorder, the recurrence risk is 25% each pregnancy, so referral to genetic counseling and screening is the appropriate action.",
+  "xa": "الأم اللي عندها أطفال بأمراض وراثية نحولها للاستشارة الوراثية (genetic counseling)."
+ },
+ "15212": {
+  "x": "Folic acid taken before and in early pregnancy mainly prevents neural tube defects such as spina bifida and anencephaly.",
+  "xa": "حمض الفوليك (Folic acid) يقي من عيوب الأنبوب العصبي (NTDs)."
+ },
+ "15213": {
+  "x": "Breastfeeding should continue during maternal COVID-19 with mask use and hand hygiene, as milk does not transmit the virus.",
+  "xa": "ترضع الأم المصابة بكورونا مع الكمامة ونظافة اليدين."
+ },
+ "15214": {
+  "x": "The nurse teaches the mother to breastfeed using precautions such as a mask and hand washing; there is no need to stop or discard milk.",
+  "xa": "الرضاعة مع الاحتياطات هي النصيحة للأم المصابة بكورونا."
+ },
+ "15215": {
+  "x": "A mother with COVID-19 can breastfeed with precautions (mask, hand hygiene), keeping the protective benefits of breast milk.",
+  "xa": "الأم المصابة بكورونا ترضع مع الاحتياطات."
+ },
+ "15216": {
+  "a": 0,
+  "x": "Where safe replacement feeding is available, as in Saudi Arabia, HIV-positive mothers are advised to avoid breastfeeding because HIV can pass through breast milk.",
+  "xa": "الأم المصابة بالإيدز (HIV) تتجنب الرضاعة الطبيعية لأن الفيروس ينتقل بالحليب."
+ },
+ "15217": {
+  "x": "Formula (bottle) feeding is the safest option for an HIV-positive mother because it eliminates transmission through breast milk; mixed feeding carries the highest risk.",
+  "xa": "الرضاعة الصناعية هي الأأمن لطفل الأم المصابة بـ HIV."
+ },
+ "15218": {
+  "x": "HIV can be transmitted through breast milk, so the mother should avoid breastfeeding and use formula when safe replacement feeding is available.",
+  "xa": "الأم المصابة بـ HIV تتجنب الرضاعة لمنع نقل العدوى."
+ },
+ "15220": {
+  "a": 0,
+  "x": "When safe formula is available, the HIV-positive mother should be advised not to breastfeed, while continuing her ART, to prevent transmission through breast milk.",
+  "xa": "الأم المصابة بـ HIV ما ترضع طبيعي وتستمر على علاجها (ART)."
+ },
+ "15221": {
+  "x": "The baby can keep breastfeeding while the mother wears a mask and performs hand hygiene; separation and discarding milk are unnecessary.",
+  "xa": "تكمل الأم المصابة بكورونا الرضاعة مع الكمامة وغسل اليدين."
+ },
+ "15223": {
+  "x": "Maternal hyperglycemia crosses the placenta and causes fetal hyperinsulinemia, leading to excessive growth (macrosomia).",
+  "xa": "سكري الحمل يسبب كبر حجم الجنين (macrosomia)."
+ },
+ "15224": {
+  "x": "Women with mastitis should keep breastfeeding from both breasts; emptying the affected breast helps clear the infection and the milk is safe.",
+  "xa": "في mastitis ترضع الأم من الثديين الاثنين."
+ },
+ "15225": {
+  "x": "Continuing to breastfeed from both breasts, including the affected one, prevents milk stasis and speeds recovery from mastitis.",
+  "xa": "التهاب الثدي الأيمن: تكمل الرضاعة من الثديين."
+ },
+ "15226": {
+  "x": "Preeclampsia is defined by new hypertension after 20 weeks with proteinuria (or organ dysfunction), often accompanied by edema.",
+  "xa": "تسمم الحمل (preeclampsia): ضغط مرتفع مع بروتين في البول وتورم."
+ },
+ "15227": {
+  "x": "During magnesium sulfate therapy deep tendon reflexes are assessed, since their loss is the earliest sign of magnesium toxicity; 2 mmol/L is within the therapeutic range.",
+  "xa": "مع المغنيسيوم (MgSO4) نفحص ردود الفعل الوترية (DTR) للكشف عن التسمم."
+ },
+ "15229": {
+  "q": "A multiparous woman at 36 weeks of gestation with complete placenta previa experiences intermittent bleeding episodes. The cervical os remains entirely obstructed by placental tissue on transabdominal ultrasound. What mode of delivery is mandatory?",
+  "x": "When the placenta completely covers the cervical os, vaginal birth would cause massive hemorrhage, so a planned cesarean section is required.",
+  "xa": "المشيمة المنزاحة الكاملة (complete placenta previa) لازم تولد قيصري."
+ },
+ "15230": {
+  "q": "A multiparous woman at 38 weeks of gestation presents with painless, bright red vaginal bleeding. Which clinical assessment must the nurse avoid?",
+  "x": "Painless bright red bleeding suggests placenta previa, so digital vaginal examination is avoided because it may trigger severe hemorrhage.",
+  "xa": "في النزيف بدون ألم (placenta previa) ممنوع الفحص المهبلي بالإصبع."
+ },
+ "15231": {
+  "q": "A multiparous woman at 39 weeks of gestation delivers a vigorous infant. The placenta is delivered intact 8 minutes later. During the immediate fourth stage of labor, what is the primary nursing assessment?",
+  "x": "The fourth stage carries the highest risk of hemorrhage, so the nurse assesses fundal height, uterine tone, and lochia frequently.",
+  "xa": "في المرحلة الرابعة نقيّم قاع الرحم وتماسكه وكمية النزيف."
+ },
+ "15232": {
+  "x": "By two weeks postpartum the uterus has normally descended into the pelvis and is not palpable, so the finding is documented as normal.",
+  "xa": "بعد أسبوعين من الولادة عدم جس الرحم طبيعي، نوثقه فقط."
+ },
+ "15233": {
+  "x": "A drop of FHR to 100 bpm with contractions while the head is still high (-2) is not a benign early deceleration and suggests fetal compromise, so it is abnormal and needs action.",
+  "xa": "نزول نبض الجنين إلى 100 مع الانقباضات غير طبيعي ويدل على خطر على الجنين."
+ },
+ "15234": {
+  "x": "Positive station means the presenting part is below the ischial spines, so +2 shows the fetus descending through the birth canal.",
+  "xa": "Station +2 يعني الجنين نازل في قناة الولادة."
+ },
+ "15235": {
+  "x": "In the taking-in phase (first 1–2 days) the mother is passive, focuses on her own needs for rest and food, and relies on others.",
+  "xa": "الأم في أول يوم تحتاج النوم والراحة، هذه مرحلة taking-in."
+ },
+ "15236": {
+  "x": "A grand multipara has increased nutritional demands, a high risk of postpartum hemorrhage from uterine atony, and needs family planning counseling, so all are priorities.",
+  "xa": "الأم كثيرة الولادات تحتاج تغذية ومراقبة نزيف وتنظيم أسرة."
+ },
+ "15237": {
+  "x": "Critically ill CCU patients need total patient care, where one nurse provides all care to a small number of patients for the shift.",
+  "xa": "في العناية القلبية نستخدم الرعاية الكاملة للمريض (total patient care)."
+ },
+ "15238": {
+  "x": "Intensive units such as a new cardiac care unit typically use total patient care because patients are unstable and need one nurse's complete attention.",
+  "xa": "وحدة القلب الجديدة تستخدم total patient care."
+ },
+ "15239": {
+  "x": "Gestational diabetes can harm the baby (macrosomia, neonatal hypoglycemia, birth injury), so saying it has no impact on the baby shows a need for more teaching.",
+  "xa": "سكري الحمل يأثر على الجنين، فاللي تقول ما يأثر تحتاج تثقيف."
+ },
+ "15241": {
+  "x": "A baseline in the normal range with moderate variability and no decelerations is a reassuring (Category I) tracing indicating good fetal oxygenation.",
+  "xa": "التخطيط الطبيعي مع تغيّر متوسط وبدون هبوط يعني حالة جنين مطمئنة."
+ },
+ "15242": {
+  "x": "Oxytocin overstimulation produces tachysystole (excessive, prolonged, or continuous contractions), which can reduce fetal oxygenation; the infusion should be stopped.",
+  "xa": "الانقباضات المستمرة مع الأوكسيتوسين تسمى tachysystole."
+ },
+ "15243": {
+  "x": "A full bladder impedes fetal descent and labor progress, so emptying it helps; believing that emptying the bladder makes the baby get stuck is a misunderstanding.",
+  "xa": "تفريغ المثانة يساعد نزول الجنين، وما يسبب انحباسه."
+ },
+ "15244": {
+  "x": "A soft fundus displaced to the right indicates a full bladder causing atony, so the nurse massages the fundus and helps the patient void.",
+  "xa": "الرحم اللين المائل لليمين يعني مثانة ممتلئة: ندلك الرحم ونفرغ المثانة."
+ },
+ "15246": {
+  "x": "The researcher assigns an intervention (structured education) to one group and compares it with a control group, which is an experimental design.",
+  "xa": "إعطاء تدخل لمجموعة ومقارنتها بمجموعة ثانية هو دراسة تجريبية (experimental)."
+ },
+ "15250": {
+  "a": 1,
+  "x": "Continuous bright red bleeding with a firm, well-contracted uterus points to a laceration rather than atony; saturating pads quickly signals hemorrhage but not its cause.",
+  "xa": "النزيف مع رحم متماسك (firm uterus) يدل على تمزق (laceration)."
+ },
+ "15253": {
+  "q": "A nurse is assessing a pregnant woman using the GTPAL system. Which component refers to the number of pregnancies delivered at 37 weeks or more?",
+  "x": "In GTPAL, T (term) counts births at 37 weeks or more, while P counts preterm births (20–36+6 weeks) and G counts all pregnancies.",
+  "xa": "في GTPAL حرف T يعني الولادات بعد 37 أسبوع (term)."
+ },
+ "15254": {
+  "x": "True labor is confirmed by progressive cervical change (dilation and effacement) with regular contractions; irregular contractions that ease with walking or hydration indicate false labor.",
+  "xa": "علامة الطلق الحقيقي هي توسع الرحم وانمحائه (dilation & effacement)."
+ },
+ "15255": {
+  "x": "Fundal height measurement in centimeters roughly equals gestational weeks from 20 to 36 weeks and is the routine screening method for fetal growth.",
+  "xa": "قياس ارتفاع قاع الرحم (fundal height) هو الطريقة الروتينية لمتابعة نمو الجنين."
+ },
+ "15256": {
+  "x": "Leopold maneuvers are abdominal palpations used to determine fetal presentation, position, and lie.",
+  "xa": "مناورات ليوبولد تحدد وضع ومجيء الجنين."
+ },
+ "15257": {
+  "x": "A uterus that fails to contract after birth is uterine atony, the most common cause of postpartum hemorrhage.",
+  "xa": "الرحم غير المنقبض = uterine atony وهو أشهر سبب للنزيف."
+ },
+ "15262": {
+  "x": "Magnesium is excreted by the kidneys, so urine output below 30 mL/hr (under 100 mL in 4 hours) risks toxicity and the infusion should be stopped; the other findings are acceptable.",
+  "xa": "نوقف المغنيسيوم إذا البول أقل من 100 مل خلال 4 ساعات."
+ },
+ "15263": {
+  "x": "In a high-risk pregnancy with abnormal fetal position, the priority goal is preventing maternal and fetal complications.",
+  "xa": "الهدف الأهم في الحمل عالي الخطورة هو منع المضاعفات."
+ },
+ "15264": {
+  "x": "Staphylococcus aureus, usually from the infant's mouth entering through cracked nipples, is the most common cause of mastitis.",
+  "xa": "أشهر سبب لالتهاب الثدي هو Staphylococcus aureus."
+ },
+ "15266": {
+  "x": "In the second stage, the nurse coaches breathing and pushing (bearing down) with contractions; shaving, enemas, and history taking are not second-stage care.",
+  "xa": "في المرحلة الثانية نساعد الأم على التنفس والدفع مع الانقباضات."
+ },
+ "15268": {
+  "a": 0,
+  "x": "Hyperemesis gravidarum is uncommon, affecting roughly 0.3–3% of pregnancies, so about 2% is the best answer; ordinary nausea and vomiting affect most pregnant women.",
+  "xa": "القيء الشديد للحمل (hyperemesis gravidarum) يصيب تقريبًا 2% من الحوامل."
+ },
+ "15269": {
+  "x": "Antibodies (mainly IgA) in breast milk are transferred ready-made to the infant, giving natural passive immunity.",
+  "xa": "حليب الأم يعطي الطفل مناعة سلبية (passive immunity)."
+ },
+ "15272": {
+  "x": "Frequent vaginal douching disrupts the normal flora and pH and increases infection risk, so this woman needs more teaching.",
+  "xa": "الدش المهبلي (douching) يزيد الالتهابات ولازم تتجنبه."
+ },
+ "15273": {
+  "x": "The zygote travels through the fallopian tube and reaches the uterus about 3–5 days after fertilization, then implants around days 6–10.",
+  "xa": "البويضة المخصبة توصل الرحم بعد حوالي 3–5 أيام."
+ },
+ "15276": {
+  "x": "The WHO now recommends at least eight antenatal contacts, so 8–12 visits is the best answer.",
+  "xa": "منظمة الصحة العالمية توصي بـ 8 زيارات متابعة حمل على الأقل."
+ },
+ "15277": {
+  "x": "Expressed breast milk can stay at room temperature only for a few hours (up to about 4); after that it must be refrigerated, so this statement needs correction while the others are correct.",
+  "xa": "حليب الأم يبقى في حرارة الغرفة ساعات قليلة فقط ثم يحفظ في الثلاجة."
+ },
+ "15282": {
+  "o": [
+   "To confirm the gestational age of the newborn.",
+   "To prevent postpartum hemorrhage and infection.",
+   "To document the weight and size for the medical record.",
+   "To check for any abnormalities in the umbilical cord vessels."
+  ],
+  "x": "Retained placental fragments or membranes prevent the uterus from contracting and act as a focus for infection, so an intact placenta helps prevent hemorrhage and infection.",
+  "xa": "نتأكد أن المشيمة كاملة لمنع النزيف والالتهاب."
+ },
+ "15284": {
+  "x": "Fetal tachycardia with minimal variability and late decelerations is a non-reassuring pattern; after starting intrauterine resuscitation, the priority is to notify the physician promptly, and oxytocin must never be increased.",
+  "xa": "نبض 180 مع هبوط متأخر (late decelerations) يستدعي إبلاغ الطبيب فورًا."
+ }
+}
