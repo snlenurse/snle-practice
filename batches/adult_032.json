@@ -1,0 +1,371 @@
+{
+ "9782": {
+  "x": "Failing kidneys cannot excrete potassium, so hyperkalemia is the classic and most dangerous finding.",
+  "xa": "الفشل الكلوي يسبب ارتفاع البوتاسيوم (Hyperkalemia)."
+ },
+ "9783": {
+  "x": "Viral pneumonia fills alveoli with fluid/exudate (consolidation), producing a dull percussion note instead of normal resonance.",
+  "xa": "التهاب الرئة يعطي صوت طرق مكتوم (Dullness)."
+ },
+ "9784": {
+  "x": "Joint pain in rheumatic fever is managed mainly with rest (plus salicylates) to reduce cardiac workload and inflammation; warm morning compresses are an RA measure.",
+  "xa": "ألم المفاصل في الحمى الروماتيزمية علاجه الراحة (Rest).",
+  "a": 3
+ },
+ "9785": {
+  "x": "Long-term prophylactic antibiotics (e.g., monthly benzathine penicillin) prevent recurrent strep infection and further heart damage; the others only relieve symptoms.",
+  "xa": "المضاد الحيوي (Penicillin) يمنع تكرار الحمى الروماتيزمية."
+ },
+ "9786": {
+  "x": "RA patients should balance rest and activity to protect joints while preventing stiffness and loss of function; total rest or avoiding exercise worsens stiffness.",
+  "xa": "مريض الروماتويد يوازن بين الراحة والنشاط."
+ },
+ "9787": {
+  "x": "Hemiparesis means weakness on one side; right hemiparesis means the right side is weak (from a left-brain lesion).",
+  "xa": "Right hemiparesis تعني ضعف الجهة اليمنى."
+ },
+ "9788": {
+  "x": "Frequent repositioning (at least every 2 hours) relieves pressure on bony areas and is the key measure for preventing pressure ulcers.",
+  "xa": "تقليب المريض كل ساعتين يمنع قرح الفراش."
+ },
+ "9789": {
+  "x": "Motor pathways cross, so a right-hemisphere stroke causes paralysis on the left side of the body.",
+  "xa": "جلطة الجهة اليمنى من الدماغ تسبب شلل الجهة اليسرى."
+ },
+ "9790": {
+  "x": "Severe anemia reduces oxygen-carrying capacity, so ensuring oxygenation (and comfort) is the priority.",
+  "xa": "في الأنيميا الشديدة الأولوية للأكسجين."
+ },
+ "9791": {
+  "x": "Sudden dyspnea, orthopnea and pink frothy sputum in heart failure are classic signs of acute pulmonary edema.",
+  "xa": "البلغم الوردي الرغوي علامة وذمة الرئة الحادة (Pulmonary edema)."
+ },
+ "9792": {
+  "x": "PaO2 below 80 mmHg (here 55) confirms hypoxemia; a PaCO2 of 40 is normal and reflects ventilation, not oxygenation.",
+  "xa": "PO2 = 55 منخفض ويؤكد نقص الأكسجة."
+ },
+ "9793": {
+  "x": "Warm baths or showers in the morning relax muscles and ease RA stiffness; cold, immobility or vigorous exercise worsen it.",
+  "xa": "الحمام الدافئ صباحاً يخفف تيبس الروماتويد."
+ },
+ "9794": {
+  "x": "Isotonic fluids (normal saline, Ringer's lactate) replace lost extracellular volume without shifting water between compartments.",
+  "xa": "فقدان السوائل يعوَّض بمحلول متساوي التوتر (Isotonic)."
+ },
+ "9795": {
+  "x": "Good hydration keeps blood less viscous and reduces sickling, preventing crises; fluid restriction promotes them.",
+  "xa": "شرب السوائل بكثرة يمنع نوبات السكلر."
+ },
+ "9796": {
+  "x": "Hydration dilutes the blood and helps reverse sickling and vessel occlusion; fluids should never be restricted.",
+  "xa": "في نوبة السكلر الأولوية للسوائل (Hydration)."
+ },
+ "9797": {
+  "x": "Sickle cell anemia shows sickle-shaped RBCs and low hemoglobin on lab testing.",
+  "xa": "في السكلر تظهر كريات دم حمراء منجلية."
+ },
+ "9799": {
+  "x": "A painful crisis with dehydration needs IV/oral fluids plus effective analgesia as the first priority.",
+  "xa": "الأولوية في نوبة السكلر: السوائل وتسكين الألم."
+ },
+ "9800": {
+  "x": "High altitude lowers oxygen and triggers sickling; giving oxygen is the priority to correct hypoxia.",
+  "xa": "المرتفعات تسبب نقص أكسجين، فالأولوية إعطاء الأكسجين."
+ },
+ "9801": {
+  "x": "Staying hydrated and avoiding stress, cold and altitude reduce sickling triggers; the other options are triggers themselves.",
+  "xa": "الترطيب وتجنب الإجهاد يمنع نوبات السكلر."
+ },
+ "9802": {
+  "x": "Aggressive IV hydration reduces blood viscosity and relieves vaso-occlusion; it is the key intervention along with pain control.",
+  "xa": "في نوبة الانسداد الوعائي الأولوية للسوائل الوريدية."
+ },
+ "9803": {
+  "x": "Treatment of a vaso-occlusive crisis centers on hydration and strong pain management.",
+  "xa": "السوائل وتسكين الألم هما أساس علاج النوبة.",
+  "q": "A patient with sickle cell disease is admitted with severe pain due to vaso-occlusive crisis. What is the priority nursing intervention?"
+ },
+ "9804": {
+  "x": "Severe pain in the extremities from sickled cells blocking small vessels is a vaso-occlusive (painful) crisis.",
+  "xa": "ألم الأطراف الشديد في السكلر = نوبة انسداد وعائي (Vaso-occlusive).",
+  "o": [
+   "Infection",
+   "Hemolytic crisis",
+   "Vaso-occlusive crisis",
+   "Splenic rupture"
+  ]
+ },
+ "9805": {
+  "x": "Dehydration increases blood viscosity and sickling, so it must be avoided.",
+  "xa": "مريض السكلر يتجنب الجفاف."
+ },
+ "9807": {
+  "x": "Low vitamin D levels are linked with poor sleep quality and sleep disorders.",
+  "xa": "نقص فيتامين د مرتبط باضطراب النوم."
+ },
+ "9810": {
+  "x": "Aphasia is impaired language/speech after brain injury such as stroke; dysphagia is a swallowing problem.",
+  "xa": "صعوبة الكلام بعد الجلطة = Aphasia."
+ },
+ "9811": {
+  "x": "Rebound tenderness signals peritoneal irritation, as seen when an inflamed appendix irritates the peritoneum.",
+  "xa": "الألم الارتدادي يدل على تهيّج البريتون."
+ },
+ "9813": {
+  "x": "The cerebellum coordinates movement and balance, so damage causes ataxia and unsteady gait.",
+  "xa": "المخيخ (Cerebellum) مسؤول عن التوازن."
+ },
+ "9814": {
+  "x": "Dehydration concentrates the blood, so serum sodium (hypernatremia) is the key lab abnormality.",
+  "xa": "الجفاف يرفع الصوديوم في الدم."
+ },
+ "9815": {
+  "x": "Brudzinski's sign is positive when flexing the neck causes involuntary flexion of the hips and knees; option A describes Kernig's sign.",
+  "xa": "Brudzinski: ثني الرقبة يسبب ثني الورك والركبة."
+ },
+ "9816": {
+  "x": "A raised ASO titer confirms a recent group A streptococcal infection, which is needed to support a rheumatic fever diagnosis.",
+  "xa": "تحليل ASO يؤكد عدوى بكتيريا السبحية."
+ },
+ "9817": {
+  "x": "Hemoglobin electrophoresis confirms sickle cell anemia by identifying HbS; Sickledex is only a screening test.",
+  "xa": "تشخيص السكلر يؤكَّد بفحص Hemoglobin electrophoresis.",
+  "o": [
+   "Hemoglobin electrophoresis",
+   "Complete Blood Count (CBC)",
+   "Serum Iron Level",
+   "Reticulocyte Count"
+  ]
+ },
+ "9819": {
+  "x": "Severe symptomatic hyponatremia from SIADH is treated with slow 3% hypertonic saline and fluid restriction; free water, hypotonic fluid or DDAVP would worsen it.",
+  "xa": "نقص الصوديوم الشديد مع أعراض عصبية يعالج بمحلول 3% وتقييد السوائل.",
+  "o": [
+   "Free oral water intake ad libitum",
+   "Intravenous infusion of 3% hypertonic saline with strict fluid restriction",
+   "Rapid infusion of 0.45% half-normal saline",
+   "Subcutaneous desmopressin (DDAVP)"
+  ]
+ },
+ "9820": {
+  "x": "A non-itchy rash on the palms and soles is characteristic of secondary syphilis.",
+  "xa": "طفح الكفين والقدمين = الزهري الثانوي."
+ },
+ "9821": {
+  "x": "A generalized skin rash (often palms and soles) is the hallmark of secondary syphilis; the primary stage shows a painless chancre.",
+  "xa": "طفح الزهري يظهر في المرحلة الثانوية."
+ },
+ "9822": {
+  "x": "SLE often damages the kidneys (lupus nephritis), causing hypertension, so blood pressure must be monitored closely.",
+  "xa": "مريض الذئبة يُراقب لارتفاع الضغط بسبب تأثر الكلى."
+ },
+ "9824": {
+  "x": "Tension pneumothorax is life-threatening and needs immediate needle decompression to release trapped air.",
+  "xa": "استرواح الصدر الضاغط يعالج فوراً بإبرة لتفريغ الهواء."
+ },
+ "9825": {
+  "x": "Home hospice care gives comfort-focused end-of-life care at home with family involvement.",
+  "xa": "المريض في المرحلة الأخيرة ويريد البقاء بالبيت = رعاية تلطيفية منزلية (Hospice)."
+ },
+ "9826": {
+  "x": "The nurse respects the patient's autonomy by documenting the DNR wish and informing the team so a proper order is made; other care continues.",
+  "xa": "طلب DNR يوثَّق ويُبلغ به الفريق الطبي."
+ },
+ "9827": {
+  "x": "Repeated transfusions cause iron overload, so monitoring ferritin and chelation therapy is essential; iron-rich diets are avoided.",
+  "xa": "مريض الثلاسيميا يُراقب لتراكم الحديد والعلاج بالـ Chelation."
+ },
+ "9828": {
+  "x": "Thalassemia minor (trait) is a carrier state with mild or no anemia and usually needs no transfusion.",
+  "xa": "الثلاسيميا الصغرى حامل للمرض بأعراض خفيفة أو بدون."
+ },
+ "9829": {
+  "x": "High ferritin shows iron overload from transfusions; deferasirox is an oral iron chelator that removes excess iron.",
+  "xa": "ارتفاع الفيريتين يعالج بطارد الحديد Deferasirox."
+ },
+ "9830": {
+  "x": "Regular blood transfusion is the mainstay treatment for significant thalassemia anemia.",
+  "xa": "علاج الثلاسيميا الأساسي نقل الدم."
+ },
+ "9831": {
+  "x": "Before a transfusion the nurse first confirms the order and obtains informed consent, then establishes IV access and records baseline vital signs.",
+  "xa": "قبل نقل الدم يجب أولاً أخذ موافقة المريض (Consent).",
+  "q": "A patient with thalassemia will receive a blood transfusion. What should the nurse do first?",
+  "o": [
+   "Check vital signs",
+   "Start the transfusion at a fast rate",
+   "Insert IV line",
+   "Obtain consent"
+  ],
+  "a": 3
+ },
+ "9832": {
+  "x": "Symptomatic bradycardia with hypotension and confusion in complete heart block requires transcutaneous pacing; cardioversion, adenosine and vagal maneuvers treat fast rhythms.",
+  "xa": "حصار القلب الكامل مع هبوط الضغط يحتاج منظم ضربات خارجي (Pacing)."
+ },
+ "9833": {
+  "x": "Polyuria is excessive urine output, caused in uncontrolled diabetes by osmotic diuresis from glucose.",
+  "xa": "كثرة التبول = Polyuria."
+ },
+ "9834": {
+  "x": "Thyroid storm is a life-threatening crisis of untreated or uncontrolled hyperthyroidism, with fever, tachycardia and agitation.",
+  "xa": "العاصفة الدرقية = أزمة فرط نشاط الغدة."
+ },
+ "9835": {
+  "x": "Increasing fluids flushes bacteria from the urinary tract; delaying urination or restricting fluids worsens infection.",
+  "xa": "مريض التهاب البول يكثر شرب السوائل."
+ },
+ "9836": {
+  "x": "Nicotine causes vasoconstriction, worsening circulation and tissue perfusion in vascular disease such as varicose veins.",
+  "xa": "التدخين يضيّق الأوعية ويقلل التروية."
+ },
+ "9837": {
+  "x": "B12 deficiency causes anemia-related fatigue and nerve damage such as numbness and tingling (peripheral neuropathy).",
+  "xa": "نقص B12 يسبب تعب وتنميل الأطراف."
+ },
+ "9838": {
+  "x": "B12 is needed for RBC formation and myelin, so deficiency causes megaloblastic anemia and neurological symptoms.",
+  "xa": "نقص B12 = أنيميا + أعراض عصبية."
+ },
+ "9839": {
+  "x": "B12 deficiency anemia produces pallor, fatigue and a smooth, sore red tongue (glossitis).",
+  "xa": "نقص B12 يسبب شحوب وتعب والتهاب اللسان."
+ },
+ "9840": {
+  "x": "Vomiting loses gastric fluid and causes potassium loss, so hypokalemia is most likely.",
+  "xa": "القيء يسبب نقص البوتاسيوم."
+ },
+ "9841": {
+  "x": "A drop in blood pressure on standing with dizziness is orthostatic (postural) hypotension.",
+  "xa": "هبوط الضغط عند الوقوف = Orthostatic hypotension."
+ },
+ "9842": {
+  "x": "Chronic cough, weight loss and anorexia with abnormal chest X-ray strongly suggest pulmonary tuberculosis.",
+  "xa": "سعال مزمن ونقص وزن = السل (TB)."
+ },
+ "9843": {
+  "x": "Politely declining social invitations from patients' families keeps a professional therapeutic relationship.",
+  "xa": "الممرض يعتذر بلطف للحفاظ على الحدود المهنية."
+ },
+ "9844": {
+  "x": "The nurse acts as an advocate: listens to the father's concerns, gives information and involves the team, rather than forcing treatment or judging.",
+  "xa": "الممرض يدافع عن المريض ويناقش مخاوف الأب ويبلغ الفريق."
+ },
+ "9846": {
+  "x": "Mottling is a patchy, lace-like purplish discoloration from poor perfusion, often seen in shock or near death.",
+  "xa": "التبقع البنفسجي الشبكي = Mottling."
+ },
+ "9847": {
+  "x": "Urine output under 400 mL/24 h is oliguria; anuria is less than 100 mL/24 h.",
+  "xa": "أقل من 400 مل باليوم = Oliguria."
+ },
+ "9848": {
+  "x": "Orthostatic hypotension is a systolic drop of at least 20 mmHg or diastolic drop of at least 10 mmHg on standing; 111/80 to 90/70 meets both.",
+  "xa": "انخفاض الانقباضي 20 أو الانبساطي 10 = هبوط ضغط وضعي."
+ },
+ "9849": {
+  "x": "An infusion ending early suggests a wrong rate, so the nurse first checks the pump settings and order before other actions.",
+  "xa": "إذا انتهى المحلول مبكراً تحقق أولاً من إعدادات المضخة."
+ },
+ "9850": {
+  "x": "An AP diameter equal to the lateral diameter (1:1) is barrel chest, typical of air trapping in COPD/emphysema.",
+  "xa": "الصدر البرميلي علامة COPD."
+ },
+ "9852": {
+  "x": "Edema spreading to dependent areas like the scrotum indicates severe, generalized edema, graded +4.",
+  "xa": "وصول الوذمة للصفن تعني درجة +4."
+ },
+ "9853": {
+  "x": "Information from family is secondary data; the nurse confirms it with an independent assessment of the patient.",
+  "xa": "الممرض يقيّم المريض بنفسه ولا يعتمد على كلام الأهل فقط."
+ },
+ "9854": {
+  "x": "Potassium of 6.2 mEq/L is high and reflects reduced renal excretion; the other values are normal.",
+  "xa": "البوتاسيوم 6.2 مرتفع ويدل على خلل الكلى."
+ },
+ "9857": {
+  "x": "Less than 400 mL of urine in 24 hours is documented as oliguria.",
+  "xa": "أقل من 400 مل باليوم = Oliguria."
+ },
+ "9858": {
+  "x": "300 mL in 24 hours is below 400 mL, which defines oliguria.",
+  "xa": "300 مل باليوم = Oliguria."
+ },
+ "9859": {
+  "x": "Breaking news of a death should be done by the physician in a planned, supportive way, so the nurse asks him to wait for the physician while staying with him.",
+  "xa": "خبر الوفاة يبلغه الطبيب، والممرض يطلب الانتظار ويبقى بجانبه."
+ },
+ "9860": {
+  "x": "For a conscious choking adult, abdominal thrusts (Heimlich maneuver) expel the obstruction; blind finger sweeps can push it deeper.",
+  "xa": "الاختناق بالطعام يعالج بمناورة هيمليك (Heimlich).",
+  "o": [
+   "Chest compressions",
+   "Back blows only",
+   "Abdominal thrusts (Heimlich maneuver)",
+   "Blind finger sweep of the mouth"
+  ]
+ },
+ "9861": {
+  "x": "Turning the person on the side keeps the airway open and lets secretions drain; never put objects in the mouth or restrain.",
+  "xa": "أثناء التشنج ضع المريض على جنبه."
+ },
+ "9862": {
+  "x": "The time between exposure and the first symptoms is the incubation period.",
+  "xa": "الفترة بين التعرض وظهور الأعراض = حضانة (Incubation)."
+ },
+ "9863": {
+  "x": "Sharing login credentials breaches confidentiality and accountability; each staff member must use their own account.",
+  "xa": "لا يجوز استخدام حساب شخص آخر، كل موظف بحسابه."
+ },
+ "9864": {
+  "x": "A possible abuse disclosure must be explored privately, away from the possible abuser, before further action.",
+  "xa": "عند الشك بالعنف اسأل المريضة على انفراد."
+ },
+ "9865": {
+  "x": "The nurse should directly and respectfully remind the physician to perform hand hygiene and put on gloves to protect the patient.",
+  "xa": "الممرض ينبه الطبيب بلطف للبس القفازات.",
+  "o": [
+   "Say nothing",
+   "Document the incident only",
+   "Remind the physician to perform hand hygiene and put on gloves",
+   "Report immediately to administration"
+  ]
+ },
+ "9867": {
+  "x": "The order is 1400 mL over 24 hours, so the total volume to give is 1400 mL (about 58 mL/h).",
+  "xa": "الكمية الكلية = 1400 مل خلال 24 ساعة.",
+  "q": "A physician orders 1400 mL of IV fluid to be given over 24 hours. What total volume should the patient receive?",
+  "a": 2
+ },
+ "9868": {
+  "x": "Every 6 hours means 4 doses a day: 300 mL × 4 = 1200 mL in 24 hours.",
+  "xa": "300 مل × 4 مرات = 1200 مل باليوم.",
+  "o": [
+   "600 mL",
+   "900 mL",
+   "1200 mL",
+   "1800 mL"
+  ],
+  "a": 2
+ },
+ "9869": {
+  "x": "Ordering tests without clear indication is overuse of healthcare resources, not standard or preventive care.",
+  "xa": "طلب ECG بدون سبب = إفراط في الاستخدام (Overuse)."
+ },
+ "9871": {
+  "x": "Routine X-rays for everyone without symptoms is misuse of imaging, adding cost and radiation without benefit.",
+  "xa": "أشعة لكل المرضى بدون أعراض = سوء استخدام."
+ },
+ "9872": {
+  "x": "Public criticism should be handled professionally through the chain of command, not by confrontation or ignoring it.",
+  "xa": "يُبلّغ عن الإهانة عبر التسلسل الإداري."
+ },
+ "9873": {
+  "x": "A professional response is to accept responsibility, apologize, and complete the missed test promptly.",
+  "xa": "الاعتذار وإكمال المهمة هو التصرف المهني."
+ },
+ "9874": {
+  "x": "The nurse calmly addresses the unprofessional behavior and reports it if it continues, while still calling about critical changes.",
+  "xa": "الممرض يوضح أن الصراخ غير مهني ويبلغ عنه عند الحاجة."
+ }
+}

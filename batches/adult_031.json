@@ -1,0 +1,346 @@
+{
+ "9688": {
+  "x": "A symptomatic patient with glucose of 50 mg/dL needs 15 g of fast-acting carbohydrate such as 4 oz of juice right away; rechecking or calling first delays treatment, and NPO worsens hypoglycemia.",
+  "xa": "عند هبوط السكر مع أعراض أعطِ عصير (15 g سكر سريع) فوراً."
+ },
+ "9689": {
+  "x": "Gentle walking as tolerated in protective footwear promotes circulation while shielding the foot; cold, total immobilization and aggressive massage can impair blood flow or injure tissue.",
+  "xa": "المشي الخفيف مع حذاء واقٍ يحسّن الدورة الدموية لقدم مريض السكري."
+ },
+ "9690": {
+  "x": "Diabetes insipidus is a lack of ADH (or kidney response to it), so the patient passes large volumes of dilute urine (polyuria); glucose stays normal.",
+  "xa": "مرض السكري الكاذب (DI) يسبب كثرة البول (polyuria)."
+ },
+ "9691": {
+  "o": [
+   "Monitor blood glucose levels",
+   "Monitor intake and output and daily weight",
+   "Restrict protein intake",
+   "Increase sodium intake"
+  ],
+  "x": "The main risk in diabetes insipidus is dehydration from massive urine loss, so strict intake/output and daily weights are the priority; blood glucose is not affected.",
+  "xa": "في DI أهم شيء مراقبة السوائل الداخلة والخارجة والوزن اليومي."
+ },
+ "9692": {
+  "x": "Daily foot inspection and protective footwear allow early detection and prevention of further injury in a diabetic with neuropathy; barefoot walking, hot soaks and aggressive nail trimming cause new wounds.",
+  "xa": "مريض السكري يفحص قدميه يومياً ويلبس حذاء واقٍ."
+ },
+ "9693": {
+  "x": "People with diabetes are at higher risk of serious respiratory infection, so annual influenza and pneumococcal vaccines are recommended; the others are for specific travel or immunity needs.",
+  "xa": "مريض السكري يحتاج لقاح الإنفلونزا والمكورات الرئوية (pneumococcal)."
+ },
+ "9694": {
+  "x": "Daily foot inspection catches cuts, blisters and infection early in patients with reduced sensation; the other options increase the risk of injury.",
+  "xa": "فحص القدمين يومياً أهم تعليم لمريض السكري."
+ },
+ "9695": {
+  "x": "In DKA, acidosis and insulin lack shift potassium out of cells, so serum potassium is usually high at first even though total body potassium is depleted.",
+  "xa": "في DKA يكون البوتاسيوم في الدم مرتفعاً في البداية (hyperkalemia)."
+ },
+ "9696": {
+  "x": "DKA is defined by marked hyperglycemia (usually above 250 mg/dL) with ketones and metabolic acidosis.",
+  "xa": "DKA = سكر مرتفع جداً (فوق 250) مع كيتونات."
+ },
+ "9697": {
+  "x": "Acidosis and insulin deficiency move potassium from the cells into the blood, so initial serum potassium is elevated in DKA.",
+  "xa": "البوتاسيوم يرتفع في بداية DKA بسبب خروجه من الخلايا."
+ },
+ "9698": {
+  "x": "Insulin drives potassium into cells, so with potassium below 3.3 mEq/L insulin is held and potassium is replaced first to prevent fatal arrhythmias.",
+  "xa": "إذا البوتاسيوم أقل من 3.3 في DKA أعطِ البوتاسيوم قبل الإنسولين."
+ },
+ "9699": {
+  "x": "Dissociative disorders involve a disruption of memory, identity or awareness, so memory gaps (amnesia) are the key feature.",
+  "xa": "الاضطراب الانفصالي (dissociation) أهم علامة فيه فقدان الذاكرة."
+ },
+ "9700": {
+  "x": "Sodium causes water retention, so limiting salt helps reduce edema; caffeine and sugar do not help.",
+  "xa": "مريض الوذمة (edema) يقلل الملح."
+ },
+ "9701": {
+  "q": "A patient with a long smoking history presents with a barrel chest and chronic dyspnea. What is the most likely diagnosis?",
+  "x": "Barrel chest results from air trapping and lung hyperinflation, the hallmark of emphysema; pneumonia and bronchitis do not typically cause it.",
+  "xa": "الصدر البرميلي (barrel chest) علامة انتفاخ الرئة (emphysema)."
+ },
+ "9702": {
+  "x": "Terminal (end-of-life) care focuses on comfort and quality of life when cure is no longer the goal, unlike acute, curative or rehabilitative care.",
+  "xa": "رعاية المرحلة النهائية (terminal care) تركز على الراحة لا العلاج."
+ },
+ "9703": {
+  "x": "The nurse respects patient autonomy by letting him express feelings, accepting his decision and offering palliative support; forcing, arguing or avoiding him is unethical.",
+  "xa": "احترم قرار المريض وشجعه يعبّر عن مشاعره وقدّم رعاية تلطيفية."
+ },
+ "9704": {
+  "x": "Photophobia is sensitivity to light, so dimming the room relieves discomfort; more light or reading worsens it.",
+  "xa": "مع حساسية الضوء (photophobia) خفف إضاءة الغرفة."
+ },
+ "9705": {
+  "x": "Fluid overload is managed by restricting fluids (and sodium) and often giving diuretics; adding fluids or salt worsens it.",
+  "xa": "زيادة السوائل في الجسم تُعالج بتقليل السوائل."
+ },
+ "9706": {
+  "x": "Folic acid is needed for neural tube closure in early pregnancy, so deficiency raises the risk of defects such as spina bifida.",
+  "xa": "نقص حمض الفوليك (B9) يسبب عيوب الأنبوب العصبي."
+ },
+ "9708": {
+  "x": "Severe generalized edema (anasarca) involving the face, limbs and even the sclera corresponds to the highest grade, +4.",
+  "xa": "الوذمة العامة في الوجه والأطراف = درجة +4."
+ },
+ "9709": {
+  "q": "A patient has an intracranial pressure (ICP) of 25 mmHg and a blood pressure of 180/65 mmHg. What is the cerebral perfusion pressure (CPP)?",
+  "x": "MAP = (180 + 2×65) ÷ 3 ≈ 103 mmHg, and CPP = MAP − ICP = 103 − 25 ≈ 78 mmHg.",
+  "xa": "CPP = MAP − ICP، هنا 103 − 25 = 78 mmHg."
+ },
+ "9710": {
+  "x": "Glaucoma therapy aims to lower intraocular pressure to prevent optic nerve damage; lost vision does not return, so reduced IOP shows effectiveness.",
+  "xa": "نجاح علاج الجلوكوما = انخفاض ضغط العين (IOP)."
+ },
+ "9711": {
+  "x": "Red meat and organ meats are high in purines, which raise uric acid and trigger gout attacks; vegetables, fruits and low-fat dairy are allowed.",
+  "xa": "مريض النقرس (gout) يتجنب اللحوم الحمراء."
+ },
+ "9712": {
+  "x": "Low-purine foods reduce uric acid production; red meat and seafood are high in purines.",
+  "xa": "مريض النقرس يأكل أطعمة قليلة البيورين (low-purine)."
+ },
+ "9713": {
+  "x": "With nausea the patient may vomit oral medication, so metoclopramide is given parenterally (IV/IM) for reliable, fast effect.",
+  "xa": "مع الغثيان يُعطى metoclopramide بالحقن (parenteral)."
+ },
+ "9714": {
+  "x": "The primary auditory cortex is in the temporal lobe of the cerebrum; the cerebellum controls balance and coordination.",
+  "xa": "السمع مركزه الفص الصدغي (temporal lobe) في المخ."
+ },
+ "9715": {
+  "x": "Pulmonary edema with frothy sputum is a life-threatening complication of left heart failure that impairs gas exchange and needs urgent treatment.",
+  "xa": "الوذمة الرئوية (pulmonary edema) أخطر علامة في فشل القلب."
+ },
+ "9716": {
+  "x": "In heart failure, back-up of blood into the lungs causes fluid in the alveoli (pulmonary edema), heard as bilateral crackles.",
+  "xa": "الخرخرة (crackles) في الرئتين بفشل القلب سببها الوذمة الرئوية."
+ },
+ "9717": {
+  "x": "Sodium restriction reduces fluid retention and elevating the legs helps venous return; dependent legs, salt and extra fluids worsen edema.",
+  "xa": "قلل الملح وارفع الرجلين لعلاج تورم الساقين."
+ },
+ "9718": {
+  "x": "Fluid volume excess shows as lung crackles, peripheral edema and raised JVP; dry mucosa and poor turgor indicate fluid deficit.",
+  "xa": "زيادة السوائل = خرخرة بالرئة وتورم الأطراف."
+ },
+ "9719": {
+  "x": "Heart failure patients need a low-sodium diet; eggs are low in salt, while salted nuts, pickles and processed meats are very high.",
+  "xa": "مريض فشل القلب يتجنب الأكل المالح، والبيض مناسب."
+ },
+ "9720": {
+  "x": "Spironolactone is a potassium-sparing diuretic, so potassium must be monitored for hyperkalemia.",
+  "xa": "spironolactone يحفظ البوتاسيوم فراقب الـ potassium."
+ },
+ "9721": {
+  "x": "Edema in heart failure is managed with fluid and sodium restriction plus diuretics; extra fluid or salt worsens it.",
+  "xa": "فشل القلب مع تورم = تقليل السوائل."
+ },
+ "9722": {
+  "x": "Pulmonary congestion results from left ventricular failure, which backs blood up into the left atrium and lungs.",
+  "xa": "احتقان الرئة سببه فشل البطين الأيسر (left ventricle)."
+ },
+ "9723": {
+  "a": 2,
+  "x": "Hyponatremia increases GI motility, causing hyperactive bowel sounds, cramping and diarrhea; urine is dilute with low specific gravity, and twitching is more typical of hypernatremia or hypocalcemia.",
+  "xa": "نقص الصوديوم (hyponatremia) يزيد حركة الأمعاء (hyperactive bowel sounds)."
+ },
+ "9724": {
+  "x": "Persistent confusion despite normal ammonia suggests ongoing encephalopathy from other neurotoxins such as glutamine, so the nurse keeps monitoring neurological status.",
+  "xa": "استمرار التشوش رغم الأمونيا الطبيعية يعني استمرار الاعتلال الدماغي."
+ },
+ "9728": {
+  "x": "High thyroid hormone levels suppress the pituitary by negative feedback, so TSH is low in primary hyperthyroidism.",
+  "xa": "في فرط الغدة الدرقية يكون TSH منخفضاً."
+ },
+ "9729": {
+  "x": "Excess thyroid hormone speeds bone turnover and releases calcium, so mild hypercalcemia can occur; hypoglycemia is not an electrolyte.",
+  "xa": "فرط الغدة قد يسبب ارتفاع الكالسيوم (hypercalcemia)."
+ },
+ "9730": {
+  "x": "Hyperthyroid patients are heat-intolerant and overstimulated, so a cool, quiet, calm environment meets their needs.",
+  "xa": "مريض فرط الغدة يحتاج بيئة باردة وهادئة."
+ },
+ "9731": {
+  "x": "Increased metabolism causes weight loss, nervousness, heat intolerance and tachycardia; the other options describe hypothyroidism.",
+  "xa": "فرط الغدة = نقص وزن وعصبية."
+ },
+ "9733": {
+  "x": "Low magnesium increases neuromuscular excitability, causing tremors, hyperreflexia and positive Chvostek/Trousseau signs.",
+  "xa": "نقص المغنيسيوم يسبب رعشة وزيادة تهيّج الأعصاب والعضلات."
+ },
+ "9734": {
+  "x": "In primary hypothyroidism T3 and T4 are low, so the pituitary raises TSH to stimulate the gland.",
+  "xa": "قصور الغدة = T3/T4 منخفض و TSH مرتفع."
+ },
+ "9735": {
+  "x": "Low thyroid hormone removes negative feedback, so TSH rises while T3/T4 fall.",
+  "xa": "قصور الغدة الدرقية: TSH يرتفع و T3/T4 تنخفض."
+ },
+ "9736": {
+  "x": "Green vomit is bile-stained, meaning intestinal contents are backing up from an obstruction beyond the stomach.",
+  "xa": "القيء الأخضر = عصارة صفراء (bile) بسبب انسداد الأمعاء."
+ },
+ "9737": {
+  "x": "Bowel obstruction blocks forward flow, so bile-stained (bilious) vomiting is typical, especially with small bowel obstruction.",
+  "xa": "انسداد الأمعاء يسبب قيء أخضر (bilious vomiting)."
+ },
+ "9738": {
+  "x": "Vitamin C in orange juice enhances iron absorption, whereas milk, tea and coffee reduce it.",
+  "xa": "خذ الحديد مع عصير البرتقال (فيتامين C)."
+ },
+ "9740": {
+  "x": "Untreated iron deficiency reduces oxygen delivery to the brain, leading to fatigue, poor concentration and decreased cognitive function.",
+  "xa": "إهمال علاج فقر الدم يسبب ضعف التركيز والإدراك."
+ },
+ "9742": {
+  "x": "Acidosis and lack of insulin shift potassium out of the cells, so serum potassium is high early in ketoacidosis.",
+  "xa": "في بداية الحماض الكيتوني يكون البوتاسيوم مرتفعاً."
+ },
+ "9743": {
+  "x": "Plenty of fluids and walking help flush the urinary tract and pass stones; restricting fluids or bed rest promotes stone formation.",
+  "xa": "مريض حصى الكلى يكثر شرب الماء ويمشي."
+ },
+ "9744": {
+  "x": "Atherosclerotic narrowing of leg arteries commonly causes ischemic pain in the calf muscles with walking (intermittent claudication).",
+  "xa": "ألم تصلب الشرايين في الساق يكون غالباً في بطة الرجل (calf)."
+ },
+ "9745": {
+  "x": "Scarring in cirrhosis raises pressure in the portal vein, causing ascites, esophageal varices and splenomegaly.",
+  "xa": "الاستسقاء والدوالي وتضخم الطحال علامات ارتفاع ضغط الوريد البابي (portal hypertension)."
+ },
+ "9746": {
+  "x": "Protein breaks down to ammonia, which the cirrhotic liver cannot clear, so protein is limited when there is risk of hepatic encephalopathy (sodium is also restricted).",
+  "xa": "مريض تليف الكبد يقلل البروتين لتجنب ارتفاع الأمونيا."
+ },
+ "9748": {
+  "x": "IM injections can cause bleeding and hematomas when platelets are low, so they are avoided; monitoring and observing for bleeding are appropriate.",
+  "xa": "مع نقص الصفائح تجنب الحقن العضلي (IM)."
+ },
+ "9750": {
+  "q": "A patient was exposed to measles and is in the 10–14 day period before symptoms appear. What does this period represent?",
+  "x": "The time from exposure to the first symptoms is the incubation period, which for measles is about 10–14 days.",
+  "xa": "فترة الحضانة (incubation) للحصبة 10–14 يوم."
+ },
+ "9751": {
+  "x": "Avoiding light because it causes discomfort is photophobia, common in meningitis due to meningeal irritation.",
+  "xa": "تجنب الضوء = photophobia وهي شائعة في التهاب السحايا."
+ },
+ "9752": {
+  "x": "Meningeal irritation causes sensitivity to light and noise (photophobia and phonophobia), so a dim, quiet room reduces discomfort and stimulation.",
+  "xa": "الغرفة الهادئة المظلمة لأن المريض يتحسس من الصوت والضوء."
+ },
+ "9753": {
+  "x": "Brudzinski's sign is reflex flexion of the hips and knees when the neck is flexed; Kernig's is pain on extending the knee with the hip flexed.",
+  "xa": "ثني الرقبة يسبب ثني الورك والركبة = علامة Brudzinski."
+ },
+ "9754": {
+  "x": "Regular exercise, a balanced diet and adequate sleep all support mental well-being, so all of them are recommended.",
+  "xa": "الرياضة والغذاء والنوم كلها تحسّن الصحة النفسية."
+ },
+ "9755": {
+  "x": "A gait belt gives the nurse a secure hold to steady the patient and prevent falls while walking.",
+  "xa": "حزام المشي (gait belt) يساعد المريض على المشي بأمان."
+ },
+ "9756": {
+  "x": "Heat slows nerve conduction in demyelinated nerves and worsens MS symptoms (Uhthoff phenomenon), so overheating and exhaustion should be avoided.",
+  "xa": "مريض التصلب المتعدد (MS) يتجنب الحرارة والحمامات الساخنة."
+ },
+ "9758": {
+  "x": "Raising the head of the bed helps drainage of secretions and eases breathing; antibiotics are not needed for most congestion.",
+  "xa": "مع احتقان الأنف ارفع رأس السرير."
+ },
+ "9759": {
+  "a": 2,
+  "x": "A nauseated patient may vomit oral doses, so metoclopramide is given parenterally (IV/IM) to ensure absorption.",
+  "xa": "metoclopramide للغثيان يُعطى بالحقن (parenteral)."
+ },
+ "9760": {
+  "x": "Nephrotic syndrome causes heavy protein loss in urine, low albumin and resulting edema.",
+  "xa": "المتلازمة الكلوية (nephrotic) = بروتين في البول مع تورم."
+ },
+ "9762": {
+  "x": "Loss of anticoagulant proteins in urine and increased liver clotting factor production make nephrotic patients hypercoagulable, so thrombosis is a common complication.",
+  "xa": "المتلازمة الكلوية تزيد خطر الجلطات (thrombosis)."
+ },
+ "9763": {
+  "o": [
+   "Normal renal function tests",
+   "Elevated BUN and creatinine levels",
+   "Clear abdominal x-ray only",
+   "Heavy proteinuria (more than 3.5 g/day)"
+  ],
+  "a": 3,
+  "x": "Massive proteinuria (over 3.5 g/day) is the defining feature of nephrotic syndrome; raised BUN/creatinine can occur with any obstruction and does not distinguish it.",
+  "xa": "البروتين العالي في البول (proteinuria) يميّز المتلازمة الكلوية."
+ },
+ "9764": {
+  "x": "Nephrotic syndrome presents with heavy proteinuria (causing frothy urine), hypoalbuminemia and edema; hematuria is more typical of nephritic syndrome.",
+  "xa": "المتلازمة الكلوية = بروتين بالبول + تورم + بول رغوي."
+ },
+ "9765": {
+  "x": "Oliguria is a urine output below about 400 mL in 24 hours (under 0.5 mL/kg/hr).",
+  "xa": "قلة البول (oliguria) = أقل من 400 mL باليوم."
+ },
+ "9766": {
+  "x": "Rest pain, especially at night when legs are elevated, means blood flow is inadequate even at rest, indicating severe arterial insufficiency.",
+  "xa": "ألم الساق وقت الراحة يعني قصور شرياني شديد."
+ },
+ "9767": {
+  "x": "Intermittent claudication, calf pain with walking relieved by rest, reflects worsening arterial blood flow in PAD.",
+  "xa": "ألم بطة الرجل مع المشي (claudication) علامة تقدم مرض الشرايين."
+ },
+ "9769": {
+  "x": "A falling WBC count toward normal shows the bacterial infection is resolving after antibiotics; platelets, Hgb and Hct do not reflect infection.",
+  "xa": "نزول كريات الدم البيضاء (WBC) يدل على نجاح علاج الالتهاب الرئوي."
+ },
+ "9770": {
+  "x": "Normalization of the WBC count shows the infection is resolving; rising temperature or heart rate suggests worsening.",
+  "xa": "رجوع WBC للطبيعي علامة تحسن الالتهاب الرئوي."
+ },
+ "9771": {
+  "x": "Splinting the chest with a pillow supports the chest wall, reduces pain and allows a more effective cough to clear secretions.",
+  "xa": "ضم المخدة على الصدر عند الكحة يقلل الألم ويساعد على الكحة."
+ },
+ "9772": {
+  "x": "High portal pressure diverts blood into collateral veins, causing esophageal varices that can bleed.",
+  "xa": "ارتفاع ضغط الوريد البابي يسبب دوالي المريء (esophageal varices)."
+ },
+ "9773": {
+  "x": "Fissures are linear cracks in the skin that extend into the dermis and are painful; scales are flakes of dead skin.",
+  "xa": "التشققات المؤلمة في الجلد اسمها fissures."
+ },
+ "9774": {
+  "x": "New rapid shallow breathing and tachycardia in a patient with a chest tube suggest respiratory deterioration (e.g., tube malfunction or worsening edema), so the physician must be notified immediately.",
+  "xa": "صعوبة التنفس وتسارع القلب مع أنبوب الصدر تستلزم إبلاغ الطبيب فوراً."
+ },
+ "9775": {
+  "x": "Severe dyspnea in pulmonary edema means hypoxia, so oxygen is the priority (with upright positioning); fluids would worsen the condition.",
+  "xa": "في الوذمة الرئوية الأولوية إعطاء الأكسجين."
+ },
+ "9776": {
+  "o": [
+   "Sudden dyspnea, pleuritic chest pain, and tachycardia",
+   "Leg swelling and warmth",
+   "Bradycardia and hypotension",
+   "Chest pain and bradypnea"
+  ],
+  "x": "PE classically causes sudden shortness of breath, sharp chest pain, tachycardia and tachypnea; leg swelling and warmth suggest DVT, and bradycardia or bradypnea are not typical.",
+  "xa": "الجلطة الرئوية (PE) = ضيق نفس مفاجئ وألم صدر وتسارع القلب."
+ },
+ "9778": {
+  "x": "Drinking more water increases urine flow and flushes bacteria from the bladder; holding urine and caffeine increase UTI risk.",
+  "xa": "مريض التهاب المسالك المتكرر يكثر شرب الماء."
+ },
+ "9780": {
+  "x": "Renal colic comes in waves of severe cramping pain as the ureter spasms around the stone.",
+  "xa": "مغص الكلى (renal colic) ألم تقلصي متقطع."
+ },
+ "9781": {
+  "x": "Fever, redness and pain at a procedure site several days later are classic signs of infection, not normal healing.",
+  "xa": "الحرارة والاحمرار والألم مكان الإجراء = عدوى (infection)."
+ }
+}

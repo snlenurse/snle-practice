@@ -1,0 +1,343 @@
+{
+ "9595": {
+  "x": "Excess cortisol redistributes fat to the face, giving a round 'moon face'; Cushing causes weight gain and hypertension, not weight loss or hypotension.",
+  "xa": "الوجه القمري (moon face) علامة شائعة في متلازمة كوشينغ."
+ },
+ "9596": {
+  "x": "Moon face from central fat redistribution is the hallmark sign of Cushing syndrome; weight gain (not loss) and hypertension are typical.",
+  "xa": "أبرز علامة لكوشينغ هي الوجه القمري (moon face)."
+ },
+ "9597": {
+  "x": "Cushing syndrome results from excess cortisol, so serum cortisol is elevated, usually with hyperglycemia and low potassium.",
+  "xa": "في كوشينغ يكون الكورتيزول مرتفع (high cortisol)."
+ },
+ "9598": {
+  "x": "Excess cortisol causes sodium and water retention, leading to hypertension; hyperglycemia rather than hypoglycemia is expected.",
+  "xa": "مريض كوشينغ غالباً عنده ارتفاع ضغط (hypertension)."
+ },
+ "9599": {
+  "x": "Corticosteroid-induced sodium and water retention causes edema, which is managed with diuretics; the other drugs do not remove excess fluid.",
+  "xa": "الوذمة (edema) بسبب الكورتيزون تُعالج بمدرات البول (diuretics)."
+ },
+ "9600": {
+  "x": "Lack of ADH in diabetes insipidus causes large volumes of dilute urine, putting the patient at risk of dehydration and hypernatremia.",
+  "xa": "السكري الكاذب (DI) يسبب كثرة بول وجفاف (dehydration)."
+ },
+ "9601": {
+  "x": "Patients with dissociative identity disorder may harm themselves during dissociative episodes, so safety monitoring is the priority; confronting alters or isolating them is harmful.",
+  "xa": "الأولوية في اضطراب تعدد الشخصيات (DID) هي سلامة المريض ومراقبته."
+ },
+ "9602": {
+  "x": "Insulin drives potassium into cells and can cause fatal hypokalemia, so potassium must be replaced before starting insulin when K+ is low.",
+  "xa": "في DKA إذا البوتاسيوم منخفض نعطي potassium أولاً قبل الإنسولين."
+ },
+ "9603": {
+  "x": "Calf pain on dorsiflexion of the foot is Homan's sign, a classic (though unreliable) sign of DVT; Kernig and Brudzinski are meningeal signs and Tinel relates to carpal tunnel.",
+  "xa": "ألم الساق عند ثني القدم للأعلى هو علامة هومان (Homan sign) للجلطة."
+ },
+ "9604": {
+  "x": "Graduated compression stockings reduce venous stasis and swelling in DVT; strict bed rest alone is no longer recommended and fluids should not be restricted.",
+  "xa": "جوارب الضغط (compression stockings) تساعد في علاج الجلطة الوريدية DVT."
+ },
+ "9605": {
+  "x": "Homan's sign (calf pain on foot dorsiflexion) is assessed in suspected DVT; Babinski is neurological, Brudzinski is meningeal and Murphy's is for cholecystitis.",
+  "xa": "علامة هومان (Homan’s sign) تُفحص عند الاشتباه بجلطة الساق."
+ },
+ "9606": {
+  "x": "ADH deficiency causes polyuria of dilute urine and compensatory intense thirst; oliguria and edema are seen in SIADH.",
+  "xa": "أعراض السكري الكاذب (DI): كثرة البول (polyuria) والعطش الشديد."
+ },
+ "9607": {
+  "x": "Diabetes insipidus presents with polyuria, polydipsia and dehydration because the kidneys cannot concentrate urine without ADH.",
+  "xa": "DI يسبب كثرة بول وعطش وجفاف."
+ },
+ "9608": {
+  "x": "Most people develop detectable HIV antibodies within about 3–6 weeks of infection (the window period), though it can take up to 3 months.",
+  "xa": "الأجسام المضادة لفيروس HIV تظهر غالباً خلال 3–6 أسابيع."
+ },
+ "9609": {
+  "x": "Detectable HIV antibodies usually appear 3–6 weeks after exposure; testing earlier may give a false negative during the window period.",
+  "xa": "أجسام HIV المضادة تظهر عادة بعد 3–6 أسابيع (window period)."
+ },
+ "9610": {
+  "x": "For immunocompromised patients such as those with HIV, an induration of 5 mm or more is considered a positive PPD, indicating TB infection.",
+  "xa": "عند مريض HIV نتيجة PPD من 5 ملم فأكثر تعتبر إيجابية."
+ },
+ "9611": {
+  "x": "A low CD4 count reflects weakened cell-mediated immunity, making HIV patients highly susceptible to opportunistic infections, especially TB.",
+  "xa": "انخفاض CD4 يرفع خطر السل (TB) عند مريض HIV."
+ },
+ "9612": {
+  "x": "HIV is not spread by casual contact, so family and staff may visit using standard precautions; isolation or banning visitors is unnecessary.",
+  "xa": "مريض HIV يُسمح بزيارته مع الاحتياطات القياسية (standard precautions)."
+ },
+ "9613": {
+  "x": "Hashimoto's thyroiditis leads to hypothyroidism, which slows mental function and can cause confusion and disorientation; hyperactivity and weight loss suggest hyperthyroidism.",
+  "xa": "هاشيموتو يسبب قصور الغدة (hypothyroidism) مع بطء وتشوش ذهني."
+ },
+ "9615": {
+  "x": "Troponin is the most sensitive and specific cardiac marker for myocardial damage and is checked first in suspected MI.",
+  "xa": "أول تحليل للجلطة القلبية MI هو التروبونين (Troponin)."
+ },
+ "9616": {
+  "x": "Pink frothy sputum, cough and wheezing after MI indicate acute pulmonary edema from left ventricular failure.",
+  "xa": "البلغم الوردي الرغوي يدل على وذمة رئوية (pulmonary edema)."
+ },
+ "9617": {
+  "x": "Feeding through an NG tube while flat allows reflux of formula into the airway, causing aspiration pneumonia; the head should be raised 30–45 degrees.",
+  "xa": "التغذية بالأنبوب والمريض مستلقٍ تسبب شفط رئوي (aspiration pneumonia)."
+ },
+ "9619": {
+  "x": "Once nephrotic syndrome has progressed to renal sclerosis, the damage is irreversible and steroids will not help, so the patient needs referral for renal replacement therapy such as dialysis.",
+  "xa": "إذا حصل تليّف بالكلى (renal sclerosis) يُحوّل المريض للغسيل الكلوي (dialysis)."
+ },
+ "9620": {
+  "x": "PAD most often affects the arteries of the legs, causing intermittent claudication in the calf, thigh or buttock.",
+  "xa": "مرض الشرايين الطرفية (PAD) يسبب ألم في الفخذ والساقين."
+ },
+ "9622": {
+  "x": "Raynaud's symptoms result from vasospasm of arterial smooth muscle, so the goal is to relax the vessels (warmth, avoiding cold and smoking, vasodilators) to restore blood flow.",
+  "xa": "هدف علاج رينو (Raynaud’s) هو إرخاء العضلات الملساء للأوعية أثناء التشنج."
+ },
+ "9624": {
+  "x": "Exercise increases glucose uptake and can cause hypoglycemia in type 1 diabetes, so extra carbohydrate before activity is advised; insulin should not be skipped.",
+  "xa": "مريض السكري النوع الأول يأكل سناك نشويات قبل الرياضة لتجنب الهبوط."
+ },
+ "9625": {
+  "x": "Vitamin B12 is needed for myelin, so deficiency causes neurological signs such as paresthesia (tingling and numbness) in the hands and feet.",
+  "xa": "نقص فيتامين B12 يسبب تنميل ووخز (paresthesia)."
+ },
+ "9626": {
+  "x": "A competent patient may revoke a DNR at any time; the nurse follows hospital policy, documents the request and informs the physician.",
+  "xa": "إذا المريض غيّر رأيه بالـ DNR نتبع سياسة المستشفى ونبلغ الطبيب."
+ },
+ "9627": {
+  "o": [
+   "D5W",
+   "0.9% Normal Saline",
+   "Albumin",
+   "D10W"
+  ],
+  "x": "Isotonic crystalloid such as 0.9% normal saline stays in the intravascular space and is the first-line fluid for rapid volume replacement; dextrose solutions quickly leave the vessels.",
+  "xa": "لتعويض السوائل بسرعة نعطي محلول ملحي 0.9% (Normal Saline)."
+ },
+ "9628": {
+  "x": "The patient has the right to cancel a DNR, so the nurse follows policy and promptly informs the physician so the order can be rescinded; the nurse cannot remove it alone or ignore it.",
+  "xa": "طلب إلغاء DNR يُبلغ للطبيب فوراً حسب سياسة المستشفى."
+ },
+ "9631": {
+  "x": "A clot from a DVT can break off and travel to the lungs, making pulmonary embolism the most serious and common complication to watch for.",
+  "xa": "أخطر مضاعفة للجلطة الوريدية DVT هي الانصمام الرئوي (pulmonary embolism)."
+ },
+ "9633": {
+  "x": "Smoking and diet are modifiable risk factors for clots; age, genetics, family history and gender cannot be changed.",
+  "xa": "عوامل الخطر القابلة للتغيير: التدخين والغذاء."
+ },
+ "9634": {
+  "x": "Fluid volume excess raises circulating volume, producing elevated blood pressure, and fluid in the lungs causes tachypnea; weight loss, flat neck veins and low CVP suggest deficit.",
+  "xa": "زيادة السوائل (hypervolemia) تسبب ارتفاع الضغط وسرعة التنفس."
+ },
+ "9635": {
+  "x": "Motor pathways cross in the brainstem, so a left-hemisphere stroke causes weakness on the right side of the body.",
+  "xa": "جلطة الجهة اليسرى من الدماغ تسبب ضعف في الجهة اليمنى."
+ },
+ "9636": {
+  "o": [
+   "Holding a cell phone directly over the pacemaker",
+   "Doing light exercise",
+   "Gardening",
+   "Walking regularly"
+  ],
+  "a": 0,
+  "x": "A cell phone held directly over the generator can interfere with pacemaker function, so it should be kept at least 15 cm away and used on the opposite ear; light exercise and walking are encouraged.",
+  "xa": "مريض منظم القلب (pacemaker) لا يضع الجوال فوق الجهاز مباشرة."
+ },
+ "9637": {
+  "x": "Lead dislodgement is a common early complication of pacemaker insertion, which is why arm movement on the insertion side is limited at first.",
+  "xa": "من المضاعفات الشائعة للـ pacemaker خروج السلك من مكانه (lead dislodgement)."
+ },
+ "9638": {
+  "x": "After recovery, patients with pacemakers are encouraged to do moderate activity as tolerated; total inactivity or permanent immobilization is unnecessary and devices should be kept away from the generator.",
+  "xa": "مريض الـ pacemaker يمارس نشاط معتدل حسب تحمله."
+ },
+ "9639": {
+  "x": "Heavy lifting and raising the arm on the insertion side are avoided for several weeks to prevent lead dislodgement; phones should not be held over the device.",
+  "xa": "بعد تركيب الـ pacemaker يتجنب رفع الأثقال باليد المجاورة في البداية."
+ },
+ "9640": {
+  "x": "MRI's strong magnetic field can damage or disrupt most pacemakers, so it is avoided unless the device is MRI-compatible; microwaves and daily activities are safe.",
+  "xa": "مريض الـ pacemaker يتجنب الرنين المغناطيسي (MRI)."
+ },
+ "9641": {
+  "x": "Fluid collects at the lung base, so thoracentesis is usually done at the 6th–8th intercostal space in the posterior or midaxillary line on the affected side; the 2nd ICS midclavicular is for air.",
+  "xa": "بزل الصدر (thoracentesis) للسوائل يكون بين الضلع 6–8 من الخلف أو منتصف الإبط."
+ },
+ "9642": {
+  "x": "This is autonomic dysreflexia, most often triggered by bladder distension, so the nurse sits the patient up and immediately checks the catheter for kinks; lying flat raises BP further.",
+  "xa": "خلل الجهاز اللاإرادي (autonomic dysreflexia) سببه الأشهر انسداد القسطرة، فنفحصها فوراً."
+ },
+ "9644": {
+  "x": "Stoma swelling decreases over the first weeks to months, so the follow-up at about 3 months determines the final stoma size for a properly fitting appliance.",
+  "xa": "مراجعة الفتحة (stoma) بعد 3 شهور لتحديد مقاسها النهائي للكيس."
+ },
+ "9645": {
+  "x": "Priorities are set using the ABCs, so life-threatening problems with airway, breathing or circulation (such as active bleeding) come first, not age or admission time.",
+  "xa": "تحديد الأولوية يكون حسب ABCs."
+ },
+ "9646": {
+  "x": "Rising blood pressure and hematuria indicate worsening glomerular inflammation and fluid retention in acute glomerulonephritis and should be reported.",
+  "xa": "في التهاب الكبيبات (glomerulonephritis) نبلغ عن ارتفاع الضغط ودم في البول."
+ },
+ "9647": {
+  "x": "Alongside IV hydrocortisone and fluids, the patient in adrenal crisis needs a calm, warm environment to reduce stress and metabolic demand; activity and fluid restriction worsen the crisis.",
+  "xa": "مريض الأزمة الكظرية (adrenal crisis) يحتاج بيئة هادئة ودافئة مع العلاج."
+ },
+ "9648": {
+  "x": "Advanced HIV severely suppresses cell-mediated immunity, making tuberculosis one of the most common opportunistic infections.",
+  "xa": "مريض HIV المتقدم معرض بشدة للسل (TB)."
+ },
+ "9649": {
+  "x": "White powdery crystals on the skin are uremic frost, a sign of severe azotemia (as in hepatorenal syndrome), so BUN is the key value to check.",
+  "xa": "البلورات البيضاء على الجلد (uremic frost) تعني ارتفاع اليوريا BUN."
+ },
+ "9650": {
+  "x": "Respecting autonomy, the nurse explains available options and accepts the patient's decision; forcing treatment or ignoring the patient is inappropriate.",
+  "xa": "نشرح الخيارات ونحترم قرار المريض (autonomy)."
+ },
+ "9651": {
+  "x": "The nurse provides information about the benefits of treatment while respecting the competent patient's right to refuse.",
+  "xa": "نوضح فوائد البرنامج ونحترم رفض المريض."
+ },
+ "9652": {
+  "x": "Unequal or diminished upper-extremity pulses suggest aortic disruption or dissection compromising blood flow and need urgent attention.",
+  "xa": "اختلاف النبض بين اليدين علامة خطيرة لإصابة الشريان الأبهر (aorta)."
+ },
+ "9653": {
+  "x": "Screening and testing close household contacts is the only reliable way to detect whether the infection has spread to them.",
+  "xa": "نفحص أفراد العائلة المخالطين لمعرفة انتشار العدوى."
+ },
+ "9654": {
+  "x": "Spoon-shaped, brittle nails are koilonychia, typical of chronic iron-deficiency anemia; clubbing indicates chronic hypoxia.",
+  "xa": "الأظافر الملعقية (koilonychia) علامة فقر دم بنقص الحديد."
+ },
+ "9656": {
+  "x": "Mild fever with appendicitis is managed with (IV) fluids to maintain hydration and an antipyretic for comfort while awaiting surgery.",
+  "xa": "في الزائدة مع حرارة خفيفة نعطي سوائل وخافض حرارة."
+ },
+ "9657": {
+  "x": "Appendicitis pain classically localizes to the right lower quadrant at McBurney's point, often after starting around the umbilicus.",
+  "xa": "ألم الزائدة يكون في الربع السفلي الأيمن (RLQ)."
+ },
+ "9658": {
+  "x": "Asthma mainly obstructs expiration, so increased expiratory airflow (e.g. rising peak flow) shows improvement; accessory muscle use indicates distress.",
+  "xa": "تحسن الربو يظهر بزيادة تدفق الهواء أثناء الزفير."
+ },
+ "9659": {
+  "x": "Asthma is a chronic inflammatory disease causing reversible narrowing of the airways through bronchospasm, edema and mucus.",
+  "xa": "الربو التهاب وتضيق في الشعب الهوائية (airway inflammation)."
+ },
+ "9660": {
+  "x": "A silent chest means air movement is so limited that wheezes can no longer be heard, signalling severe obstruction and impending respiratory failure.",
+  "xa": "الصدر الصامت (silent chest) في الربو علامة خطر شديد."
+ },
+ "9661": {
+  "x": "Albuterol is a short-acting beta-2 agonist used as a rescue inhaler for acute symptoms and before exercise; it acts for only 4–6 hours.",
+  "xa": "البخاخ albuterol إسعافي (rescue) للأعراض الحادة."
+ },
+ "9663": {
+  "x": "Each unit of transfused blood adds iron that the body cannot excrete, so long-term transfusions cause iron overload (hemosiderosis), requiring chelation.",
+  "xa": "نقل الدم المتكرر يسبب تراكم الحديد (hemosiderosis)."
+ },
+ "9664": {
+  "x": "Repeated transfusions lead to secondary hemochromatosis (iron overload) damaging the heart, liver and endocrine organs.",
+  "xa": "أشهر مضاعفة لنقل الدم المتكرر هي زيادة الحديد (hemochromatosis)."
+ },
+ "9665": {
+  "x": "Frequent transfusions in thalassemia cause iron overload (hemosiderosis), which is treated with iron chelation such as deferoxamine.",
+  "xa": "مريض الثلاسيميا مع نقل دم متكرر معرض لزيادة الحديد."
+ },
+ "9666": {
+  "x": "Plasma supplies clotting factors, which can promote thrombosis such as DVT; the other options are not expected results of plasma transfusion.",
+  "xa": "البلازما فيها عوامل تخثر وقد تسبب جلطة (DVT)."
+ },
+ "9667": {
+  "x": "Colonoscopy lets the whole colon be viewed directly and biopsied, making it the best test for suspected colon cancer.",
+  "xa": "أفضل فحص لسرطان القولون هو المنظار (colonoscopy)."
+ },
+ "9668": {
+  "x": "Radiation of chest pain (to the jaw, arm or back) helps distinguish cardiac ischemia from other causes; severity alone is not enough.",
+  "xa": "انتشار ألم الصدر (radiation) مهم لتمييز ألم القلب."
+ },
+ "9670": {
+  "o": [
+   "Flat, red macules that do not contain fluid",
+   "Itchy vesicles that eventually dry and crust",
+   "Thick, scaly plaques with silver scales",
+   "Purpuric lesions that do not blanch"
+  ],
+  "x": "Chickenpox causes itchy fluid-filled vesicles that progress to crusts, with lesions in different stages at once; silvery plaques are psoriasis and non-blanching purpura suggests bleeding disorders.",
+  "xa": "جدري الماء (chickenpox) حويصلات مائية تجف وتتقشر."
+ },
+ "9671": {
+  "x": "The incubation period is the time between infection and the appearance of symptoms; the prodromal phase already has early nonspecific symptoms.",
+  "xa": "الفترة بين العدوى وظهور الأعراض هي فترة الحضانة (incubation period)."
+ },
+ "9672": {
+  "x": "Diverticula most often develop in the sigmoid colon, where intraluminal pressure is highest, explaining left lower quadrant pain.",
+  "xa": "الرتوج (diverticula) أكثر شيء في القولون السيني (sigmoid colon)."
+ },
+ "9673": {
+  "a": 3,
+  "x": "Left ventricular failure causes blood to back up into the pulmonary circulation, producing dyspnea, orthopnea and crackles of pulmonary edema; right-sided failure causes systemic edema.",
+  "xa": "الوذمة الرئوية سببها فشل البطين الأيسر (left ventricle)."
+ },
+ "9674": {
+  "q": "A patient with chronic heart failure is evaluated in the outpatient clinic. The nurse notes bilateral pedal pitting edema, abdominal distension with positive fluid wave (ascites), and prominent jugular venous distension. Which type of heart failure do these findings reflect?",
+  "x": "Peripheral edema, ascites and JVD reflect systemic venous congestion from right-sided heart failure; left-sided failure mainly causes pulmonary signs.",
+  "xa": "وذمة القدمين والاستسقاء وانتفاخ وريد الرقبة علامات فشل القلب الأيمن."
+ },
+ "9675": {
+  "x": "Blood pressure cuffs, venipuncture, IVs and tight bandages on the fistula arm can damage or clot the access, so BP is measured only on the other arm.",
+  "xa": "ذراع الناسور (AV fistula) لا يُقاس فيها الضغط ولا يُسحب منها دم."
+ },
+ "9676": {
+  "x": "The failing kidneys cannot excrete fluid, so edema and hypertension reflect hypervolemia (fluid volume excess).",
+  "xa": "مريض الكلى المزمن مع وذمة وضغط عنده زيادة سوائل (hypervolemia)."
+ },
+ "9677": {
+  "x": "Reduced kidney function leads to retention of sodium and water, so fluid overload is the most likely complication of CKD.",
+  "xa": "أشهر مضاعفة للفشل الكلوي المزمن هي زيادة السوائل (fluid overload)."
+ },
+ "9678": {
+  "x": "Cirrhosis causes portal hypertension and low albumin leading to ascites, and impaired bilirubin handling leading to jaundice.",
+  "xa": "تليف الكبد يسبب استسقاء (ascites) ويرقان (jaundice)."
+ },
+ "9679": {
+  "x": "Green salad provides dietary fiber that adds bulk to stool and relieves constipation; meat, refined pasta and dairy are low in fiber.",
+  "xa": "للإمساك ننصح بالخضار والسلطة لأنها غنية بالألياف (fiber)."
+ },
+ "9680": {
+  "x": "The green salad option contains the most fiber; meat, shrimp, pasta, chicken and white rice provide little or none.",
+  "xa": "السلطة الخضراء أعلى خيار بالألياف للإمساك."
+ },
+ "9681": {
+  "x": "Conversion symptoms are real to the patient, so the nurse acknowledges them and explores feelings and concerns rather than dismissing them.",
+  "xa": "في الاضطراب التحولي (conversion disorder) نسمح للمريض يتكلم عن مشاعره ولا ننكر أعراضه."
+ },
+ "9684": {
+  "x": "Elevating the leg promotes venous return and reduces edema and pain; massaging could dislodge the clot and a dependent position worsens swelling.",
+  "xa": "في الجلطة الوريدية نرفع الساق ولا ندلكها أبداً."
+ },
+ "9685": {
+  "x": "Anticoagulants (heparin, enoxaparin, warfarin) prevent clot extension and new clots and are the mainstay of DVT treatment.",
+  "xa": "العلاج الأساسي للجلطة الوريدية DVT هو مضادات التخثر (anticoagulants)."
+ },
+ "9686": {
+  "x": "Enoxaparin is given subcutaneously in the abdominal wall at least 5 cm from the umbilicus (the 'love handle' area), not intramuscularly.",
+  "xa": "حقنة enoxaparin تُعطى تحت الجلد في جانب البطن."
+ },
+ "9687": {
+  "x": "Daily foot inspection and well-fitting shoes help detect and prevent injuries in neuropathic feet; barefoot walking, hot soaks and cutting nails too short increase ulcer risk.",
+  "xa": "مريض السكري يفحص قدميه يومياً ويلبس حذاء مناسب."
+ }
+}
