@@ -1,0 +1,388 @@
+{
+ "10405": {
+  "x": "Gonorrhea in women is frequently asymptomatic, so infection often goes unnoticed until complications such as PID develop; it is bacterial, not viral, and rarely fatal.",
+  "xa": "السيلان (Gonorrhea) عند النساء غالباً بدون أعراض."
+ },
+ "10406": {
+  "x": "Growth is assessed by plotting weight, height and head circumference on growth charts and interpreting them as percentiles, not by a single measurement alone.",
+  "xa": "مخطط النمو يُقرأ باستخدام النسب المئوية (percentiles).",
+  "q": "How is a child's growth chart interpreted?"
+ },
+ "10407": {
+  "x": "HELLP syndrome (hemolysis, elevated liver enzymes, low platelets) is a severe variant/complication of preeclampsia.",
+  "xa": "متلازمة HELLP مرتبطة بتسمم الحمل (Preeclampsia)."
+ },
+ "10408": {
+  "x": "In HELLP syndrome the liver is swollen and fragile, so deep abdominal or liver palpation is avoided because it may cause subcapsular hematoma or hepatic rupture; BP, heart rate, reflexes and oxygen are all part of monitoring.",
+  "xa": "في HELLP نتجنب الضغط العميق على البطن/الكبد لخطر تمزق الكبد.",
+  "q": "In HELLP syndrome, which action should the nurse avoid?",
+  "o": [
+   "Deep palpation of the abdomen (liver)",
+   "BP measurement",
+   "Heart rate monitoring",
+   "Oxygen therapy"
+  ]
+ },
+ "10409": {
+  "x": "Immunosuppression in HIV makes patients highly susceptible to tuberculosis, which is the most common serious opportunistic infection in people with HIV.",
+  "xa": "مريض HIV أكثر عرضة لمرض السل (TB)."
+ },
+ "10411": {
+  "x": "Pneumonia (especially Pneumocystis pneumonia) compromises breathing and oxygenation, making it the most immediately life-threatening priority; candidiasis and herpes are less acute and TB develops more slowly.",
+  "xa": "الالتهاب الرئوي (Pneumonia) أخطر أولوية لأنه يؤثر على التنفس.",
+  "a": 1
+ },
+ "10413": {
+  "x": "Hand rubbing is done with an alcohol-based hand rub when hands are not visibly soiled; soap and water are used for handwashing.",
+  "xa": "فرك اليدين يكون بمعقم كحولي (alcohol-based)."
+ },
+ "10414": {
+  "x": "Handwashing is commonly taught as 7 steps: palm to palm, back of hands, between fingers, backs of fingers, thumbs, fingertips, and wrists.",
+  "xa": "غسل اليدين يتكون من 7 خطوات.",
+  "q": "Handwashing: how many steps?"
+ },
+ "10415": {
+  "x": "Bronchial (tracheal) breath sounds are loud, harsh and high-pitched with a longer expiration, normally heard over the trachea; vesicular sounds are soft and low-pitched.",
+  "xa": "الأصوات العالية والخشنة هي أصوات شعبية (Bronchial).",
+  "q": "Harsh, loud, high-pitched breath sounds are called:",
+  "o": [
+   "Bronchial",
+   "Vesicular",
+   "Bronchovesicular",
+   "Crackles"
+  ]
+ },
+ "10417": {
+  "x": "Hashimoto's thyroiditis is an autoimmune destruction of the thyroid and is the most common cause of hypothyroidism.",
+  "xa": "هاشيموتو يسبب قصور الغدة الدرقية (Hypothyroidism)."
+ },
+ "10418": {
+  "x": "During home visits the nurse assesses the family's learning needs and provides tailored health education; pamphlets alone are not enough.",
+  "xa": "في الزيارة المنزلية: نقيّم الاحتياج ثم نثقّف."
+ },
+ "10419": {
+  "x": "Lowering cholesterol depends on lifestyle change: a diet low in saturated fat with regular exercise; avoiding all fats is unnecessary and bed rest is harmful.",
+  "xa": "ارتفاع الكوليسترول: تعديل الغذاء ورياضة منتظمة."
+ },
+ "10420": {
+  "x": "Orthopnea is difficulty breathing when lying flat, relieved by sitting up or using several pillows, a classic heart failure sign.",
+  "xa": "ضيق النفس عند الاستلقاء واستخدام عدة وسائد = Orthopnea."
+ },
+ "10421": {
+  "x": "Evaporative heat loss occurs as amniotic fluid evaporates from wet skin, so drying the newborn immediately prevents it; a warm mattress addresses conduction and closing windows addresses convection.",
+  "xa": "لمنع فقد الحرارة بالتبخر: جفف المولود فوراً.",
+  "q": "To prevent heat loss through evaporation in a newborn, the nurse should:"
+ },
+ "10422": {
+  "x": "Evaporation is heat loss when moisture on the skin turns into vapor; direct contact is conduction, air movement is convection, and transfer to distant surfaces is radiation.",
+  "xa": "التبخر = تحوّل السائل على الجلد إلى بخار."
+ },
+ "10424": {
+  "x": "HbA1c reflects average blood glucose over the previous 2–3 months, indicating long-term glycemic control.",
+  "xa": "HbA1c يقيس السكر على المدى الطويل (2-3 أشهر)."
+ },
+ "10425": {
+  "x": "Hemorrhoids arising above the dentate line inside the anal canal are internal; those below it are external.",
+  "xa": "البواسير فوق الخط المسنن = داخلية (Internal)."
+ },
+ "10426": {
+  "x": "Hepatitis A spreads through the fecal-oral route, mainly via contaminated food, water or poor hand hygiene.",
+  "xa": "التهاب الكبد A ينتقل عن طريق البراز-الفم (fecal-oral)."
+ },
+ "10427": {
+  "x": "Hepatitis B has a long incubation period of about 1–6 months, averaging around 60–90 days, so 60 days is the best answer.",
+  "xa": "فترة حضانة التهاب الكبد B طويلة، حوالي 60 يوماً في المتوسط.",
+  "a": 3
+ },
+ "10428": {
+  "x": "In thalassemia, excessive red cell destruction and extramedullary blood formation enlarge the liver and spleen (hepatosplenomegaly).",
+  "xa": "الثلاسيميا تسبب تضخم الكبد والطحال.",
+  "q": "Which condition is most commonly associated with hepatosplenomegaly?"
+ },
+ "10429": {
+  "x": "Temporal lobe (uncal) herniation compresses cranial nerve III, producing a fixed, dilated pupil on the affected side.",
+  "xa": "انفتاق الفص الصدغي يسبب حدقة ثابتة متسعة (fixed pupil).",
+  "q": "Which sign is seen with temporal lobe (uncal) herniation?",
+  "o": [
+   "Fixed, dilated pupil",
+   "Downward eye deviation",
+   "Weak muscles of mastication",
+   "Tongue deviated to affected side"
+  ]
+ },
+ "10430": {
+  "x": "High CVP indicates fluid overload or right heart failure, shown by jugular vein distention, peripheral edema and crackles; hypotension and dry skin suggest low CVP.",
+  "xa": "ارتفاع CVP: انتفاخ وريد الرقبة (JVD) ووذمة وخرخرة."
+ },
+ "10431": {
+  "x": "Rectal biopsy confirms Hirschsprung's disease by showing absent ganglion cells in the bowel wall.",
+  "xa": "تشخيص Hirschsprung يكون بخزعة المستقيم (rectal biopsy).",
+  "q": "What is the diagnostic test for Hirschsprung's disease?"
+ },
+ "10432": {
+  "x": "Homans' sign is positive when dorsiflexion of the foot causes calf pain, suggesting DVT.",
+  "xa": "علامة Homans: ألم السمانة عند ثني القدم لأعلى (dorsiflexion).",
+  "a": 1,
+  "q": "When is Homans' sign positive?"
+ },
+ "10433": {
+  "x": "Homans' sign (calf pain on foot dorsiflexion) is a bedside screening sign for deep vein thrombosis.",
+  "xa": "علامة Homans لتقييم الجلطة الوريدية العميقة (DVT)."
+ },
+ "10434": {
+  "x": "Homans' sign is associated with deep vein thrombosis of the calf veins.",
+  "xa": "علامة Homans مرتبطة بـ DVT."
+ },
+ "10435": {
+  "x": "Homans' sign is calf pain elicited by passive dorsiflexion of the foot.",
+  "xa": "Homans = ألم السمانة مع dorsiflexion."
+ },
+ "10436": {
+  "x": "Homans' sign is a classic, though not very reliable, sign of deep vein thrombosis.",
+  "xa": "علامة Homans تدل على DVT."
+ },
+ "10437": {
+  "x": "Homans' sign is used to assess for deep vein thrombosis in the lower leg.",
+  "xa": "علامة Homans تُستخدم لتقييم DVT."
+ },
+ "10438": {
+  "x": "The examiner dorsiflexes the patient's foot; calf pain indicates a positive Homans' sign.",
+  "xa": "نثني القدم لأعلى، وإذا ظهر ألم في السمانة فهي إيجابية."
+ },
+ "10440": {
+  "x": "A vision statement describes what the organization aspires to become in the future; the mission describes its current purpose.",
+  "xa": "الرؤية (Vision) = طموحات وأهداف المستقبل."
+ },
+ "10441": {
+  "x": "Agent, host and environment are the three components of the epidemiologic triad that explains disease occurrence.",
+  "xa": "العامل والمضيف والبيئة = المثلث الوبائي (Epidemiologic triad)."
+ },
+ "10442": {
+  "x": "Vaccines must be kept in the cold chain at 2–8 °C from manufacture to administration; heat, light and freezing (for many vaccines) damage them.",
+  "xa": "اللقاحات تُحفظ بسلسلة التبريد 2-8 °C."
+ },
+ "10443": {
+  "x": "Patient satisfaction surveys are a key outcome measure for evaluating care quality from the patient's perspective.",
+  "xa": "تقييم جودة الرعاية يكون باستبيان رضا المرضى."
+ },
+ "10444": {
+  "x": "CSF contains glucose and forms a halo (ring) sign on gauze, distinguishing it from mucus or blood.",
+  "xa": "نتأكد من CSF بوجود الجلوكوز أو علامة الهالة (halo sign)."
+ },
+ "10446": {
+  "x": "Blood backflow (flashback) in the cannula hub confirms the catheter is in the vein; pain, swelling and redness suggest infiltration or phlebitis.",
+  "xa": "رجوع الدم (flashback) يؤكد أن الكانيولا داخل الوريد.",
+  "o": [
+   "Pain at site",
+   "Swelling at site",
+   "Backflow of blood",
+   "Redness"
+  ]
+ },
+ "10447": {
+  "x": "Failing kidneys cannot excrete potassium, so elevated serum potassium (with raised BUN and creatinine) indicates renal dysfunction.",
+  "xa": "ارتفاع البوتاسيوم يدل على ضعف الكلى."
+ },
+ "10448": {
+  "x": "Left-sided heart failure causes pulmonary congestion, detected by auscultating crackles in the lungs; edema, JVD and hepatomegaly are right-sided signs.",
+  "xa": "فشل القلب الأيسر: نسمع الرئة (crackles)."
+ },
+ "10449": {
+  "x": "A bed-bound patient is weighed using a hoist (lift) scale or bed scale, since they cannot stand or sit on a scale.",
+  "xa": "مريض ملازم للسرير يوزن بميزان الرافعة (hoist)."
+ },
+ "10451": {
+  "x": "A chest/abdominal X-ray is the most accurate way to confirm NG tube placement; auscultation alone is unreliable.",
+  "xa": "الأشعة (X-ray) أدق طريقة للتأكد من مكان أنبوب NG."
+ },
+ "10454": {
+  "x": "CN IX and X are tested by having the patient say \"ah\" to observe symmetric uvula/palate rise and by checking the gag reflex.",
+  "xa": "العصب IX و X: نقول \"آه\" ونفحص منعكس التقيؤ (gag reflex)."
+ },
+ "10455": {
+  "x": "Edema is assessed by inspecting for swelling and pressing the skin to check for pitting and its depth.",
+  "xa": "تقييم الوذمة بالنظر والجس (palpation)."
+ },
+ "10456": {
+  "x": "Safety for people with intellectual disability is best achieved by removing environmental hazards while allowing normal activity and social interaction.",
+  "xa": "حماية ذوي الإعاقة الذهنية: إزالة مصادر الخطر من البيئة."
+ },
+ "10457": {
+  "x": "Chemotherapy is given through a dedicated, patent IV line with PPE (chemo gloves, gown) and independent double-checking to protect patient and nurse.",
+  "xa": "العلاج الكيماوي: خط وريدي مخصص، PPE، وتحقق مزدوج."
+ },
+ "10458": {
+  "x": "An immobile patient is weighed using a hoist/lift scale, which safely suspends them without needing to stand or sit.",
+  "xa": "المريض غير القادر على الحركة يوزن بالرافعة (hoist)."
+ },
+ "10459": {
+  "x": "Hepatitis A is transmitted by the fecal-oral route through contaminated food, water or hands.",
+  "xa": "التهاب الكبد A ينتقل بطريق البراز-الفم."
+ },
+ "10460": {
+  "x": "Epinephrine for anaphylaxis is given intramuscularly, ideally in the anterolateral thigh, for rapid and reliable absorption.",
+  "xa": "الإبينفرين في الحساسية المفرطة يُعطى بالعضل (IM)."
+ },
+ "10461": {
+  "x": "Measles is highly contagious and spreads through the airborne route, requiring airborne precautions.",
+  "xa": "الحصبة تنتقل عن طريق الهواء (Airborne)."
+ },
+ "10462": {
+  "x": "Patient satisfaction surveys are a standard tool for evaluating the quality of nursing care.",
+  "xa": "جودة التمريض تُقيّم باستبيان رضا المرضى."
+ },
+ "10463": {
+  "x": "Rotavirus spreads through the fecal-oral route, especially among young children.",
+  "xa": "فيروس الروتا ينتقل بطريق البراز-الفم."
+ },
+ "10465": {
+  "x": "Protective antibodies usually develop about 7–14 days (around 2 weeks) after vaccination.",
+  "xa": "الأجسام المضادة تتكون بعد 7-14 يوماً من اللقاح."
+ },
+ "10467": {
+  "x": "Proper handwashing technique is commonly taught as 7 steps covering palms, backs, between fingers, fingertips, thumbs and wrists.",
+  "xa": "غسل اليدين 7 خطوات.",
+  "a": 1,
+  "o": [
+   "5",
+   "7",
+   "8",
+   "9"
+  ]
+ },
+ "10468": {
+  "x": "The normal umbilical cord has two arteries and one vein (AVA).",
+  "xa": "الحبل السري: وريد واحد وشريانان."
+ },
+ "10469": {
+  "x": "Agitation (restlessness, pacing, raised voice, clenched fists) is an early warning sign of possible violence.",
+  "xa": "الهياج (agitation) علامة مبكرة للعنف.",
+  "q": "Which sign makes the nurse suspect a patient may become violent?"
+ },
+ "10470": {
+  "x": "Breast self-examination is done monthly, ideally a few days after the menstrual period ends.",
+  "xa": "فحص الثدي الذاتي مرة شهرياً."
+ },
+ "10471": {
+  "x": "Breast self-examination is recommended once a month.",
+  "xa": "فحص الثدي الذاتي شهرياً."
+ },
+ "10472": {
+  "x": "BSE is done monthly a few days after menstruation, when breasts are least tender and swollen.",
+  "xa": "فحص الثدي شهرياً بعد الدورة بأيام."
+ },
+ "10474": {
+  "x": "Otic drops are instilled into the ear canal; \"otic\" refers to the ear.",
+  "xa": "قطرة Otic تُوضع في الأذن."
+ },
+ "10475": {
+  "x": "IV methylprednisolone gives the fastest effect in acute conditions because it enters the circulation directly.",
+  "xa": "للمفعول السريع: الميثيل بريدنيزولون بالوريد (IV)."
+ },
+ "10476": {
+  "x": "Direct pressure over the wound is the first and most effective way to control external bleeding; elevation is an adjunct.",
+  "xa": "وقف النزيف الخارجي: الضغط المباشر."
+ },
+ "10477": {
+  "x": "The umbilical cord stump is kept clean and dry and left uncovered to promote drying and separation and reduce infection.",
+  "xa": "السرة تبقى نظيفة وجافة."
+ },
+ "10479": {
+  "x": "In adults the pinna is pulled upward and back to straighten the ear canal; in children under 3 it is pulled down and back.",
+  "xa": "قطرة الأذن للبالغ: اسحب الصيوان لأعلى وللخلف."
+ },
+ "10481": {
+  "x": "Blood flashback in the cannula chamber confirms correct venous placement.",
+  "xa": "رجوع الدم (flashback) يؤكد مكان الكانيولا.",
+  "q": "How to confirm correct placement of IV cannula?",
+  "o": [
+   "Patient says it feels okay",
+   "Visible on skin",
+   "Blood flashback",
+   "Tape only"
+  ]
+ },
+ "10482": {
+  "x": "Meconium aspiration is confirmed by chest X-ray showing patchy infiltrates and hyperinflation, together with history of meconium-stained fluid.",
+  "xa": "تشخيص شفط العقي بأشعة الصدر (Chest X-ray).",
+  "o": [
+   "Blood test",
+   "Chest X-ray",
+   "Ultrasound",
+   "CT scan"
+  ]
+ },
+ "10483": {
+  "x": "NG tube length is measured from the tip of the nose to the earlobe and then down to the xiphoid process (NEX).",
+  "xa": "قياس أنبوب NG: الأنف ← شحمة الأذن ← الزائدة الخنجرية (NEX)."
+ },
+ "10485": {
+  "x": "Hand hygiene is the single most effective measure to prevent hospital-acquired infections.",
+  "xa": "غسل اليدين أهم طريقة لمنع عدوى المستشفى."
+ },
+ "10486": {
+  "x": "Handwashing is the most important measure to prevent nosocomial infections; PPE alone is not enough.",
+  "xa": "غسل اليدين يمنع العدوى المكتسبة بالمستشفى."
+ },
+ "10487": {
+  "x": "Pressure-redistributing surfaces like air mattresses, with regular repositioning, prevent pressure ulcers; massaging bony areas causes tissue damage.",
+  "xa": "الوقاية من قرح الفراش: مرتبة هوائية وتغيير الوضعية."
+ },
+ "10488": {
+  "x": "Diabetic retinopathy is prevented by good glycemic control, blood pressure control and regular (annual) dilated eye exams.",
+  "xa": "الوقاية من اعتلال الشبكية: كل ما سبق."
+ },
+ "10489": {
+  "x": "Transfusion errors are reduced by two-person verification of patient identity and accurate labeling at the bedside.",
+  "xa": "تقليل أخطاء نقل الدم: تحقق مزدوج من الهوية والملصق."
+ },
+ "10490": {
+  "x": "A heavy patient should be moved with a mechanical lift (hoist) to protect both patient and staff; manual lifting risks injury.",
+  "xa": "المريض الثقيل يُنقل بالرافعة الميكانيكية (hoist).",
+  "q": "How should a heavy patient be transferred from bed to wheelchair for X-ray?",
+  "o": [
+   "Manual lifting",
+   "Mechanical lift (hoist)",
+   "Slide board",
+   "Gait belt"
+  ]
+ },
+ "10491": {
+  "x": "Moist lips and mucous membranes indicate adequate hydration; a dry tongue suggests dehydration.",
+  "xa": "الشفاه الرطبة تدل على ترطيب جيد.",
+  "q": "Which finding indicates adequate hydration?"
+ },
+ "10492": {
+  "x": "Autonomic dysreflexia is triggered by stimuli below the injury such as bladder distension, bowel impaction and sexual stimulation, so these should be avoided or managed.",
+  "xa": "خلل الانعكاس الذاتي يُثار بالتحفيز الجنسي وامتلاء المثانة والإمساك.",
+  "q": "Autonomic dysreflexia: which trigger should be avoided?"
+ },
+ "10493": {
+  "x": "Hypercoagulability promotes venous clot formation, most commonly deep vein thrombosis (part of Virchow's triad).",
+  "xa": "فرط التخثر يؤدي غالباً إلى DVT."
+ },
+ "10494": {
+  "x": "Persistent severe vomiting in hyperemesis gravidarum causes dehydration and electrolyte imbalance.",
+  "xa": "القيء الحملي الشديد يسبب الجفاف."
+ },
+ "10496": {
+  "x": "Hyperkalemia is treated with calcium gluconate to protect the heart, insulin with glucose to shift potassium into cells, and dialysis or binders to remove it.",
+  "xa": "علاج ارتفاع البوتاسيوم: Calcium gluconate وInsulin مع Glucose وغسيل كلى."
+ },
+ "10498": {
+  "x": "Excess thyroid hormone raises metabolism, causing weight loss, nervousness, tachycardia and heat intolerance.",
+  "xa": "فرط الغدة: نقص الوزن والعصبية."
+ },
+ "10501": {
+  "x": "Hyperthyroidism produces weight loss, tachycardia, heat intolerance and nervousness due to increased metabolic rate.",
+  "xa": "فرط الغدة: نقص وزن، تسارع القلب، عدم تحمل الحرارة."
+ },
+ "10502": {
+  "x": "Hypokalemia is treated with potassium replacement orally or IV (diluted, never IV push).",
+  "xa": "علاج نقص البوتاسيوم: تعويض البوتاسيوم."
+ },
+ "10503": {
+  "x": "Severe symptomatic hyponatremia is corrected cautiously with hypertonic saline (3% NaCl); hypotonic fluids or D5W would worsen it.",
+  "xa": "نقص الصوديوم الشديد: محلول Hypertonic (3% saline)."
+ }
+}

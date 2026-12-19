@@ -1,0 +1,373 @@
+{
+ "10302": {
+  "x": "During a seizure the priority is protecting the patient from injury by clearing the area and cushioning the head; restraining or inserting objects can cause harm.",
+  "xa": "أثناء نوبة الصرع (seizure) أهم شيء توفير بيئة آمنة للمريض."
+ },
+ "10304": {
+  "x": "Nothing should be placed in the mouth during a seizure because it can break teeth, injure the mouth or block the airway; the other actions are correct seizure care.",
+  "xa": "لا تضع أي شيء في فم المريض أثناء التشنج."
+ },
+ "10305": {
+  "x": "Sickle cell crisis is treated with aggressive hydration (plus oxygen and pain control) to increase circulating volume and reduce sickling and vaso-occlusion.",
+  "xa": "في أزمة الأنيميا المنجلية نعطي سوائل كثيرة لزيادة حجم الدم وتقليل التجلط."
+ },
+ "10306": {
+  "x": "The bulbourethral (Cowper's) glands secrete clear, alkaline pre-ejaculatory fluid that lubricates and neutralizes the urethra; the prostate and seminal vesicles contribute to semen itself.",
+  "xa": "سائل ما قبل القذف تفرزه غدد كوبر (Cowper's glands)."
+ },
+ "10307": {
+  "x": "Rovsing's sign is pain felt in the right lower quadrant when the left lower quadrant is pressed, suggesting appendicitis.",
+  "xa": "الضغط على اليسار يسبب ألم في اليمين = علامة روفسنج (Rovsing's sign)."
+ },
+ "10308": {
+  "x": "Referred RLQ pain on LLQ palpation is Rovsing's sign; Murphy's sign relates to the gallbladder, while psoas and obturator signs use hip movements.",
+  "xa": "ألم في الجهة اليمنى عند الضغط على اليسار يسمى Rovsing sign ويدل على التهاب الزائدة."
+ },
+ "10309": {
+  "x": "On admission the nurse introduces themself and orients the patient to the unit and services to reduce anxiety and build trust; medications are never given before assessment.",
+  "xa": "عند الدخول للمستشفى عرّف بنفسك واشرح خدمات القسم للمريض."
+ },
+ "10310": {
+  "x": "The ascending colon runs from the cecum up the right side of the abdomen to the hepatic flexure beneath the liver.",
+  "xa": "القولون الصاعد (Ascending colon) يبدأ من الأعور ويصعد على الجهة اليمنى حتى الكبد."
+ },
+ "10311": {
+  "x": "The confrontation test compares the patient's peripheral visual fields with the examiner's; Snellen tests distance acuity, Rinne tests hearing and Romberg tests balance.",
+  "xa": "فحص المجال البصري الجانبي يتم باختبار المواجهة (Confrontation test)."
+ },
+ "10312": {
+  "x": "A private, supportive message invites the silent participant to contribute without embarrassing them; removing, ignoring or forcing them is unprofessional.",
+  "xa": "المشارك الصامت نشجعه برسالة خاصة بلطف."
+ },
+ "10313": {
+  "x": "Eyes are cleaned from the inner canthus to the outer canthus so debris is moved away from the tear duct, using a clean part of the cloth for each eye.",
+  "xa": "تنظيف العين يكون من الداخل للخارج (inner to outer canthus)."
+ },
+ "10314": {
+  "x": "Any sign of a transfusion reaction, including a rash, requires stopping the transfusion immediately before any other action.",
+  "xa": "أي تفاعل أثناء نقل الدم: أوقف النقل فوراً."
+ },
+ "10315": {
+  "x": "Low back (flank) pain with tachycardia during a transfusion indicates an acute hemolytic reaction from ABO incompatibility, a medical emergency.",
+  "xa": "ألم أسفل الظهر وتسارع القلب أثناء نقل الدم = تفاعل انحلالي حاد (acute hemolytic)."
+ },
+ "10318": {
+  "x": "Sharing patient information inappropriately or with people not involved in care is a breach of confidentiality, even during handover.",
+  "xa": "إفشاء معلومات المريض لغير المعنيين يعتبر خرق للسرية (breach of confidentiality).",
+  "q": "During handover at the end of the shift, a nurse discloses patient information inappropriately. What is this considered?"
+ },
+ "10319": {
+  "x": "Effective handover needs a quiet setting and an attentive receiver, so moving to a calm area and giving a clear report prevents errors.",
+  "xa": "التسليم يكون في مكان هادئ وبتقرير واضح لمنع الأخطاء."
+ },
+ "10320": {
+  "x": "In the first three months head circumference grows about 2 cm per month, slowing to about 1 cm per month from 4 to 6 months.",
+  "xa": "محيط رأس الرضيع يزيد حوالي 2 سم كل شهر في أول 3 شهور."
+ },
+ "10321": {
+  "x": "Vesicular sounds are soft, low-pitched and heard over peripheral lung fields, with inspiration longer than expiration; bronchial sounds are loud and high-pitched over the trachea.",
+  "xa": "الصوت الحويصلي (Vesicular) ناعم ومنخفض ويُسمع في أطراف الرئة."
+ },
+ "10322": {
+  "x": "Passive ROM should stop at the point of resistance or pain, because forcing the joint can injure muscles, ligaments or the joint itself.",
+  "xa": "في تمارين الحركة السلبية توقف عند الشعور بمقاومة ولا تجبر المفصل."
+ },
+ "10325": {
+  "x": "The infant's eyes must be shielded during phototherapy to protect the retina; the skin should be exposed as much as possible for the light to work.",
+  "xa": "أثناء العلاج الضوئي (phototherapy) لازم نغطي عيون الطفل."
+ },
+ "10327": {
+  "x": "A contaminated mask no longer protects and must be replaced right away; adding another mask over it does not remove the contamination.",
+  "xa": "إذا تلوثت الكمامة غيّرها فوراً."
+ },
+ "10328": {
+  "x": "Calmly and seriously explaining the suggestion keeps the discussion professional and addresses the issue without escalating or giving up.",
+  "xa": "الرد على السخرية يكون بهدوء واحترافية وشرح الفكرة."
+ },
+ "10329": {
+  "x": "Disagreements with the physician are best discussed privately and respectfully, which keeps patient care in focus and avoids conflict in front of others.",
+  "xa": "عند الاختلاف مع الطبيب ناقشه على انفراد بعد الجولة."
+ },
+ "10330": {
+  "x": "Coughing, cyanosis and inability to speak mean the tube has entered the airway, so it must be pulled back to the pharynx at once.",
+  "xa": "السعال والازرقاق أثناء إدخال أنبوب المعدة (NG tube) يعني دخوله للقصبة الهوائية، اسحبه فوراً."
+ },
+ "10331": {
+  "x": "For a suspected transfusion reaction, stop the blood, keep the IV open with normal saline using new tubing, and notify the physician.",
+  "xa": "عند تفاعل نقل الدم: أوقف الدم، شغّل محلول ملحي (normal saline)، وبلغ الطبيب."
+ },
+ "10332": {
+  "x": "Locking the wheels of the bed and stretcher prevents them from moving apart and causing a fall during transfer.",
+  "xa": "قبل نقل المريض من السرير للنقالة اقفل العجلات."
+ },
+ "10333": {
+  "x": "Bright red blood in urine (gross hematuria) may indicate active bleeding and must be reported right away; the other findings are less urgent.",
+  "xa": "وجود دم أحمر فاتح في البول يجب التبليغ عنه فوراً."
+ },
+ "10334": {
+  "x": "In the incubation stage the pathogen is multiplying but the person has no signs or symptoms yet; the prodromal stage brings vague early symptoms.",
+  "xa": "مرحلة الحضانة (Incubation) لا توجد فيها أعراض رغم وجود العدوى."
+ },
+ "10335": {
+  "x": "A subclinical stage means disease changes are present but no symptoms have appeared yet.",
+  "xa": "المرحلة تحت السريرية (subclinical) فيها مرض بدون أعراض."
+ },
+ "10337": {
+  "x": "4+ is the deepest pitting edema (about 8 mm) and takes the longest to rebound; 1+ is the shallowest.",
+  "xa": "أعمق درجة للوذمة (edema) هي 4+.",
+  "q": "Which grade of pitting edema indicates the deepest indentation in the limbs?"
+ },
+ "10338": {
+  "x": "Grade 3+ pitting edema shows a deep indentation (about 6 mm) that rebounds slowly.",
+  "xa": "الوذمة درجة 3 فيها انغماس عميق."
+ },
+ "10341": {
+  "x": "Frequent voiding of small amounts (overflow) with a distended lower abdomen suggests urinary retention; 35 mL/hr is an acceptable output.",
+  "xa": "التبول المتكرر بكميات قليلة مع انتفاخ أسفل البطن يدل على احتباس البول (urinary retention)."
+ },
+ "10342": {
+  "x": "Sensory decline (vision, hearing, taste, touch) is the most common age-related problem; the options limited to vision or hearing only are too narrow.",
+  "xa": "كبار السن أكثر مشكلة عندهم ضعف الحواس (sensory)."
+ },
+ "10343": {
+  "x": "High T3 and T4 levels mean the thyroid is overactive, which is hyperthyroidism.",
+  "xa": "ارتفاع T3 وT4 يعني فرط نشاط الغدة الدرقية (Hyperthyroidism)."
+ },
+ "10344": {
+  "x": "A cohort study selects participants by exposure status and follows them for outcomes; case-control studies select by outcome.",
+  "xa": "دراسة الأتراب (Cohort) تختار المشاركين حسب التعرض."
+ },
+ "10346": {
+  "x": "Formative evaluation is done while a program is running to improve it; summative evaluation judges results at the end.",
+  "xa": "التقييم التكويني (Formative) يكون أثناء البرنامج لتحسينه."
+ },
+ "10347": {
+  "x": "Evaluating the first of three sessions while the program is still ongoing is formative evaluation, used to improve the remaining sessions.",
+  "xa": "تقييم الجلسة الأولى من ثلاث جلسات هو تقييم تكويني (Formative).",
+  "a": 3,
+  "q": "Evaluation of the first session out of three sessions is which type of evaluation?"
+ },
+ "10348": {
+  "x": "Evaporation is heat loss when moisture on the skin turns to vapor, such as a wet newborn after birth, so drying the baby immediately is essential.",
+  "xa": "فقدان الحرارة بالتبخر يحدث عندما يجف الماء من جلد المولود، لذا جففه فوراً."
+ },
+ "10349": {
+  "x": "Daily counts of affected, critical and recovered cases are statistical data that belong in nursing reports, not in individual patients' nursing notes.",
+  "xa": "إحصائيات الحالات اليومية تسجل في تقارير التمريض (Nursing reports).",
+  "a": 2,
+  "q": "The hospital receives many coronavirus cases daily and must record the numbers of affected, critical and recovered patients. Where should these data be recorded?",
+  "o": [
+   "Medication record",
+   "Nursing notes",
+   "Nursing reports",
+   "Performance appraisal"
+  ]
+ },
+ "10351": {
+  "x": "Ordering a test for every patient regardless of indication is overuse, giving care whose risks or costs outweigh its benefit; misuse refers to errors in appropriate care.",
+  "xa": "طلب فحص لكل مريض بدون داعي يسمى الإفراط في الاستخدام (Overuse).",
+  "a": 0
+ },
+ "10352": {
+  "x": "External cephalic version is usually attempted at 36–37 weeks, when the fetus is term-ready but there is still room to turn it.",
+  "xa": "تدوير الجنين من الخارج (ECV) يتم عادة في 36-37 أسبوع."
+ },
+ "10354": {
+  "x": "Eye drops are placed into the lower conjunctival sac, not directly on the cornea, to avoid injury and discomfort.",
+  "xa": "قطرة العين توضع في الكيس الملتحمي السفلي (conjunctival sac)."
+ },
+ "10357": {
+  "x": "Failure to thrive is defined by poor weight gain or growth below expected for age.",
+  "xa": "فشل النمو (Failure to thrive) يعني ضعف زيادة الوزن."
+ },
+ "10358": {
+  "x": "A competent patient's own decision about DNR overrides the family's wishes, based on autonomy.",
+  "xa": "قرار المريض الواعي بخصوص DNR يُقدّم على رأي العائلة.",
+  "q": "The family agrees to a DNR order, but the patient refuses. Whose decision is followed?"
+ },
+ "10359": {
+  "x": "A competent adult has the right to make their own resuscitation decision, so the patient's refusal of DNR must be followed.",
+  "xa": "نتبع رغبة المريض وليس العائلة في قرار DNR."
+ },
+ "10360": {
+  "x": "Without the patient's consent the nurse must not share information and should politely explain this to the family; limited disclosure or showing records breaches confidentiality.",
+  "xa": "لا تعطي معلومات المريض لعائلته بدون موافقته.",
+  "o": [
+   "Give limited info",
+   "Ignore them",
+   "Explain that information cannot be shared without the patient's consent",
+   "Show records"
+  ]
+ },
+ "10361": {
+  "x": "Clearly explaining the care plan and listening to concerns builds trust and resolves dissatisfaction; dismissing or redirecting them does not.",
+  "xa": "إذا كانت العائلة غير راضية اشرح لهم خطة الرعاية بوضوح."
+ },
+ "10362": {
+  "x": "Patient information is shared with family only after obtaining the patient's permission, protecting confidentiality.",
+  "xa": "خذ إذن المريض قبل إعطاء معلومات لعائلته."
+ },
+ "10363": {
+  "x": "Unauthorized family members should be politely refused and referred to the authorized provider; asking the patient in front of them places pressure on the patient.",
+  "xa": "الأقارب غير المصرح لهم نعتذر منهم ونحولهم للشخص المخول."
+ },
+ "10366": {
+  "x": "Chills, fever, dyspnea and flank pain signal an acute hemolytic reaction, so the transfusion is stopped immediately and the blood tubing disconnected at the hub.",
+  "xa": "أعراض التفاعل الانحلالي: أوقف نقل الدم فوراً وافصل الأنبوب."
+ },
+ "10368": {
+  "x": "Scene safety is checked first so the rescuer does not become a second victim, then responsiveness and breathing are assessed.",
+  "xa": "أول خطوة عند الوصول للمصاب: تأكد أن المكان آمن."
+ },
+ "10371": {
+  "x": "When a patient's condition changes, the nurse first assesses, starting with vital signs, before taking other actions.",
+  "xa": "عند تغير حالة المريض أولاً افحص العلامات الحيوية."
+ },
+ "10372": {
+  "x": "Before inserting an IV cannula the nurse verifies the physician's order, then explains the procedure and prepares equipment.",
+  "xa": "قبل تركيب الكانيولا تأكد من أمر الطبيب."
+ },
+ "10373": {
+  "x": "Checking the physician's order is the first step to make sure the IV is indicated and correct before preparing anything.",
+  "xa": "أول خطوة قبل تركيب الكانيولا هي مراجعة أمر الطبيب."
+ },
+ "10374": {
+  "x": "A case study begins by identifying and defining the case to be studied, followed by data collection and analysis.",
+  "xa": "أول خطوة في دراسة الحالة تحديد الحالة."
+ },
+ "10375": {
+  "x": "Physical examination starts with inspection, followed by palpation, percussion and auscultation (the abdomen is the exception, with auscultation before palpation).",
+  "xa": "أول خطوة في الفحص السريري هي النظر (Inspection)."
+ },
+ "10376": {
+  "x": "Evidence-based practice starts with Ask: forming a clinical question (e.g., PICO), then Acquire, Appraise, Apply and Assess.",
+  "xa": "أول خطوة في الممارسة المبنية على الدليل (EBP) هي صياغة السؤال (Ask)."
+ },
+ "10377": {
+  "x": "The first step before preparing any IV solution is verifying the physician's order for the right fluid, rate and patient; the other steps follow.",
+  "xa": "قبل تحضير المحلول الوريدي تأكد من أمر الطبيب.",
+  "a": 0,
+  "o": [
+   "Verify the physician's order",
+   "Ask permission from patient or family",
+   "Check infusion pump",
+   "Check vitals"
+  ]
+ },
+ "10378": {
+  "x": "Back pain, flushing and chills soon after starting blood suggest a hemolytic reaction, so the transfusion is stopped at once.",
+  "xa": "ألم الظهر والقشعريرة بعد بدء نقل الدم: أوقف النقل فوراً."
+ },
+ "10379": {
+  "x": "After stopping the blood, the nurse keeps the vein open with normal saline using new tubing, then assesses vital signs and notifies the physician.",
+  "xa": "بعد إيقاف الدم شغّل محلول ملحي (normal saline) للحفاظ على الوريد.",
+  "o": [
+   "Check the vital signs",
+   "Inform the doctor",
+   "Run normal saline",
+   "Restart the transfusion slowly"
+  ]
+ },
+ "10380": {
+  "x": "50 mL four times daily is 200 mL, and 1400 − 200 = 1200 mL remaining.",
+  "xa": "50 مل × 4 = 200 مل، و1400 − 200 = 1200 مل.",
+  "q": "Fluid calculation: the patient needs 1400 mL per day and takes 50 mL QID with medications. Subtracting this, how much fluid remains?"
+ },
+ "10381": {
+  "x": "Flumazenil reverses benzodiazepines and can precipitate seizures, especially in long-term benzodiazepine users or after mixed overdoses.",
+  "xa": "الفلومازينيل (Flumazenil) قد يسبب تشنجات."
+ },
+ "10382": {
+  "x": "Folic acid deficiency in early pregnancy is linked to neural tube defects such as spina bifida, which is why supplementation is started before conception.",
+  "xa": "نقص حمض الفوليك في الحمل يسبب عيوب الأنبوب العصبي (neural tube defects).",
+  "q": "Folate deficiency during pregnancy is associated with:"
+ },
+ "10383": {
+  "x": "After a seizure the priority is keeping the airway open, usually by placing the patient on their side; oral fluids are unsafe until fully alert.",
+  "xa": "بعد نوبة الصرع الأولوية للحفاظ على مجرى الهواء."
+ },
+ "10384": {
+  "x": "A raised toilet seat prevents hip flexion beyond 90 degrees, reducing the risk of prosthesis dislocation; crossing legs and deep flexion must be avoided.",
+  "xa": "بعد تبديل مفصل الورك استخدم كرسي حمام مرتفع."
+ },
+ "10386": {
+  "x": "IM injections are given at a 90-degree angle so the medication reaches the muscle; needle length varies with site and patient size, and massage is avoided only with certain drugs.",
+  "xa": "الإبرة العضلية (IM) تعطى بزاوية 90 درجة.",
+  "a": 3,
+  "q": "For an IM injection, what is important?"
+ },
+ "10387": {
+  "x": "MERS is a zoonotic coronavirus acquired from dromedary camels, then spreading between people mainly through respiratory droplets and contact.",
+  "xa": "فيروس كورونا ميرس (MERS) ينتقل من الجمال ثم عن طريق الجهاز التنفسي."
+ },
+ "10388": {
+  "x": "TPN has a high dextrose content, so blood glucose must be monitored closely to detect hyperglycemia (and hypoglycemia if stopped abruptly).",
+  "xa": "مع التغذية الوريدية (TPN) راقب مستوى السكر."
+ },
+ "10389": {
+  "x": "Pharyngeal diphtheria spreads by droplets, so a mask is the essential PPE along with standard precautions.",
+  "xa": "الدفتيريا تنتقل بالرذاذ (Droplet) فيجب لبس الكمامة."
+ },
+ "10390": {
+  "x": "Edema from fluid overload is managed by restricting fluids (and sodium); increasing fluid or salt worsens it.",
+  "xa": "مع الوذمة (edema) نقلل السوائل."
+ },
+ "10391": {
+  "x": "An upright high Fowler's position lets the diaphragm descend and improves lung expansion in pleural effusion; supine and Trendelenburg worsen breathing.",
+  "xa": "مريض الانصباب الجنبي (pleural effusion) يجلس بوضعية فاولر العالية.",
+  "a": 0,
+  "o": [
+   "Position upright in high Fowler's position",
+   "Place flat in the supine position",
+   "Trendelenburg position",
+   "Restrict all movement"
+  ]
+ },
+ "10392": {
+  "x": "Corticosteroids like dexamethasone reduce vasogenic cerebral edema around tumors and inflammation; mannitol is used mainly for acute raised ICP.",
+  "xa": "الديكساميثازون (Dexamethasone) هو علاج وذمة الدماغ الناتجة عن الأورام."
+ },
+ "10395": {
+  "x": "Voiding right after intercourse flushes bacteria from the urethra and is a key measure for preventing recurrent UTIs, alongside good hydration and front-to-back wiping.",
+  "xa": "التبول بعد الجماع مباشرة يقلل تكرار التهاب المسالك البولية."
+ },
+ "10396": {
+  "x": "A professional medical interpreter ensures accurate, confidential communication; family members and online translation may cause errors.",
+  "xa": "مع المريض الأجنبي استخدم مترجم طبي محترف."
+ },
+ "10397": {
+  "x": "A fourth-degree tear extends through the anal sphincter into the rectal mucosa; a third-degree tear involves the sphincter only.",
+  "xa": "التمزق من الدرجة الرابعة يصل إلى الغشاء المخاطي للمستقيم."
+ },
+ "10398": {
+  "x": "Frozen vaccines (e.g., varicella, MMRV) are stored between −15°C and −25°C, while most other vaccines are refrigerated at 2–8°C.",
+  "xa": "اللقاحات المجمدة تحفظ بين −15 و−25 درجة مئوية.",
+  "q": "What is the freezer storage temperature for frozen vaccines?",
+  "o": [
+   "−15°C to −25°C",
+   "0°C to 5°C",
+   "10°C to 15°C",
+   "Room temperature"
+  ]
+ },
+ "10399": {
+  "x": "Frequent swallowing during epistaxis suggests blood is draining down the back of the throat, meaning bleeding continues.",
+  "xa": "كثرة البلع مع نزيف الأنف تعني أن المريض يبلع الدم."
+ },
+ "10401": {
+  "x": "A fruity (acetone) breath odor comes from ketones and is typical of diabetic ketoacidosis.",
+  "xa": "رائحة الفم الفاكهية تدل على الحماض الكيتوني السكري (DKA)."
+ },
+ "10402": {
+  "x": "Functional nursing divides work by tasks, such as one nurse giving all medications and another taking vital signs.",
+  "xa": "التمريض الوظيفي (Functional nursing) يعني توزيع المهام على الممرضين."
+ },
+ "10403": {
+  "x": "Functional nursing is a task-based model in which each nurse performs specific tasks for many patients rather than total care.",
+  "xa": "التمريض الوظيفي يعني تقسيم العمل حسب المهام."
+ },
+ "10404": {
+  "x": "Gastritis typically causes epigastric pain or burning with nausea; RLQ pain suggests appendicitis and projectile vomiting suggests pyloric stenosis.",
+  "xa": "التهاب المعدة (Gastritis) يسبب ألم أعلى البطن وغثيان."
+ }
+}

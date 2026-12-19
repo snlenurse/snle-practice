@@ -1,0 +1,393 @@
+{
+ "10625": {
+  "x": "Asking the family to choose one spokesperson keeps information consistent, protects privacy and saves nursing time.",
+  "xa": "يُطلب من العائلة اختيار شخص واحد متحدث باسمهم لتلقي المعلومات."
+ },
+ "10627": {
+  "x": "Maternal deprivation covers any lack of adequate mothering: loss of the mother, separation from her, or a neglectful/abusive mother.",
+  "xa": "الحرمان الأمومي (Maternal deprivation) يشمل فقد الأم أو الانفصال عنها أو إهمالها."
+ },
+ "10633": {
+  "x": "Meconium is the newborn's first stool: thick, sticky and greenish-black, passed within the first 24-48 hours.",
+  "xa": "العقي (Meconium) براز أول، لزج ولونه أخضر مسود."
+ },
+ "10634": {
+  "x": "Meconium is a black or dark green, tarry, sticky stool; yellow seedy stool appears later with milk feeding.",
+  "xa": "العقي براز لزج أسود أو أخضر غامق."
+ },
+ "10637": {
+  "x": "Meningeal irritation commonly causes photophobia (sensitivity to light), so the room should be kept dim.",
+  "xa": "مريض التهاب السحايا يتحسس من الضوء (photophobia)."
+ },
+ "10638": {
+  "x": "Frequent neurological assessment (LOC, pupils, signs of raised ICP) is the key nursing action in meningitis; antibiotics must not be stopped.",
+  "xa": "أهم شيء في التهاب السحايا مراقبة الحالة العصبية باستمرار."
+ },
+ "10639": {
+  "x": "S. pneumoniae, H. influenzae and N. meningitidis are classic causes of bacterial meningitis; C. difficile causes colitis, not meningitis.",
+  "xa": "بكتيريا C. difficile تسبب التهاب القولون وليس التهاب السحايا.",
+  "q": "Which of the following has NOT been linked to meningitis?",
+  "o": [
+   "S. pneumoniae",
+   "H. influenzae",
+   "N. meningitidis",
+   "C. difficile"
+  ]
+ },
+ "10641": {
+  "x": "Methergine (methylergonovine) contracts the uterus and is used to control postpartum hemorrhage; it is avoided in hypertension.",
+  "xa": "الميثرجين (Methergine) يقلص الرحم لعلاج نزيف ما بعد الولادة."
+ },
+ "10642": {
+  "x": "SBAR (Situation, Background, Assessment, Recommendation) gives a structured, standardized handover that reduces communication errors.",
+  "xa": "طريقة SBAR تنظم تسليم المريض وتقلل الأخطاء."
+ },
+ "10643": {
+  "x": "Metoclopramide is most often given orally (it can also be given IV/IM); intrathecal, intra-arterial and topical routes are not used.",
+  "xa": "الميتوكلوبراميد (Metoclopramide) يُعطى غالباً عن طريق الفم."
+ },
+ "10644": {
+  "x": "People with mild intellectual disability can learn self-care and daily skills but still need some guidance and support.",
+  "xa": "الإعاقة الذهنية البسيطة: يتعلم المهارات اليومية لكن يحتاج بعض المساعدة."
+ },
+ "10645": {
+  "x": "Sending lab results electronically over distance is a form of telehealth/telecommunication, the broad term for remote health services.",
+  "xa": "إرسال نتائج المختبر عن بعد يسمى Telehealth."
+ },
+ "10652": {
+  "x": "Friction (mechanical rubbing of all hand surfaces) is the most important factor in removing microorganisms during handwashing.",
+  "xa": "أهم عامل في غسل اليدين هو الفرك (friction).",
+  "q": "Most important factor in handwashing:",
+  "o": [
+   "Friction",
+   "Time",
+   "Type of soap",
+   "Water temperature"
+  ]
+ },
+ "10654": {
+  "x": "Severe bleeding, mainly postpartum hemorrhage, is the leading cause of maternal death worldwide.",
+  "xa": "أكثر سبب لوفيات الأمهات هو النزيف الشديد."
+ },
+ "10656": {
+  "x": "Exertional dyspnea is the most prominent and disabling symptom of COPD, caused by airflow limitation and air trapping.",
+  "xa": "أبرز عرض في COPD هو ضيق النفس مع المجهود."
+ },
+ "10657": {
+  "x": "Hepatitis (especially hepatitis B) is the most significant blood-borne infection in healthcare because it is far more transmissible after needlestick than HIV; TB and influenza are airborne/droplet.",
+  "xa": "التهاب الكبد B هو أهم مرض ينتقل بالدم للعاملين الصحيين.",
+  "q": "Most significant blood-borne disease:",
+  "o": [
+   "HIV",
+   "Tuberculosis",
+   "Hepatitis",
+   "Influenza"
+  ]
+ },
+ "10658": {
+  "x": "CK-MB rises within 3-6 hours of MI and peaks at about 12-24 hours, making it the most significant of these early markers; LDH rises late and ECG changes are not lab tests.",
+  "xa": "إنزيم CK-MB يرتفع مبكراً في الجلطة القلبية خلال أول 12 ساعة.",
+  "q": "Most significant lab test to diagnose MI within the first 12 hours:",
+  "o": [
+   "LDH",
+   "CK-MB",
+   "ESR",
+   "Serum albumin"
+  ]
+ },
+ "10660": {
+  "x": "In acute grief, staying with the mother and offering silent presence respects her wish not to talk while giving support.",
+  "xa": "نبقى مع الأم المصدومة بدون إجبارها على الكلام."
+ },
+ "10661": {
+  "x": "Patients with cognitive impairment may not self-report reliably, so a behavioral pain scale or simple FACES scale is used.",
+  "xa": "مريض ضعف الإدراك نقيم ألمه بمقياس سلوكي أو مقياس الوجوه (FACES)."
+ },
+ "10662": {
+  "x": "Good hand hygiene and avoiding contact when the daughter is sick are the most effective ways to protect an immunocompromised person.",
+  "xa": "أفضل وقاية لمريض نقص المناعة غسل اليدين وتجنب المخالطة عند المرض.",
+  "o": [
+   "Daughter should wash hands and avoid contact with mother when sick",
+   "Wear mask always",
+   "Stay away from mother completely",
+   "Disinfect everything"
+  ]
+ },
+ "10663": {
+  "x": "The nurse respects autonomy and educates the mother about vaccine benefits and risks; forcing or ignoring is inappropriate.",
+  "xa": "إذا رفضت الأم التطعيم نثقفها عن فوائده."
+ },
+ "10664": {
+  "x": "Mottled skin is a sign of poor peripheral perfusion, as seen in shock or approaching death.",
+  "xa": "تبقع الجلد (mottling) يدل على ضعف التروية الطرفية."
+ },
+ "10665": {
+  "x": "Members from different cultures can work well together when they follow the same professional standards and guidelines, despite differing beliefs.",
+  "xa": "الفريق متعدد الثقافات يجمعه الالتزام بنفس الإرشادات المهنية."
+ },
+ "10667": {
+  "x": "Myopia (nearsightedness) means distant objects look blurred because light focuses in front of the retina.",
+  "xa": "قصر النظر (Myopia): صعوبة رؤية الأشياء البعيدة."
+ },
+ "10668": {
+  "x": "A myopic (nearsighted) person sees near objects clearly but distant objects are blurred.",
+  "xa": "مريض قصر النظر يرى القريب بوضوح."
+ },
+ "10670": {
+  "x": "A missing narcotic must be reported and formally investigated according to controlled-substance policy.",
+  "xa": "فقدان أمبولة مخدر يستلزم فتح تحقيق رسمي.",
+  "q": "Narcotic ampule lost. Correct action:"
+ },
+ "10671": {
+  "x": "Nasal flaring, grunting and retractions in a preterm infant are classic signs of respiratory distress syndrome due to surfactant deficiency.",
+  "xa": "رفرفة الأنف والأنين عند الخديج علامة RDS."
+ },
+ "10672": {
+  "x": "Bananas are high in potassium and should be limited in hyperkalemia; apples, carrots and rice are lower in potassium.",
+  "xa": "مريض ارتفاع البوتاسيوم يتجنب الموز."
+ },
+ "10674": {
+  "x": "The sciatic nerve runs through the buttock and can be injured by dorsogluteal injections; the ventrogluteal site avoids it.",
+  "xa": "حقنة العضل في الأرداف قد تصيب العصب الوركي (Sciatic nerve)."
+ },
+ "10675": {
+  "x": "Folic acid taken before conception and in early pregnancy greatly reduces neural tube defects.",
+  "xa": "حمض الفوليك (Folic acid) يمنع عيوب الأنبوب العصبي."
+ },
+ "10676": {
+  "x": "Keeping the bed in the lowest position is a simple, least-restrictive safety measure for an agitated patient; restraints and medication are later options when needed.",
+  "xa": "أول إجراء أمان للمريض الهائج: إنزال السرير لأقل ارتفاع.",
+  "a": 2
+ },
+ "10677": {
+  "x": "When a new record system is introduced, nurses must be trained so they can use it safely and correctly.",
+  "xa": "عند نظام سجلات جديد يجب تدريب الممرضين."
+ },
+ "10678": {
+  "x": "Staff usually keep old practices when they lack knowledge or training on a new product, so education is the solution.",
+  "xa": "عدم استخدام الضمادات الجديدة سببه غالباً قلة المعرفة والتدريب."
+ },
+ "10679": {
+  "x": "If no negative-pressure room is available, the nurse follows unit and hospital policy (e.g. single room, door closed, N95, transfer as directed).",
+  "xa": "إذا لا توجد غرفة ضغط سلبي نتبع سياسة المستشفى."
+ },
+ "10680": {
+  "x": "Evidence-based practice means using the best available evidence even when strong research is lacking, combined with expertise and patient preference.",
+  "xa": "إذا لا يوجد دليل قوي نبحث عن أفضل دليل متاح."
+ },
+ "10681": {
+  "x": "A normal umbilical cord has two arteries and one vein (AVA); a single artery may indicate anomalies.",
+  "xa": "الحبل السري الطبيعي فيه شريانين ووريد واحد."
+ },
+ "10685": {
+  "x": "Waiting time is a good opportunity for health education relevant to the patient's condition.",
+  "xa": "وقت الانتظار فرصة لتثقيف المريض صحياً."
+ },
+ "10686": {
+  "x": "The call should go to the nurse responsible for the patient, who can verify the caller and handle orders safely.",
+  "xa": "مكالمة الطبيب تحول للممرض المسؤول عن المريض."
+ },
+ "10693": {
+  "x": "Repeated injections into the same site irritate tissue and can lead to induration and (sterile) abscess formation; the vastus lateralis has no major nerves, so sites should be rotated.",
+  "xa": "تكرار الحقن في نفس المكان قد يسبب خراج (abscess)، لذا نبدل مكان الحقن.",
+  "a": 3,
+  "q": "A nurse gives an IM injection of vitamin K in the same vastus lateralis site every time for the same patient. What is the possible complication?"
+ },
+ "10694": {
+  "x": "Every administered medication must be documented immediately after giving it to prevent double dosing or omissions.",
+  "xa": "نوثق الدواء مباشرة بعد إعطائه.",
+  "q": "A nurse gives a medication but has not documented it yet. What should the nurse do?"
+ },
+ "10698": {
+  "x": "Exploring a patient's health perception requires open-ended questions that let the patient describe beliefs in their own words.",
+  "xa": "لتقييم نظرة المريض لصحته نستخدم أسئلة مفتوحة (open-ended).",
+  "q": "To assess a patient's health perception, which type of question should the nurse use?"
+ },
+ "10699": {
+  "x": "Repeated pauses in breathing during sleep define sleep apnea.",
+  "xa": "توقف التنفس المتكرر أثناء النوم يسمى انقطاع النفس النومي (Sleep apnea)."
+ },
+ "10702": {
+  "x": "Providing direct physical and emotional care is the caregiver role of the nurse.",
+  "xa": "تقديم الرعاية المباشرة للمريض هو دور مقدم الرعاية (Caregiver)."
+ },
+ "10703": {
+  "x": "Carrying narcotics in a pocket breaches controlled-drug policy and risks diversion, so it must be reported to the supervisor.",
+  "xa": "وضع المخدر في الجيب مخالفة يجب إبلاغ المشرف عنها.",
+  "a": 1
+ },
+ "10704": {
+  "x": "Taking the nurse aside privately de-escalates the situation, protects the patient and addresses the behavior respectfully.",
+  "xa": "نأخذ الممرض جانباً ونتكلم معه بخصوصية."
+ },
+ "10705": {
+  "x": "In total patient care, one nurse provides all the care for assigned patients during the shift; primary nursing is 24-hour accountability from admission to discharge.",
+  "xa": "الممرض الذي يقدم كل الرعاية للمريض في المناوبة = Total patient care.",
+  "a": 1,
+  "q": "Nurse responsible for all the care of a patient during the shift:"
+ },
+ "10706": {
+  "x": "Clarifying each member's responsibilities removes confusion and improves teamwork and safety.",
+  "xa": "عند غموض الأدوار نوضح مسؤوليات كل عضو."
+ },
+ "10708": {
+  "x": "A colleague suspected of impairment endangers patients and must be reported to the manager immediately.",
+  "xa": "الاشتباه بزميل تحت تأثير الكحول يُبلغ المدير فوراً."
+ },
+ "10709": {
+  "x": "Restricting a file so only authorized users (the doctor) can open it is access control, which verifies identity and permissions.",
+  "xa": "منع الوصول للملف إلا للطبيب يسمى التحكم بالوصول (access control)."
+ },
+ "10710": {
+  "x": "Entering an ID and password verifies the user's identity, which is authentication.",
+  "xa": "إدخال اسم المستخدم وكلمة المرور = التحقق من الهوية (Authentication)."
+ },
+ "10711": {
+  "x": "Resistance to flow is first checked by looking for a kinked or clamped line, the simplest and most common cause.",
+  "xa": "أول شيء عند وجود مقاومة نتأكد من عدم وجود التواء في الأنبوب.",
+  "q": "Nurse wants to administer a feeding but feels resistance in the tube. What is the priority?",
+  "o": [
+   "Check the tube for kinks",
+   "Use 30 mL and aspirate stomach content",
+   "Change the bag",
+   "Call the doctor"
+  ]
+ },
+ "10712": {
+  "x": "Asking the family to step out briefly gives privacy so the mother can answer honestly and comfortably.",
+  "xa": "نطلب من العائلة الخروج مؤقتاً لخصوصية التقييم."
+ },
+ "10713": {
+  "x": "Disrespect toward a patient's culture should be addressed privately and professionally to promote culturally competent care.",
+  "xa": "السخرية من ثقافة المريض نعالجها بالحديث معهم بخصوصية واحترافية."
+ },
+ "10714": {
+  "x": "Mobile phones may be used when they support patient care and follow hospital policy; personal use during care is inappropriate.",
+  "xa": "استخدام الجوال مسموح لرعاية المريض حسب سياسة المستشفى."
+ },
+ "10715": {
+  "x": "Discussing a patient where others can hear breaches confidentiality, so colleagues should be reminded about privacy.",
+  "xa": "نذكّر الزملاء بالخصوصية عند مناقشة حالة المريض.",
+  "q": "Nurses are discussing a patient's case in a public area. What should the nurse do?"
+ },
+ "10716": {
+  "x": "Spoon-shaped nails (koilonychia) are a classic sign of iron-deficiency anemia.",
+  "xa": "الأظافر الملعقية (koilonychia) علامة نقص الحديد."
+ },
+ "10718": {
+  "x": "In adults the pinna is pulled up and back to straighten the canal; sharp objects or pushing can injure the ear.",
+  "xa": "عند البالغ نسحب صيوان الأذن للأعلى والخلف."
+ },
+ "10721": {
+  "x": "Oliguria is reduced urine output (less than about 400 mL/day or 0.5 mL/kg/h); no urine is anuria.",
+  "xa": "قلة البول (Oliguria) أقل من 400 مل يومياً."
+ },
+ "10722": {
+  "x": "Resonance is the normal percussion note over air-filled lungs; dullness suggests consolidation or effusion.",
+  "xa": "الرنين (resonance) على الصدر طبيعي.",
+  "q": "On percussion of the anterior chest, the nurse hears resonance. This indicates:"
+ },
+ "10723": {
+  "x": "Ondansetron is a 5-HT3 antagonist used to prevent and treat nausea and vomiting.",
+  "xa": "الأوندانسيترون (Ondansetron) لعلاج الغثيان والقيء."
+ },
+ "10724": {
+  "x": "Without the patient's consent the nurse should not disclose information, so stating they are not authorized protects confidentiality.",
+  "xa": "لا نعطي معلومات المريض للأهل بدون إذن.",
+  "q": "A family member asks about the patient's condition. Best nurse response:"
+ },
+ "10725": {
+  "x": "3000 mL ÷ 24 h = 125 mL/hour.",
+  "xa": "3000 مل على 24 ساعة = 125 مل/ساعة.",
+  "q": "Order: 3000 mL IV fluid over 24 hours. What is the hourly rate?",
+  "o": [
+   "125 mL/hour",
+   "100 mL/hour",
+   "50 mL/hour",
+   "150 mL/hour"
+  ]
+ },
+ "10726": {
+  "x": "STAT orders must be given immediately, before 'now', routine or PRN orders.",
+  "xa": "أمر STAT يُعطى أولاً وفوراً."
+ },
+ "10728": {
+  "x": "Long-term corticosteroids reduce bone formation and calcium absorption, a major risk factor for osteoporosis; vitamin D is protective.",
+  "xa": "استخدام الكورتيزون لفترة طويلة يسبب هشاشة العظام."
+ },
+ "10729": {
+  "x": "Otitis media with effusion is fluid in the middle ear without signs of acute infection.",
+  "xa": "التهاب الأذن الوسطى مع الانصباب = سائل خلف الطبلة بدون عدوى حادة."
+ },
+ "10734": {
+  "x": "Rovsing's sign is right lower quadrant pain on pressing the left lower quadrant, suggesting appendicitis.",
+  "xa": "علامة روفسينغ (Rovsing): ضغط اليسار يسبب ألم أسفل البطن الأيمن."
+ },
+ "10735": {
+  "x": "The Numeric Rating Scale (0-10) is the standard pain scale for alert adults; FACES, FLACC and COMFORT suit children or non-verbal patients.",
+  "xa": "المقياس الرقمي (NRS) هو مقياس الألم للبالغين."
+ },
+ "10736": {
+  "x": "On a 0-10 scale, 1-3 is mild, 4-6 moderate and 7-10 severe, so 6 is moderate.",
+  "xa": "ألم 6 من 10 يعتبر متوسط."
+ },
+ "10737": {
+  "x": "Rovsing's sign is RLQ pain felt when the left lower quadrant is palpated, seen in appendicitis; Cullen's and Grey Turner's signs relate to hemorrhage.",
+  "xa": "ألم في الجهة اليمنى السفلية عند الضغط على اليسار = علامة Rovsing.",
+  "q": "In appendicitis, pain felt in the right lower quadrant when the left lower quadrant is pressed is known as:"
+ },
+ "10740": {
+  "x": "Phototherapy safely converts bilirubin into a form the baby can excrete; feeding continues and eyes are protected.",
+  "xa": "العلاج الضوئي يخفض البيليروبين بأمان."
+ },
+ "10743": {
+  "x": "For a sudden BP drop, placing the patient supine with legs elevated quickly improves venous return before further action.",
+  "xa": "عند هبوط الضغط نُنيم المريض على ظهره ونرفع رجليه."
+ },
+ "10744": {
+  "x": "Elevating the affected leg reduces swelling in DVT; massage and heat are contraindicated because of embolism risk.",
+  "xa": "مريض الجلطة الوريدية (DVT) نرفع رجله ولا نعمل مساج.",
+  "q": "A patient with DVT has an increase in leg circumference. What should the nurse do?"
+ },
+ "10745": {
+  "x": "Before NG feeding, aspirate gastric content (and check pH) to confirm placement.",
+  "xa": "قبل التغذية بالأنبوب الأنفي المعدي نسحب المحتوى للتأكد من المكان."
+ },
+ "10746": {
+  "x": "Acknowledging the fear and offering to problem-solve shows empathy; the other responses dismiss or give false reassurance.",
+  "xa": "نتعاطف مع المريض ونساعده يفكر بحلول."
+ },
+ "10748": {
+  "x": "With altered consciousness the gag reflex may be impaired, so oral intake is held until swallowing/gag is checked; supine positioning increases aspiration.",
+  "xa": "مريض نقص الوعي نتأكد من منعكس البلع قبل الأكل.",
+  "o": [
+   "Allow all meals",
+   "Restrict food intake / check gag reflex",
+   "Give fluids freely",
+   "Position supine"
+  ]
+ },
+ "10750": {
+  "x": "Dissociative identity disorder is the presence of two or more distinct personality states.",
+  "xa": "اضطراب الهوية التفارقي: وجود شخصيتين أو أكثر.",
+  "q": "Patient with multiple personality (dissociative identity disorder) means:"
+ },
+ "10751": {
+  "x": "Agitation with sweating and rapid breathing but still able to communicate fits a moderate anxiety level.",
+  "xa": "التهيج مع التعرق وسرعة التنفس يدل على قلق متوسط.",
+  "q": "Patient came agitated after a fight, sweating and panting. What is the anxiety level?"
+ },
+ "10752": {
+  "x": "An amputated part is wrapped in saline-moistened gauze, sealed in a plastic bag and placed on ice, never directly on ice.",
+  "xa": "العضو المبتور يلف بشاش مبلل بمحلول ملحي ويوضع بكيس ثم على الثلج."
+ },
+ "10753": {
+  "x": "After head injury, cervical spine injury is assumed, so the spine is immobilized and the patient is not moved unnecessarily.",
+  "xa": "مريض إصابة الرأس نثبت العمود الفقري ولا نحركه."
+ },
+ "10755": {
+  "x": "Peripheral arterial disease of the leg typically causes intermittent claudication pain in the calf muscle on walking.",
+  "xa": "تصلب شرايين الساق يسبب ألم في السمانة (calf) عند المشي.",
+  "a": 0
+ }
+}

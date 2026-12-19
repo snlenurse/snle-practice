@@ -1,0 +1,364 @@
+{
+ "10506": {
+  "x": "Primary hypothyroidism means the thyroid makes too little T3/T4, so the pituitary responds by raising TSH. High hormones with low TSH describes hyperthyroidism.",
+  "xa": "قصور الغدة الدرقية: T3/T4 منخفض و TSH مرتفع."
+ },
+ "10507": {
+  "q": "A patient asks the nurse not to tell her family about her diagnosis. What should the nurse do?",
+  "x": "A competent adult has the right to confidentiality, so the nurse respects her wish and shares nothing without her consent. Telling the husband or family, openly or secretly, breaches privacy.",
+  "xa": "نحترم رغبة المريضة ونحافظ على سرية تشخيصها (confidentiality)."
+ },
+ "10508": {
+  "x": "For a specimen from an indwelling (Foley) catheter, clamp the tubing below the port for about 15–30 minutes so urine collects, then aspirate aseptically from the sampling port. Urine from the drainage bag is stale and contaminated.",
+  "xa": "عينة القسطرة: نغلق الأنبوب حوالي 30 دقيقة ثم نسحب من منفذ العينة، وليس من الكيس."
+ },
+ "10510": {
+  "a": 0,
+  "x": "Drip rate (gtt/min) = total volume (mL) × drop factor (gtt/mL) ÷ time (minutes); for microdrip sets the drop factor is 60. The other arrangements give wrong units.",
+  "xa": "معدل التنقيط = الحجم × معامل التنقيط ÷ الوقت بالدقائق."
+ },
+ "10511": {
+  "x": "Untreated chlamydia can ascend the female genital tract and cause pelvic inflammatory disease, which may lead to infertility and ectopic pregnancy. It does not cause appendicitis, nephrotic syndrome or rheumatic fever.",
+  "xa": "الكلاميديا بدون علاج تسبب التهاب الحوض PID وقد تؤدي للعقم."
+ },
+ "10513": {
+  "o": [
+   "INR",
+   "Bleeding time (platelet function)",
+   "BUN",
+   "Creatinine"
+  ],
+  "x": "Aspirin irreversibly inhibits platelet aggregation, so bleeding time/platelet function reflects its effect. PT/INR monitor warfarin, not aspirin.",
+  "xa": "الأسبرين يؤثر على الصفائح، فنراقب زمن النزف (bleeding time)؛ أما PT/INR فللوارفارين."
+ },
+ "10514": {
+  "o": [
+   "Incident report",
+   "Nursing care plan",
+   "Shift report",
+   "Accident documentation"
+  ],
+  "x": "Passing information about the patient (including a fall) to the oncoming nurses is the shift (handover) report. The incident report is a separate internal document for risk management, not the communication to the next shift.",
+  "xa": "نقل المعلومات للمناوبة التالية يسمى تقرير التسليم (shift/handover report)."
+ },
+ "10515": {
+  "o": [
+   "Incident report",
+   "Handover (shift) report",
+   "Medical record",
+   "Progress note"
+  ],
+  "x": "Communicating the fall to the next shift is done through the handover (shift) report. An incident report is also completed, but it goes to risk management rather than the oncoming nurses.",
+  "xa": "إبلاغ المناوبة التالية يتم عبر تقرير التسليم (handover report)."
+ },
+ "10516": {
+  "x": "Documentation must be objective and factual: describe the number, location, size and appearance of the wounds. Opinions or assumptions about intent do not belong in the record.",
+  "xa": "نوثق الحقائق الموضوعية فقط: عدد الجروح ومكانها ووصفها، بدون آراء."
+ },
+ "10517": {
+  "x": "With cord prolapse, relieve pressure on the cord by manually lifting the presenting part and placing the mother knee-chest (or Trendelenburg), then prepare for emergency delivery. Never push the cord back.",
+  "xa": "هبوط الحبل السري: نرفع الجزء المتقدم ووضعية الركبة-الصدر ولا نرجع الحبل."
+ },
+ "10518": {
+  "x": "The manager should first investigate the complaint to understand the facts before acting. Changing the assignment without assessment or ignoring it are inappropriate.",
+  "xa": "أول خطوة عند الشكوى هي التحقق منها (investigate) قبل أي قرار."
+ },
+ "10519": {
+  "x": "Iron dextran given IM can stain and irritate the tissues, so the Z-track method is used to seal the medication in the muscle. Standard IM or subcutaneous injection allows leakage.",
+  "xa": "حقن الحديد العضلي يكون بطريقة Z-track لمنع تسربه وتلوين الجلد."
+ },
+ "10520": {
+  "x": "Levofloxacin is cleared mainly by the kidneys, so creatinine/BUN are checked to adjust the dose and avoid toxicity.",
+  "xa": "الليفوفلوكساسين يخرج عن طريق الكلى، فنفحص وظائف الكلى (creatinine, BUN)."
+ },
+ "10521": {
+  "x": "Discussing patient information inappropriately breaches confidentiality; the nurse should remind the colleague and report it to the supervisor. Ignoring or joining in is unprofessional.",
+  "xa": "عند إفشاء معلومات المريض: نذكّر الزميل بالسرية ونبلغ المشرف."
+ },
+ "10523": {
+  "x": "The keyed rhythm is ventricular tachycardia: a fast, regular rhythm with wide, bizarre QRS complexes and no visible P waves. VF is chaotic without clear complexes, and SVT/sinus tachycardia have narrow QRS.",
+  "xa": "VT: نظم سريع منتظم مع QRS عريض بدون موجات P."
+ },
+ "10524": {
+  "a": 0,
+  "x": "Stool in the transverse colon is still mushy/semi-fluid because water absorption is incomplete; it becomes formed in the descending and sigmoid colon. Liquid stool is typical of the ileum and ascending colon.",
+  "xa": "البراز في القولون المستعرض (transverse) يكون شبه سائل/طري."
+ },
+ "10525": {
+  "x": "ST-segment elevation is the key ECG sign of acute myocardial injury (STEMI). Pathological Q waves appear later and T inversion indicates ischemia.",
+  "xa": "العلامة الأساسية للجلطة القلبية الحادة في التخطيط هي ارتفاع ST."
+ },
+ "10526": {
+  "x": "Impetigo is a contagious superficial bacterial infection (Staph or Strep) that forms honey-colored crusts. It is not viral, fungal or autoimmune.",
+  "xa": "القوباء (impetigo) عدوى بكتيرية بقشور لونها عسلي."
+ },
+ "10527": {
+  "x": "Phlebitis is inflammation of the vein, shown by redness, warmth, pain and a cord-like vein along the cannula. Infiltration and extravasation are fluid leaks into the tissue.",
+  "xa": "التهاب الوريد (phlebitis): احمرار وحرارة وألم على مسار الوريد."
+ },
+ "10528": {
+  "x": "PICO stands for Population/Patient, Intervention, Comparison and Outcome, a framework for building clinical research questions.",
+  "xa": "PICO = المجموعة، التدخل، المقارنة، النتيجة."
+ },
+ "10530": {
+  "x": "In PICOT the I is the Intervention being studied; T is Time.",
+  "xa": "حرف I في PICOT يعني التدخل (Intervention)."
+ },
+ "10532": {
+  "x": "Type 1 diabetes results from autoimmune destruction of pancreatic beta cells, causing absolute insulin deficiency. Insulin resistance is the main problem in type 2.",
+  "xa": "السكري النوع الأول سببه تدمير خلايا بيتا في البنكرياس."
+ },
+ "10533": {
+  "x": "The I in PICOT is the Intervention, the treatment or action being examined.",
+  "xa": "I في PICOT = التدخل (Intervention)."
+ },
+ "10535": {
+  "x": "Subjective data are what the client says or feels, such as complaining of difficulty breathing. BP, labs and X-ray are objective data.",
+  "xa": "البيانات الذاتية (subjective) هي ما يقوله المريض بنفسه."
+ },
+ "10536": {
+  "x": "The chin-tuck position narrows the airway entrance and helps protect against aspiration in dysphagia; the patient should sit upright. Supine feeding and rapid fluids increase aspiration risk.",
+  "xa": "لعسر البلع: الجلوس وثني الذقن للأسفل (chin-tuck) لمنع الشفط."
+ },
+ "10537": {
+  "x": "Different disciplines working together toward shared patient goals is collaboration.",
+  "xa": "عمل الفريق متعدد التخصصات معاً يسمى التعاون (collaboration)."
+ },
+ "10538": {
+  "x": "In dark-skinned patients cyanosis is easier to see in lightly pigmented areas such as the lips/oral mucosa, conjunctiva, palms and soles.",
+  "xa": "الزرقة عند أصحاب البشرة الداكنة تظهر في الشفاه والفم وراحة اليد."
+ },
+ "10539": {
+  "q": "What is the sharps container used for?",
+  "x": "Sharps containers are puncture-resistant bins for used needles, syringes and other sharps to prevent needlestick injuries. Gloves, cotton and tubing go in regular or biohazard waste.",
+  "xa": "حاوية الأدوات الحادة (sharps container) للإبر والسرنجات المستعملة."
+ },
+ "10540": {
+  "x": "Attack rate = new cases ÷ population at risk × 100 = 150 ÷ 1000 × 100 = 15%.",
+  "xa": "معدل الإصابة = 150 ÷ 1000 × 100 = 15%."
+ },
+ "10542": {
+  "a": 2,
+  "x": "In primary nursing one nurse holds 24-hour responsibility for planning, implementing and evaluating all care for assigned patients. Functional nursing divides care by tasks among staff.",
+  "xa": "التمريض الأولي (primary nursing): ممرضة واحدة مسؤولة عن رعاية المريض كاملة."
+ },
+ "10544": {
+  "o": [
+   "A Cross-Sectional Study",
+   "A Concurrent (Prospective) Cohort Study",
+   "A Clinical Trial",
+   "A case-control study"
+  ],
+  "x": "A group was classified by exposure (alcohol) first and then followed forward for later cancer occurrence, which is a prospective (concurrent) cohort study. Case-control studies start from disease status.",
+  "xa": "متابعة مجموعة حسب التعرض ثم رصد المرض لاحقاً = دراسة أترابية مستقبلية (prospective cohort)."
+ },
+ "10549": {
+  "x": "Most MIs involve the left ventricle, which has the highest workload and oxygen demand, so it usually fails first, leading to left-sided failure and pulmonary congestion.",
+  "xa": "في الجلطة القلبية يتأثر البطين الأيسر أولاً غالباً."
+ },
+ "10550": {
+  "x": "Heavy proteinuria in nephrotic syndrome makes urine frothy/foamy and often dark and concentrated. Bright or dark red urine suggests hematuria, as in nephritic syndrome.",
+  "xa": "المتلازمة الكلوية (nephrotic): البول رغوي بسبب فقد البروتين."
+ },
+ "10553": {
+  "x": "REEDA = Redness, Edema, Ecchymosis, Discharge and Approximation of the wound edges.",
+  "xa": "حرف A في REEDA يعني تقارب حواف الجرح (Approximation)."
+ },
+ "10555": {
+  "x": "Rotavirus spreads mainly by the fecal-oral route, so handwashing and safe diaper handling are key.",
+  "xa": "الروتا فيروس ينتقل عن طريق البراز-الفم (fecal-oral)."
+ },
+ "10557": {
+  "x": "Goals and expected outcomes are set in the planning phase of the nursing process, after assessment and diagnosis.",
+  "xa": "وضع الأهداف يكون في مرحلة التخطيط (planning)."
+ },
+ "10558": {
+  "x": "Inserting a cannula over a joint or near bone is poor technique because movement causes dislodgement, phlebitis and infiltration. Bevel up, tourniquet and skin antisepsis are correct steps.",
+  "xa": "الخطأ هو تركيب الكانيولا قرب المفصل أو العظم."
+ },
+ "10559": {
+  "x": "Excess cortisol raises blood glucose through gluconeogenesis and insulin antagonism, and aldosterone effects cause sodium retention, hypertension and hypokalemia, not the opposite.",
+  "xa": "زيادة نشاط قشرة الكظر (مثل Cushing) تسبب ارتفاع السكر."
+ },
+ "10560": {
+  "x": "Infants have immature thermoregulation, a large surface area and little subcutaneous fat, so they lose heat quickly.",
+  "xa": "الرضع يفقدون الحرارة بسرعة لعدم اكتمال تنظيم الحرارة عندهم."
+ },
+ "10561": {
+  "x": "Infiltration is leakage of a non-vesicant IV solution into the surrounding tissue; leakage of a vesicant is extravasation. Vein inflammation is phlebitis.",
+  "xa": "التسرب (infiltration) هو خروج سائل غير مهيّج من الوريد إلى الأنسجة."
+ },
+ "10563": {
+  "x": "Potassium must always be diluted and infused slowly by IV; IV push can cause fatal cardiac arrest, and IM/SC routes are not used.",
+  "xa": "البوتاسيوم يعطى مخففاً بالتنقيط الوريدي، ولا يعطى IV push أبداً."
+ },
+ "10564": {
+  "x": "Repeated injections into the same IM site cause local tissue injury that heals with fibrosis, leading to hard lumps and poor absorption, so sites should be rotated.",
+  "xa": "تكرار الحقن في نفس المكان يسبب تليف العضلة، لذلك نغير المواقع."
+ },
+ "10565": {
+  "x": "Physical examination generally proceeds inspection, palpation, percussion, then auscultation (the abdomen is the exception: auscultate before palpating).",
+  "xa": "ترتيب الفحص: النظر ثم الجس ثم القرع ثم السماع (عدا البطن)."
+ },
+ "10567": {
+  "x": "Vitamin C (citrus juice) enhances iron absorption, and meat provides well-absorbed heme iron. Milk, tea and coffee reduce absorption.",
+  "xa": "يؤخذ الحديد مع فيتامين C مثل عصير البرتقال، وليس مع الحليب أو الشاي."
+ },
+ "10569": {
+  "x": "Citrus juice supplies vitamin C, which converts iron to a more absorbable form. Milk (calcium) and tea/coffee (tannins) inhibit absorption.",
+  "xa": "حبوب الحديد مع العصير الحمضي لتحسين الامتصاص."
+ },
+ "10570": {
+  "x": "Vitamin C increases non-heme iron absorption from the gut.",
+  "xa": "فيتامين C يزيد امتصاص الحديد."
+ },
+ "10571": {
+  "x": "Red meat is the richest source of heme iron, which is absorbed better than iron from plants. Milk is a poor iron source.",
+  "xa": "اللحوم الحمراء أفضل مصدر للحديد."
+ },
+ "10572": {
+  "x": "Red 'currant jelly' stool (blood and mucus) is a classic sign of intussusception, along with colicky pain and a sausage-shaped mass.",
+  "xa": "البراز الجيلي الأحمر علامة انغلاف الأمعاء (intussusception)."
+ },
+ "10573": {
+  "x": "Kernig's sign (pain/resistance on extending the knee with the hip flexed) indicates meningeal irritation, as in meningitis.",
+  "xa": "علامة كيرنج (Kernig) تدل على تهيج السحايا."
+ },
+ "10575": {
+  "x": "In hyperthyroidism T3 and T4 are high, which suppresses pituitary TSH, so TSH is low.",
+  "xa": "فرط الغدة الدرقية: T3/T4 مرتفع و TSH منخفض."
+ },
+ "10576": {
+  "x": "Potassium abnormalities can cause life-threatening dysrhythmias, so the abnormal potassium needs immediate attention.",
+  "xa": "اضطراب البوتاسيوم خطير على القلب ويحتاج تدخل فوري."
+ },
+ "10578": {
+  "x": "Elevated thyroid hormone levels indicate hyperthyroidism. Hypothyroidism has low levels, and euthyroid means normal.",
+  "xa": "ارتفاع هرمونات الغدة يعني فرط نشاط الدرقية (hyperthyroidism)."
+ },
+ "10579": {
+  "x": "High thyroid hormone levels are interpreted as hyperthyroidism; thyroid storm is a clinical emergency diagnosis, not a lab finding alone, and Hashimoto usually causes hypothyroidism.",
+  "xa": "ارتفاع هرمونات الدرقية = فرط نشاط الغدة."
+ },
+ "10580": {
+  "x": "Low T3 and T4 indicate hypothyroidism (usually with high TSH in primary disease).",
+  "xa": "انخفاض T3 و T4 يدل على قصور الغدة الدرقية."
+ },
+ "10582": {
+  "x": "Chronic bronchitis is defined by a productive cough with large amounts of sputum for at least 3 months in 2 consecutive years. Emphysema produces little sputum.",
+  "xa": "السعال المزمن مع بلغم كثير لسنوات = التهاب القصبات المزمن."
+ },
+ "10583": {
+  "a": 1,
+  "o": [
+   "4 days",
+   "7 days",
+   "After 2 weeks",
+   "3 months"
+  ],
+  "x": "Late-onset (breast-milk) jaundice typically appears after the first week, around day 7, and may last weeks. Physiologic jaundice appears on days 2–3, and jaundice lasting beyond 2 weeks is called prolonged jaundice.",
+  "xa": "اليرقان المتأخر (حليب الأم) يظهر بعد الأسبوع الأول تقريباً اليوم 7."
+ },
+ "10586": {
+  "x": "High-fiber foods such as bran, oats and figs add bulk and promote bowel movements. Cheese, eggs, rice and bananas tend to be constipating.",
+  "xa": "الأطعمة الغنية بالألياف مثل النخالة والشوفان والتين ملينة."
+ },
+ "10587": {
+  "x": "A tourniquet left on too long obstructs circulation, causing reduced blood flow and tissue ischemia distal to it.",
+  "xa": "ترك الرباط الضاغط طويلاً يقلل تدفق الدم ويسبب نقص التروية."
+ },
+ "10588": {
+  "x": "Prolonged tourniquet time during venipuncture lets fluid leave the vessel, causing hemoconcentration and falsely altered lab results; it should be under 1 minute.",
+  "xa": "ترك الرباط أكثر من دقيقة عند سحب الدم يسبب تركّز الدم (hemoconcentration)."
+ },
+ "10589": {
+  "x": "Left-sided heart failure backs blood up into the pulmonary circulation, causing dyspnea, crackles and pulmonary edema. Right-sided failure causes systemic congestion.",
+  "xa": "فشل القلب الأيسر يؤثر على الرئتين (الجهاز التنفسي)."
+ },
+ "10590": {
+  "x": "Intermittent claudication from peripheral atherosclerosis is most often felt in the calf muscles during walking and relieved by rest.",
+  "xa": "ألم تصلب الشرايين الطرفية (claudication) يكون غالباً في السمانة."
+ },
+ "10591": {
+  "x": "Corticosteroids (high dose) suppress immunity, so live vaccines may cause disease and are contraindicated. Antibiotics and analgesics do not prevent live vaccination.",
+  "xa": "اللقاحات الحية ممنوعة مع الكورتيزون (steroids) لأنه يضعف المناعة."
+ },
+ "10592": {
+  "x": "MI locations are commonly remembered with SALIP: septal, anterior, lateral, inferior and posterior.",
+  "xa": "مواقع الجلطة القلبية تُحفظ بـ SALIP."
+ },
+ "10593": {
+  "x": "HbA1c reflects average glucose over the past 2–3 months, so it assesses long-term control. FBS, postprandial and GTT show a single point in time.",
+  "xa": "التحكم طويل المدى بالسكر يقاس بـ HbA1c (آخر 3 أشهر)."
+ },
+ "10594": {
+  "x": "Loop and thiazide diuretics increase potassium loss in urine, so long-term use commonly causes hypokalemia.",
+  "xa": "استخدام المدرات طويلاً يسبب نقص البوتاسيوم (hypokalemia)."
+ },
+ "10598": {
+  "x": "Over most peripheral lung fields, especially the bases, normal sounds are vesicular: soft, low-pitched, longer on inspiration.",
+  "xa": "أصوات قاعدة الرئة الطبيعية هي الحويصلية (vesicular)."
+ },
+ "10600": {
+  "x": "Normal breath sounds over the lower posterior lungs are vesicular. Bronchial sounds are heard over the trachea, and wheezing is abnormal.",
+  "xa": "أسفل الظهر في الرئة الطبيعي صوت حويصلي (vesicular)."
+ },
+ "10601": {
+  "x": "ST elevation is the hallmark ECG finding of acute transmural MI (STEMI), so the statement is true.",
+  "xa": "صحيح: ارتفاع ST علامة الجلطة القلبية الحادة."
+ },
+ "10602": {
+  "x": "MMR is a live vaccine given subcutaneously, usually in the outer upper arm (deltoid/triceps area) or the anterolateral thigh in young children.",
+  "xa": "لقاح MMR يعطى تحت الجلد (SC) في أعلى الذراع."
+ },
+ "10603": {
+  "x": "In the Saudi schedule the first MMR dose is given at 12 months (with a second dose at 18 months), because maternal antibodies interfere earlier.",
+  "xa": "لقاح MMR يعطى عند عمر 12 شهراً في الجدول السعودي."
+ },
+ "10604": {
+  "x": "MMR is given by injection, usually subcutaneously (some products are licensed IM too); it is not oral, intradermal or inhaled.",
+  "xa": "لقاح MMR يعطى بالحقن تحت الجلد (SC)."
+ },
+ "10605": {
+  "x": "MMR protects against measles, mumps and rubella.",
+  "xa": "MMR يحمي من الحصبة والنكاف والحصبة الألمانية."
+ },
+ "10606": {
+  "o": [
+   "Intradermal forearm",
+   "Intramuscular vastus lateralis",
+   "Intramuscular deltoid",
+   "Subcutaneous vastus lateralis"
+  ],
+  "x": "MMR is a live vaccine given subcutaneously; at 12 months the fatty tissue of the anterolateral thigh is a suitable site. IM and intradermal routes are not the standard.",
+  "xa": "لقاح MMR تحت الجلد (SC)، وعند الرضيع في الفخذ."
+ },
+ "10607": {
+  "x": "MMR stands for measles, mumps and rubella.",
+  "xa": "MMR = الحصبة، النكاف، الحصبة الألمانية."
+ },
+ "10609": {
+  "x": "MRSA is methicillin-resistant Staphylococcus aureus, a bacterial multidrug-resistant organism spread mainly by contact.",
+  "xa": "MRSA بكتيريا مقاومة للمضادات (MDRO) وتنتقل باللمس."
+ },
+ "10610": {
+  "x": "MRSA requires contact precautions (gown and gloves); a mask is added when a procedure may cause splashing or aerosols.",
+  "xa": "مع MRSA قبل الإجراء: جاون وقفازات، وكمام عند احتمال الرذاذ."
+ },
+ "10611": {
+  "x": "MRSA is managed with contact precautions: gloves and gown for patient contact. A mask is not routinely required.",
+  "xa": "MRSA = احتياطات التلامس (contact): قفازات وجاون."
+ },
+ "10612": {
+  "x": "Hand hygiene is the most important measure the patient can take to prevent spreading MRSA; complete isolation from all contact is unnecessary.",
+  "xa": "أهم شيء لمريض MRSA هو غسل اليدين."
+ },
+ "10622": {
+  "x": "Obesity in Saudi Arabia is driven mainly by a sedentary lifestyle combined with high-calorie diets, not infection or malnutrition.",
+  "xa": "السبب الرئيسي للسمنة في السعودية قلة الحركة ونمط الحياة."
+ },
+ "10623": {
+  "x": "For a heavy smoker the priority is smoking cessation education with support (counseling, nicotine replacement), since stopping reduces cardiovascular and lung risk.",
+  "xa": "الأولوية للمدخن: التثقيف ودعم الإقلاع عن التدخين."
+ }
+}
