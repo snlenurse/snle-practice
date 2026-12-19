@@ -1,0 +1,375 @@
+{
+"17410": {
+"x": "The Pediatric Glasgow Coma Scale is adapted for young children and measures eye, verbal and motor responses to grade consciousness after head injury; APGAR and neonatal reflexes apply only to newborns.",
+"xa": "لتقييم مستوى الوعي عند الطفل نستخدم Pediatric Glasgow Coma Scale."
+},
+"17411": {
+"x": "Projectile non-bilious vomiting after feeds in a 3–6-week-old who is hungry right after vomiting is classic for hypertrophic pyloric stenosis; GERD causes effortless spitting, and intussusception causes colicky pain with currant-jelly stool.",
+"xa": "قيء قوي (projectile) وجوع بعده عند رضيع عمره أسابيع = Pyloric stenosis."
+},
+"17412": {
+"a": 0,
+"x": "After VP shunt insertion the priority is detecting increased ICP from shunt malfunction, and in an infant with open fontanels a bulging fontanel is the key sign; headache cannot be reported by a baby and head circumference should not decrease quickly.",
+"xa": "بعد عملية VP shunt أهم شي نراقب الـ fontanel المنتفخ (bulging) كعلامة لارتفاع ضغط الدماغ."
+},
+"17413": {
+"x": "A bulging fontanel signals rising ICP from shunt obstruction and needs immediate action; poor feeding, irritability and mild vomiting are less specific.",
+"xa": "Bulging fontanel عند طفل عنده VP shunt يحتاج تدخل فوري."
+},
+"17414": {
+"x": "In infants the fontanels are open, so raised ICP pushes them outward, producing a bulging fontanel; a sunken fontanel and dry mucosa indicate dehydration.",
+"xa": "ارتفاع ضغط الدماغ عند الرضيع يسبب انتفاخ اليافوخ (bulging fontanel)."
+},
+"17415": {
+"x": "In an infant with open fontanels, a tense, bulging fontanel appears early when the shunt fails; pupillary changes, bradycardia and seizures are late signs of severe ICP.",
+"xa": "أول علامة لتعطل الـ shunt عند الرضيع هي bulging fontanel، أما تغير الحدقة وبطء النبض فعلامات متأخرة."
+},
+"17416": {
+"x": "Long-standing constipation with abdominal distension and thin, ribbon-like, foul-smelling stools is typical of Hirschsprung disease (absent ganglion cells in the colon); meconium ileus and atresia appear in the newborn period.",
+"xa": "إمساك مزمن وانتفاخ وبراز رفيع مثل الشريط = Hirschsprung disease."
+},
+"17417": {
+"o": [
+"Decreased blood pressure",
+"Headache and vomiting",
+"Bradycardia only",
+"Increased appetite"
+],
+"x": "A 9-year-old's fontanels are closed, so increased ICP shows as headache, vomiting and changes in consciousness; blood pressure rises (not falls) in late ICP.",
+"xa": "ارتفاع ضغط الدماغ عند الطفل الكبير يظهر كصداع وقيء (headache, vomiting) لأن اليافوخ مقفل."
+},
+"17418": {
+"o": [
+"Start IV fluids (dextrose) and notify the physician",
+"Formula feeding only",
+"Force feed",
+"Delay feeding"
+],
+"x": "A NICU infant who will not feed and is vomiting risks dehydration and hypoglycemia, so IV dextrose fluids are given while the cause is investigated; force feeding risks aspiration.",
+"xa": "رضيع في NICU يرفض الرضاعة ويستفرغ نعطيه IV fluids (dextrose) ونبلّغ الطبيب."
+},
+"17419": {
+"x": "A bulging anterior fontanelle is the main sign of increased ICP in an infant with hydrocephalus; a sunken fontanelle means dehydration.",
+"xa": "علامة ارتفاع ضغط الدماغ في hydrocephalus هي bulging anterior fontanelle."
+},
+"17420": {
+"x": "Preterm infants have little fat and a large surface area, so a radiant warmer is used to keep them warm and prevent hypothermia.",
+"xa": "الـ warmer للخديج يمنع انخفاض الحرارة (hypothermia)."
+},
+"17421": {
+"x": "Sepsis in the first 72 hours (early-onset) is usually caught from the mother during labor, such as from GBS or chorioamnionitis; hospital-acquired infection causes late-onset sepsis.",
+"xa": "تسمم الدم في أول ٣ أيام سببه غالبًا عدوى من الأم أثناء الولادة (early-onset sepsis)."
+},
+"17423": {
+"x": "After circumcision, petroleum jelly at each diaper change protects the glans from sticking to the diaper, and the parent should watch for bleeding; the yellow crust is normal healing and must not be removed.",
+"xa": "بعد الختان نحط فازلين (petroleum jelly) مع كل حفاض ونراقب النزيف، ولا نشيل القشرة الصفراء."
+},
+"17424": {
+"x": "A bulging fontanelle in an infant with a VP shunt means CSF is not draining, most likely from shunt obstruction or malfunction; over-drainage causes a sunken fontanelle.",
+"xa": "Bulging fontanelle مع VP shunt يعني انسداد أو تعطل الـ shunt."
+},
+"17425": {
+"x": "The fetus of a diabetic mother produces extra insulin; after the cord is cut the glucose supply stops while insulin stays high, so neonatal hypoglycemia is the most common risk.",
+"xa": "مولود الأم السكرية أكثر خطر عليه هو هبوط السكر (hypoglycemia)."
+},
+"17427": {
+"x": "Meconium in the urine of a baby with imperforate anus suggests a rectourinary fistula, so the urine is checked for meconium.",
+"xa": "في imperforate anus نفحص البول بحثًا عن meconium لأنه يدل على fistula."
+},
+"17428": {
+"x": "Mongolian spots are benign bluish patches over the lower back and buttocks, common in darker-skinned babies, and fade with time; they are not bruises.",
+"xa": "البقعة الزرقاء أسفل ظهر المولود هي Mongolian spot وهي طبيعية."
+},
+"17429": {
+"x": "A flat bluish-gray patch over the sacrum is a Mongolian spot, a harmless pigment collection that usually fades in early childhood; it should be documented so it is not mistaken for abuse.",
+"xa": "اللون الأزرق الرمادي أسفل الظهر = Mongolian spot طبيعي."
+},
+"17430": {
+"x": "Frequent breastfeeding (8–12 times a day) increases stooling and bilirubin excretion; water or glucose water does not lower bilirubin and reduces milk intake.",
+"xa": "في يرقان الرضاعة نكثر الرضاعة الطبيعية ٨-١٢ مرة يوميًا."
+},
+"17431": {
+"o": [
+"Dehydration",
+"Increased intracranial pressure",
+"Hypoglycemia",
+"Normal development"
+],
+"x": "A bulging, tense fontanelle shows increased intracranial pressure (e.g., hydrocephalus, meningitis); dehydration causes a sunken fontanelle.",
+"xa": "انتفاخ اليافوخ (bulging fontanelle) يدل على ارتفاع ضغط الدماغ (ICP)."
+},
+"17434": {
+"x": "Oral sucrose (often with non-nutritive sucking) is an evidence-based non-drug comfort measure for infant procedural pain such as circumcision; ice is not applied to the penis.",
+"xa": "لتخفيف ألم الختان عند الرضيع بدون أدوية نعطي محلول سكري بالفم (oral sucrose)."
+},
+"17435": {
+"x": "Confirming that the infant voids after circumcision rules out urethral obstruction from swelling or the dressing; tight dressings and fluid restriction are wrong.",
+"xa": "بعد الختان لازم نتأكد إن الطفل يتبول (first voiding)."
+},
+"17436": {
+"x": "A bulging fontanelle is a direct sign of increased ICP from shunt malfunction; mild irritability or extra sleep alone is less specific.",
+"xa": "أخطر علامة مع VP shunt هي bulging fontanelle."
+},
+"17437": {
+"q": "A newborn is suspected of having esophageal atresia with tracheoesophageal fistula. What should the nurse do first?",
+"o": [
+"Continue feeding",
+"Keep NPO (nothing by mouth)",
+"Give clear liquids",
+"Start IV fluids only"
+],
+"x": "With esophageal atresia/TEF any oral feeding can be aspirated into the lungs, so the infant is kept NPO with the upper pouch suctioned until surgery.",
+"xa": "في Tracheoesophageal fistula نوقف الأكل تمامًا (NPO) لمنع الشفط للرئة."
+},
+"17438": {
+"x": "Vitamin A forms rhodopsin in the retina; its deficiency causes night blindness and xerophthalmia.",
+"xa": "نقص Vitamin A يسبب مشاكل النظر مثل العشى الليلي (night blindness)."
+},
+"17439": {
+"o": [
+"Vitamin A",
+"Vitamin D",
+"Vitamin C",
+"Vitamin B12"
+],
+"x": "Vitamin A is the vitamin most linked to healthy vision (retinal function and the cornea), so it is the one stressed for a child with visual problems.",
+"xa": "للنظر نوصي بـ Vitamin A."
+},
+"17440": {
+"x": "Phototherapy light can damage the retina, so the eyes are covered with opaque shields; fluids are encouraged, not restricted, and as much skin as possible is exposed.",
+"xa": "أهم إجراء في phototherapy تغطية العيون (eye shields)."
+},
+"17441": {
+"x": "In infants, increased ICP pushes the open anterior fontanelle outward, so it bulges; a sunken fontanelle and dry mucosa indicate dehydration.",
+"xa": "عند الرضيع ارتفاع ICP يسبب bulging anterior fontanelle."
+},
+"17442": {
+"x": "Failure to pass meconium within 24–48 hours with abdominal distension and vomiting suggests Hirschsprung disease (aganglionic bowel).",
+"xa": "عدم نزول العقي (meconium) مع انتفاخ وقيء = Hirschsprung’s disease."
+},
+"17443": {
+"x": "Infants under phototherapy wear opaque eye shields to protect the retina; clothing and lotions block or burn the skin and should be avoided.",
+"xa": "الطفل تحت phototherapy لازم تكون عيونه مغطاة (eye shields)."
+},
+"17444": {
+"x": "Bulging fontanel, confusion and headache after craniotomy indicate increased intracranial pressure from edema, bleeding or CSF build-up.",
+"xa": "بعد craniotomy، انتفاخ اليافوخ مع تشوش وصداع = ارتفاع ICP."
+},
+"17446": {
+"x": "Irritability with a bulging fontanel in a child with a VP shunt points to shunt obstruction, with CSF building up and ICP rising.",
+"xa": "عصبية مع bulging fontanel عند طفل عنده shunt = انسداد الـ shunt."
+},
+"17447": {
+"x": "Vomiting, irritability and a bulging fontanelle are signs of increased ICP, most often caused by shunt obstruction.",
+"xa": "قيء وعصبية وانتفاخ اليافوخ مع VP shunt = shunt obstruction."
+},
+"17448": {
+"x": "Signs of raised ICP in a child with a VP shunt are first attributed to mechanical shunt obstruction; infection usually also brings fever and redness along the shunt tract.",
+"xa": "علامات ارتفاع ICP مع VP shunt أول شي نشك فيه انسداد الـ shunt."
+},
+"17449": {
+"x": "Tense, bulging anterior and posterior fontanels show markedly raised ICP from shunt failure; sleeping after feeds and mild crying are normal.",
+"xa": "انتفاخ اليافوخ الأمامي والخلفي معًا يدل على تعطل الـ shunt."
+},
+"17450": {
+"x": "A high-pitched cry and bulging fontanelle are classic signs of increased ICP from shunt malfunction and need urgent reporting.",
+"xa": "صراخ حاد (high-pitched cry) مع bulging fontanelle = تعطل الـ shunt وارتفاع ICP."
+},
+"17451": {
+"x": "A bulging fontanel together with growing head circumference shows CSF building up, which strongly suggests shunt obstruction.",
+"xa": "انتفاخ اليافوخ وزيادة محيط الرأس = انسداد الـ shunt."
+},
+"17452": {
+"o": [
+"Normal feeding",
+"Flat fontanel",
+"Poor feeding, vomiting, and irritability",
+"Increased appetite"
+],
+"x": "Poor feeding, vomiting and irritability are early nonspecific signs of increased ICP when a shunt malfunctions; a flat fontanel and normal feeding are expected findings.",
+"xa": "ضعف الرضاعة مع قيء وعصبية ممكن تدل على تعطل الـ shunt."
+},
+"17453": {
+"x": "A bulging fontanelle shows CSF build-up and raised ICP, the hallmark of shunt malfunction in an infant.",
+"xa": "Bulging fontanelle علامة تعطل الـ shunt."
+},
+"17454": {
+"x": "Raised ICP in an infant with hydrocephalus makes the fontanel tense and bulging; a sunken fontanel means dehydration.",
+"xa": "في hydrocephalus ارتفاع ICP يسبب bulging fontanel."
+},
+"17455": {
+"x": "Infants with hypospadias should not be circumcised because the foreskin may be needed for the surgical repair.",
+"xa": "طفل عنده hypospadias ممنوع نختنه لأن الجلد (foreskin) نحتاجه في العملية."
+},
+"17456": {
+"x": "Meconium in the urine of an infant with imperforate anus means a fistula connects the rectum to the urinary tract.",
+"xa": "وجود meconium في البول مع imperforate anus يدل على fistula."
+},
+"17458": {
+"x": "Vitamin D increases calcium and phosphate absorption from the gut, which is needed to mineralize bone and treat rickets.",
+"xa": "Vitamin D يزيد امتصاص الكالسيوم ويعالج الكساح (rickets)."
+},
+"17459": {
+"q": "A child with hydrocephalus had a VP shunt placed 3 days ago. The child now presents with a high-pitched cry, irritability, and a bulging fontanel. What is the most likely complication?",
+"x": "A high-pitched cry, irritability and a bulging fontanel shortly after shunt placement mean CSF is not draining, so shunt obstruction is most likely; infection usually brings fever.",
+"xa": "بعد تركيب الـ shunt، صراخ حاد وانتفاخ اليافوخ = shunt obstruction."
+},
+"17461": {
+"x": "For active bleeding after circumcision, the first action is gentle pressure with sterile gauze to control it; the provider is notified if bleeding continues.",
+"xa": "نزيف بعد الختان: أول شي نضغط بشاش معقم (gentle pressure) ثم نبلغ الطبيب إذا ما وقف."
+},
+"17462": {
+"x": "Postpartum home visits provide follow-up assessment of mother and baby, teaching and support in the family's own setting; they are not for enforcing rules or collecting payment.",
+"xa": "هدف الزيارة المنزلية بعد الولادة: متابعة وتثقيف ودعم الأم والطفل في البيت."
+},
+"17463": {
+"x": "In dark-skinned newborns jaundice is best seen on the hard palate, sclera or conjunctiva, where skin pigment does not hide the yellow color.",
+"xa": "في الطفل الأسمر نفحص اليرقان في سقف الحلق (hard palate) أو بياض العين."
+},
+"17465": {
+"x": "Infants of diabetic mothers have high insulin levels and often develop hypoglycemia after birth, sometimes shown as jitteriness or tremors.",
+"xa": "مولود الأم السكرية يتعرض لهبوط السكر (hypoglycemia) وقد يظهر برجفة."
+},
+"17466": {
+"x": "Before repair, an infant with spina bifida is kept prone to avoid pressure on and rupture of the sac; supine and sitting positions press on the lesion.",
+"xa": "طفل spina bifida ينوّم على بطنه (prone) لحماية الكيس."
+},
+"17467": {
+"x": "A wet newborn loses heat quickly by evaporation, so drying immediately with warm towels and removing wet linen is essential.",
+"xa": "لمنع فقد الحرارة بالتبخر (evaporation) ننشف المولود فورًا ونشيل الفوط المبللة."
+},
+"17468": {
+"x": "Very low birth weight means under 1500 g, so 1200 g fits; under 2500 g is low birth weight and under 1000 g is extremely low birth weight.",
+"xa": "VLBW = وزن أقل من 1500 غرام."
+},
+"17469": {
+"x": "Continuous or intermittent suction of the blind upper esophageal pouch removes saliva that would otherwise be aspirated; oral feeding is withheld and the head is elevated.",
+"xa": "في TEF نشفط الجيب العلوي للمريء باستمرار لمنع الشفط للرئة."
+},
+"17470": {
+"x": "Cyanosis, nasal flaring, grunting and retractions are signs of neonatal respiratory distress that need prompt respiratory support, not normal transition.",
+"xa": "زرقة وتنفس بالأنف وأنين وانسحاب الصدر = ضيق تنفس عند المولود يحتاج تدخل عاجل."
+},
+"17471": {
+"x": "Apgar scores of 7–10 are normal; a 7 at one minute rising to 9 at five minutes shows good adaptation to life outside the womb.",
+"xa": "Apgar من 7 إلى 10 طبيعي."
+},
+"17473": {
+"x": "A newborn with meconium-stained fluid who is in respiratory distress needs a clear airway first, so the mouth then nose are suctioned before other steps; chest compressions are only for a low heart rate despite ventilation.",
+"xa": "مولود مع meconium وضيق تنفس: أول شي نفتح مجرى الهواء بالشفط (الفم ثم الأنف)."
+},
+"17474": {
+"x": "Opaque eye patches over closed eyelids protect the retina from phototherapy light; clothing and oils block the light or cause burns, and fluids are increased.",
+"xa": "أهم أمان في phototherapy: تغطية العيون بـ eye patches."
+},
+"17475": {
+"x": "In a term infant the wrist can be flexed flat against the forearm, so the square window angle is about 0°; larger angles suggest prematurity.",
+"xa": "في المولود المكتمل زاوية square window تقريبًا 0°."
+},
+"17476": {
+"x": "A term baby weighing 1800 g is below the 10th percentile for gestational age, so it is small for gestational age (and also low birth weight).",
+"xa": "مولود مكتمل وزنه 1800 غرام = SGA (صغير بالنسبة لعمره)."
+},
+"17477": {
+"x": "Infants with meningocele/myelomeningocele are at risk of hydrocephalus, so daily head circumference measurement is the key assessment.",
+"xa": "في meningocele نقيس محيط الرأس (head circumference) لاكتشاف hydrocephalus."
+},
+"17479": {
+"x": "Heat moves by conduction between surfaces in direct contact, so warm bath water touching the skin transfers heat by conduction.",
+"xa": "انتقال الحرارة بالتلامس المباشر (ماء الحمام) = Conduction."
+},
+"17480": {
+"x": "Placing the newborn under a radiant warmer (or skin-to-skin after drying) keeps body temperature stable; immediate bathing and exposure increase heat loss.",
+"xa": "لمنع فقد الحرارة نحط المولود تحت radiant warmer."
+},
+"17481": {
+"x": "WHO recommends delaying the first full bath until at least 24 hours after birth to prevent hypothermia and hypoglycemia and keep the protective vernix.",
+"xa": "أول حمام للمولود بعد 24 ساعة من الولادة."
+},
+"17482": {
+"x": "Infants should sleep on their back (supine) to lower the risk of sudden infant death syndrome (SIDS).",
+"xa": "المولود ينام على ظهره (supine) لتقليل خطر SIDS."
+},
+"17483": {
+"x": "PKU screening is done between 24 and 72 hours after birth, once the baby has had enough milk protein for phenylalanine to rise; testing too early may give false negatives.",
+"xa": "فحص PKU يتم بين 24 و72 ساعة بعد الولادة."
+},
+"17484": {
+"x": "Babies of hypertensive mothers may be growth-restricted or preterm and affected by maternal drugs (e.g., magnesium, labetalol), so they are watched for respiratory distress, hypoglycemia and drug effects.",
+"xa": "مولود الأم المصابة بالضغط نراقبه لضيق التنفس وهبوط السكر وتأثير أدوية الأم."
+},
+"17485": {
+"x": "Phototherapy can cause skin rashes, drying and irritation from loose stools, so regular skin care and assessment are essential; eyes must stay covered.",
+"xa": "أثناء phototherapy نهتم بالعناية بالجلد ونفحصه باستمرار."
+},
+"17487": {
+"x": "After hypospadias repair, double diapering protects the urinary stent: the inner diaper holds stool and the stent drains into the outer diaper; circumcision is avoided.",
+"xa": "بعد عملية hypospadias نستخدم double diapering لحماية الـ stent."
+},
+"17488": {
+"x": "A 29-week infant whose mother had no antenatal steroids lacks surfactant; worsening distress with ground-glass lungs and air bronchograms on X-ray is classic RDS.",
+"xa": "خديج بدون كورتيزون قبل الولادة مع صورة ground-glass = Respiratory distress syndrome."
+},
+"17489": {
+"x": "Circumcision is delayed in epispadias and hypospadias because the foreskin may be used to reconstruct the urethra.",
+"xa": "في epispadias نأجل الختان لأن الـ foreskin نحتاجه في العملية."
+},
+"17491": {
+"q": "A mother asks for non-pharmacologic ways to care for her newborn’s umbilical cord stump and keep the baby comfortable. The nurse recommends:",
+"o": [
+"Herbal application",
+"Keep the cord clean and dry (dry cord care)",
+"Tight binding",
+"Alcohol swabbing"
+],
+"x": "The cord stump has no nerves; clean, dry care with the diaper folded below it prevents irritation and infection, while herbs and tight binding raise infection risk.",
+"xa": "العناية بالسرة: نخليها نظيفة وجافة (dry cord care) بدون أعشاب أو ربط."
+},
+"17492": {
+"x": "A demonstration followed by the mother's return demonstration confirms she can do cord care correctly; written instructions alone do not check skill.",
+"xa": "أفضل طريقة للتعليم: نشرح عمليًا ونخلي الأم تعيد (return demonstration)."
+},
+"17493": {
+"o": [
+"Keep the cord clean and dry and fold the diaper below the cord",
+"Cover tightly with diaper",
+"Wash with soap every hour",
+"Apply ointment daily"
+],
+"x": "Current guidance is dry cord care: keep the stump clean and dry, expose it to air and fold the diaper below it so it dries and separates; covering it tightly traps moisture.",
+"xa": "السرة تبقى نظيفة وجافة والحفاض تحتها (below the cord)."
+},
+"17494": {
+"x": "Healthy infants should always be placed supine to sleep, even after feeding; the gag reflex protects the airway, while side-lying and prone positions raise SIDS risk.",
+"xa": "حتى بعد الرضاعة الطفل ينام على ظهره (supine)."
+},
+"17495": {
+"x": "Heat passes from warm water to the skin through direct contact, which is conduction.",
+"xa": "اكتساب الحرارة من الماء بالتلامس = Conduction."
+},
+"17496": {
+"x": "Chronic constipation with ribbon-like stools and an empty rectum suggests Hirschsprung disease, which typically shows up as failure to pass meconium within 48 hours of birth.",
+"xa": "تاريخ Hirschsprung: تأخر نزول العقي (meconium) أكثر من 48 ساعة بعد الولادة."
+},
+"17497": {
+"x": "After circumcision, parents should check for bleeding and make sure the baby urinates; the yellow crust is normal healing tissue and should not be removed.",
+"xa": "بعد الختان نراقب النزيف ونتأكد إن الطفل يتبول."
+},
+"17498": {
+"x": "Abdominal pain with ribbon-like stools suggests Hirschsprung disease, which is linked with delayed passage of meconium after birth.",
+"xa": "البراز الشريطي (ribbon-like) مع تاريخ تأخر العقي = Hirschsprung."
+},
+"17499": {
+"x": "Vitamin A is needed to form rhodopsin for vision in dim light and to keep the cornea healthy.",
+"xa": "Vitamin A ضروري للنظر الطبيعي."
+},
+"17500": {
+"a": 2,
+"x": "Bleeding (hemorrhage) is the most common and most serious early complication after circumcision, so parents are taught to check the site often; infection is less common.",
+"xa": "أهم مضاعفة بعد الختان هي النزيف (hemorrhage)."
+},
+"17501": {
+"x": "A febrile mother suggests intrapartum infection (e.g., chorioamnionitis) passed to the baby, causing early-onset neonatal sepsis.",
+"xa": "حرارة الأم تدل على عدوى انتقلت للمولود (early-onset sepsis)."
+}
+}

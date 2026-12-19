@@ -1,0 +1,384 @@
+{
+ "17268": {
+  "a": 3,
+  "x": "An unrepaired cleft lip stops the infant from forming a good seal on the nipple, so the main problem is poor sucking and feeding difficulty. Infection and bleeding are not typical results of waiting for surgery.",
+  "xa": "تأخير عملية الشفة الأرنبية (cleft lip) يسبب صعوبة في الرضاعة (feeding difficulty)."
+ },
+ "17269": {
+  "x": "Feeding in an upright position lets gravity move milk toward the stomach and lowers the risk of aspiration and choking. Supine or flat positions raise that risk.",
+  "xa": "رضاعة طفل الشفة الأرنبية تكون وهو جالس (upright) لتقليل الشفط (aspiration)."
+ },
+ "17275": {
+  "x": "In TEF, secretions and feeds can enter the lungs. Keeping the head elevated and suctioning the upper pouch protects the airway, and the infant stays NPO.",
+  "xa": "في الناسور الرغامي المريئي (TEF): ارفع الرأس واشفط الإفرازات ولا تطعم الطفل بالفم."
+ },
+ "17285": {
+  "q": "A newborn's APGAR score was 10 at 5 minutes. Half an hour later, the baby is dusky and bluish (cyanosis) with a heart rate of 140/min. What is the nurse's first and most appropriate action?",
+  "x": "New central cyanosis means poor oxygenation, so the nurse gives oxygen right away. The earlier APGAR score does not predict current status, and the APGAR is not repeated at this point.",
+  "xa": "الزرقة (cyanosis) عند المولود تحتاج أكسجين فوراً."
+ },
+ "17293": {
+  "q": "A newborn has tracheoesophageal fistula (TEF). What is the priority nursing action?",
+  "x": "Keep the infant NPO and suction secretions to prevent aspiration into the lungs. Feeding is dangerous until the defect is repaired.",
+  "xa": "في TEF: صيام تام (NPO) مع شفط الإفرازات."
+ },
+ "17295": {
+  "q": "What are the characteristic signs and symptoms of Hirschsprung's disease in a newborn?",
+  "x": "Hirschsprung's disease has no nerve cells (aganglionic segment) in part of the colon, so the newborn fails to pass meconium in the first 24–48 hours. Projectile vomiting with an olive-shaped mass points to pyloric stenosis instead.",
+  "xa": "علامة مرض هيرشسبرونغ عدم نزول العقي (meconium) خلال 24–48 ساعة."
+ },
+ "17299": {
+  "x": "Hand hygiene before and after touching the newborn is the single most effective way to prevent spreading infection. Breastfeeding actually protects the baby.",
+  "xa": "غسل اليدين قبل وبعد لمس المولود أهم وسيلة لمنع العدوى."
+ },
+ "17306": {
+  "x": "PKU screening is done after 24 hours of milk feeding, usually between 24 and 72 hours of life. A test taken too early can give a false-negative result.",
+  "xa": "فحص PKU يُعمل بين 24 و72 ساعة بعد بدء الرضاعة."
+ },
+ "17313": {
+  "x": "Evaporative heat loss happens when amniotic fluid dries off the wet skin, so drying the baby right away prevents it. Warmers and closed doors address radiation and convection.",
+  "xa": "تجفيف المولود مباشرة يمنع فقدان الحرارة بالتبخر (evaporation)."
+ },
+ "17314": {
+  "x": "BCG is a live vaccine that protects against tuberculosis, especially its severe forms in children. DTaP covers pertussis, tetanus and diphtheria.",
+  "xa": "لقاح السل هو BCG."
+ },
+ "17320": {
+  "q": "When assessing a newborn's weight on a scale, the nurse must avoid heat loss by:",
+  "x": "Placing the baby on a cold scale causes heat loss by conduction (direct contact). Covering the scale with a warm blanket prevents it.",
+  "xa": "وزن المولود على ميزان بارد يسبب فقدان حرارة بالتوصيل (conduction)، فغطِّ الميزان."
+ },
+ "17321": {
+  "x": "Direct contact with the cold surface of the scale causes conduction heat loss. A warmed cover on the scale prevents it.",
+  "xa": "الميزان البارد يسبب فقدان الحرارة بالتوصيل (conduction)."
+ },
+ "17322": {
+  "x": "Preterm infants have a lot of lanugo, mainly over the back and shoulders. It thins out as gestation advances and is never found on the palms or soles.",
+  "xa": "شعر الزغب (lanugo) عند الخديج يكثر على الظهر."
+ },
+ "17325": {
+  "x": "Infant skull sutures and fontanels are still open, so raised ICP shows as a bulging, tense fontanel. Kernig's sign and nuchal rigidity point to meningeal irritation, and infants cannot report diplopia.",
+  "xa": "انتفاخ اليافوخ (bulging fontanel) علامة مهمة لارتفاع ضغط الدماغ عند الرضيع."
+ },
+ "17327": {
+  "q": "A term newborn appears normal at birth. Two hours later, the nurse notes minimal cyanosis. The first nursing action should be to:",
+  "x": "Mild cyanosis in an otherwise well newborn is often caused by cold stress (acrocyanosis), so the first step is to check the temperature and warm the baby. CPR and urgent oxygen are for significant distress.",
+  "xa": "الزرقة الخفيفة عند المولود غالباً من البرد، فأول شيء قِس الحرارة."
+ },
+ "17328": {
+  "q": "A newborn has not passed meconium within the first 24–48 hours. What is a common congenital condition that can cause this?",
+  "x": "In Hirschsprung's disease, the aganglionic colon segment cannot push stool forward, so meconium is delayed. Pyloric stenosis causes vomiting, not delayed meconium.",
+  "xa": "تأخر نزول العقي أكثر من 24–48 ساعة يدل على هيرشسبرونغ (Hirschsprung)."
+ },
+ "17329": {
+  "q": "A newborn is delivered to a mother with a history of gestational diabetes. The nurse's priority assessment for the newborn should be to monitor for which condition?",
+  "x": "Maternal hyperglycemia makes the fetus produce extra insulin, and after the cord is cut this high insulin quickly drops the baby's glucose. Hypoglycemia is the priority to watch for.",
+  "xa": "مولود الأم السكرية معرّض لانخفاض السكر (hypoglycemia)."
+ },
+ "17331": {
+  "x": "RhoGAM destroys fetal Rh-positive cells in the mother's blood before she makes antibodies. This prevents sensitization and hemolytic disease in future pregnancies.",
+  "xa": "إبرة RhoGAM تمنع تكوّن أجسام مضادة عند الأم للحمل القادم."
+ },
+ "17332": {
+  "x": "RhoGAM is given within 72 hours after birth so the Rh-negative mother does not develop anti-D antibodies that would attack a future Rh-positive fetus.",
+  "xa": "RhoGAM يُعطى خلال 72 ساعة لمنع التحسس (sensitization) في الحمل القادم."
+ },
+ "17333": {
+  "x": "Breast milk (late-onset) jaundice usually appears after the first week, around day 7, and may last for weeks. Early breastfeeding jaundice appears in the first few days because of poor intake.",
+  "xa": "يرقان حليب الأم (breast milk jaundice) يبدأ بعد الأسبوع الأول تقريباً."
+ },
+ "17334": {
+  "a": 0,
+  "o": [
+   "Helps maintain the newborn's blood glucose and prevent hypoglycemia",
+   "Improve bonding",
+   "Reduce infection only",
+   "Increase weight"
+  ],
+  "x": "Early and frequent breastfeeding gives the infant of a diabetic mother a steady glucose supply, which helps prevent neonatal hypoglycemia. Bonding is a general benefit, not the one specific to diabetes.",
+  "xa": "الرضاعة المبكرة لمولود الأم السكرية تمنع انخفاض السكر (hypoglycemia)."
+ },
+ "17335": {
+  "x": "A weight below the 10th percentile for gestational age is defined as small for gestational age (SGA). The 10th to 90th percentile is AGA, and above the 90th is LGA.",
+  "xa": "الوزن أقل من الـ10 percentile يعني SGA."
+ },
+ "17336": {
+  "x": "Drying the newborn right away prevents heat loss and stimulates breathing. Routine suctioning is not needed for a vigorous baby, and vitamin K and the bath can wait.",
+  "xa": "بعد الولادة مباشرة: جفّف المولود بمنشفة دافئة."
+ },
+ "17337": {
+  "x": "Active genital herpes lesions at term call for cesarean birth before or soon after membranes rupture, to avoid exposing the baby to the virus in the birth canal. Vaginal and instrumental deliveries raise the risk of neonatal herpes.",
+  "xa": "وجود هربس تناسلي نشط وقت الولادة يستلزم ولادة قيصرية (C-section)."
+ },
+ "17338": {
+  "x": "Breastfeeding is a skill that mother and baby learn together with support and practice. Feeding should be on demand, not on a strict schedule.",
+  "xa": "الرضاعة مهارة يتعلمها الطفل والأم مع الدعم والممارسة."
+ },
+ "17339": {
+  "x": "Opioids cross the placenta and can depress the newborn's breathing, especially when given close to delivery. Naloxone and respiratory support may be needed.",
+  "xa": "المسكنات الأفيونية (opioids) للأم قد تسبب تثبيط التنفس عند المولود."
+ },
+ "17340": {
+  "x": "The nurse respects the mother's choice but first makes sure it is informed by explaining the benefits of breastfeeding. Forcing or ignoring her are both inappropriate.",
+  "xa": "ثقّف الأم عن فوائد الرضاعة الطبيعية مع احترام قرارها."
+ },
+ "17341": {
+  "x": "Where safe formula is available, as in Saudi Arabia, HIV-positive mothers are advised not to breastfeed even on ART, because some risk of transmission through milk remains.",
+  "xa": "الأم المصابة بالإيدز (HIV) لا ترضع طبيعياً حتى مع العلاج إذا توفر الحليب الصناعي."
+ },
+ "17343": {
+  "o": [
+   "Continue breastfeeding without any changes as the benefits outweigh the risks.",
+   "Temporarily interrupt breastfeeding and express milk until the mother is non-infectious, typically after 2 weeks of treatment, and the infant is on prophylactic medication.",
+   "Stop breastfeeding completely, as the risk of transmission is too high.",
+   "Only breastfeed if the infant tests positive for TB."
+  ],
+  "x": "Active TB spreads by airborne droplets, not usually through milk. The mother avoids close contact until she is non-infectious (about 2 weeks of treatment), while expressed milk can be given and the infant receives prophylaxis.",
+  "xa": "أم السل النشط تشفط الحليب ويُعطى للطفل حتى تصبح غير معدية بعد أسبوعين علاج تقريباً."
+ },
+ "17344": {
+  "x": "COVID-19 is not transmitted through breast milk, so breastfeeding continues while the mother wears a mask and washes her hands. This keeps the benefits and lowers droplet risk.",
+  "xa": "أم كورونا ترضع مع لبس الكمام وغسل اليدين."
+ },
+ "17346": {
+  "x": "Group B Streptococcus colonizing the vagina is the leading cause of early-onset neonatal sepsis acquired during birth. This is why mothers are screened at 35–37 weeks.",
+  "xa": "أشهر سبب لعدوى المولود من الولادة الطبيعية هو GBS."
+ },
+ "17347": {
+  "a": 3,
+  "x": "Jaundice starting after the first week in a well, breastfed baby is breast milk jaundice, caused by milk factors that raise bilirubin reabsorption. Breastfeeding jaundice appears earlier, in the first days, because of poor intake.",
+  "xa": "اليرقان في اليوم التاسع مع الرضاعة هو يرقان حليب الأم (breast milk jaundice)."
+ },
+ "17349": {
+  "x": "A weight at the 20th percentile falls between the 10th and 90th, so the infant is appropriate for gestational age. The weight of 850 g also counts as extremely low birth weight, but the growth-chart classification is AGA.",
+  "xa": "الوزن بين الـ10 والـ90 percentile يعني AGA."
+ },
+ "17350": {
+  "x": "Maternal diabetes causes fetal hyperinsulinism, which leads to macrosomia (LGA) and hypoglycemia after birth, as seen in this jittery baby. Preeclampsia, smoking and sickle cell disease cause growth restriction.",
+  "xa": "المولود الكبير (LGA) مع هبوط السكر يدل على سكري الأم."
+ },
+ "17351": {
+  "a": 2,
+  "x": "A term baby weighing 1800 g is below the 10th percentile for gestational age, so the baby is SGA (and low birth weight). VLBW means less than 1500 g, so it does not fit.",
+  "xa": "مولود مكتمل وزنه 1800 غرام يُصنّف SGA."
+ },
+ "17352": {
+  "x": "At 38 weeks, 1800 g is well below the 10th percentile, so the baby is small for gestational age. VLBW requires a weight under 1500 g.",
+  "xa": "وزن 1800 غرام في الأسبوع 38 = SGA."
+ },
+ "17353": {
+  "x": "A birth weight between the 10th and 90th percentiles for gestational age is appropriate for gestational age (AGA).",
+  "xa": "الوزن بين 10 و90 percentile = AGA."
+ },
+ "17355": {
+  "x": "Breastfeeding mainly delays the return of menses, but ovulation can occur before the first period, so it is not reliable contraception. The mother still needs a method, preferably a progestin-only one.",
+  "xa": "الرضاعة تؤخر الدورة فقط، والإباضة ممكن تحدث قبلها فتحتاج الأم وسيلة منع حمل."
+ },
+ "17356": {
+  "x": "In the immediate postpartum period, vital signs are checked every 15 minutes for the first hour and then every 30 minutes, so hemorrhage or instability is detected early.",
+  "xa": "العلامات الحيوية بعد الولادة كل 15 دقيقة في الساعة الأولى ثم كل 30 دقيقة."
+ },
+ "17357": {
+  "x": "Untreated maternal chlamydia can pass to the baby during birth and cause neonatal conjunctivitis (and pneumonia). It does not cause structural defects.",
+  "xa": "الكلاميديا غير المعالجة تسبب التهاب ملتحمة المولود (ophthalmia neonatorum)."
+ },
+ "17358": {
+  "x": "Nicotine and carbon monoxide narrow blood vessels and lower oxygen supply to the placenta, leading to growth restriction and low birth weight.",
+  "xa": "التدخين أثناء الحمل يسبب نقص وزن المولود (low birth weight)."
+ },
+ "17359": {
+  "o": [
+   "Hyperglycemia",
+   "Hypoglycemia",
+   "Hypernatremia",
+   "Hyponatremia"
+  ],
+  "x": "Fetal hyperinsulinism continues after birth, while maternal glucose is suddenly cut off, so the newborn becomes hypoglycemic. Abruptio placentae is a maternal complication.",
+  "xa": "مولود سكري الحمل معرّض لانخفاض السكر (hypoglycemia)."
+ },
+ "17360": {
+  "x": "Any birth weight under 1000 g is extremely low birth weight, whatever the gestational age. LBW is under 2500 g and VLBW is under 1500 g.",
+  "xa": "الوزن أقل من 1000 غرام = ELBW."
+ },
+ "17361": {
+  "x": "Maternal hyperglycemia leads to fetal hyperinsulinism, which acts as a growth hormone and causes macrosomia. Smoking, preeclampsia and malnutrition cause small babies.",
+  "xa": "أكثر سبب لكِبر حجم المولود (LGA) هو سكري الأم."
+ },
+ "17362": {
+  "x": "Antenatal corticosteroids such as betamethasone speed fetal lung maturity and surfactant production, which lowers the risk of RDS. Magnesium protects the brain, not the lungs.",
+  "xa": "الكورتيزون للأم قبل الولادة المبكرة (betamethasone) يقوّي رئة الجنين."
+ },
+ "17363": {
+  "x": "Of the choices given, clearing the airway by suctioning the mouth and nose comes first. Current NRP advises against routine intubation for suction and moves on to ventilation if the baby is not breathing.",
+  "xa": "مع العقي (meconium) وضيق النفس: نظّف المجرى الهوائي بالشفط أولاً."
+ },
+ "17365": {
+  "q": "A pregnant woman at 34 weeks is admitted with preeclampsia. Which finding should the nurse watch for as a sign that her condition is getting worse?",
+  "x": "Epigastric or RUQ pain reflects liver swelling or HELLP and signals severe preeclampsia or impending eclampsia. Mild ankle edema and a BP of 136/84 are not signs of worsening.",
+  "xa": "ألم أعلى البطن (epigastric pain) علامة خطر لتفاقم تسمم الحمل."
+ },
+ "17366": {
+  "q": "Which hormones do combined oral contraceptive pills (COCPs) contain?",
+  "x": "Combined pills contain both estrogen and progestin, which together suppress ovulation. The mini-pill contains progestin only.",
+  "xa": "حبوب منع الحمل المركبة فيها estrogen و progestin."
+ },
+ "17367": {
+  "q": "A woman who missed her period comes to the clinic to confirm pregnancy. Which hormone does the pregnancy test detect?",
+  "x": "Pregnancy tests detect hCG, which the trophoblast secretes soon after implantation. It can be found in blood and urine.",
+  "xa": "اختبار الحمل يكشف هرمون hCG."
+ },
+ "17368": {
+  "q": "A 34-week pregnant woman was admitted with preterm labor. Her condition became stable and she is being discharged. The nurse explains when she should return to the hospital. Which statement indicates that the patient needs further teaching?",
+  "x": "A patient should never check her own cervical dilation, so this statement shows she needs more teaching. Bleeding, decreased fetal movement and regular contractions are correct reasons to return.",
+  "xa": "الحامل لا تفحص عنق الرحم بنفسها؛ هذا يحتاج تصحيح."
+ },
+ "17372": {
+  "q": "A premature newborn born at 33 weeks gestation has been admitted to the NICU. How can the nurse prevent infection?",
+  "x": "Without a specific infection, standard precautions with strict hand hygiene are used for all neonates. Transmission-based precautions are only for known or suspected infections.",
+  "xa": "الخديج بدون عدوى: احتياطات قياسية (standard precautions) وغسل اليدين."
+ },
+ "17374": {
+  "q": "A patient has just come out of general anesthesia. What is the nurse's priority?",
+  "x": "A patient emerging from anesthesia is drowsy and disoriented, so raising the side rails prevents falls. Ambulation and oral fluids come later. (Airway is always first when it is offered as an option.)",
+  "xa": "بعد التخدير العام: ارفع حواجز السرير للسلامة."
+ },
+ "17375": {
+  "q": "A newborn of a mother with gestational diabetes refuses both breast and bottle feeding. What should the nurse do?",
+  "x": "Poor feeding in an infant of a diabetic mother can be a sign of hypoglycemia, so the nurse checks blood glucose and treats it. Water or waiting is unsafe.",
+  "xa": "مولود الأم السكرية الرافض للرضاعة: افحص السكر فوراً."
+ },
+ "17378": {
+  "q": "A pregnant woman at 36 weeks gestation who was involved in a car accident presents with mild vaginal bleeding and severe abdominal pain on palpation. What is the most likely diagnosis?",
+  "x": "Trauma followed by painful bleeding and a tender abdomen is the classic picture of placental abruption. Placenta previa causes painless bright-red bleeding.",
+  "xa": "نزيف مع ألم شديد بعد حادث = انفصال المشيمة (abruptio placentae)."
+ },
+ "17379": {
+  "q": "What does meconium-stained amniotic fluid indicate?",
+  "x": "Fetal hypoxia stimulates the bowel and relaxes the anal sphincter, so meconium in the fluid suggests fetal distress. It also carries a risk of meconium aspiration.",
+  "xa": "السائل الأمينوسي الملوّن بالعقي يدل على ضائقة جنينية (fetal distress)."
+ },
+ "17380": {
+  "q": "A new mother tests positive for COVID-19 shortly after delivery. She is asymptomatic and wishes to breastfeed her healthy newborn. How should the mother breastfeed her infant?",
+  "x": "Direct breastfeeding is encouraged with a mask and hand hygiene, since the virus is not passed through milk. This lowers droplet spread to the baby.",
+  "xa": "أم كورونا ترضع مباشرة مع كمام وغسل يدين."
+ },
+ "17381": {
+  "q": "A 15-day-old newborn received adequate resuscitation but shows no response. What is the appropriate action?",
+  "x": "If there is still no heart rate or response after adequate resuscitation (about 20 minutes), it is reasonable to stop after discussion with the team and family. More epinephrine or oxygen alone will not change the outcome.",
+  "xa": "إذا لم يستجب المولود بعد إنعاش كافٍ يتم إيقاف الإنعاش."
+ },
+ "17382": {
+  "q": "A neonate is born with a myelomeningocele (a form of spina bifida). What is the priority position for this infant before surgical repair?",
+  "x": "The prone position keeps pressure off the exposed sac and prevents rupture and infection before surgery. Supine and side-lying positions can damage the sac.",
+  "xa": "طفل القيلة السحائية النخاعية (myelomeningocele) يوضع على بطنه (prone) قبل العملية."
+ },
+ "17383": {
+  "q": "A newborn of a mother with diabetes mellitus (DM) is at high risk for which immediate complication?",
+  "x": "High fetal insulin levels remain after birth and quickly drop the baby's blood sugar, causing hypoglycemia within the first hours.",
+  "xa": "مولود الأم السكرية معرّض لهبوط السكر (hypoglycemia)."
+ },
+ "17384": {
+  "q": "Which site is considered the best site for administering the vitamin K injection to a newborn?",
+  "x": "The vastus lateralis is the recommended IM site in newborns because it is well developed and away from major nerves. The deltoid and gluteal muscles are too small at this age.",
+  "xa": "إبرة فيتامين K للمولود تُعطى في عضلة الفخذ (vastus lateralis)."
+ },
+ "17385": {
+  "q": "A 62-year-old woman is admitted to the emergency department for the fourth time this year with severe injuries and bruises. What is the nurse's responsibility to prevent this from happening again?",
+  "x": "Repeated injuries suggest abuse, which the nurse must report to the proper authorities and document. Telling her to move or discharging her to a shelter does not meet the legal reporting duty.",
+  "xa": "الإصابات المتكررة تدل على عنف ويجب على الممرض الإبلاغ عنه وتوثيقه."
+ },
+ "17386": {
+  "q": "A child is admitted to the NICU/hospital. When the mother leaves, the child starts crying loudly. Which stage of separation anxiety is this?",
+  "o": [
+   "Protest",
+   "Despair",
+   "Detachment (denial)",
+   "Regression"
+  ],
+  "a": 0,
+  "x": "Protest is the first stage of separation anxiety: loud crying and searching for the parent when they leave. Despair (withdrawn, sad) and detachment come later.",
+  "xa": "البكاء الشديد عند مغادرة الأم هو مرحلة الاحتجاج (protest)."
+ },
+ "17389": {
+  "x": "Shunt blockage raises ICP. In an infant this shows as a bulging, tense fontanel, a high-pitched cry and sunset eyes. A sunken fontanel points to dehydration.",
+  "xa": "انسداد الصمام (VP shunt) يسبب انتفاخ اليافوخ وبكاء حاد وعيون غاربة (sunset eyes)."
+ },
+ "17392": {
+  "x": "Acrocyanosis in the first hours is usually normal and linked to cold, so the nurse first checks the temperature. Oxygen is not needed for peripheral cyanosis alone.",
+  "xa": "زرقة الأطراف (acrocyanosis) طبيعية غالباً؛ قِس الحرارة أولاً."
+ },
+ "17393": {
+  "x": "Oral sucrose, given with sucking, is an evidence-based way to reduce procedural pain in young infants, often together with a local block.",
+  "xa": "السكروز بالفم (oral sucrose) يخفف ألم الرضيع أثناء الإجراءات."
+ },
+ "17394": {
+  "x": "A bulging fontanel in an infant with a VP shunt suggests the shunt is blocked and CSF is building up. This raises ICP and needs urgent assessment.",
+  "xa": "انتفاخ اليافوخ مع وجود VP shunt يدل على انسداد الصمام."
+ },
+ "17395": {
+  "x": "A bulging anterior fontanel reflects raised intracranial pressure, which in a shunted infant often means the shunt is malfunctioning.",
+  "xa": "انتفاخ اليافوخ يعني ارتفاع ضغط الدماغ (ICP)."
+ },
+ "17396": {
+  "x": "Headache (often seen as irritability in toddlers) is an early sign of raised ICP. Bradycardia and irregular breathing are late signs, and the fontanel is usually closed by age 2.",
+  "xa": "الصداع علامة مبكرة لارتفاع ضغط الدماغ عند الطفل عمر سنتين."
+ },
+ "17397": {
+  "a": 1,
+  "x": "After craniotomy, a bulging fontanel signals rising intracranial pressure from edema or bleeding and must be reported right away. Dehydration causes a sunken fontanel.",
+  "xa": "انتفاخ اليافوخ بعد عملية الدماغ يدل على ارتفاع ضغط الدماغ (ICP)."
+ },
+ "17398": {
+  "x": "Nutritional rickets is caused by vitamin D deficiency, so the diet should include vitamin D sources such as fatty fish, egg yolks and fortified dairy, along with sun exposure.",
+  "xa": "الكساح (rickets) يُعالج بأطعمة غنية بفيتامين D مثل السمك والبيض والحليب المدعم."
+ },
+ "17399": {
+  "x": "Of the options, a bulging fontanel is the sign that fits raised ICP, since the anterior fontanel may still be open up to about 18–24 months. Hypotension and constipation are not ICP signs.",
+  "xa": "من علامات ارتفاع ضغط الدماغ انتفاخ اليافوخ إذا لم يُغلق بعد."
+ },
+ "17400": {
+  "x": "Headache is an early sign of increased ICP in a toddler. Bradycardia and fixed pupils are late signs, and a bulging fontanel is unlikely after it closes.",
+  "xa": "الصداع علامة مبكرة لارتفاع ضغط الدماغ عند الطفل."
+ },
+ "17401": {
+  "x": "Ventricular fibrillation is a lethal rhythm at any age and needs immediate resuscitation. It is never a normal neonatal variation.",
+  "xa": "الرجفان البطيني (VF) خطر على الحياة ويحتاج تدخل فوري."
+ },
+ "17402": {
+  "x": "A birth weight of about 1000 g or less is classified as extremely low birth weight. VLBW is under 1500 g and LBW is under 2500 g.",
+  "xa": "وزن 1000 غرام أو أقل = ELBW."
+ },
+ "17403": {
+  "q": "A 3-day-old breastfed infant has mild physiological jaundice with a total serum bilirubin of 10 mg/dL. The infant is active, alert, and stooling normally. What should the nurse advise the mother?",
+  "o": [
+   "Discontinue breastfeeding permanently and initiate soy formula",
+   "Encourage frequent breastfeeding (every 2 to 3 hours) to stimulate peristalsis and bilirubin excretion, with planned follow-up",
+   "Administer plain glucose water between feedings",
+   "Keep the newborn completely NPO for 12 hours"
+  ],
+  "x": "Frequent breastfeeding boosts intake and stooling, so more bilirubin leaves through the gut. Glucose water and NPO make jaundice worse.",
+  "xa": "في اليرقان الفسيولوجي: أكثري الرضاعة كل 2–3 ساعات."
+ },
+ "17404": {
+  "x": "Infants should always sleep on their back (supine) to lower the risk of SIDS. The prone position raises that risk.",
+  "xa": "نوم الرضيع على ظهره (supine) يقلل خطر متلازمة الموت المفاجئ (SIDS)."
+ },
+ "17405": {
+  "x": "A rectal biopsy that shows no ganglion cells confirms Hirschsprung disease. X-ray and barium enema only suggest the diagnosis.",
+  "xa": "التشخيص المؤكد لهيرشسبرونغ هو خزعة المستقيم (rectal biopsy)."
+ },
+ "17406": {
+  "x": "Failure to pass meconium within 24–48 hours is the key early sign of Hirschsprung disease, caused by the aganglionic bowel segment.",
+  "xa": "عدم نزول العقي خلال 24–48 ساعة يدعم تشخيص هيرشسبرونغ."
+ },
+ "17407": {
+  "q": "During the first 3 months of life, by approximately how much does an infant's head circumference increase each month?",
+  "x": "Head circumference grows about 2 cm per month in the first 3 months (about 6 cm in total). Growth then slows to around 1 cm per month from 4 to 6 months.",
+  "xa": "محيط رأس الرضيع يزيد حوالي 2 سم شهرياً في أول 3 أشهر."
+ },
+ "17408": {
+  "q": "A 3-week-old neonate presents with rhinorrhea, a temperature of 38.1°C, sneezing, and reduced oral intake. The mother asks if she should buy over-the-counter pediatric cough syrups and antibiotics. How should the nurse respond?",
+  "x": "Fever in a baby under 28 days needs prompt medical evaluation. OTC cough and cold medicines are unsafe in infants, and antibiotics should never be given without a prescription.",
+  "xa": "الحرارة عند المولود أقل من شهر تحتاج فحص طبي فوري بدون أدوية كحة."
+ }
+}

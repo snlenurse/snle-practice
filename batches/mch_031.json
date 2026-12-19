@@ -1,0 +1,339 @@
+{
+ "17503": {
+  "x": "A maternal fever before delivery suggests intrapartum infection, so the newborn is watched for neonatal sepsis; hypoglycemia, jaundice and TTN are not directly linked to maternal fever.",
+  "xa": "حرارة الأم قبل الولادة تعرّض المولود لتسمم الدم (Neonatal Sepsis)."
+ },
+ "17504": {
+  "x": "Bacteria in the birth canal (e.g., gonorrhea, chlamydia) can infect the baby's eyes during delivery, causing ophthalmia neonatorum.",
+  "xa": "عدوى الأم البكتيرية قد تسبب التهاب عيون المولود (Ophthalmia neonatorum)."
+ },
+ "17505": {
+  "x": "Maternal hyperglycemia makes the fetus produce extra insulin; after the cord is cut the glucose supply stops but insulin stays high, causing neonatal hypoglycemia.",
+  "xa": "مولود الأم السكرية معرض لهبوط السكر (Hypoglycemia) بسبب زيادة الإنسولين عنده."
+ },
+ "17506": {
+  "x": "Holding the baby skin-to-skin right after birth mainly promotes maternal–infant bonding (and also helps warmth and breastfeeding).",
+  "xa": "حمل الأم لمولودها بعد الولادة مباشرة يعزز الترابط (Bonding)."
+ },
+ "17507": {
+  "x": "The main complications after circumcision are bleeding and infection, so the mother should check the site for blood and for swelling, foul discharge or fever.",
+  "xa": "بعد الختان راقبي النزيف والالتهاب."
+ },
+ "17508": {
+  "x": "Teaching after circumcision focuses on watching for bleeding and signs of infection; feeding and diaper changes continue normally.",
+  "xa": "أهم شي بعد الختان مراقبة النزيف والعدوى."
+ },
+ "17509": {
+  "x": "The diaper should be folded below the cord so it stays dry and exposed to air, which speeds drying and separation; covering it, keeping it wet or using ointments delays healing.",
+  "xa": "لا تغطي السرة بالحفاض وخليها نظيفة وناشفة.",
+  "q": "A mother is being discharged with her newborn. What is the most important instruction for umbilical cord care?"
+ },
+ "17510": {
+  "x": "Keeping the cord stump clean and dry helps it dry out and fall off and lowers infection risk; moisture, tight bandages and lotions slow healing.",
+  "xa": "السرة لازم تبقى نظيفة وجافة (Clean and dry)."
+ },
+ "17511": {
+  "x": "Bleeding is the most immediate complication after circumcision, so teaching the mother to check for it is the priority.",
+  "xa": "الأولوية بعد الختان تعليم الأم علامات النزيف."
+ },
+ "17512": {
+  "x": "Gonorrhea passed during vaginal birth can cause ophthalmia neonatorum, a serious eye infection that can impair vision or cause blindness.",
+  "xa": "سيلان الأم (Gonorrhea) يسبب التهاب عيون المولود وقد يضعف النظر."
+ },
+ "17513": {
+  "x": "Warming the bath water prevents conduction, which is heat loss through direct contact between the baby's skin and a cooler surface or liquid.",
+  "xa": "تدفئة ماء الحمام تمنع فقد الحرارة بالتوصيل (Conduction)."
+ },
+ "17514": {
+  "x": "Explaining why phototherapy is used and reassuring the mother reduces her anxiety; dismissing her or sending her away is not therapeutic.",
+  "xa": "اشرحي للأم فائدة العلاج الضوئي وطمنيها."
+ },
+ "17515": {
+  "x": "The cord should be kept clean and the diaper folded below it so the stump stays dry and exposed to air; tight covering and creams delay drying.",
+  "xa": "خلي الحفاض تحت السرة عشان تبقى ناشفة."
+ },
+ "17516": {
+  "x": "Withdrawal of maternal estrogen after birth can cause a small blood-tinged vaginal discharge in baby girls (pseudomenstruation), which is normal and temporary.",
+  "xa": "النزول الدموي البسيط عند البنت المولودة طبيعي بسبب هرمونات الأم (Pseudomenstruation)."
+ },
+ "17517": {
+  "x": "A yellowish film or crust forms on the glans within a day or two after circumcision as part of normal healing and should not be removed; it is not pus.",
+  "xa": "الطبقة الصفراء على مكان الختان جزء من الالتئام الطبيعي."
+ },
+ "17518": {
+  "x": "Slight vaginal bleeding in a newborn girl comes from the sudden drop in maternal hormones after birth and is harmless.",
+  "xa": "نزيف بسيط عند البنت المولودة سببه انسحاب هرمونات الأم."
+ },
+ "17519": {
+  "x": "Swelling and bruise-like discoloration of the scrotum are common after hydrocele repair and usually go away on their own within days to weeks.",
+  "xa": "تورم وتغير لون الصفن بعد عملية القيلة المائية (Hydrocele) طبيعي ويختفي."
+ },
+ "17520": {
+  "x": "A crying baby cannot latch well, so the nurse should calm the baby first and then help with correct positioning and latch; forcing, stopping breastfeeding or giving formula are wrong.",
+  "xa": "هدّي الطفل أول، بعدين ساعدي الأم في الوضعية والالتقام الصحيح."
+ },
+ "17521": {
+  "x": "Formula mixed too concentrated (too little water) commonly causes constipation and dehydration; the other options are not typical results of wrong preparation.",
+  "xa": "تحضير الحليب الصناعي مركز زيادة يسبب إمساك (Constipation).",
+  "a": 3
+ },
+ "17524": {
+  "x": "Physiologic jaundice appears after 24 hours (peaks around day 3–5) in a well, feeding baby; it is normal and frequent breastfeeding should continue because it helps clear bilirubin.",
+  "xa": "الصفار الفسيولوجي طبيعي، واستمري بالرضاعة الطبيعية."
+ },
+ "17525": {
+  "x": "Nicotine and carbon monoxide reduce blood flow and oxygen to the placenta, so smoking in pregnancy is linked to growth restriction and low birth weight.",
+  "xa": "التدخين أثناء الحمل يسبب نقص وزن المولود (Low birth weight)."
+ },
+ "17526": {
+  "x": "Bath water touches the baby's skin directly, so warming it prevents heat loss by conduction; convection is heat loss to moving air.",
+  "xa": "تدفئة ماء الحمام تمنع فقد الحرارة بالتوصيل (Conduction).",
+  "a": 0
+ },
+ "17527": {
+  "x": "Maternal HIV antibodies cross the placenta, so antibody tests are positive in the baby for months; HIV DNA/RNA PCR repeated over the first months is used to confirm or exclude infection.",
+  "xa": "تشخيص الإيدز عند المولود يكون بفحص PCR وليس الأجسام المضادة."
+ },
+ "17531": {
+  "x": "High fetal insulin from maternal hyperglycemia persists after birth and drops the baby's blood sugar, so hypoglycemia is expected; these babies are usually large, not small.",
+  "xa": "مولود الأم السكرية متوقع عنده هبوط سكر (Hypoglycemia)."
+ },
+ "17532": {
+  "x": "The baby of a diabetic mother has excess insulin after birth and is at risk of hypoglycemia.",
+  "xa": "مولود الأم السكرية معرض لهبوط السكر."
+ },
+ "17533": {
+  "x": "Even with gestational diabetes, the fetus overproduces insulin, so the newborn's blood sugar can drop after birth (hypoglycemia).",
+  "xa": "سكري الحمل يعرّض المولود لهبوط السكر (Hypoglycemia)."
+ },
+ "17535": {
+  "x": "Fetal hyperinsulinism from maternal gestational diabetes leads to neonatal hypoglycemia once the maternal glucose supply stops.",
+  "xa": "سكري الحمل = خطر هبوط السكر عند المولود."
+ },
+ "17536": {
+  "x": "Gonococcal ophthalmia neonatorum can quickly damage the cornea and cause blindness, which is why eye prophylaxis is given at birth.",
+  "xa": "أخطر مضاعفة لسيلان الأم على المولود هي العمى (Blindness)."
+ },
+ "17537": {
+  "x": "A prolonged maternal fever before delivery suggests infection that may pass to the baby, so neonatal sepsis is the expected concern.",
+  "xa": "حرارة الأم قبل الولادة = خطر تسمم الدم عند المولود (Sepsis)."
+ },
+ "17538": {
+  "x": "An open neural tube sac (myelomeningocele) must be covered with a sterile, moist saline dressing to prevent drying, rupture and infection until surgery; dry dressings stick and damage the sac.",
+  "xa": "كيس الحبل الشوكي المفتوح يغطى بشاش معقم مبلل بالمحلول الملحي (Moist sterile saline dressing).",
+  "a": 3,
+  "q": "A neonatal nurse is caring for an infant born with myelomeningocele (spina bifida cystica). The defect is open, and surgery is scheduled. The nurse focuses on preventing infection preoperatively. What is the priority nursing intervention?",
+  "o": [
+   "Keep the area clean and dry.",
+   "Leave the defect uncovered.",
+   "Cover with a dry sterile dressing.",
+   "Cover with a moist sterile saline dressing."
+  ]
+ },
+ "17539": {
+  "x": "Very low birth weight is under 1500 g and extremely low birth weight is under 1000 g, so a baby weighing exactly 1000 g is classed as very low birth weight.",
+  "xa": "وزن 1000 غرام يصنف وزن منخفض جداً (VLBW: أقل من 1500 غرام)."
+ },
+ "17540": {
+  "x": "Infants of insulin-dependent diabetic mothers have high insulin levels, so their blood glucose falls fastest in the first 1–2 hours, causing symptomatic hypoglycemia.",
+  "xa": "أول ساعة إلى ساعتين: مولود الأم السكرية معرض لهبوط السكر."
+ },
+ "17541": {
+  "x": "Before repair the infant with myelomeningocele is kept prone (on the abdomen) to avoid pressure on and injury to the sac.",
+  "xa": "طفل الـ Myelomeningocele ينحط على بطنه (Prone)."
+ },
+ "17543": {
+  "x": "The sac is covered with a sterile dressing (moistened with sterile saline) to keep it intact and prevent infection; exposing it, scrubbing with betadine or using creams risks damage and infection.",
+  "xa": "كيس الـ Meningomyelocele يغطى بشاش معقم مبلل لمنع العدوى.",
+  "o": [
+   "Wash sac with betadine every shift",
+   "Expose defect to room air",
+   "Apply antibiotic cream every 24 hours",
+   "Cover sac with a sterile moist saline dressing"
+  ]
+ },
+ "17544": {
+  "x": "Indomethacin (or ibuprofen), a prostaglandin inhibitor, is given to help close a PDA in neonates; surgery is used only if medication fails.",
+  "xa": "علاج القناة الشريانية المفتوحة (PDA) عند المولود هو Indomethacin."
+ },
+ "17545": {
+  "x": "MRI shows the spinal cord, nerves and brain in detail, so it best evaluates the extent of spina bifida and related problems like hydrocephalus.",
+  "xa": "أفضل فحص لتقييم الصلب المشقوق (Spina bifida) هو الرنين المغناطيسي MRI."
+ },
+ "17546": {
+  "x": "The baby's eyes must be covered during phototherapy to protect the retina from light damage; the baby stays undressed and fluids and feeds are increased, not reduced.",
+  "xa": "أهم شي في العلاج الضوئي تغطية عيون الطفل."
+ },
+ "17548": {
+  "x": "Excess fetal insulin continues after birth, so the infant of a diabetic mother is most at risk for hypoglycemia (polycythemia can also occur but is less immediate).",
+  "xa": "مولود الأم السكرية أكثر شي معرض لهبوط السكر."
+ },
+ "17549": {
+  "x": "Bile-stained (green) vomiting means the blockage is below the entry of the bile duct, i.e., intestinal obstruction; pyloric stenosis and gastric problems cause non-bilious vomiting.",
+  "xa": "الاستفراغ الأخضر (Bilious) يدل على انسداد الأمعاء."
+ },
+ "17550": {
+  "x": "Failure to pass meconium within 24–48 hours is an early sign of intestinal obstruction such as Hirschsprung disease or meconium ileus.",
+  "xa": "عدم نزول العقي (Meconium) خلال 48 ساعة علامة مبكرة لانسداد الأمعاء."
+ },
+ "17553": {
+  "x": "Jaundice comes from raised bilirubin, so the serum bilirubin level is the value to explain to the mother.",
+  "xa": "الصفار يقاس بمستوى البيليروبين (Bilirubin)."
+ },
+ "17554": {
+  "x": "Meconium aspiration can cause serious respiratory distress, so the baby needs close monitoring and support in the NICU.",
+  "xa": "المولود اللي استنشق العقي ينقل للعناية المركزة NICU."
+ },
+ "17555": {
+  "x": "Scores: HR 110 (>100) = 2, slow irregular breathing = 1, some flexion = 1, grimace = 1, pink body with blue extremities = 1, total 6.",
+  "xa": "مجموع الأبغار هنا 6."
+ },
+ "17559": {
+  "x": "In newborn resuscitation, ventilation is the most important step because most neonatal arrests are respiratory; effective positive pressure ventilation should be given right away.",
+  "xa": "أهم خطوة في إنعاش المولود هي التنفس بالضغط الإيجابي (PPV)."
+ },
+ "17560": {
+  "x": "In epispadias the urethra opens on the upper (dorsal) side of the penis; a ventral opening is hypospadias, undescended testis is cryptorchidism, and scrotal fluid is hydrocele.",
+  "xa": "الـ Epispadias فتحة البول في الجهة العلوية للقضيب."
+ },
+ "17561": {
+  "x": "Circumcision must be avoided because the foreskin may be needed as tissue for the hypospadias repair.",
+  "xa": "طفل الـ Hypospadias لا يختن لأن الجلدة تستخدم في العملية."
+ },
+ "17562": {
+  "x": "Drying the wet newborn right away and wrapping in a warm blanket prevents evaporative heat loss; delaying drying, early bathing or fans increase it.",
+  "xa": "نشفي المولود ولفيه ببطانية دافية فوراً لمنع فقد الحرارة بالتبخر."
+ },
+ "17563": {
+  "x": "Petroleum jelly on gauze or the glans protects the circumcision site and stops it sticking to the diaper; diapers should be loose.",
+  "xa": "بعد الختان حطي فازلين (Petroleum jelly) لمنع الالتصاق بالحفاض."
+ },
+ "17564": {
+  "x": "Coughing, choking and cyanosis with the first feed plus excessive frothy saliva are classic signs of esophageal atresia with tracheoesophageal fistula.",
+  "xa": "كحة واختناق وزرقة مع أول رضعة ولعاب كثير = TEF مع Esophageal atresia."
+ },
+ "17565": {
+  "x": "The nurse should first soothe the baby and assess for causes (hunger cues, pain, illness, latch problems) before changing the feeding plan.",
+  "xa": "أول شي هدّي الطفل وقيّمي سبب البكاء."
+ },
+ "17566": {
+  "x": "Temperature instability (fever or more often hypothermia) is a key early sign of neonatal sepsis, along with poor feeding and lethargy.",
+  "xa": "عدم ثبات الحرارة علامة مبكرة لتسمم الدم عند المولود."
+ },
+ "17567": {
+  "x": "High fetal insulin slows surfactant production, so babies of diabetic mothers have delayed lung maturity and a higher risk of respiratory distress syndrome.",
+  "xa": "الإنسولين العالي عند الجنين يأخر نضج الرئة ويقلل الـ Surfactant."
+ },
+ "17568": {
+  "x": "Because the main early danger is hypoglycemia, blood glucose is the priority parameter in the infant of a diabetic mother.",
+  "xa": "أهم شي نراقبه في مولود الأم السكرية هو السكر."
+ },
+ "17569": {
+  "x": "After delivery the baby of a type 1 diabetic mother still has high insulin without maternal glucose, so hypoglycemia is the main risk.",
+  "xa": "مولود أم السكري النوع الأول معرض لهبوط السكر."
+ },
+ "17570": {
+  "x": "Bluish hands and feet (acrocyanosis) are common in newborns and often due to cold, so the nurse first checks temperature and warms the baby; central cyanosis or distress would need oxygen and urgent help.",
+  "xa": "زرقة الأطراف عند المولود غالباً من البرد، افحصي الحرارة أول."
+ },
+ "17571": {
+  "x": "Jaundice appearing after 24 hours (around day 2–3) in a well newborn is typical of physiologic jaundice.",
+  "xa": "الصفار بعد 24 ساعة (اليوم الثالث) غالباً فسيولوجي."
+ },
+ "17572": {
+  "x": "Jaundice in the first 24 hours is always pathologic (e.g., hemolysis or blood group incompatibility) and needs urgent evaluation.",
+  "xa": "الصفار في أول 24 ساعة يعتبر مرضي (Pathologic)."
+ },
+ "17573": {
+  "x": "Any jaundice that appears within 24 hours of birth is pathologic and needs investigation.",
+  "xa": "صفار أول 24 ساعة = Pathologic jaundice."
+ },
+ "17574": {
+  "x": "Clearing meconium from the airway by suctioning is the priority so the baby can ventilate; oxygen and other care follow.",
+  "xa": "أول أولوية في استنشاق العقي هي شفط مجرى الهواء (Suction)."
+ },
+ "17575": {
+  "x": "The nurse prepares to suction the airway as indicated and support breathing; feeding is held and oxygen is given, not restricted.",
+  "xa": "استعدي لشفط مجرى الهواء في حالة استنشاق العقي."
+ },
+ "17576": {
+  "x": "After successful resuscitation the newborn may still have recurring respiratory depression from the opioid, so close monitoring and documenting/reporting the event is the priority; diazepam or more morphine would worsen depression.",
+  "xa": "بعد الإنعاش راقبي المولود عن قرب ووثقي الحادثة."
+ },
+ "17577": {
+  "x": "A chest X-ray shows the patchy infiltrates and hyperinflation of meconium aspiration and is the main diagnostic test.",
+  "xa": "أهم فحص لاستنشاق العقي هو أشعة الصدر (Chest X-ray)."
+ },
+ "17578": {
+  "x": "Before surgery a double-lumen (Replogle) catheter suctions the blind upper esophageal pouch continuously to prevent aspiration; the baby is NPO with head elevated.",
+  "xa": "قبل عملية انسداد المريء نشفط الجيب العلوي بقسطرة مزدوجة (Double-lumen)."
+ },
+ "17579": {
+  "x": "Chest X-ray confirms meconium aspiration syndrome by showing patchy infiltrates and air trapping; ABGs measure severity but do not diagnose it.",
+  "xa": "تشخيص استنشاق العقي بأشعة الصدر."
+ },
+ "17580": {
+  "x": "Surfactant deficiency in RDS causes labored breathing with nasal flaring, grunting, retractions and tachypnea.",
+  "xa": "علامات متلازمة الضائقة التنفسية (RDS): رفرفة الأنف والأنين (Grunting)."
+ },
+ "17581": {
+  "x": "Any feeding can be aspirated into the lungs through the fistula, so the infant with TEF is kept NPO until surgical repair.",
+  "xa": "طفل الـ TEF يكون صايم NPO قبل العملية."
+ },
+ "17582": {
+  "x": "To prevent aspiration pneumonia, a newborn with TEF is kept NPO and fed IV until repair.",
+  "xa": "الـ TEF: لا أكل ولا شرب بالفم (NPO)."
+ },
+ "17583": {
+  "x": "Shoulder dystocia stretches the neck and shoulder, injuring the upper brachial plexus (C5–C6) and causing Erb's palsy with arm weakness.",
+  "xa": "عسر ولادة الكتف يصيب الضفيرة العضدية العلوية (Erb's palsy)."
+ },
+ "17584": {
+  "x": "Pulling during shoulder dystocia can stretch the brachial plexus nerves, so brachial plexus injury is the main concern.",
+  "xa": "أهم مضاعفة لعسر ولادة الكتف إصابة الضفيرة العضدية (Brachial plexus)."
+ },
+ "17585": {
+  "x": "The brachial plexus (commonly C5–C6, Erb's palsy) is the nerve group most often injured in shoulder dystocia.",
+  "xa": "عسر ولادة الكتف يسبب Erb's palsy."
+ },
+ "17586": {
+  "x": "Hirschsprung disease is caused by missing parasympathetic ganglion cells in the distal colon, so the segment cannot relax, causing delayed meconium, distension and ribbon-like stools.",
+  "xa": "مرض هيرشسبرونغ سببه غياب الخلايا العصبية (Ganglion cells) في القولون."
+ },
+ "17587": {
+  "x": "Failure to pass meconium with abdominal distension in a newborn is classic for Hirschsprung disease; the other conditions occur later in infancy or childhood.",
+  "xa": "عدم نزول العقي مع انتفاخ البطن = Hirschsprung disease."
+ },
+ "17589": {
+  "x": "Rectal suction biopsy confirms Hirschsprung disease by showing absent ganglion cells; imaging only suggests it.",
+  "xa": "تشخيص هيرشسبرونغ المؤكد بخزعة المستقيم (Rectal biopsy)."
+ },
+ "17590": {
+  "x": "Rectal biopsy showing no ganglion cells is the definitive test for Hirschsprung disease, the likely cause of delayed meconium.",
+  "xa": "أفضل فحص لتأخر نزول العقي هو خزعة المستقيم."
+ },
+ "17591": {
+  "x": "A cleft palate connects the mouth and nasal cavity, so milk escapes through the nose during feeding.",
+  "xa": "طلوع الحليب من الأنف علامة شق سقف الحلق (Cleft palate)."
+ },
+ "17592": {
+  "x": "Apgar scores of 8 and 9 mean the baby is adapting well, so routine care with skin-to-skin contact with the mother is appropriate.",
+  "xa": "أبغار 8 و9 طبيعي، نحط الطفل على صدر أمه (Skin-to-skin)."
+ },
+ "17593": {
+  "x": "Mongolian spots are flat, blue-gray patches on the lower back and buttocks, common in darker-skinned babies and harmless; they should not be mistaken for bruises.",
+  "xa": "البقعة الزرقاء أسفل الظهر اسمها البقعة المنغولية (Mongolian spot)."
+ },
+ "17594": {
+  "x": "A blue-gray patch over the lumbosacral area is a Mongolian spot, a benign birthmark that fades with time.",
+  "xa": "البقعة الزرقاء في أسفل الظهر = Mongolian spot."
+ },
+ "17595": {
+  "x": "A cephalohematoma is blood under the periosteum that absorbs slowly, usually over about 2 weeks to 3 months, so 6–8 weeks is the best answer; caput resolves in a few days.",
+  "xa": "الورم الدموي (Cephalohematoma) يختفي خلال أسابيع (6–8 أسابيع)."
+ },
+ "17596": {
+  "x": "Breakdown of the trapped blood in a cephalohematoma releases extra bilirubin, raising the risk of hyperbilirubinemia (jaundice).",
+  "xa": "الـ Cephalohematoma يزيد خطر الصفار لأن الدم المتجمع يتكسر."
+ }
+}

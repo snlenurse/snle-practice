@@ -1,0 +1,358 @@
+{
+ "17597": {
+  "x": "A cephalohematoma is trapped blood that breaks down into bilirubin as it is reabsorbed, so the newborn is at risk of jaundice.",
+  "xa": "الورم الدموي (cephalohematoma) يزيد خطر اليرقان (jaundice) بسبب تكسر الدم."
+ },
+ "17598": {
+  "x": "A cleft lip makes secretions hard to manage, so gentle oral suctioning is done only when needed; feeding should be upright and not delayed.",
+  "xa": "في الشفة الأرنبية نشفط الفم عند الحاجة فقط ونرضع الطفل وهو جالس."
+ },
+ "17599": {
+  "x": "An exposed spinal sac can easily rupture or become contaminated, so infection (meningitis) is the priority risk.",
+  "xa": "أهم خطر في كيس spina bifida هو العدوى (infection)."
+ },
+ "17600": {
+  "x": "The open neural sac is a direct route for bacteria to reach the CNS, making infection the major risk.",
+  "xa": "كيس الظهر المفتوح يعرّض الطفل للعدوى والتهاب السحايا."
+ },
+ "17601": {
+  "x": "A chest x-ray confirms a diaphragmatic hernia by showing bowel loops in the chest and a shifted mediastinum.",
+  "xa": "الأشعة السينية للصدر (chest x-ray) تؤكد فتق الحجاب الحاجز."
+ },
+ "17602": {
+  "x": "A stable newborn with a good Apgar should be placed skin-to-skin with the mother to keep warm and promote bonding and breastfeeding.",
+  "xa": "المولود السليم نضعه على صدر أمه مباشرة (skin-to-skin)."
+ },
+ "17603": {
+  "x": "A hairy tuft, dimple, or skin discoloration over the lower spine with no visible sac suggests spina bifida occulta.",
+  "xa": "خصلة شعر أو تصبغ أسفل الظهر بدون كيس تدل على spina bifida occulta."
+ },
+ "17604": {
+  "x": "A newborn heart rate of 120–160 bpm is normal, so the nurse simply documents it and continues routine care.",
+  "xa": "نبض المولود الطبيعي 120–160، فـ150 طبيعي ولا يحتاج تدخل.",
+  "o": [
+   "Document as a normal finding and continue routine care",
+   "Reassess heart rate after 10 minutes",
+   "Notify the physician immediately",
+   "Prepare for emergency intervention"
+  ]
+ },
+ "17605": {
+  "x": "With temperature and other vitals normal, persistent tachycardia (>160) is most suggestive of early infection/sepsis rather than cold stress.",
+  "xa": "تسارع نبض المولود (180) مع حرارة طبيعية يدل غالباً على عدوى (infection).",
+  "a": 0
+ },
+ "17606": {
+  "x": "Mongolian spots are benign blue-gray flat patches over the buttocks/sacrum, common in darker-skinned infants, and should not be mistaken for bruises.",
+  "xa": "البقعة المنغولية (Mongolian spot) زرقاء على المؤخرة وهي طبيعية."
+ },
+ "17607": {
+  "x": "Drying and warming the newborn first prevents heat loss by evaporation and stimulates breathing.",
+  "xa": "أول إجراء بعد الولادة هو تجفيف المولود وتدفئته."
+ },
+ "17608": {
+  "x": "A sac containing spinal cord and nerves in the lumbosacral area with neurologic deficit is a myelomeningocele.",
+  "xa": "الكيس مع عجز عصبي = myelomeningocele."
+ },
+ "17609": {
+  "x": "A tuft of hair over the lower back is a cutaneous marker of an underlying neural tube defect such as spina bifida occulta.",
+  "xa": "خصلة الشعر أسفل الظهر علامة على عيب الأنبوب العصبي (neural tube defect)."
+ },
+ "17610": {
+  "x": "A white pupil (leukocoria) is detected by an absent red reflex, which may indicate cataract or retinoblastoma.",
+  "xa": "البياض في العين نفحصه باختبار red reflex."
+ },
+ "17611": {
+  "x": "The red reflex test is the standard newborn screen for eye abnormalities such as cataract, glaucoma, or retinoblastoma.",
+  "xa": "فحص red reflex يكشف مشاكل العين عند المولود."
+ },
+ "17612": {
+  "x": "Each of the five Apgar signs scores 0 here (no HR, no breathing, flaccid, no response, pale/blue), giving a total of 0.",
+  "xa": "كل علامات أبجار صفر، فالمجموع = 0."
+ },
+ "17613": {
+  "x": "An Apgar of 0–3 indicates severe depression and the newborn needs immediate resuscitation.",
+  "xa": "أبجار 3 يعني الطفل يحتاج إنعاش فوري."
+ },
+ "17614": {
+  "x": "A rise from 7 to 10 shows the newborn is adapting well to extrauterine life.",
+  "xa": "ارتفاع أبجار من 7 إلى 10 يعني تحسّن."
+ },
+ "17616": {
+  "x": "An Apgar of 0 means no heart rate, breathing, tone, or response, so full resuscitation is required immediately.",
+  "xa": "أبجار 0 يعني لا علامات حياة ونبدأ الإنعاش فوراً."
+ },
+ "17617": {
+  "x": "A 1-minute Apgar of 3 reflects severe cardiopulmonary depression that needs immediate resuscitation.",
+  "xa": "أبجار 3 يدل على اكتئاب قلبي تنفسي شديد يحتاج تدخل فوري."
+ },
+ "17620": {
+  "x": "Failure to pass meconium and constipation in a newborn is classic for Hirschsprung disease (absent ganglion cells in the colon).",
+  "xa": "عدم خروج البراز عند المولود يشير إلى Hirschsprung disease.",
+  "o": [
+   "Pyloric stenosis",
+   "Intussusception",
+   "Hirschsprung disease",
+   "Celiac disease"
+  ]
+ },
+ "17621": {
+  "x": "Nasal flaring, grunting, and retractions—especially in a preterm infant—are hallmark signs of RDS due to surfactant deficiency.",
+  "xa": "الأنين (grunting) وتوسع فتحتي الأنف علامات RDS."
+ },
+ "17622": {
+  "x": "Before TEF/esophageal atresia repair the infant is kept NPO with continuous suction of the upper pouch to prevent aspiration.",
+  "xa": "في esophageal atresia الطفل صائم (NPO) مع شفط مستمر."
+ },
+ "17624": {
+  "x": "Excessive drooling, choking, coughing and milk regurgitation through the nose with feeds are classic signs of TEF/esophageal atresia.",
+  "xa": "اللعاب الكثير والاختناق أثناء الرضاعة = Tracheoesophageal fistula."
+ },
+ "17625": {
+  "x": "Group B Streptococcus is the leading cause of early-onset neonatal sepsis, presenting with temperature changes, lethargy and poor feeding.",
+  "xa": "أشهر سبب لتسمم الدم عند المولود هو Group B Streptococcus."
+ },
+ "17626": {
+  "x": "Foul-smelling cord discharge suggests omphalitis, which can spread quickly, so the infant needs prompt medical evaluation.",
+  "xa": "الإفرازات الكريهة من السرة علامة عدوى وتحتاج تقييم طبي عاجل."
+ },
+ "17627": {
+  "x": "Meconium in the urine indicates a rectourinary fistula with imperforate anus and must be reported.",
+  "xa": "وجود العقي (meconium) في البول يدل على ناسور ويجب إبلاغ الطبيب."
+ },
+ "17628": {
+  "x": "Phototherapy continues until serum bilirubin falls to a safe level, as guided by serial bilirubin checks, not for a fixed time.",
+  "xa": "العلاج الضوئي يستمر حتى ينزل البيليروبين لمستوى آمن.",
+  "a": 2
+ },
+ "17630": {
+  "x": "TEF with esophageal atresia is a surgical emergency, so the nurse prepares the infant for repair as soon as possible.",
+  "xa": "الناسور الرغامي المريئي يحتاج تجهيز للجراحة بأسرع وقت."
+ },
+ "17631": {
+  "x": "A stable newborn should stay with the mother skin-to-skin to maintain warmth and encourage early breastfeeding.",
+  "xa": "المولود المستقر نضعه skin-to-skin مع أمه ونحافظ على دفئه."
+ },
+ "17632": {
+  "x": "Drying and warming immediately prevents rapid evaporative heat loss; bathing and weighing come later.",
+  "xa": "بعد قص الحبل السري: جفّف المولود ودفّئه أولاً."
+ },
+ "17633": {
+  "x": "The nurse should first assess the infant, including temperature, since cold stress often causes cyanosis; then intervene or report.",
+  "xa": "أول خطوة مع الزرقة الخفيفة هي تقييم الطفل وقياس الحرارة."
+ },
+ "17634": {
+  "x": "Milk returning through the nose and mouth with choking and cyanosis during feeding points to tracheoesophageal fistula.",
+  "xa": "خروج الحليب من الأنف والفم مع زرقة أثناء الرضاعة = TEF."
+ },
+ "17635": {
+  "x": "Before repair, the infant is placed prone to keep pressure off the sac and protect it from injury and contamination.",
+  "xa": "قبل جراحة myelomeningocele نضع الطفل على بطنه (prone)."
+ },
+ "17636": {
+  "x": "The sac is covered with a sterile, moist (saline) non-adherent dressing to prevent drying, rupture and infection.",
+  "xa": "نغطي الكيس بشاش معقم مبلل بمحلول ملحي."
+ },
+ "17637": {
+  "x": "The nurse frequently checks that the sac is intact and not leaking CSF, since rupture leads to infection.",
+  "xa": "نتأكد دائماً أن الكيس سليم وغير مثقوب."
+ },
+ "17638": {
+  "x": "Failure to pass meconium with abdominal distension and bilious vomiting suggests Hirschsprung disease; pyloric stenosis causes non-bilious vomiting.",
+  "xa": "تأخر العقي مع انتفاخ وقيء أخضر = Hirschsprung disease."
+ },
+ "17640": {
+  "x": "Most term newborns pass meconium within 24–48 hours; delay is a classic sign of Hirschsprung disease.",
+  "xa": "عدم خروج العقي خلال 24 ساعة يثير الشك في Hirschsprung."
+ },
+ "17641": {
+  "x": "Delayed passage of meconium is the hallmark early sign of Hirschsprung disease.",
+  "xa": "عدم خروج العقي = نشك في Hirschsprung disease."
+ },
+ "17642": {
+  "x": "Not passing stool in the expected time after birth suggests aganglionic megacolon (Hirschsprung disease).",
+  "xa": "تأخر خروج البراز بعد الولادة علامة Hirschsprung."
+ },
+ "17643": {
+  "x": "White patches that do not wipe off with surrounding redness in or around the mouth indicate oral thrush caused by Candida.",
+  "xa": "البقع البيضاء في الفم = فطريات (oral thrush - Candida)."
+ },
+ "17644": {
+  "x": "Milia are tiny white papules on the nose and cheeks from blocked sebaceous glands; they resolve on their own.",
+  "xa": "الحبيبات البيضاء على الأنف = Milia وهي طبيعية."
+ },
+ "17645": {
+  "x": "Pinpoint white spots on the nose are milia and are documented as a normal finding.",
+  "xa": "النقاط البيضاء الصغيرة على الأنف تُسجل Milia."
+ },
+ "17646": {
+  "x": "Retained sebaceous secretions causing small white spots on the nose are milia, a benign finding that disappears within weeks.",
+  "xa": "انسداد الغدد الدهنية يسبب Milia."
+ },
+ "17647": {
+  "x": "A dry sac can crack and become infected, so it must be kept moist with a sterile saline dressing.",
+  "xa": "إذا جف الكيس نغطيه بشاش معقم مبلل."
+ },
+ "17648": {
+  "x": "Tachycardia, tachypnea and temperature instability suggest sepsis or respiratory distress, which require NICU monitoring.",
+  "xa": "تسارع النبض والتنفس وعدم ثبات الحرارة تدل على عدوى أو ضيق تنفس."
+ },
+ "17649": {
+  "x": "A normal umbilical cord has two arteries and one vein (AVA); a single artery may signal other anomalies.",
+  "xa": "الحبل السري الطبيعي فيه وريد واحد وشريانين."
+ },
+ "17651": {
+  "x": "A stable hypoglycemic infant who sucks well should be fed orally first; IV dextrose is reserved for symptomatic or persistent cases.",
+  "xa": "الطفل المستقر الذي يرضع جيداً نعالجه بالرضاعة عن طريق الفم."
+ },
+ "17652": {
+  "x": "A urethral opening on the ventral (underside) of the penis is hypospadias; epispadias is on the dorsal side.",
+  "xa": "فتحة البول في أسفل القضيب = hypospadias.",
+  "q": "A newborn infant delivered 12 hours ago has not voided. On examination, the nurse notes the urethral meatus opens on the ventral (underside) surface of the penile shaft. What congenital condition is present?"
+ },
+ "17653": {
+  "x": "Early neonatal sepsis often shows as temperature instability (often hypothermia) with lethargy and poor feeding rather than high fever.",
+  "xa": "أهم علامة مبكرة لتسمم المولود هي عدم ثبات الحرارة والخمول وضعف الرضاعة."
+ },
+ "17654": {
+  "x": "A cephalohematoma is bleeding under the periosteum, so it stays within suture lines; caput succedaneum crosses them.",
+  "xa": "تجمع الدم الذي لا يعبر خطوط الدرز = cephalohematoma."
+ },
+ "17655": {
+  "x": "In CDH, bag-mask ventilation inflates the stomach and bowel in the chest and worsens lung compression, so immediate intubation is required.",
+  "xa": "في فتق الحجاب الحاجز نعمل intubation فوراً ونتجنب bag-mask.",
+  "o": [
+   "Immediate endotracheal intubation and mechanical ventilation, avoiding bag-valve-mask ventilation",
+   "Bag-valve-mask ventilation at high inspiratory pressures",
+   "Immediate bolus of oral electrolyte fluids",
+   "Placing the infant in a Trendelenburg position"
+  ]
+ },
+ "17656": {
+  "x": "HIV-exposed infants should receive antiretroviral prophylaxis soon after birth to lower the risk of transmission.",
+  "xa": "الطفل المعرض لـHIV يحتاج علاج وقائي antiretroviral."
+ },
+ "17657": {
+  "x": "Daily head circumference measurement tracks the progression of hydrocephalus.",
+  "xa": "في hydrocephalus نقيس محيط الرأس يومياً."
+ },
+ "17658": {
+  "x": "After the cord is clamped, maternal glucose supply stops abruptly, so newborns are at highest risk for hypoglycemia.",
+  "xa": "المولود معرض لانخفاض السكر (hypoglycemia) بعد الولادة."
+ },
+ "17659": {
+  "x": "Cleft lip is usually repaired around 3 months (rule of 10s), while the palate is repaired later, around 6–12 months, before speech develops.",
+  "xa": "إصلاح الشفة الأرنبية عادة عند عمر 3 أشهر والحلق لاحقاً.",
+  "a": 1
+ },
+ "17660": {
+  "x": "RDS results from surfactant deficiency, so exogenous surfactant is given via the endotracheal tube to keep alveoli open.",
+  "xa": "علاج RDS هو إعطاء Surfactant."
+ },
+ "17662": {
+  "x": "On day 1 a newborn's stomach holds only about 5–7 mL (cherry-sized), growing to ~22–27 mL by day 3 and ~45–60 mL by day 7.",
+  "xa": "معدة المولود في اليوم الأول تقريباً 5–7 مل (بحجم حبة الكرز).",
+  "a": 0,
+  "o": [
+   "5–7 mL (about the size of a cherry)",
+   "22–27 mL (about the size of a walnut)",
+   "45–60 mL (about the size of an apricot)",
+   "150 mL (about the size of a large egg)"
+  ]
+ },
+ "17663": {
+  "x": "A term baby (38 weeks) weighing 1800 g is below the 10th percentile for gestational age, so it is small for gestational age.",
+  "xa": "طفل 38 أسبوع ووزنه 1800 غ = SGA."
+ },
+ "17664": {
+  "x": "At 38 weeks a weight of 1800 g is well below the 10th percentile, classifying the infant as SGA.",
+  "xa": "وزن 1800 غ عند 38 أسبوع يعني SGA."
+ },
+ "17665": {
+  "x": "Neonatal sepsis typically causes temperature instability (fever or hypothermia), along with lethargy and poor feeding.",
+  "xa": "نراقب عدم ثبات الحرارة عند المولود المشتبه بتسمم الدم.",
+  "o": [
+   "Temperature instability (fever or hypothermia)",
+   "Increased appetite",
+   "Hyperactivity",
+   "Increased urine output"
+  ]
+ },
+ "17666": {
+  "x": "Jitteriness and tremors are classic signs of neonatal hypoglycemia, along with poor feeding and lethargy.",
+  "xa": "الرجفة (jitteriness) علامة شائعة لانخفاض السكر عند المولود."
+ },
+ "17668": {
+  "x": "NICU infants are kept in a servo-controlled closed incubator (isolette) that adjusts heat to the infant's skin temperature.",
+  "xa": "الحاضنة المغلقة (isolette) تحافظ على حرارة الطفل في NICU."
+ },
+ "17670": {
+  "x": "Abdominal organs in the chest push the heart to the opposite side, so cardiac displacement (shifted heart sounds) is expected.",
+  "xa": "في فتق الحجاب الحاجز يتحرك القلب لجهة أخرى (cardiac displacement)."
+ },
+ "17671": {
+  "x": "Meconium in the urine or from the urethra reveals a fistula between the rectum and urinary tract in imperforate anus.",
+  "xa": "خروج العقي من مجرى البول يدل على ناسور مع imperforate anus."
+ },
+ "17673": {
+  "x": "No heart rate and no respiratory effort each score 0, and such an infant would also lack tone, reflexes and color, giving an Apgar of 0.",
+  "xa": "عدم وجود نبض أو تنفس يعني أبجار = 0."
+ },
+ "17674": {
+  "x": "Right after birth the wet newborn loses heat mainly through evaporation of amniotic fluid from the skin.",
+  "xa": "أهم طريقة لفقدان الحرارة بعد الولادة هي التبخر (evaporation).",
+  "q": "A newborn is at risk for heat loss. Which is the primary mechanism?"
+ },
+ "17675": {
+  "x": "Drying the skin and wrapping the newborn removes moisture and directly prevents evaporative heat loss.",
+  "xa": "لمنع فقد الحرارة بالتبخر: جفّف الطفل ولفّه."
+ },
+ "17676": {
+  "x": "Radiation is heat loss to cooler nearby surfaces without contact, such as a cold window or wall.",
+  "xa": "وضع الطفل قرب نافذة باردة يسبب فقد حرارة بالإشعاع (radiation)."
+ },
+ "17677": {
+  "x": "Heart rate is the most important indicator of newborn wellbeing and guides the need for resuscitation.",
+  "xa": "أهم تقييم للمولود بعد الولادة هو نبض القلب."
+ },
+ "17678": {
+  "x": "The Ortolani test detects a dislocated hip by abducting it and feeling a clunk as the femoral head relocates.",
+  "xa": "اختبار Ortolani يكشف خلع الورك عند المولود."
+ },
+ "17679": {
+  "x": "Any newborn weighing under 2500 g is low birth weight; at 38 weeks the infant is term, so it is not preterm.",
+  "xa": "الوزن أقل من 2500 غ = Low birth weight."
+ },
+ "17680": {
+  "x": "Opioids cross the placenta and can depress the newborn's respiratory drive; naloxone may be needed.",
+  "xa": "المسكنات الأفيونية للأم قد تسبب تثبيط التنفس عند المولود."
+ },
+ "17681": {
+  "x": "Giving the newborn antiretroviral prophylaxis soon after birth significantly reduces mother-to-child HIV transmission.",
+  "xa": "المولود لأم مصابة بـHIV يأخذ علاج antiretroviral."
+ },
+ "17684": {
+  "x": "Gonorrhea acquired during delivery can cause ophthalmia neonatorum, which may lead to blindness, so eye prophylaxis is given.",
+  "xa": "السيلان (gonorrhea) قد يسبب العمى عند المولود (ophthalmia neonatorum)."
+ },
+ "17686": {
+  "x": "An Apgar of 0–3 means severe distress requiring immediate resuscitation.",
+  "xa": "أبجار 3 يعني إنعاش فوري."
+ },
+ "17687": {
+  "x": "The sac is covered with a sterile, moist, non-adherent dressing to keep it from drying, rupturing or getting infected.",
+  "xa": "نغطي myelomeningocele بشاش معقم مبلل غير لاصق."
+ },
+ "17688": {
+  "x": "Most latch problems are corrected by helping the mother with proper positioning and attachment; formula or water is not the answer.",
+  "xa": "نساعد الأم في وضعية الرضاعة والإلتقام الصحيح (latch)."
+ },
+ "17690": {
+  "x": "Infants of diabetic mothers have high insulin and may need IV dextrose to correct hypoglycemia, especially if it is symptomatic or persistent despite feeding.",
+  "xa": "طفل الأم السكرية قد يحتاج IV dextrose لعلاج انخفاض السكر."
+ },
+ "17691": {
+  "x": "Respiratory distress after birth through meconium-stained fluid is most likely meconium aspiration syndrome.",
+  "xa": "ضيق التنفس بعد سائل ملوث بالعقي = Meconium aspiration syndrome."
+ }
+}
