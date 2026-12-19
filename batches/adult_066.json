@@ -1,0 +1,347 @@
+{
+ "13583": {
+  "x": "The first priority with a new chest tube is to check the whole system (tube, connections, water seal) for patency and air leaks so the lung can re-expand; drainage, pain and position are assessed next.",
+  "xa": "أول أولوية مع أنبوب الصدر (chest tube) هي فحص الأنبوب والتوصيلات والتأكد أنه شغال بدون تسريب."
+ },
+ "13584": {
+  "x": "Assessing the amount and type of drainage detects bleeding early; tubes are not clamped routinely and dressings are changed with sterile technique.",
+  "xa": "راقب كمية ونوع التصريف (drainage) لاكتشاف النزيف مبكرًا، ولا يُغلق الأنبوب (clamp) روتينيًا."
+ },
+ "13585": {
+  "x": "Firm direct pressure over the bleeding site is the first and most effective way to control external hemorrhage; a tourniquet goes above (not below) the wound and only if pressure fails.",
+  "xa": "أول إجراء لوقف النزيف هو الضغط المباشر (direct pressure) على مكان النزيف."
+ },
+ "13586": {
+  "x": "The distal radius is the most commonly fractured wrist bone (e.g., Colles' fracture from a fall on an outstretched hand).",
+  "xa": "أكثر عظمة تنكسر في الرسغ هي الكعبرة (Radius) مثل كسر Colles."
+ },
+ "13587": {
+  "x": "Elevating the casted limb above heart level in the first 24 hours reduces swelling and the risk of compartment syndrome; the cast is never removed or heated.",
+  "xa": "ارفع الطرف المجبّس (elevate) فوق مستوى القلب أول 24 ساعة لتقليل التورم."
+ },
+ "13588": {
+  "x": "Direct pressure on the bleeding site is the first-line action for hemorrhage; ice and elevation are adjuncts and a tourniquet is a last resort.",
+  "xa": "أول خطوة مع كسر ينزف: اضغط مباشرة على مكان النزيف."
+ },
+ "13589": {
+  "x": "The casted left arm cannot be used, so the next attempt is made on the right arm again, at a site proximal to (above) the failed puncture; leg veins are avoided in adults.",
+  "xa": "الذراع اليسرى عليها جبس، فنحاول مرة ثانية في الذراع اليمنى لكن فوق مكان المحاولة الفاشلة."
+ },
+ "13590": {
+  "x": "Increasing pain unrelieved by analgesics, numbness and tightness under a cast are classic signs of compartment syndrome, a limb-threatening emergency.",
+  "xa": "ألم متزايد لا يخف بالمسكن مع تنميل وشد تحت الجبس = متلازمة الحيز (Compartment syndrome)."
+ },
+ "13591": {
+  "x": "After ostomy surgery the nurse closely monitors intake and output, because fluid and electrolyte imbalance is a major early risk; skin care around the stoma is also important but follows.",
+  "xa": "بعد عمل فتحة القولون (colostomy) راقب السوائل الداخلة والخارجة (I&O) لمنع الجفاف واختلال الأملاح."
+ },
+ "13592": {
+  "x": "While awaiting the physician, the nurse prepares chest tube insertion equipment (and gives oxygen, keeps the patient upright) so treatment is not delayed.",
+  "xa": "مع استرواح الصدر (pneumothorax) جهّز أدوات أنبوب الصدر قبل وصول الطبيب."
+ },
+ "13593": {
+  "x": "A healthy stoma is pink-red and moist; a purple or black stoma indicates ischemia/necrosis and must be reported to the surgeon immediately.",
+  "xa": "الفتحة (stoma) الأرجوانية أو السوداء تعني نقص تروية، بلّغ الطبيب فورًا."
+ },
+ "13594": {
+  "x": "A strangulated hernia cuts off blood flow to the trapped bowel, so surgery aims to free it and restore circulation before necrosis occurs.",
+  "xa": "الهدف من عملية الفتق المختنق (strangulated hernia) هو إعادة تدفق الدم للعضو المحبوس."
+ },
+ "13595": {
+  "x": "A temporal bone (basilar) fracture with Battle sign can injure the facial (VII) and vestibulocochlear (VIII) nerves, causing facial weakness and hearing loss.",
+  "xa": "كسر العظم الصدغي (Battle sign) يؤثر على العصب الوجهي والسمعي (CN VII و VIII)."
+ },
+ "13596": {
+  "x": "Atropine increases heart rate, so it is indicated when hypotension is caused by symptomatic bradycardia, not for every low blood pressure.",
+  "xa": "الأتروبين (Atropine) يُعطى إذا كان هبوط الضغط مع بطء نبض (bradycardia)."
+ },
+ "13597": {
+  "x": "On arrival from surgery the nurse first assesses the patient (airway, vital signs) and receives the handoff report before giving any ordered medications.",
+  "xa": "أول شي بعد رجوع المريض من العملية: تقييمه واستلام التسليم (handoff) من فريق العمليات."
+ },
+ "13598": {
+  "x": "Giving scheduled analgesia controls pain so the patient can breathe deeply, cough and ambulate early, which prevents postoperative complications; prolonged bed rest increases risk.",
+  "xa": "إعطاء المسكن بانتظام يساعد المريضة تتنفس وتمشي بدري فيقلل المضاعفات بعد العملية."
+ },
+ "13601": {
+  "x": "Neck swelling after thyroidectomy suggests hematoma that can compress the airway and must be reported at once; mild sore throat and small serous drainage are expected.",
+  "xa": "تورم الرقبة بعد استئصال الغدة الدرقية (thyroidectomy) قد يعني نزيف يضغط على مجرى التنفس، بلّغ فورًا."
+ },
+ "13602": {
+  "x": "Elevating the arm on the affected side promotes lymphatic and venous drainage and reduces lymphedema after mastectomy; keeping it dependent worsens swelling.",
+  "xa": "بعد استئصال الثدي (mastectomy) ارفع ذراع الجهة المصابة لتقليل الوذمة اللمفية (lymphedema)."
+ },
+ "13605": {
+  "x": "Warm sitz baths relax the anal sphincter, ease pain and keep the area clean after hemorrhoidectomy; fluids should be encouraged to avoid constipation.",
+  "xa": "حمام المقعدة الدافئ (Sitz bath) يريح ويساعد على الالتئام بعد عملية البواسير."
+ },
+ "13606": {
+  "x": "Sleeve gastrectomy removes much of the stomach, reducing intrinsic factor and B12 absorption, so lifelong B12 supplementation is key; fluids are taken between meals, not with them.",
+  "xa": "بعد تكميم المعدة (sleeve gastrectomy) لازم المريض ياخذ فيتامين B12 حسب الوصفة."
+ },
+ "13607": {
+  "x": "Malignant hyperthermia is triggered by anesthetic agents and is inherited, so the anesthesia team must know in order to avoid triggers and prepare dantrolene.",
+  "xa": "تاريخ عائلي لفرط الحرارة الخبيث (malignant hyperthermia) يُبلَّغ لفريق التخدير."
+ },
+ "13608": {
+  "x": "Soft, bland, non-red foods like mashed potatoes are suitable; red-colored foods (strawberry) can mask bleeding, milk products thicken secretions, and citrus or toast irritate the throat.",
+  "xa": "بعد استئصال اللوزتين تجنب الأكل الأحمر والحليب والحمضيات والخشن؛ البطاطس المهروسة مناسبة.",
+  "a": 0
+ },
+ "13609": {
+  "x": "Sequential compression devices intermittently squeeze the legs to push venous blood back and prevent DVT; cold packs, rigid splints or keeping legs below the heart do not.",
+  "xa": "أجهزة الضغط المتقطع (SCDs) تمنع تجلط الأوردة العميقة (DVT)."
+ },
+ "13610": {
+  "x": "Preoperative anxiety is best addressed before surgery, when teaching and reassurance can reduce fear and improve recovery.",
+  "xa": "أفضل وقت للتحدث مع المريضة القلقة هو قبل العملية.",
+  "q": "A patient is anxious about her upcoming surgery. When is the best time for the nurse to talk to her?",
+  "o": [
+   "Before surgery",
+   "During surgery",
+   "After surgery",
+   "Whenever the nurse is free"
+  ]
+ },
+ "13612": {
+  "x": "After thyroidectomy, fatigue and mood changes may reflect hypothyroidism, so the patient should learn coping strategies and recognize hypothyroid symptoms; activity need not be stopped permanently.",
+  "xa": "بعد استئصال الغدة الدرقية علّم المريضة طرق التكيّف وعلامات قصور الغدة (hypothyroidism)."
+ },
+ "13615": {
+  "x": "Untreated oral thrush can spread locally to the esophagus and cause more inflammation, especially in immunocompromised patients.",
+  "xa": "الفطريات الفموية (thrush) إذا ما تعالجت تنتشر وتسبب التهاب أكثر."
+ },
+ "13616": {
+  "x": "Sickling of red cells blocks small vessels, causing painful vaso-occlusive crisis and tissue ischemia, the hallmark complication of sickle cell anemia.",
+  "xa": "أهم مضاعفة لفقر الدم المنجلي هي نوبة الانسداد الوعائي (vaso-occlusive crisis)."
+ },
+ "13617": {
+  "x": "Cold, clammy skin in PACU is an early sign of shock/hemorrhage and needs urgent reporting; SpO2 94% and mild pain are acceptable.",
+  "xa": "الجلد البارد والمتعرق في الإفاقة (PACU) علامة صدمة (shock)، بلّغ فورًا."
+ },
+ "13618": {
+  "x": "Antithyroid drugs such as methimazole are the usual initial treatment to bring hyperthyroidism under control; surgery or radioactive iodine are later or definitive options.",
+  "xa": "العلاج الأولي لفرط نشاط الغدة الدرقية هو Methimazole."
+ },
+ "13619": {
+  "x": "Purulent pin-site drainage indicates infection (risk of osteomyelitis) and must be reported to the physician; the nurse never removes traction.",
+  "xa": "صديد عند مكان المسمار (pin site) = عدوى، بلّغ الطبيب."
+ },
+ "13620": {
+  "x": "T-tube bile drainage is greenish-brown and gradually decreases as the common bile duct swelling subsides and bile flows to the duodenum.",
+  "xa": "تصريف أنبوب T (T-tube) يقل تدريجيًا مع الأيام وهذا طبيعي."
+ },
+ "13621": {
+  "x": "Pneumatic compression devices massage the legs to enhance venous return and prevent DVT after surgery.",
+  "xa": "جهاز الضغط الهوائي يمنع تجلط الأوردة العميقة (DVT) بعد العملية."
+ },
+ "13622": {
+  "x": "Beta blockers lower heart rate and myocardial oxygen demand, reducing the risk of perioperative myocardial ischemia and infarction.",
+  "xa": "حاصرات بيتا (beta blockers) قبل العملية تقلل خطر الجلطة القلبية (MI)."
+ },
+ "13623": {
+  "x": "Buck's traction is skin traction, so weak pedal pulses suggest neurovascular compromise; there are no pins, and warm toes with brisk refill are normal.",
+  "xa": "في جر Buck (skin traction) ضعف النبض في القدم علامة مضاعفة."
+ },
+ "13624": {
+  "x": "MRI uses a strong magnetic field that can disrupt or move a pacemaker and other metal implants, so this must be reported; iodine allergy matters for CT contrast.",
+  "xa": "قبل الرنين المغناطيسي (MRI) بلّغ الطبيب إذا عند المريض منظم ضربات (pacemaker)."
+ },
+ "13625": {
+  "x": "Craniotomy means surgically opening the skull to reach the brain; lumbar puncture and VP shunt are different procedures.",
+  "xa": "حج القحف (craniotomy) يعني فتح الجمجمة جراحيًا للوصول للدماغ."
+ },
+ "13626": {
+  "x": "Repairing an abdominal aortic aneurysm treats the defect itself, so it is classified as curative (corrective) surgery, not diagnostic or palliative.",
+  "xa": "إصلاح تمدد الشريان الأورطي البطني عملية علاجية (curative).",
+  "o": [
+   "Diagnostic",
+   "Transplant",
+   "Curative",
+   "Palliative"
+  ]
+ },
+ "13627": {
+  "x": "The surgeon is responsible for explaining the procedure and obtaining informed consent; the nurse should stop and contact the surgeon, not explain it herself or proceed.",
+  "xa": "الجرّاح هو المسؤول عن شرح العملية وأخذ الموافقة المستنيرة (informed consent)."
+ },
+ "13629": {
+  "x": "Keeping the patient NPO before surgery reduces the risk of aspiration during anesthesia.",
+  "xa": "قبل العملية المريض صايم (NPO) لمنع الشفط (aspiration)."
+ },
+ "13630": {
+  "x": "Tympanoplasty is surgical repair of the tympanic membrane (eardrum) and sometimes the middle ear bones.",
+  "xa": "رأب الطبلة (tympanoplasty) هو إصلاح طبلة الأذن."
+ },
+ "13631": {
+  "x": "After tympanoplasty the patient should avoid coughing, sneezing (or sneeze with mouth open) and nose blowing, which raise middle-ear pressure and can dislodge the graft.",
+  "xa": "بعد عملية الطبلة تجنب الكحة والعطس ونفخ الأنف لحماية الرقعة (graft)."
+ },
+ "13633": {
+  "x": "An unconsented, non-emergency procedure cannot simply be done; consent must be obtained from the legally authorized representative (or the patient later) before treating the extra hernia.",
+  "xa": "ما يصير نسوي إجراء ما فيه موافقة؛ لازم موافقة من الأهل/الولي القانوني."
+ },
+ "13634": {
+  "x": "The surgeon performing the procedure is responsible for ensuring the patient understands it; the nurse only witnesses the signature.",
+  "xa": "المسؤول عن فهم المريض للعملية هو الجرّاح، والممرضة شاهدة على التوقيع فقط."
+ },
+ "13635": {
+  "x": "General anesthesia depresses the CNS and respiratory drive, so the airway and breathing are most affected and must be supported.",
+  "xa": "التخدير العام يؤثر بشكل رئيسي على الجهاز التنفسي."
+ },
+ "13636": {
+  "x": "Because the patient is anesthetized and cannot consent, the surgeon must seek consent from the family/legal representative before doing an additional non-emergency procedure.",
+  "xa": "المريض تحت التخدير فما يقدر يوافق؛ تؤخذ الموافقة من الأهل للإجراء الإضافي."
+ },
+ "13637": {
+  "x": "Severe pain must first be assessed (location, intensity, character) to rule out complications and guide treatment.",
+  "xa": "أول خطوة مع الألم الشديد بعد العملية: تقييم الألم."
+ },
+ "13638": {
+  "x": "Frequent swallowing after nasal or throat surgery suggests blood trickling down the back of the throat, an early sign of bleeding.",
+  "xa": "البلع المتكرر بعد عملية الأنف علامة نزيف."
+ },
+ "13639": {
+  "x": "Homan's sign (calf pain on dorsiflexion) is the classic bedside check for suspected DVT, though diagnosis is confirmed by Doppler ultrasound.",
+  "xa": "مع الشك في الجلطة (DVT) نفحص علامة هومان (Homan's sign) والتأكيد بالدوبلر."
+ },
+ "13641": {
+  "x": "In the first hours after surgery chest tube drainage changes from bloody to serosanguineous; frankly bloody or heavy drainage would suggest hemorrhage.",
+  "xa": "بعد ساعات من العملية التصريف يكون دموي مصلي (serosanguineous).",
+  "a": 2,
+  "o": [
+   "Blood",
+   "Serous drainage",
+   "Serosanguineous drainage",
+   "Mucous secretion"
+  ]
+ },
+ "13642": {
+  "x": "Cyanosis of the fingers signals impaired arterial circulation (neurovascular compromise) and needs immediate action; pain, swelling and bruising are expected.",
+  "xa": "زرقة الأصابع بعد كسر العضد تعني ضعف الدورة الدموية وتحتاج تدخل فوري."
+ },
+ "13644": {
+  "x": "Elective repair of a reducible hernia prevents incarceration and strangulation, which can cut off blood supply to the bowel.",
+  "xa": "إصلاح الفتق يمنع اختناقه (strangulation)."
+ },
+ "13645": {
+  "x": "CT pulmonary angiography directly shows clots in the pulmonary arteries and is the definitive test for PE; ECG, echo and chest X-ray are supportive only.",
+  "xa": "الفحص الأساسي لتأكيد الجلطة الرئوية هو CTPA.",
+  "q": "A patient presents with acute shortness of breath, pleuritic chest pain, and hemoptysis on postoperative day 4 following total hip replacement. Which diagnostic test is the definitive gold standard for confirming a pulmonary embolism?"
+ },
+ "13646": {
+  "x": "A goiter with lymph node enlargement and dysphagia raises concern for malignancy and compression, so thyroidectomy is indicated.",
+  "xa": "تضخم الغدة مع تضخم العقد وصعوبة البلع علاجه استئصال الغدة (thyroidectomy)."
+ },
+ "13647": {
+  "x": "Controlling bleeding and applying cold compresses reduces swelling and pain; the patient sits upright leaning forward, not flat.",
+  "xa": "مع كسر الأنف: كمادات باردة ووقف النزيف، والمريض جالس مائل للأمام."
+ },
+ "13648": {
+  "x": "Following ABC priorities, impaired gas exchange (atelectasis, fluid, anesthesia effects) after CABG takes precedence over pain, anxiety or sleep problems.",
+  "xa": "بعد عملية القلب (CABG) الأولوية لتبادل الغازات (gas exchange) حسب ABC.",
+  "a": 1,
+  "q": "A patient recently underwent coronary artery bypass graft (CABG) surgery. Which of the following nursing diagnoses is the PRIORITY?"
+ },
+ "13649": {
+  "x": "Coughing raises intracranial pressure, so after brain surgery the patient should avoid coughing, straining and sneezing.",
+  "xa": "بعد عملية الدماغ تجنب الكحة لأنها ترفع الضغط داخل الجمجمة (ICP)."
+ },
+ "13650": {
+  "x": "A competent patient can withdraw consent at any time; the nurse respects the decision and notifies the physician.",
+  "xa": "المريض يقدر يسحب موافقته في أي وقت؛ احترم قراره وبلّغ الطبيب."
+ },
+ "13651": {
+  "x": "When a patient refuses before surgery, the nurse stops and informs the physician, who rediscusses and reconfirms informed consent.",
+  "xa": "إذا رفض المريض قبل العملية نوقف ونبلغ الطبيب لمراجعة الموافقة."
+ },
+ "13652": {
+  "x": "Patient autonomy means a competent adult's refusal must be respected, with the decision documented and the physician informed.",
+  "xa": "احترم قرار المريض بالرفض (autonomy)."
+ },
+ "13653": {
+  "x": "Offering a sterile surgical cap or hood respects religious beliefs while maintaining asepsis.",
+  "xa": "نعطي المريضة غطاء رأس معقم بدل الحجاب احترامًا لدينها."
+ },
+ "13654": {
+  "x": "Body dysmorphic disorder involves preoccupation with imagined or slight appearance flaws, often leading to repeated cosmetic procedures.",
+  "xa": "تكرار عمليات التجميل مع شكل طبيعي = اضطراب تشوه الجسم (Body dysmorphic disorder)."
+ },
+ "13655": {
+  "x": "Pain and tingling felt in the removed limb is phantom limb sensation/pain, a real and common experience after amputation, not a sign of infection.",
+  "xa": "الألم والتنميل في الطرف المبتور اسمه ألم الطرف الوهمي (phantom pain).",
+  "a": 1
+ },
+ "13656": {
+  "x": "Pain perceived in a limb that has been amputated is called phantom limb pain.",
+  "xa": "الألم في الطرف المبتور = Phantom limb pain."
+ },
+ "13657": {
+  "x": "Rectal bleeding with prolapsing masses typically indicates hemorrhoids, treated surgically with hemorrhoidectomy.",
+  "xa": "نزيف شرجي مع كتل = بواسير، وعلاجها الجراحي Hemorrhoidectomy."
+ },
+ "13658": {
+  "x": "If the patient cannot consent and the case is not an immediate life-threatening emergency, consent is obtained from the family or legal representative.",
+  "xa": "إذا المريض ما يقدر يوافق والحالة مو طارئة جدًا، الموافقة من الأهل أو الولي القانوني."
+ },
+ "13659": {
+  "x": "Mediastinal tubes drain blood and fluid from around the heart after CABG to prevent cardiac tamponade.",
+  "xa": "أنابيب المنصف (mediastinal tubes) تصرّف الدم حول القلب لمنع الاندحاس القلبي (tamponade)."
+ },
+ "13660": {
+  "x": "Post-dural puncture headache results from CSF leak; hydration, lying flat and caffeine help, while sitting up worsens it.",
+  "xa": "صداع بعد التخدير النصفي: شجّع على شرب السوائل والاستلقاء مسطح."
+ },
+ "13661": {
+  "x": "Neck swelling from hematoma or laryngeal edema can obstruct the airway after thyroidectomy, making it the top priority.",
+  "xa": "الأولوية بعد استئصال الدرقية مراقبة تورم الرقبة وانسداد مجرى الهواء."
+ },
+ "13662": {
+  "x": "A common protocol checks vital signs every 15 minutes in the first hour and every 30 minutes in the second hour to detect early complications.",
+  "xa": "المراقبة بعد العملية: كل 15 دقيقة أول ساعة، ثم كل 30 دقيقة الساعة الثانية."
+ },
+ "13663": {
+  "x": "After total laryngectomy the natural voice is lost, but speech can be restored with an electrolarynx, esophageal speech or a tracheoesophageal voice prosthesis.",
+  "xa": "بعد استئصال الحنجرة توجد طرق للكلام مثل electrolarynx أو esophageal speech."
+ },
+ "13666": {
+  "x": "Explaining the procedure, risks and alternatives is the physician's (surgeon's) responsibility as part of informed consent.",
+  "xa": "الطبيب هو المسؤول عن شرح العملية للمريضة."
+ },
+ "13667": {
+  "x": "Sleeve gastrectomy removes part of the stomach to reduce its capacity so the patient feels full with less food.",
+  "xa": "تكميم المعدة يقلل حجم المعدة."
+ },
+ "13668": {
+  "x": "Hearing aids, like other prostheses, are removed before surgery to prevent loss or damage, and are stored safely.",
+  "xa": "سماعة الأذن تُنزع قبل العملية."
+ },
+ "13669": {
+  "x": "Nail polish and long nails interfere with pulse oximetry and assessment of capillary refill/cyanosis and harbor bacteria, so they are removed and trimmed.",
+  "xa": "اطلب من المريض إزالة طلاء الأظافر وقص الأظافر قبل العملية."
+ },
+ "13670": {
+  "x": "Nail polish must be removed because it blocks accurate pulse oximetry and visual assessment of nail-bed color.",
+  "xa": "طلاء الأظافر يُزال قبل العملية لأنه يأثر على قراءة الأكسجين (pulse oximetry)."
+ },
+ "13671": {
+  "x": "A competent patient has the right to refuse; the nurse respects the decision, documents it and informs the surgeon.",
+  "xa": "احترم قرار المريض بالرفض ووثّقه."
+ },
+ "13672": {
+  "x": "Informed consent is the surgeon's duty; the nurse should notify the surgeon and not explain, obtain or witness consent the patient does not understand.",
+  "xa": "إذا الجرّاح ما شرح العملية، بلّغيه ليكمل الموافقة المستنيرة بشكل صحيح."
+ },
+ "13673": {
+  "x": "If the patient is unaware of the procedure, the surgical team must explain it and obtain valid informed consent before proceeding.",
+  "xa": "إذا المريض ما يعرف عن العملية، فريق الجراحة يشرح وياخذ الموافقة."
+ },
+ "13674": {
+  "x": "Consent should reflect the patient's current understanding; after a significant delay or rescheduling a new written informed consent is obtained per policy.",
+  "xa": "إذا تأجلت العملية فترة طويلة نأخذ موافقة مكتوبة جديدة."
+ },
+ "13676": {
+  "x": "If the risks were not explained, consent is not truly informed, so the nurse informs the surgeon to clarify before surgery.",
+  "xa": "إذا ما شُرحت المخاطر بلّغ الجرّاح لأن الموافقة غير مكتملة."
+ }
+}

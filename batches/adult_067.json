@@ -1,0 +1,360 @@
+{
+ "13677": {
+  "x": "Consent becomes outdated when the patient's condition or circumstances change, such as a delay with a new infection, so a fresh informed consent should be obtained before the rescheduled surgery. Family members cannot sign for a competent adult.",
+  "xa": "عند تأجيل العملية وتغير حالة المريض نأخذ موافقة (informed consent) جديدة."
+ },
+ "13679": {
+  "x": "After a long postponement and changed lab status, the original consent may no longer reflect current risks, so a new written informed consent is obtained. Verbal consent alone is not sufficient for surgery.",
+  "xa": "بعد تأجيل العملية أسبوعين نأخذ موافقة مكتوبة جديدة."
+ },
+ "13680": {
+  "x": "Consent must cover every procedure that may be performed; a possible cholecystectomy is a separate procedure, so the consent must be revised (by the surgeon) to include it before surgery.",
+  "xa": "أي إجراء إضافي محتمل مثل استئصال المرارة لازم ينكتب في الموافقة."
+ },
+ "13681": {
+  "x": "A competent patient may withdraw consent at any time, even after signing; the nurse respects this and notifies the surgical team immediately.",
+  "xa": "للمريض الحق يسحب موافقته في أي وقت، والممرض يبلّغ الفريق الجراحي فوراً."
+ },
+ "13682": {
+  "x": "A stable complete fracture typically produces local swelling, pain and tenderness from tissue injury and bleeding; cyanosis, hypoxia or bradycardia suggest other complications.",
+  "xa": "الكسر المستقر يسبب تورم وألم وحساسية في مكان الإصابة."
+ },
+ "13683": {
+  "x": "Increasing pain and swelling at the site are the earliest clues to complications such as compartment syndrome or bleeding; cataracts and jaundice are unrelated.",
+  "xa": "زيادة الألم والتورم مكان الكسر علامة مبكرة للمضاعفات."
+ },
+ "13684": {
+  "x": "Many herbal products (e.g., ginkgo, garlic, ginseng) affect clotting and interact with anesthetic agents, so they are stopped before surgery to reduce bleeding and anesthesia risks.",
+  "xa": "الأعشاب توقف قبل العملية لأنها تزيد النزيف وتتداخل مع التخدير."
+ },
+ "13686": {
+  "x": "Lithotripsy breaks stones into small fragments, and a temporary ureteral stent is placed to keep urine draining while fragments pass.",
+  "xa": "تفتيت الحصوات (lithotripsy) مع وضع دعامة (stent) مؤقتة للتصريف."
+ },
+ "13687": {
+  "x": "An incentive spirometer works by slow, deep inhalation with a breath hold to expand the alveoli and prevent atelectasis; it is used about 10 times per hour while awake, not by exhaling.",
+  "xa": "جهاز التنفس التحفيزي: شهيق بطيء وعميق من الفم وليس زفير."
+ },
+ "13688": {
+  "x": "Gentle massage of the residual limb promotes circulation, decreases edema, desensitizes the stump for prosthesis use and can ease phantom sensations.",
+  "xa": "تدليك بقية الطرف يحسن الدورة الدموية ويقلل التورم وألم الطرف الوهمي."
+ },
+ "13689": {
+  "x": "After craniotomy the head of bed is elevated about 30 degrees with the neck neutral to promote venous drainage and lower intracranial pressure; neck flexion and flat supine positioning raise ICP.",
+  "xa": "بعد عملية الدماغ نرفع رأس السرير 30 درجة لتقليل ضغط الدماغ (ICP).",
+  "o": [
+   "Elevate the head of bed 30 degrees",
+   "Keep patient in supine position",
+   "Encourage neck flexion exercises",
+   "Apply ice packs to surgical site"
+  ]
+ },
+ "13690": {
+  "x": "Removing part of the stomach reduces its capacity, so early satiety (feeling full quickly) is expected; weight loss, not gain, is common.",
+  "xa": "بعد استئصال جزء من المعدة يحس المريض بالشبع بسرعة."
+ },
+ "13691": {
+  "x": "Percutaneous nephrolithotomy punctures the highly vascular kidney, so hemorrhage is the main complication to monitor (bloody urine/drainage, falling BP, rising pulse).",
+  "xa": "أهم مضاعفة بعد PCNL هي النزيف لأن الكلية غنية بالأوعية.",
+  "a": 1
+ },
+ "13692": {
+  "x": "After mastectomy the affected-side arm is protected from IVs, BP and blood draws because lymph node removal increases lymphedema and infection risk; use the opposite (right) arm.",
+  "xa": "بعد استئصال الثدي الأيسر نركب الكانيولا في اليد اليمنى."
+ },
+ "13693": {
+  "x": "After total thyroidectomy, airway comes first: neck hematoma, edema, nerve injury or hypocalcemic laryngospasm can obstruct breathing, so airway and swallowing are assessed before bleeding, voice or hormone levels.",
+  "xa": "بعد استئصال الغدة الدرقية أول شيء نقيم مجرى الهواء (airway) والبلع.",
+  "a": 1
+ },
+ "13694": {
+  "x": "Frequent swallowing after tonsillectomy suggests blood trickling down the throat, an early sign of hemorrhage; mild pain and drowsiness are expected.",
+  "xa": "البلع المتكرر بعد استئصال اللوز علامة نزيف."
+ },
+ "13695": {
+  "x": "Without a gallbladder, bile flows continuously and fat digestion is less efficient, so a low-fat diet with small meals reduces discomfort and diarrhea.",
+  "xa": "بعد استئصال المرارة ننصح بأكل قليل الدهون."
+ },
+ "13696": {
+  "x": "An obstruction after esophageal surgery may indicate a serious complication such as stricture or leak requiring medical evaluation, so the physician is notified promptly; oral fluids must not be given.",
+  "xa": "انسداد بعد عملية المريء يحتاج إبلاغ الطبيب فوراً."
+ },
+ "13697": {
+  "x": "A recurrent hernia may need further surgical evaluation and can risk incarceration, so the healthcare provider should be notified; warm compresses or ambulation do not address it.",
+  "xa": "رجوع الفتق يحتاج إبلاغ الطبيب."
+ },
+ "13698": {
+  "x": "Fatigue and weight gain after partial thyroidectomy point to hypothyroidism from reduced thyroid tissue, so the patient should be taught to recognize and report hypothyroid signs.",
+  "xa": "التعب وزيادة الوزن بعد العملية علامات قصور الغدة (hypothyroidism).",
+  "a": 1
+ },
+ "13699": {
+  "x": "Manipulation of the thyroid during surgery can release large amounts of hormone, causing thyroid storm with hyperthermia, tachycardia, nausea, vomiting and confusion; it is a medical emergency.",
+  "xa": "الحرارة العالية مع الغثيان والتشوش بعد عملية الدرقية = عاصفة درقية (thyroid storm).",
+  "q": "A patient underwent partial thyroidectomy. Postoperatively, the patient develops hyperthermia along with nausea, vomiting, and confusion. Which condition is most likely?"
+ },
+ "13700": {
+  "x": "Kegel (pelvic floor) exercises strengthen the external sphincter muscles and improve urinary continence after prostate surgery; fluid restriction increases infection and irritation.",
+  "xa": "تمارين كيجل (Kegel) تحسن التحكم في البول بعد عملية البروستاتا."
+ },
+ "13701": {
+  "x": "Coughing, clearing the throat, hot fluids and straws increase pressure on the tonsil bed and can cause bleeding; deep breathing is encouraged without forceful coughing.",
+  "xa": "بعد استئصال اللوز: تنفس عميق بدون كحة ولا شفاط."
+ },
+ "13702": {
+  "x": "Vagotomy slows gastric emptying and may cause dumping-like symptoms, so small, frequent meals are best; large or high-sugar meals worsen symptoms.",
+  "xa": "بعد قطع العصب الحائر (vagotomy) وجبات صغيرة ومتكررة."
+ },
+ "13706": {
+  "x": "Early after CABG (within the first days), bleeding into the pericardium can cause cardiac tamponade with low output, weakness and fatigue; post-pericardiotomy syndrome usually appears weeks later.",
+  "xa": "بعد عملية القلب بيومين الضعف والتعب ممكن يدل على اندحاس القلب (tamponade)."
+ },
+ "13707": {
+  "x": "To prevent dislocation after hip replacement, the patient should avoid flexing the hip more than 90 degrees and avoid crossing the legs; high-impact activity and lying on the operative side are discouraged.",
+  "xa": "بعد تركيب مفصل الورك: لا تثني الورك أكثر من 90 درجة ولا تكتف الرجلين.",
+  "o": [
+   "Avoid flexing the hip more than 90 degrees",
+   "Cross legs when sitting for comfort",
+   "Sleep on the operative side",
+   "Perform high-impact exercises immediately"
+  ]
+ },
+ "13709": {
+  "x": "Urine output below 30 mL/h after kidney surgery may signal hypovolemia or renal compromise, so the provider is notified promptly rather than waiting or acting without an order.",
+  "xa": "البول أقل من 30 مل بالساعة بعد عملية الكلية نبلغ الطبيب فوراً."
+ },
+ "13710": {
+  "x": "Gas-forming foods include broccoli, cabbage, beans, onions and carbonated drinks; the other food combinations are not typical gas producers.",
+  "xa": "البروكلي والملفوف والفاصوليا تسبب غازات لمريض الكولوستومي.",
+  "o": [
+   "Broccoli, cabbage, and beans",
+   "Squash, Spinach, and Pickles",
+   "Caraway seeds, tomato soup, and eggs",
+   "Chicken, grapes, and raspberries"
+  ]
+ },
+ "13712": {
+  "x": "NPO (nil per os) means nothing by mouth, including food, fluids and water, unless medications with sips are specifically ordered.",
+  "xa": "NPO يعني لا شيء بالفم نهائياً."
+ },
+ "13713": {
+  "x": "After tonsillectomy, cool, non-irritating clear liquids or ice chips are offered first; red-colored items are avoided because they can be mistaken for blood, and hot or rough foods can trigger bleeding.",
+  "xa": "بعد استئصال اللوز نبدأ بسوائل باردة غير حمراء أو ثلج.",
+  "o": [
+   "Toast and butter",
+   "Hot tea with honey",
+   "Mash potatoes",
+   "Cool, non-red clear liquids or ice chips"
+  ]
+ },
+ "13714": {
+  "x": "Cramping, nausea, tachycardia, sweating and diarrhea shortly after eating following gastrectomy are classic for early dumping syndrome caused by rapid entry of hyperosmolar food into the small intestine.",
+  "xa": "أعراض بعد الأكل بـ20 دقيقة بعد استئصال المعدة = متلازمة الإغراق (dumping syndrome).",
+  "q": "A patient who underwent a partial gastrectomy reports abdominal cramping, nausea, tachycardia, diaphoresis, and diarrhea 20 minutes after eating a meal. What condition should the nurse suspect?"
+ },
+ "13715": {
+  "x": "Hydromorphone is an opioid; naloxone reverses opioid-induced respiratory depression. Flumazenil reverses benzodiazepines and neostigmine reverses neuromuscular blockers.",
+  "xa": "مضاد الأفيونات هو النالوكسون (Naloxone)."
+ },
+ "13716": {
+  "x": "Pain felt in the amputated part is phantom limb pain, caused by persisting nerve signals and brain mapping of the lost limb; it is real and should be treated.",
+  "xa": "الألم في الطرف المبتور اسمه ألم الطرف الوهمي (phantom limb pain)."
+ },
+ "13717": {
+  "x": "Sleeve gastrectomy removes much of the stomach and reduces intrinsic factor and acid, impairing vitamin B12 absorption, so lifelong supplementation is often needed.",
+  "xa": "بعد تكميم المعدة خطر نقص فيتامين B12."
+ },
+ "13718": {
+  "x": "A large incision (around 7 inches) suggests major surgery requiring complete anesthesia, muscle relaxation and airway control, so general anesthesia is most suitable.",
+  "xa": "الجرح الكبير يحتاج تخدير عام (general anesthesia)."
+ },
+ "13719": {
+  "x": "Graduated compression stockings worn as prescribed improve venous return and reduce swelling and recurrence of DVT; they are not limited to sleep.",
+  "xa": "جوارب الضغط تُلبس حسب وصف الطبيب لتحسين رجوع الدم."
+ },
+ "13721": {
+  "x": "Elevating the residual limb during the first 24-48 hours after amputation reduces edema and improves venous return; prolonged elevation beyond that is avoided to prevent hip contracture.",
+  "xa": "بعد البتر نرفع الطرف أول 24-48 ساعة لتقليل التورم."
+ },
+ "13722": {
+  "x": "Inability to move the extremity despite intact pulses indicates motor (nerve) impairment, possibly from pressure on a nerve or early compartment syndrome, and must be reported.",
+  "xa": "عدم القدرة على تحريك الطرف مع نبض طبيعي يدل على ضعف حركي (motor impairment)."
+ },
+ "13723": {
+  "x": "Casts can compress nerves and vessels, so the nurse checks neurovascular status: pulses, color, temperature, capillary refill, sensation and movement.",
+  "xa": "مريض الجبس نراقب الحالة العصبية الوعائية (neurovascular status)."
+ },
+ "13724": {
+  "x": "A chest tube is generally removed when drainage becomes minimal, the lung is re-expanded on X-ray and air leak has stopped; minimal drainage in this question is under 30 mL in 24 hours.",
+  "xa": "أنبوب الصدر يُشال لما يكون التصريف قليل جداً والرئة متمددة."
+ },
+ "13726": {
+  "x": "Drainage over about 100 mL per hour suggests active bleeding, so 300 mL in 3 hours must be reported to the provider; clamping can cause tension pneumothorax.",
+  "xa": "تصريف 100 مل بالساعة أو أكثر من أنبوب الصدر نبلغ الطبيب."
+ },
+ "13727": {
+  "x": "The drainage unit is kept upright and below chest level to prevent backflow into the pleural space; the tube is not routinely clamped during transport.",
+  "xa": "أثناء النقل نخلي جهاز تصريف الصدر تحت مستوى الصدر بدون كلامب."
+ },
+ "13728": {
+  "x": "Frothy (often pink) sputum with cough suggests pulmonary edema, which may occur from rapid lung re-expansion after chest tube drainage.",
+  "xa": "البلغم الرغوي يدل على وذمة رئوية (pulmonary edema)."
+ },
+ "13731": {
+  "x": "Cryosurgery destroys tumor cells by freezing them with liquid nitrogen or argon gas; it is not heat, excision or radiation.",
+  "xa": "العلاج بالتبريد (cryosurgery) يجمد الورم بالنيتروجين أو الأرجون."
+ },
+ "13732": {
+  "x": "Cryosurgery (cryoablation) uses extreme cold to freeze and destroy tumor tissue, unlike radiofrequency ablation, which uses heat.",
+  "xa": "التبريد يدمر الورم بدرجات حرارة متجمدة."
+ },
+ "13733": {
+  "x": "A red, moist stoma and small amounts of drainage are normal; a high fever suggests infection, peritonitis or anastomotic leak and needs immediate attention.",
+  "xa": "الحرارة العالية بعد الكولوستومي تحتاج تدخل فوري، والفتحة الحمراء طبيعية."
+ },
+ "13734": {
+  "x": "A suspected fracture is immobilized (splinted) above and below the site to prevent further injury, bleeding and pain before any movement.",
+  "xa": "أول شيء في الكسر المشتبه به التثبيت (immobilization)."
+ },
+ "13735": {
+  "x": "Respiratory distress in a tracheostomy patient is most often caused by mucus blocking the tube, so suctioning to clear the airway is the first action.",
+  "xa": "ضيق التنفس عند مريض الفغر الرغامي: أول شيء نشفط (suction)."
+ },
+ "13736": {
+  "x": "Tracheostomy care and suctioning keep the airway open by removing secretions and preventing crusting, ensuring adequate oxygenation and reducing infection.",
+  "xa": "العناية بالفغر الرغامي تحافظ على مجرى الهواء مفتوح والأكسجين."
+ },
+ "13737": {
+  "x": "A transverse colostomy lies mid-colon where only part of the water has been absorbed, so stool is usually semi-fluid to pasty; formed stool comes from a sigmoid colostomy.",
+  "xa": "الكولوستومي المستعرضة تعطي براز شبه سائل (pasty)."
+ },
+ "13738": {
+  "x": "An untreated growing abdominal mass can compress or block the bowel lumen, leading to bowel obstruction.",
+  "xa": "الكتلة البطنية بدون علاج ممكن تسبب انسداد الأمعاء."
+ },
+ "13739": {
+  "x": "Bacterial acute otitis media is usually managed with antibiotics such as amoxicillin plus analgesics for pain and fever; irrigation is avoided when the eardrum may be perforated.",
+  "xa": "التهاب الأذن الوسطى يُعالج بالمضاد الحيوي ومسكنات الألم."
+ },
+ "13740": {
+  "x": "An ileostomy usually begins to function within about 24-48 hours after surgery, earlier than a colostomy, with liquid output.",
+  "xa": "الإليوستومي يبدأ يطلع إخراج خلال 24-48 ساعة."
+ },
+ "13741": {
+  "x": "Ileostomy output is liquid and rich in sodium and water, so excessive output causes dehydration and hyponatremia, producing weakness, dizziness and low urine output.",
+  "xa": "الإليوستومي يسبب فقد صوديوم = نقص الصوديوم (hyponatremia)."
+ },
+ "13742": {
+  "x": "Most amputees experience phantom limb sensation, a feeling that the missing limb is still present; it is expected and not a sign of paralysis or infection.",
+  "xa": "بعد البتر من الطبيعي يحس المريض بالطرف المفقود (phantom sensation)."
+ },
+ "13743": {
+  "x": "Loss of bubbling/tidaling in the water seal may mean the tubing is kinked or obstructed (or the lung has re-expanded), so the nurse first checks the tubing for kinks, clots or dependent loops.",
+  "xa": "توقف الفقاعات في أنبوب الصدر: أول شيء نتأكد من عدم وجود انسداد أو التواء بالأنبوب.",
+  "o": [
+   "Air leak in the system",
+   "Patient's pain level",
+   "Tube obstruction",
+   "Patient positioning"
+  ],
+  "a": 2
+ },
+ "13744": {
+  "x": "Redness with swelling around the stoma raises concern for peristomal infection, which must be identified early; a new stoma may be mildly edematous, but spreading redness needs evaluation.",
+  "xa": "احمرار وتورم حول الفتحة يدل على عدوى (infection)."
+ },
+ "13745": {
+  "x": "High glucose and rising WBC after surgery in a diabetic suggest infection plus the stress response, since stress hormones raise glucose and infection elevates WBC.",
+  "xa": "ارتفاع السكر وكريات الدم البيضاء بعد العملية يدل على عدوى وتوتر جسدي."
+ },
+ "13746": {
+  "x": "Amputation for gangrene removes the dead, diseased tissue that is causing the problem, so it is classified as curative (ablative); palliative surgery only relieves symptoms without removing the cause.",
+  "xa": "بتر الرجل بسبب الغرغرينا عملية علاجية (curative) لأنها تزيل النسيج المريض.",
+  "a": 0
+ },
+ "13747": {
+  "x": "Removing gangrenous toes eliminates the diseased tissue and the source of infection, which classifies the procedure as curative (ablative).",
+  "xa": "بتر الأصابع المصابة بالغرغرينا عملية علاجية (curative)."
+ },
+ "13748": {
+  "x": "Measles is spread by airborne nuclei, so airborne precautions with an N95 respirator and negative-pressure room are required.",
+  "xa": "الحصبة (measles) عزل هوائي ونلبس N95."
+ },
+ "13749": {
+  "x": "Among the options only nephrotomy (an incision into the kidney) relates to the kidney; the other procedures involve the appendix, chest or skull.",
+  "xa": "الإجراء الوحيد المتعلق بالكلية هو nephrotomy."
+ },
+ "13750": {
+  "x": "Pelvic fractures may injure the bladder and urethra and cause bleeding, so acute pain and hematuria are expected early findings.",
+  "xa": "كسر الحوض ممكن يسبب ألم شديد ودم في البول (hematuria)."
+ },
+ "13751": {
+  "x": "Surgical excision of hemorrhoids is called hemorrhoidectomy; colectomy removes colon and proctoscopy is only an examination.",
+  "xa": "إزالة البواسير جراحياً اسمها hemorrhoidectomy."
+ },
+ "13752": {
+  "x": "Contrast CT gives detailed images of the bowel and abdomen to detect leaks, abscess or obstruction around a colostomy, better than plain X-ray or ultrasound.",
+  "xa": "الأشعة المقطعية بالصبغة (CT with contrast) أفضل لتقييم مضاعفات الكولوستومي."
+ },
+ "13753": {
+  "x": "Smallpox requires airborne plus contact precautions, so the nurse wears gloves, a gown, an N95 respirator and eye protection.",
+  "xa": "الجدري (smallpox) عزل هوائي وتلامسي: قفازات وروب وN95."
+ },
+ "13754": {
+  "x": "A permanent pacemaker generator is usually placed in a subcutaneous pocket below the clavicle under local anesthesia; heavy lifting is avoided and phones are kept away from the device.",
+  "xa": "جهاز تنظيم القلب الدائم يُزرع تحت الجلد تحت عظمة الترقوة بتخدير موضعي."
+ },
+ "13755": {
+  "x": "For terminal cancer the goal shifts from cure to comfort, so palliative care controlling pain and symptoms and supporting the patient and family is the priority.",
+  "xa": "مريض السرطان في المرحلة النهائية أولويته الرعاية التلطيفية والراحة."
+ },
+ "13757": {
+  "x": "Universal protocol requires site verification and a time-out before incision; the nurse must ensure the time-out is completed and the site is confirmed to prevent wrong-site surgery.",
+  "xa": "قبل العملية لازم نسوي time-out ونتأكد من مكان العملية."
+ },
+ "13758": {
+  "x": "Kernig's sign is pain or resistance on extending the knee with the hip flexed, indicating meningeal irritation as in meningitis.",
+  "xa": "علامة كيرنيج (Kernig) تدل على تهيج السحايا (meningitis)."
+ },
+ "13759": {
+  "x": "Fever and leukocytosis after abdominal surgery suggest infection such as peritonitis, especially with abdominal pain and rigidity.",
+  "xa": "الحرارة وارتفاع WBC بعد عملية البطن تدل على التهاب البريتون (peritonitis)."
+ },
+ "13760": {
+  "x": "Symptoms 15-30 minutes after a high-carbohydrate meal post-gastrectomy are early dumping syndrome, from rapid gastric emptying drawing fluid into the bowel.",
+  "xa": "أعراض بعد الأكل بـ20 دقيقة مع السكريات = dumping syndrome مبكر."
+ },
+ "13761": {
+  "x": "Diminished breath sounds in a lower lobe after surgery suggest atelectasis, best managed by coughing, deep breathing and incentive spirometry to re-expand the alveoli.",
+  "xa": "نقص أصوات التنفس بعد العملية يدل على انخماص (atelectasis) ونشجع الكحة والتنفس العميق."
+ },
+ "13762": {
+  "x": "Postoperative atelectasis causes diminished lower-lobe breath sounds; coughing and deep breathing open collapsed alveoli and clear secretions.",
+  "xa": "علاج الانخماص بعد العملية: الكحة والتنفس العميق."
+ },
+ "13764": {
+  "x": "After major abdominal surgery fluid shifts from the vessels into interstitial spaces (third spacing), causing edema while urine output falls from reduced circulating volume.",
+  "xa": "بعد عملية البطن السوائل تنتقل للأنسجة (third spacing) فيقل البول ويزيد التورم."
+ },
+ "13765": {
+  "x": "New neck stiffness after surgery may indicate meningitis or another serious neurological problem, so the physician is notified immediately.",
+  "xa": "تيبس الرقبة علامة خطيرة ونبلغ الطبيب فوراً."
+ },
+ "13766": {
+  "x": "Deterioration around 36 hours or later after surgery is concerning for infection progressing to septicemia, with fever, tachycardia and hypotension.",
+  "xa": "تدهور المريض بعد 36 ساعة من العملية يدل غالباً على تسمم الدم (septicemia)."
+ },
+ "13767": {
+  "x": "On arrival to the ward, the nurse first assesses airway and full vital signs to detect instability; pain assessment and reviewing orders follow.",
+  "xa": "أول شيء عند استقبال مريض بعد العملية قياس العلامات الحيوية.",
+  "a": 3
+ },
+ "13768": {
+  "x": "Immobility causes venous stasis, which with surgical hypercoagulability greatly raises DVT risk; early ambulation and prophylaxis prevent it.",
+  "xa": "عدم الحركة بعد العملية يسبب جلطة الأوردة العميقة (DVT)."
+ },
+ "13769": {
+  "x": "Tingling of fingers, anxiety and restlessness after thyroid surgery suggest hypocalcemia from parathyroid injury, so the serum calcium should be checked and calcium replacement prepared.",
+  "xa": "تنميل الأصابع بعد عملية الدرقية = نقص الكالسيوم، نفحص مستوى الكالسيوم."
+ }
+}

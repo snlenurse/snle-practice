@@ -1,0 +1,391 @@
+{
+ "13770": {
+  "x": "Unilateral calf pain, swelling and tenderness after surgery point to deep vein thrombosis caused by immobility and postoperative hypercoagulability.",
+  "xa": "ألم وتورم وألم عند اللمس في بطة الساق بعد العملية يدل على جلطة الأوردة العميقة (DVT)."
+ },
+ "13771": {
+  "x": "Smoking causes vasoconstriction and reduces tissue oxygen, delaying wound healing, so the nurse should teach the patient about this risk and encourage stopping.",
+  "xa": "التدخين يقلل الأكسجين ويؤخر التئام الجرح، لذلك نثقف المريض عن خطورته."
+ },
+ "13774": {
+  "x": "Apple juice is a clear, non-acidic liquid that does not irritate the throat; citrus juice irritates, milk is not clear and coats the throat, and carbonated soda can sting.",
+  "xa": "عصير التفاح سائل صافٍ غير حمضي ومناسب بعد استئصال اللوز."
+ },
+ "13775": {
+  "x": "When an arterial line alarms, the nurse first checks the tubing and catheter for kinks, occlusion or disconnection before taking any other step; silencing the alarm without assessment is unsafe.",
+  "xa": "عند إنذار الخط الشرياني نتأكد أولاً من عدم وجود التواء أو انسداد في الأنبوب."
+ },
+ "13776": {
+  "x": "A fresh postoperative cardiac patient is often unable to stand safely, so a bed scale gives an accurate weight without risking falls or hemodynamic instability.",
+  "xa": "مريض القلب بعد العملية يُوزن بميزان السرير (bed scale)."
+ },
+ "13777": {
+  "x": "Unrelieved pain may signal a complication (bleeding, compartment syndrome, infection), so the nurse first performs a thorough assessment before calling the physician or giving more drug.",
+  "xa": "الألم المستمر رغم المسكن يحتاج تقييماً شاملاً أولاً لاكتشاف أي مضاعفة."
+ },
+ "13778": {
+  "x": "Cold therapy causes vasoconstriction, which reduces swelling and pain in the first 24–48 hours after knee surgery; heat and massage increase swelling.",
+  "xa": "الكمادات الباردة (ice) تقلل التورم والألم بعد عملية الركبة."
+ },
+ "13779": {
+  "x": "Calf pain on movement in an immobilized orthopedic patient is a warning sign of deep vein thrombosis and must be reported.",
+  "xa": "ألم بطة الساق عند التمارين بعد عملية العظام يدل على احتمال DVT.",
+  "q": "A postoperative orthopedic patient experiences calf pain during range-of-motion exercises. What complication should the nurse suspect?"
+ },
+ "13781": {
+  "x": "A positive Homan's sign (calf pain on dorsiflexion of the foot) suggests DVT, though it is not specific and imaging is needed to confirm.",
+  "xa": "علامة هومان الإيجابية (Homan's sign) تدل على احتمال جلطة الأوردة العميقة DVT."
+ },
+ "13782": {
+  "x": "Bruising with redness and discoloration at the incision reflects blood collecting under the skin (hematoma/hemorrhage); infection would show warmth, pus and fever.",
+  "xa": "الكدمات حول الجرح تدل على نزيف تحت الجلد (hemorrhage/hematoma)."
+ },
+ "13783": {
+  "x": "Falling blood pressure, rising heart rate and low urine output are signs of hypovolemia from internal bleeding after surgery.",
+  "xa": "هبوط الضغط وتسارع النبض وقلة البول بعد العملية علامات نزيف داخلي."
+ },
+ "13784": {
+  "x": "A drain works best when it stays patent, unclamped and below the insertion site so gravity helps fluid flow out.",
+  "xa": "الدرنقة تبقى مفتوحة وتحت مستوى مكان دخولها لتسهيل التصريف."
+ },
+ "13785": {
+  "x": "Surgical drains remove blood and fluid that collect in the wound, preventing hematoma, seroma and infection.",
+  "xa": "الغرض من الدرنقة إزالة السوائل المتجمعة وتقليل المضاعفات."
+ },
+ "13786": {
+  "x": "Abnormal breath sounds (crackles) with discolored yellow-brown sputum after surgery indicate postoperative pneumonia from retained secretions.",
+  "xa": "أصوات تنفس غير طبيعية وبلغم أصفر بني بعد العملية تدل على التهاب رئوي (pneumonia)."
+ },
+ "13787": {
+  "x": "Apple juice is a clear liquid; orange juice has pulp, milk is a full liquid, and soda is not ideal early after surgery.",
+  "xa": "عصير التفاح من السوائل الصافية (clear fluids)."
+ },
+ "13788": {
+  "x": "Transfer from PACU requires stable vital signs close to baseline (within about 20%), a responsive patient and controlled pain; a BP 10 mmHg below baseline is acceptable.",
+  "xa": "ضغط أقل من المعتاد بـ10 فقط مقبول، فالمريض مستقر وجاهز للنقل من الإفاقة."
+ },
+ "13789": {
+  "x": "A restrained patient cannot stand, so a hoist (lift) scale weighs the patient safely and accurately; visual estimates are unreliable.",
+  "xa": "المريض المقيّد يوزن بميزان الرافعة (hoist scale) وليس بالوقوف."
+ },
+ "13791": {
+  "x": "Bladder retraining after prostate surgery uses a timed voiding schedule (e.g., every 2 hours) that is gradually lengthened; fluids should not be restricted.",
+  "xa": "إعادة تدريب المثانة تكون بالتبول المجدول كل ساعتين."
+ },
+ "13792": {
+  "x": "After hip arthroplasty, swelling, warmth and pain in the operated leg strongly suggest DVT, a common and dangerous complication of hip surgery.",
+  "xa": "تورم وحرارة وألم في الساق بعد تبديل مفصل الورك يدل على DVT."
+ },
+ "13793": {
+  "x": "Explaining surgical risks is the surgeon's duty for informed consent; the nurse should not let the patient sign and must notify the surgeon to provide the explanation.",
+  "xa": "شرح مخاطر العملية مسؤولية الجراح، فالممرض يؤجل التوقيع ويبلغ الجراح.",
+  "o": [
+   "Proceed with surgery",
+   "Hold the consent and notify the surgeon to explain the risks",
+   "Tell the unit manager only",
+   "Ignore the statement"
+  ]
+ },
+ "13794": {
+  "x": "Informed consent requires the surgeon to explain the procedure, so the nurse notifies the surgeon rather than explaining it or proceeding.",
+  "xa": "إذا لم يُشرح للمريض عن العملية يبلغ الممرض الجراح ليشرح له."
+ },
+ "13795": {
+  "x": "A lumbar puncture involves inserting a needle into the lower spinal canal (subarachnoid space) to collect cerebrospinal fluid.",
+  "xa": "البزل القطني (lumbar puncture) إدخال إبرة في القناة الشوكية لسحب السائل النخاعي."
+ },
+ "13796": {
+  "x": "Smoking impairs ciliary clearance and increases secretions, raising the risk of atelectasis and pneumonia after surgery.",
+  "xa": "المدخن معرض بعد العملية لانخماص الرئة (atelectasis)."
+ },
+ "13797": {
+  "x": "Excessive bleeding or hemorrhage is life-threatening and must be reported immediately; the other items are not urgent.",
+  "xa": "النزيف الشديد (hemorrhage) يُبلغ عنه فوراً."
+ },
+ "13798": {
+  "x": "When an operation cannot be delayed, borrowing the needed supplies from another unit maintains safe care; proceeding without them is unsafe.",
+  "xa": "عند نقص المستلزمات نستعيرها من قسم آخر حتى لا تتأخر العملية."
+ },
+ "13799": {
+  "x": "Epidural anesthesia blocks sensation in the lower body while the patient stays awake and conscious; the arms and breathing are not affected.",
+  "xa": "في التخدير فوق الجافية (epidural) تبقى المريضة صاحية ولا تحس بالألم في النصف السفلي."
+ },
+ "13800": {
+  "x": "Spinal or epidural (regional) anesthesia lets the mother remain awake during a Caesarean section while blocking pain below the chest.",
+  "xa": "التخدير النصفي (spinal/epidural) يبقي الأم صاحية بدون ألم أثناء القيصرية."
+ },
+ "13801": {
+  "x": "The ascending colon has absorbed little water, so an ascending colostomy produces liquid feces; output becomes firmer further along the colon.",
+  "xa": "فغر القولون الصاعد (ascending colostomy) يخرج براز سائل.",
+  "q": "According to the accompanying graphic, an ascending colostomy would be expected to produce which of the following?",
+  "o": [
+   "Liquid feces",
+   "Mushy feces",
+   "Semi-formed feces",
+   "Solid feces"
+  ]
+ },
+ "13802": {
+  "x": "A transverse colostomy produces mushy to semi-formed stool, firmer than the liquid output of an ascending colostomy but softer than descending or sigmoid output.",
+  "xa": "فغر القولون المستعرض (transverse colostomy) يخرج براز طري (mushy).",
+  "a": 2,
+  "o": [
+   "Fluid feces",
+   "Semi-fluid feces",
+   "Mushy (semi-formed) feces",
+   "Solid feces"
+  ]
+ },
+ "13804": {
+  "x": "A shortened, externally rotated leg after trauma is the classic sign of a hip (proximal femur) fracture.",
+  "xa": "قِصَر الرجل مع دورانها للخارج علامة كسر الورك (hip fracture)."
+ },
+ "13805": {
+  "x": "After total hip replacement, keeping the hip abducted (abduction pillow) prevents dislocation; adduction and hip flexion beyond 90 degrees must be avoided.",
+  "xa": "بعد تبديل مفصل الورك نحافظ على تبعيد الورك (abduction) لمنع الخلع.",
+  "o": [
+   "Apply traction to the affected limb",
+   "Maintain hip abduction",
+   "Keep head of bed elevated at 45 degrees",
+   "Encourage hip adduction"
+  ]
+ },
+ "13806": {
+  "x": "Early ambulation after abdominal surgery improves circulation and lung expansion and prevents DVT, pneumonia and ileus.",
+  "xa": "المشي المبكر بعد عملية البطن يمنع المضاعفات مثل DVT والالتهاب الرئوي."
+ },
+ "13807": {
+  "x": "Frequent repositioning (at least every 2 hours) relieves pressure on bony areas and prevents pressure ulcers.",
+  "xa": "تغيير وضعية المريض بشكل متكرر يمنع قرح الفراش."
+ },
+ "13809": {
+  "x": "After cataract surgery the patient avoids straining, heavy lifting and bending at the waist because these raise intraocular pressure.",
+  "xa": "بعد عملية الماء الأبيض نتجنب الحزق ورفع الأشياء الثقيلة لأنها ترفع ضغط العين."
+ },
+ "13811": {
+  "x": "Diet after cholecystectomy starts with clear liquids such as gelatin and progresses slowly; fatty foods cause discomfort and diarrhea.",
+  "xa": "بعد استئصال المرارة نبدأ بالسوائل الصافية مثل الجيلي ونتجنب الدهون."
+ },
+ "13813": {
+  "x": "Sleeve gastrectomy reduces intake and absorption of nutrients, so lifelong multivitamin and mineral supplements (e.g., B12, iron, calcium) are needed.",
+  "xa": "بعد تكميم المعدة يحتاج المريض فيتامينات ومعادن مدى الحياة."
+ },
+ "13814": {
+  "x": "A pillow between the legs keeps the hip in abduction and prevents adduction that could dislocate the prosthesis.",
+  "xa": "المخدة بين الرجلين تحافظ على التبعيد (abduction) لمنع خلع الورك."
+ },
+ "13815": {
+  "x": "Ileostomy output usually begins within 24–48 hours after surgery and is liquid; delayed output may indicate ileus.",
+  "xa": "مخرج الإليوستومي يبدأ عادة خلال 24–48 ساعة بعد العملية."
+ },
+ "13816": {
+  "x": "Measuring height at the same time each day removes the normal daily variation from spinal compression, making comparisons accurate.",
+  "xa": "نقيس الطول في نفس الوقت كل يوم لتكون القراءات دقيقة."
+ },
+ "13817": {
+  "x": "Log rolling turns the body as one unit, preventing twisting or movement of the spine and protecting the surgical site.",
+  "xa": "التقليب ككتلة واحدة (log rolling) يمنع حركة العمود الفقري بعد العملية."
+ },
+ "13818": {
+  "x": "Neck surgery can affect swallowing and the airway, so the nurse checks the cough/gag reflex before giving oral fluids to prevent aspiration.",
+  "xa": "قبل إعطاء السوائل بعد عملية الغدة الجار درقية نتأكد من منعكس الكحة لتجنب الشرقة."
+ },
+ "13820": {
+  "x": "Sitz baths 2–3 times a day after rectal surgery relieve pain, reduce spasm and keep the area clean.",
+  "xa": "بعد عمليات الشرج ننصح بالجلوس في ماء دافئ (sitz bath) 2–3 مرات يومياً."
+ },
+ "13821": {
+  "x": "Spinal anesthesia blocks the sacral nerves controlling the bladder, so urinary retention is common, especially after hernia repair.",
+  "xa": "بعد التخدير النصفي نراقب احتباس البول (urinary retention)."
+ },
+ "13822": {
+  "x": "A headache that worsens on sitting or raising the head after spinal anesthesia is a post-dural puncture headache from CSF leakage.",
+  "xa": "الصداع الذي يزيد عند رفع الرأس بعد التخدير النصفي هو صداع ثقب الجافية."
+ },
+ "13823": {
+  "x": "Unilateral calf pain, swelling and warmth after surgery are classic signs of deep vein thrombosis.",
+  "xa": "ألم وتورم وحرارة في بطة ساق واحدة بعد العملية علامات DVT."
+ },
+ "13824": {
+  "x": "Decreased urine output after surgery may signal hypovolemia or renal problems, so the nurse assesses fluid status and notifies the physician; documenting only or giving fluids without an order is wrong.",
+  "xa": "قلة البول بعد العملية نقيم حالة السوائل ونبلغ الطبيب.",
+  "a": 1,
+  "q": "After surgery, the nurse notices decreased urine output. What is the priority action?"
+ },
+ "13825": {
+  "x": "Tachypnea may indicate hypoxia, so the nurse first checks oxygen saturation to guide further action.",
+  "xa": "عند زيادة التنفس بعد العملية نقيس تشبع الأكسجين أولاً."
+ },
+ "13826": {
+  "x": "Early after fracture repair, range-of-motion exercises maintain joint mobility and circulation; weight bearing and resistance come later as healing allows.",
+  "xa": "بعد إصلاح الكسر نبدأ بتمارين المدى الحركي (ROM)."
+ },
+ "13827": {
+  "x": "Restlessness and drowsiness after thyroidectomy may reflect hypoxia from a neck hematoma compressing the airway, so the nurse checks the neck for swelling first.",
+  "xa": "القلق والنعاس بعد استئصال الغدة الدرقية قد يدل على ورم دموي يضغط على مجرى الهواء، فنفحص تورم الرقبة."
+ },
+ "13829": {
+  "x": "The recurrent laryngeal nerve controls the vocal cords, so the nurse asks the patient to speak (e.g., say their name) and notes hoarseness or voice changes.",
+  "xa": "نقيم العصب الحنجري بطلب المريض أن يتكلم ونلاحظ بحة الصوت.",
+  "a": 0,
+  "o": [
+   "Ask the patient to say their name loudly",
+   "Check dressing for blood",
+   "Palpate bilaterally under the neck",
+   "Check for Chvostek's sign"
+  ]
+ },
+ "13830": {
+  "x": "Difficulty speaking (hoarseness) after thyroidectomy suggests recurrent laryngeal nerve injury or edema; thyroid storm presents with fever and tachycardia instead.",
+  "xa": "صعوبة الكلام بعد استئصال الغدة الدرقية تدل على إصابة العصب الحنجري الراجع.",
+  "a": 2,
+  "q": "After thyroidectomy, the nurse observes difficulty in speaking. This may indicate:",
+  "o": [
+   "Stroke",
+   "Thyroid storm",
+   "Recurrent laryngeal nerve injury",
+   "Infection"
+  ]
+ },
+ "13831": {
+  "x": "The parathyroid glands may be damaged or removed during thyroidectomy, causing hypocalcemia; the nurse checks Chvostek's and Trousseau's signs.",
+  "xa": "بعد استئصال الغدة الدرقية نراقب نقص الكالسيوم بعلامتي Chvostek و Trousseau."
+ },
+ "13832": {
+  "x": "Blood drains by gravity to the back of the neck, so the nurse checks under the neck and behind the dressing for bleeding.",
+  "xa": "بعد استئصال الغدة الدرقية نتفقد النزيف خلف الرقبة لأن الدم ينزل للخلف.",
+  "o": [
+   "Front of the dressing only",
+   "Back of the neck",
+   "The patient's urine",
+   "The lower legs"
+  ]
+ },
+ "13833": {
+  "x": "Because blood pools by gravity, the nurse slides a hand behind the neck and checks the back of the dressing for bleeding.",
+  "xa": "نتفقد النزيف خلف الرقبة لأن الدم يتجمع للخلف بالجاذبية."
+ },
+ "13834": {
+  "x": "Hoarseness with stridor signals airway obstruction from laryngeal edema, nerve injury or hematoma and needs immediate intervention.",
+  "xa": "البحة مع الصرير (stridor) بعد استئصال الغدة الدرقية تدل على انسداد مجرى الهواء وتحتاج تدخلاً فورياً.",
+  "o": [
+   "Mild headache",
+   "Hoarseness and stridor",
+   "Nausea",
+   "Fatigue"
+  ]
+ },
+ "13836": {
+  "x": "Apple juice is non-acidic and clear, so it does not irritate the healing tonsil beds; citrus and tomato juices sting.",
+  "xa": "بعد استئصال اللوز نعطي عصير التفاح لأنه غير حمضي."
+ },
+ "13837": {
+  "x": "Hemorrhage is the most serious early complication after tonsillectomy and takes priority over pain, fever or infection.",
+  "xa": "النزيف هو أهم مضاعفة بعد استئصال اللوز."
+ },
+ "13838": {
+  "x": "Frequent swallowing indicates blood trickling down the throat and is an early sign of post-tonsillectomy bleeding.",
+  "xa": "البلع المتكرر بعد استئصال اللوز علامة نزيف."
+ },
+ "13839": {
+  "x": "Frequent swallowing or clearing the throat suggests blood is draining into the pharynx after tonsillectomy.",
+  "xa": "البلع المتكرر علامة نزيف بعد استئصال اللوز."
+ },
+ "13840": {
+  "x": "Cool, non-acidic clear fluids like apple juice are best; citrus juices and hot drinks irritate the throat and may promote bleeding.",
+  "xa": "عصير التفاح هو الأنسب بعد استئصال اللوز، ونتجنب الحمضيات والمشروبات الحارة."
+ },
+ "13842": {
+  "x": "Apple juice is non-acidic; orange, lemon and pineapple juices are acidic and irritate the surgical site.",
+  "xa": "عصير التفاح مناسب لأنه غير حمضي بعكس البرتقال والليمون والأناناس."
+ },
+ "13843": {
+  "x": "Frequent swallowing may indicate hemorrhage and must be reported immediately after tonsillectomy.",
+  "xa": "البلع المتكرر بعد استئصال اللوز يُبلغ عنه فوراً لأنه علامة نزيف."
+ },
+ "13844": {
+  "x": "An 18-year-old is a legal adult and, if mentally competent, signs their own surgical consent.",
+  "xa": "من عمره 18 سنة بالغ قانونياً ويوقع إقرار العملية بنفسه.",
+  "q": "An 18-year-old patient is scheduled for surgery. Who should sign the consent form?"
+ },
+ "13845": {
+  "x": "A spiral fracture with evidence of old fractures suggests possible abuse, and the nurse has a duty to report the suspicion to the appropriate authority.",
+  "xa": "كسر حلزوني مع كسور سابقة يثير الشك في الإساءة (abuse) ويجب الإبلاغ."
+ },
+ "13846": {
+  "x": "At 18 the patient is an adult with legal capacity, so she signs her own consent.",
+  "xa": "المريضة عمرها 18 سنة فتوقع الموافقة بنفسها."
+ },
+ "13847": {
+  "x": "Chest trauma with sharp, localized pain that worsens on breathing suggests a rib (or sternal) fracture rather than a medical cause.",
+  "xa": "ألم حاد يزيد مع التنفس بعد إصابة الصدر يدل على كسر الضلوع."
+ },
+ "13849": {
+  "x": "Tension pneumothorax is life-threatening and requires immediate needle decompression followed by chest tube insertion.",
+  "xa": "استرواح الصدر الضاغط (tension pneumothorax) يحتاج تفريغ بالإبرة فوراً ثم أنبوب صدري.",
+  "q": "An X-ray shows a tension pneumothorax. What is the priority intervention?"
+ },
+ "13850": {
+  "x": "Tympanoplasty surgically repairs the tympanic membrane (and sometimes the ossicles) to close a perforation and improve hearing.",
+  "xa": "رأب طبلة الأذن (tympanoplasty) هي العملية التي تصلح ثقب الطبلة."
+ },
+ "13851": {
+  "x": "Informed consent requires the surgeon to disclose the procedure and risks; the nurse withholds the signature and informs the surgeon.",
+  "xa": "إذا المريض ما فهم العملية لا يوقع، ونبلغ الجراح ليشرح له."
+ },
+ "13852": {
+  "x": "When an adult cannot give consent, the legal guardian or next of kin signs on the patient's behalf; staff should not sign.",
+  "xa": "إذا المريض غير قادر على التوقيع يوقع ولي الأمر أو الوصي القانوني."
+ },
+ "13853": {
+  "x": "Surgical repair of the eardrum is called tympanoplasty; myringotomy is an incision to drain fluid.",
+  "xa": "إصلاح طبلة الأذن جراحياً اسمه tympanoplasty."
+ },
+ "13854": {
+  "x": "Adipose tissue has a poor blood supply, so obese patients are at high risk of delayed wound healing, infection and dehiscence.",
+  "xa": "الشخص البدين معرض لتأخر التئام الجرح بعد عملية البطن بسبب ضعف تروية الدهون.",
+  "q": "An obese man had abdominal surgery. What is the main concern postoperatively?"
+ },
+ "13855": {
+  "x": "Thick fatty tissue places tension on sutures and heals poorly, so wound dehiscence is a priority concern in obese surgical patients.",
+  "xa": "المريض البدين معرض لانفتاح الجرح (dehiscence) بعد عملية البطن."
+ },
+ "13856": {
+  "x": "A warm, red, painful calf with increased circumference in an immobile obese patient is classic for deep vein thrombosis.",
+  "xa": "ساق دافئة وحمراء ومتورمة مع ألم في مريض بدين علامات DVT."
+ },
+ "13857": {
+  "x": "Excess abdominal fat increases tension on the incision and reduces blood supply, raising the risk of wound dehiscence.",
+  "xa": "البدين بعد العملية معرض لانفتاح الجرح (wound dehiscence)."
+ },
+ "13858": {
+  "x": "Buck's skin traction is used before hip surgery to reduce painful muscle spasms and keep the fractured limb aligned and immobilized.",
+  "xa": "شد باك (Buck's traction) يخفف تشنج العضلات ويحافظ على استقامة الطرف قبل العملية."
+ },
+ "13859": {
+  "x": "Elevating the casted arm above heart level reduces swelling and the risk of compartment syndrome; the cast must be kept dry and not weight-bearing.",
+  "xa": "بعد الجبس نرفع اليد على مخدة لتقليل التورم.",
+  "q": "An orthopedic nurse is discharging a client with a casted arm fracture. What post-casting instruction is essential?"
+ },
+ "13860": {
+  "x": "PCA teaching is best done preoperatively when the patient is alert and not in pain, which also reduces anxiety.",
+  "xa": "تعليم استخدام مضخة المسكن (PCA) يكون قبل العملية.",
+  "q": "An anxious patient will use a PCA pump. When should the nurse teach its use?"
+ },
+ "13861": {
+  "x": "Bariatric surgery works by reducing stomach size and limiting intake; it is not liposuction and still requires diet and exercise.",
+  "xa": "عملية السمنة تصغر حجم المعدة، وما زال المريض يحتاج رياضة وحمية.",
+  "q": "Which statement by a bariatric surgery patient indicates understanding?",
+  "o": [
+   "It has the same effect as liposuction",
+   "I will no longer need any medications",
+   "It reduces the size of my stomach",
+   "I will not need to exercise"
+  ]
+ },
+ "13862": {
+  "x": "Periorbital bruising (raccoon eyes) is a classic sign of a basilar skull fracture, along with Battle's sign and CSF leakage from the nose or ears.",
+  "xa": "الكدمات حول العينين (raccoon eyes) علامة كسر قاع الجمجمة.",
+  "q": "Which finding suggests a basilar skull fracture?"
+ }
+}
