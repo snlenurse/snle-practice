@@ -1,0 +1,421 @@
+{
+ "13053": {
+  "x": "ECT passes a brief, controlled electric current through the brain under anesthesia to produce a short therapeutic seizure; it is not counseling, a drug, or surgery.",
+  "xa": "العلاج بالجلسات الكهربائية (ECT) يحدث نوبة صرع مضبوطة لغرض العلاج."
+ },
+ "13054": {
+  "x": "ECT is mainly reserved for severe major depression that has not responded to medication, or when rapid response is needed (e.g., high suicide risk).",
+  "xa": "يستخدم ECT أساساً للاكتئاب الشديد المقاوم للعلاج."
+ },
+ "13055": {
+  "x": "Clozapine is a second-generation (atypical) antipsychotic; haloperidol, chlorpromazine and fluphenazine are first-generation (typical) agents.",
+  "xa": "Clozapine من مضادات الذهان غير التقليدية (atypical).",
+  "o": [
+   "Clozapine",
+   "Haloperidol",
+   "Chlorpromazine",
+   "Fluphenazine"
+  ]
+ },
+ "13056": {
+  "x": "Assessing what triggers the aggression and discussing it openly with the patient and family allows safe, collaborative planning; isolation or restraint are not first-line and ignoring the family is inappropriate.",
+  "xa": "نقيّم مسببات العدوانية ونناقشها مع المريض وعائلته."
+ },
+ "13058": {
+  "x": "Good lighting and keeping needed items within reach reduce confusion and falls in dementia; dim light and clutter increase risk.",
+  "xa": "للمريض بالخرف: إضاءة جيدة والأغراض المهمة قريبة منه لمنع السقوط."
+ },
+ "13059": {
+  "x": "Therapeutic one-to-one interaction and gradual involvement in structured group activities reduce withdrawal and build social skills in schizophrenia.",
+  "xa": "نشرك مريض الفصام في أنشطة جماعية وتواصل علاجي بدل العزل."
+ },
+ "13060": {
+  "x": "Hallucinations are positive symptoms because they add abnormal experiences that are not normally present.",
+  "xa": "الهلاوس (hallucinations) من الأعراض الإيجابية للفصام."
+ },
+ "13062": {
+  "x": "Negative symptoms reflect loss of normal functions, such as avolition (lack of motivation); hallucinations, bizarre behavior and ideas of reference are positive symptoms.",
+  "xa": "الأعراض السلبية تشمل قلة الدافعية للأنشطة (avolition).",
+  "q": "A client has a diagnosis of schizophrenia with negative symptoms. In planning care, the nurse would anticipate a problem with:"
+ },
+ "13063": {
+  "x": "Hebephrenic (disorganized) schizophrenia features disorganized speech and behavior with flat or inappropriate affect.",
+  "xa": "الفصام الهيبفريني يتميز بتسطح أو عدم تناسب الانفعال (flat affect)."
+ },
+ "13064": {
+  "x": "Histrionic personality disorder is marked by excessive emotionality and attention-seeking; isolation and coldness fit schizoid, suspicion fits paranoid.",
+  "xa": "اضطراب الشخصية الهستيرية يتميز بلفت الانتباه."
+ },
+ "13065": {
+  "x": "Patients with Alzheimer's need a safe, consistent environment: remove hazards, use an ID bracelet and provide supervision; frequent changes and sharp tools increase risk.",
+  "xa": "نحمي مريض الزهايمر ببيئة آمنة وسوار تعريف ومراقبة."
+ },
+ "13067": {
+  "x": "Persistent belief of having a serious illness despite negative tests is illness anxiety disorder (formerly hypochondriasis).",
+  "xa": "الاعتقاد بوجود مرض خطير رغم سلامة الفحوصات = hypochondriasis.",
+  "q": "A woman believes she has colon cancer despite negative test results. What is the most likely diagnosis?"
+ },
+ "13068": {
+  "x": "Preoccupation with imagined defects in appearance plus repetitive mirror checking is body dysmorphic disorder.",
+  "xa": "الانشغال بعيب شكلي غير موجود وفحص المرآة كثيراً = body dysmorphic disorder.",
+  "q": "A patient keeps saying that she wants surgery to fix her nose and lips, although they look normal to others, and she spends hours checking them in the mirror. What is the most likely diagnosis?"
+ },
+ "13071": {
+  "x": "A suicidal patient with a specific plan and access to a lethal means (father's gun) has the highest immediate risk and needs admission first.",
+  "xa": "المريض الذي لديه خطة انتحار ووسيلة متاحة (سلاح) هو الأولوية للتنويم.",
+  "q": "In a psychiatric hospital, only one bed is available. Which patient needs admission most?",
+  "o": [
+   "Patient who says “I am a queen”",
+   "Patient with auditory and visual hallucinations",
+   "Patient who says he will commit suicide but doesn’t know how",
+   "Patient who says he will commit suicide with his father’s gun"
+  ]
+ },
+ "13072": {
+  "x": "Delusions are fixed false beliefs not based in reality that persist despite contrary evidence.",
+  "xa": "الضلالات (delusions) معتقدات خاطئة ثابتة لا تتغير بالدليل."
+ },
+ "13075": {
+  "x": "Haloperidol is a typical antipsychotic that works by blocking dopamine (D2) receptors in the brain.",
+  "xa": "Haloperidol يعمل بغلق مستقبلات الدوبامين.",
+  "q": "A patient with schizophrenia is started on haloperidol. He asks how the medication works. Which explanation is correct?"
+ },
+ "13076": {
+  "x": "Recurrent fear of contamination (obsession) with repeated hand washing (compulsion) is classic OCD.",
+  "xa": "الخوف من الجراثيم مع غسل اليدين المتكرر = الوسواس القهري (OCD).",
+  "q": "A patient is afraid of germs and keeps washing his hands repeatedly. What is the most likely diagnosis?"
+ },
+ "13077": {
+  "x": "Distorted body image (seeing oneself as fat while underweight) is a hallmark of anorexia; binge-purging suggests bulimia.",
+  "xa": "رؤية النفس سمينة رغم النحافة علامة لفقدان الشهية العصبي (anorexia).",
+  "q": "A young woman refuses to eat and has lost a lot of weight. Which statement by the patient most strongly suggests anorexia nervosa?"
+ },
+ "13079": {
+  "x": "Bipolar II involves at least one hypomanic (mild mania) episode and at least one major depressive episode, without full mania.",
+  "xa": "هوس خفيف + اكتئاب شديد = اضطراب ثنائي القطب النوع الثاني (Bipolar II)."
+ },
+ "13081": {
+  "x": "MAOIs are antidepressants used mainly for major (often atypical or resistant) depression; selective MAO-B inhibitors like selegiline treat Parkinson's disease.",
+  "xa": "مثبطات MAO تستخدم لعلاج الاكتئاب وأحياناً الشلل الرعاش (Parkinson)."
+ },
+ "13082": {
+  "x": "A needle phobia that interferes with essential treatment needs referral for psychological therapy (e.g., desensitization) rather than forcing, ignoring or stopping insulin.",
+  "xa": "رهاب الإبر نحوله للعلاج النفسي ولا نوقف الإنسولين."
+ },
+ "13083": {
+  "x": "Schizotypal personality disorder is characterized by odd beliefs, magical thinking and eccentric behavior; true hallucinations and fixed delusions point to psychosis.",
+  "xa": "اضطراب الشخصية الفصامية النمط (schizotypal) يتميز بمعتقدات غريبة وتفكير سحري.",
+  "q": "A mother has schizotypal personality disorder. Which symptom is most characteristic?",
+  "a": 0
+ },
+ "13088": {
+  "x": "Suspected impairment of a colleague is a patient-safety issue and must be reported to the nurse manager/supervisor, who follows institutional policy.",
+  "xa": "إذا اشتبهت بزميل يتعاطى، أبلغ المدير المباشر.",
+  "a": 0
+ },
+ "13093": {
+  "x": "Hyperventilation during a panic attack blows off CO2, causing respiratory alkalosis.",
+  "xa": "نوبة الهلع تسبب فرط التنفس وقلوية تنفسية (respiratory alkalosis)."
+ },
+ "13094": {
+  "x": "Rapid breathing in panic lowers PaCO2 and raises pH, producing respiratory alkalosis.",
+  "xa": "الهلع يؤدي إلى قلوية تنفسية."
+ },
+ "13095": {
+  "x": "Uncontrolled panic causes ongoing hyperventilation and CO2 loss, leading to respiratory alkalosis.",
+  "xa": "الهلع غير المسيطر عليه يسبب قلوية تنفسية."
+ },
+ "13096": {
+  "x": "Suspicious, mistrustful patients respond best to an honest, clear, consistent and professional approach; humor, touch or whispering can be misinterpreted as threats.",
+  "xa": "مع اضطراب الشخصية الارتيابية: كن صادقاً وواضحاً وثابتاً.",
+  "q": "What is the best nursing approach for a patient with paranoid personality disorder?",
+  "o": [
+   "Use humor to build rapport",
+   "Be honest, clear and consistent with a professional attitude",
+   "Touch the patient frequently to show support",
+   "Whisper with other staff near the patient"
+  ],
+  "a": 1
+ },
+ "13097": {
+  "x": "Paranoid schizophrenia is dominated by persecutory or grandiose delusions, suspiciousness and often auditory hallucinations.",
+  "xa": "الفصام الارتيابي يتميز بالضلالات والشك."
+ },
+ "13098": {
+  "x": "Bipolar disorder involves episodes of mania (or hypomania) alternating with episodes of depression.",
+  "xa": "ثنائي القطب = تقلبات بين الاكتئاب والهوس."
+ },
+ "13102": {
+  "x": "Refusing to accept the diagnosis is denial, the first Kübler-Ross stage.",
+  "xa": "إنكار التشخيص هو مرحلة الإنكار (denial)."
+ },
+ "13103": {
+  "x": "The nurse should first observe and assess the content of hallucinations (especially command hallucinations) for safety, without arguing or ignoring.",
+  "xa": "مع الهلوسة: نراقب ونقيّم محتواها أولاً."
+ },
+ "13107": {
+  "x": "Eating tyramine-rich foods on MAOIs can cause hypertensive crisis, presenting with severe occipital headache.",
+  "xa": "عدم الالتزام بحمية MAOI يسبب أزمة ارتفاع ضغط وصداع خلفي شديد."
+ },
+ "13108": {
+  "x": "Heat, sweating and dehydration reduce lithium clearance and raise levels toward toxicity, so fluids and normal sodium intake must be maintained.",
+  "xa": "مريض الليثيوم يتجنب الحرارة والجفاف لتفادي التسمم."
+ },
+ "13112": {
+  "x": "Word salad is a jumble of unrelated words with no logical connection; a neologism is a single invented word.",
+  "xa": "كلمات غير مترابطة بلا معنى = word salad."
+ },
+ "13113": {
+  "x": "MAOIs can cause hypertensive crisis and orthostatic hypotension, so blood pressure must be monitored closely.",
+  "xa": "مع MAOI نراقب ضغط الدم بانتظام."
+ },
+ "13114": {
+  "x": "Excessive, roundabout detail before reaching (or drifting from) the point describes a circumstantial/tangential speech pattern, a thought-process disturbance rather than a perceptual one.",
+  "xa": "الكلام المطوّل بتفاصيل زائدة = circumstantial speech."
+ },
+ "13115": {
+  "x": "Typical (first-generation) antipsychotics cause more troublesome side effects, especially extrapyramidal symptoms and tardive dyskinesia, than atypical agents.",
+  "xa": "مضادات الذهان التقليدية أكثر أعراضاً جانبية (EPS) من غير التقليدية.",
+  "q": "Which type of drug causes the most side-effect problems for psychiatric patients?",
+  "o": [
+   "Atypical antipsychotic",
+   "Typical antipsychotic",
+   "Selective serotonin reuptake inhibitor",
+   "Dopamine agonist"
+  ]
+ },
+ "13116": {
+  "x": "Physical symptoms such as abdominal pain arising from psychological distress without organic cause reflect a somatic/conversion-type disorder; malingering is intentional faking.",
+  "xa": "ظهور القلق كألم بطن بدون سبب عضوي = اضطراب جسدي الشكل (somatization)."
+ },
+ "13120": {
+  "x": "Command hallucinations can direct patients to harm themselves, so safety assessment for suicide/self-harm risk is a priority.",
+  "xa": "الهلاوس الآمرة قد تدفع المريض لإيذاء نفسه، فنقيّم خطر الانتحار."
+ },
+ "13121": {
+  "x": "Cyclothymic disorder is at least two years of fluctuating hypomanic and mild depressive symptoms that never meet full criteria for mania or major depression.",
+  "xa": "هوس خفيف واكتئاب بسيط لمدة سنتين = cyclothymic disorder."
+ },
+ "13124": {
+  "x": "Patients with somatic symptom disorder often undergo repeated tests, procedures and medications, putting them at risk for injury.",
+  "xa": "مريض الاضطراب الجسدي معرض للأذى من كثرة الفحوصات والإجراءات."
+ },
+ "13125": {
+  "x": "Positive symptoms such as hallucinations and delusions are added abnormal experiences; flat affect, withdrawal and avolition are negative symptoms.",
+  "xa": "الأعراض الإيجابية للفصام: الهلاوس والضلالات.",
+  "a": 1
+ },
+ "13126": {
+  "x": "Anxiety-reducing teaching and discussion work best before an intervention in a calm, quiet setting when the patient can concentrate.",
+  "xa": "أفضل وقت للحديث مع المريض القلق قبل الإجراء وفي بيئة هادئة."
+ },
+ "13129": {
+  "x": "The nurse should report the removal to the physician/charge nurse and reassess the patient; restraint is a last resort and reinsertion requires an order.",
+  "xa": "إذا نزع المريض أنبوب الأنف المعدي نبلغ الطبيب ولا نقيده مباشرة.",
+  "q": "A psychiatric patient removes his nasogastric tube (NGT). What should the nurse do?",
+  "a": 3
+ },
+ "13135": {
+  "x": "Delirium is managed by treating the underlying cause, frequent reorientation and a calm environment; heavy sedation, restraints and isolation worsen confusion.",
+  "xa": "علاج الهذيان (delirium): التوجيه للواقع وبيئة هادئة وعلاج السبب.",
+  "q": "A patient is exhibiting signs of delirium (e.g., acute confusion, fluctuating consciousness). What is the priority nursing intervention?"
+ },
+ "13136": {
+  "x": "Perceiving oneself as fat despite being underweight shows the body-image distortion typical of anorexia nervosa.",
+  "xa": "تشوه صورة الجسم (ترى نفسها سمينة وهي نحيفة) علامة anorexia.",
+  "q": "A 22-year-old woman presents with significant weight loss and an intense fear of gaining weight. Which statement suggests anorexia nervosa?"
+ },
+ "13137": {
+  "x": "Diazepam is a benzodiazepine used for anxiety and short-term insomnia; haloperidol is an antipsychotic, sertraline an SSRI and metformin an antidiabetic.",
+  "xa": "Diazepam يستخدم للقلق والأرق.",
+  "q": "Which drug is commonly used to treat anxiety and insomnia?",
+  "o": [
+   "Haloperidol",
+   "Diazepam",
+   "Sertraline",
+   "Metformin"
+  ]
+ },
+ "13138": {
+  "x": "This is alcohol withdrawal progressing to delirium tremens, where seizures and injury are the most life-threatening risks.",
+  "xa": "انسحاب الكحول (delirium tremens) خطره الأكبر التشنجات والإصابة.",
+  "q": "A drunk driver has been in the police station for 48 hours. During the first hours he had tremors and was anxious and sweaty. Now he is disoriented, hallucinating and hyperactive, with a history of alcohol abuse. What is the priority nursing diagnosis?"
+ },
+ "13139": {
+  "x": "Feelings of helplessness and hopelessness reflect the severity of depression and correlate with suicide risk.",
+  "xa": "العجز واليأس يدلان على عمق الاكتئاب.",
+  "q": "What two behaviors are important when documenting the depth of the patient's depression?"
+ },
+ "13140": {
+  "x": "Directly witnessing a violent death during the traumatic event carries the greatest risk for PTSD.",
+  "xa": "مشاهدة موت زميل مباشرة أعلى خطر لاضطراب ما بعد الصدمة (PTSD).",
+  "q": "Several people were killed and injured in an industrial explosion. Which client has the greatest risk for posttraumatic stress disorder?",
+  "o": [
+   "A person who was in a nearby building and heard the explosion",
+   "A person who saw the death of a co-worker during the blast",
+   "An individual who recently learned that her daughter was killed in the incident",
+   "A person who repeatedly watched television coverage of the event"
+  ],
+  "a": 1
+ },
+ "13143": {
+  "x": "The dopamine hypothesis links excess dopamine activity (mesolimbic pathway) to the positive symptoms of schizophrenia.",
+  "xa": "زيادة الدوبامين مرتبطة بالفصام.",
+  "q": "Excess of which neurotransmitter may cause schizophrenia?"
+ },
+ "13144": {
+  "x": "Schizophrenia is associated with increased dopamine activity, which is why dopamine-blocking antipsychotics are effective.",
+  "xa": "الفصام مرتبط بزيادة نشاط الدوبامين."
+ },
+ "13145": {
+  "x": "Flat affect and social withdrawal are negative symptoms (loss of normal function); hallucinations, delusions and agitation are positive.",
+  "xa": "الأعراض السلبية: تسطح الانفعال والانعزال الاجتماعي."
+ },
+ "13147": {
+  "x": "Schizophrenia presents with both positive symptoms (hallucinations, delusions) and negative symptoms (flat affect, avolition).",
+  "xa": "الفصام له أعراض إيجابية وسلبية معاً.",
+  "q": "Schizophrenia symptoms are classified as positive, negative, or both?",
+  "a": 2
+ },
+ "13148": {
+  "x": "Core symptoms of schizophrenia include hallucinations, delusions and disorganized speech.",
+  "xa": "أعراض الفصام: هلاوس وضلالات وكلام غير منظم."
+ },
+ "13150": {
+  "x": "Basic bedside care principles (safety, hygiene, ADL support, simple communication) are similar for both patients, individualized to need.",
+  "xa": "مبادئ العناية بالسرير متشابهة لمريض الفصام والزهايمر.",
+  "q": "Bed care for a patient with schizophrenia versus a patient with Alzheimer's disease:"
+ },
+ "13151": {
+  "x": "Schizophrenia includes both positive and negative symptom groups.",
+  "xa": "الفصام يشمل الأعراض الإيجابية والسلبية.",
+  "q": "Schizophrenia symptoms are positive, negative, or both?",
+  "a": 2
+ },
+ "13153": {
+  "x": "Feeling detached from one's own body or body parts is depersonalization.",
+  "xa": "الشعور بانفصال أجزاء الجسم = depersonalization."
+ },
+ "13154": {
+  "x": "MAOIs most prominently affect the cardiovascular system, causing orthostatic hypotension and risk of hypertensive crisis.",
+  "xa": "آثار MAOI الجانبية الأبرز على القلب والأوعية (هبوط وضغط مرتفع).",
+  "a": 3
+ },
+ "13156": {
+  "x": "Kübler-Ross described five stages of grief: denial, anger, bargaining, depression and acceptance.",
+  "xa": "مراحل الحزن: إنكار، غضب، مساومة، اكتئاب، تقبّل.",
+  "q": "The stages of grief in the Kübler-Ross model include:",
+  "o": [
+   "Denial, Anger, Bargaining, Depression, Acceptance",
+   "Shock, Denial, Acceptance",
+   "Anger, Sadness, Acceptance",
+   "Denial, Depression, Recovery"
+  ]
+ },
+ "13159": {
+  "x": "Tetracycline binds calcium in dairy products (and iron, antacids), reducing absorption, so it should not be taken with milk.",
+  "xa": "التتراسيكلين لا يؤخذ مع الحليب لأن الكالسيوم يقلل امتصاصه."
+ },
+ "13161": {
+  "x": "Bipolar I requires at least one full manic episode, whereas Bipolar II has only hypomania with major depression.",
+  "xa": "الفرق: Bipolar I فيه نوبة هوس كاملة."
+ },
+ "13163": {
+  "x": "Small, frequent, appealing meals improve intake in a depressed client with poor appetite; force feeding is inappropriate.",
+  "xa": "مريض الاكتئاب الرافض للأكل نقدم له وجبات صغيرة متكررة."
+ },
+ "13164": {
+  "x": "Clozapine is an atypical antipsychotic; thioridazine, chlorpromazine and haloperidol are typical.",
+  "xa": "Clozapine مثال على مضاد ذهان غير تقليدي."
+ },
+ "13165": {
+  "x": "Hyperthyroid patients are hypermetabolic and anxious; a calm, quiet, cool environment reduces anxiety and stimulation.",
+  "xa": "مريض فرط الدرقية يحتاج بيئة هادئة ومريحة لتقليل القلق."
+ },
+ "13166": {
+  "x": "When goals are unmet, the nurse should first collaborate with the patient and spouse to reassess and revise the plan.",
+  "xa": "إذا لم تتحقق الأهداف، نعدّل الخطة بالتعاون مع المريض وزوجته."
+ },
+ "13167": {
+  "x": "ECT induces a brief controlled seizure under anesthesia to relieve severe depression; memory loss is usually temporary and the procedure is not painful.",
+  "xa": "ECT يحدث نوبة مضبوطة لتخفيف الاكتئاب، وفقدان الذاكرة غالباً مؤقت."
+ },
+ "13169": {
+  "x": "The classic order is denial, anger, bargaining, depression and acceptance.",
+  "xa": "ترتيب مراحل الحزن: إنكار ← غضب ← مساومة ← اكتئاب ← تقبّل."
+ },
+ "13173": {
+  "x": "Displacement transfers emotions from the real source (manager) to a safer target (family).",
+  "xa": "تحويل الغضب لشخص أقل تهديداً = الإزاحة (displacement)."
+ },
+ "13174": {
+  "x": "An assistant nurse should report observed signs of depression to the registered nurse, who assesses and plans care; ignoring or false reassurance is inappropriate.",
+  "xa": "مساعد التمريض يبلغ الممرضة المسؤولة عن علامات الاكتئاب.",
+  "o": [
+   "Report the observation to the registered nurse in charge",
+   "Reassure the patient",
+   "Fast referral to psychiatry",
+   "Ignore the patient"
+  ]
+ },
+ "13175": {
+  "x": "The placebo effect is symptom relief from an inactive substance because the patient expects it to work.",
+  "xa": "تأثير البلاسيبو: تحسن المريض بمادة غير فعالة لأنه يتوقع فائدتها."
+ },
+ "13176": {
+  "x": "Psychotherapy is the main treatment for dissociative disorders; medication only treats co-existing symptoms.",
+  "xa": "العلاج الأساسي للاضطرابات الانشقاقية هو العلاج النفسي."
+ },
+ "13177": {
+  "x": "Egophobia is an irrational fear of oneself or of one's own identity; fear of heights is acrophobia, open spaces agoraphobia and strangers xenophobia.",
+  "xa": "Egophobia هو الخوف المرضي من الذات.",
+  "o": [
+   "Heights.",
+   "Being in open spaces.",
+   "Oneself (or a profound fear of one's own existence/identity).",
+   "Strangers."
+  ],
+  "a": 2
+ },
+ "13178": {
+  "x": "Anhedonia is the inability to feel pleasure in usually enjoyable activities, common in depression and schizophrenia.",
+  "xa": "عدم الشعور بالمتعة = anhedonia."
+ },
+ "13179": {
+  "x": "Recognizing early warning signs and adjusting routines together shows the wife understands the illness and its management.",
+  "xa": "معرفة الزوجة للعلامات المبكرة تدل على فهمها للمرض."
+ },
+ "13182": {
+  "x": "Aged and fermented foods contain tyramine, which with MAOIs can cause a hypertensive crisis.",
+  "xa": "الأطعمة المعتقة مع MAOI تسبب أزمة ارتفاع ضغط (hypertensive crisis).",
+  "q": "A patient taking an MAO inhibitor antidepressant was taught to avoid fermented and aged foods, such as aged cheese and cured meats. What can happen if he eats these foods?"
+ },
+ "13183": {
+  "x": "Anorexia nervosa involves significantly low body weight, typically BMI below about 17.5 or under 85% of expected weight.",
+  "xa": "في anorexia يكون مؤشر كتلة الجسم منخفضاً جداً (أقل من 17.5)."
+ },
+ "13184": {
+  "x": "Learning domains are cognitive (knowledge), affective (attitudes) and psychomotor (skills).",
+  "xa": "مجالات التعلم: معرفي ووجداني ونفسحركي."
+ },
+ "13185": {
+  "x": "Positive symptoms are hallucinations and delusions; flat affect, withdrawal and poor hygiene are negative symptoms.",
+  "xa": "الأعراض الإيجابية للفصام: الهلاوس والضلالات.",
+  "o": [
+   "Hallucinations and delusions",
+   "Flat affect and apathy",
+   "Social withdrawal",
+   "Poor hygiene"
+  ]
+ },
+ "13188": {
+  "x": "Patients on MAOIs must avoid tyramine-rich foods (aged cheese, red wine, cured meats) to prevent hypertensive crisis.",
+  "xa": "مريض MAOI يتجنب الأطعمة الغنية بالتيرامين (tyramine).",
+  "o": [
+   "Increase intake of aged cheese",
+   "Drink red wine with meals",
+   "Avoid tyramine-rich foods",
+   "Avoid fresh fruits"
+  ]
+ }
+}

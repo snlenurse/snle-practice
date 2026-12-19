@@ -1,0 +1,547 @@
+{
+ "13316": {
+  "x": "Jewelry must not go to the OR (risk of injury, swelling, burns from cautery), so the ring is removed and secured with the patient's valuables per policy; leaving it on is unsafe.",
+  "xa": "يُنزع الخاتم قبل العملية ويُحفظ مع أغراض المريض الثمينة.",
+  "q": "A nurse is completing the preoperative checklist for a patient who is wearing a ring. What is the most appropriate action?"
+ },
+ "13318": {
+  "x": "In a life-threatening emergency when the patient cannot consent and no legal representative is available, implied (emergency) consent allows surgery to proceed on the physician's order; a friend cannot consent and a supervisor's order has no legal value.",
+  "xa": "في الطوارئ المهددة للحياة تُعتبر الموافقة ضمنية (implied consent) ويدخل المريض العمليات فوراً.",
+  "q": "A patient came to the ER after a traffic accident with severe bleeding. The doctor orders that she must go to the operating room immediately. What is the appropriate action regarding consent?"
+ },
+ "13319": {
+  "x": "Low TSH with high free T4 confirms hyperthyroidism from the enlarged (toxic) goiter; a subtotal thyroidectomy is a definitive treatment, while I&D and adrenalectomy have no role here.",
+  "xa": "انخفاض TSH وارتفاع T4 يعني فرط نشاط الغدة، والعلاج الجراحي هو استئصال جزئي للغدة (subtotal thyroidectomy).",
+  "a": 2,
+  "q": "The nurse is assessing a 50-year-old woman with an enlarged thyroid. Lab results: TSH 0.12 (normal 0.4-6.5) and free T4 210 (normal 50-140). Which treatment does the nurse anticipate?",
+  "o": [
+   "Monitor consistency of drainage",
+   "Incision and drainage",
+   "Subtotal thyroidectomy",
+   "Adrenalectomy"
+  ]
+ },
+ "13320": {
+  "x": "Rising and falling of water in the water-seal chamber with breathing (tidaling) shows the system is patent; continuous bubbling indicates an air leak.",
+  "xa": "تذبذب الماء في حجرة water seal مع التنفس يدل على أن الأنبوب يعمل بشكل صحيح."
+ },
+ "13321": {
+  "x": "Prothrombin time checks clotting ability, which is essential before surgery to predict bleeding risk.",
+  "xa": "فحص PT مهم قبل العملية لمعرفة قدرة الدم على التجلط وخطر النزيف."
+ },
+ "13324": {
+  "x": "Gastric bypass creates a small stomach pouch that limits intake; it is not liposuction, creates no abdominal opening, and lifelong diet and exercise are still needed.",
+  "xa": "عملية تحويل المسار تُصغّر حجم المعدة، ويبقى الرياضة والحمية ضروريين.",
+  "q": "A 44-year-old obese patient is scheduled for bariatric surgery (gastric bypass). The nurse and the physician are giving information about the procedure. The patient understands the procedure if he states which of the following?",
+  "o": [
+   "\"Same effect as liposuction\"",
+   "\"An opening will be placed in my abdomen\"",
+   "\"The surgery will reduce the size of my stomach\"",
+   "\"Easiest way to lose weight; no need to exercise after surgery\""
+  ]
+ },
+ "13325": {
+  "x": "Gastric bypass works by making the stomach much smaller and bypassing part of the intestine; exercise and dietary changes remain necessary afterward.",
+  "xa": "تحويل المسار يقلل حجم المعدة، وليس مثل شفط الدهون.",
+  "q": "A 44-year-old obese patient is scheduled for bariatric gastric bypass surgery. The nurse and the physician are giving information about the procedure. Which statement best shows the patient's understanding?",
+  "o": [
+   "Same effect as liposuction",
+   "An opening will be placed in my abdomen",
+   "The surgery will reduce the size of my stomach",
+   "Easiest way to lose weight; no need to exercise after surgery"
+  ]
+ },
+ "13327": {
+  "x": "Failing to tell the patient about anesthesia risks is an omission of a required duty (informing before consent), which is nonfeasance; misfeasance is doing a proper act incorrectly and malfeasance is doing an unlawful act.",
+  "xa": "عدم إبلاغ المريض بالمضاعفات هو تقصير في أداء واجب مطلوب = nonfeasance.",
+  "a": 2,
+  "q": "A patient has had open heart surgery and is in a coma. The patient's spouse brings suit against the physician, alleging that the patient was not informed of the possible complications from general anesthesia. On which basis will the suit be filed?",
+  "o": [
+   "Malfeasance",
+   "Misfeasance",
+   "Nonfeasance",
+   "Negligence"
+  ]
+ },
+ "13329": {
+  "x": "Post-lumbar puncture headache from CSF leakage, worse when upright and relieved lying flat, is the most common complication; mild site discomfort, sore throat, or nausea alone are less specific.",
+  "xa": "الصداع الذي يزيد عند الجلوس هو أشهر مضاعفة بعد البزل القطني (lumbar puncture).",
+  "q": "Following a lumbar puncture, a patient has several complaints. Which complaint indicates that the patient is experiencing a complication of the procedure?",
+  "o": [
+   "\"I have a headache that gets worse when I sit up\"",
+   "\"I am having pain in my lower back when I move my legs\"",
+   "\"My throat hurts when I swallow\"",
+   "\"I feel sick to my stomach and I'm going to throw up\""
+  ]
+ },
+ "13334": {
+  "x": "Voiding right before transfer prevents bladder injury and retention during surgery; meds need an order, breathing practice is done earlier, and NPO is usually 6-8 hours, not 24.",
+  "xa": "يجب التأكد أن المريض أفرغ المثانة قبل نقله لغرفة العمليات.",
+  "o": [
+   "Ensure that the client has voided",
+   "Administer all the daily medications",
+   "Have the client practice postoperative breathing exercises",
+   "Verify that the client has not eaten for the last 24 hours"
+  ]
+ },
+ "13336": {
+  "x": "Explaining the procedure, risks, and alternatives is the surgeon's responsibility, so the nurse contacts the doctor; false reassurance or sedation would not meet the patient's need for information.",
+  "xa": "شرح العملية مسؤولية الجراح، فتتصل الممرضة بالطبيب.",
+  "q": "A patient scheduled for surgery is worried about the surgery and insists that the nurse explain the procedure. Which nursing intervention is most appropriate?"
+ },
+ "13337": {
+  "x": "The drainage unit must stay upright and below chest level during transport, so it is secured to the stretcher hanging below the patient to prevent backflow and tipping.",
+  "xa": "أثناء النقل يُعلّق جهاز chest tube على النقالة أسفل مستوى الصدر وبوضع عمودي.",
+  "q": "A nurse is transferring a patient with a chest tube to the X-ray department. Where should the nurse place the chest tube drainage system?",
+  "o": [
+   "Directly on the stretcher in an upright position",
+   "On the side of the stretcher next to the patient",
+   "Hanging on an IV pole attached to the stretcher",
+   "Attached to the stretcher and hanging below chest level"
+  ]
+ },
+ "13338": {
+  "x": "Adolescents and young adults are highly concerned with appearance, so multiple casts and injuries make body image a priority short-term focus at this age.",
+  "xa": "في عمر المراهقة صورة الجسم (body image) مهمة جداً للمريض.",
+  "q": "A 19-year-old patient is admitted to the male surgical ward after a road traffic accident while car racing. He has fractures of his left leg (fibula) and wrist with casts on the arm and leg. Physiotherapy will start per the surgeon's evaluation. Considering his age, what short-term goal should be planned?",
+  "o": [
+   "Personal counselling for safe driving practice",
+   "Importance of body image for the patient",
+   "Respect patient privacy needs",
+   "Encourage activity and exercise"
+  ]
+ },
+ "13340": {
+  "x": "Endoscopic craniotomy uses a thin lighted tube with a camera inserted through a small opening to view inside the skull and remove fluid or take a biopsy.",
+  "xa": "في المنظار يُستخدم أنبوب فيه ضوء وكاميرا للنظر داخل الجمجمة.",
+  "q": "A 39-year-old woman is prepared for endoscopic craniotomy to remove accumulated fluid under the dura mater and take a biopsy. What essential knowledge about the procedure should be explained to her?"
+ },
+ "13341": {
+  "x": "Ondansetron (Zofran) is an antiemetic, so it is given PRN for postoperative nausea and vomiting, not for pain or urinary problems.",
+  "xa": "دواء Zofran يُعطى لعلاج الغثيان والقيء.",
+  "q": "A 45-year-old man was admitted to the surgical ward after removal of a pancreatic cyst. Ondansetron (Zofran) PRN was prescribed. Which complaint 12 hours after surgery requires the nurse to give ondansetron?",
+  "o": [
+   "Wound pain",
+   "Nausea and vomiting",
+   "Flatulence",
+   "Difficulty in passing urine"
+  ]
+ },
+ "13342": {
+  "x": "Severe nausea with abdominal discomfort after surgery points to slowed GI motility from anesthesia and handling, which is the actual, specific problem to prioritize.",
+  "xa": "المشكلة الأولى هي الغثيان والقيء بسبب بطء حركة الأمعاء بعد العملية.",
+  "q": "A 48-year-old patient had a laparoscopic cholecystectomy 24 hours ago. He appears lethargic and complains of severe nausea and abdominal discomfort. What nursing problem needs to be prioritized?"
+ },
+ "13345": {
+  "x": "Chronic renal failure reduces the kidneys' ability to excrete water and sodium, causing fluid overload; ileostomy, loop diuretics, and GI suction all cause fluid loss.",
+  "xa": "مريض الفشل الكلوي المزمن معرض لزيادة السوائل في الجسم.",
+  "q": "A nurse is assigned to care for a group of patients on the medical unit and is reviewing their records. Which patient is at risk for excess fluid volume?",
+  "o": [
+   "Patient with an ileostomy",
+   "Patient taking a loop diuretic",
+   "Patient with chronic renal failure",
+   "Patient attached to gastrointestinal suction"
+  ]
+ },
+ "13346": {
+  "x": "Deep breathing and coughing expand the alveoli and clear secretions, which is the key independent measure to prevent atelectasis and pneumonia in immobile patients.",
+  "xa": "تمارين التنفس العميق والكحة تمنع انخماص الرئة (atelectasis) والالتهاب الرئوي.",
+  "o": [
+   "Perform chest physiotherapy once per shift and as needed",
+   "Teach the patient to perform deep breathing and coughing exercises",
+   "Administer prophylactic antibiotics as ordered",
+   "Administer nebulized bronchodilators and corticosteroids as ordered"
+  ]
+ },
+ "13348": {
+  "x": "The surgeon performing the operation is responsible for informing the patient about the procedure and obtaining informed consent; the nurse only witnesses.",
+  "xa": "الجراح هو المسؤول عن شرح العملية للمريض وأخذ الموافقة.",
+  "q": "A patient scheduled for surgery from the outpatient clinic one day ago was admitted to the surgical ward. Who is responsible for informing the patient about the surgery?"
+ },
+ "13349": {
+  "x": "Hearing aids may be worn to the OR so the patient can communicate before induction and in recovery; the OR team is informed so it is removed and stored safely when needed.",
+  "xa": "يُسمح للمريض بلبس سماعة الأذن للتواصل، مع إبلاغ فريق العمليات.",
+  "q": "A patient with impaired hearing wears a hearing aid. While being prepared for surgery, he asks to keep his hearing aid on while going to the operating room. What should the nurse do?"
+ },
+ "13350": {
+  "x": "Percutaneous nephrolithotomy/nephrostomy uses a small skin incision in the flank through which a scope and instruments are passed to remove the stone.",
+  "xa": "يتم عمل فتحة صغيرة في الجلد وإدخال منظار وملقط لإزالة الحصوة.",
+  "o": [
+   "Administering a chemical agent to dissolve the stone",
+   "Using laser waves",
+   "Incision in the renal pelvis to remove the stone",
+   "Using an incision in the skin with a scope and forceps to remove stones"
+  ]
+ },
+ "13351": {
+  "x": "A dark red, purple, or black stoma signals poor blood supply (ischemia/necrosis) and needs immediate reporting; a bright red moist stoma and small blood-tinged output are normal early on.",
+  "xa": "لون الفتحة (stoma) الداكن أو البنفسجي يدل على نقص التروية ويحتاج تدخل فوري.",
+  "q": "A nurse assesses the new stoma of a patient one day after proctocolectomy with a permanent ileostomy. Which finding requires immediate care?",
+  "o": [
+   "Bright red and moist stoma",
+   "Dark red to purple stoma",
+   "Blood-tinged liquid in the pouch",
+   "Mild skin irritation around the stoma"
+  ]
+ },
+ "13352": {
+  "x": "Non-acidic, non-red juices such as apple juice are soothing to the operative throat area; citrus and tomato juices irritate and red juices can mimic bleeding.",
+  "xa": "بعد العملية يُعطى عصير التفاح لأنه غير حمضي ولا يشبه لون الدم.",
+  "q": "After thyroidectomy, which of the following juices should be offered?",
+  "o": [
+   "Apple juice",
+   "Tomato juice",
+   "Orange juice",
+   "Strawberry juice"
+  ]
+ },
+ "13357": {
+  "x": "Sitting up several times a day is a realistic, measurable early goal after hip surgery; driving is not realistic soon and immediate full independence is not expected.",
+  "xa": "الهدف الواقعي بعد عملية الورك هو الجلوس ثلاث مرات يومياً.",
+  "q": "A patient is postoperative after hip surgery. What is the realistic goal the nurse should accomplish?",
+  "o": [
+   "Pain control within one hour of medication",
+   "Sitting three times per day",
+   "Able to drive a car",
+   "Walking independently without aids on day one"
+  ]
+ },
+ "13359": {
+  "x": "Severe pain (8/10) after an elective cholecystectomy is unexpected and may signal a complication, so the doctor is notified for evaluation and analgesic orders.",
+  "xa": "الألم الشديد بعد العملية يحتاج إبلاغ الطبيب.",
+  "q": "A woman had an elective cholecystectomy and complains of pain rated 8/10. What should the nurse do?",
+  "o": [
+   "Administer morphine IM",
+   "Notify the doctor",
+   "Encourage fluid intake",
+   "Take a full set of vital signs"
+  ]
+ },
+ "13360": {
+  "x": "Blocked or damaged fallopian tubes are the classic indication for IVF because fertilization happens in the lab and the embryo is placed directly in the uterus.",
+  "xa": "انسداد قناتي فالوب هو أشهر سبب لإجراء أطفال الأنابيب (IVF).",
+  "q": "Which of the following is an indication for in vitro fertilization (IVF)?",
+  "o": [
+   "Blocked fallopian tubes",
+   "Donor sperm",
+   "Complete absence of sperm",
+   "Normal ovulation with patent tubes"
+  ]
+ },
+ "13361": {
+  "x": "An open fracture is covered with a sterile dressing and splinted to prevent further tissue damage and contamination; it is not left uncovered or moved.",
+  "xa": "الكسر المفتوح يُغطى بشاش معقم ويُثبّت بجبيرة (splint).",
+  "q": "What is the intervention for an open fracture?",
+  "o": [
+   "Mobilize as much as possible",
+   "Leave uncovered",
+   "Splint the leg",
+   "Raise the leg 90 degrees"
+  ]
+ },
+ "13362": {
+  "x": "Shallow breathing from incisional pain and anesthesia makes atelectasis the most common pulmonary complication after abdominal surgery.",
+  "xa": "انخماص الرئة (atelectasis) هو أشهر مضاعفة بعد عمليات البطن."
+ },
+ "13363": {
+  "x": "Strong magnetic fields from MRI can disrupt or damage a pacemaker, so avoiding MRI addresses risk for injury; incision checks relate to infection risk.",
+  "xa": "مريض منظم ضربات القلب (pacemaker) يجب أن يتجنب الرنين المغناطيسي MRI.",
+  "q": "Which intervention is appropriate for the nursing diagnosis 'risk for injury' in a patient with a pacemaker?",
+  "o": [
+   "Offer back rubs to promote relaxation",
+   "Instruct the patient in dorsiflexion exercises of the ankles",
+   "Have the patient avoid exposure to magnetic resonance imaging (MRI)",
+   "Observe the incision site for redness, purulent drainage, warmth, and soreness"
+  ]
+ },
+ "13364": {
+  "x": "Failing kidneys cannot remove excess water and sodium, so chronic renal failure leads to fluid volume excess; the other options cause fluid loss.",
+  "xa": "الفشل الكلوي المزمن يسبب زيادة السوائل (fluid volume excess).",
+  "q": "Which patient is at greater risk for fluid volume excess?",
+  "o": [
+   "Patient with an ileostomy",
+   "Patient with chronic renal failure",
+   "Patient attached to intestinal suction",
+   "Patient using loop diuretics"
+  ]
+ },
+ "13365": {
+  "x": "In a mass-casualty event, surge capacity is increased by freeing beds and OR resources, such as discharging stable patients early and cancelling elective surgeries.",
+  "xa": "لزيادة الاستيعاب في الكوارث يُخرج المرضى المستقرين وتُؤجل العمليات غير الطارئة.",
+  "q": "During a mass-casualty incident, which of the following is the best action to effectively increase surge capacity?",
+  "o": [
+   "Discharge stable patients early and cancel elective surgeries",
+   "Bring the injured people into the green zone",
+   "Provide care for the injured people with the available staff only",
+   "Use only the available supplies since it is difficult to arrange more"
+  ]
+ },
+ "13368": {
+  "x": "Throbbing pain under a cast may signal compartment syndrome, so a neurovascular check (pulse, capillary refill, sensation) is done first to gather data before notifying the doctor.",
+  "xa": "أول خطوة مع ألم تحت الجبس هي فحص الدورة الدموية والأعصاب (neurovascular check)."
+ },
+ "13379": {
+  "x": "Keeping the hip abducted (abduction pillow) prevents dislocation of the prosthesis; leg crossing and hip flexion beyond 90 degrees must be avoided.",
+  "xa": "بعد تغيير مفصل الورك تُبعد الساقان (abduction) لمنع خلع المفصل."
+ },
+ "13381": {
+  "x": "Cholecystostomy creates an opening into the gallbladder for drainage, usually with a tube; removal of the gallbladder is cholecystectomy.",
+  "xa": "Cholecystostomy هي فتحة في المرارة للتصريف، أما الإزالة فهي cholecystectomy."
+ },
+ "13384": {
+  "x": "Heavy lifting must be avoided for several weeks after hernia repair to prevent recurrence, so this statement shows the teaching was not understood.",
+  "xa": "رفع الأثقال بعد عملية الفتق خطأ ويحتاج المريض تثقيف إضافي."
+ },
+ "13385": {
+  "x": "The parathyroid glands may be injured or removed during thyroidectomy, causing low calcium (tingling, tetany).",
+  "xa": "بعد استئصال الغدة الدرقية يحدث نقص الكالسيوم (hypocalcemia) بسبب إصابة الغدد الجار درقية."
+ },
+ "13389": {
+  "x": "Potassium of 6.2 can cause fatal dysrhythmias, so continuous cardiac monitoring and preparing treatments that shift potassium into cells (insulin with glucose) protect the patient first.",
+  "xa": "ارتفاع البوتاسيوم خطير على القلب، فيبدأ مراقبة القلب وتجهيز العلاج فوراً."
+ },
+ "13393": {
+  "x": "A bad taste and foul odor days after sinus surgery suggest a developing infection in the operative area.",
+  "xa": "الطعم السيء والرائحة الكريهة بعد عملية الجيوب تدل على التهاب (infection).",
+  "q": "A patient visits the clinic 10 days after sinus surgery for follow-up and complains of a bad taste in the mouth. The nurse notes a foul odor while examining the mouth. What does the nurse suspect?"
+ },
+ "13395": {
+  "x": "A sitz bath soaks the perineal and rectal area in warm water, promoting cleanliness, comfort, and circulation for rectal surgery patients.",
+  "xa": "لعمليات المستقيم يُستخدم حمام المقعدة (sitz bath).",
+  "q": "A patient will have rectal surgery. The doctor asks the nurse to bathe him. Which type of bath?",
+  "o": [
+   "Bed bath",
+   "Sitz bath",
+   "Partial bath",
+   "Cleansing bath"
+  ]
+ },
+ "13396": {
+  "x": "MRSA spreads mainly by contact through hands, so hand hygiene before and after care (with contact precautions) is the key measure; a mask alone does not prevent it.",
+  "xa": "غسل اليدين قبل وبعد رعاية المريض هو أهم وسيلة لمنع انتقال MRSA."
+ },
+ "13401": {
+  "x": "The pre-operative checklist is a safety requirement, so the nurse re-verifies everything and completes a new checklist before the patient goes to the OR; it cannot be skipped or faked.",
+  "xa": "لا يذهب المريض للعمليات إلا بعد إعادة التحقق وتعبئة قائمة تحقق جديدة كاملة."
+ },
+ "13405": {
+  "x": "Low BP with tachycardia after thyroidectomy suggests hemorrhage, and blood tends to pool behind the neck, so the dressing and back of the neck are checked for bleeding.",
+  "xa": "هبوط الضغط وتسارع النبض بعد العملية يعني نزيف، فيُفحص خلف الرقبة."
+ },
+ "13407": {
+  "x": "Apple juice is non-acidic and not red, so it does not irritate the throat or hide signs of bleeding; citrus, tomato, and red juices are avoided.",
+  "xa": "بعد استئصال اللوز أو الغدة يُعطى عصير التفاح وليس الحمضي أو الأحمر.",
+  "q": "After tonsillectomy or thyroidectomy, which of the following juices should be provided for the patient?"
+ },
+ "13408": {
+  "x": "Frequent swallowing occurs as the patient swallows blood trickling down the throat and is an early sign of bleeding after tonsillectomy.",
+  "xa": "البلع المتكرر علامة مبكرة للنزيف بعد استئصال اللوز."
+ },
+ "13411": {
+  "x": "Lumbar epidural is usually placed at L3-L4 (or L2-L3/L4-L5), below the end of the spinal cord to avoid cord injury.",
+  "xa": "مكان إبرة الإبيديورال غالباً بين الفقرتين L3-L4.",
+  "q": "What is the usual site for epidural anesthesia?"
+ },
+ "13412": {
+  "x": "WHO recommends active management of the third stage of labor (uterotonic, controlled cord traction) to prevent postpartum hemorrhage; routine episiotomy, amniotomy, and supine position are not recommended.",
+  "xa": "توصي WHO بالإدارة النشطة للمرحلة الثالثة من الولادة لمنع النزيف.",
+  "q": "Which evidence-based practice in maternity care is recommended by the WHO?",
+  "o": [
+   "Supine position",
+   "Routine episiotomy",
+   "Routine amniotomy",
+   "Active management of the third stage of labor"
+  ]
+ },
+ "13413": {
+  "x": "Airway always comes first (ABCs), especially as patients recover from anesthesia; vital signs, consciousness, and pain follow.",
+  "xa": "أول شيء تتأكد منه الممرضة بعد العملية هو مجرى الهواء (airway).",
+  "q": "A floor nurse is receiving a patient from the post-anesthesia care unit. What should the nurse check first?",
+  "o": [
+   "Vital signs",
+   "Level of consciousness",
+   "Effective airway",
+   "Pain level"
+  ]
+ },
+ "13427": {
+  "x": "A chest tube removes air, fluid, or blood from the pleural space so the lung can re-expand.",
+  "xa": "وظيفة أنبوب الصدر هي تصريف الهواء أو السوائل من غشاء الجنب (pleura).",
+  "q": "What is the primary purpose of a chest tube?",
+  "o": [
+   "Administer medication",
+   "Drain urine",
+   "Drain pleural fluid or air",
+   "Monitor heart rate"
+  ]
+ },
+ "13432": {
+  "x": "On the day of a mastectomy, gentle finger, hand, and wrist movement on the affected side promotes circulation and lymph drainage; hair combing and wall climbing begin later once drains and healing allow.",
+  "xa": "في يوم عملية استئصال الثدي تبدأ تمارين الأصابع والرسغ فقط.",
+  "q": "The nurse is caring for a client who had a right modified radical mastectomy this morning. Which exercise should the nurse encourage the client to perform this evening?",
+  "o": [
+   "Hair combing exercises with the right arm",
+   "Wall climbing exercises with the right arm",
+   "Movement of the fingers and wrist of the right arm",
+   "Exercises of the left arm only"
+  ]
+ },
+ "13433": {
+  "x": "Bacterial meningitis causes cloudy (turbid) CSF from many white cells and bacteria; normal CSF is clear and red suggests blood.",
+  "xa": "سائل CSF يكون عكر (cloudy) في التهاب السحايا البكتيري.",
+  "q": "The nurse observes the client's cerebrospinal fluid (CSF). Which CSF appearance indicates bacterial meningitis?",
+  "o": [
+   "Cloudy (turbid)",
+   "Clear",
+   "Red",
+   "Brown"
+  ]
+ },
+ "13436": {
+  "x": "Consent is only valid if the patient understands; the nurse stops and informs the doctor so the procedure can be explained again or capacity assessed.",
+  "xa": "إذا لم يفهم المريض الموافقة تُبلغ الممرضة الطبيب ولا تكمل."
+ },
+ "13441": {
+  "x": "A patient one hour after appendectomy is in the unstable early postoperative period (risk of bleeding, airway problems) and is assessed first.",
+  "xa": "مريض بعد العملية بساعة غير مستقر ويُفحص أولاً."
+ },
+ "13447": {
+  "x": "Ileostomy output is liquid and rich in digestive enzymes, so it is very irritating and the peristomal skin needs the most protection.",
+  "xa": "فتحة اللفائفي (ileostomy) إفرازها سائل وحمضي فتحتاج الجلد حماية أكثر.",
+  "q": "When caring for a patient with an ostomy, the nurse knows that extra protection of the peristomal skin is MOST important for patients with a (an):"
+ },
+ "13449": {
+  "x": "Direct pressure on the bleeding site is the first and most effective way to control hemorrhage; tourniquets are a last resort.",
+  "xa": "أول خطوة لوقف النزيف هي الضغط المباشر على مكان النزيف.",
+  "q": "A man presents with a compound fracture of the left leg and profuse bleeding. What immediate action should be taken to control the bleeding?"
+ },
+ "13450": {
+  "x": "The sigmoid colon lies in the left lower abdomen, so a sigmoid colostomy stoma is placed in the left lower quadrant.",
+  "xa": "فتحة القولون السيني (sigmoid colostomy) تكون في الربع السفلي الأيسر.",
+  "q": "A patient is going to have a sigmoid colostomy. Where is the stoma usually placed?"
+ },
+ "13451": {
+  "x": "Immobility after major abdominal surgery promotes DVT, which can travel to the lungs as a pulmonary embolism, a life-threatening complication.",
+  "xa": "الجلطة الرئوية (PE) مضاعفة خطيرة بعد عمليات البطن الكبيرة.",
+  "q": "What is a common and potentially life-threatening complication after major abdominal surgery?"
+ },
+ "13456": {
+  "x": "A 15-year-old is a minor, so a parent or legal guardian signs the surgical consent.",
+  "xa": "المريض تحت 18 سنة يوقّع عنه ولي الأمر."
+ },
+ "13457": {
+  "x": "Multiple fractures at different stages of healing are a warning sign of abuse and need further assessment and documentation.",
+  "xa": "وجود كسور سابقة متعددة قد يدل على إساءة (abuse) ويحتاج تقييم."
+ },
+ "13458": {
+  "x": "An alert, oriented adult (18 or older) gives her own consent regardless of marital status.",
+  "xa": "المريضة البالغة الواعية توقّع بنفسها على الموافقة."
+ },
+ "13459": {
+  "x": "A competent adult patient has the legal right to give her own consent for surgery.",
+  "xa": "المريضة البالغة الواعية هي التي توقّع على موافقة العملية."
+ },
+ "13461": {
+  "x": "Perioral and fingertip tingling with positive Trousseau's (carpal spasm) and Chvostek's (facial twitch) signs after thyroidectomy indicate hypocalcemia.",
+  "xa": "علامات Chvostek و Trousseau بعد العملية تدل على نقص الكالسيوم."
+ },
+ "13463": {
+  "x": "Mannitol, an osmotic diuretic, pulls fluid out of brain tissue to reduce cerebral edema and intracranial pressure after craniotomy.",
+  "xa": "يُعطى Mannitol لعلاج تورم الدماغ بعد عملية الجمجمة."
+ },
+ "13465": {
+  "x": "Severe nausea with abdominal discomfort after surgery reflects slowed GI motility, which is the actual priority problem to address.",
+  "xa": "المشكلة الأولى هي الغثيان والقيء بسبب بطء حركة الأمعاء.",
+  "q": "A 48-year-old patient had a laparoscopic cholecystectomy 24 hours ago. He appears lethargic and complains of severe nausea and abdominal discomfort. What nursing problem needs to be prioritized?"
+ },
+ "13466": {
+  "x": "Smoking damages cilia and increases secretions, so heavy smokers are at high risk for atelectasis and pneumonia after abdominal surgery.",
+  "xa": "المدخن معرض أكثر لانخماص الرئة (atelectasis) بعد العملية."
+ },
+ "13467": {
+  "x": "Frequent swallowing is the earliest sign of bleeding after tonsillectomy because the child swallows blood; pulse rises and BP falls later.",
+  "xa": "البلع المتكرر عند الطفل بعد استئصال اللوز أول علامة نزيف.",
+  "q": "A 6-year-old returned from the operating room after tonsillectomy. Which sign should the nurse assess first for bleeding?",
+  "o": [
+   "Frequent swallowing",
+   "Decreased pulse rate",
+   "Complaints of discomfort",
+   "Elevation of blood pressure"
+  ]
+ },
+ "13469": {
+  "x": "Elevating the stump during the first 24-48 hours reduces edema and helps venous return; after that, the stump is kept flat to prevent hip flexion contracture.",
+  "xa": "يُرفع الطرف المبتور على وسادة أول 24-48 ساعة لتقليل التورم.",
+  "q": "A 68-year-old diabetic woman had a below-knee amputation because of infection. Priority problem: risk for impaired tissue perfusion. Which intervention is appropriate?"
+ },
+ "13470": {
+  "x": "Anticoagulants and NSAIDs greatly increase bleeding risk after a fall (including intracranial bleeding), so bleeding is assessed first.",
+  "xa": "المريضة على مميعات الدم بعد السقوط تُفحص أولاً للنزيف."
+ },
+ "13471": {
+  "x": "Respecting religious needs, the patient can keep her head covered with a surgical cap or a disposable OR head cover, which keeps the field aseptic.",
+  "xa": "يُسمح للمريضة بتغطية شعرها بغطاء رأس جراحي احتراماً لدينها."
+ },
+ "13472": {
+  "x": "Continuous pressure on bony areas from immobility makes pressure ulcers the main risk for bedridden patients.",
+  "xa": "المريض طريح الفراش معرض أكثر لقرحة الفراش (pressure ulcer)."
+ },
+ "13473": {
+  "x": "After cast removal, skin is fragile; gentle washing and moisturizing lotion remove dead skin safely, while scrubbing or hot water can damage it.",
+  "xa": "بعد إزالة الجبس يُغسل الجلد بلطف ويُوضع مرطب بدون فرك."
+ },
+ "13474": {
+  "x": "A cephalohematoma is blood under the periosteum, so it is limited by and does not cross suture lines; it appears hours after birth and resolves over weeks, unlike caput succedaneum.",
+  "xa": "الورم الدموي (cephalohematoma) لا يعبر خطوط الدرز (suture lines).",
+  "q": "A cephalohematoma is characterized by which of the following?",
+  "o": [
+   "Does not cross suture lines",
+   "Crosses suture lines",
+   "Resolves in 24 hours",
+   "Always associated with skull fracture"
+  ]
+ },
+ "13475": {
+  "x": "Bloody drainage over 100 mL/hour suggests active hemorrhage, so the provider must be notified immediately; clamping is unsafe.",
+  "xa": "تصريف أكثر من 100 مل في الساعة يعني نزيف ويجب إبلاغ الطبيب فوراً."
+ },
+ "13476": {
+  "x": "For fluid or blood a chest tube is commonly inserted at the 4th-5th intercostal space, mid-axillary line (the 2nd space is used for air).",
+  "xa": "أنبوب الصدر يُدخل غالباً في المسافة الضلعية الرابعة-الخامسة.",
+  "q": "A chest tube (for fluid drainage) is usually inserted at which intercostal space?"
+ },
+ "13477": {
+  "x": "Ongoing significant drainage should be reported to the doctor for evaluation; clamping, ignoring, or aggressive milking can be harmful.",
+  "xa": "زيادة التصريف من أنبوب الصدر تُبلّغ للطبيب ولا يُغلق الأنبوب."
+ },
+ "13478": {
+  "x": "Continuous bubbling in the water seal means an air leak, so the nurse checks connections and the insertion site first; clamping or removing the tube risks tension pneumothorax.",
+  "xa": "الفقاعات المستمرة في water seal تعني تسرب هواء، فتُفحص التوصيلات أولاً."
+ },
+ "13479": {
+  "x": "New continuous bubbling indicates an air leak, so the nurse first assesses the system from the chest to the unit before calling the physician.",
+  "xa": "الفقاعات المستمرة تعني تسرب هواء، فتبحث الممرضة عن مكان التسرب أولاً."
+ },
+ "13480": {
+  "x": "Exercises progress gradually from finger and hand movements to wall climbing to restore arm motion and prevent stiffness; prolonged immobility or heavy lifting is wrong.",
+  "xa": "بعد استئصال الثدي تبدأ تمارين الأصابع ثم تسلق الجدار بالأصابع.",
+  "o": [
+   "Start with finger and hand movements, then wall-climbing exercises",
+   "Avoid movement for 6 months",
+   "Lift heavy weights immediately",
+   "Begin running daily"
+  ]
+ },
+ "13481": {
+  "x": "Immobilizing the fractured limb prevents further damage to tissues, vessels, and nerves and reduces pain; it comes before other measures.",
+  "xa": "أول تدخل للكسر هو تثبيت الطرف (immobilization)."
+ },
+ "13482": {
+  "x": "These signs suggest appendicitis needing surgery; IV access allows fluids, antibiotics, and analgesia and is the priority intervention while the patient is kept NPO.",
+  "xa": "مريض الزائدة يحتاج تركيب وريد (IV access) لإعطاء السوائل والمضاد."
+ },
+ "13483": {
+  "x": "The T-tube bag is kept below the abdomen so bile drains by gravity and does not flow back; it is not irrigated or clamped without an order.",
+  "xa": "كيس T-tube يبقى أسفل مستوى البطن لتصريف العصارة الصفراوية."
+ }
+}

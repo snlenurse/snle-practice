@@ -1,0 +1,357 @@
+{
+ "12952": {
+  "x": "Voices that order the patient to do something (here, self-harm) are command auditory hallucinations; they are dangerous and need immediate safety assessment.",
+  "xa": "الأصوات اللي تأمر المريض يأذي نفسه اسمها command auditory hallucination وهي خطيرة."
+ },
+ "12953": {
+  "x": "Letting the suspicious patient prepare or choose his own (e.g., sealed) food respects his fear and maintains nutrition without arguing; forcing, tasting the food, or simple reassurance increase mistrust.",
+  "xa": "خلي المريض الشكّاك يحضّر أكله بنفسه أو ياخذ أكل مغلّف عشان يأكل بدون جدال."
+ },
+ "12954": {
+  "x": "The nurse should calmly set clear professional boundaries; physical contact or sharing personal details is inappropriate, and ignoring him leaves the issue unaddressed.",
+  "xa": "الممرضة تحط حدود مهنية واضحة (professional boundaries) بهدوء."
+ },
+ "12955": {
+  "x": "Asking directly about a suicide plan determines lethality and risk level, which guides immediate safety measures.",
+  "xa": "أهم سؤال: هل عندك خطة (plan) للانتحار؟ لأنه يحدد درجة الخطورة."
+ },
+ "12956": {
+  "x": "Choosing words because they rhyme or sound alike is clang association; echolalia is repeating another person's words.",
+  "xa": "الكلام بكلمات متشابهة الوزن والقافية اسمه clang association.",
+  "a": 2
+ },
+ "12957": {
+  "x": "For a patient who keeps pulling out the IV cannula, the least restrictive measure is close supervision by a relative or sitter; restraints and sedation are last resorts.",
+  "xa": "أفضل شي وجود مرافق مع المريضة بدل الربط أو التهدئة بالأدوية.",
+  "q": "A psychiatric patient keeps removing her IV cannula. What should the nurse do?"
+ },
+ "12958": {
+  "x": "The patient should be treated with respect and dignity as an adult; scolding, isolating, or dismissing the person damages trust.",
+  "xa": "تعامل مع المريض باحترام كشخص بالغ، لا توبيخ ولا عزل."
+ },
+ "12959": {
+  "x": "Staying with a withdrawn depressed patient shows acceptance and allows ongoing safety observation; restraints are not indicated and leaving the patient alone increases risk.",
+  "xa": "اجلس مع مريض الاكتئاب المنعزل (offering self) ولا تتركه لحاله.",
+  "a": 1
+ },
+ "12960": {
+  "x": "SSRIs are first-line antidepressants because they have fewer and milder side effects than MAOIs or tricyclics.",
+  "xa": "الـ SSRIs هي الخيار الأول لأن أعراضها الجانبية أقل."
+ },
+ "12961": {
+  "x": "With a paranoid patient, avoid arguing or forcing; staying calm and, if needed, having another nurse offer the medication reduces the perceived threat.",
+  "xa": "لا تجادل المريض الشكّاك، خلك هادئ وممكن ممرضة ثانية تعطيه الدواء."
+ },
+ "12962": {
+  "x": "A patient with a recent suicide attempt must not be left unsafe; secure safety (e.g., hand over continuous observation) before attending to other tasks.",
+  "xa": "تأكد من سلامة المريض الانتحاري أول، بعدين روح للمهمة الثانية."
+ },
+ "12963": {
+  "x": "Thumb sucking is a return to childlike behavior, which is the defense mechanism of regression.",
+  "xa": "مص الإصبع رجوع لسلوك الطفولة = regression."
+ },
+ "12964": {
+  "x": "Thinking about and planning one's own death is suicidal ideation (with a plan, indicating high risk).",
+  "xa": "التفكير والتخطيط لإنهاء الحياة = suicidal ideation."
+ },
+ "12965": {
+  "x": "In psychiatric settings safety (protecting the patient and others) comes first, then basic physiological needs such as nutrition and sleep, then social needs.",
+  "xa": "في الطب النفسي: السلامة أولاً، بعدها الاحتياجات الجسدية، بعدها الاجتماعية."
+ },
+ "12966": {
+  "x": "A specific plan with access to a lethal means (a gun) is the highest suicide risk and requires one-to-one observation.",
+  "xa": "المريض اللي عنده خطة ووسيلة (مسدس) هو الأخطر ويحتاج مراقبة فردية."
+ },
+ "12967": {
+  "x": "A patient with a specific suicide plan has the highest risk of harm and gets priority admission.",
+  "xa": "الأولوية للمريض اللي عنده خطة انتحار محددة."
+ },
+ "12968": {
+  "x": "Suicidal thoughts with a specific plan and available means indicate the greatest danger, so this patient is admitted first.",
+  "xa": "خطة + وسيلة = أعلى خطر انتحار، يدخل أول."
+ },
+ "12969": {
+  "x": "Telling the patient 'I am your nurse' corrects the misperception gently; this is presenting reality.",
+  "xa": "تصحيح الواقع بلطف (presenting reality): أنا ممرضتك مو أختك."
+ },
+ "12970": {
+  "x": "A restrained patient needs continuous observation, so the nurse must hand over monitoring to another qualified nurse before leaving.",
+  "xa": "المريض المربوط ما ينترك أبداً، سلّم المراقبة لممرضة ثانية."
+ },
+ "12972": {
+  "x": "Hyperactivity and lack of sleep risk exhaustion, so the priority is a calm, low-stimulus environment, rest, and firm limits.",
+  "xa": "مريض الهوس يحتاج بيئة هادئة وراحة وحدود واضحة."
+ },
+ "12973": {
+  "x": "Feeling detached from one's own body or unreal is depersonalization.",
+  "xa": "الإحساس إن جسمك مو لك = depersonalization."
+ },
+ "12974": {
+  "x": "The best response is to state your own reality without arguing while acknowledging the experience and exploring the content of the voices (to check for commands).",
+  "xa": "قول إنك ما تسمع الأصوات بس تفهم إنها حقيقية له، واسأله وش تقول.",
+  "o": [
+   "I dont hear any voices",
+   "I don't hear the voices, but I understand they seem real to you. What are they saying?",
+   "Think positive when you hear voices",
+   "The voices are not real"
+  ]
+ },
+ "12976": {
+  "x": "Schizophrenia is a chronic psychotic disorder affecting thought, perception, and behavior; it is not 'split personality' (that is dissociative identity disorder).",
+  "xa": "الفصام (schizophrenia) اضطراب ذهاني مزمن في التفكير والإدراك والسلوك، مو انفصام شخصية."
+ },
+ "12977": {
+  "x": "Being present and offering one's time without demands is the technique of offering self.",
+  "xa": "الجلوس مع المريض وقضاء وقت معه = offering self."
+ },
+ "12978": {
+  "x": "When a client expresses intent to end life, the nurse must ask directly about a plan to assess lethality.",
+  "xa": "اسأل مباشرة عن خطة الانتحار."
+ },
+ "12979": {
+  "x": "Asking directly about a plan for self-harm is the key suicide risk assessment question; it does not increase risk.",
+  "xa": "السؤال المباشر عن خطة إيذاء النفس هو الأهم وما يزيد الخطر."
+ },
+ "12980": {
+  "x": "Refusing food with intense fear of weight gain in a teenage girl is typical of anorexia nervosa; bulimia involves bingeing and purging.",
+  "xa": "رفض الأكل والخوف من زيادة الوزن = anorexia nervosa."
+ },
+ "12981": {
+  "x": "Loud crying and clinging right after separation is the first stage, protest; despair and detachment come later.",
+  "xa": "البكاء بصوت عالي بعد الانفصال مباشرة = مرحلة protest."
+ },
+ "12982": {
+  "x": "Persistent belief of having a serious disease despite normal tests is hypochondriasis (illness anxiety disorder).",
+  "xa": "الاعتقاد بوجود مرض خطير رغم التحاليل الطبيعية = hypochondriasis."
+ },
+ "12983": {
+  "x": "Postpartum depression has the same symptoms as major depression occurring at other times; only the timing differs.",
+  "xa": "اكتئاب ما بعد الولادة أعراضه نفس الاكتئاب العادي."
+ },
+ "12984": {
+  "x": "Carbamazepine can cause hair thinning/loss (alopecia), a side effect that particularly concerns women.",
+  "xa": "الكاربامازيبين ممكن يسبب تساقط الشعر (hair loss)."
+ },
+ "12985": {
+  "x": "Continuing to feel a removed breast is phantom breast sensation, a normal neurological phenomenon, not a delusion or hallucination.",
+  "xa": "الإحساس بالثدي بعد استئصاله = phantom breast sensation."
+ },
+ "12986": {
+  "x": "Carbamazepine may cause sexual dysfunction (e.g., decreased libido) through hormonal effects; hypertension, hyperglycemia and weight loss are not typical.",
+  "xa": "الكاربامازيبين ممكن يسبب ضعف جنسي (sexual dysfunction)."
+ },
+ "12987": {
+  "x": "Weight gain is a recognized side effect of carbamazepine that should be monitored; it does not cause false-positive pregnancy tests or hypertension.",
+  "xa": "راقب زيادة الوزن (weight gain) مع الكاربامازيبين."
+ },
+ "12988": {
+  "x": "Preoccupation with an imagined defect in appearance and seeking repeated cosmetic procedures is body dysmorphic disorder.",
+  "xa": "الانشغال بعيب وهمي في الشكل = body dysmorphic disorder."
+ },
+ "12989": {
+  "x": "Channeling unacceptable aggressive drives into a socially accepted activity like boxing is sublimation.",
+  "xa": "تحويل العدوانية لنشاط مقبول مثل الملاكمة = sublimation."
+ },
+ "12990": {
+  "x": "Repeatedly seeking surgery for features that are normal reflects body dysmorphic disorder.",
+  "xa": "طلب عمليات تجميل متكررة لشكل طبيعي = body dysmorphic disorder."
+ },
+ "12991": {
+  "x": "Seeking cosmetic surgery for a defect others do not see suggests body dysmorphic disorder.",
+  "xa": "طلب عملية تجميل بدون حاجة = body dysmorphic disorder."
+ },
+ "12992": {
+  "x": "Inattention and impulsivity make it hard for a patient with ADHD to adhere to isolation rules, so that is the priority concern.",
+  "xa": "مريض ADHD يصعب عليه الالتزام بالعزل، وهذا الأهم.",
+  "q": "A patient with ADHD is diagnosed with COVID-19. What is the priority concern?"
+ },
+ "12993": {
+  "x": "Redirecting anger from the boss (threatening target) to family (safer target) is displacement.",
+  "xa": "تفريغ الغضب على شخص أضعف بدل المصدر الحقيقي = displacement."
+ },
+ "12994": {
+  "x": "Channeling anger into martial arts, a socially acceptable activity, is sublimation.",
+  "xa": "تحويل الغضب لرياضة مقبولة = sublimation."
+ },
+ "12995": {
+  "x": "In severe withdrawal with agitation, restraints may be used only when necessary for safety; caffeine, fluid restriction and walking are not appropriate.",
+  "xa": "في انسحاب الكحول تُستخدم القيود فقط عند الضرورة للسلامة.",
+  "q": "Management of alcohol withdrawal symptoms includes:"
+ },
+ "12996": {
+  "x": "Alzheimer's disease has no cure, so the priority is safety and prevention of injury.",
+  "xa": "أولوية مريض الزهايمر: السلامة ومنع الإصابات.",
+  "q": "What is the priority focus of care for a patient with Alzheimer's disease?"
+ },
+ "12997": {
+  "x": "Repeating words spoken by another person is echolalia.",
+  "xa": "ترديد كلام الآخرين = echolalia."
+ },
+ "12998": {
+  "x": "ST-segment depression most commonly indicates myocardial ischemia; hyperkalemia causes peaked T waves.",
+  "xa": "انخفاض ST (ST depression) يدل على نقص تروية القلب (ischemia)."
+ },
+ "12999": {
+  "x": "Seeing people as all good or all bad and setting staff against each other is splitting, typical of borderline personality disorder.",
+  "xa": "وصف شخص بأنه كله سيء وآخر كله زين = splitting."
+ },
+ "13000": {
+  "x": "Alcohol and benzodiazepines are both CNS depressants; together they can cause dangerous respiratory depression, especially in the elderly.",
+  "xa": "الكحول مع البنزوديازيبين يسبب هبوط تنفسي خطير."
+ },
+ "13001": {
+  "x": "A quiet, familiar, consistent environment reduces confusion and agitation in Alzheimer's disease.",
+  "xa": "مريض الزهايمر يحتاج بيئة هادئة ومألوفة."
+ },
+ "13002": {
+  "x": "The immediate practical solution for memory-related missed doses is supervision by someone who can give or remind her of her medication.",
+  "xa": "وجود شخص يذكّرها ويعطيها الدواء هو الحل الأنسب.",
+  "a": 1
+ },
+ "13003": {
+  "x": "Kegel exercises strengthen weak pelvic floor muscles and help control incontinence, a non-invasive first step.",
+  "xa": "تمارين كيجل (Kegel) تقوي عضلات الحوض."
+ },
+ "13005": {
+  "x": "Gradual, regular ambulation such as walking a set number of steps each shift rebuilds mobility; bed rest worsens deconditioning.",
+  "xa": "المشي التدريجي كل شفت يحسن الحركة."
+ },
+ "13008": {
+  "x": "Antipsychotics work mainly by blocking dopamine (D2) receptors, reducing psychotic symptoms.",
+  "xa": "مضادات الذهان تمنع الدوبامين (dopamine blockers)."
+ },
+ "13009": {
+  "x": "BATHE = Background, Affect, Trouble, Handling, Empathy; the B is Background.",
+  "xa": "حرف B في BATHE يعني Background."
+ },
+ "13010": {
+  "x": "The best approach is to ask the patient directly and nonjudgmentally, which respects privacy and gets accurate information for safe anesthesia.",
+  "xa": "اسأل المريض مباشرة وبلطف بدون حكم."
+ },
+ "13011": {
+  "x": "Benzodiazepines, like alcohol, are CNS depressants acting on GABA receptors, so their effects are similar.",
+  "xa": "البنزوديازيبين يشبه الكحول، الاثنين مثبطات للجهاز العصبي."
+ },
+ "13012": {
+  "x": "Psychotherapy (e.g., CBT, psychoeducation) is used alongside mood stabilizers in bipolar disorder.",
+  "xa": "العلاج النفسي (psychotherapy) يُستخدم مع الأدوية في ثنائي القطب."
+ },
+ "13013": {
+  "x": "Assertive communication expresses thoughts honestly and respectfully and is the healthiest style.",
+  "xa": "أفضل أسلوب تواصل هو الحازم المحترم (assertive).",
+  "q": "What is the best type of communication?"
+ },
+ "13017": {
+  "x": "Hyperthyroidism is confirmed by low (suppressed) TSH with elevated T3 and T4, because high hormone levels feed back to inhibit TSH.",
+  "xa": "فرط الغدة الدرقية: TSH منخفض و T3/T4 مرتفعة.",
+  "q": "A 40-year-old woman has been diagnosed with hyperthyroidism. Which of the following laboratory results would support this diagnosis?",
+  "o": [
+   "Decreased TSH, elevated T3 and T4",
+   "Elevated TSH, normal T3 and T4",
+   "Elevated TSH and FSH, decreased T3 and T4",
+   "Decreased TSH, decreased T3 and T4"
+  ]
+ },
+ "13021": {
+  "x": "Clozapine is an atypical (second-generation) antipsychotic used for treatment-resistant schizophrenia.",
+  "xa": "الكلوزابين مضاد ذهان غير نمطي (atypical)."
+ },
+ "13022": {
+  "x": "Clozapine is an antipsychotic (atypical) used mainly for resistant schizophrenia; it requires blood count monitoring for agranulocytosis.",
+  "xa": "الكلوزابين مضاد ذهان (antipsychotic)."
+ },
+ "13023": {
+  "x": "Kübler-Ross stages are denial, anger, bargaining, depression, then acceptance.",
+  "xa": "مراحل الحزن: denial ثم anger ثم bargaining ثم depression ثم acceptance.",
+  "q": "What is the correct order of the Kübler-Ross stages of grief (coping)?"
+ },
+ "13024": {
+  "x": "Vitamin D deficiency is linked to low mood/depression and muscle and bone pain.",
+  "xa": "نقص فيتامين D يسبب آلام عضلات واكتئاب.",
+  "q": "Which vitamin deficiency causes depression and muscle pain?"
+ },
+ "13026": {
+  "x": "A confused patient sleeps better with reduced stimulation: turn off the TV and dim the lights.",
+  "xa": "قلل المحفزات: طفّي التلفزيون وخفف الإضاءة.",
+  "q": "A delusional patient is confused, disoriented, and cannot sleep. How can the nurse help the patient sleep?"
+ },
+ "13027": {
+  "x": "Delusions are fixed false beliefs held despite contrary evidence; seeing things is a hallucination.",
+  "xa": "الضلالات (delusions) معتقدات خاطئة ثابتة رغم الدليل."
+ },
+ "13028": {
+  "x": "Denial is an ego defense mechanism that protects the self from anxiety by refusing to accept reality.",
+  "xa": "الإنكار (denial) من آليات الدفاع (ego defense mechanism)."
+ },
+ "13029": {
+  "x": "In depression, the most important assessment is suicide risk, so ask directly about thoughts of self-harm.",
+  "xa": "أهم سؤال لمريض الاكتئاب عن أفكار الانتحار أو إيذاء النفس.",
+  "q": "A patient has depression. What is the most important question the nurse should ask?",
+  "o": [
+   "Do you have thoughts of harming or killing yourself?",
+   "Do you sleep well?",
+   "Do you eat well?",
+   "Do you have family support?"
+  ]
+ },
+ "13031": {
+  "x": "Typical (first-generation) antipsychotics cause more side effects, especially extrapyramidal symptoms and tardive dyskinesia, than atypicals.",
+  "xa": "مضادات الذهان النمطية (typical) أعراضها الجانبية أكثر مثل EPS.",
+  "q": "Which drug class causes the most problems (side effects) for psychiatric patients?"
+ },
+ "13035": {
+  "x": "Dissociative disorders usually develop as a response to severe trauma or overwhelming stress.",
+  "xa": "الاضطرابات الانشقاقية (dissociative) غالباً بسبب صدمة نفسية."
+ },
+ "13037": {
+  "x": "Disjointed shifts between unrelated ideas are loose associations, a common thought disorder in schizophrenia.",
+  "xa": "الانتقال بين أفكار غير مترابطة = loose associations."
+ },
+ "13038": {
+  "x": "Linking words by rhyme ('cat, mat, that') rather than meaning is clang association.",
+  "xa": "ربط الكلمات بالقافية = clang association."
+ },
+ "13040": {
+  "x": "Repeating one's own word or phrase over and over is palilalia; echolalia repeats another person's words.",
+  "xa": "تكرار الشخص لكلماته هو = palilalia."
+ },
+ "13041": {
+  "x": "Rhyming sound-alike words without meaning ('shop-hop-bop') is clang association.",
+  "xa": "كلمات متشابهة الصوت بدون معنى = clang association."
+ },
+ "13042": {
+  "x": "Speech driven by rhyming sounds is clang association, often seen in mania and schizophrenia.",
+  "xa": "الكلام بالقافية = clang association."
+ },
+ "13043": {
+  "x": "A sudden stop in the flow of thought and speech is thought blocking.",
+  "xa": "توقف الكلام فجأة وعدم إكمال الفكرة = blocking."
+ },
+ "13044": {
+  "x": "Removing the agitated client to a quieter area reduces stimulation and protects the group, before considering medication or restraint.",
+  "xa": "أبعد المريض المتهيج عن المجموعة لمكان هادئ."
+ },
+ "13045": {
+  "x": "Repeating one's own word ('boat, boat, boat') is palilalia, not echolalia (repeating others).",
+  "xa": "تكرار الكلمة نفسها من المريض = palilalia."
+ },
+ "13046": {
+  "x": "Avoiding the topic of termination by focusing on the past is resistance to ending the therapeutic relationship.",
+  "xa": "تجنب الحديث عن إنهاء العلاج = resistance."
+ },
+ "13047": {
+  "x": "Besides ST depression, myocardial ischemia can show T-wave changes, including tall (hyperacute) or inverted T waves; ST elevation and Q waves indicate injury and infarction.",
+  "xa": "نقص التروية يسبب تغيّرات في موجة T مثل tall T wave أو انقلابها.",
+  "a": 1,
+  "q": "A patient is experiencing myocardial ischemia and the ECG shows ST depression. What other ECG change is expected?"
+ },
+ "13050": {
+  "x": "ECT is mainly used for severe depression, especially when resistant to medication or with high suicide risk.",
+  "xa": "الـ ECT يستخدم للاكتئاب الشديد.",
+  "q": "Electroconvulsive therapy (ECT) is mainly used for:"
+ },
+ "13052": {
+  "x": "ECT is most effective for major depression that does not respond to medications.",
+  "xa": "الـ ECT للاكتئاب الشديد المقاوم للعلاج."
+ }
+}

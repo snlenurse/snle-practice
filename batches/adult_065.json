@@ -1,0 +1,353 @@
+{
+ "13484": {
+  "a": 3,
+  "x": "300 mL in 3 hours is about 100 mL/hour, which is excessive drainage and may mean bleeding, so the provider must be notified. Clamping, stripping or raising suction can cause harm and are not routine.",
+  "xa": "تصريف أكثر من 100 مل/ساعة من chest tube يحتاج إبلاغ الطبيب فوراً."
+ },
+ "13485": {
+  "x": "Cyanosis of a fractured limb means poor blood flow, as in compartment syndrome or vascular injury, and needs urgent assessment. It is never a normal or expected finding.",
+  "xa": "الزرقة (cyanosis) في الطرف المكسور تعني ضعف الدورة الدموية أو compartment syndrome."
+ },
+ "13486": {
+  "x": "Pain on passive stretch, numbness and pallor are classic signs of compartment syndrome, a surgical emergency, so the surgeon is notified at once. Heat, documenting as normal or letting weights rest on the floor are wrong.",
+  "xa": "ألم مع الشد السلبي وتنميل وشحوب = compartment syndrome، بلّغ الجراح فوراً."
+ },
+ "13487": {
+  "x": "Early ambulation and leg exercises keep venous blood moving and are the key way to prevent DVT. Bed rest increases stasis, and massaging the calves can dislodge a clot.",
+  "xa": "المشي المبكر وتمارين الساق أهم وقاية من DVT."
+ },
+ "13488": {
+  "x": "After prostate surgery, heavy lifting and straining raise abdominal pressure and can cause bleeding, so they are avoided for about 6 weeks. Fluids are encouraged, not restricted, and bed rest is not needed.",
+  "xa": "بعد عملية البروستات: تجنب حمل الأشياء الثقيلة 6 أسابيع."
+ },
+ "13489": {
+  "x": "Anti-embolism stockings and leg exercises improve venous return and reduce stasis, preventing DVT in an immobile patient. Limiting fluids would increase clot risk.",
+  "xa": "الجوارب الضاغطة وتمارين الساق تمنع DVT للمريض في السرير."
+ },
+ "13490": {
+  "x": "Cold applied as prescribed causes vasoconstriction and limits swelling of the residual limb. A dependent limb increases edema, and constant pillows under the stump risk hip/knee flexion contracture.",
+  "xa": "الثلج حسب الوصفة يقلل تورم الطرف المبتور (stump)."
+ },
+ "13491": {
+  "x": "A protruding anal tag with straining suggests hemorrhoids; conservative care comes first and severe cases need surgical removal (hemorrhoidectomy). Colonoscopy and sigmoidoscopy are diagnostic only.",
+  "xa": "البواسير الشديدة علاجها الجراحي hemorrhoidectomy."
+ },
+ "13492": {
+  "x": "Pain felt in a limb that has been removed is phantom limb pain, a real sensation from the cut nerves. Referred pain comes from a different internal organ.",
+  "xa": "الألم في الطرف المبتور اسمه phantom limb pain."
+ },
+ "13493": {
+  "x": "T-tube drainage should be bile, greenish-brown; dark red drainage suggests bleeding and is abnormal. Report it promptly.",
+  "xa": "تصريف T-tube الطبيعي أخضر بني، أما الأحمر الداكن فيدل على نزيف."
+ },
+ "13494": {
+  "x": "When pain continues after an analgesic, the nurse first reassesses the pain and the patient to find the cause (e.g., complication, ineffective dose) before calling or repeating a dose.",
+  "xa": "إذا استمر الألم بعد المسكن: قيّم المريض أولاً."
+ },
+ "13495": {
+  "x": "Feeling pain in the missing limb after amputation is phantom limb pain, which is common in the early postoperative days. It is not incisional or infection pain.",
+  "xa": "ألم الطرف المفقود بعد البتر = phantom limb pain."
+ },
+ "13496": {
+  "x": "A competent adult has the right to confidentiality, so the nurse must not share her diagnosis with family without consent. The nurse can support her but must not force or bypass her decision.",
+  "xa": "احترام سرية المريضة (confidentiality) وعدم إخبار الأهل بدون إذنها."
+ },
+ "13497": {
+  "x": "Increasing incision pain two days after surgery may mean infection or another wound complication, so it needs prompt wound evaluation. Reassurance or analgesics alone could miss a serious problem.",
+  "xa": "زيادة ألم الجرح بعد العملية تحتاج تقييم سريع للجرح."
+ },
+ "13498": {
+  "x": "Without a gallbladder, bile flows continuously and large fatty meals are poorly digested, so small balanced low-fat meals are advised early. Carbohydrates need not be stopped and long liquid diets are unnecessary.",
+  "xa": "بعد إزالة المرارة: وجبات صغيرة قليلة الدهون."
+ },
+ "13499": {
+  "x": "Vagotomy can cause rapid gastric emptying and diarrhea, so the patient should maintain fluid intake (between meals) to avoid dehydration. Large heavy meals worsen dumping.",
+  "xa": "بعد vagotomy: اشرب سوائل كافية لتجنب الجفاف وتجنب الوجبات الكبيرة."
+ },
+ "13501": {
+  "x": "Discharge planning begins on admission so that needs, teaching and resources are ready by the time the patient leaves. Waiting for the patient or physician delays it.",
+  "xa": "التخطيط للخروج (discharge planning) يبدأ من يوم الدخول."
+ },
+ "13502": {
+  "x": "Before a second (staged) bowel procedure, the bowel is allowed to rest and heal from the first surgery. Enemas or immediate surgery could stress the anastomosis.",
+  "xa": "قبل العملية الثانية بعد استئصال القولون: راحة الأمعاء (bowel rest)."
+ },
+ "13505": {
+  "x": "Respecting religious and cultural needs is part of patient-centred care; the nurse honours the request and informs the team so a safe, sterile alternative (e.g., covering) can be arranged.",
+  "xa": "احترم رغبة المريضة بالحجاب وبلّغ فريق العمليات."
+ },
+ "13506": {
+  "x": "A surgical cap or sterile head cover keeps the hair covered, respecting modesty while meeting infection-control rules in the operating room. Removing it completely ignores her beliefs.",
+  "xa": "أعطِ المريضة غطاء رأس جراحي (surgical cap) يحترم الحجاب ويحافظ على التعقيم."
+ },
+ "13507": {
+  "x": "Regional (epidural/spinal) anesthesia blocks pain below the waist while the mother stays awake. General anesthesia causes unconsciousness, and pudendal or local blocks are not enough for a cesarean.",
+  "xa": "للولادة القيصرية مع بقاء الأم صاحية: epidural."
+ },
+ "13508": {
+  "x": "The parathyroid glands may be injured or removed during thyroidectomy, causing hypocalcemia. Watch for tingling, Chvostek and Trousseau signs.",
+  "xa": "أهم مضاعفة بعد استئصال الغدة الدرقية: نقص الكالسيوم (hypocalcemia)."
+ },
+ "13509": {
+  "x": "In a head-injured trauma patient a cervical spine injury is assumed, so the neck is stabilized first and the airway is opened with jaw thrust, not head-tilt.",
+  "xa": "في إصابات الرأس: ثبّت الرقبة (c-spine) أولاً."
+ },
+ "13510": {
+  "x": "A 17-year-old is a minor and cannot legally consent to elective surgery; consent is given by the parent or legal guardian (except emergencies).",
+  "xa": "القاصر (أقل من 18) يحتاج موافقة ولي الأمر."
+ },
+ "13511": {
+  "x": "Fatty tissue has poor blood supply and adds tension to the incision, so obese patients have high risk of impaired healing, infection and dehiscence.",
+  "xa": "السمنة تزيد خطر تأخر التئام الجرح."
+ },
+ "13512": {
+  "o": [
+   "No movement in chamber",
+   "Gentle continuous bubbling in the suction-control chamber",
+   "Continuous bubbling in the water-seal chamber",
+   "No drainage"
+  ],
+  "a": 1,
+  "x": "Gentle continuous bubbling in a wet suction-control chamber shows suction is working. Continuous bubbling in the water-seal chamber means an air leak, and no fluctuation or drainage may mean obstruction.",
+  "xa": "الفقاعات الهادئة المستمرة في غرفة suction control طبيعية، أما في water seal فتعني تسرب هواء."
+ },
+ "13513": {
+  "x": "Intermittent bubbling in the water seal on expiration or coughing is air leaving the pleural space, which is expected with a pneumothorax. Continuous bubbling would suggest a leak.",
+  "xa": "فقاعات متقطعة مع الزفير والكحة في water seal طبيعية (خروج الهواء)."
+ },
+ "13514": {
+  "q": "A nurse evaluates patient care outcomes such as improvement in condition and well-being. This is classified as:",
+  "x": "In Donabedian's model, results for the patient such as improvement and well-being are outcomes. Structure is resources/setting and process is the care activities.",
+  "xa": "تحسن حالة المريض يُقاس كـ Outcome."
+ },
+ "13516": {
+  "x": "An ascending colostomy is early in the colon where little water is absorbed, so stool is liquid. Stool becomes more formed toward the descending and sigmoid colon.",
+  "xa": "stoma في القولون الصاعد: البراز سائل."
+ },
+ "13517": {
+  "x": "A dark purple or black stoma means poor blood supply (ischemia/necrosis) and must be reported at once. Absence of stool early or mild edema is less urgent.",
+  "xa": "لون stoma بنفسجي غامق = نقص تروية، بلّغ فوراً."
+ },
+ "13519": {
+  "x": "Difficulty breathing after thyroidectomy may be from bleeding, edema or laryngeal nerve injury and threatens the airway, so it needs immediate action. Mild hoarseness and pain are common.",
+  "xa": "صعوبة التنفس بعد thyroidectomy طارئة (airway)."
+ },
+ "13520": {
+  "x": "A healthy stoma is pink and moist, and slight bleeding or early swelling is normal; dark purple color signals impaired circulation.",
+  "xa": "stoma بنفسجي غامق = مشكلة في التروية."
+ },
+ "13521": {
+  "x": "After middle ear surgery the ear must be kept dry to prevent infection and protect the graft. Coughing and forceful nose blowing raise pressure and must be avoided.",
+  "xa": "بعد جراحة الأذن الوسطى: امنع دخول الماء ولا تنفخ الأنف بقوة."
+ },
+ "13523": {
+  "x": "Sudden dyspnea and chest pain in a postoperative patient suggest pulmonary embolism from a DVT. It is an emergency.",
+  "xa": "ضيق نفس وألم صدر مفاجئ بعد العملية = اشتبه بـ pulmonary embolism."
+ },
+ "13524": {
+  "x": "Tidaling, rising on inspiration and falling on expiration, reflects normal pleural pressure changes and shows the tube is patent.",
+  "xa": "تذبذب الماء مع التنفس (tidaling) طبيعي ويدل أن الأنبوب سالك."
+ },
+ "13525": {
+  "x": "Before surgery the nurse assesses DVT risk and starts prophylaxis such as stockings, compression devices or anticoagulant as ordered. Restricting movement increases risk.",
+  "xa": "قيّم خطر DVT قبل العملية وابدأ الوقاية."
+ },
+ "13526": {
+  "x": "Gastric bypass makes the stomach smaller and bypasses part of the intestine, reducing both intake and absorption. It needs lifelong diet changes.",
+  "xa": "gastric bypass يصغر المعدة ويقلل الامتصاص."
+ },
+ "13527": {
+  "x": "Air rises, so a chest tube for pneumothorax is placed high, at the 2nd intercostal space midclavicular line. Fluid or blood is drained lower, around the 5th-6th space midaxillary.",
+  "xa": "chest tube للهواء: المسافة الضلعية الثانية midclavicular."
+ },
+ "13530": {
+  "x": "A cardiac procedure entering near the left 5th-6th intercostal space next to the sternum is pericardiocentesis, which removes fluid from the pericardial sac. Thoracentesis and lumbar puncture are not cardiac.",
+  "xa": "إجراء قلبي في المسافة الضلعية السادسة اليسرى = pericardiocentesis."
+ },
+ "13532": {
+  "a": 2,
+  "x": "Explaining the procedure for informed consent is the surgeon's duty, so the nurse stops and informs the doctor that the patient is not informed. Continuing would be unsafe and unethical.",
+  "xa": "إذا قال المريض إن الطبيب لم يشرح العملية: أوقف التحضير وبلّغ الطبيب."
+ },
+ "13533": {
+  "x": "An N95 respirator must be fit-tested and sealed to filter tiny airborne particles. It is worn before entering the room and is not shared between clients.",
+  "xa": "كمام N95 يحتاج fit test وإغلاق محكم."
+ },
+ "13535": {
+  "x": "Traction weights must hang freely to give a constant pull. Weights are not removed, and skin under the traction is checked, not massaged.",
+  "xa": "أوزان Buck's traction لازم تكون معلقة بحرية."
+ },
+ "13538": {
+  "x": "Active bleeding from an open fracture threatens circulation and needs immediate care. SpO2 93%, a minor sprain and teaching are less urgent.",
+  "xa": "النزيف من كسر مفتوح أولوية أولى."
+ },
+ "13539": {
+  "x": "Continuous bubbling in the water-seal chamber means air is entering the system, an air leak. Intermittent bubbling or tidaling is normal.",
+  "xa": "فقاعات مستمرة في water seal = تسرب هواء (air leak)."
+ },
+ "13540": {
+  "x": "With an air leak the nurse first checks the system and connections from the patient to the drainage unit to find the leak. Clamping for long can cause tension pneumothorax.",
+  "xa": "عند تسرب الهواء: افحص الوصلات والنظام أولاً."
+ },
+ "13542": {
+  "x": "Deep breathing expands the alveoli and moves secretions, preventing postoperative atelectasis and pneumonia.",
+  "xa": "تمارين التنفس العميق تمنع atelectasis."
+ },
+ "13543": {
+  "x": "Hypotension after sleeve gastrectomy may mean bleeding or a leak, which is life-threatening, so the physician must be told immediately.",
+  "xa": "هبوط الضغط بعد sleeve قد يعني نزيف أو تسرب، بلّغ الطبيب فوراً."
+ },
+ "13545": {
+  "x": "After abdominal surgery bowel activity slows, so the patient stays NPO until bowel sounds return to avoid vomiting and aspiration.",
+  "xa": "الصيام بعد عمليات البطن لمنع القيء والاستنشاق (aspiration)."
+ },
+ "13546": {
+  "o": [
+   "Apple juice",
+   "Fried, high-fat foods",
+   "Oatmeal",
+   "Chicken soup"
+  ],
+  "x": "After cholecystectomy, fat is harder to digest and fatty or fried foods can cause pain, bloating and diarrhea. Juice, oatmeal and soup are low-fat.",
+  "xa": "بعد إزالة المرارة: تجنب الأكل المقلي والدهني."
+ },
+ "13547": {
+  "x": "A CT scan with contrast is commonly used to see the bowel and abdomen, e.g., to check for leaks, abscess or recurrence after colostomy surgery.",
+  "xa": "الأشعة المقطعية بالصبغة (CT with contrast) شائعة بعد الكولوستومي."
+ },
+ "13548": {
+  "x": "After gastrectomy food passes quickly into the small intestine, causing cramping, dizziness, sweating and diarrhea soon after eating: dumping syndrome.",
+  "xa": "مغص ودوخة بعد الأكل عقب gastrectomy = dumping syndrome."
+ },
+ "13549": {
+  "x": "An ileostomy changes appearance and bowel control, so body image disturbance is a major concern. Support and teaching help adjustment.",
+  "xa": "أهم قلق بعد ileostomy: صورة الجسم (body image)."
+ },
+ "13551": {
+  "x": "Range-of-motion exercises of the arm on the operative side prevent stiffness and restore shoulder function. Immobilization or no activity causes contracture.",
+  "xa": "تمارين حركة الذراع بعد استئصال الثدي تعيد الوظيفة."
+ },
+ "13552": {
+  "x": "Heavy lifting increases abdominal pressure and can cause bleeding after prostate surgery, so it is avoided for about 6 weeks. Fluids are encouraged.",
+  "xa": "بعد البروستات: لا تحمل أوزان ثقيلة 6 أسابيع."
+ },
+ "13554": {
+  "x": "Cullen's sign with tachycardia and low BP after trauma suggests intra-abdominal bleeding, so the nurse prepares for diagnostic peritoneal lavage. Hydralazine would worsen hypotension.",
+  "xa": "علامة Cullen بعد حادث = نزيف بطني، حضّر peritoneal lavage."
+ },
+ "13555": {
+  "x": "Hip and pelvic fractures can lose a lot of blood, so hypotension (shock) is the key sign to watch. Heart rate would rise, not fall.",
+  "xa": "كسر الحوض/الورك: راقب هبوط الضغط (نزيف)."
+ },
+ "13556": {
+  "a": 2,
+  "x": "After a failed attempt in the hand, the next site should be on the same arm proximal to it, using the most distal suitable vein, the lower arm (forearm). The casted left arm is avoided.",
+  "xa": "بعد فشل الكانيولا في اليد: جرّب أعلى منها في الساعد نفسه، وتجنب ذراع الجبس."
+ },
+ "13558": {
+  "x": "CABG commonly uses the great saphenous vein from the leg and the internal mammary (thoracic) artery as grafts.",
+  "xa": "في CABG نستخدم وريد saphenous والشريان internal mammary."
+ },
+ "13559": {
+  "x": "Sudden severe abdominal pain with guarding may be an emergency, so the nurse first assesses vital signs and pain. Analgesics or surgery come after assessment.",
+  "xa": "ألم بطن شديد مفاجئ: قيّم العلامات الحيوية والألم أولاً."
+ },
+ "13560": {
+  "x": "Calf pain with a positive Homans' sign suggests deep vein thrombosis, though diagnosis is confirmed by Doppler ultrasound.",
+  "xa": "ألم الساق مع Homan's sign إيجابي = DVT."
+ },
+ "13561": {
+  "x": "Pain felt in the removed part after amputation is phantom pain. It is a real sensation from nerve changes and should be treated.",
+  "xa": "الألم بعد البتر في الجزء المفقود = phantom pain."
+ },
+ "13562": {
+  "x": "A red, warm, swollen, painful leg after surgery points to thrombophlebitis/DVT due to stasis. PE presents with chest symptoms.",
+  "xa": "ساق حمراء ودافئة ومتورمة بعد العملية = thrombophlebitis."
+ },
+ "13564": {
+  "x": "Chest pain, fever and pericardial rub weeks after heart surgery suggest postcardiotomy (post-pericardiotomy) syndrome, an inflammatory reaction. Tamponade usually occurs early.",
+  "xa": "ألم صدر بعد أسابيع من جراحة القلب = postcardiotomy syndrome."
+ },
+ "13565": {
+  "x": "Fever and high WBC after laparotomy suggest an abdominal infection such as peritonitis. Atelectasis causes early low fever without high WBC.",
+  "xa": "حرارة وارتفاع WBC بعد فتح البطن = peritonitis."
+ },
+ "13566": {
+  "x": "Oliguria is low urine output, usually under 400 mL/day or 0.5 mL/kg/hour. No urine is anuria and excess urine is polyuria.",
+  "xa": "Oliguria = قلة البول (أقل من 0.5 مل/كغ/ساعة)."
+ },
+ "13567": {
+  "x": "Tingling around the mouth and fingers after thyroidectomy indicates hypocalcemia from parathyroid injury. Check calcium and give IV calcium as ordered.",
+  "xa": "تنميل الفم والأصابع بعد thyroidectomy = hypocalcemia."
+ },
+ "13568": {
+  "x": "The throat and ear share nerve supply, so pain after tonsillectomy is often felt in the ear and jaw: referred pain. It is common and not a sign of complication.",
+  "xa": "ألم الأذن والفك بعد استئصال اللوزتين = referred pain."
+ },
+ "13569": {
+  "x": "The casted right arm is avoided, and a new cannula is placed in the left arm proximal to (above) the old site, because a vein below the damaged site may leak.",
+  "xa": "ركّب الكانيولا الجديدة أعلى الموقع القديم في الذراع بدون جبس."
+ },
+ "13570": {
+  "q": "A patient had a below-the-knee amputation (BKA) performed 12 hours ago. During the first 24 hours postoperatively, which nursing intervention is appropriate to reduce surgical stump edema?",
+  "o": [
+   "Elevate the residual limb on a pillow for the first 24 hours only",
+   "Place the patient in a prone position for 8 continuous hours",
+   "Apply a heating pad to the distal amputation site",
+   "Keep the residual limb dependent over the edge of the bed"
+  ],
+  "x": "Elevating the stump during the first 24 hours reduces edema; after that it is stopped to prevent flexion contracture. A dependent limb increases swelling and heat raises edema.",
+  "xa": "ارفع الطرف المبتور على مخدة أول 24 ساعة فقط."
+ },
+ "13571": {
+  "x": "Breast surgical drains are usually removed when output falls below about 30 mL in 24 hours, showing that fluid collection has settled.",
+  "xa": "تُزال درنقة الثدي لما يقل التصريف عن 30 مل في 24 ساعة."
+ },
+ "13572": {
+  "x": "After breast cancer surgery with lymph node removal, BP, IVs and blood draws are avoided on the affected arm to prevent lymphedema. Use the opposite arm.",
+  "xa": "قِس الضغط في الذراع الثانية عكس جهة العملية."
+ },
+ "13573": {
+  "a": 1,
+  "x": "A good discharge goal after hip surgery is a realistic, measurable mobility goal with a time frame, such as walking to the end of the hallway this week. Driving is unrealistic early, and a pain-medication response is not a discharge goal.",
+  "xa": "الهدف الواقعي بعد عملية الورك: المشي لنهاية الممر خلال الأسبوع."
+ },
+ "13574": {
+  "o": [
+   "Phantom limb pain and how to manage it",
+   "Infection signs",
+   "Wound care",
+   "Physical therapy"
+  ],
+  "x": "Pain in the missing leg a week after amputation is often phantom limb pain, so teaching that it is real and how to cope (medication, massage, mirror therapy) is needed.",
+  "xa": "اشرح للمريض phantom limb pain وطرق التعامل معه."
+ },
+ "13575": {
+  "x": "Pain and itching felt at the removed limb in a stable patient are phantom sensations; the nurse explains they are real and teaches coping strategies.",
+  "xa": "الألم والحكة بعد البتر: علّم المريض عن phantom pain وطرق التعامل."
+ },
+ "13576": {
+  "x": "Severe upper abdominal pain after sleeve gastrectomy suggests a staple-line leak causing peritonitis, which is an emergency.",
+  "xa": "ألم شديد بعد sleeve قد يعني تسرب وperitonitis."
+ },
+ "13577": {
+  "x": "A forearm laceration needing sutures is managed with local anesthesia at the wound. Spinal, epidural and general anesthesia are for bigger procedures.",
+  "xa": "خياطة جرح في الساعد تحتاج تخدير موضعي (local)."
+ },
+ "13579": {
+  "x": "Elevating the residual limb temporarily (first 24 hours) helps venous return and reduces edema, supporting circulation, while avoiding long-term elevation that causes contracture.",
+  "xa": "ارفع الطرف المبتور مؤقتاً لتحسين الدورة وتقليل التورم."
+ },
+ "13580": {
+  "x": "Redness over a breast tumor can signal infection or inflammatory breast cancer and should be reported. Mild tenderness and symmetry are not urgent.",
+  "xa": "احمرار فوق ورم الثدي يُبلّغ فوراً."
+ },
+ "13581": {
+  "x": "The right arm has a cast, so the left arm is used, and the new IV goes proximal to the infiltrated forearm site, in the upper arm.",
+  "xa": "بعد تسرب IV في الساعد: ركّب أعلى منه في نفس الذراع (بدون جبس)."
+ },
+ "13582": {
+  "x": "Tidaling, the rise and fall of water with breathing, shows the tube is patent. Continuous bubbling means a leak, no movement may mean blockage, and routine clamping is unsafe.",
+  "xa": "tidaling في water seal يدل أن chest tube يعمل."
+ }
+}

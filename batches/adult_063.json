@@ -1,0 +1,399 @@
+{
+ "13190": {
+  "x": "Patients receive anesthesia and may be confused after ECT, so they must not drive and need a responsible adult to take them home.",
+  "xa": "بعد جلسة ECT لازم أحد يرافق المريض للبيت بسبب التخدير والتشوش."
+ },
+ "13192": {
+  "x": "Opioids depress the brainstem respiratory center, making respiratory depression the classic and most dangerous effect; they usually cause hypotension, bradycardia and constipation, not the other options.",
+  "xa": "الأفيونات (opioids) تسبب تثبيط التنفس (respiratory depression)."
+ },
+ "13193": {
+  "x": "Anorexia nervosa is defined by restricted intake leading to low weight, intense fear of weight gain, and a distorted body image; binge-purge with normal weight suggests bulimia.",
+  "xa": "فقدان الشهية العصبي = تقليل الأكل + خوف من زيادة الوزن + صورة جسم مشوهة."
+ },
+ "13194": {
+  "x": "Tyramine is normally broken down by MAO; with an MAOI it accumulates, releases norepinephrine and can trigger a hypertensive crisis.",
+  "xa": "أكل التيرامين مع MAOI يسبب ارتفاع ضغط حاد (hypertensive crisis).",
+  "q": "A patient taking a monoamine oxidase inhibitor (MAOI) does not follow the tyramine dietary restrictions. What is the potential consequence?",
+  "o": [
+   "Severe hypoglycemia",
+   "Increased risk of bleeding",
+   "Hypertensive crisis",
+   "Orthostatic hypotension"
+  ]
+ },
+ "13195": {
+  "x": "Displacement is redirecting feelings from the real source (the doctor) onto a safer target (the family).",
+  "xa": "الإزاحة (displacement) = تفريغ المشاعر على شخص أضعف أو أأمن بدل المصدر الحقيقي.",
+  "q": "A nurse argues with a doctor and then shouts at the patient's family. Which defense mechanism is this?"
+ },
+ "13197": {
+  "x": "Antipsychotics work mainly by blocking dopamine (D2) receptors in the brain, which reduces positive psychotic symptoms.",
+  "xa": "مضادات الذهان تعمل بحجب الدوبامين (dopamine)."
+ },
+ "13199": {
+  "x": "Dissociation is a disruption in memory, identity or awareness, so memory loss (amnesia) is its characteristic feature; hallucinations and delusions are psychotic symptoms.",
+  "xa": "الانفصال (dissociation) أهم صفاته فقدان الذاكرة (amnesia).",
+  "o": [
+   "Memory loss",
+   "Hallucinations",
+   "Delusions",
+   "Mood swings"
+  ]
+ },
+ "13200": {
+  "x": "Kübler-Ross described grief as Denial, Anger, Bargaining, Depression, then Acceptance, though people may move back and forth between stages.",
+  "xa": "مراحل الحزن: إنكار ← غضب ← مساومة ← اكتئاب ← تقبّل."
+ },
+ "13201": {
+  "x": "Excess cortisol in Cushing syndrome affects the brain, causing mood changes such as irritability, depression and memory problems.",
+  "xa": "الكورتيزول الزائد في Cushing يسبب تغيرات نفسية مثل العصبية والاكتئاب وضعف الذاكرة.",
+  "q": "A patient with Cushing syndrome has irritability and memory loss. These symptoms are related to:"
+ },
+ "13204": {
+  "x": "ECT delivers a brief, controlled electrical current to the brain under anesthesia to produce a therapeutic seizure, mainly for severe depression.",
+  "xa": "ECT = تيار كهربائي قصير للدماغ يسبب نوبة علاجية تحت التخدير."
+ },
+ "13205": {
+  "x": "OCD involves both intrusive obsessions and compulsions that the person sees as unwanted, whereas OCPD is a personality pattern of perfectionism and rigidity without true obsessions/compulsions.",
+  "xa": "الوسواس القهري OCD فيه أفكار وسواسية وأفعال قهرية معاً."
+ },
+ "13206": {
+  "x": "Intact skin and mucous membranes are the body's first physical barrier against pathogens; inflammation and immune cells are later lines of defense.",
+  "xa": "خط الدفاع الأول: الجلد والأغشية المخاطية."
+ },
+ "13207": {
+  "x": "Histrionic personality disorder is marked by attention seeking with dramatic, exaggerated and shallow emotions.",
+  "xa": "الشخصية الهستيرية (histrionic) = مشاعر درامية مبالغ فيها وحب لفت الانتباه."
+ },
+ "13208": {
+  "x": "OCD is an anxiety-driven disorder with intrusive thoughts and compulsive rituals; OCPD does not cause hallucinations or seizures.",
+  "xa": "OCD فيه أفكار متطفلة وأفعال قهرية، أما OCPD فهو نمط شخصية مثالي وجامد."
+ },
+ "13209": {
+  "x": "Atypical antipsychotics block dopamine D2 receptors and also serotonin 5-HT2A receptors, which reduces psychotic symptoms with fewer extrapyramidal effects.",
+  "xa": "مضادات الذهان غير النمطية تحجب الدوبامين (والسيروتونين أيضاً)."
+ },
+ "13210": {
+  "x": "Paranoid schizophrenia, dominated by delusions and hallucinations, has traditionally been described as the most common subtype.",
+  "xa": "أشهر نوع من الفصام هو الفصام البارانويدي (paranoid) مع هلاوس وضلالات.",
+  "o": [
+   "Paranoid schizophrenia (hallucinations and delusions)",
+   "Catatonic schizophrenia",
+   "Disorganized schizophrenia",
+   "Residual schizophrenia"
+  ]
+ },
+ "13223": {
+  "x": "Respiratory depression is the most dangerous adverse effect of morphine and can be fatal; nausea, constipation and dry mouth are common but not life-threatening.",
+  "xa": "أخطر آثار المورفين هو تثبيط التنفس."
+ },
+ "13225": {
+  "x": "The dopamine hypothesis links schizophrenia (especially positive symptoms) to excess dopamine activity in the brain.",
+  "xa": "الفصام مرتبط بزيادة الدوبامين."
+ },
+ "13226": {
+  "x": "Antipsychotics are given mainly to reduce psychotic symptoms such as hallucinations, delusions and disorganized thinking.",
+  "xa": "فائدة مضادات الذهان الأساسية تقليل الأعراض الذهانية."
+ },
+ "13227": {
+  "x": "Building a trusting therapeutic relationship is the first step with a new psychiatric patient, allowing accurate assessment and cooperation; discharge planning and family therapy come later.",
+  "xa": "أول خطوة مع المريض النفسي الجديد بناء الثقة (rapport)."
+ },
+ "13228": {
+  "x": "Self-help groups bring together people with similar problems to give mutual emotional support and shared coping experience; they are not formal psychotherapy.",
+  "xa": "هدف مجموعات المساعدة الذاتية هو الدعم المتبادل.",
+  "a": 0,
+  "o": [
+   "Support",
+   "Psychotherapy",
+   "Medication management",
+   "Diagnosis"
+  ]
+ },
+ "13229": {
+  "x": "Tyramine with an MAOI causes a sudden release of norepinephrine, producing a dangerous rise in blood pressure (hypertensive crisis).",
+  "xa": "التيرامين مع MAOI يرفع الضغط بشكل خطير."
+ },
+ "13230": {
+  "x": "A patient with a specific suicide plan and access to a lethal means (a gun) is at the highest immediate risk and needs the bed first.",
+  "xa": "المريض اللي عنده خطة انتحار ووسيلة (مسدس) له الأولوية في الدخول."
+ },
+ "13233": {
+  "x": "ECT is indicated for severe depression, especially with high suicide risk or failed medication response; it is not used for mild anxiety, insomnia or phobias.",
+  "xa": "ECT يستخدم للاكتئاب الشديد خاصة مع خطر الانتحار."
+ },
+ "13234": {
+  "x": "ECT is mainly used for severe, treatment-resistant depression when medications have failed or rapid response is needed.",
+  "xa": "ECT للاكتئاب الشديد اللي ما استجاب للأدوية."
+ },
+ "13236": {
+  "x": "Echolalia is the repetition of another person's words; clang associations are rhyming words, neologisms are invented words, and word salad is a jumble of words.",
+  "xa": "تكرار كلام الممرضة = echolalia."
+ },
+ "13237": {
+  "x": "SSRIs have a milder side-effect profile and are safer in overdose than TCAs or MAOIs, so they are first-line; lithium is a mood stabilizer, not an antidepressant.",
+  "xa": "SSRIs هي الخيار الأول لأن أعراضها الجانبية أقل."
+ },
+ "13238": {
+  "x": "SSRIs cause fewer anticholinergic, cardiac and dietary problems than TCAs and MAOIs, giving them the most tolerable side-effect profile.",
+  "xa": "SSRIs أقل مضادات الاكتئاب في الأعراض الجانبية."
+ },
+ "13239": {
+  "x": "Compared with MAOIs and TCAs, SSRIs have fewer and milder side effects and are safer in overdose.",
+  "xa": "SSRIs أعراضها الجانبية أقل من MAOIs و TCAs."
+ },
+ "13240": {
+  "x": "People with anorexia are often preoccupied with food (counting calories, cooking for others) while refusing to eat; they are highly concerned with body image and lose weight.",
+  "xa": "مريض فقدان الشهية مشغول بالأكل بشكل وسواسي مع أنه ما ياكل."
+ },
+ "13241": {
+  "x": "Mania is characterized by elevated mood, increased energy, decreased need for sleep, and rapid, pressured speech.",
+  "xa": "في نوبة الهوس: طاقة عالية وكلام سريع وقلة نوم."
+ },
+ "13242": {
+  "x": "Severe depression, particularly when resistant to drugs or with suicidal risk, is the main indication for ECT.",
+  "xa": "أهم استخدام لـ ECT هو الاكتئاب الشديد."
+ },
+ "13244": {
+  "x": "A calm, structured routine reduces anxiety in OCD and allows time for rituals while gradually limiting them; stimulation and unstructured settings increase anxiety.",
+  "xa": "مريض الوسواس القهري يحتاج بيئة هادئة ومنظمة."
+ },
+ "13245": {
+  "x": "Starvation in anorexia slows metabolism, causing bradycardia, hypotension and hypothermia.",
+  "xa": "فقدان الشهية يسبب بطء القلب (bradycardia)."
+ },
+ "13247": {
+  "x": "Ongoing assessment for violence and self-harm risk is a core safety measure on psychiatric units.",
+  "xa": "تقييم خطر العنف وإيذاء النفس أهم إجراء للسلامة في القسم النفسي."
+ },
+ "13248": {
+  "x": "Dissociative identity disorder involves two or more identities with gaps in memory (amnesia) for events and personal information.",
+  "xa": "اضطراب الهوية الانفصالي يتميز بفقدان الذاكرة."
+ },
+ "13249": {
+  "x": "Schizophrenia is best treated by combining antipsychotic medication with psychosocial therapy; medication controls symptoms while therapy improves coping and adherence.",
+  "xa": "علاج الفصام = أدوية مضادة للذهان + علاج نفسي."
+ },
+ "13250": {
+  "x": "Paranoid schizophrenia features persecutory delusions, suspiciousness and often auditory hallucinations, with relatively preserved cognition.",
+  "xa": "الفصام البارانويدي: ضلالات وشك بالآخرين."
+ },
+ "13252": {
+  "x": "Clozapine is an atypical (second-generation) antipsychotic; haloperidol, chlorpromazine and fluphenazine are typical agents.",
+  "xa": "Clozapine من مضادات الذهان غير النمطية (atypical)."
+ },
+ "13253": {
+  "x": "Safety is the priority in Alzheimer's disease because confusion, wandering and poor judgment put the client at high risk for falls and injury.",
+  "xa": "أولوية مريض الزهايمر هي السلامة (risk for injury)."
+ },
+ "13255": {
+  "x": "Among psychiatric drug classes, antidepressants (especially SSRIs) are generally the safest and best tolerated; antipsychotics, mood stabilizers and sedatives carry more serious risks.",
+  "xa": "مضادات الاكتئاب (خصوصاً SSRIs) تعتبر الأقل ضرراً."
+ },
+ "13256": {
+  "x": "Modern antidepressants such as SSRIs have fewer serious adverse effects than antipsychotics (EPS, metabolic) or mood stabilizers (toxicity).",
+  "xa": "مضادات الاكتئاب أقل الأدوية النفسية في الأعراض الجانبية."
+ },
+ "13257": {
+  "x": "Removing clutter and providing good lighting reduces falls in a confused Alzheimer's patient; rearranging furniture or dim light increases confusion and injury risk.",
+  "xa": "لسلامة مريض الزهايمر: شيل الأغراض الزايدة وخل الإضاءة قوية."
+ },
+ "13258": {
+  "x": "Sexual dysfunction is one of the most common SSRI side effects; agranulocytosis (clozapine), tardive dyskinesia (antipsychotics) and hypertensive crisis (MAOIs) belong to other drugs.",
+  "xa": "من أشهر أعراض SSRIs الضعف الجنسي (sexual dysfunction).",
+  "o": [
+   "Sexual dysfunction",
+   "Agranulocytosis",
+   "Tardive dyskinesia",
+   "Hypertensive crisis"
+  ]
+ },
+ "13260": {
+  "x": "An open-ended invitation to share feelings is therapeutic; false reassurance, 'why' questions and lecturing block communication.",
+  "xa": "مع مريض الاكتئاب استخدم سؤال مفتوح مثل: قل لي وش تحس."
+ },
+ "13261": {
+  "x": "Temporary memory loss and confusion are expected after ECT, which is done under general anesthesia and does not guarantee a permanent cure.",
+  "xa": "فقدان الذاكرة المؤقت بعد ECT متوقع."
+ },
+ "13262": {
+  "x": "Aged cheese is high in tyramine and must be avoided with MAOIs to prevent hypertensive crisis.",
+  "xa": "مع MAOI تجنب الجبن المعتق لأنه غني بالتيرامين."
+ },
+ "13266": {
+  "x": "Delusions of persecution (believing others want to harm you) are the hallmark of paranoid schizophrenia.",
+  "xa": "أهم علامة للفصام البارانويدي: ضلالات الاضطهاد."
+ },
+ "13267": {
+  "x": "SSRIs take about 2-6 weeks for full effect, so patients must keep taking them and not stop abruptly when they feel better; tyramine restriction is for MAOIs.",
+  "xa": "SSRIs تاخذ عدة أسابيع عشان يبان مفعولها."
+ },
+ "13268": {
+  "x": "Cognitive behavioral therapy addresses distorted thoughts about food and body image and is a mainstay of anorexia treatment along with nutritional rehabilitation.",
+  "xa": "العلاج المعرفي السلوكي CBT هو الأنسب لفقدان الشهية."
+ },
+ "13269": {
+  "x": "Vascular dementia results from strokes and vascular damage, so controlling hypertension, diabetes, cholesterol and smoking can prevent it.",
+  "xa": "الخرف الوعائي (vascular dementia) ممكن الوقاية منه بالتحكم بالضغط والسكري."
+ },
+ "13270": {
+  "x": "Dry mouth is a common anticholinergic side effect of many psychiatric drugs such as antipsychotics and tricyclic antidepressants.",
+  "xa": "جفاف الفم عند المرضى النفسيين غالباً من آثار الأدوية الجانبية (anticholinergic)."
+ },
+ "13272": {
+  "x": "Emphysema destroys alveoli and causes air trapping and hyperinflation, producing a barrel-shaped chest.",
+  "xa": "الصدر البرميلي (barrel chest) علامة على انتفاخ الرئة (emphysema).",
+  "q": "A nurse observes that a patient has a barrel-shaped chest. This physical finding is most commonly associated with which respiratory condition?"
+ },
+ "13273": {
+  "x": "Fertilization normally occurs in the ampulla of the fallopian tube, after which the zygote travels to the uterus for implantation.",
+  "xa": "الإخصاب يحدث في قناة فالوب (ampulla).",
+  "q": "A client at a family planning clinic asks where the ovum and sperm usually unite. What is the most accurate response?"
+ },
+ "13274": {
+  "x": "Hypoactive delirium (quiet, withdrawn, drowsy) is the most common form, especially in older adults, and is often missed because it looks like depression or fatigue.",
+  "xa": "أشهر نوع من الهذيان هو الخامل (hypoactive) وغالباً ما ينتبه له.",
+  "q": "What is the most common type of delirium?",
+  "a": 1
+ },
+ "13276": {
+  "x": "Febrile seizures are managed by protecting the child from injury and reducing the fever; antibiotics and anticonvulsants are not routine.",
+  "xa": "في التشنج الحراري: حافظ على سلامة الطفل وخفض الحرارة.",
+  "q": "What is the primary nursing intervention for a patient experiencing a febrile seizure?"
+ },
+ "13277": {
+  "x": "Thumb sucking and sleeping with a teddy bear are regression, a return to earlier behavior under stress; explaining this helps the family understand.",
+  "xa": "الرجوع لتصرفات الطفولة تحت الضغط = النكوص (regression).",
+  "q": "A schizophrenic patient sleeps with a teddy bear and sucks her thumb. The family is confused. What is the best nurse response?"
+ },
+ "13278": {
+  "x": "Refusing to accept a reality (\"it must be another patient's diagnosis\") is denial, which protects the person from overwhelming news.",
+  "xa": "رفض تصديق التشخيص = إنكار (denial).",
+  "q": "During a psychosocial assessment, a patient states, \"I'm sure the doctor made a mistake; that must be another patient's diagnosis.\" This is an example of which defense mechanism?"
+ },
+ "13279": {
+  "x": "Osteoporosis reduces bone mass and density, making bones fragile and highly prone to fractures, especially of the hip, spine and wrist.",
+  "xa": "هشاشة العظام تزيد خطر الكسور.",
+  "q": "A patient with osteoporosis is at high risk for what?"
+ },
+ "13280": {
+  "x": "School-age children understand best through concrete, hands-on explanations, so showing a heart model reduces fear of the unknown.",
+  "xa": "طفل عمره 10 سنين نشرح له بمجسم أو نموذج عشان يقل قلقه.",
+  "q": "To decrease the anxiety of a 10-year-old girl who is going to have heart surgery, what should the nurse do?",
+  "o": [
+   "Use a heart model to show her how the surgery will go",
+   "Tell her not to worry because surgery is simple",
+   "Avoid discussing the surgery with her",
+   "Give her a detailed written booklet to read alone"
+  ]
+ },
+ "13281": {
+  "x": "Distress, crying and searching for caregivers when they leave is separation anxiety, a normal response in toddlers during hospitalization.",
+  "xa": "بكاء الطفل الصغير وبحثه عن أهله لما يطلعون = قلق الانفصال (separation anxiety).",
+  "q": "During a pediatric admission, a toddler cries persistently and searches for the caregivers right after they leave the room. How should the nurse classify this response?"
+ },
+ "13282": {
+  "x": "A sudden switch from depression to high energy and euphoria suggests a manic episode, meaning the true diagnosis may be bipolar disorder.",
+  "xa": "تحول المريض من اكتئاب لنشاط زايد وفرح مفاجئ يدل على اضطراب ثنائي القطب.",
+  "q": "A patient diagnosed with major depression suddenly attends a party with high energy and euphoria. The nurse should suspect:"
+ },
+ "13283": {
+  "x": "Lack of motivation to care for or value oneself reflects an unmet self-esteem need in Maslow's hierarchy.",
+  "xa": "عدم اهتمام المريض بنفسه وقيمته يدل على نقص تقدير الذات (self-esteem).",
+  "q": "According to Maslow's hierarchy, a patient with schizophrenia has no motivation to care for herself or her appearance. Which need is unmet?"
+ },
+ "13284": {
+  "x": "Tyramine with an MAOI leads to excess norepinephrine release and a hypertensive crisis (severe headache, high blood pressure).",
+  "xa": "تيرامين + MAOI = أزمة ارتفاع ضغط.",
+  "q": "When psychiatric patients taking MAOIs consume tyramine in food, what side effect can occur?"
+ },
+ "13285": {
+  "x": "Hyperventilation blows off too much CO2, lowering PaCO2 and raising pH, which is respiratory alkalosis.",
+  "xa": "فرط التنفس في نوبة الهلع يسبب قلاء تنفسي (respiratory alkalosis).",
+  "q": "A patient with an uncontrolled panic attack is hyperventilating. Which acid-base imbalance is likely to develop?"
+ },
+ "13287": {
+  "x": "Tyramine-containing foods taken with an MAOI cause a hypertensive crisis due to a surge of norepinephrine.",
+  "xa": "أكل التيرامين مع MAOI يسبب hypertensive crisis.",
+  "q": "When psychiatric patients taking MAOIs consume food containing tyramine, what side effect can occur?"
+ },
+ "13288": {
+  "x": "Sublingual nitroglycerin is absorbed through the rich blood supply under the tongue straight into the circulation, giving rapid relief and avoiding first-pass liver metabolism.",
+  "xa": "النيتروجلسرين تحت اللسان يمتص بسرعة للدم مباشرة.",
+  "q": "A cardiac client asks why nitroglycerin must be taken under the tongue instead of swallowed. What is the most accurate explanation?"
+ },
+ "13289": {
+  "x": "Infections such as UTI and pneumonia are the leading precipitating cause of delirium in older adults, along with medications and dehydration.",
+  "xa": "أشهر سبب للهذيان عند كبار السن هو العدوى مثل التهاب المسالك البولية.",
+  "q": "What is the most common cause of delirium in older adults?"
+ },
+ "13290": {
+  "x": "Pain relief through ulcer healing is a key goal in peptic ulcer care; watching for bleeding is a monitoring action and antibiotics are an intervention, not a goal.",
+  "xa": "الهدف في قرحة المعدة تخفيف الألم والتئام القرحة.",
+  "q": "A patient has a peptic ulcer. What is the long-term goal?"
+ },
+ "13291": {
+  "x": "Surgical wound infection typically appears around postoperative days 5-7 with increasing pain, and the patient may guard by bending over the incision.",
+  "xa": "التهاب الجرح يظهر عادة بين اليوم 5 و7 بعد العملية مع ألم.",
+  "q": "A post-operative patient develops sudden pain and a bent (guarding) posture on day 7. What is the likely cause?"
+ },
+ "13292": {
+  "x": "Schizophrenia is linked to excess dopamine activity, which is why dopamine-blocking drugs reduce symptoms.",
+  "xa": "الناقل العصبي الزايد في الفصام هو الدوبامين.",
+  "q": "A family member asks about the cause of schizophrenia, and the nurse mentions an excess of a neurotransmitter. Which neurotransmitter is this?"
+ },
+ "13295": {
+  "x": "Advocacy means ensuring the patient can access mental health services and supporting informed choices, not simply giving drugs or telling them to be positive.",
+  "xa": "الدفاع عن مريض الاكتئاب = تأمين وصوله للخدمات النفسية ودعمه وتثقيفه.",
+  "q": "A patient has depression. What is an appropriate nursing action to advocate for the patient?"
+ },
+ "13296": {
+  "x": "A person with PTSD first needs to feel safe, so the nurse provides a calm environment and builds trust before deeper therapy; forcing trauma details can retraumatize.",
+  "xa": "أول خطوة مع مريض PTSD توفير بيئة آمنة وبناء الثقة.",
+  "q": "A woman with post-traumatic stress disorder (PTSD) is admitted. What is the nurse's first action?",
+  "o": [
+   "Provide a safe, calm environment and build trust",
+   "Give medication",
+   "Refer to a psychiatrist",
+   "Ask her to describe the trauma in detail"
+  ]
+ },
+ "13303": {
+  "x": "Throbbing pain under a cast may signal compartment syndrome, so the nurse first assesses neurovascular status (pedal pulse) before notifying the doctor or giving analgesia.",
+  "xa": "ألم نابض تحت الجبس: أول شي افحص النبض (pedal pulse)."
+ },
+ "13305": {
+  "x": "Amputating gangrenous toes removes the diseased tissue (ablative surgery), which is classified as curative because it eliminates the pathological part.",
+  "xa": "بتر الأصابع الغرغرينية جراحة علاجية (curative/ablative) لأنها تزيل الجزء المريض.",
+  "a": 1
+ },
+ "13308": {
+  "x": "Incentive spirometry promotes deep breathing and alveolar expansion and is the specific intervention to prevent postoperative pneumonia/atelectasis; restricting fluids or avoiding coughing increases risk.",
+  "xa": "لمنع الالتهاب الرئوي بعد العملية علّم المريض استخدام incentive spirometer.",
+  "a": 1
+ },
+ "13309": {
+  "x": "During chest tube removal the patient takes a deep breath and holds it while bearing down (Valsalva maneuver) to prevent air entering the pleural space.",
+  "xa": "عند سحب أنبوب الصدر يسوي المريض مناورة فالسالفا (Valsalva).",
+  "o": [
+   "Valsalva maneuver (deep breath, hold and bear down)",
+   "Leopold maneuver",
+   "Chest physiotherapy",
+   "Huff cough technique"
+  ]
+ },
+ "13310": {
+  "x": "Questions about prognosis are best answered with the physician, who has the full clinical information; the nurse should not promise or deny outcomes.",
+  "xa": "أسئلة توقعات نتيجة العملية يناقشها المريض بالتفصيل مع الطبيب.",
+  "q": "A 62-year-old man is scheduled for removal of polyps from the descending colon under general anesthesia. He has had fatigue, abdominal pain and blood-streaked stools for a couple of months and is worried whether the bleeding will stop after surgery. What is the most appropriate response by the nurse?"
+ },
+ "13311": {
+  "x": "After right mastectomy, BP is taken on the left (unaffected) arm, usually at the brachial artery, to prevent lymphedema and injury on the operated side.",
+  "xa": "بعد استئصال الثدي الأيمن نقيس الضغط من الذراع اليسرى."
+ },
+ "13313": {
+  "x": "Early after thyroidectomy, hemorrhage and neck swelling can compress the airway, and restlessness may be an early sign, so monitoring the neck for swelling is the initial priority.",
+  "xa": "بعد استئصال الغدة الدرقية راقب تورم الرقبة لأنه قد يسد مجرى الهواء."
+ }
+}
