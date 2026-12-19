@@ -1,0 +1,384 @@
+{
+ "20084": {
+  "x": "Erythromycin eye ointment is given to newborns after birth to prevent ophthalmia neonatorum from gonorrhea or chlamydia acquired in the birth canal; silver nitrate is outdated and irritating.",
+  "xa": "مرهم Erythromycin للعين يحمي المولود من التهاب الملتحمة الوليدي."
+ },
+ "20085": {
+  "x": "Placing infants on their back (supine) to sleep is the main recommendation to reduce SIDS; prone and side positions increase risk.",
+  "xa": "الرضيع ينام على ظهره (Supine) للوقاية من SIDS."
+ },
+ "20087": {
+  "x": "Back-to-sleep (supine) positioning significantly lowers SIDS risk compared with prone or side sleeping.",
+  "xa": "النوم على الظهر يقلل خطر SIDS."
+ },
+ "20089": {
+  "x": "Safe sleep means supine on a firm, flat mattress with no pillows, blankets, bumpers, or toys; prone, side-lying, and car-seat sleeping raise suffocation and SIDS risk.",
+  "xa": "النوم على الظهر على فراش صلب بدون ألعاب أو أغطية ناعمة يقلل SIDS."
+ },
+ "20090": {
+  "x": "Urinary obstruction impairs kidney excretion, so urea and creatinine build up in the blood (azotemia) and can progress to renal failure.",
+  "xa": "انسداد البول يسبب تراكم الفضلات النيتروجينية (urea) في الدم."
+ },
+ "20093": {
+  "x": "Babies born by cesarean miss the vaginal squeeze that expels lung fluid, so moist (wet) breath sounds in the first hours are a normal finding that clears as fluid is absorbed.",
+  "xa": "أصوات رئة رطبة بعد القيصرية بساعات طبيعية بسبب بقاء سوائل الرئة."
+ },
+ "20095": {
+  "x": "Children's Eustachian tubes are shorter, wider, and more horizontal, so secretions and organisms from the nasopharynx easily reach the middle ear.",
+  "xa": "قناة استاكيوس عند الطفل قصيرة وأفقية فتسهل التهاب الأذن الوسطى."
+ },
+ "20097": {
+  "x": "Marasmus is total calorie and protein deficiency, so the child needs gradual refeeding with a high-calorie, high-protein diet plus vitamins and minerals.",
+  "xa": "Marasmus يحتاج غذاء غني بالبروتين والسعرات والمعادن تدريجياً."
+ },
+ "20100": {
+  "x": "Maternal antibodies (IgG across the placenta and IgA in breast milk) give the infant natural passive immunity, which is temporary because the baby did not make the antibodies.",
+  "xa": "الطفل ياخذ مناعة سلبية (Passive) من أمه عبر المشيمة والرضاعة."
+ },
+ "20101": {
+  "x": "Parents should place the baby on the back for every sleep to reduce SIDS risk; stomach and side positions are unsafe.",
+  "xa": "علّمي الأم: الطفل ينام على ظهره دائماً."
+ },
+ "20102": {
+  "x": "Oral sucrose (sweet solution), ideally with non-nutritive sucking, given about 2 minutes before a heel stick is an evidence-based way to reduce procedural pain in infants.",
+  "xa": "محلول سكري بالفم قبل وخز الكعب يخفف الألم عند الرضيع."
+ },
+ "20103": {
+  "x": "The PKU test screens newborns for phenylketonuria, an inherited inability to metabolize phenylalanine that causes intellectual disability if untreated.",
+  "xa": "فحص PKU يكشف مرض Phenylketonuria عند المواليد."
+ },
+ "20107": {
+  "x": "Diabetes insipidus causes polyuria and intense thirst, so an early sign in young children is irritability relieved only by drinking water; urine output increases, not decreases.",
+  "xa": "علامة مبكرة لـ DI عند الطفل: عصبية تهدأ بشرب الماء."
+ },
+ "20108": {
+  "x": "Neglect harms emotional development, commonly showing as low self-esteem; vision and dental problems are physical effects and poor school performance is cognitive.",
+  "xa": "من الآثار النفسية للإهمال: ضعف الثقة بالنفس (Low self-esteem)."
+ },
+ "20109": {
+  "x": "Unmet health care needs from neglect cause physical effects such as untreated vision problems; low self-esteem and depression are emotional and poor grades are academic.",
+  "xa": "مشاكل النظر غير المعالجة من الآثار الجسدية لإهمال الطفل."
+ },
+ "20110": {
+  "x": "Supine is the safest infant sleep position and reduces SIDS; prone (on stomach) and side-lying are unsafe.",
+  "xa": "أفضل وضعية لنوم الرضيع على الظهر."
+ },
+ "20111": {
+  "x": "Hydrocephalus is excess cerebrospinal fluid in the brain's ventricles due to blocked flow, poor absorption, or overproduction, causing increased ICP and head enlargement in infants.",
+  "xa": "Hydrocephalus هو تجمع سائل CSF زائد في الدماغ."
+ },
+ "20112": {
+  "x": "The Barlow maneuver (adducting and pushing the hip backward) checks if a newborn's hip can be dislocated, screening for developmental dysplasia of the hip with the Ortolani test.",
+  "xa": "اختبار Barlow يكشف خلع الورك الولادي (DDH)."
+ },
+ "20113": {
+  "x": "For moderate dehydration, ORS is given at about 50–100 mL/kg over 4 hours; at the upper 100 mL/kg for an 8-kg child, that equals 800 mL, plus extra for each vomit or stool.",
+  "xa": "كمية ORS = تقريباً 100 مل/كجم × 8 كجم = 800 مل خلال 4 ساعات."
+ },
+ "20116": {
+  "q": "What is the appropriate tool for assessing consciousness level in pediatric patients?",
+  "o": [
+   "Adult Glasgow Coma Scale",
+   "Pediatric Glasgow Coma Scale",
+   "AVPU scale only",
+   "Richmond Agitation-Sedation Scale"
+  ],
+  "x": "The Pediatric Glasgow Coma Scale modifies verbal and motor responses for preverbal children, making it the appropriate tool; the adult GCS relies on speech young children lack.",
+  "xa": "لتقييم الوعي عند الأطفال نستخدم Pediatric Glasgow Coma Scale."
+ },
+ "20117": {
+  "x": "Weighing diapers before and after voiding (1 g ≈ 1 mL) gives an accurate, non-invasive urine output measurement; a Foley adds infection risk and counting diapers is imprecise.",
+  "xa": "نقيس بول الرضيع بوزن الحفاض قبل وبعد (1 جم = 1 مل)."
+ },
+ "20118": {
+  "x": "Demonstration followed by return demonstration lets the adolescent practice the skill and the nurse verify correct technique, which is best for psychomotor learning.",
+  "xa": "أفضل طريقة لتعليم حقن الأنسولين: عرض عملي ثم إعادة العرض من المراهقة."
+ },
+ "20119": {
+  "x": "Breastfeeding should continue during dehydration and diarrhea because breast milk is easily digested, provides fluid and antibodies, and supports recovery alongside ORS.",
+  "xa": "استمري بالرضاعة الطبيعية مع الجفاف والإسهال."
+ },
+ "20120": {
+  "x": "After a lumbar puncture an infant is placed side-lying (or flat) to prevent aspiration and allow observation of the puncture site for leakage.",
+  "xa": "بعد البزل القطني يوضع الرضيع على جنبه."
+ },
+ "20121": {
+  "x": "The vastus lateralis is the preferred IM site in infants because it is large and well developed and free of major nerves; the deltoid is too small and the dorsogluteal risks sciatic injury.",
+  "xa": "أفضل مكان للحقن العضلي عند الرضيع: Vastus lateralis في الفخذ."
+ },
+ "20122": {
+  "x": "Escherichia coli from the bowel causes most pediatric urinary tract infections.",
+  "xa": "أشهر سبب لالتهاب المسالك البولية عند الأطفال E. coli."
+ },
+ "20124": {
+  "o": [
+   "1 inch (2.5 cm)",
+   "1.5 inches (4 cm)",
+   "2 inches (5 cm)",
+   "0.5 inch (1 cm)"
+  ],
+  "x": "Infant chest compressions should be at least one-third of the chest depth, about 1.5 inches (4 cm); 2 inches (5 cm) is for children.",
+  "xa": "عمق الضغط في إنعاش الرضيع حوالي 1.5 إنش (4 سم)."
+ },
+ "20127": {
+  "x": "In children under 3, the ear canal points upward, so the pinna is pulled down and back to straighten it; up and back is for older children and adults.",
+  "xa": "قطرة الأذن لأقل من 3 سنوات: اسحبي صيوان الأذن للأسفل وللخلف."
+ },
+ "20130": {
+  "x": "Severe dehydration risks shock, so rapid IV access and isotonic fluid boluses come first; oral fluids are for mild to moderate dehydration.",
+  "xa": "الجفاف الشديد: أول إجراء تركيب كانيولا وريدية وإعطاء سوائل IV."
+ },
+ "20132": {
+  "x": "Brain inflammation in encephalitis can rapidly raise intracranial pressure, so close neurologic monitoring and early intervention for increased ICP is the main nursing focus.",
+  "xa": "أهم شيء في Encephalitis مراقبة وعلاج ارتفاع ضغط الدماغ ICP بسرعة."
+ },
+ "20134": {
+  "x": "Each suction pass in an infant should last no more than about 5 seconds to prevent hypoxia, bradycardia, and mucosal trauma.",
+  "xa": "مدة الشفط للرضيع لا تزيد عن 5 ثواني."
+ },
+ "20137": {
+  "x": "Prerenal failure from severe dehydration (e.g., gastroenteritis) is the most common cause of acute renal failure in children because reduced perfusion drops kidney filtration.",
+  "xa": "أشهر سبب للفشل الكلوي الحاد عند الأطفال الجفاف الشديد."
+ },
+ "20138": {
+  "x": "Clubbing results from long-standing tissue hypoxia, such as in cyanotic heart disease or cystic fibrosis; acute infection and dehydration do not cause it.",
+  "xa": "تعجر الأصابع (Clubbing) سببه نقص أكسجين مزمن في الأنسجة."
+ },
+ "20139": {
+  "x": "Taking folic acid before conception and in early pregnancy markedly reduces neural tube defects such as spina bifida.",
+  "xa": "حمض الفوليك (Folic acid) يقي من Spina bifida."
+ },
+ "20141": {
+  "q": "What is the most important advice for a mother during discharge of a child with nephrotic syndrome?",
+  "o": [
+   "Complete the full course of corticosteroids",
+   "Increase fluid intake",
+   "Avoid all physical activity",
+   "Stop all medications"
+  ],
+  "x": "Corticosteroids are the main treatment for nephrotic syndrome and must be taken and tapered exactly as prescribed; stopping suddenly risks relapse and adrenal crisis.",
+  "xa": "أهم نصيحة: إكمال كورس الكورتيزون كاملاً وعدم إيقافه فجأة."
+ },
+ "20189": {
+  "x": "Hypercyanotic (Tet) spells, sudden episodes of deep cyanosis and breathlessness relieved by knee-chest position, are the hallmark of Tetralogy of Fallot.",
+  "xa": "أهم علامة في Tetralogy of Fallot نوبات الزرقة (Tet spells)."
+ },
+ "20190": {
+  "q": "What is the name of the instrument used for hearing examination?",
+  "o": [
+   "Otoscope",
+   "Tuning fork",
+   "Stethoscope",
+   "Audiometer"
+  ],
+  "x": "A tuning fork is used at the bedside for Weber and Rinne hearing tests; an otoscope views the ear canal and drum, and audiometry is a formal test done by specialists.",
+  "xa": "الشوكة الرنانة (Tuning fork) تستخدم لفحص السمع."
+ },
+ "20191": {
+  "x": "A 2-year-old normally breathes about 24–40 breaths/min, so 25 is within range; 10–15 is too slow for a toddler.",
+  "xa": "معدل التنفس الطبيعي لطفل عمره سنتين حوالي 24–40 بالدقيقة."
+ },
+ "20192": {
+  "o": [
+   "12–16 kg",
+   "8–10 kg",
+   "20–25 kg",
+   "25–30 kg"
+  ],
+  "x": "Children aged about 2.5–4 years usually weigh roughly 12–16 kg, based on gaining about 2 kg per year after age 2.",
+  "xa": "وزن الطفل من 2.5 إلى 4 سنوات تقريباً 12–16 كجم."
+ },
+ "20193": {
+  "x": "Toddlers (1–3 years) usually weigh about 9–15 kg, so the widest range listed that covers the toddler years is the intended answer.",
+  "xa": "وزن الطفل في مرحلة Toddler تقريباً بين 9 و15 كجم."
+ },
+ "20194": {
+  "x": "Excess CSF in hydrocephalus raises intracranial pressure, so the priority is monitoring for increased ICP signs such as bulging fontanel, increasing head size, irritability, and high-pitched cry.",
+  "xa": "الأولوية في Hydrocephalus مراقبة علامات ارتفاع ضغط الدماغ ICP."
+ },
+ "20195": {
+  "x": "Toddlers are mobile and curious but lack judgment, so injury prevention is the priority while supporting their need for autonomy; industry and identity belong to older ages.",
+  "xa": "أولوية الطفل الصغير (Toddler) السلامة من الإصابات مع دعم الاستقلالية."
+ },
+ "20196": {
+  "q": "What is the recommended duration for suctioning in a child?",
+  "o": [
+   "Less than 5 seconds",
+   "Less than 10 seconds",
+   "Less than 30 seconds",
+   "Less than 40 seconds"
+  ],
+  "x": "Each suction pass in a child should be under 10 seconds to avoid hypoxia and vagal bradycardia.",
+  "xa": "مدة الشفط للطفل أقل من 10 ثواني."
+ },
+ "20197": {
+  "x": "Suctioning a child should last less than 10 seconds per pass to limit oxygen loss and airway trauma.",
+  "xa": "الشفط عند الأطفال أقل من 10 ثواني."
+ },
+ "20198": {
+  "x": "Limiting each suction pass to under 10 seconds in children prevents hypoxemia and bradycardia.",
+  "xa": "لا تزيد مدة الشفط للطفل عن 10 ثواني."
+ },
+ "20199": {
+  "x": "MMR is given at 12 months in the Saudi schedule; BCG is given at birth and HPV in adolescence.",
+  "xa": "لقاح MMR يعطى عند عمر 12 شهر."
+ },
+ "20202": {
+  "x": "Supine sleeping in a crib free of pillows, toys, and loose bedding is the safest way to prevent SIDS.",
+  "xa": "أسلم وضعية للوقاية من SIDS: على الظهر وبدون أغراض في السرير."
+ },
+ "20203": {
+  "x": "Keeping crib or bed rails up prevents falls, a leading cause of injury in hospitalized children, making it the safety priority.",
+  "xa": "أولوية السلامة للأطفال: رفع حواجز السرير لمنع السقوط."
+ },
+ "20204": {
+  "a": 1,
+  "x": "Suctioning in an infant should be limited to about 5 seconds per pass because infants desaturate and become bradycardic quickly; 10 seconds is the limit for older children.",
+  "xa": "مدة الشفط للرضيع حوالي 5 ثواني فقط."
+ },
+ "20206": {
+  "x": "For a child having sedation to repair a wound, unknown tetanus immunization status must be reported so prophylaxis can be ordered; anxiety and crying are expected and 6 hours of fasting meets NPO rules.",
+  "xa": "عدم معرفة حالة تطعيم الكزاز (Tetanus) لازم يُبلّغ عنه قبل الإجراء."
+ },
+ "20207": {
+  "x": "RSV spreads mainly by direct contact with secretions and contaminated surfaces, so contact precautions are required.",
+  "xa": "عزل RSV هو Contact."
+ },
+ "20209": {
+  "o": [
+   "Radial artery",
+   "Brachial artery",
+   "Carotid artery",
+   "Femoral artery"
+  ],
+  "x": "In infants the brachial pulse is the most accessible peripheral site and is used in emergencies; the short neck makes the carotid hard to palpate and the radial is too small.",
+  "xa": "نبض الرضيع نقيسه من الشريان العضدي (Brachial)."
+ },
+ "20211": {
+  "q": "When developing a plan of care for a hospitalized child, nurse Mica knows that children in which age group are most likely to view illness as a punishment for misdeeds?",
+  "x": "Preschoolers think magically and egocentrically, so they often believe illness or hospitalization is a punishment for something they did wrong.",
+  "xa": "طفل ما قبل المدرسة (Preschool) يعتقد أن المرض عقاب له."
+ },
+ "20212": {
+  "o": [
+   "Enter quickly and begin procedures immediately",
+   "Approach calmly, introduce yourself, and explain procedures in simple terms",
+   "Avoid eye contact to reduce anxiety",
+   "Bring multiple staff members for restraint"
+  ],
+  "x": "A frightened child is best approached calmly with an introduction and simple, honest explanations to build trust; rushing in or bringing many staff increases fear.",
+  "xa": "ادخلي بهدوء، عرّفي بنفسك واشرحي للطفل بكلمات بسيطة."
+ },
+ "20213": {
+  "x": "In young children (under 3) the ear canal curves upward, so pulling the pinna down and back straightens it for otoscopic examination.",
+  "xa": "لفحص أذن الطفل الصغير: اسحبي الصيوان للأسفل وللخلف."
+ },
+ "20215": {
+  "x": "ORS works through the SGLT1 sodium-glucose cotransporter, which absorbs sodium with glucose and draws water along, a pathway that remains intact during diarrhea.",
+  "xa": "ORS يعتمد على ناقل الصوديوم والجلوكوز (SGLT1) لامتصاص الماء."
+ },
+ "20217": {
+  "x": "Infants must be protected from bright flashes or lights that can harm their eyes and need head and neck support; they should never be left unattended.",
+  "xa": "احمي عيون الرضيع من الضوء القوي وادعمي رأسه ورقبته."
+ },
+ "20219": {
+  "x": "Sorting shaped objects requires precise hand and finger movement, building fine motor skills; jumping rope and riding a tricycle develop gross motor skills.",
+  "xa": "فرز الأشكال ينمي المهارات الحركية الدقيقة (Fine motor)."
+ },
+ "20220": {
+  "x": "When developmentally ready, the child should be the main learner for insulin administration to promote self-management, with parents also taught and supporting.",
+  "xa": "تعليم الأنسولين يوجه للطفل نفسه إذا كان عمره يسمح، مع الأهل."
+ },
+ "20221": {
+  "a": 0,
+  "x": "The radial artery is the preferred site for arterial blood gas sampling in infants and children because it is accessible and has collateral flow; heel sticks give capillary, not arterial, samples.",
+  "xa": "غازات الدم الشرياني ABG عند الرضيع تؤخذ من الشريان الكعبري (Radial)."
+ },
+ "20222": {
+  "x": "PKU screening uses capillary blood from a heel stick spotted on filter paper, collected after the baby has fed for 24–48 hours.",
+  "xa": "فحص PKU يؤخذ بوخز الكعب (Heel stick)."
+ },
+ "20223": {
+  "x": "Animal dander is a common asthma trigger, so avoiding pets helps prevent attacks; children with controlled asthma should stay physically active rather than avoid all exercise.",
+  "xa": "طفل الربو يتجنب الحيوانات لأنها من محفزات النوبة."
+ },
+ "20224": {
+  "x": "Breast milk contains little vitamin D, so exclusively breastfed infants without a 400 IU daily supplement are at greatest risk for deficiency and rickets.",
+  "xa": "الرضيع على رضاعة طبيعية فقط بدون مكمل فيتامين D أكثر عرضة للنقص."
+ },
+ "20225": {
+  "x": "In thalassemia major, severe anemia drives massive bone marrow expansion that deforms facial and skull bones (frontal bossing, maxillary prominence) and thins long bones.",
+  "xa": "Thalassemia major تسبب تشوهات في العظام بسبب تمدد نخاع العظم."
+ },
+ "20226": {
+  "x": "Severe dehydration causes prerenal failure through poor kidney perfusion and is the leading cause of acute renal failure in children.",
+  "xa": "الجفاف الشديد أشهر سبب للفشل الكلوي الحاد عند الأطفال."
+ },
+ "20227": {
+  "x": "Elevated maternal serum alpha-fetoprotein (AFP) plus a detailed ultrasound are used to detect neural tube defects like spina bifida before birth.",
+  "xa": "نكشف Spina bifida قبل الولادة بتحليل AFP والسونار."
+ },
+ "20229": {
+  "x": "Markedly reduced urine output (oliguria) reflects significant fluid loss and poor kidney perfusion, indicating severe dehydration more reliably than dry lips or irritability.",
+  "xa": "قلة البول من أهم علامات الجفاف الشديد."
+ },
+ "20230": {
+  "x": "Capillary refill over 3 seconds indicates poor perfusion from dehydration; moist mucosa, tears, and normal urine output are signs of adequate hydration.",
+  "xa": "إعادة امتلاء الشعيرات أكثر من 3 ثواني علامة جفاف."
+ },
+ "20231": {
+  "x": "Kwashiorkor is protein deficiency with adequate calories, causing edema, a distended abdomen, and reddish or sparse hair; marasmus shows severe wasting without edema.",
+  "xa": "Kwashiorkor يتميز بالوذمة (Edema) وتغير لون الشعر للأحمر."
+ },
+ "20232": {
+  "x": "The BRAT foods (bananas, rice, applesauce, toast) are bland and binding, while fiber, fried, and dairy foods can worsen diarrhea; current guidance favors early return to a normal diet.",
+  "xa": "أطعمة BRAT (موز، رز، تفاح، توست) تساعد في الإسهال."
+ },
+ "20233": {
+  "x": "Coughing, choking, and cyanosis (e.g., with feeding in tracheoesophageal fistula) signal acute airway compromise, so this infant is assessed first.",
+  "xa": "الرضيع اللي عنده كحة واختناق وزرقة له الأولوية لأن المشكلة في مجرى الهواء."
+ },
+ "20234": {
+  "x": "Group B streptococcus colonizes the maternal vagina and can be transmitted during birth, causing neonatal sepsis, so mothers are screened at 35–37 weeks.",
+  "xa": "Group B strep تنتقل من مهبل الأم للطفل أثناء الولادة."
+ },
+ "20235": {
+  "x": "Routine vaccines (e.g., pneumococcal, Hib, meningococcal) prevent the infections that most often lead to sepsis in children.",
+  "xa": "التطعيمات الروتينية تقي الأطفال من الإنتان (Sepsis)."
+ },
+ "20236": {
+  "x": "Structured physical activities give children with ADHD a positive outlet for excess energy and help focus; isolation or restriction worsens behavior and self-esteem.",
+  "xa": "طفل ADHD نشجعه على أنشطة بدنية منظمة لتفريغ طاقته."
+ },
+ "20237": {
+  "x": "Breast milk contains antibodies (especially IgA) and immune factors that protect the infant from infection; reduced bleeding is a maternal benefit.",
+  "xa": "الرضاعة الطبيعية تزيد مناعة الطفل."
+ },
+ "20239": {
+  "x": "Sunken eyes reflect fluid loss and are a classic dehydration sign; moist mucosa and normal urine output indicate good hydration, and dehydration causes weight loss.",
+  "xa": "العيون الغائرة علامة جفاف عند الطفل."
+ },
+ "20240": {
+  "x": "Low self-esteem is an emotional effect of neglect; delayed motor skills, recurrent infections, and poor nutrition are physical or developmental effects.",
+  "xa": "ضعف الثقة بالنفس أثر نفسي لإهمال الطفل."
+ },
+ "20241": {
+  "x": "Supine sleep in a crib with no pillows, toys, or loose bedding is the best SIDS prevention; co-sleeping, prone, and side sleeping increase risk.",
+  "xa": "أفضل وقاية من SIDS النوم على الظهر بسرير خالي من الأغراض."
+ },
+ "20242": {
+  "a": 0,
+  "o": [
+   "0, 2, 4, 6 months",
+   "0, 4, 6 months",
+   "0, 1, 6 months",
+   "1, 3, 6 months"
+  ],
+  "x": "In the Saudi immunization schedule, hepatitis B vaccine is given at birth and then at 2, 4, and 6 months (later doses within combination vaccines).",
+  "xa": "لقاح Hepatitis B في السعودية: عند الولادة ثم 2 و4 و6 شهور."
+ },
+ "20243": {
+  "x": "Right-to-left shunting of unoxygenated blood in Tetralogy of Fallot makes cyanosis its key clinical manifestation.",
+  "xa": "الزرقة (Cyanosis) أهم علامة في Tetralogy of Fallot."
+ }
+}
