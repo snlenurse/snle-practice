@@ -1,0 +1,408 @@
+{
+ "6550": {
+  "x": "Malaria is constantly present in parts of Africa, Asia and South America, so it is endemic; epidemic means a sudden rise above expected levels and pandemic means a worldwide spread.",
+  "xa": "الملاريا موجودة باستمرار في مناطق معينة، لذلك تعتبر مستوطنة (Endemic)."
+ },
+ "6551": {
+  "x": "Malaria is constantly present in parts of Africa, Asia and South America, so it is endemic; epidemic means a sudden rise above expected levels and pandemic means a worldwide spread.",
+  "xa": "الملاريا موجودة باستمرار في مناطق معينة، لذلك تعتبر مستوطنة (Endemic)."
+ },
+ "6552": {
+  "x": "Malaria is constantly present in parts of Africa, Asia and South America, so it is endemic; epidemic means a sudden rise above expected levels and pandemic means a worldwide spread.",
+  "xa": "الملاريا موجودة باستمرار في مناطق معينة، لذلك تعتبر مستوطنة (Endemic)."
+ },
+ "6553": {
+  "x": "A disease that is constantly present in a geographic area with ongoing cases every year is endemic, as malaria is in Africa.",
+  "xa": "الملاريا موجودة باستمرار في مناطق معينة، لذلك تعتبر مستوطنة (Endemic)."
+ },
+ "6554": {
+  "q": "Malaria is distributed in Asia, Africa, and South America, killing millions of people yearly. According to geographic distribution, malaria is classified as:",
+  "x": "Malaria is constantly present in parts of Africa, Asia and South America, so it is endemic; epidemic means a sudden rise above expected levels and pandemic means a worldwide spread.",
+  "xa": "الملاريا موجودة باستمرار في مناطق معينة، لذلك تعتبر مستوطنة (Endemic)."
+ },
+ "6555": {
+  "a": 2,
+  "x": "When a disease spreads across multiple countries or continents causing many deaths, it is classified as a pandemic; an epidemic is limited to one community or region.",
+  "xa": "انتشار المرض في عدة دول يسمى جائحة (Pandemic)."
+ },
+ "6556": {
+  "o": [
+   "Endemic",
+   "Epidemic",
+   "Pandemic",
+   "Outbreak"
+  ],
+  "a": 0,
+  "x": "Malaria is constantly present in parts of Africa, Asia and South America, so it is endemic; epidemic means a sudden rise above expected levels and pandemic means a worldwide spread.",
+  "xa": "الملاريا موجودة باستمرار في مناطق معينة، لذلك تعتبر مستوطنة (Endemic)."
+ },
+ "6557": {
+  "a": 1,
+  "x": "Malaria transmission is continuously present across large areas of the Americas, Africa and Asia, so it is endemic in those regions rather than a sudden epidemic or outbreak.",
+  "xa": "الملاريا موجودة باستمرار في مناطق معينة، لذلك تعتبر مستوطنة (Endemic)."
+ },
+ "6558": {
+  "x": "Hajj vaccination (e.g., meningococcal ACWY) is given to healthy people before exposure to prevent disease from occurring, which is primary prevention; secondary is screening/early detection and tertiary is rehabilitation.",
+  "xa": "لقاح الحج يُعطى قبل حدوث المرض، فهو وقاية أولية (Primary prevention)."
+ },
+ "6559": {
+  "x": "Hajj vaccination (e.g., meningococcal ACWY) is given to healthy people before exposure to prevent disease from occurring, which is primary prevention; secondary is screening/early detection and tertiary is rehabilitation.",
+  "xa": "لقاح الحج يُعطى قبل حدوث المرض، فهو وقاية أولية (Primary prevention)."
+ },
+ "6560": {
+  "x": "Meningitis cases rising suddenly among pilgrims during Hajj, above the expected level, is an epidemic.",
+  "xa": "انتشار التهاب السحايا فجأة أثناء الحج يعتبر وباء (Epidemic)."
+ },
+ "6561": {
+  "o": [
+   "Endemic",
+   "Pandemic",
+   "Epidemic",
+   "Sporadic"
+  ],
+  "a": 2,
+  "x": "Meningitis cases rising suddenly among pilgrims during Hajj, above the expected level, is an epidemic.",
+  "xa": "انتشار التهاب السحايا فجأة أثناء الحج يعتبر وباء (Epidemic)."
+ },
+ "6562": {
+  "q": "Where should the rescuer place the hands to perform chest compressions during adult CPR?",
+  "o": [
+   "Lower half of the sternum",
+   "Abdomen",
+   "Left side of the chest",
+   "Back"
+  ],
+  "a": 0,
+  "x": "Adult chest compressions are performed with the heel of the hand on the lower half of the sternum, in the center of the chest.",
+  "xa": "الضغطات في الإنعاش تكون على النصف السفلي من عظمة القص (Sternum)."
+ },
+ "6563": {
+  "q": "Mrs. Ahmed attends a local screening for hypertension offered by the MOH. The community health nurse determines that Mrs. Ahmed has high blood pressure. Discovering hypertension at such a screening is considered:",
+  "x": "Screening finds disease early in people without symptoms so treatment can start, which is secondary prevention.",
+  "xa": "الفحص المبكر لاكتشاف الضغط يعتبر وقاية ثانوية (Secondary prevention)."
+ },
+ "6564": {
+  "x": "Teaching students about asthma is the nurse acting in the educator role; 'school nurse' describes the work setting, not the role being performed.",
+  "xa": "التمريض عندما يعلّم الطلاب عن الربو يكون في دور المثقف الصحي (Educator)."
+ },
+ "6565": {
+  "o": [
+   "Endemic",
+   "Epidemic",
+   "Pandemic",
+   "Sporadic"
+  ],
+  "a": 1,
+  "x": "Obesity in Saudi Arabia has risen far above previously expected levels, which fits the definition of an epidemic.",
+  "xa": "زيادة السمنة فوق المعدل المتوقع في السعودية تعتبر وباء (Epidemic)."
+ },
+ "6567": {
+  "x": "Obesity in Saudi Arabia has risen far above previously expected levels, which fits the definition of an epidemic.",
+  "xa": "زيادة السمنة فوق المعدل المتوقع في السعودية تعتبر وباء (Epidemic)."
+ },
+ "6569": {
+  "x": "Occupational therapy after a stroke aims to restore function and limit disability, which is tertiary prevention.",
+  "xa": "العلاج الوظيفي بعد الجلطة الدماغية وقاية ثالثية (Tertiary prevention)."
+ },
+ "6570": {
+  "x": "Collaborating with community partners to improve access to health services and exercise facilities addresses the root barriers, unlike passive advice or pamphlets alone.",
+  "xa": "الأفضل التعاون مع المجتمع لتوفير الخدمات وأماكن الرياضة لكبار السن."
+ },
+ "6572": {
+  "x": "The meningococcal vaccine is mandatory for Hajj pilgrims and, given before exposure, is primary prevention.",
+  "xa": "لقاح السحايا (Meningococcal) إلزامي للحج وهو وقاية أولية."
+ },
+ "6573": {
+  "o": [
+   "Avoiding sun exposure during peak hours",
+   "Using sunscreen regularly",
+   "Regular skin self-examination",
+   "Seeking shade when outdoors"
+  ],
+  "a": 2,
+  "x": "Sun avoidance, sunscreen and shade prevent skin cancer from developing (primary), while skin self-examination detects it early, which is secondary prevention.",
+  "xa": "الفحص الذاتي للجلد وقاية ثانوية، أما واقي الشمس والظل فوقاية أولية."
+ },
+ "6574": {
+  "o": [
+   "Mass BCG vaccination",
+   "Education",
+   "Screening and early treatment of cases",
+   "Isolation"
+  ],
+  "a": 2,
+  "x": "With a low TB incidence, the most effective strategy is screening and early case detection with prompt treatment; mass BCG gives limited protection against adult transmission.",
+  "xa": "أفضل طريقة لتقليل السل في المجتمع هي الكشف المبكر (Screening) وعلاج الحالات بسرعة."
+ },
+ "6575": {
+  "x": "Immunizing students according to national guidelines prevents many infectious diseases outright and has the greatest impact; handwashing and cough etiquette help but are less effective.",
+  "xa": "تطعيم الطلاب حسب الجدول الوطني له أكبر أثر في تقليل الأمراض المعدية."
+ },
+ "6576": {
+  "x": "Hajj vaccination (e.g., meningococcal ACWY) is given to healthy people before exposure to prevent disease from occurring, which is primary prevention; secondary is screening/early detection and tertiary is rehabilitation.",
+  "xa": "لقاح الحج يُعطى قبل حدوث المرض، فهو وقاية أولية (Primary prevention)."
+ },
+ "6577": {
+  "x": "Hajj vaccination (e.g., meningococcal ACWY) is given to healthy people before exposure to prevent disease from occurring, which is primary prevention; secondary is screening/early detection and tertiary is rehabilitation.",
+  "xa": "لقاح الحج يُعطى قبل حدوث المرض، فهو وقاية أولية (Primary prevention)."
+ },
+ "6578": {
+  "x": "Hajj vaccination (e.g., meningococcal ACWY) is given to healthy people before exposure to prevent disease from occurring, which is primary prevention; secondary is screening/early detection and tertiary is rehabilitation.",
+  "xa": "لقاح الحج يُعطى قبل حدوث المرض، فهو وقاية أولية (Primary prevention)."
+ },
+ "6579": {
+  "a": 0,
+  "x": "Hajj vaccination (e.g., meningococcal ACWY) is given to healthy people before exposure to prevent disease from occurring, which is primary prevention; secondary is screening/early detection and tertiary is rehabilitation.",
+  "xa": "لقاح الحج يُعطى قبل حدوث المرض، فهو وقاية أولية (Primary prevention)."
+ },
+ "6580": {
+  "x": "Saudi Arabia's low TB rate is mainly due to screening programs with early detection and directly observed treatment, which stop transmission.",
+  "xa": "أفضل طريقة لتقليل السل في المجتمع هي الكشف المبكر (Screening) وعلاج الحالات بسرعة."
+ },
+ "6582": {
+  "x": "A sudden rise in obesity cases above the expected level within one country is an epidemic, not a worldwide pandemic.",
+  "xa": "زيادة السمنة فوق المعدل المتوقع في السعودية تعتبر وباء (Epidemic)."
+ },
+ "6583": {
+  "x": "Secondary prevention focuses on detection; surveillance to identify endemic areas and cases allows early diagnosis and treatment, while spraying and prophylaxis are primary measures and there is no malaria mass vaccine.",
+  "xa": "الوقاية الثانوية للملاريا تعتمد على الكشف وتحديد المناطق الموبوءة (Endemic)."
+ },
+ "6584": {
+  "x": "When most of a population is immune, transmission is interrupted and unvaccinated people are indirectly protected; this is herd immunity.",
+  "xa": "حماية غير المطعمين بسبب مناعة أغلب المجتمع تسمى مناعة القطيع (Herd immunity)."
+ },
+ "6585": {
+  "x": "Obesity in Saudi Arabia has risen far above previously expected levels, which fits the definition of an epidemic.",
+  "xa": "زيادة السمنة فوق المعدل المتوقع في السعودية تعتبر وباء (Epidemic)."
+ },
+ "6589": {
+  "q": "A nursing student is reviewing anatomy during a neurology rotation. The instructor asks about the brain structure responsible for coordinating movement and maintaining equilibrium. Which structure is responsible for balance?",
+  "x": "The cerebellum coordinates voluntary movement, posture and balance; the medulla controls vital functions and the hypothalamus regulates temperature and hormones.",
+  "xa": "المخيخ (Cerebellum) مسؤول عن التوازن وتنسيق الحركة."
+ },
+ "6590": {
+  "x": "Teaching healthy lifestyles to healthy children prevents disease before it starts, which is primary prevention (health promotion).",
+  "xa": "تعليم الأطفال نمط حياة صحي وقاية أولية (Primary prevention)."
+ },
+ "6592": {
+  "x": "Hajj vaccination (e.g., meningococcal ACWY) is given to healthy people before exposure to prevent disease from occurring, which is primary prevention; secondary is screening/early detection and tertiary is rehabilitation.",
+  "xa": "لقاح الحج يُعطى قبل حدوث المرض، فهو وقاية أولية (Primary prevention)."
+ },
+ "6593": {
+  "x": "Sharing real recovery and community integration stories reduces stigma more effectively than statistics alone or avoiding the topic.",
+  "xa": "مشاركة قصص التعافي الناجحة تقلل وصمة المرض النفسي في المجتمع."
+ },
+ "6595": {
+  "x": "Hajj vaccination (e.g., meningococcal ACWY) is given to healthy people before exposure to prevent disease from occurring, which is primary prevention; secondary is screening/early detection and tertiary is rehabilitation.",
+  "xa": "لقاح الحج يُعطى قبل حدوث المرض، فهو وقاية أولية (Primary prevention)."
+ },
+ "6596": {
+  "o": [
+   "Standard precautions only",
+   "Protective environment",
+   "Airborne",
+   "Droplet"
+  ],
+  "a": 3,
+  "x": "Influenza spreads by large respiratory droplets, so droplet precautions (surgical mask within close range) are used in addition to standard precautions.",
+  "xa": "الإنفلونزا تحتاج عزل رذاذي (Droplet precautions)."
+ },
+ "6598": {
+  "x": "Hajj health preparation mainly aims to prevent infectious diseases among crowds through required vaccines and hygiene measures.",
+  "xa": "هدف التحضير الصحي للحج هو منع الأمراض المعدية بالتطعيم والنظافة."
+ },
+ "6599": {
+  "x": "Hajj vaccination (e.g., meningococcal ACWY) is given to healthy people before exposure to prevent disease from occurring, which is primary prevention; secondary is screening/early detection and tertiary is rehabilitation.",
+  "xa": "لقاح الحج يُعطى قبل حدوث المرض، فهو وقاية أولية (Primary prevention)."
+ },
+ "6601": {
+  "x": "Obesity in Saudi Arabia has risen far above previously expected levels, which fits the definition of an epidemic.",
+  "xa": "زيادة السمنة فوق المعدل المتوقع في السعودية تعتبر وباء (Epidemic)."
+ },
+ "6602": {
+  "x": "A disease that spreads from a town to cities and then to wide areas, killing millions, has crossed regions and countries, which is a pandemic.",
+  "xa": "المرض الذي ينتشر في مناطق ودول كثيرة يسمى جائحة (Pandemic)."
+ },
+ "6603": {
+  "x": "TB is best controlled in the community by screening and early case detection with prompt treatment, which breaks the chain of transmission.",
+  "xa": "أفضل طريقة لتقليل السل في المجتمع هي الكشف المبكر (Screening) وعلاج الحالات بسرعة."
+ },
+ "6604": {
+  "x": "BCG vaccination of high-risk infants protects against severe childhood TB; annual X-rays for all adults, masks everywhere or travel bans are not recommended.",
+  "xa": "لقاح السل (BCG) للرضع المعرضين للخطر يقلل حالات السل."
+ },
+ "6606": {
+  "x": "A TB rate per 100,000 population is a prevalence figure, which is an epidemiological statistic; it is not a mortality or attack rate.",
+  "xa": "معدل السل لكل 100,000 شخص هو إحصائية وبائية (Epidemiological statistic)."
+ },
+ "6607": {
+  "x": "Hajj vaccination (e.g., meningococcal ACWY) is given to healthy people before exposure to prevent disease from occurring, which is primary prevention; secondary is screening/early detection and tertiary is rehabilitation.",
+  "xa": "لقاح الحج يُعطى قبل حدوث المرض، فهو وقاية أولية (Primary prevention)."
+ },
+ "6610": {
+  "o": [
+   "Prone position",
+   "Side position",
+   "Supine (on the back)",
+   "Any comfortable position"
+  ],
+  "a": 2,
+  "x": "Infants should be placed supine (on the back) for every sleep to reduce the risk of SIDS; prone and side positions increase the risk.",
+  "xa": "نوم الرضيع على ظهره (Supine) يقلل خطر متلازمة موت الرضع المفاجئ (SIDS)."
+ },
+ "6611": {
+  "x": "TB is best controlled in the community by screening and early case detection with prompt treatment, which breaks the chain of transmission.",
+  "xa": "أفضل طريقة لتقليل السل في المجتمع هي الكشف المبكر (Screening) وعلاج الحالات بسرعة."
+ },
+ "6612": {
+  "x": "TB is best controlled in the community by screening and early case detection with prompt treatment, which breaks the chain of transmission.",
+  "xa": "أفضل طريقة لتقليل السل في المجتمع هي الكشف المبكر (Screening) وعلاج الحالات بسرعة."
+ },
+ "6613": {
+  "x": "TB is best controlled in the community by screening and early case detection with prompt treatment, which breaks the chain of transmission.",
+  "xa": "أفضل طريقة لتقليل السل في المجتمع هي الكشف المبكر (Screening) وعلاج الحالات بسرعة."
+ },
+ "6615": {
+  "x": "A sudden rise of infection among crowds in Mecca (e.g., during Hajj) above the expected level is an epidemic.",
+  "xa": "انتشار العدوى فجأة في مكة يعتبر وباء (Epidemic)."
+ },
+ "6616": {
+  "o": [
+   "Screening",
+   "Mass BCG vaccination",
+   "Improve ventilation in public places",
+   "Isolation of patients"
+  ],
+  "a": 0,
+  "x": "TB is best controlled in the community by screening and early case detection with prompt treatment, which breaks the chain of transmission.",
+  "xa": "أفضل طريقة لتقليل السل في المجتمع هي الكشف المبكر (Screening) وعلاج الحالات بسرعة."
+ },
+ "6617": {
+  "x": "TB is best controlled in the community by screening and early case detection with prompt treatment, which breaks the chain of transmission.",
+  "xa": "أفضل طريقة لتقليل السل في المجتمع هي الكشف المبكر (Screening) وعلاج الحالات بسرعة."
+ },
+ "6618": {
+  "x": "BCG vaccination is the primary preventive measure against TB, especially severe forms in children; antibiotics treat disease and steroids worsen it.",
+  "xa": "لقاح السل هو BCG وهو وقاية أولية."
+ },
+ "6620": {
+  "x": "Community health nurses rely mostly on strong communication and interpersonal skills to build trust and engage individuals, families and groups.",
+  "xa": "أهم صفة لممرض صحة المجتمع هي مهارات التواصل."
+ },
+ "6622": {
+  "x": "BCG vaccine prevents TB before infection, so it is the primary prevention method; isolation and antibiotics are used once disease exists.",
+  "xa": "الوقاية الأولية من السل هي لقاح BCG."
+ },
+ "6623": {
+  "a": 3,
+  "x": "Disease surveillance is ongoing data collection that both measures the occurrence of known diseases and detects new or unusual disease patterns and outbreaks; it does not treat individuals.",
+  "xa": "الترصد الوبائي (Surveillance) يقيس الأمراض المعروفة ويكشف الأنماط الجديدة."
+ },
+ "6624": {
+  "o": [
+   "Supine",
+   "Upright (sitting)",
+   "Side-lying",
+   "Prone"
+  ],
+  "a": 1,
+  "x": "Infants with cleft lip and palate are fed in an upright position to reduce nasal regurgitation and aspiration.",
+  "xa": "رضيع الشفة والحلق المشقوق يُرضع وهو جالس بوضع مستقيم (Upright)."
+ },
+ "6625": {
+  "x": "Hajj vaccination (e.g., meningococcal ACWY) is given to healthy people before exposure to prevent disease from occurring, which is primary prevention; secondary is screening/early detection and tertiary is rehabilitation.",
+  "xa": "لقاح الحج يُعطى قبل حدوث المرض، فهو وقاية أولية (Primary prevention)."
+ },
+ "6627": {
+  "a": 0,
+  "x": "Vaccinating nurses protects them before any exposure, so it is primary prevention.",
+  "xa": "تطعيم الممرضين وقاية أولية (Primary prevention)."
+ },
+ "6629": {
+  "x": "Among these options, a BCG vaccination program reduces TB, especially in children; isolating all contacts or quarantine is impractical and treating only symptomatic cases misses latent infection.",
+  "xa": "برنامج لقاح BCG يقلل حالات السل في المجتمع."
+ },
+ "6630": {
+  "x": "Community health education campaigns improve understanding and acceptance of childhood vaccines; excluding children from school is punitive, and posters or social media alone are less effective.",
+  "xa": "حملات التثقيف الصحي في المجتمع تزيد التزام الأهل بتطعيم الأطفال."
+ },
+ "6631": {
+  "x": "Requiring proof of vaccination before school enrollment is the most effective strategy for raising childhood vaccination rates; awareness campaigns and brochures alone have less impact.",
+  "xa": "اشتراط التطعيم قبل التسجيل في المدرسة أكثر طريقة فعالة لرفع نسبة التطعيم."
+ },
+ "6632": {
+  "x": "Tertiary prevention limits disability and restores function in existing disease, such as rehabilitation after amputation; vaccines and education are primary and BP screening is secondary.",
+  "xa": "إعادة التأهيل بعد البتر وقاية ثالثية (Tertiary prevention)."
+ },
+ "6633": {
+  "x": "BCG vaccination helps prevent TB; diet, vitamins and antivirals do not stop TB spread.",
+  "xa": "لقاح BCG يساعد في الوقاية من السل."
+ },
+ "6634": {
+  "x": "Combining BCG vaccination with screening of high-risk groups prevents infection and finds cases early, making it more effective than any single measure alone.",
+  "xa": "الجمع بين لقاح BCG وفحص الفئات المعرضة للخطر هو الأفضل للوقاية من السل."
+ },
+ "6635": {
+  "x": "Anopheles mosquitoes bite at night, so indoor insecticide spraying is a key control measure; antibiotics and restricting water do not prevent malaria.",
+  "xa": "رش المبيدات ليلاً يقلل انتشار الملاريا لأن البعوض ينشط ليلاً."
+ },
+ "6636": {
+  "x": "TB is best controlled in the community by screening and early case detection with prompt treatment, which breaks the chain of transmission.",
+  "xa": "أفضل طريقة لتقليل السل في المجتمع هي الكشف المبكر (Screening) وعلاج الحالات بسرعة."
+ },
+ "6637": {
+  "x": "Hajj vaccination (e.g., meningococcal ACWY) is given to healthy people before exposure to prevent disease from occurring, which is primary prevention; secondary is screening/early detection and tertiary is rehabilitation.",
+  "xa": "لقاح الحج يُعطى قبل حدوث المرض، فهو وقاية أولية (Primary prevention)."
+ },
+ "6638": {
+  "x": "Promptly treating active TB cases and screening their contacts stops ongoing transmission, which is the core of TB control.",
+  "xa": "علاج حالات السل النشطة بسرعة وفحص المخالطين هو الأساس لتقليل الانتقال."
+ },
+ "6639": {
+  "x": "Early identification and isolation of infectious TB cases (with prompt treatment) most directly interrupts airborne transmission.",
+  "xa": "العزل المبكر لحالات السل يقلل انتقال العدوى."
+ },
+ "6640": {
+  "x": "Hajj vaccination (e.g., meningococcal ACWY) is given to healthy people before exposure to prevent disease from occurring, which is primary prevention; secondary is screening/early detection and tertiary is rehabilitation.",
+  "xa": "لقاح الحج يُعطى قبل حدوث المرض، فهو وقاية أولية (Primary prevention)."
+ },
+ "6641": {
+  "x": "BCG (Bacille Calmette-Guérin) is the vaccine against tuberculosis; MMR, DTP and hepatitis B target other diseases.",
+  "xa": "لقاح السل هو BCG."
+ },
+ "6642": {
+  "x": "Community programs for older adults promote independence, mobility and social engagement, which supports healthy aging.",
+  "xa": "برامج المجتمع لكبار السن تعزز استقلاليتهم."
+ },
+ "6643": {
+  "q": "The nurse instructs parents of a child with measles to keep him home from school to prevent the spread of infection to other children. What level of prevention is this?",
+  "a": 0,
+  "x": "Keeping the infected child home prevents healthy classmates from getting the disease, so for them it is primary prevention; secondary prevention would be early detection and treatment.",
+  "xa": "إبقاء الطفل المصاب بالحصبة في البيت يمنع العدوى عن الآخرين، فهو وقاية أولية."
+ },
+ "6644": {
+  "q": "During a meningitis outbreak, non-immune staff members were given immunoglobulins. What type of immunity will those staff members develop?",
+  "x": "Injected immunoglobulins provide ready-made antibodies, giving temporary passive artificial immunity; the body does not produce its own antibodies.",
+  "xa": "إعطاء الأجسام المضادة (Immunoglobulins) يعطي مناعة مكتسبة صناعية سلبية (Passive artificial)."
+ },
+ "6645": {
+  "q": "During a community health class for schoolgirls about diet and hypoglycemia prevention, the best food recommendation is:",
+  "x": "Complex carbohydrates release glucose slowly and keep blood sugar stable, preventing hypoglycemia; simple sugars cause quick rises then drops.",
+  "xa": "الكربوهيدرات المعقدة (Complex carbohydrates) تحافظ على ثبات السكر وتمنع هبوطه."
+ },
+ "6646": {
+  "q": "In the year 1930, children developed immunity against measles without being vaccinated, and as a result, the infection rate among children decreased. What type of immunity is this?",
+  "x": "When enough of the population becomes immune (here through natural infection), transmission drops and the infection rate falls for everyone, which is herd immunity.",
+  "xa": "انخفاض العدوى لأن أغلب الأطفال صار عندهم مناعة يسمى مناعة القطيع (Herd immunity)."
+ },
+ "6647": {
+  "q": "As a mandatory public health measure, a cohort of pilgrims is administered the meningococcal conjugate vaccine prior to departing for the Hajj pilgrimage. This intervention best illustrates which level of prevention?",
+  "x": "Hajj vaccination (e.g., meningococcal ACWY) is given to healthy people before exposure to prevent disease from occurring, which is primary prevention; secondary is screening/early detection and tertiary is rehabilitation.",
+  "xa": "لقاح الحج يُعطى قبل حدوث المرض، فهو وقاية أولية (Primary prevention)."
+ },
+ "6648": {
+  "q": "What is the most common cause of community-acquired pneumonia (CAP)?",
+  "x": "Bacteria, especially Streptococcus pneumoniae, are the most common identified cause of community-acquired pneumonia.",
+  "xa": "أشهر سبب للالتهاب الرئوي المكتسب من المجتمع هو بكتيريا Streptococcus pneumoniae."
+ }
+}

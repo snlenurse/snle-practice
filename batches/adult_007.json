@@ -1,0 +1,388 @@
+{
+ "6933": {
+  "x": "ST elevation in leads II, III and aVF reflects the inferior wall, usually supplied by the right coronary artery; anterior MI shows in V1–V4 and lateral in I, aVL, V5–V6.",
+  "xa": "ارتفاع ST في II و III و aVF يعني جلطة في الجدار السفلي (Inferior MI)."
+ },
+ "6934": {
+  "o": [
+   "11",
+   "12",
+   "13",
+   "14"
+  ],
+  "x": "GCS = eye opening spontaneous (4) + confused verbal response (4) + localizes to pain (5) = 13.",
+  "xa": "فتح العين تلقائي 4 + كلام مشوش 4 + يحدد مكان الألم 5 = GCS 13."
+ },
+ "6935": {
+  "o": [
+   "ST-segment elevation",
+   "Delta waves",
+   "Prolonged PR interval and widened QRS complex",
+   "Osborn (J) waves"
+  ],
+  "x": "A magnesium level of 4.2 mEq/L is hypermagnesemia, which slows cardiac conduction and causes a prolonged PR interval and widened QRS; U waves point to hypokalemia, delta waves to WPW and Osborn waves to hypothermia.",
+  "xa": "ارتفاع المغنيسيوم (Hypermagnesemia) يسبب إطالة PR وتوسّع QRS في تخطيط القلب."
+ },
+ "6938": {
+  "x": "ST-segment elevation is the hallmark of acute transmural MI; peaked T waves suggest hyperkalemia and U waves suggest hypokalemia.",
+  "xa": "ارتفاع مقطع ST هو علامة الجلطة القلبية الحادة (STEMI)."
+ },
+ "6939": {
+  "x": "Involving the family supports adherence to treatment and follow-up; discharging the patient, stopping treatment or limiting care to emergencies abandons the patient.",
+  "xa": "إشراك العائلة يساعد المريض على الالتزام بالعلاج والمواعيد."
+ },
+ "6940": {
+  "o": [
+   "Normal sinus rhythm",
+   "Ventricular tachycardia",
+   "Supraventricular tachycardia",
+   "Atrial fibrillation"
+  ],
+  "a": 3,
+  "x": "An irregularly irregular rhythm with no discernible P waves is atrial fibrillation; VT and SVT are regular, and sinus rhythm has normal P waves.",
+  "xa": "نبض غير منتظم مع غياب موجات P يعني الرجفان الأذيني (Atrial fibrillation)."
+ },
+ "6941": {
+  "x": "Patients with chronic COPD typically live with a lower PaO2, around 55–60 mmHg, so 60 mmHg is an expected finding; 80–100 mmHg is normal and 45 mmHg is dangerously low.",
+  "xa": "في مريض COPD المزمن يكون PaO2 حوالي 60 ملم زئبق وهذا متوقع."
+ },
+ "6942": {
+  "a": 1,
+  "x": "Hypertension raises the risk of serious bleeding, especially intracranial hemorrhage, during thrombolytic therapy; unstable angina and ST elevation are reasons for treatment, and age 66 is not a major risk factor by itself.",
+  "xa": "ارتفاع ضغط الدم (Hypertension) يزيد خطر النزيف مع أدوية إذابة الجلطة (Thrombolytics)."
+ },
+ "6943": {
+  "x": "Sawtooth flutter waves at about 300/min with a 2:1 conduction (ventricular rate 150) define atrial flutter; atrial fibrillation has no organized atrial waves and an irregular rhythm.",
+  "xa": "موجات منشارية (Sawtooth) بمعدل 300 في الدقيقة تعني الرفرفة الأذينية (Atrial flutter)."
+ },
+ "6944": {
+  "x": "Pulmonary angiography is the definitive (gold-standard) test to confirm pulmonary embolism, although CT pulmonary angiography is now most used in practice; MRI and pulmonary function tests do not confirm PE.",
+  "xa": "تصوير شرايين الرئة (Pulmonary angiography) هو الفحص المؤكد للجلطة الرئوية."
+ },
+ "6945": {
+  "x": "Lung-protective ventilation uses 6 mL/kg: 6 × 70 kg = 420 mL.",
+  "xa": "حجم النفس = 6 مل × 70 كجم = 420 مل."
+ },
+ "6946": {
+  "x": "Valid consent requires that the patient understands the procedure, its risks and alternatives and is free to accept or refuse; a nod alone, family agreement or a doctor's decision does not prove capacity.",
+  "xa": "الموافقة الصحيحة تعني أن المريض يفهم الإجراء وله حرية القبول أو الرفض."
+ },
+ "6947": {
+  "a": 1,
+  "x": "An elderly heart-failure patient on diuretics with 3 days of diarrhea is at high risk of dehydration and electrolyte imbalance (e.g., hypokalemia, arrhythmias), so urgent referral for assessment is needed rather than home monitoring.",
+  "xa": "مريض قلب كبير بالسن على مدرات بول مع إسهال 3 أيام يحتاج تحويل للطوارئ لخطر الجفاف واختلال الأملاح."
+ },
+ "6948": {
+  "q": "A COPD patient on mechanical ventilation is placed on CPAP and breathes on his own. What type of ventilation mode is CPAP?",
+  "x": "CPAP is a spontaneous mode: the patient starts and controls every breath while the machine only keeps a constant positive airway pressure; it gives no mandatory or controlled breaths.",
+  "xa": "وضع CPAP وضع تنفس تلقائي (Spontaneous) والمريض هو الذي يبدأ كل نفس."
+ },
+ "6949": {
+  "x": "Early decelerations are caused by fetal head compression and are benign, so the nurse continues monitoring and reassures the mother; no urgent intervention is needed.",
+  "xa": "التباطؤ المبكر (Early decelerations) طبيعي، نستمر في المراقبة ونطمئن الأم."
+ },
+ "6950": {
+  "x": "A personal scarf is not sterile, so offering a surgical cap or hood that covers the hair respects her modesty while keeping the OR sterile.",
+  "xa": "نعطيها غطاء رأس جراحي (Surgical cap) يحترم حجابها ويحافظ على التعقيم."
+ },
+ "6952": {
+  "x": "A surgical cap covers the hair and meets sterile OR standards while respecting the patient's religious modesty; refusing or delaying emergency surgery is inappropriate.",
+  "xa": "الحل المناسب لبس غطاء رأس جراحي بدل الحجاب الشخصي داخل العمليات."
+ },
+ "6953": {
+  "x": "A prominent U wave is the classic ECG sign of hypokalemia; hyperkalemia causes peaked T waves.",
+  "xa": "موجة U تدل على نقص البوتاسيوم (Hypokalemia)."
+ },
+ "6954": {
+  "o": [
+   "First degree burn",
+   "Second degree burn",
+   "Third degree burn",
+   "Fourth degree burn"
+  ],
+  "x": "A burn that destroys the epidermis and dermis and reaches subcutaneous tissue is a third-degree (full-thickness) burn; fourth-degree extends into muscle or bone.",
+  "xa": "الحرق الذي يصل للأنسجة تحت الجلد هو حرق من الدرجة الثالثة (Full thickness)."
+ },
+ "6955": {
+  "x": "The Parkland formula (4 mL × kg × %TBSA) is the standard way to calculate burn fluid resuscitation; BMI, GCS and APGAR measure other things.",
+  "xa": "معادلة باركلاند (Parkland) تُستخدم لحساب سوائل مريض الحروق."
+ },
+ "6956": {
+  "q": "A burn patient weighs 62 kg and has burns covering 45% TBSA. Using the Parkland formula, approximately how much fluid should be given in the first 8 hours?",
+  "x": "Total = 4 mL × 62 kg × 45% = 11,160 mL in 24 hours; half is given in the first 8 hours = 5,580 mL.",
+  "xa": "4 × 62 × 45 = 11160 مل، ونصفها 5580 مل في أول 8 ساعات."
+ },
+ "6958": {
+  "q": "A burn unit nurse uses the Parkland formula for a 50-kg client with 30% TBSA burns. What is the total fluid volume needed in the first 24 hours?",
+  "o": [
+   "1500 mL",
+   "3000 mL",
+   "6000 mL",
+   "12000 mL"
+  ],
+  "x": "Parkland: 4 mL × 50 kg × 30% = 6,000 mL over 24 hours, with half (3,000 mL) in the first 8 hours.",
+  "xa": "4 × 50 × 30 = 6000 مل خلال 24 ساعة."
+ },
+ "6959": {
+  "a": 1,
+  "x": "Breathing difficulty with severe bradycardia after MI is life-threatening, so the nurse collects an emergency database, rapidly assessing airway, breathing and circulation first.",
+  "xa": "في الحالات المهددة للحياة نستخدم التقييم الطارئ (Emergency database)."
+ },
+ "6960": {
+  "x": "Chaotic waves with no QRS in a pulseless patient is ventricular fibrillation, which needs immediate (unsynchronized) defibrillation; synchronized cardioversion needs an R wave to sync to.",
+  "xa": "الرجفان البطيني (VF) بدون نبض علاجه صدمة كهربائية فورية (Defibrillation)."
+ },
+ "6961": {
+  "x": "A fast wide-complex tachycardia is ventricular tachycardia, and in a patient with a pulse IV amiodarone is an appropriate antiarrhythmic.",
+  "xa": "تسرّع القلب البطيني (VT) مع نبض يُعالج بـ Amiodarone وريدي."
+ },
+ "6962": {
+  "x": "Sinus tachycardia is a regular rhythm from the SA node with normal P waves and a rate over 100 bpm.",
+  "xa": "تسرّع القلب الجيبي (Sinus tachycardia) نبض سريع منتظم من العقدة SA."
+ },
+ "6963": {
+  "x": "An early, wide, bizarre QRS with no P wave followed by a full compensatory pause is a premature ventricular contraction.",
+  "xa": "ضربة مبكرة عريضة بدون موجة P تعني انقباض بطيني مبكر (PVC)."
+ },
+ "6964": {
+  "x": "Isolated extra beats from the ventricles are premature ventricular contractions; VT is a run of three or more consecutive ventricular beats.",
+  "xa": "الضربات الزائدة المنفردة من البطين هي PVC."
+ },
+ "6965": {
+  "x": "Disorganized electrical activity with no pulse is ventricular fibrillation, a cardiac arrest rhythm that needs CPR and defibrillation.",
+  "xa": "نشاط كهربائي عشوائي بدون نبض هو الرجفان البطيني (VF)."
+ },
+ "6966": {
+  "x": "GCS 3 means deep coma with an unprotected airway, so the priority is to call for help and prepare for advanced airway support (GCS ≤8 = intubate).",
+  "xa": "GCS 3 يعني غيبوبة عميقة، الأولوية تأمين مجرى الهواء (Airway)."
+ },
+ "6967": {
+  "x": "In a life-threatening emergency with an unconscious patient and no time to reach family, treatment proceeds under implied (emergency) consent.",
+  "xa": "في الطوارئ والمريض فاقد الوعي نستخدم الموافقة الضمنية (Implied consent)."
+ },
+ "6968": {
+  "x": "Answering honestly with empathy and offering presence is therapeutic; changing the subject or giving false comfort blocks communication.",
+  "xa": "نعبر عن التعاطف ونعرض البقاء معه، هذا هو الرد العلاجي."
+ },
+ "6969": {
+  "x": "The client's physiological needs come first: frequent blood glucose monitoring guides insulin and fluid therapy in DKA; family support follows once the client is stable.",
+  "xa": "الأولوية للمريض: مراقبة سكر الدم بشكل متكرر في حالة DKA."
+ },
+ "6970": {
+  "x": "Ventricular tachycardia has a rate above 100 bpm, usually 150–250 bpm, with wide regular QRS complexes.",
+  "xa": "معدل النبض في VT أكثر من 100 وغالبًا 150–250 نبضة/دقيقة."
+ },
+ "6971": {
+  "o": [
+   "Assessment of vital signs",
+   "Completion of abdominal examination",
+   "Insertion of the prescribed nasogastric tube",
+   "Thorough investigation of precipitating event"
+  ],
+  "x": "In active upper GI bleeding, checking vital signs comes first to detect hypovolemic shock and guide fluid replacement; the full exam, NG tube and history follow.",
+  "xa": "في نزيف الجهاز الهضمي العلوي الأولوية قياس العلامات الحيوية لاكتشاف الصدمة (Shock)."
+ },
+ "6972": {
+  "x": "Late increased ICP produces Cushing's triad: hypertension with widening pulse pressure, bradycardia and irregular respirations.",
+  "xa": "علامات ارتفاع ضغط الدماغ: ثلاثي كوشينغ (Cushing's triad) ضغط مرتفع، نبض بطيء، تنفس غير منتظم."
+ },
+ "6973": {
+  "x": "Rapid removal of urea from blood during dialysis creates a gradient that shifts fluid into brain cells, causing headache, nausea, restlessness and twitching (dialysis disequilibrium syndrome).",
+  "xa": "صداع وغثيان وارتعاش أثناء الغسيل الكلوي يدل على متلازمة عدم التوازن (Disequilibrium syndrome)."
+ },
+ "6974": {
+  "x": "High magnesium slows conduction, producing a prolonged PR interval and widened QRS; peaked T waves are mainly due to hyperkalemia.",
+  "xa": "ارتفاع المغنيسيوم يسبب إطالة QRS."
+ },
+ "6975": {
+  "x": "When PaCO2 and HCO3 are both abnormal but the pH has returned to normal, the body has fully compensated the primary disorder.",
+  "xa": "pH طبيعي مع PaCO2 و HCO3 غير طبيعيين يعني تعويض كامل (Fully compensated)."
+ },
+ "6976": {
+  "q": "A critically ill patient has arterial blood gas results: pH 7.12, PaCO2 22 mmHg, HCO3 7 mEq/L. The nurse interprets these values. What is the condition?",
+  "x": "A low pH with a very low HCO3 indicates metabolic acidosis; the low PaCO2 reflects respiratory compensation, not the primary problem.",
+  "xa": "pH منخفض و HCO3 منخفض يعني حموضة أيضية (Metabolic acidosis)."
+ },
+ "6977": {
+  "x": "A low pH with high CO2 means CO2 retention from hypoventilation, which is respiratory acidosis.",
+  "xa": "pH منخفض مع CO2 مرتفع يعني حموضة تنفسية (Respiratory acidosis)."
+ },
+ "6979": {
+  "o": [
+   "Metabolic alkalosis",
+   "Respiratory alkalosis",
+   "Respiratory acidosis",
+   "No acid-base imbalance"
+  ],
+  "x": "Drowning causes asphyxia and hypoventilation, so CO2 builds up and respiratory acidosis develops (often with later metabolic acidosis from hypoxia).",
+  "xa": "الغرق يسبب احتباس CO2 وبالتالي حموضة تنفسية (Respiratory acidosis)."
+ },
+ "6981": {
+  "o": [
+   "Cardioversion",
+   "Defibrillation",
+   "IV amiodarone (rate/rhythm control per protocol)",
+   "Immediate CPR"
+  ],
+  "x": "Absent P waves in a conscious, stable patient suggest atrial fibrillation, managed first with medication such as amiodarone; cardioversion is for unstable patients, and defibrillation/CPR are for pulseless rhythms.",
+  "xa": "مريض مستقر بدون موجات P (رجفان أذيني) نبدأ معه بالأدوية مثل Amiodarone."
+ },
+ "6982": {
+  "x": "Nurses arriving from another country first face a new culture, language and customs, so culture shock is the most likely initial challenge.",
+  "xa": "الممرضات القادمات من الخارج يواجهن أولًا الصدمة الثقافية (Culture shock)."
+ },
+ "6983": {
+  "x": "Tidal volume is calculated from the patient's (ideal/predicted) body weight, usually 6–8 mL/kg.",
+  "xa": "حجم النفس (Tidal volume) يُحسب حسب وزن المريض المثالي."
+ },
+ "6984": {
+  "x": "Respecting religious and cultural needs is part of holistic care, so the nurse allows the Quran to be played as long as it does not interfere with care or unit policy.",
+  "xa": "نسمح بتشغيل القرآن ما دام لا يعيق الرعاية ويتوافق مع سياسة القسم."
+ },
+ "6985": {
+  "x": "A nurse unfamiliar with equipment must seek help from a colleague or supervisor before using it to keep the patient safe; changing or switching off the device is unsafe.",
+  "xa": "إذا كانت الممرضة لا تعرف الجهاز تطلب المساعدة من زميلة أو المشرفة."
+ },
+ "6987": {
+  "x": "Myocardial ischemia typically shows inverted T waves or ST depression; peaked T waves suggest hyperkalemia and U waves hypokalemia.",
+  "xa": "انقلاب موجة T يدل على نقص التروية (Ischemia)."
+ },
+ "6988": {
+  "x": "Leads II, III and aVF look at the inferior wall, so ST elevation there indicates inferior MI.",
+  "xa": "ارتفاع ST في II و III و aVF يعني جلطة سفلية (Inferior)."
+ },
+ "6989": {
+  "q": "A nurse checks the arterial blood gas (ABG) results of a client on a mechanical ventilator: pH 7.50, PaCO2 30 mmHg, and HCO3 24 mEq/L. How should the nurse interpret this finding?",
+  "x": "High pH with low PaCO2 is respiratory alkalosis (often from overventilation), and the normal HCO3 shows no compensation yet.",
+  "xa": "pH مرتفع و PaCO2 منخفض مع HCO3 طبيعي = قلوية تنفسية غير معوّضة."
+ },
+ "6990": {
+  "x": "After making sure the scene is safe, the rescuer checks responsiveness and shouts for help/activates EMS before starting CPR.",
+  "xa": "بعد التأكد من أمان المكان نتحقق من الاستجابة ونطلب المساعدة."
+ },
+ "6991": {
+  "x": "No P waves in a stable, talkative patient indicates atrial fibrillation, so IV amiodarone (rate/rhythm control) is expected; cardioversion is for unstable patients and CPR/defibrillation for pulseless ones.",
+  "xa": "مريض مستقر مع غياب P (AF) نتوقع إعطاء Amiodarone وريدي."
+ },
+ "6992": {
+  "x": "Eyes open to voice (3) + oriented (5) + obeys commands (6) = 14/15.",
+  "xa": "فتح العين للصوت 3 + واعٍ ومتوجه 5 + ينفذ الأوامر 6 = 14."
+ },
+ "6993": {
+  "x": "The bleeding wife is the patient whose life may be at risk, so the nurse triages her first; supporting the husband comes after.",
+  "xa": "الأولوية لفرز الزوجة المصابة بالنزيف (Triage)."
+ },
+ "6994": {
+  "x": "Standard lead groups: V1–V2 septal, V3–V4 anterior, I, aVL, V5–V6 lateral, and II, III, aVF inferior.",
+  "xa": "V1-V2 حاجزي، V3-V4 أمامي، I و aVL و V5-V6 جانبي، II و III و aVF سفلي."
+ },
+ "6995": {
+  "x": "pH below 7.35 with HCO3 below 22 indicates metabolic acidosis.",
+  "xa": "pH أقل من 7.35 و HCO3 أقل من 22 = حموضة أيضية."
+ },
+ "6998": {
+  "o": [
+   "6",
+   "9",
+   "10",
+   "12"
+  ],
+  "x": "Eyes open to voice (3) + incomprehensible sounds (2) + withdraws from pain (4) = 9.",
+  "xa": "فتح العين للصوت 3 + أصوات غير مفهومة 2 + يسحب من الألم 4 = 9."
+ },
+ "6999": {
+  "x": "In the compensatory stage the sympathetic response causes tachycardia and vasoconstriction to maintain blood pressure; bradycardia and falling cardiac output occur later.",
+  "xa": "في مرحلة التعويض من الصدمة يحدث تسارع النبض وانقباض الأوعية."
+ },
+ "7000": {
+  "q": "A nurse is assessing an ECG strip description that notes a \"sawtooth\" pattern. This pattern is indicative of which cardiac arrhythmia?",
+  "x": "A sawtooth pattern of flutter waves is characteristic of atrial flutter; atrial fibrillation shows an irregular wavy baseline without organized waves.",
+  "xa": "النمط المنشاري (Sawtooth) يدل على الرفرفة الأذينية (Atrial flutter)."
+ },
+ "7001": {
+  "x": "Calculating tidal volume at 6–8 mL/kg of ideal body weight sets safe ventilator volumes and prevents volutrauma (ventilator-induced lung injury).",
+  "xa": "حساب حجم النفس يهدف لضبط جهاز التنفس بشكل آمن ومنع إصابة الرئة."
+ },
+ "7003": {
+  "x": "Magnesium of 2.8 mmol/L is hypermagnesemia, which slows conduction and prolongs the QRS (and PR); U waves are linked to hypokalemia.",
+  "xa": "ارتفاع المغنيسيوم يسبب إطالة QRS."
+ },
+ "7004": {
+  "x": "The Parkland formula gives half of the 24-hour volume in the first 8 hours after the burn and the other half over the next 16 hours.",
+  "xa": "نصف السوائل (50%) تُعطى في أول 8 ساعات من وقت الحرق."
+ },
+ "7005": {
+  "x": "Pressure support adds a set inspiratory pressure to each breath the patient starts, making spontaneous breathing easier; it does not control the rate.",
+  "xa": "وضع PSV يعطي دعم ضغط إضافي للأنفاس التي يبدأها المريض بنفسه."
+ },
+ "7007": {
+  "x": "After thyroidectomy, bleeding, edema or laryngeal nerve damage can block the airway, so a tracheostomy set must be at the bedside.",
+  "xa": "بعد استئصال الغدة الدرقية يجب وجود طقم فتح القصبة (Tracheostomy set) بجانب السرير."
+ },
+ "7009": {
+  "x": "A decrease in level of consciousness is the earliest and most sensitive sign of worsening ICP and needs immediate action.",
+  "xa": "انخفاض مستوى الوعي أهم وأول علامة لتدهور ضغط الدماغ."
+ },
+ "7011": {
+  "x": "Hemorrhage, especially postpartum hemorrhage, is the leading cause of maternal death worldwide.",
+  "xa": "النزيف (Hemorrhage) هو السبب الأول لوفيات الأمهات."
+ },
+ "7013": {
+  "x": "Elevated CO2 with a low pH in chronic lung disease reflects CO2 retention, which is respiratory acidosis.",
+  "xa": "CO2 مرتفع و pH منخفض = حموضة تنفسية."
+ },
+ "7017": {
+  "x": "Redness, warmth and oozing around the cord suggest omphalitis, an infection that can spread quickly in a newborn, so urgent medical referral is needed.",
+  "xa": "احمرار وسخونة وإفرازات حول السرة تعني التهاب (Omphalitis) ويحتاج تحويل عاجل."
+ },
+ "7020": {
+  "x": "In major burns (40% TBSA) the first 24 hours bring large fluid shifts, so fluid resuscitation and close monitoring of vital signs and urine output are the priority to prevent burn shock.",
+  "xa": "الأولوية في أول 24 ساعة للحروق الكبيرة هي تعويض السوائل ومراقبة العلامات الحيوية."
+ },
+ "7021": {
+  "a": 2,
+  "x": "High pH with high HCO3 is metabolic alkalosis (from vomiting), and the normal PaCO2 shows no compensation, so it is uncompensated.",
+  "xa": "pH مرتفع و HCO3 مرتفع مع PaCO2 طبيعي = قلوية أيضية غير معوّضة."
+ },
+ "7022": {
+  "x": "Rapid, regular atrial activity in a sawtooth pattern is atrial flutter.",
+  "xa": "نشاط أذيني سريع منتظم بشكل منشاري = Atrial flutter."
+ },
+ "7023": {
+  "x": "Sawtooth flutter waves between QRS complexes with a regular rhythm characterize atrial flutter.",
+  "xa": "موجات الرفرفة المنشارية بين QRS تعني Atrial flutter."
+ },
+ "7024": {
+  "q": "A nurse is reviewing three ECG tracings for a patient with palpitations. One tracing shows a sawtooth pattern of atrial waves. This is most indicative of:",
+  "x": "A sawtooth pattern of atrial waves is the classic sign of atrial flutter.",
+  "xa": "النمط المنشاري علامة الرفرفة الأذينية."
+ },
+ "7025": {
+  "x": "In PSV the patient must start every breath and the ventilator adds pressure to support inspiration, which makes it suitable for weaning; it does not give preset mandatory breaths.",
+  "xa": "في PSV المريض يبدأ كل نفس والجهاز يساعده بالضغط، لذلك يُستخدم للفطام."
+ },
+ "7028": {
+  "x": "A breathing/oxygenation problem comes first by ABC priority, so the patient needing oxygen is assessed before fever, pain or nausea.",
+  "xa": "الأولوية لمشكلة التنفس والأكسجين حسب ABC."
+ },
+ "7030": {
+  "x": "Redness without blisters that involves only the epidermis is a first-degree (superficial) burn; blisters indicate second-degree.",
+  "xa": "احمرار بدون فقاعات = حرق درجة أولى."
+ },
+ "7032": {
+  "x": "If a choking victim becomes unconscious, lower them to the ground, call for help and start CPR, checking the mouth for the object before giving breaths.",
+  "xa": "إذا فقد المريض وعيه أثناء مناورة هايمليك نبدأ الإنعاش القلبي الرئوي (CPR)."
+ },
+ "7033": {
+  "x": "Smoke inhalation and suffocation cause most deaths in house fires, so they should be emphasized in fire-safety teaching.",
+  "xa": "استنشاق الدخان والاختناق هو أخطر مضاعفات حرائق المنازل."
+ },
+ "7034": {
+  "x": "A sawtooth pattern indicates atrial flutter.",
+  "xa": "النمط المنشاري = Atrial flutter."
+ },
+ "7035": {
+  "x": "Premature, wide, bizarre QRS complexes without P waves followed by a compensatory pause are PVCs.",
+  "xa": "QRS عريض مبكر بدون P مع توقف تعويضي = PVC."
+ }
+}

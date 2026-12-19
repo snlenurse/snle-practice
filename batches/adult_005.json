@@ -1,0 +1,362 @@
+{
+ "6649": {
+  "q": "What is the most common cause of community-acquired urinary tract infections (UTIs) in women?",
+  "x": "E. coli from the bowel flora causes most community-acquired UTIs because the short female urethra lies close to the anus; Klebsiella, Proteus and S. aureus are much less common.",
+  "xa": "أشهر سبب لالتهاب المسالك البولية عند النساء هو بكتيريا E. coli."
+ },
+ "6650": {
+  "q": "Which type of home visit should the community health nurse conduct for this client?",
+  "o": [
+   "Systematic routine",
+   "Selective",
+   "Follow up",
+   "Field trip"
+  ],
+  "x": "A follow-up visit is made to check the client's progress and reinforce care after an earlier contact or discharge; routine and selective visits are not tied to ongoing care, and a field trip is not a home visit.",
+  "xa": "زيارة المتابعة (Follow up) تكون لمراجعة تقدم حالة المريض بعد زيارة سابقة أو بعد الخروج."
+ },
+ "6651": {
+  "q": "In 2000, an outbreak of Rift Valley fever occurred in the Jazan region of Saudi Arabia. How would this type of disease occurrence be classified?",
+  "x": "A sudden rise of cases clearly above the expected level in one region is an epidemic; endemic means constantly present, pandemic means spread across countries, and sporadic means scattered isolated cases.",
+  "xa": "تفشي حمى الوادي المتصدع في جازان فجأة وبأعداد كبيرة يعتبر وباء (Epidemic)."
+ },
+ "6653": {
+  "q": "A child has been diagnosed with measles, and the nurse instructs the parents to keep him home from school to isolate him and prevent the spread of infection. What level of prevention is this?",
+  "x": "Once the disease is present, early management such as isolating the case to limit its spread is secondary prevention; primary prevention (e.g. vaccination) happens before disease occurs, and tertiary prevention deals with rehabilitation.",
+  "xa": "عزل الطفل المصاب بالحصبة لمنع انتشار العدوى بعد التشخيص يعتبر وقاية ثانوية (Secondary prevention)."
+ },
+ "6654": {
+  "q": "A community health nurse is conducting a vaccination clinic for adolescents. A parent of a 12-year-old girl asks about vaccines that prevent certain cancers and infections. The girl is up to date on routine vaccines but lacks protection against a common sexually transmitted virus. Which vaccine should the nurse recommend for girls aged 11 to 15?",
+  "x": "The HPV vaccine protects against the sexually transmitted human papillomavirus that causes cervical and other cancers and is best given at 11–12 years, before sexual exposure.",
+  "xa": "لقاح HPV يحمي من فيروس الورم الحليمي المسبب لسرطان عنق الرحم ويعطى للبنات بعمر 11-15 سنة."
+ },
+ "6658": {
+  "q": "If the incidence rate of a disease remains the same over 10 years but the prevalence rate increases, this most likely suggests:",
+  "x": "Prevalence roughly equals incidence multiplied by duration, so with steady incidence a rising prevalence means people are living longer with the disease.",
+  "xa": "إذا ثبت الحدوث (Incidence) وزاد الانتشار (Prevalence) فهذا يعني أن مدة المرض أصبحت أطول."
+ },
+ "6659": {
+  "x": "The most effective vaccine is the one followed by the largest, steepest fall in mortality after its introduction; little or no change indicates poor effect.",
+  "xa": "اللقاح الأكثر فعالية هو الذي يسبب أكبر وأسرع انخفاض في معدل الوفيات."
+ },
+ "6660": {
+  "x": "A survival rate describes the proportion of patients who survive versus those who die, so a 1% survival rate expresses the relationship between mortality and survival.",
+  "xa": "نسبة البقاء على قيد الحياة 1% تعبر عن العلاقة بين الوفيات (Mortality) والبقاء (Survival)."
+ },
+ "6661": {
+  "x": "Because prevalence depends on incidence and duration, a stable incidence with rising prevalence indicates patients have the disease for longer (e.g. better survival).",
+  "xa": "ثبات الحدوث مع زيادة الانتشار يعني أن مدة المرض أطول."
+ },
+ "6662": {
+  "x": "Prevalence ≈ incidence × duration; with no change in new cases, rising prevalence reflects longer disease duration, not higher mortality.",
+  "xa": "ثبات Incidence مع زيادة Prevalence يدل على طول مدة المرض."
+ },
+ "6663": {
+  "x": "If new cases stay constant while total existing cases increase, patients are remaining ill (or surviving) longer; higher fatality would reduce prevalence.",
+  "xa": "زيادة الانتشار مع ثبات الحدوث تعني أن مدة المرض أطول."
+ },
+ "6665": {
+  "x": "A falling number of deaths from a disease over time indicates a reduced mortality rate; it says nothing about rising morbidity or incidence.",
+  "xa": "انخفاض عدد الوفيات مع الوقت يعني انخفاض معدل الوفيات (Mortality rate)."
+ },
+ "6666": {
+  "x": "Measles spreads by airborne route, so isolating cases and limiting contact quickly reduces transmission; antibiotics do not treat viruses and delaying vaccines or closing schools permanently is inappropriate.",
+  "xa": "في تفشي الحصبة يقل الانتقال بعزل المصابين وتقليل المخالطة."
+ },
+ "6667": {
+  "x": "An infection that appears 48 hours or more after admission and was not incubating on arrival is classified as hospital-acquired (nosocomial).",
+  "xa": "العدوى التي تظهر بعد 48 ساعة أو أكثر من دخول المستشفى تعتبر عدوى مكتسبة من المستشفى (Nosocomial)."
+ },
+ "6668": {
+  "x": "Saudi Ministry of Health requires the quadrivalent meningococcal (ACWY) vaccine for all Hajj pilgrims; influenza is recommended but not mandatory.",
+  "xa": "لقاح الحمى الشوكية الرباعي (MenACWY) إلزامي لكل الحجاج."
+ },
+ "6669": {
+  "x": "The meningococcal vaccine is the mandatory vaccine for Hajj pilgrims because crowding raises the risk of meningococcal meningitis outbreaks.",
+  "xa": "لقاح المكورات السحائية (Meningococcal) هو اللقاح الإلزامي للحج."
+ },
+ "6672": {
+  "x": "Relative risk compares the incidence of disease in an exposed group with that in a non-exposed group, showing the strength of association.",
+  "xa": "الخطر النسبي (Relative risk) يقارن حدوث المرض بين المعرضين وغير المعرضين."
+ },
+ "6675": {
+  "x": "Meningococcal ACWY vaccination is a mandatory entry requirement for Hajj; influenza, pneumococcal and hepatitis B are only recommended for some groups.",
+  "xa": "لقاح Meningococcal إلزامي قبل الحج."
+ },
+ "6676": {
+  "x": "The period of communicability is the time during which the infected person can transmit the agent to others directly or indirectly.",
+  "xa": "فترة العدوى (Period of communicability) هي الفترة التي ينقل فيها المريض العدوى للآخرين."
+ },
+ "6677": {
+  "x": "Initial colostomy teaching is started before and after surgery by the surgical nurse or stoma (enterostomal) specialist who has the expertise; the community nurse and family continue it later.",
+  "xa": "التثقيف الأول عن الكولوستومي يكون من ممرض الجراحة أو أخصائي الفغرة (Stoma nurse)."
+ },
+ "6678": {
+  "q": "A pilgrim is preparing for Hajj. Vaccination before Hajj is considered which level of prevention?",
+  "x": "Vaccination protects a healthy person before disease occurs, which is primary prevention.",
+  "xa": "التطعيم قبل الحج وقاية أولية (Primary prevention) لأنه يمنع حدوث المرض."
+ },
+ "6679": {
+  "x": "The meningococcal vaccine is required for Hajj to prevent meningococcal disease outbreaks in crowded conditions.",
+  "xa": "لقاح Meningococcal مطلوب لكل حاج."
+ },
+ "6680": {
+  "x": "Public health nursing is population-centered, focusing on the health of whole communities rather than individual hospital care.",
+  "xa": "تمريض الصحة العامة يركز على المجتمع والسكان (Population-centered)."
+ },
+ "6681": {
+  "x": "Dengue is spread by Aedes mosquitoes, so vector control and removing stagnant water where they breed is the most effective prevention; antibiotics and isolation do not stop it.",
+  "xa": "الوقاية من حمى الضنك تكون بمكافحة البعوض وإزالة المياه الراكدة."
+ },
+ "6682": {
+  "x": "The cervical cancer vaccine targets human papillomavirus (HPV), the main cause of cervical cancer.",
+  "xa": "لقاح سرطان عنق الرحم يستهدف فيروس HPV."
+ },
+ "6683": {
+  "x": "Regular physical activity (with healthy eating) is the best way to reduce childhood obesity; skipping breakfast and pills are harmful, and videos alone change little.",
+  "xa": "أفضل تدخل لتقليل السمنة عند الطلاب هو ممارسة الرياضة بانتظام."
+ },
+ "6686": {
+  "x": "Studying a group of men with risk factors for a cancer aims to identify risk factors and their association with the disease (analytic epidemiology).",
+  "xa": "الهدف من دراسة أشخاص لديهم عوامل خطر هو معرفة عوامل الخطر وعلاقتها بالمرض."
+ },
+ "6687": {
+  "x": "A specific mortality rate measures deaths within a defined subgroup (by age, sex or disease) over a period, unlike the crude rate for the whole population.",
+  "xa": "معدل الوفيات الخاص (Specific mortality rate) يقيس الوفيات في فئة محددة من السكان."
+ },
+ "6688": {
+  "x": "Home hazards such as poor lighting put an elderly person living alone at risk of falls, so the nurse should refer her to community or social support services for home modification and help.",
+  "xa": "عند وجود مخاطر في بيت المسن نحوله لخدمات الدعم المجتمعي والاجتماعي."
+ },
+ "6689": {
+  "x": "With steady incidence, prevalence doubles when people live longer with the disease, as happens with better management; fatal disease or cures would lower prevalence.",
+  "xa": "تضاعف الانتشار مع ثبات الحدوث سببه تحسن العلاج وطول عمر المرضى."
+ },
+ "6690": {
+  "q": "An epidemiological report indicates that during an influenza season, 45 out of 500 confirmed clinical cases died from secondary bacterial complications. Which epidemiological index does this 9% proportion represent?",
+  "x": "Deaths among people who have the disease divided by the number of cases (45/500 = 9%) is the case-fatality proportion.",
+  "xa": "عدد الوفيات من المرضى المصابين ÷ عدد المصابين = معدل إماتة الحالات (Case-fatality)."
+ },
+ "6691": {
+  "x": "An older adult with a new amputation in an unsafe home needs home health and community services to make discharge safe; discharge without follow-up or immediate institutionalization is inappropriate.",
+  "xa": "المسن بعد البتر في بيت غير آمن يحتاج ترتيب خدمات رعاية منزلية ومجتمعية."
+ },
+ "6692": {
+  "a": 2,
+  "x": "When almost all patients with a cancer die (1% survival), the number of deaths nearly equals the number of new cases, so mortality and incidence are about equal.",
+  "xa": "في السرطان القاتل بنسبة بقاء 1% يكون معدل الوفيات تقريباً مساوياً لمعدل الحدوث."
+ },
+ "6693": {
+  "q": "What is the primary mode of transmission for smallpox?",
+  "x": "Smallpox spreads mainly through respiratory droplets during face-to-face contact and by contact with lesions or contaminated items.",
+  "xa": "الجدري (Smallpox) ينتقل بالرذاذ التنفسي والتلامس."
+ },
+ "6694": {
+  "x": "Deaths from a particular disease are measured by a cause-specific mortality rate, not the crude rate of all deaths.",
+  "xa": "الوفيات بسبب مرض محدد تقاس بمعدل الوفيات الخاص (Specific mortality rate)."
+ },
+ "6695": {
+  "q": "The disease incidence rate has been the same for the last 10 years, but prevalence is increasing. What is the interpretation?",
+  "o": [
+   "Longer duration of disease",
+   "Shorter duration of disease",
+   "Increase in fatality",
+   "Better case detection"
+  ],
+  "x": "Prevalence ≈ incidence × duration, so steady incidence with rising prevalence means patients have the disease longer.",
+  "xa": "ثبات الحدوث مع زيادة الانتشار يعني أن مدة المرض أطول."
+ },
+ "6696": {
+  "x": "Low fluid intake makes the kidneys conserve water, producing dark amber concentrated urine; clear urine indicates good hydration.",
+  "xa": "البول الداكن المركز (Amber) من أهم علامات الجفاف."
+ },
+ "6697": {
+  "x": "Measles spreads by the airborne route through tiny particles that remain suspended in the air, so airborne precautions are needed.",
+  "xa": "الحصبة (Measles) تنتقل عن طريق الهواء (Airborne)."
+ },
+ "6698": {
+  "x": "Physical inactivity combined with high-calorie diets is the leading cause of obesity in Saudi Arabia; genetics contribute less.",
+  "xa": "أهم سبب للسمنة في السعودية هو قلة الحركة (Sedentary lifestyle)."
+ },
+ "6701": {
+  "q": "How much does an infant's head circumference increase per month between 6 and 12 months of age?",
+  "o": [
+   "2 cm",
+   "1 cm",
+   "0.5 cm",
+   "3 cm"
+  ],
+  "a": 2,
+  "x": "Head circumference grows about 2 cm/month in the first 3 months, about 1 cm/month at 4–6 months, and about 0.5 cm/month from 6 to 12 months.",
+  "xa": "محيط رأس الرضيع يزيد حوالي 0.5 cm شهرياً من عمر 6 إلى 12 شهر."
+ },
+ "6702": {
+  "x": "Cold extremities with visible dilated capillaries suggest poor peripheral perfusion/circulation that needs assessment, not a normal finding to ignore.",
+  "xa": "برودة الأطراف مع توسع الشعيرات تدل على ضعف الدورة الدموية (Poor perfusion)."
+ },
+ "6703": {
+  "x": "COVID-19 spreads mainly through respiratory droplets and aerosols (airborne), especially at close range and indoors.",
+  "xa": "كوفيد-19 ينتقل بالرذاذ والهواء (Droplet and airborne)."
+ },
+ "6705": {
+  "x": "A rising prevalence with stable incidence indicates a longer disease duration, since prevalence ≈ incidence × duration.",
+  "xa": "ثبات الحدوث وزيادة الانتشار = مدة مرض أطول."
+ },
+ "6706": {
+  "x": "If new cases are not increasing, prevalence rises because existing cases last longer; increased mortality would decrease prevalence.",
+  "xa": "سبب زيادة الانتشار مع ثبات الحدوث هو طول مدة المرض."
+ },
+ "6707": {
+  "x": "Relative risk = incidence in exposed ÷ incidence in unexposed = 20/1000 ÷ 2/1000 = 10.",
+  "xa": "الخطر النسبي = 20 ÷ 2 = 10."
+ },
+ "6708": {
+  "x": "Stable incidence with increasing prevalence means people stay in the diseased state longer (longer duration).",
+  "xa": "ثبات Incidence وزيادة Prevalence يعني طول مدة المرض."
+ },
+ "6710": {
+  "x": "Neisseria meningitidis spreads through large respiratory droplets, so droplet precautions are used for at least 24 hours of effective antibiotics.",
+  "xa": "التهاب السحايا بالمكورات السحائية ينتقل بالرذاذ (Droplet)."
+ },
+ "6711": {
+  "q": "What is the mode of transmission of rotavirus?",
+  "x": "Rotavirus is shed in stool and spreads by the fecal–oral route through contaminated hands, objects, food and water.",
+  "xa": "فيروس الروتا (Rotavirus) ينتقل عن طريق البراز والفم (Fecal-oral)."
+ },
+ "6712": {
+  "x": "Pancreatic cancer is usually found late and most patients die soon after diagnosis, so its mortality rate nearly equals its incidence rate.",
+  "xa": "في سرطان البنكرياس معدل الوفيات يساوي تقريباً معدل الحدوث."
+ },
+ "6713": {
+  "x": "Because almost every person diagnosed with late pancreatic cancer dies from it, mortality and incidence rates are approximately equal; mortality cannot exceed incidence over time.",
+  "xa": "سرطان البنكرياس: معدل الوفيات ≈ معدل الحدوث."
+ },
+ "6715": {
+  "x": "Nursing interventions are carried out during the in-home action/implementation phase of the visit, after initiation and before termination.",
+  "xa": "التدخلات التمريضية تتم في مرحلة التنفيذ (Implementation phase) من الزيارة المنزلية."
+ },
+ "6716": {
+  "x": "Public health surveillance relies on systematic collection of data on exposures and cases of identifiable diseases, not random or unverified reports.",
+  "xa": "الترصد الصحي يعتمد على جمع بيانات منظمة عن التعرض لمسببات أمراض محددة."
+ },
+ "6717": {
+  "x": "Preventive vaccination like the Hajj vaccines is delivered at the primary healthcare level.",
+  "xa": "تطعيمات الحج من خدمات الرعاية الصحية الأولية (Primary healthcare)."
+ },
+ "6719": {
+  "x": "The number of deaths from a disease in a population over a year is the mortality rate; incidence and prevalence count cases, not deaths.",
+  "xa": "عدد الوفيات من السرطان خلال سنة يسمى معدل الوفيات (Mortality rate)."
+ },
+ "6720": {
+  "x": "A mass vaccination campaign is the best way to stop a measles outbreak by raising herd immunity; antibiotics do not work on the virus.",
+  "xa": "أفضل تدخل لتفشي الحصبة هو حملة تطعيم."
+ },
+ "6721": {
+  "x": "Tinea capitis, a fungal scalp infection, spreads by direct contact with infected people or animals and indirectly through shared combs, hats and pillows.",
+  "xa": "قوباء الرأس (Tinea capitis) تنتقل بالتلامس المباشر وغير المباشر مثل الأمشاط."
+ },
+ "6723": {
+  "q": "Which vaccine is commonly recommended for elderly pilgrims during Hajj?",
+  "x": "Seasonal influenza vaccine is strongly recommended for elderly and high-risk pilgrims (meningococcal is mandatory for all); MMR is not a routine Hajj vaccine for the elderly.",
+  "xa": "لقاح الإنفلونزا الموسمية يوصى به للحجاج كبار السن."
+ },
+ "6724": {
+  "x": "Unhealthy lifestyle, obesity, inactivity and high-salt diets are major contributors to hypertension in Saudi Arabia.",
+  "xa": "نمط الحياة غير الصحي والسمنة من أهم أسباب ارتفاع ضغط الدم في السعودية."
+ },
+ "6725": {
+  "x": "Meningococcal vaccine is required for all pilgrims, while yellow fever and polio vaccines are required for pilgrims coming from affected countries, so all apply.",
+  "xa": "تطعيمات الحج تشمل Meningococcal للجميع، والحمى الصفراء وشلل الأطفال للقادمين من دول موبوءة."
+ },
+ "6726": {
+  "x": "A home visit starts with the pre-visit phase in which the nurse plans the visit (reviews records, sets goals, contacts the family) before assessment and intervention in the home.",
+  "xa": "أول مرحلة في الزيارة المنزلية هي التخطيط قبل الزيارة (Planning)."
+ },
+ "6727": {
+  "x": "Streptococcal (pneumococcal) bacterial meningitis is spread by respiratory droplets, so droplet precautions apply.",
+  "xa": "التهاب السحايا البكتيري ينتقل بالرذاذ (Droplet)."
+ },
+ "6729": {
+  "x": "The quadrivalent meningococcal vaccine is the primary, mandatory vaccine for Hajj.",
+  "xa": "اللقاح الأساسي للحج هو Meningococcal."
+ },
+ "6731": {
+  "x": "Vaccination prevents infectious diseases and their complications, so it lowers the mortality rate.",
+  "xa": "التطعيم يقلل معدل الوفيات."
+ },
+ "6732": {
+  "x": "The first step in a home visit is introducing oneself and explaining the visit's purpose to build trust before any assessment or care.",
+  "xa": "أول شيء في الزيارة المنزلية هو التعريف بالنفس وشرح هدف الزيارة."
+ },
+ "6733": {
+  "x": "Epidemiology studies the distribution (e.g. prevalence) and determinants or causes of disease in populations; etiology refers only to the cause.",
+  "xa": "علم الوبائيات (Epidemiology) يدرس انتشار الأمراض وأسبابها في المجتمع."
+ },
+ "6735": {
+  "x": "The meningococcal vaccine is required before Hajj; yellow fever is required only for travelers from endemic countries.",
+  "xa": "لقاح Meningococcal مطلوب قبل الحج."
+ },
+ "6736": {
+  "o": [
+   "Ignore the situation",
+   "Join the discussion",
+   "Tell them to be professional and leave the patient room",
+   "Report to administration later"
+  ],
+  "x": "Conflict must not happen in front of the patient, so the nurse should ask both to act professionally and take the discussion outside the patient's room.",
+  "xa": "عند خلاف بين اثنين أمام المريض نطلب منهم التصرف بمهنية والخروج من الغرفة."
+ },
+ "6737": {
+  "x": "Primary health care principles include equity, community participation and accessible provision of essential health care, so all are correct.",
+  "xa": "مبادئ الرعاية الصحية الأولية تشمل العدالة ومشاركة المجتمع وتوفير الرعاية."
+ },
+ "6738": {
+  "x": "Malaria is carried by the female Anopheles mosquito (a vector); influenza and TB are respiratory and hepatitis B is bloodborne.",
+  "xa": "الملاريا تنتقل عن طريق البعوض (Vector)."
+ },
+ "6739": {
+  "x": "Dengue fever is transmitted by the Aedes mosquito vector; TB is airborne and hepatitis A and cholera are fecal–oral.",
+  "xa": "حمى الضنك (Dengue) مرض ينقله البعوض."
+ },
+ "6740": {
+  "x": "An advocate speaks and acts on behalf of clients who cannot represent themselves to protect their rights and access to care.",
+  "xa": "دور المدافع (Advocate) هو التحدث نيابة عن المريض الذي لا يستطيع الدفاع عن نفسه."
+ },
+ "6741": {
+  "x": "Prevalence is the proportion of a population with a disease (old and new cases) at a given time; incidence counts only new cases.",
+  "xa": "الانتشار (Prevalence) هو نسبة المصابين بالمرض في وقت معين."
+ },
+ "6742": {
+  "x": "The meningococcal vaccine is the key vaccine for Hajj pilgrims due to the risk of meningitis in crowds.",
+  "xa": "لقاح Meningococcal هو اللقاح المطلوب للحجاج."
+ },
+ "6744": {
+  "x": "Meningococcal ACWY vaccine is mandatory for Hajj; influenza is recommended and MMR and hepatitis A are not required.",
+  "xa": "اللقاح الإلزامي للحج هو Meningococcal."
+ },
+ "6745": {
+  "x": "The quadrivalent meningococcal ACWY vaccine is mandatory for all pilgrims; BCG, rabies and HPV are unrelated to Hajj requirements.",
+  "xa": "لقاح الحمى الشوكية الرباعي ACWY إلزامي قبل الحج."
+ },
+ "6746": {
+  "x": "The meningococcal vaccine is the recommended and required vaccine for Hajj.",
+  "xa": "لقاح Meningococcal هو لقاح الحج."
+ },
+ "6747": {
+  "x": "Saudi health requirements include meningococcal ACWY for all pilgrims, polio for those from affected countries, and seasonal influenza as recommended.",
+  "xa": "تطعيمات الحج: Meningococcal ACWY وشلل الأطفال للقادمين من دول معينة والإنفلونزا الموسمية."
+ },
+ "6749": {
+  "q": "A mother asks the nurse about her infant's risk of meningitis. Which of the following is the best nursing response to the mother?",
+  "x": "Routine Haemophilus influenzae type b (Hib) vaccination has greatly reduced bacterial meningitis in children; meningitis is common in infancy and no vaccine prevents all types.",
+  "xa": "لقاح Hib قلل حالات التهاب السحايا عند الأطفال بشكل كبير."
+ },
+ "6753": {
+  "x": "Severe respiratory distress with tracheal deviation after chest trauma indicates tension pneumothorax, a life-threatening emergency needing needle decompression; simple pneumothorax does not shift the trachea.",
+  "xa": "ضيق نفس شديد مع انحراف القصبة الهوائية بعد حادث = استرواح صدري ضاغط (Tension pneumothorax)."
+ },
+ "6754": {
+  "x": "pH 7.50 is alkalotic and PaCO2 30 is low while HCO3 24 is normal, so this is uncompensated respiratory alkalosis.",
+  "xa": "pH مرتفع و PaCO2 منخفض مع HCO3 طبيعي = قلاء تنفسي (Respiratory alkalosis)."
+ }
+}

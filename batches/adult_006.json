@@ -1,0 +1,535 @@
+{
+ "6757": {
+  "x": "A float nurse should get a patient whose care is familiar; a stable CHF patient on IV Lasix suits a surgical nurse, while post-angiography, post-open-heart and VT patients need specialised cardiac skills.",
+  "xa": "الممرض المنتدب ياخذ مريض رعايته مألوفة له مثل مريض فشل القلب على Lasix.",
+  "q": "A nurse manager floats an RN from the surgical ward to the CCU. Which patient should be assigned to this nurse?",
+  "o": [
+   "Patient just transferred after coronary angiography",
+   "Patient postoperative after open heart surgery",
+   "Patient on IV Lasix with congestive heart failure",
+   "Patient who had ventricular tachycardia and is connected to a cardiac monitor"
+  ]
+ },
+ "6758": {
+  "x": "Bradycardia with hypertension (widening pulse pressure) is part of Cushing's response to rising ICP; tachycardia with hypotension suggests shock instead.",
+  "xa": "ارتفاع ضغط الدماغ (ICP) يسبب بطء النبض وارتفاع ضغط الدم (Cushing's triad)."
+ },
+ "6761": {
+  "x": "For repeated abuse of a competent adult, the nurse's key role in preventing recurrence is safety planning: giving information about safe shelters and support services while documenting the injuries.",
+  "xa": "دور الممرض يعطيها معلومات عن مكان آمن ودعم (safe shelter) عشان ما يتكرر الأذى.",
+  "a": 1,
+  "q": "A 62-year-old woman is admitted to the emergency department for the fourth time this year, each time with severe injuries and bruises on her body. What is your responsibility as a nurse to prevent such an incident from happening again?"
+ },
+ "6763": {
+  "x": "Absent P waves in an alert, well-perfused patient suggests a stable atrial dysrhythmia such as atrial fibrillation, so IV amiodarone for rhythm/rate control is appropriate; defibrillation and cardioversion are for unstable patients.",
+  "xa": "المريض مستقر وما فيه P wave، فالعلاج دواء مثل amiodarone مو صدمة كهربائية.",
+  "q": "The nurse is caring for a 60-year-old in the Medical-Surgical Unit. On entering the room the nurse finds the patient alert and oriented, with healthy pink skin. The electrocardiogram shows absent P waves. Which initial action is the most important?",
+  "o": [
+   "Defibrillate",
+   "Cardioversion",
+   "Pacemaker preparation",
+   "Intravenous amiodarone"
+  ]
+ },
+ "6765": {
+  "x": "Prerenal causes from reduced renal perfusion, mainly dehydration/hypovolemia, are the most common cause of acute renal failure.",
+  "xa": "أشهر سبب للفشل الكلوي الحاد هو الجفاف (Dehydration) وقلة تروية الكلى."
+ },
+ "6767": {
+  "x": "Low pH with high PaCO2 means respiratory acidosis, and a normal HCO3 shows the kidneys have not yet compensated, so it is uncompensated.",
+  "xa": "pH منخفض و PCO2 عالي و HCO3 طبيعي = حماض تنفسي غير معاوض.",
+  "q": "ABG reading shows low pH, high PCO2 and normal HCO3. What is the interpretation?",
+  "o": [
+   "Compensated respiratory acidosis",
+   "Uncompensated respiratory acidosis",
+   "Metabolic acidosis",
+   "Metabolic alkalosis"
+  ]
+ },
+ "6771": {
+  "x": "Eye drops are instilled into the lower conjunctival sac, not directly onto the cornea, to avoid injury and discomfort.",
+  "xa": "قطرة العين تنحط في الكيس الملتحمي السفلي (conjunctival sac) مو على القرنية.",
+  "q": "A 44-year-old woman presented to the Emergency Department with eye pain and redness. She was diagnosed with uveitis related to a viral infection. The doctor prescribed dexamethasone eye drops. Where is the correct place to instill eye drops?"
+ },
+ "6773": {
+  "x": "Incisional pain after spinal anesthesia wears off triggers a sympathetic response (high BP, tachycardia, tachypnea, pallor, irritability) with a dry wound and normal temperature, so giving the ordered analgesia is the most appropriate action.",
+  "xa": "الألم بعد زوال البنج يرفع الضغط والنبض، فأول شي نعطي مسكن الألم.",
+  "a": 1,
+  "q": "A 47-year-old patient received spinal anesthesia five hours ago in the operating theatre and was transferred to the surgical unit. A few hours later the patient complains of incisional pain. The surgical site is dry and intact but the patient looks pale and irritable. BP 175/90, HR 112, RR 27, Temp 37.6. What is the most appropriate nursing intervention?",
+  "o": [
+   "Take a 12-lead ECG",
+   "Administer pain medication",
+   "Notify treating physician",
+   "Start IV infusion and place patient supine"
+  ]
+ },
+ "6774": {
+  "x": "An aortic dissection is life-threatening and needs immediate surgery, so it is classified as emergency surgery.",
+  "xa": "تسلخ الشريان الأورطي عملية طارئة (Emergency) لأنه يهدد الحياة.",
+  "q": "A patient has a dissecting aortic aneurysm. The patient's surgery would be categorized as:"
+ },
+ "6775": {
+  "x": "A surgical cap covers the hair and respects the patient's modesty while keeping the sterile field safe, unlike a personal scarf.",
+  "xa": "نخليها تلبس غطاء رأس جراحي (surgical cap) يحترم حجابها ويحافظ على التعقيم.",
+  "q": "A nurse is assigned to care for a Muslim woman undergoing emergency caesarean section. The patient asks to wear a head scarf during the surgery. Which of the following is the most appropriate?",
+  "o": [
+   "Ask the patient to remove the scarf",
+   "Tell the patient that it is ok to wear the scarf",
+   "Ask the patient to wear a surgical cap",
+   "Tell the patient that her request will be decided during the surgery"
+  ]
+ },
+ "6776": {
+  "x": "ST elevation in leads II, III and aVF reflects an inferior wall MI, usually from right coronary artery occlusion.",
+  "xa": "ارتفاع ST في II و III و aVF = جلطة سفلية (Inferior MI).",
+  "q": "A 37-year-old man presents to the emergency department with chest pain. An ECG shows significant ST elevation in leads II, III and aVF, indicating MI related to coronary artery occlusion. What is the location of the MI?"
+ },
+ "6777": {
+  "x": "In terminal metastatic cancer, CPR would not restore meaningful life and would only prolong suffering, so withholding it is based on medical futility, not euthanasia or denial of rights.",
+  "xa": "عدم الإنعاش (DNR) لأن الإنعاش بلا فائدة (futile) ويطوّل المعاناة، وليس قتل رحيم.",
+  "a": 3,
+  "q": "A semiconscious woman in the Medical Ward has pancreatic cancer metastasized to her liver and lungs and is admitted for supportive treatment. Her physicians discussed with the family that she will not be given cardiopulmonary resuscitation if she goes into cardiac arrest. Her two sons agreed but the daughter is indecisive. Which of the following is the critical thinking behind not providing cardiopulmonary resuscitation?",
+  "o": [
+   "Unilateral judgment of health professionals",
+   "Refusal of patient's right to treatment",
+   "Ethical dilemma and indecisiveness",
+   "CPR would be futile and only prolong suffering"
+  ]
+ },
+ "6778": {
+  "x": "Hypermagnesemia depresses cardiac conduction, causing arrhythmias such as bradycardia and heart block with prolonged PR and wide QRS; prominent U waves and ST depression suggest hypokalemia.",
+  "xa": "ارتفاع المغنيسيوم يسبب اضطراب نظم القلب (Arrhythmias).",
+  "q": "A nurse is caring for a 58-year-old patient. Lab result: Magnesium 2.8 mmol/L (normal 0.7-1.2 mmol/L). Which ECG change is the nurse expected to note?"
+ },
+ "6781": {
+  "x": "Restlessness, confusion and respiratory depression after midazolam suggest benzodiazepine overdose, which is reversed with flumazenil while supporting oxygenation; defibrillation and epinephrine are not indicated.",
+  "xa": "مضاد الميدازولام هو flumazenil مع دعم التنفس بالأكسجين.",
+  "q": "A preoperative patient took midazolam hydrochloride and became restless with respiratory distress and confusion. What should the nurse and surgical team do?",
+  "o": [
+   "Defibrillate the patient",
+   "Administer the antidote (flumazenil)",
+   "Administer epinephrine",
+   "Ventilate the patient with oxygen therapy"
+  ]
+ },
+ "6782": {
+  "x": "First-degree AV block is slowed conduction through the AV node, seen as a prolonged PR interval (>0.20 s) with every P followed by a QRS.",
+  "xa": "البلوك الأول (First-degree AV block) = بطء التوصيل في AV node وPR طويل."
+ },
+ "6783": {
+  "x": "MAP = (2×65 + 180)/3 ≈ 103; CPP = MAP − ICP = 103 − 25 = 78 mmHg.",
+  "xa": "CPP = MAP − ICP = 103 − 25 = 78 mmHg.",
+  "q": "The nurse is assessing a patient after craniotomy. The patient's blood pressure is 180/65 mmHg and ICP is 25 mmHg. What is the patient's cerebral perfusion pressure?",
+  "o": [
+   "72 mmHg",
+   "81 mmHg",
+   "78 mmHg",
+   "83 mmHg"
+  ]
+ },
+ "6784": {
+  "x": "Calmly restating the clinical concern (risk of limb loss) keeps the focus on the patient and is assertive communication; guilt-tripping, threats or backing down are inappropriate.",
+  "xa": "نركّز على حالة المريض بهدوء ونوضح الخطر على رجله.",
+  "a": 1,
+  "q": "The nurse is monitoring a client in the Medical-Surgical Unit who is recovering overnight following a femoral angioplasty and observes that his leg has become pale and cool to the touch. After paging the health care provider for an emergency evaluation, the nurse receives an angry telephone call asking why this department always calls at 2 AM with ridiculous questions. Which of the following is the most appropriate response?",
+  "o": [
+   "\"How would you feel if it was your father not getting the medical care he needed?\"",
+   "\"I am worried that this man may lose his leg unless something is done immediately.\"",
+   "\"Your behavior at this time is extremely unprofessional, and I will be making a formal report to my supervisor.\"",
+   "\"I'm sorry to disturb you; I will call again in the morning.\""
+  ]
+ },
+ "6785": {
+  "x": "Change in level of consciousness (restlessness, confusion) is the earliest sign of rising ICP, so its absence best shows ICP is not increasing.",
+  "xa": "أول علامة لارتفاع ICP تغير الوعي، فغياب التشوش والقلق يدل إن الضغط ما ارتفع.",
+  "q": "Which initial sign should the nurse assess that indicates the patient's ICP is not increased?"
+ },
+ "6786": {
+  "x": "For a stable patient needing neurological monitoring, GCS is commonly reassessed every 2-4 hours, and more often (every 15 minutes to hourly) if the condition is acute or changing.",
+  "xa": "تقييم Glasgow Coma Scale للمريض المستقر كل ٢-٤ ساعات، وأكثر إذا الحالة حادة.",
+  "q": "How often should the nurse assess the Glasgow Coma Scale?"
+ },
+ "6788": {
+  "x": "A positive Brudzinski's sign (neck flexion causes hip and knee flexion) indicates meningeal irritation; negative Kernig's and absent nuchal rigidity are normal.",
+  "xa": "علامة Brudzinski الإيجابية تدل على التهاب السحايا (meningitis).",
+  "q": "A 71-year-old man underwent burr hole craniotomy for a subdural hematoma days ago. Which of the following indicates the patient has meningitis?",
+  "o": [
+   "Negative Kernig's sign",
+   "Positive Brudzinski's sign",
+   "Absence of nuchal rigidity",
+   "Glasgow Coma Scale of 14 points"
+  ]
+ },
+ "6789": {
+  "x": "Eyes open spontaneously (E4), inappropriate words such as \"blue\" (V3) and withdrawal to pain (M4) give GCS 4+3+4 = 11.",
+  "xa": "GCS = عيون 4 + كلام غير مناسب 3 + سحب من الألم 4 = 11.",
+  "a": 1
+ },
+ "6790": {
+  "x": "Prolonged sweating in extreme heat plus vomiting causes potassium loss, producing muscle cramps, weakness and fatigue (hypokalemia).",
+  "xa": "التعرق والقيء في الحر يسبب نقص البوتاسيوم (Hypokalemia) وتشنج العضلات.",
+  "q": "A 62-year-old patient presents to the emergency department complaining of muscle cramps, nausea, vomiting and fatigue. The outside temperature is 45°C and he had been working outside in the sun all day. He says his fingers are numb. BP 106/58, HR 99, RR 22, Temp 37.4. Which electrolyte will be below the normal range?"
+ },
+ "6791": {
+  "x": "Life-threatening findings like respiratory distress and severe bradycardia require a rapid emergency database focused on ABCs, not a complete assessment.",
+  "xa": "الحالة تهدد الحياة، فنجمع بيانات طارئة (Emergency database) بسرعة.",
+  "q": "A cardiac care unit nurse gathers data about a myocardial infarction patient who has breathing difficulty and severe bradycardia. Which type of database is most suitable?"
+ },
+ "6792": {
+  "x": "A fast rate with a wide QRS (0.18 s, >0.12) and no P waves is ventricular tachycardia; SVT and sinus tachycardia have narrow QRS, and VF has no clear QRS.",
+  "xa": "نبض سريع مع QRS عريض وبدون P wave = تسرع بطيني (VT).",
+  "q": "A cardiac monitor for a patient in a Coronary Care Unit shows an abnormal rhythm with a heart rate of 159 beats/min, QRS complex of 0.18 second, and absent P waves. What is the likely dysrhythmia?"
+ },
+ "6795": {
+  "x": "Thoracentesis for pleural fluid is usually done posteriorly at the 7th-8th intercostal space, below the fluid level but above the diaphragm.",
+  "xa": "بزل الجنبة (thoracentesis) يكون بين الضلع ٧ و ٨ من الخلف.",
+  "q": "A patient was brought to the emergency room because of a sudden onset of difficulty breathing. A stat X-ray revealed fluid in the pleural space. The doctor ordered an immediate thoracentesis. Which site should be prepared?",
+  "o": [
+   "Between 5th and 6th intercostal space",
+   "Between 6th and 7th intercostal space",
+   "Between 7th and 8th intercostal space",
+   "Between 8th and 9th intercostal space"
+  ]
+ },
+ "6796": {
+  "x": "Pruritus with difficulty swallowing after allergen exposure signals anaphylaxis; after securing the airway, epinephrine is the first-line drug, with steroids only as adjuncts.",
+  "xa": "الحساسية الشديدة (anaphylaxis) علاجها الأول epinephrine.",
+  "q": "A patient with an allergy to cats arrives at the emergency department with pruritus and difficulty swallowing after visiting someone who has three cats. In addition to confirming airway patency, which of the following is most appropriate to prepare the patient for?",
+  "o": [
+   "Intravenous line insertion",
+   "Intravenous glucocorticoid",
+   "Subcutaneous epinephrine",
+   "Application of ice to the throat"
+  ]
+ },
+ "6799": {
+  "x": "Restrictive cardiomyopathy limits ventricular filling, causing heart-failure features: dyspnea, cough, fatigue/weakness and edema; pericarditis typically presents with sharp chest pain and a friction rub.",
+  "xa": "اعتلال عضلة القلب المقيد (Restrictive cardiomyopathy) يسبب ضيق نفس وكحة وتعب وتورم.",
+  "a": 3,
+  "q": "An elderly patient is admitted to the ICU with dyspnea, cough, expectoration, weakness and edema. Which condition is most consistent with these symptoms?",
+  "o": [
+   "Pericarditis",
+   "Hypertension",
+   "Obliterative cardiomyopathy",
+   "Restrictive cardiomyopathy"
+  ]
+ },
+ "6800": {
+  "x": "A saw-tooth pattern of flutter (F) waves is characteristic of atrial flutter; atrial fibrillation shows irregular wavy baseline.",
+  "xa": "شكل المنشار (saw-tooth) في ECG = Atrial flutter."
+ },
+ "6801": {
+  "x": "Early after a burn, fluid shifts out of vessels cause hemoconcentration, so hemoglobin/hematocrit is monitored first to guide fluid resuscitation.",
+  "xa": "بعد الحرق نراقب الهيموجلوبين/الهيماتوكريت أول لأن الدم يتركز بسبب فقد السوائل.",
+  "a": 3
+ },
+ "6805": {
+  "x": "Duplex (Doppler) ultrasound is the standard test to confirm DVT; the Perthes test only assesses deep vein patency in varicose veins, and ECG/X-ray do not show clots.",
+  "xa": "تأكيد جلطة الساق (DVT) يكون بالأشعة الصوتية Doppler ultrasound.",
+  "a": 3,
+  "q": "Which test confirms DVT?",
+  "o": [
+   "Negative Perthes test",
+   "Positive Perthes test",
+   "ECG",
+   "Duplex (Doppler) ultrasound"
+  ]
+ },
+ "6808": {
+  "x": "In a life-threatening emergency with an unconscious patient and no available decision-maker, consent is implied, so the procedure proceeds; nurses and supervisors cannot sign consent for the patient.",
+  "xa": "في الطوارئ والمريض فاقد الوعي، الموافقة ضمنية (implied consent) وتُجرى العملية.",
+  "q": "An unconscious patient needs emergency surgery and the family is 2 hours away from the hospital. What should be done about consent?"
+ },
+ "6809": {
+  "x": "Cardiogenic shock results from the heart failing as a pump, so cardiac output falls and tissues are underperfused.",
+  "xa": "صدمة القلب (cardiogenic shock) سببها ضعف القلب كمضخة.",
+  "q": "What occurs during cardiogenic shock and results in inadequate tissue perfusion?",
+  "o": [
+   "Increased arterial resistance",
+   "Decreased effectiveness of the heart as a pump",
+   "Increased shunting of critical blood flow to the heart",
+   "Decreased capacity of the venous beds"
+  ]
+ },
+ "6810": {
+  "x": "Severe COPD causes CO2 retention from impaired ventilation, leading to respiratory acidosis; alkalosis is not typical.",
+  "xa": "الانسداد الرئوي الشديد (COPD) يحبس CO2 ويسبب حماض تنفسي.",
+  "a": 0,
+  "q": "Which of the following indicates severe COPD?",
+  "o": [
+   "Respiratory acidosis",
+   "Respiratory alkalosis",
+   "Metabolic alkalosis",
+   "Metabolic acidosis"
+  ]
+ },
+ "6811": {
+  "x": "In head trauma from a car crash, cervical spine injury must be assumed, so the spine is stabilized immediately while the airway is opened (airway with c-spine control).",
+  "xa": "في إصابات الحوادث نثبت الرقبة (cervical spine) أول مع فتح مجرى التنفس.",
+  "q": "A patient with a head injury from a car accident is brought to the emergency department. What is the priority nursing action?"
+ },
+ "6814": {
+  "x": "Clear fluid from the nose (CSF rhinorrhea) suggests a basilar skull fracture tearing the dura.",
+  "xa": "خروج سائل شفاف من الأنف (CSF) يدل على كسر قاع الجمجمة (Basilar skull fracture)."
+ },
+ "6818": {
+  "x": "Incisional pain after spinal anesthesia wears off triggers a sympathetic response (high BP, tachycardia, tachypnea, pallor, irritability) with a dry wound and normal temperature, so giving the ordered analgesia is the most appropriate action.",
+  "xa": "الألم بعد زوال البنج يرفع الضغط والنبض، فأول شي نعطي مسكن الألم.",
+  "a": 1,
+  "q": "A 47-year-old patient received spinal anesthesia five hours ago in the operating theatre and was transferred to the surgical unit. A few hours later the patient complains of incisional pain. The surgical site is dry and intact but the patient looks pale and irritable. BP 175/90, HR 112, RR 27, Temp 37.6. What is the most appropriate nursing intervention?",
+  "o": [
+   "Take a 12-lead ECG",
+   "Administer pain medication",
+   "Notify treating physician",
+   "Start IV infusion and place patient supine"
+  ]
+ },
+ "6829": {
+  "x": "Elevating the head of bed about 30° promotes venous drainage from the brain and keeps ICP normal; lying flat, lowering the head or coughing raise ICP.",
+  "xa": "نرفع رأس السرير ٣٠ درجة عشان نحافظ على ضغط الدماغ (ICP) طبيعي."
+ },
+ "6830": {
+  "x": "High potassium disturbs cardiac conduction and can cause fatal dysrhythmias and cardiac arrest, the most serious complication.",
+  "xa": "ارتفاع البوتاسيوم (Hyperkalemia) أخطر شي فيه توقف القلب."
+ },
+ "6831": {
+  "x": "Hypotension with distended neck veins after trauma points to cardiac tamponade (Beck's triad with muffled heart sounds); hypovolemic shock causes flat neck veins.",
+  "xa": "هبوط الضغط مع انتفاخ أوردة الرقبة بعد حادث = اندحاس القلب (Cardiac tamponade)."
+ },
+ "6833": {
+  "x": "Among the choices, establishing circulation and ventilation through CPR (airway and breathing with compressions) is the priority; glucose, IV fluids and vital signs come later.",
+  "xa": "في توقف القلب الأولوية الإنعاش (CPR) ومجرى التنفس، مو الفحوصات.",
+  "o": [
+   "Check blood glucose",
+   "Start IV fluids",
+   "Ensure airway and breathing",
+   "Take vital signs"
+  ]
+ },
+ "6836": {
+  "x": "DKA is a metabolic acidosis caused by insulin deficiency, leading to fat breakdown and ketone accumulation.",
+  "xa": "DKA حماض استقلابي بسبب نقص الأنسولين وتراكم الكيتونات."
+ },
+ "6837": {
+  "x": "Severe dehydration is the immediate threat in DKA, so an IV normal saline bolus comes first, before IV (not subcutaneous) insulin.",
+  "xa": "أول شي في DKA محلول ملحي Normal saline بالوريد لتعويض الجفاف."
+ },
+ "6840": {
+  "x": "pH 7.10 with high PaCO2 (70) and normal HCO3 (24) is respiratory acidosis without renal compensation.",
+  "xa": "pH منخفض و CO2 عالي و HCO3 طبيعي = حماض تنفسي غير معاوض.",
+  "q": "A patient's ABG shows pH 7.10, PaCO2 70 mmHg, and HCO3 24 mEq/L. What does this mean?",
+  "o": [
+   "Respiratory alkalosis, partially compensated",
+   "Respiratory acidosis, uncompensated",
+   "Metabolic alkalosis, partially compensated",
+   "Metabolic acidosis, uncompensated"
+  ]
+ },
+ "6844": {
+  "x": "MAP = (2×65 + 180)/3 ≈ 103 mmHg; CPP = 103 − 25 = 78 mmHg.",
+  "xa": "CPP = MAP − ICP = 103 − 25 = 78 mmHg."
+ },
+ "6845": {
+  "x": "After ensuring scene safety, the rescuer checks responsiveness before calling for help and starting CPR.",
+  "xa": "بعد التأكد من أمان المكان نتحقق من استجابة المصاب (responsiveness)."
+ },
+ "6847": {
+  "x": "Low pH with elevated PaCO2 means CO2 retention, which is respiratory acidosis.",
+  "xa": "pH منخفض مع CO2 مرتفع = حماض تنفسي (Respiratory acidosis)."
+ },
+ "6848": {
+  "x": "Acidic pH with both high PCO2 (respiratory) and low HCO3 (metabolic) means both components are causing acidosis: mixed acidosis.",
+  "xa": "pH منخفض مع CO2 عالي و HCO3 منخفض = حماض مختلط (Mixed acidosis).",
+  "q": "ABG results: pH 7.28, HCO3 18, PCO2 51. What is the interpretation?"
+ },
+ "6852": {
+  "x": "A rapid rhythm arising from the ventricles (wide QRS) is ventricular tachycardia; VF is chaotic with no organized complexes.",
+  "xa": "نظم سريع من البطينين = Ventricular tachycardia."
+ },
+ "6854": {
+  "x": "Chaotic ventricular activity without identifiable QRS complexes is ventricular fibrillation; asystole is a flat line.",
+  "xa": "نشاط بطيني عشوائي بدون QRS = رجفان بطيني (VF)."
+ },
+ "6855": {
+  "x": "Chaotic irregular waves with no QRS complexes indicate ventricular fibrillation; atrial fibrillation still has QRS complexes.",
+  "xa": "موجات عشوائية بدون QRS = Ventricular fibrillation."
+ },
+ "6857": {
+  "x": "A burn extending through the epidermis and dermis into subcutaneous fat is a full-thickness (third-degree) burn.",
+  "xa": "حرق يوصل للدهون تحت الجلد = حرق درجة ثالثة (Full-thickness).",
+  "o": [
+   "First-degree",
+   "Second-degree",
+   "Third-degree (full-thickness)",
+   "Fourth-degree"
+  ]
+ },
+ "6858": {
+  "x": "In a code, the immediate priority is high-quality chest compressions (CPR); documentation and family contact are secondary.",
+  "xa": "في حالة الكود الأولوية بدء الإنعاش والضغط على الصدر."
+ },
+ "6861": {
+  "x": "ECG findings of MI (ST elevation, T inversion, pathological Q waves) are interpreted as myocardial infarction.",
+  "xa": "علامات الجلطة في ECG تعني Myocardial infarction (MI)."
+ },
+ "6864": {
+  "x": "High-speed head trauma causes brain swelling or bleeding that raises intracranial pressure.",
+  "xa": "إصابة الرأس بسرعة عالية تسبب ارتفاع ضغط الدماغ (ICP)."
+ },
+ "6865": {
+  "x": "0.45% saline is hypotonic and moves water into cells, so it corrects hypernatremia; hypotensive, shocked or dehydrated DKA patients first need isotonic fluids to support blood pressure.",
+  "xa": "المحلول ناقص التوتر 0.45% يُعطى لارتفاع الصوديوم (Hypernatremia).",
+  "a": 0,
+  "o": [
+   "Hypernatremia",
+   "Hypoglycemia",
+   "Patient with DKA, dehydration, low BP",
+   "Shock"
+  ]
+ },
+ "6866": {
+  "x": "Current resuscitation guidelines use C-A-B, so starting chest compressions immediately is the priority in cardiac arrest, before airway, IV or BP.",
+  "xa": "في توقف القلب نبدأ الضغط على الصدر فوراً (C-A-B).",
+  "a": 1
+ },
+ "6868": {
+  "x": "Covering the client and leaving the call light within reach maintains safety and privacy if the nurse must step out.",
+  "xa": "نغطي المريض ونخلي جرس النداء قريب منه قبل ما نطلع.",
+  "o": [
+   "Quickly finish the bath before answering the call",
+   "Immediately leave the client's room and answer the call",
+   "Cover the client, place the call light within reach, and then leave to answer the call",
+   "Leave the door open, ask staff to monitor the client, and then leave to answer the call"
+  ]
+ },
+ "6870": {
+  "x": "MAOIs block tyramine breakdown, so tyramine-rich foods (aged cheese, cured meats) can cause a hypertensive crisis.",
+  "xa": "مرضى MAOIs يتجنبون أكل فيه tyramine عشان ما يصير ارتفاع ضغط خطير.",
+  "q": "Patients on MAOIs avoid tyramine-rich foods to prevent:"
+ },
+ "6871": {
+  "x": "Tachycardia and delayed capillary refill with a still-normal BP mean the child is compensating for shock; hypotension would mark decompensation.",
+  "xa": "نبض سريع وتأخر امتلاء الشعيرات مع ضغط طبيعي = صدمة معاوضة (Compensated shock).",
+  "q": "What is the most accurate clinical interpretation for a 6-year-old with HR 140, BP 95/60 and capillary refill of 4 seconds?"
+ },
+ "6873": {
+  "x": "Absent peripheral perfusion means blood is not reaching the extremities, i.e. circulatory compromise, which may be due to several causes.",
+  "xa": "غياب التروية الطرفية يدل على خلل في الدورة الدموية (Circulatory compromise).",
+  "q": "Absent peripheral perfusion indicates:"
+ },
+ "6875": {
+  "x": "No P waves with a wavy baseline and an irregular narrow-QRS rhythm is atrial fibrillation.",
+  "xa": "بدون P wave مع خط متموج ونبض غير منتظم = Atrial fibrillation.",
+  "q": "A nurse is watching the cardiac monitor and a client's rhythm suddenly changes. There are no P waves; instead there are wavy lines. The QRS complexes measure 0.08 second but are irregular, with a rate of 120 beats a minute. The nurse interprets this rhythm as:"
+ },
+ "6889": {
+  "x": "A chaotic rhythm with no P waves or QRS complexes is ventricular fibrillation.",
+  "xa": "نظم عشوائي بدون P ولا QRS = Ventricular fibrillation.",
+  "q": "The nurse identifies a chaotic, irregular rhythm with no identifiable P waves or QRS complexes. What is this rhythm?",
+  "o": [
+   "Atrial fibrillation",
+   "Ventricular tachycardia",
+   "Ventricular fibrillation",
+   "Normal sinus rhythm"
+  ]
+ },
+ "6892": {
+  "x": "Pain after fatty food referred to the right shoulder suggests cholecystitis, felt in the right upper quadrant of the abdomen.",
+  "xa": "التهاب المرارة يسبب ألم في الجزء العلوي الأيمن من البطن ويمتد للكتف الأيمن.",
+  "a": 0,
+  "q": "A patient in the emergency room has a two-day history of vomiting and abdominal pain referred to the right shoulder after eating fried food. Where would the patient mainly feel the abdominal pain?",
+  "o": [
+   "Right upper abdomen (right upper quadrant)",
+   "Upper left abdomen",
+   "Lower right abdomen",
+   "Lower left abdomen"
+  ]
+ },
+ "6895": {
+  "x": "Obstetric hemorrhage, especially postpartum hemorrhage, is the leading cause of maternal death worldwide.",
+  "xa": "أشهر سبب لوفيات الأمهات هو النزيف (Hemorrhage).",
+  "q": "What is the most common cause of maternal mortality?"
+ },
+ "6897": {
+  "x": "Elevating the head of bed (about 30°) improves venous outflow from the brain and lowers ICP.",
+  "xa": "نرفع رأس السرير لتخفيف ضغط الدماغ (ICP)."
+ },
+ "6902": {
+  "x": "Potassium abnormalities (especially hyperkalemia) most directly disrupt cardiac conduction and can cause cardiac arrest.",
+  "xa": "اختلال البوتاسيوم (Potassium) أكثر شي يسبب توقف القلب.",
+  "q": "Which of the following electrolytes can cause cardiac arrest?"
+ },
+ "6904": {
+  "x": "The sinoatrial (SA) node fires fastest and sets the heart rate, making it the primary pacemaker.",
+  "xa": "العقدة الجيبية (SA node) هي منظم ضربات القلب الأساسي.",
+  "o": [
+   "Atrioventricular (AV) node",
+   "Purkinje fibers",
+   "Ventricular tissue",
+   "Sinoatrial (SA) node"
+  ]
+ },
+ "6905": {
+  "x": "Left-sided failure backs blood into the lungs, causing pulmonary congestion with crackles; hepatic engorgement is a right-sided sign.",
+  "xa": "فشل القلب الأيسر يسبب احتقان الرئة وطقطقة (Crackles)."
+ },
+ "6911": {
+  "x": "Cushing's triad (hypertension with widened pulse pressure, bradycardia, irregular respirations) is a late sign of brainstem compression; headache and vomiting appear earlier.",
+  "xa": "ثلاثي Cushing علامة متأخرة لارتفاع ضغط الدماغ (ICP).",
+  "q": "Which of the following is a late sign of increased intracranial pressure (ICP)?"
+ },
+ "6912": {
+  "x": "A regular wide-QRS rhythm at 180/min without P waves is ventricular tachycardia.",
+  "xa": "نظم منتظم سريع مع QRS عريض بدون P = Ventricular tachycardia."
+ },
+ "6913": {
+  "x": "An irregularly irregular rhythm without clear P waves is atrial fibrillation.",
+  "xa": "نظم غير منتظم تماماً بدون P waves = Atrial fibrillation."
+ },
+ "6914": {
+  "x": "Chaotic waves with no clear QRS complexes are ventricular fibrillation.",
+  "xa": "موجات عشوائية بدون QRS = Ventricular fibrillation."
+ },
+ "6915": {
+  "x": "Sawtooth flutter waves between QRS complexes are typical of atrial flutter.",
+  "xa": "موجات المنشار بين QRS = Atrial flutter."
+ },
+ "6917": {
+  "x": "A chaotic waveform with no P, QRS or T waves in a pulseless patient is ventricular fibrillation, a shockable rhythm; PEA shows organized complexes and asystole is flat.",
+  "xa": "موجات عشوائية والمريض بدون نبض = VFib ويحتاج صدمة كهربائية.",
+  "q": "A client's ECG monitor displays a chaotic, irregular waveform with no discernible P waves, QRS complexes, or T waves. The client is unresponsive and pulseless. This rhythm is identified as:"
+ },
+ "6918": {
+  "x": "GCS 6 indicates deep coma; such a patient cannot obey commands (and, being ventilated, cannot speak).",
+  "xa": "GCS 6 يعني غيبوبة عميقة والمريض ما يطيع الأوامر.",
+  "q": "A patient on a mechanical ventilator has a GCS score of 6. Which finding should the nurse expect?"
+ },
+ "6927": {
+  "x": "A conscious 19-year-old is a legal adult and must give her own consent, even for emergency surgery.",
+  "xa": "عمرها ١٩ وواعية، فهي اللي توقّع الموافقة بنفسها."
+ },
+ "6928": {
+  "x": "Prolonged vomiting loses more water than solute, concentrating the blood and increasing serum osmolarity.",
+  "xa": "القيء المستمر يسبب فقد سوائل فترتفع أسمولية الدم (osmolarity)."
+ },
+ "6929": {
+  "x": "Asking whether she will be \"normal again\" after disfiguring burns reflects low self-confidence related to altered body image, the main concern.",
+  "xa": "سؤالها \"هل برجع طبيعية\" يدل على ضعف الثقة بالنفس بسبب التشوه (body image).",
+  "a": 1,
+  "q": "A 26-year-old married woman is admitted to the plastic surgery ward for correction of burn strictures and skin grafting on her neck and lower face under general anesthesia. The surgeon explained that she will have a series of similar surgeries and needs to use family planning until treatment ends. The patient asked the nurse whether she will be normal again. What does her question most likely indicate?",
+  "o": [
+   "Lack of understanding of surgical procedure",
+   "Chronic low self-confidence due to disfigurement",
+   "Possible discontinuation of long-term treatment",
+   "Lack of family's support and caring"
+  ]
+ },
+ "6930": {
+  "x": "When a patient cannot consent and the spouse is absent, consent should come from the legally authorized representative (legal guardian), not staff or any relative.",
+  "xa": "إذا المريضة ما تقدر توافق والزوج غايب، الموافقة من الولي القانوني (Legal guardian)."
+ },
+ "6931": {
+  "x": "Severe right lower quadrant pain with nausea and vomiting is classic for appendicitis; cholecystitis is right upper, diverticulitis left lower, pancreatitis epigastric.",
+  "xa": "ألم أسفل البطن الأيمن مع غثيان = التهاب الزائدة (Appendicitis)."
+ }
+}
