@@ -1,0 +1,390 @@
+{
+ "18335": {
+  "x": "The Ballard score uses neuromuscular and physical maturity signs to estimate a newborn's gestational age; APGAR rates adaptation at birth, FLACC rates pain and Glasgow rates consciousness.",
+  "xa": "مقياس Ballard يُستخدم لتقدير عمر الحمل (gestational age) للمولود."
+ },
+ "18336": {
+  "x": "Newborns have poor temperature control because of a large surface area, thin skin, little fat and no shivering, so thermoregulation is immature.",
+  "xa": "تنظيم الحرارة (thermoregulation) غير مكتمل عند المولود."
+ },
+ "18337": {
+  "x": "Thermoregulation is immature at birth: the newborn loses heat easily and relies on brown fat rather than shivering.",
+  "xa": "المولود لا يتحكم جيدًا بحرارة جسمه لأن تنظيم الحرارة غير ناضج."
+ },
+ "18338": {
+  "x": "In TEF, air passes from the trachea through the fistula into the stomach, causing abdominal distension; choking, drooling and cyanosis with feeds are also typical, whereas projectile vomiting suggests pyloric stenosis.",
+  "xa": "في TEF يدخل الهواء للمعدة فيسبب انتفاخ البطن (abdominal distension)."
+ },
+ "18340": {
+  "x": "Antenatal corticosteroids such as dexamethasone or betamethasone given to the mother speed fetal lung maturity and surfactant production, reducing neonatal RDS.",
+  "xa": "يُعطى Dexamethasone للأم قبل الولادة المبكرة لإنضاج رئة الجنين ومنع RDS."
+ },
+ "18342": {
+  "x": "Tears when crying show that body fluids are being restored; sunken fontanel, dry mucosa and low urine output are signs of ongoing dehydration.",
+  "xa": "بكاء الطفل بدموع علامة على تحسن الجفاف."
+ },
+ "18343": {
+  "x": "Intussusception classically causes red currant jelly stools and a sausage-shaped abdominal mass; an olive-shaped mass is pyloric stenosis and failure to pass meconium or ribbon stool suggests Hirschsprung disease.",
+  "xa": "الانغلاف (intussusception): براز يشبه جيلي التوت الأحمر وكتلة على شكل سجق."
+ },
+ "18344": {
+  "x": "Because an infant's skull sutures and fontanels are open, rising ICP pushes the fontanel outward so it bulges; a sunken fontanel indicates dehydration.",
+  "xa": "اليافوخ المنتفخ (bulging fontanel) علامة ارتفاع ضغط الدماغ عند الرضيع."
+ },
+ "18345": {
+  "x": "Preterm infants have abundant lanugo, few plantar creases, soft ear cartilage and plenty of vernix; the other options describe term or post-term babies.",
+  "xa": "الشعر الزغبي الكثيف (lanugo) من علامات الخديج."
+ },
+ "18346": {
+  "x": "Dehydration reduces tissue fluid and urine volume, producing poor skin turgor and concentrated urine; the other options describe normal or overhydrated states.",
+  "xa": "الجفاف: ضعف مرونة الجلد (poor skin turgor) وبول مركز."
+ },
+ "18347": {
+  "x": "After circumcision, petroleum jelly on the site and a loosely fastened diaper prevent sticking and pressure; tight dressings and alcohol irritate and delay healing.",
+  "xa": "بعد الختان: فازلين على المكان وحفاض واسع."
+ },
+ "18349": {
+  "x": "Evaporative heat loss comes from amniotic fluid drying off the wet skin, so drying the newborn immediately prevents it.",
+  "xa": "تجفيف المولود فورًا يمنع فقد الحرارة بالتبخر (evaporation)."
+ },
+ "18350": {
+  "x": "Prewarming everything that touches the baby and keeping the infant dry and covered limits conduction, convection, radiation and evaporation losses; the other options increase heat loss.",
+  "xa": "تدفئة الأدوات مسبقًا وتغطية المولود يمنع فقد الحرارة."
+ },
+ "18351": {
+  "x": "Drying the newborn right after birth removes the fluid whose evaporation would cool the baby; windows and delayed drying increase heat loss.",
+  "xa": "التجفيف الفوري بعد الولادة يمنع فقد الحرارة بالتبخر."
+ },
+ "18352": {
+  "x": "Preterm infants have weak immunity, so strict infection-control practice, especially hand hygiene, is the most effective protection; immediate vaccination or limiting feeds does not prevent NICU infection.",
+  "xa": "الالتزام الصارم بمكافحة العدوى ونظافة اليدين يحمي الخديج في NICU."
+ },
+ "18353": {
+  "x": "In congenital diaphragmatic hernia, bag-mask ventilation forces air into the stomach and bowel in the chest, further compressing the lung, so the baby is intubated immediately and the stomach decompressed with an orogastric tube.",
+  "xa": "في الفتق الحجابي الخلقي (CDH) نتجنب الأمبوباغ والكمامة ونلجأ للأنبوب الرغامي فورًا."
+ },
+ "18354": {
+  "x": "Hirschsprung disease lacks ganglion cells in the distal colon, so the classic early sign is failure to pass meconium within 24–48 hours.",
+  "xa": "عدم خروج العقي (meconium) خلال 24–48 ساعة علامة مرض Hirschsprung."
+ },
+ "18355": {
+  "x": "Maternal hyperglycemia crosses the placenta and triggers fetal hyperinsulinism, which promotes growth and causes macrosomia; after birth the baby is at risk of hypoglycemia, not hyperglycemia.",
+  "xa": "سكري الحمل يسبب كبر حجم الجنين (macrosomia) ونقص سكر المولود بعد الولادة."
+ },
+ "18356": {
+  "x": "Breast milk contains antibodies and protective factors that formula lacks, and preparing formula can introduce contamination, so formula feeding raises the risk of infection.",
+  "xa": "الحليب الصناعي يزيد خطر العدوى لأنه لا يحتوي على أجسام مضادة مثل حليب الأم."
+ },
+ "18357": {
+  "x": "In infants with open fontanels, a bulging, tense fontanel is an early sign of raised ICP; a sunken fontanel indicates dehydration.",
+  "xa": "اليافوخ المنتفخ علامة مبكرة لارتفاع ضغط الدماغ عند الرضيع."
+ },
+ "18359": {
+  "x": "Jaundice comes from bilirubin in the skin, so measuring serum (or transcutaneous) bilirubin shows its severity and guides phototherapy.",
+  "xa": "نقيس مستوى البيليروبين (bilirubin) لتحديد شدة اليرقان."
+ },
+ "18360": {
+  "x": "Right after birth the newborn is wet with amniotic fluid, so evaporation is the main route of heat loss until the baby is dried.",
+  "xa": "أهم طريقة لفقد الحرارة بعد الولادة مباشرة هي التبخر (evaporation)."
+ },
+ "18361": {
+  "x": "Erythromycin ophthalmic ointment is applied to both eyes after birth to prevent gonococcal and chlamydial ophthalmia neonatorum.",
+  "xa": "مرهم Erythromycin للعين يمنع التهاب ملتحمة المولود."
+ },
+ "18362": {
+  "q": "Which tool is used to estimate a newborn's gestational age (maturity)?",
+  "x": "The Ballard score assesses physical and neuromuscular maturity to estimate gestational age; Apgar measures adaptation at birth, Braden measures pressure-ulcer risk and Glasgow measures consciousness.",
+  "xa": "مقياس Ballard يحدد عمر الحمل ونضج المولود."
+ },
+ "18363": {
+  "x": "Conduction is heat transfer by direct contact with a colder surface, so warming the thermometer before it touches the infant prevents conductive heat loss.",
+  "xa": "تدفئة الأدوات قبل لمس المولود يمنع فقد الحرارة بالتوصيل (conduction)."
+ },
+ "18364": {
+  "x": "An APGAR of 0–3 means severe depression at birth needing resuscitation and suggests possible hypoxic injury; 8–10 is normal and mild jaundice or weight gain is expected.",
+  "xa": "أبغار 0–3 يعني حالة حرجة وتحتاج إنعاش."
+ },
+ "18366": {
+  "x": "MRI of the spine shows the spinal cord, meninges and any tethering in detail, making it the definitive study for spina bifida; chest X-ray, abdominal ultrasound and ECG do not evaluate the cord.",
+  "xa": "الرنين المغناطيسي (MRI) للعمود الفقري هو الفحص الأدق لتشخيص spina bifida."
+ },
+ "18368": {
+  "x": "The prone position keeps pressure off the open sac and reduces the risk of rupture and infection before surgical repair; supine and semi-Fowler's put pressure on the lesion.",
+  "xa": "طفل myelomeningocele قبل العملية ينام على بطنه (prone) لحماية الكيس."
+ },
+ "18369": {
+  "x": "Circumcision is avoided before hypospadias repair because the foreskin may be needed as graft tissue for the reconstruction.",
+  "xa": "لا يُختن طفل hypospadias قبل العملية لأن جلد القلفة يُستخدم في الإصلاح."
+ },
+ "18370": {
+  "x": "The Babinski reflex (toes fanning on stroking the sole) is a normal primitive reflex in infants up to about 1–2 years; patellar, corneal and abdominal reflexes are not primitive reflexes.",
+  "xa": "منعكس Babinski طبيعي عند المولود ويختفي تقريبًا بعمر سنة إلى سنتين."
+ },
+ "18371": {
+  "x": "The rooting reflex makes the newborn turn toward a touch on the cheek or mouth to find the nipple; Moro is the startle response and Babinski involves the sole.",
+  "xa": "منعكس البحث (rooting): يلتفت المولود نحو الخد الملموس."
+ },
+ "18372": {
+  "x": "Normal newborn respiratory rate is 30–60 breaths/min, so 20/min is bradypnea and needs prompt evaluation.",
+  "xa": "التنفس الطبيعي للمولود 30–60 في الدقيقة، و20 منخفض ومقلق."
+ },
+ "18373": {
+  "x": "Drying the infant immediately removes amniotic fluid and prevents the largest early heat loss (evaporation); then the wet linen is replaced and the head covered without delay.",
+  "xa": "أهم إجراء للحفاظ على حرارة المولود هو تجفيفه فورًا."
+ },
+ "18374": {
+  "q": "Which sign indicates increased ICP in a 2-month-old infant?",
+  "x": "In an infant with an open anterior fontanel, raised ICP makes the fontanel bulge; a sunken fontanel and dry mucosa suggest dehydration. (The anterior fontanel is usually closed by 18 months, so this sign applies to infants.)",
+  "xa": "اليافوخ المنتفخ علامة ارتفاع ضغط الدماغ عند الرضيع."
+ },
+ "18375": {
+  "x": "Surfactant deficiency stiffens the lungs, so the infant works hard to breathe with grunting, nasal flaring, retractions, tachypnea and cyanosis.",
+  "xa": "علامات RDS: أنين (grunting)، رفرفة الأنف، انسحاب الصدر، تنفس سريع وزرقة."
+ },
+ "18376": {
+  "x": "The vastus lateralis is the preferred IM site in newborns because it is well developed and away from major nerves and vessels; the deltoid is too small and the gluteal sites risk sciatic nerve injury.",
+  "xa": "حقنة فيتامين K للمولود في عضلة الفخذ (vastus lateralis)."
+ },
+ "18377": {
+  "x": "Conduction is heat loss through direct contact with a cold surface such as an uncovered scale; a wet baby loses heat by evaporation, a draft by convection and a cold wall by radiation.",
+  "xa": "وضع المولود على ميزان بارد يسبب فقد الحرارة بالتوصيل (conduction)."
+ },
+ "18378": {
+  "x": "RDS is caused by lack of surfactant in immature lungs, so the alveoli collapse and the baby shows grunting, flaring and retractions; delayed lung-fluid absorption is transient tachypnea, and aspiration of meconium is meconium aspiration syndrome.",
+  "xa": "RDS سببه نقص السيرفاكتانت (surfactant) فتنكمش الحويصلات الهوائية."
+ },
+ "18379": {
+  "x": "In TEF, feeds enter the airway or overflow from the blind esophageal pouch, causing choking, coughing and cyanosis with every feeding.",
+  "xa": "الاختناق والكحة أثناء الرضاعة علامة ثابتة في TEF."
+ },
+ "18381": {
+  "x": "The FLACC scale (Face, Legs, Activity, Cry, Consolability) is a behavioral pain tool for children who cannot reliably self-report, such as a 3-year-old; numeric scales suit older children.",
+  "xa": "مقياس FLACC لتقييم الألم عند الأطفال الصغار مثل عمر 3 سنوات."
+ },
+ "18382": {
+  "x": "A blanket shields the baby from moving air (convection), and a warm nursery reduces heat radiating to cooler surroundings (radiation).",
+  "xa": "البطانية وتدفئة الغرفة تمنع فقد الحرارة بالحمل الحراري والإشعاع (convection & radiation)."
+ },
+ "18383": {
+  "q": "When is the BCG vaccine given in the routine newborn immunization schedule?",
+  "x": "In the Saudi schedule, BCG against tuberculosis is given as a single dose at birth.",
+  "xa": "لقاح السل BCG يُعطى عند الولادة."
+ },
+ "18385": {
+  "x": "Newborns have low vitamin K because the sterile gut cannot yet make it, so a single IM dose prevents vitamin K deficiency bleeding (hemorrhagic disease of the newborn).",
+  "xa": "فيتامين K يُعطى للمولود بالعضل لمنع النزيف."
+ },
+ "18386": {
+  "x": "Folic acid (vitamin B9) taken before conception and in early pregnancy greatly reduces neural tube defects and may lower the risk of cleft lip and palate.",
+  "xa": "حمض الفوليك (Folic acid) يقلل تشوهات الأنبوب العصبي والشفة الأرنبية."
+ },
+ "18388": {
+  "x": "Vitamin K is needed for clotting factors II, VII, IX and X, which are low in newborns, so it is given to prevent bleeding disorders.",
+  "xa": "نعطي فيتامين K للمولود لمنع النزيف."
+ },
+ "18389": {
+  "q": "Why is a heel-stick blood sample (PKU test) taken from a newborn?",
+  "o": [
+   "To detect metabolic disorders",
+   "To check blood glucose",
+   "To determine blood type",
+   "To assess infection"
+  ],
+  "x": "The heel-stick newborn screen detects inborn metabolic and endocrine disorders such as phenylketonuria and congenital hypothyroidism, so they can be treated early.",
+  "xa": "عينة الكعب (PKU) للكشف عن أمراض التمثيل الغذائي (metabolic disorders)."
+ },
+ "18390": {
+  "x": "A neutral thermal environment keeps body temperature normal with minimal metabolic effort, so the preterm infant uses less oxygen and fewer calories and is not exposed to cold stress.",
+  "xa": "البيئة الحرارية المعتدلة تقلل الأيض واستهلاك الأكسجين عند الخديج."
+ },
+ "18392": {
+  "q": "A nurse is giving a vitamin K injection to a 30-day-old infant. What is the most appropriate injection site?",
+  "x": "In infants the vastus lateralis is the safest, best-developed IM site; the deltoid is too small and gluteal sites risk sciatic nerve injury.",
+  "xa": "الحقن العضلي للرضيع في عضلة الفخذ (vastus lateralis)."
+ },
+ "18394": {
+  "q": "The parents of a newborn decline the routine prophylactic vitamin K injection because they are worried about its safety. What is the most ethically and professionally sound response by the nurse?",
+  "x": "The nurse respects parental autonomy while giving evidence-based teaching on vitamin K's role in preventing newborn bleeding, so the parents can make an informed choice; giving it covertly or simply agreeing is unethical.",
+  "xa": "الممرضة تحترم قرار الأهل وتثقفهم عن فوائد فيتامين K ومخاطر رفضه."
+ },
+ "18395": {
+  "q": "A child is diagnosed with a urinary tract infection. Which instruction should the nurse give the parents to help prevent recurrence?",
+  "o": [
+   "Avoid tight diapers and clothing",
+   "Decrease fluid intake",
+   "Delay voiding as long as possible",
+   "Restrict all fluids"
+  ],
+  "x": "Loose diapers and cotton clothing reduce moisture and bacterial growth around the urethra; restricting fluids or delaying voiding allows bacteria to multiply in the bladder.",
+  "xa": "لمنع تكرار التهاب البول عند الطفل: تجنب الحفاض الضيق وشجّع السوائل."
+ },
+ "18396": {
+  "q": "The parents of a newborn with a cleft lip ask when the lip is usually repaired. What is the best answer?",
+  "x": "Cleft lip is usually repaired at about 3 months of age (rule of 10s: 10 weeks, 10 lb, Hb 10 g/dL) to help feeding, bonding and appearance; cleft palate is repaired later, before about 18 months, to help speech.",
+  "xa": "الشفة الأرنبية تُصلح غالبًا بعمر 3 أشهر تقريبًا (rule of 10s)."
+ },
+ "18397": {
+  "q": "A newborn is born with a lumbar myelomeningocele (spina bifida). Which complication should the nurse monitor for most closely?",
+  "x": "Most infants with myelomeningocele have an Arnold–Chiari malformation that blocks CSF flow, so hydrocephalus is the main complication to watch for (head circumference, fontanel).",
+  "xa": "أهم مضاعفة نراقبها في myelomeningocele هي استسقاء الدماغ (hydrocephalus)."
+ },
+ "18398": {
+  "q": "Which finding is characteristic of increased intracranial pressure (ICP) in an infant?",
+  "x": "In infants the open fontanel bulges when ICP rises, which makes it the characteristic sign; infants cannot report headache, and fixed dilated pupils are a late sign.",
+  "xa": "اليافوخ المنتفخ هو العلامة المميزة لارتفاع ضغط الدماغ عند الرضيع."
+ },
+ "18399": {
+  "q": "A mother in a postnatal mothers' group asks about breastfeeding. Which statement indicates she needs more education?",
+  "x": "Nipples should be allowed to air-dry after feeds, because constant moisture encourages maceration, cracking and thrush; feeding on demand and alternating breasts are correct.",
+  "xa": "إبقاء الثدي رطبًا دائمًا خطأ، يجب أن يجف بعد الرضاعة."
+ },
+ "18400": {
+  "q": "A 10-month-old infant is admitted with hydrocephalus. Which of the following indicates increased intracranial pressure (ICP)?",
+  "o": [
+   "Bulging fontanelle",
+   "Sunken fontanelle",
+   "Decreased blood pressure",
+   "Increased body temperature"
+  ],
+  "x": "Excess CSF raises ICP and pushes the still-open anterior fontanel outward; ICP typically raises blood pressure rather than lowering it, and a sunken fontanel signals dehydration.",
+  "xa": "اليافوخ المنتفخ علامة ارتفاع ضغط الدماغ عند رضيع استسقاء الدماغ."
+ },
+ "18401": {
+  "q": "Which supplement can decrease the incidence of neural tube defects such as anencephaly and spina bifida in the newborn?",
+  "x": "Folic acid taken before conception and in early pregnancy supports neural tube closure and greatly lowers the risk of anencephaly and spina bifida.",
+  "xa": "حمض الفوليك (Folic acid) يقلل تشوهات الأنبوب العصبي."
+ },
+ "18402": {
+  "a": 1,
+  "q": "Which factor can increase bilirubin levels in a newborn?",
+  "x": "Poor feeding and dehydration slow stool passage, so more bilirubin is reabsorbed from the gut and jaundice worsens; adequate frequent feeding helps clear it. Sunlight is not a reliable treatment, and vitamin K or iron deficiency does not cause jaundice.",
+  "xa": "قلة الرضاعة والجفاف ترفع البيليروبين عند المولود."
+ },
+ "18403": {
+  "q": "After hypospadias repair, which statement by the mother indicates a lack of understanding?",
+  "x": "Tub baths are avoided until the catheter or stent is removed and the site heals, because soaking risks infection and dislodgement; sponge baths, avoiding straddle toys and monitoring urine output are correct.",
+  "xa": "بعد إصلاح hypospadias لا نحمم الطفل في البانيو، فقط حمام بالإسفنج."
+ },
+ "18404": {
+  "q": "What is the first priority intervention for a neonate immediately after delivery to prevent aspiration or asphyxia?",
+  "x": "Clearing the mouth and then the nose of secretions keeps the airway open and prevents aspiration when the baby takes its first breaths; airway comes before warmth, cord care or vitamin K.",
+  "xa": "أول أولوية لمنع الشفط: شفط الفم ثم الأنف (airway أولاً)."
+ },
+ "18405": {
+  "q": "A newborn has meconium aspiration. What is the appropriate nursing action?",
+  "x": "Babies with meconium aspiration must be closely monitored for respiratory distress, since airway obstruction, pneumonitis and persistent pulmonary hypertension can develop; routine intubation and chest physiotherapy are not indicated for every baby.",
+  "xa": "مولود شفط العقي يحتاج مراقبة دقيقة لعلامات ضيق التنفس."
+ },
+ "18406": {
+  "q": "A NICU nurse is preparing to give surfactant to an intubated preterm infant on mechanical ventilation for respiratory distress syndrome. What is the appropriate route?",
+  "x": "Surfactant must reach the alveoli, so it is instilled directly into the lungs through the endotracheal tube; it does not work by IV, IM or oral routes.",
+  "xa": "السيرفاكتانت يُعطى عن طريق الأنبوب الرغامي (endotracheal)."
+ },
+ "18407": {
+  "q": "A 3-week-old newborn is diagnosed with Hirschsprung disease. Which preoperative care should be included in the plan of care?",
+  "o": [
+   "Measuring abdominal girth and monitoring bowel sounds",
+   "Administering a tap water enema",
+   "Inserting a gastrostomy tube",
+   "Using povidone-iodine to prepare the perineum"
+  ],
+  "x": "Before surgery the nurse watches for worsening obstruction and enterocolitis by measuring abdominal girth and checking bowel sounds; tap water enemas can cause water intoxication, so isotonic saline is used instead.",
+  "xa": "قبل عملية Hirschsprung نقيس محيط البطن ونراقب أصوات الأمعاء، ونتجنب حقنة الماء العادي."
+ },
+ "18408": {
+  "q": "Which sign is characteristic of Hirschsprung disease in a newborn?",
+  "x": "Absent ganglion cells prevent peristalsis in the distal colon, so the newborn fails to pass meconium in the first 24–48 hours; currant jelly stool is intussusception and projectile vomiting is pyloric stenosis.",
+  "xa": "عدم خروج العقي خلال 24–48 ساعة علامة Hirschsprung."
+ },
+ "18411": {
+  "q": "A 3-day-old newborn is diagnosed with Hirschsprung disease. Which finding would have alerted the nurse to suspect this disease?",
+  "x": "Failure to pass meconium within 24–48 hours is the classic first clue of Hirschsprung disease; watery stools and early jaundice point to other problems.",
+  "xa": "تأخر خروج العقي أكثر من 24–48 ساعة يدل على Hirschsprung."
+ },
+ "18412": {
+  "q": "A newborn's 1-minute APGAR score is 7 out of 10. What is the significance of measuring the APGAR score immediately after birth?",
+  "x": "The 1-minute APGAR gives a baseline that is compared with the 5-minute (and later) scores to judge how the newborn is adapting and responding to care.",
+  "xa": "أبغار الدقيقة الأولى أساس للمقارنة مع أبغار الدقيقة الخامسة."
+ },
+ "18413": {
+  "q": "A newborn has mild fever, cough, poor feeding, sneezing and crying and appears irritable. What advice should the nurse give the mother?",
+  "x": "Of these options, comfort care with an antipyretic for mild fever (as prescribed) is appropriate; antibiotics and antivirals need a medical diagnosis and cough suppressants are unsafe in infants. In practice, any fever in a newborn also calls for prompt medical assessment.",
+  "xa": "خافض الحرارة للحمى الخفيفة حسب الوصفة، ولا نعطي أدوية الكحة أو المضاد الحيوي بدون تشخيص."
+ },
+ "18414": {
+  "q": "A neonate born at 32 weeks' gestation is admitted to the NICU with grunting, nasal flaring and retractions. What intervention would most likely have prevented or reduced the severity of this condition?",
+  "x": "Antenatal corticosteroids given to the mother before preterm birth speed fetal surfactant production and lung maturity, reducing the incidence and severity of RDS.",
+  "xa": "إعطاء الأم كورتيزون قبل الولادة المبكرة يقلل شدة RDS."
+ },
+ "18415": {
+  "q": "A neonate presents with progressive abdominal distention and complete inability to pass stool. Hirschsprung disease (congenital aganglionic megacolon) is suspected. What is the most classic early sign of this condition?",
+  "x": "Failure to pass the first meconium within 24–48 hours is the hallmark early sign of Hirschsprung disease; projectile vomiting suggests pyloric stenosis and drooling suggests esophageal atresia.",
+  "xa": "العلامة المبكرة الكلاسيكية لـ Hirschsprung: عدم خروج العقي في وقته."
+ },
+ "18416": {
+  "q": "A full-term newborn is admitted to the NICU with tracheoesophageal fistula. Which nursing measure prevents pulmonary complications and improves the prognosis?",
+  "x": "Continuous or intermittent suction of the blind upper esophageal pouch with a double-lumen (Replogle) catheter removes saliva before it is aspirated; oral feeding is contraindicated.",
+  "xa": "في TEF نشفط الجيب العلوي للمريء بقسطرة مزدوجة لمنع الشفط للرئة."
+ },
+ "18417": {
+  "q": "A nurse hears wet lung sounds in an 11-hour-old baby born by cesarean section. What is this considered?",
+  "x": "Babies born by cesarean miss the chest squeeze of vaginal birth, so some lung fluid remains for the first hours and is gradually absorbed; moist sounds early on are expected unless distress develops.",
+  "xa": "أصوات رطبة في رئة مولود قيصري بعمر ساعات تعتبر طبيعية وتختفي تدريجيًا."
+ },
+ "18418": {
+  "q": "What is the appropriate feeding method for a newborn with tracheoesophageal fistula (TEF)?",
+  "x": "Oral feeds would be aspirated, so the infant is kept NPO and nourished by gastrostomy tube or IV until surgical repair.",
+  "xa": "طفل TEF يُغذى بأنبوب المعدة (gastrostomy) وليس بالفم."
+ },
+ "18419": {
+  "q": "What is the best practice for caring for a newborn's umbilical cord?",
+  "o": [
+   "Apply alcohol to the stump daily",
+   "Keep it clean and dry",
+   "Cover the stump with a bandage",
+   "Wash it with soap and water daily"
+  ],
+  "x": "Dry cord care, keeping the stump clean, dry and outside the diaper, promotes faster separation; alcohol and coverings delay drying.",
+  "xa": "العناية بالسرة: إبقاؤها نظيفة وجافة."
+ },
+ "18420": {
+  "q": "What is the recommended position for a patient with appendicitis before surgery?",
+  "x": "Semi-Fowler's position eases abdominal pain and keeps any infected fluid in the lower abdomen if the appendix ruptures, rather than letting it spread upward.",
+  "xa": "وضعية semi-Fowler مريحة لمريض الزائدة قبل العملية."
+ },
+ "18422": {
+  "q": "A mother with HIV comes to the clinic with her newborn. What is the first nursing action?",
+  "x": "Antiretroviral prophylaxis is started for the HIV-exposed newborn as soon as possible after birth to lower transmission risk; breastfeeding is generally avoided where safe alternatives exist, and live vaccines are deferred until HIV status is known.",
+  "xa": "مولود الأم المصابة بـ HIV يبدأ مضادات الفيروسات (ARV) بأسرع وقت."
+ },
+ "18423": {
+  "q": "A neonate delivered by cesarean section has aspirated meconium and needs to be transported to the NICU. What type of incubator should be used?",
+  "x": "A portable (transport) incubator keeps the neonate warm and allows oxygen and monitoring during the move; a regular or standard incubator cannot be moved safely.",
+  "xa": "نقل المولود لـ NICU يكون بحاضنة متنقلة (portable incubator)."
+ },
+ "18424": {
+  "q": "Which statement best defines positive pressure ventilation (PPV)?",
+  "x": "PPV pushes air or oxygen into the lungs under pressure with a bag-mask or ventilator, unlike normal breathing, which relies on negative pressure created by the diaphragm.",
+  "xa": "التهوية بالضغط الإيجابي (PPV) إدخال الهواء للرئة بالضغط عبر الأمبوباغ أو جهاز التنفس."
+ },
+ "18425": {
+  "q": "A newborn has not passed meconium within 24–48 hours. Which condition do you suspect?",
+  "x": "Delayed passage of meconium beyond 24–48 hours is the classic presentation of Hirschsprung disease; imperforate anus is seen on inspection and cystic fibrosis causes meconium ileus.",
+  "xa": "تأخر العقي أكثر من 24–48 ساعة: نشك في Hirschsprung."
+ },
+ "18426": {
+  "q": "During a first feeding, a neonate regurgitates milk through the mouth and nose, followed by acute respiratory distress and cyanosis. Which congenital anomaly should the nurse suspect immediately?",
+  "x": "Choking, coughing, milk coming back through the mouth and nose and cyanosis at the first feed point to esophageal atresia with tracheoesophageal fistula.",
+  "xa": "اختناق وزرقة مع خروج الحليب من الفم والأنف في أول رضعة: نشك في TEF."
+ },
+ "18427": {
+  "q": "A nurse is caring for an infant with spina bifida. Which technique is most important for recognizing possible hydrocephalus?",
+  "x": "Serial head-circumference measurements detect the abnormal skull growth that CSF accumulation causes, making this the key screening measure for hydrocephalus.",
+  "xa": "قياس محيط الرأس يوميًا أهم طريقة لاكتشاف استسقاء الدماغ."
+ },
+ "18428": {
+  "q": "A preterm newborn is born at 24 weeks of gestation and weighs 1000 g. On an intrauterine growth chart, at which percentile does this newborn's weight fall?",
+  "x": "At 24 weeks the median weight is only about 600–700 g, so 1000 g is above the 90th percentile, making the baby large for gestational age.",
+  "xa": "وزن 1000 غرام بعمر 24 أسبوع فوق الشريحة المئوية 90 (LGA)."
+ }
+}

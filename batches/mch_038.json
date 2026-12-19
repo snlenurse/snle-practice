@@ -1,0 +1,387 @@
+{
+ "18224": {
+  "q": "A newborn has a myelomeningocele on his lower back and is waiting for surgery. What should the nurse do to prevent infection of the sac?",
+  "x": "The sac is covered with a sterile, saline-moistened dressing and the infant is kept prone to prevent drying, rupture and infection. Leaving it open, tight pressure dressings and the supine position all risk damage to the sac.",
+  "xa": "نغطي كيس الـ myelomeningocele بشاش معقم مبلل بمحلول ملحي ونخلي الطفل على بطنه (prone)."
+ },
+ "18225": {
+  "x": "Maternal hyperglycemia leads to fetal hyperinsulinemia, so the baby is often large (macrosomia) and develops hypoglycemia after the glucose supply is cut at birth. These babies need close glucose monitoring.",
+  "xa": "مولود الأم السكرية غالباً كبير الحجم (macrosomia) ومعرض لهبوط السكر (hypoglycemia)."
+ },
+ "18227": {
+  "x": "With no heart rate and no respiratory effort, the newborn is essentially lifeless, so the expected Apgar score is 0. Scores of 7 or 9 need a heart rate above 100 and good breathing.",
+  "xa": "إذا ما فيه نبض ولا تنفس، درجة Apgar تكون صفر تقريباً."
+ },
+ "18228": {
+  "x": "The New Ballard Score uses neuromuscular and physical maturity signs to estimate the newborn's gestational age. Adaptation at birth is assessed with the Apgar score.",
+  "xa": "مقياس Ballard يقدّر عمر الحمل (gestational age) للمولود."
+ },
+ "18229": {
+  "x": "PKU is an inborn error of metabolism in which the body cannot break down the amino acid phenylalanine. Newborn screening detects it early so a special diet can prevent intellectual disability.",
+  "xa": "فحص PKU يكشف اضطراب في الأيض (metabolism) لعدم قدرة الجسم على تكسير phenylalanine."
+ },
+ "18230": {
+  "x": "PKU screening is done on a few drops of capillary blood from a heel stick, placed on filter paper. It is best done after 24 hours of milk feeding.",
+  "xa": "فحص PKU يتم بأخذ دم من كعب المولود (heel stick)."
+ },
+ "18232": {
+  "x": "Central cyanosis signals poor oxygenation, so the nurse first assesses airway and breathing (ABC). Blood pressure, pulse and temperature come after respiration.",
+  "xa": "الزرقة المركزية (central cyanosis) تعني نقص أكسجين، فأول شي نقيّم التنفس."
+ },
+ "18235": {
+  "x": "Babies born to HIV-positive mothers receive antiretroviral prophylaxis (e.g., zidovudine) soon after birth to lower the risk of transmission. Vaccines alone or treating only the mother is not enough.",
+  "xa": "مولود الأم المصابة بالـ HIV ياخذ أدوية antiretroviral بعد الولادة لتقليل انتقال العدوى."
+ },
+ "18236": {
+  "x": "With an isolated cleft lip, breastfeeding is usually possible because soft breast tissue molds into the gap and helps seal the mouth for sucking. Feeding should be upright, not flat, and on a schedule rather than only when crying.",
+  "xa": "طفل الشفة الأرنبية (cleft lip) بدون شق بالحلق يقدر يرضع رضاعة طبيعية لأن الثدي يسد الفتحة."
+ },
+ "18238": {
+  "x": "In the first days, a newborn's stomach holds only about 5–10 mL per feeding (about the size of a marble/cherry), increasing gradually over the first week.",
+  "xa": "سعة معدة المولود في أول أيام حوالي 5–10 مل لكل رضعة."
+ },
+ "18239": {
+  "x": "After the cord is cut, the priority is to dry the baby and place him skin-to-skin on the mother to prevent heat loss and promote bonding. Vitamin K and eye prophylaxis can follow within the first hour, and bathing is delayed.",
+  "xa": "بعد قص الحبل السري نجفف الطفل ونحطه جلد على جلد (skin-to-skin) مع أمه."
+ },
+ "18240": {
+  "x": "Milia are tiny white papules on the nose and chin caused by blocked sebaceous glands; they disappear on their own. Erythema toxicum is a red rash, Mongolian spots are blue-gray patches, and nevus flammeus is a port-wine stain.",
+  "xa": "الحبوب البيضاء الصغيرة على الأنف والذقن اسمها Milia وتختفي لحالها."
+ },
+ "18241": {
+  "x": "Acrocyanosis is common in the first hours and is linked to immature circulation and cool surroundings, so the nurse checks temperature and keeps the baby warm. Oxygen and urgent notification are for central cyanosis.",
+  "xa": "زرقة اليدين والقدمين (acrocyanosis) طبيعية غالباً، نتأكد من حرارة الطفل وندفّيه."
+ },
+ "18242": {
+  "x": "Radiation is heat lost to cooler objects nearby that the baby does not touch, such as cold walls and windows. Keeping the crib away from them prevents radiant heat loss.",
+  "xa": "إبعاد السرير عن الجدران والشبابيك الباردة يمنع فقد الحرارة بالإشعاع (radiation)."
+ },
+ "18243": {
+  "x": "A wet towel under the baby draws heat away by direct contact (conduction) and by moisture evaporating from the skin (evaporation). Removing it reduces both.",
+  "xa": "الفوطة المبللة تسبب فقد حرارة بالتوصيل والتبخر (conduction + evaporation)."
+ },
+ "18244": {
+  "x": "Conduction is heat loss through direct contact with a cooler surface, so warming the scale or covering it before weighing prevents it. Drying prevents evaporation and a radiant warmer counters radiation.",
+  "xa": "تدفئة الميزان قبل وزن الطفل يمنع فقد الحرارة بالتوصيل (conduction)."
+ },
+ "18246": {
+  "x": "Convection is heat loss to moving cool air, such as drafts from an open window or air conditioning. Closing the window prevents it.",
+  "xa": "الشباك المفتوح والهواء البارد يسبب فقد حرارة بالحمل (convection)."
+ },
+ "18247": {
+  "x": "In epispadias (and hypospadias), the foreskin may be used as tissue for the surgical repair, so circumcision is avoided until after the repair.",
+  "xa": "ما نسوي ختان لطفل الـ epispadias لأن الجلدة (foreskin) ممكن نحتاجها في العملية."
+ },
+ "18249": {
+  "x": "Vernix caseosa is a protective, cheesy coating that acts as a barrier against infection and keeps the skin moist. It does not affect feeding, growth or vision.",
+  "xa": "المادة البيضاء (vernix caseosa) تحمي جلد المولود من العدوى."
+ },
+ "18250": {
+  "x": "Cold air moving in through an open window carries heat away from the baby's skin by convection. Radiation would involve cold surfaces not in contact, and conduction needs direct contact.",
+  "xa": "الهواء البارد من الشباك المفتوح يسبب فقد حرارة بالحمل (convection)."
+ },
+ "18251": {
+  "x": "Irritability and a bulging fontanel soon after shunt placement indicate rising intracranial pressure, most likely from shunt obstruction/malfunction. Infection usually also shows fever and redness along the shunt tract.",
+  "xa": "اليافوخ المنتفخ والتهيج بعد عملية الـ shunt يدل على انسداد الـ shunt وارتفاع ضغط الدماغ."
+ },
+ "18252": {
+  "x": "Best practice is to dry the newborn, then place him skin-to-skin on the mother with a warm blanket covering both. Drying alone or wrapping without skin contact is less effective.",
+  "xa": "نجفف المولود ونحطه جلد على جلد مع أمه ونغطيهم ببطانية دافية."
+ },
+ "18255": {
+  "x": "Ophthalmia neonatorum is a bacterial (often gonococcal or chlamydial) eye infection, so it needs antibiotic treatment, topical and often systemic. Steroids and compresses alone are not appropriate.",
+  "xa": "التهاب عين المولود (ophthalmia neonatorum) يعالج بالمضادات الحيوية."
+ },
+ "18256": {
+  "x": "RDS is caused by a lack of surfactant in immature lungs, so exogenous surfactant given through the endotracheal tube is the key treatment, with oxygen/CPAP support.",
+  "xa": "علاج متلازمة الضائقة التنفسية (RDS) عند الخدج هو surfactant."
+ },
+ "18257": {
+  "q": "A baby was delivered 3 hours ago with a caput succedaneum. What should the nurse expect to find upon examining the newborn's head?",
+  "x": "Caput succedaneum is soft, edematous swelling of the scalp present at birth that crosses suture lines and resolves in a few days. A firm mass limited by suture lines describes cephalohematoma.",
+  "xa": "الـ caput succedaneum تورم طري بفروة الرأس يعبر خطوط الدروز (sutures)."
+ },
+ "18258": {
+  "o": [
+   "Normal finding",
+   "Possible spina bifida occulta (neural tube defect)",
+   "Infection",
+   "Muscle weakness"
+  ],
+  "x": "A tuft of hair, dimple or birthmark over the lower spine can mark an underlying neural tube defect such as spina bifida occulta, so it should be reported and evaluated.",
+  "xa": "خصلة شعر على أسفل الظهر عند المولود ممكن تدل على spina bifida."
+ },
+ "18260": {
+  "a": 1,
+  "q": "When the nurse puts a baby with a high temperature into cool water, the baby will lose heat through which mechanism?",
+  "o": [
+   "Radiation",
+   "Conduction",
+   "Convection",
+   "Evaporation"
+  ],
+  "x": "Heat moves directly from the skin into the cooler water the baby is touching, which is conduction. Radiation needs no contact, and convection involves moving air.",
+  "xa": "وضع الطفل في ماء بارد يفقده الحرارة بالتوصيل (conduction) لأنه ملامس للماء."
+ },
+ "18261": {
+  "x": "Newborns have low vitamin K because their gut is sterile, so an IM dose prevents vitamin K deficiency bleeding (hemorrhagic disease of the newborn).",
+  "xa": "فيتامين K للمولود يمنع النزيف (bleeding disorders)."
+ },
+ "18262": {
+  "x": "The vastus lateralis (anterolateral thigh) is the preferred IM site in newborns because it is well developed and free of major nerves. The gluteal and deltoid muscles are too small.",
+  "xa": "إبرة فيتامين K للمولود تعطى في عضلة الفخذ (vastus lateralis)."
+ },
+ "18264": {
+  "x": "Newborns lose heat by four mechanisms: conduction (contact), convection (air currents), evaporation (wet skin) and radiation (cold nearby surfaces).",
+  "xa": "المولود يفقد الحرارة بأربع طرق: conduction, convection, evaporation, radiation."
+ },
+ "18267": {
+  "x": "An incubator (isolette) gives an enclosed, controlled warm and humid environment that best maintains a preterm baby's temperature. Open cribs are for stable term babies.",
+  "xa": "الحاضنة (incubator) هي اللي تحافظ على حرارة الطفل الخديج."
+ },
+ "18268": {
+  "x": "The Apgar score is a quick assessment of the newborn at 1 and 5 minutes, scoring heart rate, breathing, muscle tone, reflex irritability and color.",
+  "xa": "Apgar هو تقييم سريع لحالة المولود بعد الولادة."
+ },
+ "18269": {
+  "x": "PKU screening allows early detection of a metabolic disorder so a low-phenylalanine diet can start early and prevent brain damage.",
+  "xa": "فائدة فحص PKU الكشف المبكر عن اضطراب الأيض ومنع التخلف العقلي."
+ },
+ "18271": {
+  "x": "Drying removes evaporative loss, and skin-to-skin contact with a covering blanket gives the best warmth immediately after birth. Blankets or room warmth alone are less effective.",
+  "xa": "أفضل طريقة: نجفف المولود ونحطه جلد على جلد مع أمه ونغطيه."
+ },
+ "18273": {
+  "x": "After TEF repair, the infant is positioned with the head elevated to reduce reflux and aspiration while protecting the surgical site. Flat or head-down positions increase aspiration risk.",
+  "xa": "بعد عملية TEF نرفع رأس الطفل لتقليل الارتجاع والشفط (aspiration)."
+ },
+ "18274": {
+  "x": "Before repair, the infant with TEF is kept with the head elevated about 30 degrees to prevent gastric reflux into the trachea and reduce aspiration. Flat positions increase aspiration risk.",
+  "xa": "طفل الـ TEF نرفع رأسه 30 درجة عشان نمنع الشفط (aspiration)."
+ },
+ "18277": {
+  "x": "Meconium is the first stool: thick, sticky and greenish-black, passed within 24–48 hours. Yellow soft stool appears later with milk feeding.",
+  "xa": "أول براز للمولود (meconium) لونه أخضر غامق ولزج."
+ },
+ "18278": {
+  "x": "Transitional stools around days 3–4 are greenish-brown and looser as meconium is cleared and milk is digested. Clay-colored stool suggests biliary obstruction.",
+  "xa": "البراز الانتقالي (transitional stool) حوالي اليوم الثالث لونه أخضر بني."
+ },
+ "18279": {
+  "x": "Eyes are covered to protect the retina from the light, and the genitals are shielded; feeding continues and skin creams are avoided because they can cause burns.",
+  "xa": "أثناء العلاج الضوئي (phototherapy) نغطي عيون الطفل والأعضاء التناسلية."
+ },
+ "18281": {
+  "o": [
+   "Within the first 24 hours of life.",
+   "2 to 4 days after birth.",
+   "7 to 10 days after birth.",
+   "After 2 weeks of life."
+  ],
+  "x": "Physiologic jaundice appears after 24 hours and peaks around days 2–4 in term babies. Jaundice in the first 24 hours is pathologic.",
+  "xa": "الصفار الطبيعي (physiologic jaundice) يبلغ ذروته بين اليوم 2 و 4."
+ },
+ "18283": {
+  "o": [
+   "Cover baby with towel and keep warm",
+   "Encourage early contact with mother",
+   "Check baby for cyanosis",
+   "Check the Apgar score"
+  ],
+  "x": "The first formal assessment of the neonate is the Apgar score at 1 minute, repeated at 5 minutes, which guides the need for resuscitation.",
+  "xa": "أول تقييم للمولود هو درجة Apgar عند دقيقة و5 دقايق."
+ },
+ "18285": {
+  "x": "Immediately after birth, drying and keeping the baby warm (with airway clearing) is the priority to prevent hypothermia. Bathing, weighing and vaccines come later.",
+  "xa": "أول أولوية للمولود: تجفيفه وتدفئته."
+ },
+ "18286": {
+  "x": "Rectal suction biopsy showing absent ganglion cells confirms Hirschsprung disease. X-ray and contrast enema are supportive but not definitive.",
+  "xa": "التشخيص المؤكد لمرض Hirschsprung هو أخذ عينة من المستقيم (rectal biopsy)."
+ },
+ "18287": {
+  "x": "Immediate skin-to-skin contact mainly promotes mother-infant bonding, while also helping warmth and breastfeeding. The other options are limited by the word 'only'.",
+  "xa": "وضع المولود على صدر أمه يعزز الترابط بينهم (bonding)."
+ },
+ "18288": {
+  "x": "Surfactant lowers alveolar surface tension, improving lung expansion and preventing alveolar collapse in premature infants with RDS.",
+  "xa": "الـ surfactant يمنع انكماش الحويصلات الهوائية ويحسن تمدد الرئة."
+ },
+ "18289": {
+  "x": "The Apgar score evaluates how well the newborn is adapting to life outside the uterus and whether resuscitation is needed. It does not estimate gestational age or predict intelligence.",
+  "xa": "الهدف من Apgar تقييم تكيف المولود بعد الولادة وحاجته للإنعاش."
+ },
+ "18290": {
+  "x": "A chest X-ray showing bowel loops in the chest with shifted mediastinum confirms congenital diaphragmatic hernia after birth.",
+  "xa": "تشخيص فتق الحجاب الحاجز (diaphragmatic hernia) عند المولود بأشعة الصدر."
+ },
+ "18291": {
+  "x": "Early-onset neonatal sepsis is most often acquired from organisms in the mother's genitourinary tract, such as group B strep and E. coli, during labor and delivery.",
+  "xa": "أشهر مصدر لتسمم الدم عند المولود هو الجهاز التناسلي البولي للأم."
+ },
+ "18293": {
+  "x": "Organisms colonizing the maternal genitourinary tract (e.g., GBS, E. coli) are the most common source of neonatal sepsis, especially with prolonged rupture of membranes.",
+  "xa": "مصدر neonatal sepsis الأشهر هو الجهاز التناسلي البولي للأم."
+ },
+ "18294": {
+  "x": "Skin-to-skin contact on the mother's chest, after drying and covered with a warm blanket, is the most effective initial way to keep the newborn warm. Drying alone does not supply heat.",
+  "xa": "أفضل طريقة لمنع فقد الحرارة: جلد على جلد مع الأم مع غطاء دافي."
+ },
+ "18295": {
+  "x": "A bare crib with no pillows, toys or loose blankets, plus supine sleep, lowers SIDS risk. Prone sleeping, co-sleeping and extra bedding increase it.",
+  "xa": "لمنع الموت المفاجئ (SIDS): سرير فاضي بدون ألعاب أو بطانيات والطفل على ظهره."
+ },
+ "18296": {
+  "x": "Failure to pass meconium within 24–48 hours is the classic early sign of Hirschsprung disease. Projectile vomiting suggests pyloric stenosis.",
+  "xa": "أهم علامة لمرض Hirschsprung عدم نزول الـ meconium خلال 24–48 ساعة."
+ },
+ "18298": {
+  "o": [
+   "Brown and formed",
+   "Greenish-black, sticky, and tar-like",
+   "Yellow and watery",
+   "Red-tinged"
+  ],
+  "x": "Meconium is thick, sticky, tar-like and greenish-black, made of amniotic fluid, bile and cells swallowed in utero.",
+  "xa": "الـ meconium لونه أخضر مسود ولزج مثل القطران."
+ },
+ "18299": {
+  "a": 0,
+  "x": "On the first 1–2 days the newborn stomach holds only small volumes (about 5–20 mL per feed); 30–60 mL is reached later in the first week.",
+  "xa": "سعة معدة المولود في أول يومين صغيرة جداً حوالي 10–20 مل."
+ },
+ "18300": {
+  "a": 0,
+  "o": [
+   "Supine position",
+   "Prone position",
+   "Side-lying on the operative side",
+   "Trendelenburg position"
+  ],
+  "x": "After cleft lip repair, the infant is kept supine (or on the side opposite the repair) so the suture line does not rub on the bed. Prone positioning is avoided.",
+  "xa": "بعد عملية الشفة الأرنبية (cleft lip) نخلي الطفل على ظهره (supine) وما نخليه على بطنه."
+ },
+ "18301": {
+  "x": "Axillary temperature is safe and preferred for preterm and newborn infants. Oral is unsafe and tympanic or rectal routes are less suitable or risk injury.",
+  "xa": "قياس حرارة الخديج يكون تحت الإبط (axillary)."
+ },
+ "18304": {
+  "a": 1,
+  "x": "Bleeding is the main early complication after circumcision, so the nurse checks the site for bleeding with every diaper change. Voiding is also monitored but bleeding is the priority.",
+  "xa": "بعد الختان أهم شي نراقب النزيف مع كل تغيير حفاض."
+ },
+ "18305": {
+  "x": "Antiretroviral therapy (prophylaxis started soon after birth) is the priority for an HIV-exposed newborn to reduce infection. Isolation is not needed; standard precautions apply.",
+  "xa": "الأولوية لمولود الـ HIV هي العلاج بـ antiretroviral."
+ },
+ "18307": {
+  "x": "PKU screening detects an inherited inability to metabolize phenylalanine, which can damage the brain if untreated. Hypothyroidism has its own TSH/T4 screen.",
+  "xa": "فحص PKU يكشف عدم قدرة الجسم على تكسير phenylalanine."
+ },
+ "18308": {
+  "x": "A sponge bath cleans the skin without immersing the baby, used until the umbilical cord stump falls off and heals.",
+  "xa": "حمام الإسفنج ينظف المولود بدون غمره بالماء حتى يسقط الحبل السري."
+ },
+ "18310": {
+  "x": "Vernix caseosa forms a protective barrier that guards against infection and keeps the skin from drying and breaking down.",
+  "xa": "الـ vernix caseosa يحمي جلد المولود من العدوى والتشقق."
+ },
+ "18311": {
+  "x": "Vernix protects and moisturizes the newborn's skin and has antimicrobial properties, so it is left to absorb rather than scrubbed off.",
+  "xa": "الـ vernix يحمي ويرطب جلد المولود."
+ },
+ "18313": {
+  "o": [
+   "Supine",
+   "Prone",
+   "Side-lying",
+   "High Fowler’s"
+  ],
+  "x": "Side-lying helps secretions drain from the mouth and reduces aspiration risk in an infant with cleft lip and palate; feeding itself is done upright.",
+  "xa": "طفل cleft lip and palate نخليه على جنبه عشان تنزل الإفرازات ونقلل الشفط."
+ },
+ "18314": {
+  "x": "Supine (back) sleeping is the safest position and greatly reduces SIDS risk. Prone and side-lying positions are unsafe for sleep.",
+  "xa": "أأمن وضعية لنوم المولود على ظهره (supine)."
+ },
+ "18315": {
+  "x": "Vitamin K (phytonadione) 0.5–1 mg is given intramuscularly into the vastus lateralis within the first hour after birth. The dorsogluteal site is unsafe in infants.",
+  "xa": "فيتامين K يعطى عضل (IM) في عضلة الفخذ vastus lateralis."
+ },
+ "18317": {
+  "o": [
+   "Evaporation",
+   "Conduction",
+   "Convection",
+   "Radiation"
+  ],
+  "x": "During and after bathing, water evaporating from the wet skin carries heat away, which is evaporation. Drying the baby quickly prevents it.",
+  "xa": "أثناء استحمام الطفل يفقد الحرارة بالتبخر (evaporation) لما يتبخر الماء من جلده."
+ },
+ "18318": {
+  "x": "Erythromycin 0.5% ophthalmic ointment is the standard prophylaxis given soon after birth to prevent gonococcal ophthalmia neonatorum.",
+  "xa": "مرهم Erythromycin للعين يعطى للمولود لمنع التهاب العين."
+ },
+ "18319": {
+  "q": "Which medication is used to protect the newborn's eyes from infection?",
+  "x": "Erythromycin ophthalmic ointment is applied to both eyes after birth to prevent ophthalmia neonatorum. Silver nitrate is no longer used because it irritates the eyes.",
+  "xa": "لحماية عين المولود نستخدم مرهم Erythromycin."
+ },
+ "18320": {
+  "q": "What should be avoided in a newborn with hypospadias?",
+  "x": "Circumcision is avoided in hypospadias because the foreskin may be needed for the surgical repair. Surgery is the treatment, not something to prevent.",
+  "xa": "في الـ hypospadias نتجنب الختان لأن الجلدة ممكن نحتاجها في العملية."
+ },
+ "18321": {
+  "q": "What type of glucose test is performed on a newborn's heel?",
+  "o": [
+   "Random glucose",
+   "Fasting glucose",
+   "Capillary heel-stick (point-of-care) glucose",
+   "Oral glucose tolerance test"
+  ],
+  "x": "Newborn blood glucose is checked with a capillary heel-stick sample on a point-of-care glucometer. Fasting and oral tolerance tests are not used in neonates.",
+  "xa": "فحص سكر المولود من الكعب هو capillary heel-stick glucose."
+ },
+ "18322": {
+  "a": 2,
+  "x": "Fever in a newborn (38°C or higher) may signal sepsis and is always an emergency needing immediate care. Mild jaundice after 24 hours is often physiologic, and crying is normal.",
+  "xa": "الحرارة (fever) عند المولود حالة طارئة لازم يروح الطوارئ فوراً."
+ },
+ "18325": {
+  "x": "When a newborn needs resuscitation, monitoring (ECG leads/pulse oximetry) is applied right away at birth to assess heart rate accurately; it is not delayed until later.",
+  "xa": "أجهزة مراقبة القلب (electrodes) توضع للمولود فوراً عند الولادة إذا احتاج إنعاش."
+ },
+ "18326": {
+  "x": "The first hepatitis B vaccine dose is given at birth, within 24 hours, followed by doses at 2, 4 and 6 months in the Saudi schedule.",
+  "xa": "أول جرعة لقاح Hepatitis B تعطى خلال 24 ساعة من الولادة."
+ },
+ "18328": {
+  "x": "PKU blood is collected by heel prick onto a filter-paper card. Cord blood is too early to show raised phenylalanine.",
+  "xa": "دم فحص PKU يؤخذ من كعب المولود (heel prick)."
+ },
+ "18329": {
+  "x": "The lateral side of the heel is pricked to collect PKU blood because it is safe and rich in capillaries. Fingers are too small in newborns.",
+  "xa": "دم فحص PKU من كعب الرجل (heel)."
+ },
+ "18330": {
+  "x": "Newborn screening uses capillary blood from the lateral or medial heel, avoiding the center to protect the bone and nerves.",
+  "xa": "دم فحوصات المولود (newborn screening) يؤخذ من الكعب."
+ },
+ "18331": {
+  "x": "Thyroid (TSH) screening uses the same heel-prick blood spot as other newborn screening tests.",
+  "xa": "فحص الغدة الدرقية للمولود يؤخذ من الكعب (heel)."
+ },
+ "18332": {
+  "x": "An Apgar of 7–10 is normal, 4–6 indicates moderate difficulty, and 0–3 severe distress; among the options, 3–5 best fits moderate distress.",
+  "xa": "درجة Apgar المتوسطة (4–6 تقريباً) تعني ضيق متوسط."
+ },
+ "18333": {
+  "x": "Among these options, vitamin K is a routine early intervention given within the first hour after birth. Bathing is delayed, and weighing and feeding are not the first action.",
+  "xa": "من أول الإجراءات بعد الولادة إعطاء فيتامين K."
+ },
+ "18334": {
+  "x": "Active bleeding after circumcision is abnormal and must be reported right away. Mild redness, swelling and a yellow crust are normal healing.",
+  "xa": "النزيف المستمر بعد الختان لازم نبلّغ عنه فوراً، أما القشرة الصفراء طبيعية."
+ }
+}

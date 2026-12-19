@@ -1,0 +1,592 @@
+{
+ "18434": {
+  "x": "Burns of the face and chest can cause airway edema and obstruction, so airway clearance comes before infection, pain, or body image.",
+  "xa": "حروق الوجه والصدر تسبب تورم مجرى الهواء، فالأولوية هي Airway."
+ },
+ "18436": {
+  "x": "Health education for a client with limited schooling works best with clear, simple, concise language; scientific terms and fear-based messages reduce understanding.",
+  "xa": "مع الأم قليلة التعليم استخدم لغة واضحة وبسيطة (clear and concise).",
+  "q": "A mother of nine children, three of them with congenital anomalies (Down syndrome), is a primary school graduate with low socioeconomic status and uses no family planning method. The primary health care nurse referred her for counselling. Which of the following must the community nurse focus on to provide effective health education?",
+  "o": [
+   "Educate regardless of realistic objectives",
+   "Use clear and concise language",
+   "Use scientific terms during explanation",
+   "Explain the negative consequences in the family"
+  ]
+ },
+ "18439": {
+  "x": "In nephrotic syndrome protein is kept normal (high protein does not help and may harm the kidney) while salt is restricted to limit edema.",
+  "xa": "في المتلازمة الكلوية (Nephrotic syndrome): بروتين طبيعي وملح قليل.",
+  "q": "A 5-year-old child was admitted with nephrotic syndrome. The nurse notices slight facial puffiness with mild pitting edema of the hands and feet; there is no abdominal distension. Which diet should the nurse order for the child?"
+ },
+ "18440": {
+  "x": "A frightened child needs trust first, so the nurse begins by greeting the child gently before asking questions or explaining procedures.",
+  "xa": "ابدأ مع الطفل الخائف بالتحية واللطف لبناء الثقة.",
+  "q": "A 5-year-old child was brought to the Emergency Room with a fractured forearm. He had several bruises on his body but showed no pain when they were palpated. He seemed scared and did not answer any questions. How should the nurse initiate therapeutic communication with the child?",
+  "o": [
+   "Start interviewing",
+   "Encourage him to speak",
+   "Explain about the fracture",
+   "Greet him and show gentleness"
+  ]
+ },
+ "18441": {
+  "x": "The GATHER model (Greet, Ask, Tell, Help, Explain, Return) is the standard framework for family planning counselling.",
+  "xa": "نموذج GATHER هو أسلوب الإرشاد في تنظيم الأسرة.",
+  "q": "A mother of nine children, three of them with congenital anomalies (Down syndrome), is a primary school graduate with low socioeconomic status and uses no family planning method. The health care nurse referred her for counselling. Which approach can the counsellor apply to help her regarding family planning?",
+  "o": [
+   "Prevention level",
+   "GATHER model",
+   "Group teaching",
+   "Rejection of the mother's expression"
+  ]
+ },
+ "18443": {
+  "x": "Chronic hypoxemia from right-to-left shunting in tetralogy of Fallot causes tissue hypoxia and capillary growth at the fingertips, producing clubbing.",
+  "xa": "التعجر (Clubbing) سببه نقص الأكسجين المزمن في الأنسجة."
+ },
+ "18444": {
+  "x": "Laxatives increase bowel motility and pressure, which can cause an inflamed appendix to perforate (rupture) and lead to peritonitis.",
+  "xa": "الملين في التهاب الزائدة قد يسبب انفجارها (Rupture).",
+  "q": "A child was admitted with suspected appendicitis. The mother states the child has not had a bowel movement for two days and requests laxatives. What is the risk of giving a laxative to a patient with appendicitis?"
+ },
+ "18446": {
+  "x": "Giving ORS in small, frequent amounts (e.g., 5 mL every few minutes) is tolerated better by a vomiting, irritable child than large volumes.",
+  "xa": "أعطِ محلول الإرواء ORS بكميات صغيرة ومتكررة.",
+  "q": "A 3-year-old is brought to the Emergency Department with fever, diarrhea, and vomiting (four loose stools and three vomits in 24 hours). She is anorexic and irritable, with dry lips and moderate skin turgor. She refuses ORS after the first sip. O2 sat 96%, temperature 38.8°C. What is the immediate nursing intervention to encourage her to drink the ORS?",
+  "o": [
+   "Give it cold in a cup once a day",
+   "Help her drink it with a syringe",
+   "Give it in small amounts frequently",
+   "Engage her in play and help her drink it"
+  ]
+ },
+ "18447": {
+  "x": "Currant-jelly stool, colicky pain and a sausage-shaped mass indicate intussusception; the first-line treatment is a hydrostatic (saline) or air enema reduction, with surgery reserved for failure or perforation.",
+  "xa": "علاج الانغلاف المعوي (Intussusception) الأولي هو حقنة شرجية بالمحلول الملحي أو الهواء.",
+  "q": "A 5-month-old boy has bilious (green) vomiting and intermittent abdominal pain during which he draws up his legs, turns pale and cries forcefully. His stool has blood with a jelly-like consistency, and a sausage-shaped mass is palpable in the abdomen. There is no fever, rash or diarrhea. Which is the most likely initial treatment?"
+ },
+ "18448": {
+  "x": "A BP of 99/55 and temperature of 36.4°C are normal for a 7-year-old, so the nurse simply documents the findings.",
+  "xa": "العلامات الحيوية طبيعية، فقط وثّق (Document).",
+  "q": "A 7-year-old child is assessed for a urinary tract infection: BP 99/55 mmHg, temperature 36.4°C. Which of the following is the most appropriate nursing action?"
+ },
+ "18449": {
+  "x": "Suction equipment and oxygen at the bedside keep the airway clear during and after a seizure; nothing (such as a tongue blade) is put in the mouth.",
+  "xa": "احتياطات التشنج: جهاز شفط وأكسجين بجانب السرير."
+ },
+ "18453": {
+  "x": "When most of a population is immune, transmission falls and even non-immune children are protected; this is herd (community) immunity.",
+  "xa": "مناعة القطيع (Herd immunity) تقلل العدوى في المجتمع."
+ },
+ "18457": {
+  "x": "Prodromal fever, headache and malaise followed by a fluid-filled (vesicular) rash is typical of varicella (chickenpox); measles, rubella and scarlet fever cause non-vesicular rashes.",
+  "xa": "طفح مليء بالسوائل مع حرارة = جدري الماء (Varicella).",
+  "q": "A 5-year-old child is seen in the primary care clinic with mild fever, headache, and malaise for about 2 days, and today he has a fluid-filled rash. Which of the following is the most likely diagnosis?",
+  "o": [
+   "Varicella (chickenpox)",
+   "German measles",
+   "Measles",
+   "Scarlet fever"
+  ]
+ },
+ "18458": {
+  "x": "A child who is oriented (verbal 5), opens eyes spontaneously (eye 4) and obeys commands (motor 6) scores the maximum of 15.",
+  "xa": "طفل واعٍ ويفتح عينيه ويطيع الأوامر = GCS 15.",
+  "q": "A 9-year-old child is admitted to the Emergency Department with an injury. The child is oriented to place, person and time, opens eyes spontaneously and obeys commands. Using the Pediatric Glasgow Coma Scale, which score should the nurse record?"
+ },
+ "18459": {
+  "x": "Birth weight below 1000 g is classified as extremely low birth weight, regardless of gestational age; 950 g at 29 weeks falls in this group.",
+  "xa": "وزن أقل من 1000 غرام = Extremely low birth weight.",
+  "a": 1,
+  "o": [
+   "Low birth weight",
+   "Extremely low birth weight",
+   "Appropriate for gestational age",
+   "Small for gestational age"
+  ]
+ },
+ "18461": {
+  "x": "Lethargy means the child is drowsy and slow to respond but responds appropriately; obtunded, semi-comatose and comatose are deeper levels.",
+  "xa": "الخمول (Lethargic): نعسان وبطيء لكن يستجيب بشكل صحيح.",
+  "q": "A child was admitted three hours ago with an injury. The child responds appropriately but sluggishly and drifts in and out of sleep. Which of the following best describes this patient's level of consciousness?",
+  "o": [
+   "Lethargic",
+   "Obtunded",
+   "Comatose",
+   "Semi-comatose"
+  ]
+ },
+ "18462": {
+  "x": "In the first 1–2 days postpartum (taking-in phase) the mother is passive, focused on her own needs such as rest and food.",
+  "xa": "في اليوم الأول بعد الولادة الأم في مرحلة Taking-in وتحتاج الراحة."
+ },
+ "18463": {
+  "x": "The brachial artery is used to check the pulse of infants under 1 year because their short neck makes the carotid hard to palpate.",
+  "xa": "نبض الرضيع أقل من سنة يُفحص من الشريان العضدي (Brachial)."
+ },
+ "18464": {
+  "x": "Moist lung sounds in the first hours after birth, especially after cesarean delivery, are usually retained fetal lung fluid and are considered normal as the fluid is absorbed.",
+  "xa": "أصوات رطبة في الرئة بعد الولادة القيصرية بساعات أمر طبيعي بسبب سوائل الرئة.",
+  "q": "While assessing a full-term infant born 11 hours ago by cesarean section, the nurse auscultates moist lung sounds. Which of the following is the most likely interpretation?"
+ },
+ "18466": {
+  "x": "Lateral curvature of the spine with one shoulder blade higher than the other is the hallmark of scoliosis.",
+  "xa": "انحراف العمود الفقري جانبياً وارتفاع كتف = Scoliosis."
+ },
+ "18467": {
+  "x": "Psychological (emotional) abuse includes belittling and name-calling such as calling a child stupid; the other statements suggest Munchausen by proxy, neglect and sexual abuse.",
+  "xa": "الإساءة النفسية مثل إهانة الطفل بقول \"أنت غبي\".",
+  "o": [
+   "My parents tell me that I am stupid.",
+   "My parents hurt me to get attention from the doctors.",
+   "My mother does not give me meals on time.",
+   "My uncle shows me pictures of nude people."
+  ]
+ },
+ "18468": {
+  "x": "Traditional infant feeding guidance introduces cooked egg yolk around 8 months and delays egg white (the more allergenic part) until about 1 year.",
+  "xa": "يُعطى صفار البيض للرضيع قبل السنة ويؤجل البياض لأنه يسبب الحساسية.",
+  "q": "The mother of an 8-month-old child wants to give her baby an egg. Which part of the egg should she give?",
+  "o": [
+   "Whole egg",
+   "Do not give egg until 1 year",
+   "Egg white without yolk",
+   "Egg yolk without white"
+  ]
+ },
+ "18469": {
+  "x": "Nursing interventions are carried out during the action (in-home) phase of the home visit, after the initiation/pre-visit phases and before termination.",
+  "xa": "التدخل التمريضي يتم في مرحلة التنفيذ (Action phase) من الزيارة المنزلية.",
+  "a": 2,
+  "q": "A mother of nine children, three of them with congenital anomalies (Down syndrome), is a primary school graduate with low socioeconomic status and uses no family planning method. The primary health care nurse referred her for counselling. In which phase of the home visit is the intervention accomplished?",
+  "o": [
+   "Initial",
+   "Closing",
+   "Action",
+   "Terminal"
+  ]
+ },
+ "18470": {
+  "x": "Disability is any restriction or lack of ability to perform an activity in the normal way, whereas impairment is the loss of structure/function and handicap is the resulting social disadvantage.",
+  "xa": "الإعاقة (Disability) = عدم القدرة على أداء نشاط بشكل طبيعي.",
+  "q": "A mother of nine children, three of them with congenital anomalies (Down syndrome), is a primary school graduate with low financial status and uses no family planning method. Which term describes any restriction or lack of ability to perform an activity?"
+ },
+ "18471": {
+  "x": "The intervention itself takes place in the action (in-home) phase of a home visit; the initial phase is for establishing contact and the closing/terminal phases end the visit.",
+  "xa": "التدخل يتم في مرحلة Action من الزيارة المنزلية.",
+  "a": 2,
+  "q": "A mother of nine children, three of them with congenital anomalies (Down syndrome), is a primary school graduate with low socioeconomic status and uses no family planning method. The primary health care nurse referred her for counselling. In which phase of the home visit is the intervention accomplished?"
+ },
+ "18472": {
+  "x": "Allowing a grieving colleague to cry and talk about the event is therapeutic; dismissing or rushing her feelings is not.",
+  "xa": "دع الزميلة تبكي وتتحدث عن مشاعرها، فهذا دعم علاجي.",
+  "q": "A nurse meets a colleague who is crying and depressed after an unsuccessful resuscitation of a child. What is the most suitable response?"
+ },
+ "18473": {
+  "x": "Sneezing, restlessness and low-grade fever suggest a viral cold, managed symptomatically with an antipyretic; antibiotics and antivirals are not indicated.",
+  "xa": "الزكام فيروسي، يُعطى خافض حرارة (Antipyretic) فقط."
+ },
+ "18474": {
+  "x": "Breakdown of the blood collected in a cephalhematoma releases bilirubin, increasing the risk of significant (pathological) jaundice.",
+  "xa": "الورم الدموي الرأسي (Cephalhematoma) يزيد خطر اليرقان.",
+  "q": "A nurse performing a physical examination on a newborn notes a cephalhematoma. This baby is at risk of developing which of the following?",
+  "o": [
+   "Sudden death",
+   "Pathological jaundice",
+   "Infected umbilical cord",
+   "Increased intracranial pressure"
+  ]
+ },
+ "18479": {
+  "x": "A 5-year-old weighs about 20 kg; by Holliday-Segar, 100 mL/kg for the first 10 kg plus 50 mL/kg for the next 10 kg gives 1000 + 500 = 1500 mL/day.",
+  "xa": "طفل 5 سنوات ≈ 20 كغ، السوائل اليومية = 1500 مل.",
+  "a": 2,
+  "q": "A 5-year-old child has nausea, vomiting and diarrhea 5 times. The doctor orders IV fluids. How much fluid per day should the child receive?"
+ },
+ "18481": {
+  "x": "A toddler separated from parents is comforted by familiar objects, so bringing a favorite toy reduces separation anxiety.",
+  "xa": "اللعبة المفضلة تخفف قلق الانفصال عند الطفل.",
+  "q": "A 2-year-old child is admitted to the pediatric ward. The mother cannot stay with the child and will visit only on weekends. Which nursing action shows understanding of this child's emotional needs?",
+  "o": [
+   "Give the child a warm bath to calm down.",
+   "Allow the child to suck on a pacifier.",
+   "Ask the parents to bring the child's favorite toy.",
+   "Tell the parents that frequent visiting is unnecessary."
+  ]
+ },
+ "18482": {
+  "x": "Shivering produces heat through muscle activity, which keeps the temperature high and makes the antipyretic seem to act slowly.",
+  "xa": "الرعشة (Shivering) تولد حرارة فتؤخر انخفاض الحرارة.",
+  "q": "A 3-year-old child with an elevated body temperature is given an oral antipyretic. Two hours later the temperature is still elevated. What is the most likely physiological reason for the delayed response?",
+  "o": [
+   "Shivering",
+   "Thin epidermis",
+   "Low muscle tone",
+   "Short intestines"
+  ]
+ },
+ "18483": {
+  "x": "Weaning should be gradual, replacing one breastfeeding session at a time, usually leaving the night feeding until last.",
+  "xa": "الفطام يكون تدريجياً باستبدال رضعة واحدة كل مرة.",
+  "q": "The mother of a 6-month-old infant decides to wean her child. Which of the following is the best principle of the weaning process?",
+  "o": [
+   "Start weaning at 8 months of life",
+   "Gradually replace one breastfeeding session at a time",
+   "Discontinue the nighttime feeding first",
+   "Allow the child to take a bottle of milk or juice to bed"
+  ]
+ },
+ "18484": {
+  "x": "Poor responsiveness, avoiding eye contact and not seeking comfort are typical of non-organic failure to thrive linked to poor parent-infant interaction.",
+  "xa": "ضعف التفاعل وعدم الابتسام أو التواصل البصري يدل على Failure to thrive.",
+  "q": "A nurse is assessing a 6-month-old infant who has reduced responsiveness and interaction with the environment, does not smile or make eye contact, and resists attempts to be held or comforted when crying. What diagnosis should the nurse anticipate?"
+ },
+ "18486": {
+  "x": "Bicycle safety (helmets, road rules) is a key injury-prevention topic for elementary school-age children; driving is not relevant at this age.",
+  "xa": "سلامة ركوب الدراجة أهم موضوع لأطفال المرحلة الابتدائية.",
+  "q": "A nurse is preparing a teaching session for elementary school students about safety hazards. Which topic is most appropriate for children of this age?"
+ },
+ "18488": {
+  "x": "Diabetes insipidus results from deficient ADH, which is released by the posterior pituitary.",
+  "xa": "السكري الكاذب سببه نقص ADH من الغدة النخامية الخلفية."
+ },
+ "18492": {
+  "x": "Infants with spina bifida (especially myelomeningocele) often develop hydrocephalus, so head circumference is measured daily.",
+  "xa": "في السنسنة المشقوقة (Spina bifida) راقب محيط الرأس بسبب خطر الاستسقاء.",
+  "q": "For an infant with spina bifida, the nurse should monitor:"
+ },
+ "18493": {
+  "x": "Before repair, the infant with myelomeningocele is kept prone (hips slightly flexed) to prevent pressure on and rupture or contamination of the sac.",
+  "xa": "يوضع الطفل المصاب بالسنسنة المشقوقة على بطنه (Prone) لحماية الكيس.",
+  "q": "What is the correct position for a newborn with spina bifida (myelomeningocele) before surgical repair?",
+  "o": [
+   "Prone",
+   "Supine",
+   "Sitting upright",
+   "Held and cradled in the mother's arms"
+  ]
+ },
+ "18495": {
+  "x": "The dorsogluteal site is avoided in young children because the gluteal muscle is underdeveloped and the sciatic nerve can be injured.",
+  "xa": "يُتجنب الحقن في الأرداف (Dorsogluteal) عند الأطفال لخطر إصابة العصب الوركي (Sciatic).",
+  "q": "The nurse should avoid the dorsogluteal site for an intramuscular injection in children because of the risk of injury to which nerve?",
+  "o": [
+   "Vagus",
+   "Sciatic",
+   "Ilioinguinal",
+   "Lumbar plexus"
+  ]
+ },
+ "18498": {
+  "x": "Antithyroid drugs, mainly methimazole, are first-line treatment for pediatric hyperthyroidism; levothyroxine treats hypothyroidism.",
+  "xa": "علاج فرط الغدة الدرقية عند الأطفال يبدأ بـ Methimazole."
+ },
+ "18500": {
+  "x": "Daily maintenance for the first 10 kg is 100 mL/kg, so 8 kg × 100 = 800 mL/day.",
+  "xa": "8 كغ × 100 مل = 800 مل يومياً.",
+  "q": "An infant weighing 8 kg has vomited 7 times. How many mL of oral fluid per day can he receive?"
+ },
+ "18501": {
+  "x": "Withholding a favorite toy when the child breaks the diet is using rewards and punishments to transmit values.",
+  "xa": "حرمان الطفل من لعبته عند مخالفة الحمية = الثواب والعقاب.",
+  "q": "A school-age boy has dietary modifications due to diabetes. To encourage him to value good nutritional habits, his parents deny him his favorite toys when he eats food that is not on his diet plan. What is this mode of value transmission called?"
+ },
+ "18503": {
+  "x": "Orogastric/nasogastric tube length in infants is measured from the nose tip to the earlobe and then down to the xiphoid process (or midway to the umbilicus).",
+  "xa": "طول أنبوب التغذية: من الأنف للأذن ثم إلى Xiphoid process.",
+  "q": "A physician has ordered gavage feeding every 4 hours for a 12-week-old infant with failure to thrive. To know how far to insert the feeding tube, the nurse should measure the distance from:"
+ },
+ "18504": {
+  "x": "Preschoolers (3–5 years) think through fantasy and magical play, so play and participation in care help them cope.",
+  "xa": "طفل ما قبل المدرسة (3-5 سنوات) يتعلم ويتأقلم باللعب الخيالي.",
+  "q": "Encouraging fantasy play and participation by children in their own care is a useful developmental approach for which pediatric age group?"
+ },
+ "18506": {
+  "x": "Diabetes insipidus is caused by lack of ADH from the posterior pituitary (neurohypophysis).",
+  "xa": "السكري الكاذب مرتبط بالغدة النخامية الخلفية."
+ },
+ "18507": {
+  "x": "During a seizure the priority is safety: protect the child from injury and maintain the airway; vaccines and calling the physician are not immediate actions.",
+  "xa": "أثناء التشنج الأولوية حماية الطفل من الإصابة.",
+  "a": 1,
+  "q": "A 3-year-old child is admitted with seizures, a rash on his extremities, and a diagnosis of meningitis. During the physical examination he starts to seize. BP 100/57 mmHg, HR 110/min, RR 30/min, temperature 39.5°C. What is the priority of care during the seizure?",
+  "o": [
+   "HIB vaccine",
+   "Protect the child from injury",
+   "Call the physician immediately",
+   "Administer 100% oxygen"
+  ]
+ },
+ "18509": {
+  "x": "Unexplained bruises, a fracture and a fearful, silent child suggest abuse, so the nurse should focus critical thinking on the parent-child relationship.",
+  "xa": "كدمات وكسر وطفل خائف تشير للإساءة؛ ركز على علاقة الأم بالطفل.",
+  "a": 3,
+  "q": "A 5-year-old child was brought to the ER with a fractured right forearm. He had several bruises on his body but showed no pain when they were palpated. He seemed scared and did not answer any questions. Which area should the nurse focus on to apply critical thinking?",
+  "o": [
+   "Intrauterine breech position",
+   "Child's schooling",
+   "Developmental milestones",
+   "Mother-child relationship"
+  ]
+ },
+ "18510": {
+  "x": "A vesicular (fluid-filled) rash after a short prodrome of fever, headache and malaise indicates varicella (chickenpox), not HPV, rubella, measles or scarlet fever.",
+  "xa": "طفح فقاعي مع حرارة خفيفة = جدري الماء (Varicella).",
+  "q": "A 5-year-old child is seen in a clinic with headache, malaise, mild fever and a fluid-filled rash. Which of the following is the most likely diagnosis?",
+  "o": [
+   "Varicella (chickenpox)",
+   "German measles",
+   "Measles",
+   "Scarlet fever"
+  ]
+ },
+ "18511": {
+  "x": "Severe fatigue and inability to sleep on day 3 postpartum may signal postpartum blues progressing to depression and needs attention; the other statements are normal adaptation.",
+  "xa": "الإرهاق وعدم النوم بعد الولادة علامة تحتاج انتباه (اكتئاب ما بعد الولادة).",
+  "q": "A nurse is caring for a woman on the 3rd postpartum day. Which statement by the mother should alert the nurse?",
+  "o": [
+   "I am interested in returning home.",
+   "The baby's hair looks like his grandmother's hair.",
+   "I am tired and can't sleep; the baby cries all night and won't stop.",
+   "I have finally become a mother."
+  ]
+ },
+ "18513": {
+  "x": "Postponing the discussion (\"see me later\") without addressing the issue is avoidance (withdrawal) as a conflict strategy.",
+  "xa": "تأجيل النقاش وتجنب المشكلة = Avoidance.",
+  "q": "A nurse manager tells a staff member, \"I don't have time to discuss the matter with you now. See me in my office later,\" when the staff member asks to talk about an issue. Which conflict resolution strategy did she use?"
+ },
+ "18514": {
+  "x": "Deferoxamine can cause ototoxicity, so decreased hearing must be reported; red/orange urine is an expected harmless effect.",
+  "xa": "ديفيروكسامين قد يسبب ضعف السمع، أما البول الأحمر فطبيعي.",
+  "q": "A child with thalassemia is receiving deferoxamine (Desferal). Which finding should alert the nurse to notify the physician?"
+ },
+ "18517": {
+  "x": "Antiretroviral therapy suppresses the virus and preserves immunity, making it the key intervention for an HIV-positive child; diets should be high in protein and calories.",
+  "xa": "أهم تدخل للطفل المصاب بـ HIV هو العلاج المضاد للفيروسات (ART)."
+ },
+ "18518": {
+  "x": "Exploring participants' experiences through interviews and identifying themes is qualitative research.",
+  "xa": "المقابلات واستخراج المواضيع = بحث نوعي (Qualitative)."
+ },
+ "18519": {
+  "x": "Peers are central to an adolescent's identity formation, so encouraging peer visits best supports development in hospital.",
+  "xa": "زيارة الأصدقاء تدعم تكوين الهوية عند المراهق.",
+  "a": 3,
+  "q": "According to Erikson, the psychosocial task of adolescence is developing a sense of identity. The nurse can best promote the development of a hospitalized adolescent by:"
+ },
+ "18520": {
+  "x": "Exercise lowers blood glucose, so a child with type 1 diabetes should eat an extra snack before activity to prevent hypoglycemia.",
+  "xa": "الرياضة تخفض السكر، لذا يحتاج الطفل وجبة خفيفة قبلها.",
+  "q": "An 11-year-old child has been diagnosed with type 1 diabetes mellitus. What should the nurse teach about exercise?",
+  "o": [
+   "Extra insulin is required during exercise.",
+   "Extra snacks are needed before exercise.",
+   "Exercise will increase blood glucose.",
+   "Exercise should be restricted."
+  ]
+ },
+ "18521": {
+  "x": "During the first 5–6 months infants gain about 150–210 g per week, roughly 680 g per month.",
+  "xa": "الرضيع يزيد حوالي 680 غرام شهرياً في أول 5 أشهر.",
+  "q": "At a 5-month well-baby visit, the nurse calculates expected growth. What is the expected minimum monthly weight gain for an infant during the first 5 months?"
+ },
+ "18524": {
+  "x": "When abuse is suspected, a direct, specific question about behaviors (arguing, beating) is most effective; vague questions are less likely to elicit disclosure.",
+  "xa": "عند الشك بالعنف اسأل سؤالاً مباشراً ومحدداً.",
+  "q": "During home visits, the nurse suspects that a mother and child are being abused by the husband. Which question should the nurse ask?",
+  "o": [
+   "\"Is there anything else bothering you that you want to tell me about?\"",
+   "\"Are you being abused by your husband?\"",
+   "\"Does your husband argue with you or beat you and your son?\"",
+   "\"Is your husband abusive?\""
+  ]
+ },
+ "18526": {
+  "x": "Bone marrow expansion in thalassemia major, a hemolytic anemia, produces characteristic facial changes such as a depressed (flat) nasal bridge and prominent maxilla.",
+  "xa": "ملامح الوجه (أنف مسطح وعظام بارزة) تظهر في الثلاسيميا وهي فقر دم انحلالي (Hemolytic).",
+  "a": 3,
+  "q": "A child has an underdeveloped, flat nasal bridge and facial bone changes. Which diagnosis is most likely the cause?"
+ },
+ "18527": {
+  "x": "After birth the infant of a diabetic mother loses maternal glucose but still has high insulin levels, causing hypoglycemia.",
+  "xa": "طفل الأم السكرية معرض لانخفاض السكر (Hypoglycemia)."
+ },
+ "18533": {
+  "x": "When both parents are carriers (AS × AS), each child has a 25% chance of disease, 50% chance of being a carrier, and 25% chance of being unaffected.",
+  "xa": "إذا كان الأبوان حاملين للمرض: 50% احتمال أن يكون الطفل حاملاً.",
+  "q": "A mother and her husband are both sickle cell carriers. What is the chance that their child will be a carrier?",
+  "o": [
+   "25%",
+   "50%",
+   "75%",
+   "100%"
+  ]
+ },
+ "18535": {
+  "x": "In children skin turgor is tested by pinching skin over the abdomen (or inner thigh) and watching how fast it returns.",
+  "xa": "فحص مرونة الجلد عند الأطفال يكون على جلد البطن."
+ },
+ "18536": {
+  "x": "Infants of diabetic mothers are often macrosomic because maternal hyperglycemia causes fetal hyperinsulinemia and excess growth; they also need monitoring for hypoglycemia.",
+  "xa": "طفل الأم السكرية معرض للعملقة (Macrosomia).",
+  "q": "Which complication needs observation in the newborn of a diabetic mother?"
+ },
+ "18537": {
+  "x": "The vastus lateralis is the preferred IM site in infants because it is well developed and away from major nerves and vessels; the dorsogluteal site is avoided.",
+  "xa": "أفضل مكان للحقن العضلي للرضيع هو Vastus lateralis.",
+  "q": "When administering an intramuscular injection to an infant, which site is most appropriate?",
+  "o": [
+   "Vastus lateralis",
+   "Deltoid",
+   "Dorsogluteal",
+   "Ventrogluteal"
+  ]
+ },
+ "18538": {
+  "x": "Preschoolers respond best to a firm, positive, matter-of-fact approach; mixing medicine into a large amount of food risks an incomplete dose and food aversion, and threats of injection are inappropriate.",
+  "xa": "مع طفل 4 سنوات كن حازماً بلطف عند إعطاء الدواء، ولا تخلطه بكمية كبيرة من الطعام.",
+  "a": 1,
+  "q": "When administering medication to a four-year-old child, which action should the nurse take?",
+  "o": [
+   "Ask the child whether he will take the medication",
+   "Indicate to the child a firm expectation to take the medication",
+   "Mix the medication with a large amount of the child's favourite food or drink",
+   "Inform the child that an injection will be necessary if he refuses the oral medication"
+  ]
+ },
+ "18539": {
+  "x": "Shivering generates heat and raises metabolism, so sponging must stop if the infant starts to shiver.",
+  "xa": "أوقف الكمادات إذا بدأ الطفل يرتعش (Shivering).",
+  "q": "When should the nurse stop tepid sponging of a febrile infant?",
+  "o": [
+   "Shivering",
+   "Tachycardia",
+   "Mottled skin",
+   "Increased respiratory rate"
+  ]
+ },
+ "18542": {
+  "x": "Strong crying (like coughing and straining) raises intrathoracic pressure and increases intracranial pressure.",
+  "xa": "البكاء الشديد يرفع الضغط داخل الجمجمة (ICP)."
+ },
+ "18544": {
+  "x": "Maintenance fluid is 100 mL/kg/day for the first 10 kg, so a 4 kg infant needs 4 × 100 = 400 mL/day.",
+  "xa": "4 كغ × 100 مل = 400 مل يومياً.",
+  "q": "A 1-month-old infant weighs 4 kg. How many mL of oral fluid per day can he receive?"
+ },
+ "18546": {
+  "x": "For a child with Down syndrome, a realistic goal is to promote independence through self-care skills; full age-appropriate social skills may not be attainable, and limits should be consistent, not lenient.",
+  "xa": "الهدف المناسب لطفل متلازمة داون هو تشجيع مهارات العناية الذاتية.",
+  "a": 0,
+  "q": "When talking with the parents of a child with Down syndrome, which of the following would be the most appropriate goal for the child's care?",
+  "o": [
+   "Encourage self-care skills in the child",
+   "Teach the child something new each day",
+   "Encourage more lenient behavior limits for the child",
+   "Achieve age-appropriate social skills"
+  ]
+ },
+ "18547": {
+  "x": "Motor vehicle crashes (as passengers, pedestrians or cyclists) are the leading cause of injury and injury death in children over 5 years.",
+  "xa": "حوادث السيارات هي السبب الأول للإصابات عند الأطفال فوق 5 سنوات.",
+  "q": "Which of the following is the leading cause of injury for children older than five years?",
+  "o": [
+   "Accidental suffocation",
+   "Motor vehicle crashes",
+   "Congenital anomalies",
+   "Drowning"
+  ]
+ },
+ "18548": {
+  "x": "Since Hib vaccination, Streptococcus pneumoniae (with Neisseria meningitidis) is the main cause of bacterial meningitis in children.",
+  "xa": "السبب الأشيع لالتهاب السحايا البكتيري عند الأطفال هو Streptococcus pneumoniae.",
+  "q": "What is the main organism that causes bacterial meningitis in children?",
+  "o": [
+   "Neisseria meningitidis (meningococcus)",
+   "Staphylococcus",
+   "Haemophilus influenzae",
+   "Streptococcus pneumoniae"
+  ]
+ },
+ "18550": {
+  "x": "The knee-chest (squatting) position raises systemic vascular resistance, reducing right-to-left shunting and improving pulmonary blood flow during a tet spell.",
+  "xa": "في نوبة الزرقة (Tet spell) يوضع الطفل في وضعية الركبة للصدر (Knee-chest).",
+  "q": "A child with tetralogy of Fallot is scheduled for discharge. During a hypercyanotic (tet) spell, which position is most beneficial?"
+ },
+ "18556": {
+  "x": "Heat intolerance/warm skin, weight loss and insomnia reflect increased metabolism caused by hyperthyroidism.",
+  "xa": "حرارة الجسم ونقص الوزن والأرق = فرط الغدة الدرقية (Hyperthyroidism).",
+  "q": "A 12-year-old boy comes to the clinic with his mother. He has warm skin, weight loss, and trouble sleeping. What does the nurse suspect?",
+  "o": [
+   "Hyperthyroidism",
+   "Hypothyroidism",
+   "Hyperparathyroidism",
+   "Hypoparathyroidism"
+  ]
+ },
+ "18558": {
+  "x": "Pregnancy is the most common cause of amenorrhea in a girl with normal pubertal development and must always be excluded first.",
+  "xa": "أي انقطاع للدورة يجب استبعاد الحمل أولاً."
+ },
+ "18565": {
+  "x": "Where safe, affordable formula is available (as in Saudi Arabia), an HIV-positive mother is advised to avoid breastfeeding and use replacement (bottle) feeding.",
+  "xa": "مع توفر بدائل آمنة، تُنصح الأم المصابة بـ HIV بالرضاعة الصناعية.",
+  "q": "A 3-month-old infant who acquired HIV during vaginal delivery is brought to the clinic for a routine checkup. The mother asks for advice regarding feeding. What should the nurse do?",
+  "o": [
+   "Allow the mother to breastfeed even if she is HIV-positive",
+   "Allow the mother to breastfeed only if she is HIV-negative",
+   "Advise switching to bottle (formula) feeding",
+   "Start antiretroviral therapy for the infant"
+  ]
+ },
+ "18566": {
+  "x": "An HIV-exposed infant who is being breastfed is at ongoing risk, so starting antiretroviral therapy/prophylaxis promptly is the priority life-saving step, along with feeding counselling.",
+  "xa": "الرضيع المعرض لـ HIV يحتاج بدء العلاج المضاد للفيروسات فوراً.",
+  "o": [
+   "Document the visit as a routine HIV education session",
+   "Instruct the mother to continue breastfeeding as it provides antibodies",
+   "Initiate antiviral medication therapy as soon as possible",
+   "Advise the mother to switch immediately to formula feeding"
+  ]
+ },
+ "18571": {
+  "x": "Placing the child on the side on a safe surface protects the airway and lets secretions drain; restraining or prone positioning is unsafe.",
+  "xa": "أثناء التشنج ضع الطفل على جنبه بلطف ولا تقيده.",
+  "q": "A 5-year-old child admitted with bacterial meningitis is having a seizure. Which intervention should the nurse initiate?",
+  "o": [
+   "Restrain the child's limbs to prevent injury",
+   "Gently place the child on his side on the floor",
+   "Clear the area of objects and administer oxygen",
+   "Roll the child to the prone position to protect the airway"
+  ]
+ },
+ "18572": {
+  "x": "The ventrogluteal site is well developed, free of major nerves and vessels, and is preferred for IM injections in children who walk; the dorsogluteal site risks sciatic injury.",
+  "xa": "الحقن العضلي لطفل 5 سنوات: أفضل موقع Ventrogluteal."
+ },
+ "18580": {
+  "x": "Children heal faster than adults; a femur fracture in a school-age child typically takes about 6–9 weeks.",
+  "xa": "كسر الفخذ عند الطفل يلتئم خلال 6-9 أسابيع تقريباً."
+ },
+ "18582": {
+  "x": "A term (38-week) infant weighing 1800 g is below the 10th percentile for gestational age, so is small for gestational age.",
+  "xa": "طفل مكتمل وزنه 1800 غرام = صغير بالنسبة لعمره الحملي (SGA).",
+  "q": "A baby is born at 38 weeks of gestation with a birth weight of 1800 g. Which of the following is the classification of this infant?"
+ },
+ "18584": {
+  "x": "Impetigo is highly contagious, so the child should avoid other children, wash hands often, and keep nails short to prevent scratching and spread.",
+  "xa": "القوباء (Impetigo) معدية: عزل عن الأطفال، غسل اليدين، وتقصير الأظافر."
+ },
+ "18586": {
+  "x": "In a life-threatening emergency with no guardian available, treatment proceeds under implied consent because a reasonable parent would agree.",
+  "xa": "في الطوارئ المهددة للحياة بدون ولي أمر نطبق الموافقة الضمنية (Implied consent).",
+  "o": [
+   "The attending physician",
+   "The person who brought the child to the hospital",
+   "The hospital's legal department",
+   "Implied consent applies, since emergency treatment is needed to prevent death or serious harm"
+  ]
+ }
+}
