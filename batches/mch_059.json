@@ -1,0 +1,346 @@
+{
+ "20595": {
+  "x": "Cyanosis of the distal extremity signals neurovascular compromise (impaired circulation) and needs urgent action; swelling, mild pain and bruising are expected with a fracture.",
+  "xa": "زرقة الأصابع بعد الكسر تعني ضعف الدورة الدموية (neurovascular compromise) وهي الأخطر."
+ },
+ "20596": {
+  "x": "Frequent swallowing means blood is trickling down the back of the throat, indicating continued posterior bleeding even if none is seen from the nose.",
+  "xa": "كثرة البلع تدل على استمرار النزيف للخلف (epistaxis)."
+ },
+ "20597": {
+  "x": "After casting, the priority is neurovascular assessment of the toes (color, temperature, capillary refill) to detect compartment syndrome or impaired circulation early.",
+  "xa": "الأولوية بعد الجبس فحص الدورة الدموية للأصابع: اللون والحرارة و capillary refill."
+ },
+ "20598": {
+  "x": "The skin at the cast edges should be checked for redness, irritation and itching; a plaster cast must be kept dry and is never removed by the family.",
+  "xa": "افحص الجلد حول الجبس للاحمرار والحكة، والجبس يبقى جافاً."
+ },
+ "20599": {
+  "x": "Redness along the shunt tract with irritability suggests shunt infection, which must be reported promptly; malfunction usually presents with signs of raised ICP instead.",
+  "xa": "الاحمرار مكان الـ VP shunt مع البكاء يدل على التهاب (infection)."
+ },
+ "20600": {
+  "x": "Bilious vomiting, abdominal distension and feeding intolerance in an infant are classic signs of necrotizing enterocolitis; pyloric stenosis causes non-bilious vomiting.",
+  "xa": "ترجيع أخضر مع انتفاخ البطن وعدم تحمل الرضاعة = NEC."
+ },
+ "20601": {
+  "x": "The palate is needed for normal sound production, so delaying repair beyond about 12–18 months leads to speech delay and abnormal speech.",
+  "xa": "تأخير إصلاح سقف الحلق (cleft palate) يسبب تأخر الكلام."
+ },
+ "20605": {
+  "x": "Cool, non-citrus, non-red clear fluids such as apple juice are best after tonsillectomy; hot, acidic and milk-based drinks irritate the throat or thicken secretions.",
+  "xa": "بعد استئصال اللوز أعطِ سوائل باردة غير حمضية مثل عصير التفاح."
+ },
+ "20606": {
+  "x": "Limb-length discrepancy with positive Ortolani and Barlow tests indicates developmental dysplasia of the hip.",
+  "xa": "قِصر رجل مع إيجابية Ortolani و Barlow = خلع الورك الولادي DDH."
+ },
+ "20607": {
+  "x": "Side-lying (or prone) lets blood and secretions drain from the mouth, preventing aspiration and making bleeding easier to see.",
+  "xa": "بعد استئصال اللوز ضع الطفل على جنبه لتصريف الإفرازات ومنع الشفط."
+ },
+ "20608": {
+  "x": "Ribbon-like, foul-smelling stools result from the narrow aganglionic segment in Hirschsprung's disease.",
+  "xa": "البراز الشريطي علامة مرض هيرشسبرنغ (Hirschsprung)."
+ },
+ "20611": {
+  "x": "After cleft lip repair the child must not lie prone and the suture line is protected (e.g., Logan bow, elbow restraints) from rubbing or trauma.",
+  "xa": "بعد إصلاح الشفة الأرنبية لا تضع الطفل على بطنه واحمِ الجرح."
+ },
+ "20612": {
+  "x": "After cleft palate repair the child may lie prone or side-lying so oral secretions drain away and the airway stays clear.",
+  "xa": "بعد إصلاح سقف الحلق يوضع الطفل على بطنه (prone) لتصريف الإفرازات."
+ },
+ "20614": {
+  "x": "Tub soaking is not advised after hypospadias repair while the stent/dressing is in place because it risks infection and dislodgement; keeping the site dry, changing diapers and watching for infection are correct.",
+  "xa": "وضع الطفل في حوض الماء بعد إصلاح hypospadias خطأ ويحتاج تعليم إضافي.",
+  "a": 2,
+  "q": "A child has undergone hypospadias repair. Which action by the mother indicates a need for further teaching?",
+  "o": [
+   "Keeps the area dry",
+   "Changes diaper regularly",
+   "Places the child in a water tub daily",
+   "Monitors for signs of infection"
+  ]
+ },
+ "20615": {
+  "x": "The drainage bag is kept below bladder level so urine flows by gravity and does not reflux.",
+  "xa": "كيس البول يكون أسفل مستوى المثانة."
+ },
+ "20616": {
+  "x": "A child with a right-sided lip repair is placed on the opposite (left) side so the suture line does not touch the bedding; prone is avoided.",
+  "xa": "بعد إصلاح الشفة من اليمين يوضع الطفل على الجنب الأيسر ولا يوضع على بطنه."
+ },
+ "20618": {
+  "x": "Apple juice is a cool, non-acidic fluid; citrus and carbonated drinks irritate the healing tonsil bed.",
+  "xa": "بعد استئصال اللوز عصير التفاح أفضل، وتجنب الحمضيات والغازيات."
+ },
+ "20619": {
+  "x": "Apple juice is soothing and non-irritating; citrus and hot drinks irritate the throat and milk thickens secretions, causing frequent throat clearing.",
+  "xa": "عصير التفاح هو الأنسب بعد استئصال اللوز."
+ },
+ "20621": {
+  "x": "Side-lying or prone positioning promotes drainage of secretions and blood, preventing aspiration after tonsillectomy.",
+  "xa": "بعد استئصال اللوز ضع الطفل على جنبه أو بطنه."
+ },
+ "20622": {
+  "x": "Cleft lip is usually repaired at about 2–3 months (rule of 10s: ~10 weeks, 10 lb, Hb 10).",
+  "xa": "إصلاح الشفة الأرنبية عادة عمر 2–3 شهور."
+ },
+ "20623": {
+  "x": "Projectile non-bilious vomiting with a palpable olive-shaped mass in the upper abdomen is classic for hypertrophic pyloric stenosis.",
+  "xa": "ترجيع قذفي مع كتلة بشكل الزيتونة = تضيق البواب (pyloric stenosis)."
+ },
+ "20626": {
+  "x": "Before Hirschsprung surgery the bowel is cleansed with repeated saline enemas (plus antibiotics as ordered) to reduce contamination.",
+  "xa": "قبل عملية هيرشسبرنغ يتم تنظيف الأمعاء بالحقنة الشرجية (enema)."
+ },
+ "20628": {
+  "x": "Tetralogy of Fallot is a cyanotic defect with four parts: VSD, pulmonary stenosis, overriding aorta and right ventricular hypertrophy.",
+  "xa": "رباعية فالو (TOF) عيب قلبي مزرق فيه أربع تشوهات."
+ },
+ "20629": {
+  "x": "Cleft palate is repaired before speech develops (about 12–18 months) so the child learns normal speech sounds.",
+  "xa": "يُصلح سقف الحلق قبل بدء الكلام."
+ },
+ "20631": {
+  "x": "In congenital diaphragmatic hernia an NG tube decompresses the stomach and bowel in the chest, easing lung compression; oral feeding and crying worsen distension.",
+  "xa": "في الفتق الحجابي الخلقي نضع NG tube لتفريغ المعدة."
+ },
+ "20632": {
+  "x": "Intussusception causes red 'currant jelly' stools from blood and mucus; projectile vomiting suggests pyloric stenosis.",
+  "xa": "انغلاف الأمعاء (intussusception) يسبب براز مثل الجيلي الأحمر."
+ },
+ "20633": {
+  "x": "Currant jelly stool (blood and mucus) is a classic finding in intussusception along with colicky pain.",
+  "xa": "البراز الجيلي الأحمر علامة intussusception."
+ },
+ "20634": {
+  "x": "Intestinal perforation (e.g., free air on X-ray) is the clear indication for emergency surgery in NEC; mild signs are managed medically.",
+  "xa": "ثقب الأمعاء في NEC يستدعي جراحة طارئة."
+ },
+ "20635": {
+  "x": "Pyloromyotomy (Ramstedt) is the definitive surgical treatment for pyloric stenosis after fluid and electrolyte correction.",
+  "xa": "العلاج النهائي لتضيق البواب هو عملية pyloromyotomy."
+ },
+ "20636": {
+  "x": "After TEF repair, coughing, choking or cyanosis during feeding may indicate stricture or recurrent fistula and must be reported.",
+  "xa": "بعد إصلاح TEF راقب الزرقة والكحة أثناء الرضاعة."
+ },
+ "20638": {
+  "x": "Hemorrhage is the main risk after tonsillectomy, so hemoglobin and hematocrit are monitored.",
+  "xa": "بعد استئصال اللوز نراقب Hb و Hct بسبب خطر النزيف."
+ },
+ "20640": {
+  "x": "Soft, bland foods like mashed potatoes are easy to swallow; chips scratch, and citrus or hot foods irritate the throat.",
+  "xa": "البطاطس المهروسة طعام لين مناسب بعد استئصال اللوز."
+ },
+ "20641": {
+  "x": "Elbow restraints prevent the child from touching or rubbing the lip incision; straws and vigorous cleaning can damage the suture line.",
+  "xa": "استخدم elbow restraints لمنع الطفل من لمس جرح الشفة."
+ },
+ "20642": {
+  "x": "Crying stretches the lip suture line, so keeping the child calm and comforted is the priority after cleft lip repair.",
+  "xa": "بعد إصلاح الشفة امنع البكاء الشديد لحماية الغرز."
+ },
+ "20643": {
+  "x": "The priority after cleft lip repair is protecting the suture line from trauma, crying, sucking and objects in the mouth.",
+  "xa": "الأولوية حماية الغرز من أي ضرر بعد إصلاح الشفة."
+ },
+ "20645": {
+  "x": "Apple juice is non-acidic and soothing; lemon, orange and pineapple are acidic and irritate the tonsil bed.",
+  "xa": "بعد استئصال اللوز اختر عصير التفاح لأنه غير حمضي."
+ },
+ "20646": {
+  "x": "Mashed potatoes are soft and non-irritating; chips, citrus and spicy foods can injure or irritate the throat and cause bleeding.",
+  "xa": "الأكل اللين مثل البطاطس المهروسة مناسب بعد استئصال اللوز."
+ },
+ "20647": {
+  "x": "Side-lying allows secretions and blood to drain from the mouth and prevents aspiration while the child recovers.",
+  "xa": "وضعية الجنب هي الأفضل بعد استئصال اللوز."
+ },
+ "20648": {
+  "x": "Because bleeding is the major risk of tonsillectomy, coagulation studies such as PT are reviewed before surgery.",
+  "xa": "قبل استئصال اللوز راجع تحاليل التجلط مثل PT.",
+  "o": [
+   "Urinalysis",
+   "Prothrombin Time (PT)",
+   "Creatinine level",
+   "Blood Glucose"
+  ]
+ },
+ "20649": {
+  "x": "Cleft lip repair is typically done at about 2–3 months of age once the infant is gaining weight well.",
+  "xa": "إصلاح الشفة الأرنبية يكون عمر 2–3 شهور."
+ },
+ "20650": {
+  "x": "Cleft lip repair is usually done at about 2–3 months (around 10 weeks, rule of 10s), while palate repair waits until 12–18 months.",
+  "xa": "عملية الشفة الأرنبية عادة عمر 2–3 شهور.",
+  "a": 1
+ },
+ "20651": {
+  "x": "General anesthesia can cause temporary drowsiness, confusion or changes in thinking that resolve; it does not cause permanent organ damage.",
+  "xa": "التخدير العام قد يؤثر مؤقتاً على التفكير والإدراك."
+ },
+ "20654": {
+  "x": "Either parent may withdraw consent; once withdrawn, the procedure must not proceed and the nurse informs the physician.",
+  "xa": "إذا سحب أحد الوالدين الموافقة يُلغى الإجراء ويُبلغ الطبيب."
+ },
+ "20655": {
+  "x": "Withdrawn consent stops the procedure; the nurse cancels it and notifies the physician, who discusses it with the parents.",
+  "xa": "عند سحب الموافقة أوقف العملية وأبلغ الطبيب."
+ },
+ "20656": {
+  "x": "Thyroidectomy can cause airway obstruction from edema, hematoma or nerve injury, so a tracheostomy set is kept at the bedside.",
+  "xa": "بعد استئصال الغدة الدرقية جهّز tracheostomy set بجانب السرير."
+ },
+ "20657": {
+  "x": "Bleeding is the main tonsillectomy risk, so platelets and clotting studies (PT/PTT) are checked before surgery.",
+  "xa": "قبل استئصال اللوز افحص الصفائح وتحاليل التجلط."
+ },
+ "20658": {
+  "x": "Anorectal manometry is a noninvasive test showing absent internal sphincter relaxation in Hirschsprung disease; rectal biopsy is invasive but confirmatory.",
+  "xa": "فحص anorectal manometry غير جراحي لتشخيص هيرشسبرنغ."
+ },
+ "20659": {
+  "x": "Rectal biopsy showing absent ganglion cells confirms Hirschsprung disease.",
+  "xa": "خزعة المستقيم (rectal biopsy) تؤكد هيرشسبرنغ."
+ },
+ "20660": {
+  "x": "Asking about stool appearance identifies currant jelly stools, the hallmark of intussusception.",
+  "xa": "اسأل عن شكل البراز لأن البراز الجيلي يدل على intussusception."
+ },
+ "20661": {
+  "x": "Rectal biopsy demonstrating aganglionic bowel is the definitive diagnostic test for Hirschsprung disease.",
+  "xa": "التشخيص الأكيد لهيرشسبرنغ بخزعة المستقيم."
+ },
+ "20662": {
+  "x": "Intussusception causes sudden severe colicky abdominal pain with intermittent crying and drawing up of the knees.",
+  "xa": "ألم بطن شديد متقطع مع بكاء = intussusception."
+ },
+ "20663": {
+  "x": "Immediately after tonsillectomy the child is placed side-lying and watched closely for bleeding; straws, citrus and supine positioning are avoided.",
+  "xa": "بعد استئصال اللوز ضع الطفل على جنبه وراقب النزيف."
+ },
+ "20664": {
+  "x": "Ribbon-like stools are typical of Hirschsprung's disease due to the narrowed aganglionic segment.",
+  "xa": "البراز الشريطي = Hirschsprung."
+ },
+ "20665": {
+  "x": "Frequent swallowing after tonsillectomy is an early sign of hemorrhage and must be reported.",
+  "xa": "كثرة البلع بعد استئصال اللوز علامة نزيف ويجب الإبلاغ."
+ },
+ "20666": {
+  "x": "After VP shunt insertion the child is usually kept flat (supine, or on the non-operative side) to prevent too-rapid CSF drainage.",
+  "xa": "بعد VP shunt يبقى الطفل مستلقياً بشكل مسطح لمنع تصريف CSF بسرعة."
+ },
+ "20667": {
+  "x": "Tub bathing is avoided after hypospadias repair while the stent and dressing are in place, so this action shows a need for more teaching.",
+  "xa": "وضع الطفل في حوض الماء بعد hypospadias يدل على عدم فهم التعليمات.",
+  "a": 1,
+  "q": "A child post-hypospadias repair is at home. Which action by the mother indicates a need for further teaching?",
+  "o": [
+   "Keeps the area dry",
+   "Places the child in a water tub for cleaning",
+   "Changes diapers regularly",
+   "Monitors urine output"
+  ]
+ },
+ "20668": {
+  "x": "After spina bifida (myelomeningocele) repair the infant stays prone to protect the back incision, so comfort and feeding are given prone with the head turned.",
+  "xa": "بعد عملية spina bifida يُرضع الطفل على بطنه والرأس على الجنب."
+ },
+ "20669": {
+  "x": "Tachycardia after tonsillectomy can be an early sign of hemorrhage, even if the child looks stable, so it must be reported.",
+  "xa": "تسارع النبض بعد استئصال اللوز قد يدل على نزيف فيجب الإبلاغ."
+ },
+ "20672": {
+  "x": "The forearm (radius/ulna) is the most common fracture site in children, usually from falls on an outstretched hand.",
+  "xa": "أكثر كسور الأطفال في الساعد (forearm)."
+ },
+ "20673": {
+  "x": "A visible sac on the back with neurologic deficits indicates myelomeningocele; meningocele has no deficits and occulta has no sac.",
+  "xa": "كيس على الظهر مع ضعف عصبي = myelomeningocele."
+ },
+ "20674": {
+  "x": "An old untreated fracture suggests neglect or abuse, and nurses must report suspected abuse.",
+  "xa": "الكسر القديم غير المعالج يدل على احتمال إساءة ويجب الإبلاغ."
+ },
+ "20675": {
+  "x": "Failure or delay in passing stool (e.g., meconium after 48 hours) is a classic sign of Hirschsprung disease.",
+  "xa": "تأخر خروج البراز علامة Hirschsprung."
+ },
+ "20677": {
+  "x": "A contrast (barium or air) enema confirms intussusception and can also reduce it; ultrasound is a common first-line screening test.",
+  "xa": "الحقنة الشرجية بالباريوم تؤكد intussusception وقد تعالجها."
+ },
+ "20678": {
+  "x": "Ultrasound is the preferred, noninvasive test to confirm intussusception, showing a target (doughnut) sign.",
+  "xa": "السونار (ultrasound) هو الفحص المفضل لتشخيص intussusception."
+ },
+ "20679": {
+  "x": "Red currant jelly-like stool is the hallmark finding of intussusception.",
+  "xa": "البراز الأحمر الجيلي علامة intussusception."
+ },
+ "20680": {
+  "x": "Currant jelly stool with a sausage-shaped abdominal mass is classic for intussusception.",
+  "xa": "براز جيلي مع كتلة بشكل السجق = intussusception."
+ },
+ "20681": {
+  "x": "Green (bilious) vomiting means obstruction below the pylorus, so intestinal obstruction is most likely; pyloric stenosis vomit is non-bilious.",
+  "xa": "الترجيع الأخضر يدل على انسداد الأمعاء."
+ },
+ "20682": {
+  "x": "Projectile vomiting after feeding is the hallmark of pyloric stenosis.",
+  "xa": "الترجيع القذفي علامة تضيق البواب."
+ },
+ "20684": {
+  "x": "Ribbon-like stools with failure to thrive suggest Hirschsprung disease.",
+  "xa": "براز شريطي مع ضعف الوزن = Hirschsprung."
+ },
+ "20685": {
+  "x": "Ribbon-like stools point to Hirschsprung disease.",
+  "xa": "البراز الشريطي يدل على Hirschsprung."
+ },
+ "20686": {
+  "x": "Sudden colicky pain, vomiting and red currant jelly stools are the classic triad of intussusception.",
+  "xa": "ألم مفاجئ وترجيع وبراز جيلي = intussusception."
+ },
+ "20687": {
+  "x": "Ultrasound is the best initial test for intussusception: noninvasive, radiation-free and highly accurate.",
+  "xa": "أفضل فحص لـ intussusception هو السونار."
+ },
+ "20688": {
+  "x": "Rectal biopsy showing absence of ganglion cells is the definitive test for Hirschsprung's disease.",
+  "xa": "خزعة المستقيم هي الفحص المؤكد لهيرشسبرنغ."
+ },
+ "20690": {
+  "x": "Red or brown fluids are avoided after tonsillectomy because they can be mistaken for blood.",
+  "xa": "تجنب السوائل الحمراء بعد استئصال اللوز لأنها تشبه الدم."
+ },
+ "20691": {
+  "x": "Side-lying lets secretions drain from the mouth, preventing aspiration after tonsillectomy until the child is fully awake.",
+  "xa": "وضعية الجنب تمنع الشفط بعد استئصال اللوز.",
+  "a": 2
+ },
+ "20692": {
+  "x": "Side-lying in the immediate postoperative period promotes drainage of secretions and prevents aspiration.",
+  "xa": "بعد استئصال اللوز ضع الطفل على جنبه."
+ },
+ "20693": {
+  "x": "Mild redness and crying without bleeding are expected after surgery, so comforting the child is appropriate; the dressing should not be removed.",
+  "xa": "احمرار بسيط وبكاء بدون نزيف طبيعي، شجع الأم على احتضان الطفل."
+ },
+ "20694": {
+  "x": "Bleeding is the priority assessment after tonsillectomy because hemorrhage is the most serious complication.",
+  "xa": "الأولوية بعد استئصال اللوز مراقبة النزيف."
+ },
+ "20695": {
+  "x": "Side-lying or prone positioning drains secretions and prevents aspiration; coughing is avoided because it can trigger bleeding.",
+  "xa": "ضع الطفل على جنبه أو بطنه، وتجنب الكحة بعد استئصال اللوز."
+ },
+ "20696": {
+  "x": "The lateral side-lying position promotes drainage of oral secretions and prevents aspiration after tonsillectomy.",
+  "xa": "الوضعية الجانبية هي الأفضل بعد استئصال اللوز."
+ }
+}
