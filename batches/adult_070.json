@@ -1,0 +1,405 @@
+{
+ "13977": {
+  "q": "A patient scheduled for surgery this morning drank a smoothie a short time ago. What should the nurse expect?",
+  "x": "A smoothie contains milk/fat and counts as a meal, so elective surgery is delayed (about 8 hours) to lower the risk of aspiration under anesthesia. Proceeding anyway, even with local anesthesia, ignores the fasting rule.",
+  "xa": "إذا شرب المريض سموذي (فيه حليب ودهون) نأجل العملية حوالي 8 ساعات لتجنب الشفط (aspiration)."
+ },
+ "13978": {
+  "q": "What is the main purpose of incentive spirometry?",
+  "x": "Incentive spirometry encourages slow deep breaths that open the alveoli, preventing postoperative atelectasis and pneumonia. It is not a diagnostic or abdominal-strengthening tool.",
+  "xa": "جهاز التنفس التحفيزي (incentive spirometer) يمنع انخماص الرئة (atelectasis) والالتهاب الرئوي بعد العملية."
+ },
+ "13981": {
+  "q": "To prevent post-operative thrombophlebitis, which one of the following measures is effective?",
+  "x": "Leg exercises contract the calf muscles and push venous blood back, preventing stasis and clot formation. Calf massage can dislodge a clot, pillows under the legs compress veins, and stockings are worn during the day, not just at night.",
+  "xa": "تمارين الساقين بعد العملية تنشط الدورة الدموية وتمنع الجلطات (DVT)."
+ },
+ "13982": {
+  "q": "When the post-operative patient returns to the surgical unit, the priority is to:",
+  "x": "On arrival, the nurse first measures vital signs to establish the patient's physiological stability and a baseline. Pain, IV rate and orders are checked after the patient is confirmed stable.",
+  "xa": "أول شيء عند رجوع المريض من العملية: قياس العلامات الحيوية (vital signs)."
+ },
+ "13983": {
+  "q": "The purpose of a cardiac pacemaker is to:",
+  "x": "A pacemaker sends electrical impulses to start and keep a normal heart rate when the SA node or conduction system fails (e.g., bradycardia, heart block). It is not used to slow a fast rate or for every MI.",
+  "xa": "جهاز تنظيم ضربات القلب (pacemaker) يبدأ النبض ويحافظ عليه عندما تفشل العقدة الجيبية (SA node)."
+ },
+ "13984": {
+  "q": "The nurse should observe for which of the following symptoms in a patient who has just undergone a total thyroidectomy?",
+  "x": "Accidental injury or removal of the parathyroid glands causes hypocalcemia, seen as muscle spasms, twitching, tingling and tetany. Reflexes become hyperactive, not depressed.",
+  "xa": "بعد استئصال الغدة الدرقية نراقب نقص الكالسيوم (hypocalcemia): تشنج وارتعاش العضلات."
+ },
+ "13985": {
+  "q": "The best time for the nurse to teach an anxious patient about the patient-controlled analgesia (PCA) pump would be during which stage of patient care?",
+  "x": "Teaching is most effective pre-operatively when the patient is alert and not in pain or sedated. After surgery, anesthesia, pain and anxiety reduce learning.",
+  "xa": "أفضل وقت لتعليم المريض على مضخة PCA هو قبل العملية (pre-operative)."
+ },
+ "13986": {
+  "q": "While assessing an 84-year-old post-operative patient, the nurse observes that the patient suddenly becomes very anxious, appears cyanotic and has severe dyspnea. The nurse recognizes these symptoms to be consistent with:",
+  "x": "Sudden dyspnea, anxiety and cyanosis in an immobile post-operative older adult strongly suggest a pulmonary embolism from a venous clot. Heart failure and COPD usually develop more gradually, and MI typically presents with chest pain.",
+  "xa": "ضيق نفس مفاجئ وقلق وزرقة بعد العملية = انسداد رئوي (pulmonary embolism)."
+ },
+ "13987": {
+  "q": "Which of the following interventions should the nurse implement if a patient complains of cramps while irrigating the colostomy?",
+  "x": "Cramping means the solution is running too fast or is too cold, so the nurse slows or briefly stops the flow until it passes. Pushing the tube further risks bowel perforation.",
+  "xa": "إذا شعر المريض بمغص أثناء غسيل الكولوستومي نخفف سرعة تدفق المحلول."
+ },
+ "13988": {
+  "q": "A patient who sustained a chest injury has a chest tube connected to an underwater seal drainage system. When caring for this patient the nurse will:",
+  "x": "Rise and fall of the water level (tidaling) with breathing shows the tube is patent and the system works. Routine clamping is unsafe because it can cause tension pneumothorax, and the arm should be moved to prevent a stiff shoulder.",
+  "xa": "نراقب تذبذب الماء (tidaling) في أنبوب الصدر لأنه يدل على أن الأنبوب سالك."
+ },
+ "13989": {
+  "q": "Whilst recovering from surgery a patient develops deep vein thrombosis. The sign that would indicate this complication to the nurse would be:",
+  "x": "DVT usually causes localized warmth, redness, swelling and tenderness over the affected vein, typically in the calf. Intermittent claudication is a sign of arterial, not venous, disease.",
+  "xa": "علامة الجلطة الوريدية (DVT): سخونة وألم موضعي في مكان الجلطة."
+ },
+ "13990": {
+  "q": "After application of a cast to the upper extremity, the patient complains of severe pain in the affected site. Which of the following would the nurse initiate?",
+  "x": "Severe pain under a cast may signal compartment syndrome, so the nurse first assesses neurovascular status (color, warmth, pulses, sensation, movement). Analgesia alone could hide the problem; the physician is called with the findings.",
+  "xa": "ألم شديد تحت الجبس: أول شيء نقيم الحالة العصبية الوعائية (neurovascular) لاحتمال compartment syndrome."
+ },
+ "13991": {
+  "q": "The nurse is developing a care plan for a client after bariatric surgery for morbid obesity. Which of the following should be included as the priority complication to prevent?",
+  "x": "Adipose tissue has poor blood supply and wounds in obese patients are under tension and moist, so wound infection and dehiscence are a major risk to prevent. Pain and depression are managed but are not the primary physical complication.",
+  "xa": "بعد عمليات السمنة نركز على منع التهاب الجرح (wound infection) لأن الأنسجة الدهنية ضعيفة التروية."
+ },
+ "13992": {
+  "q": "The nurse plans care for a client in the post-anesthesia care unit. Which of the following should the nurse assess first?",
+  "o": [
+   "Airway patency and breathing",
+   "Level of consciousness",
+   "Level of pain",
+   "Reflexes and movement of extremities"
+  ],
+  "x": "Following the ABCs, the first PACU assessment is airway patency and breathing, since anesthesia can cause airway obstruction and respiratory depression. Consciousness, pain and movement are assessed afterwards.",
+  "xa": "في غرفة الإفاقة (PACU) أول تقييم هو مجرى الهواء والتنفس (Airway)."
+ },
+ "13993": {
+  "q": "You are supervising a nursing student caring for a patient after thoracotomy with a chest tube. Which finding should the student report to you immediately?",
+  "x": "Continuous bubbling in the water-seal chamber indicates an air leak in the system or the patient and needs immediate attention. Drainage of 10–15 mL/hr, site pain and a day-old dressing are expected or non-urgent.",
+  "xa": "الفقاعات المستمرة في غرفة الـ water seal تعني تسرب هواء ويجب الإبلاغ فوراً."
+ },
+ "13997": {
+  "q": "A strangulated hernia requires surgery. What is the purpose of the procedure?",
+  "x": "In strangulation the trapped bowel loses its blood supply, so urgent surgery aims to free it and restore circulation before necrosis. Resection is done only if the bowel is already dead.",
+  "xa": "الفتق المختنق (strangulated hernia) يحتاج جراحة عاجلة لإعادة التروية الدموية للعضو."
+ },
+ "13999": {
+  "x": "Repairing the aneurysm removes and fixes the cause of the problem, which makes it a curative procedure. Palliative surgery only relieves symptoms, and diagnostic surgery only confirms a diagnosis.",
+  "xa": "إصلاح تمدد الأبهر البطني (AAA) عملية علاجية (curative) لأنها تصلح سبب المشكلة."
+ },
+ "14003": {
+  "q": "The healthcare provider's progress notes indicate an 'unmeasured/insensible water loss of roughly 800 mL daily'. The nurse interprets this as fluid lost through which primary mechanism?",
+  "x": "Insensible loss is water lost without being seen or measured, mainly through evaporation from the skin and exhaled air from the lungs. Urine, drains and stool are measurable (sensible) losses.",
+  "xa": "الفقد غير المحسوس (insensible loss) يكون عن طريق الجلد والتنفس."
+ },
+ "14004": {
+  "q": "The purpose of gastric sleeve (sleeve gastrectomy) surgery is to:",
+  "x": "Sleeve gastrectomy removes most of the stomach, leaving a narrow tube that limits intake and promotes weight loss. Bypassing the intestine is gastric bypass, not sleeve.",
+  "xa": "عملية التكميم (sleeve gastrectomy) تصغر حجم المعدة."
+ },
+ "14005": {
+  "x": "External cephalic version, done at about 36–37 weeks, turns a breech fetus to head-down by manual pressure on the maternal abdomen. Internal version is rare and reserved for special situations such as a second twin.",
+  "xa": "أشهر نوع لتعديل وضع الجنين هو الخارجي (external cephalic version) عند 36-37 أسبوع."
+ },
+ "14008": {
+  "q": "The nurse caring for a patient with a chest tube for pneumothorax observes continuous bubbling in the water-seal chamber. Which action should the nurse take?",
+  "x": "Continuous bubbling suggests an air leak, so the nurse checks the tubing and connections from the dressing to the unit to find it. It is not normal, more suction does not fix it, and clamping can cause tension pneumothorax.",
+  "xa": "عند وجود فقاعات مستمرة نفحص الأنابيب والوصلات بحثاً عن تسرب هواء (air leak)."
+ },
+ "14009": {
+  "x": "A patient who returned from surgery under an hour ago is still unstable and at risk of airway problems, bleeding and anesthesia effects. The others are stable or routine.",
+  "xa": "نبدأ بالمريض الراجع من العملية حديثاً لأنه الأقل استقراراً."
+ },
+ "14011": {
+  "a": 1,
+  "q": "The nurse is caring for a patient after femoral angioplasty. The leg becomes pale and cool to touch. After the nurse calls the physician, the provider responds angrily. What is the best nursing response?",
+  "x": "In conflict, the nurse keeps the focus on the patient by clearly stating the urgent safety concern (the leg may be lost), which prompts action. Threats, emotional appeals or discussing the provider's feelings delay care for a limb-threatening emergency.",
+  "xa": "عند غضب الطبيب نركز على سلامة المريض ونوضح خطورة الحالة بشكل مباشر."
+ },
+ "14012": {
+  "x": "The ascending colon is early in the large bowel where little water has been absorbed, so stool is liquid to semi-liquid. Formed stool comes from descending or sigmoid stomas, and black tarry stool suggests upper GI bleeding.",
+  "xa": "الكولوستومي في القولون الصاعد (ascending) يكون البراز سائل أو شبه سائل."
+ },
+ "14013": {
+  "x": "Correct patient identification and verification of the procedure and consent come first to prevent wrong-patient or wrong-site surgery. Other preparations only follow once identity is confirmed.",
+  "xa": "أهم إجراء قبل العملية هو التأكد من هوية المريض (patient identification)."
+ },
+ "14014": {
+  "x": "The calm, eating patient with Alzheimer's who is at baseline is the most stable. Low oxygen saturation, high fever with new confusion, and a fresh post-op patient all need earlier assessment.",
+  "xa": "آخر مريض نشوفه هو المستقر: مريض الزهايمر الهادئ الذي يأكل فطوره."
+ },
+ "14015": {
+  "q": "A patient with a skull fracture has raccoon eyes, pain, and posterior neck pain. What type of skull fracture is this?",
+  "x": "Raccoon eyes (periorbital bruising), Battle's sign and CSF leak from the nose or ears are classic signs of a basilar skull fracture at the base of the skull. Linear, depressed and compound fractures do not typically cause these signs.",
+  "xa": "عيون الراكون (raccoon eyes) تدل على كسر قاعدة الجمجمة (basilar fracture)."
+ },
+ "14017": {
+  "x": "A stoma on the left side of the abdomen is in the descending colon, where most water has been absorbed, so stool is semi-formed to formed. The ascending colon is on the right and gives liquid stool.",
+  "xa": "الكولوستومي في الجهة اليسرى = القولون النازل (descending) والبراز شبه متماسك إلى متماسك."
+ },
+ "14018": {
+  "x": "Stool leaving the ascending colon has had little time for water absorption, so it is liquid to semi-liquid. Formed or hard stool is expected only from more distal stomas.",
+  "xa": "ستوما القولون الصاعد يخرج منها براز سائل أو شبه سائل."
+ },
+ "14021": {
+  "x": "The nurse must inform the surgeon and firmly insist that closure stop until the count is reconciled (recount, search, or X-ray), to prevent a retained foreign object. Ignoring it or recounting after the patient leaves is unsafe.",
+  "xa": "إذا كان عد الأدوات غير صحيح نبلغ الجراح بحزم ونوقف إغلاق الجرح حتى يصح العد."
+ },
+ "14023": {
+  "q": "Thirty-six hours after an open tibial fracture, a patient develops sudden dyspnea, tachypnea, confusion, and a non-palpable petechial rash over the chest and conjunctiva. The nurse suspects:",
+  "x": "Respiratory distress, confusion and petechiae within 24–72 hours of a long-bone fracture form the classic triad of fat embolism syndrome. DVT and compartment syndrome do not cause petechiae or confusion.",
+  "xa": "ضيق نفس + تشوش + طفح نقطي (petechiae) بعد كسر عظم طويل = انصمام دهني (fat embolism)."
+ },
+ "14025": {
+  "q": "After tonsillectomy, home care should focus on:",
+  "x": "Hemorrhage is the most serious complication after tonsillectomy, so caregivers watch for frequent swallowing, which signals blood trickling down the throat. Pain relief and fluids matter but are secondary to detecting bleeding.",
+  "xa": "بعد استئصال اللوز نراقب البلع المتكرر لأنه علامة نزيف."
+ },
+ "14026": {
+  "x": "A dry incision without drainage suggests no CSF leak or infection and normal healing. Absent gag reflex, fever and decreasing consciousness are signs of complications.",
+  "xa": "عدم وجود إفرازات من الجرح بعد عملية الدماغ علامة تحسن."
+ },
+ "14027": {
+  "q": "A vegetarian patient is recovering after surgery. Which food should the nurse recommend as a complete protein?",
+  "o": [
+   "Soybeans (tofu)",
+   "Potatoes",
+   "Macaroni",
+   "Green salad"
+  ],
+  "x": "Soy is a plant protein that contains all essential amino acids, making it a complete protein that supports wound healing. Potatoes, pasta and salad are mainly carbohydrates or fiber with incomplete protein.",
+  "xa": "فول الصويا (soy/tofu) بروتين كامل مناسب للمريض النباتي لالتئام الجرح."
+ },
+ "14028": {
+  "a": 0,
+  "x": "Caput succedaneum is scalp edema that crosses suture lines and fades within days, while cephalohematoma is bleeding under the periosteum that does not cross sutures and takes weeks to resolve. Neither usually needs surgery.",
+  "xa": "الـ caput يعبر خطوط الدروز (sutures) أما الـ cephalohematoma فلا يعبرها."
+ },
+ "14030": {
+  "q": "Which food is appropriate after tonsillectomy?",
+  "x": "Soft, cool, bland foods like mashed potatoes are easy to swallow and do not irritate the operative site. Chips are rough, hot soup increases bleeding risk, and citrus irritates the throat.",
+  "xa": "بعد استئصال اللوز نعطي أكل طري مثل البطاطس المهروسة."
+ },
+ "14031": {
+  "q": "What is Homan's sign?",
+  "o": [
+   "Sign of deep vein thrombosis (calf pain on dorsiflexion of the foot)",
+   "Sign of fracture",
+   "Sign of infection",
+   "Sign of dehydration"
+  ],
+  "x": "Homan's sign is calf pain when the foot is dorsiflexed and suggests deep vein thrombosis, though it is not reliable alone. It is not related to fracture, infection or dehydration.",
+  "xa": "علامة هومان (Homan's sign) ألم في السمانة عند ثني القدم للأعلى وتدل على DVT."
+ },
+ "14032": {
+  "x": "Frequent swallowing is an early sign because the patient swallows blood draining down the back of the throat. Vomiting bright red blood appears later, once more blood has been lost.",
+  "xa": "البلع المتكرر علامة مبكرة للنزيف بعد استئصال اللوز."
+ },
+ "14033": {
+  "x": "Mashed potatoes are soft, bland and easy to swallow, which protects the healing throat. Hot, spicy and citrus foods irritate the area and may cause bleeding.",
+  "xa": "البطاطس المهروسة مناسبة بعد استئصال اللوز."
+ },
+ "14034": {
+  "x": "Cold, soft, bland foods such as ice cream and popsicles soothe the throat and reduce swelling and bleeding. Hot, spicy, acidic, carbonated or crunchy foods irritate the operative site. (Some sources avoid red-colored and milk products.)",
+  "xa": "بعد استئصال اللوز نعطي أكل بارد وطري مثل الآيس كريم والمثلجات."
+ },
+ "14035": {
+  "a": 1,
+  "q": "What is the correct size of the ileostomy bag (pouch) opening?",
+  "o": [
+   "Smaller than the stoma",
+   "Slightly larger than the stoma (about 1/8 inch / 3 mm)",
+   "Exactly the same size as the stoma",
+   "Double the size of the stoma"
+  ],
+  "x": "The opening is cut about 1/8 inch (3 mm) larger than the stoma so it does not constrict it, while leaving very little skin exposed to the irritating ileal effluent. Too small injures the stoma; too large lets enzymes burn the skin.",
+  "xa": "فتحة كيس الإليوستومي تكون أكبر قليلاً من الستوما (حوالي 3 ملم)."
+ },
+ "14036": {
+  "q": "What is the key factor for hypertension in the Saudi population?",
+  "o": [
+   "Genetics",
+   "Lifestyle and obesity",
+   "Age",
+   "Gender"
+  ],
+  "x": "Unhealthy diet, high salt intake, physical inactivity and obesity are the main modifiable drivers of the high rate of hypertension in Saudi Arabia. Genetics, age and gender contribute but are not the key factor targeted.",
+  "xa": "أهم عامل لارتفاع الضغط في السعودية هو نمط الحياة والسمنة (lifestyle & obesity)."
+ },
+ "14038": {
+  "x": "Nursing centers on holistic, ethical, patient-centered care that meets the patient's physical, emotional and social needs. Diagnosing disease, prescribing and surgery are medical roles.",
+  "xa": "محور التمريض هو الرعاية الأخلاقية المتمركزة حول المريض (patient-centered care)."
+ },
+ "14039": {
+  "x": "Atelectasis is the most common because anesthesia, pain and immobility lead to shallow breathing and retained secretions. Deep breathing, coughing and incentive spirometry prevent it.",
+  "xa": "أكثر مضاعفة تنفسية بعد العملية هي انخماص الرئة (atelectasis)."
+ },
+ "14040": {
+  "x": "Frequent swallowing or clearing of the throat indicates blood trickling from the tonsil bed and needs immediate assessment. Sore throat, white patches (healing eschar) and mild ear pain are expected.",
+  "xa": "البلع المتكرر بعد استئصال اللوز أخطر علامة للنزيف."
+ },
+ "14051": {
+  "q": "What is the primary reason for cleansing and preparing (hair removal) the surgical site?",
+  "x": "Skin preparation lowers the number of microorganisms on the skin to reduce the risk of surgical site infection. Current practice uses clippers rather than razors because shaving causes micro-cuts.",
+  "xa": "تجهيز وتنظيف موضع العملية هدفه تقليل البكتيريا ومنع التهاب الجرح."
+ },
+ "14052": {
+  "q": "What is the purpose of a “time-out” before surgery?",
+  "x": "The time-out is a final pause in which the whole team confirms the correct patient, procedure and site before the incision. It is a key step to prevent wrong-site surgery.",
+  "xa": "الـ time-out قبل العملية للتأكد من هوية المريض ونوع العملية ومكانها."
+ },
+ "14054": {
+  "x": "Hepatectomy is the removal of all or part of the liver, the procedure used to resect a large liver tumor. Laparotomy is only opening the abdomen, and lobectomy alone usually refers to the lung.",
+  "xa": "استئصال جزء من الكبد اسمه hepatectomy."
+ },
+ "14055": {
+  "q": "Which lab test is most important before surgery to assess clotting?",
+  "x": "PT (with INR) measures how long blood takes to clot and identifies bleeding risk before surgery. Hemoglobin, glucose and WBC do not assess clotting.",
+  "xa": "تحليل PT/INR يقيم تخثر الدم قبل العملية."
+ },
+ "14061": {
+  "x": "Patient safety comes first, so the nurse ensures the side rails are up (on the side opposite the nurse) to prevent falls before starting the bath. Lowering rails without supervision increases fall risk.",
+  "xa": "عند تحميم المريض بعد العملية نهتم بالسلامة أولاً برفع حواجز السرير لمنع السقوط."
+ },
+ "14063": {
+  "o": [
+   "At the midline",
+   "4th–5th intercostal space, mid-axillary line",
+   "At the sternal border",
+   "Through the 3rd rib"
+  ],
+  "x": "Chest tubes are commonly inserted in the 4th–5th intercostal space at the mid-axillary line (the 'safe triangle'), just above the rib to avoid the neurovascular bundle. For an anterior pneumothorax tube, the 2nd intercostal space midclavicular line may be used.",
+  "xa": "أنبوب الصدر يوضع عادة في المسافة الوربية الرابعة أو الخامسة على الخط الإبطي المتوسط."
+ },
+ "14064": {
+  "x": "Patients are usually kept NPO 6–8 hours before general anesthesia or certain tests to prevent vomiting and aspiration. Clear fluids may be allowed up to 2 hours per current guidelines.",
+  "xa": "الصيام (NPO) عادة 6-8 ساعات قبل التخدير العام لمنع الشفط."
+ },
+ "14066": {
+  "o": [
+   "Fatty fish, egg yolk, fortified milk (and sunlight exposure)",
+   "Citrus fruits",
+   "Leafy vegetables",
+   "Red meat"
+  ],
+  "x": "Vitamin D comes mainly from skin exposure to sunlight and from fatty fish, egg yolk and fortified dairy. Citrus is a source of vitamin C, and leafy greens provide vitamin K and folate.",
+  "xa": "فيتامين D مصدره الشمس والأسماك الدهنية وصفار البيض والحليب المدعم."
+ },
+ "14067": {
+  "q": "Where is an epidural anesthetic usually administered for labor or lower-body surgery?",
+  "x": "Lumbar epidurals are commonly placed at L3–L4 (or L4–L5), below the end of the spinal cord, into the epidural space. This blocks nerves to the lower body while the patient remains awake.",
+  "xa": "الإبرة فوق الجافية (epidural) تعطى عادة بين الفقرات L3-L4."
+ },
+ "14068": {
+  "x": "The sigmoid colon is the last part of the colon, where most water has been absorbed, so its stoma produces formed, solid stool. Ileal and ascending stomas give liquid output and transverse gives mushy stool.",
+  "xa": "كولوستومي القولون السيني (sigmoid) يخرج منه براز صلب متماسك."
+ },
+ "14069": {
+  "q": "Where should the chest tube drainage unit be kept?",
+  "x": "The drainage system must stay below chest level so gravity helps drainage and fluid cannot flow back into the pleural space. Raising it above the chest risks backflow.",
+  "xa": "جهاز تصريف أنبوب الصدر يبقى تحت مستوى الصدر."
+ },
+ "14070": {
+  "q": "Which action is within the nurse's scope of practice?",
+  "x": "Providing direct patient care and health education are core nursing functions. Prescribing, medical diagnosis and surgery belong to physicians (unless advanced practice roles allow some).",
+  "xa": "من صلاحيات الممرض تقديم الرعاية والتثقيف الصحي للمريض."
+ },
+ "14071": {
+  "x": "Early ambulation activates the calf muscle pump and prevents venous stasis, a main cause of DVT. Bed rest and fluid restriction increase clot risk.",
+  "xa": "المشي المبكر بعد العملية يمنع الجلطات الوريدية (DVT)."
+ },
+ "14072": {
+  "x": "Removal of axillary lymph nodes blocks lymph drainage from the arm, causing lymphedema. So BP, injections and blood draws are avoided on the affected arm.",
+  "xa": "تورم الذراع اللمفاوي (lymphedema) من المضاعفات الشائعة بعد استئصال الثدي."
+ },
+ "14073": {
+  "x": "After hernia repair, anesthesia and pain can cause urinary retention, opioids and immobility cause constipation, and the incision may become infected. The other options are not typical of this surgery.",
+  "xa": "بعد عملية الفتق نراقب احتباس البول والإمساك والتهاب الجرح."
+ },
+ "14074": {
+  "x": "Small, frequent meals high in protein and fat and low in simple sugars slow gastric emptying; fluids are taken between meals and the patient lies down after eating. Sugars, large drinks with meals and walking after meals worsen dumping.",
+  "xa": "لمنع متلازمة الإغراق (dumping syndrome): وجبات صغيرة متكررة غنية بالبروتين والدهون وقليلة السكريات."
+ },
+ "14075": {
+  "x": "Constant bubbling in the water-seal chamber signals an air leak that must be found and fixed. Gentle bubbling in the suction chamber, drainage changing to serous and 50 mL/hr are expected.",
+  "xa": "الفقاعات المستمرة في غرفة الـ water seal تحتاج تدخل فوري."
+ },
+ "14076": {
+  "x": "An open (compound) fracture has broken skin exposing bone, creating high risk of infection and osteomyelitis, so it needs urgent debridement and antibiotics. Closed simple, greenstick and hairline fractures are less urgent.",
+  "xa": "الكسر المفتوح (open fracture) يحتاج علاج عاجل لمنع العدوى."
+ },
+ "14077": {
+  "x": "Swelling, bleeding or laryngeal nerve injury can obstruct the airway after thyroidectomy, so a tracheostomy tray is kept at the bedside for emergencies.",
+  "xa": "بعد استئصال الغدة الدرقية نجهز طقم فتح القصبة الهوائية (tracheostomy tray) بجانب السرير."
+ },
+ "14079": {
+  "x": "Bleeding is the main risk of tonsillectomy, so clotting studies such as PT/INR (and PTT) are checked beforehand. The other tests do not assess bleeding risk.",
+  "xa": "قبل استئصال اللوز أهم تحليل هو تخثر الدم PT/INR."
+ },
+ "14080": {
+  "x": "An N95 respirator filters at least 95% of small airborne particles and is needed for aerosol-generating procedures. Surgical and cloth masks do not seal well enough to protect against aerosols.",
+  "xa": "كمام N95 يحمي من الجزيئات المحمولة جواً مثل كوفيد-19."
+ },
+ "14081": {
+  "x": "Airway comes first in the ABCs, since anesthesia and opioids can cause airway obstruction and respiratory depression. Vital signs, incision and pain are checked after airway is secured.",
+  "xa": "أعلى أولوية بعد العملية هي التأكد من سلامة مجرى الهواء (airway)."
+ },
+ "14082": {
+  "x": "Early ambulation improves venous return and prevents blood pooling in the legs. Prolonged bed rest, fluid restriction and dependent legs all promote clot formation.",
+  "xa": "المشي المبكر أفضل طريقة لمنع الجلطة (DVT) بعد العملية."
+ },
+ "14083": {
+  "x": "Varicella is spread by the airborne route, so the client needs a private (negative-pressure) room with airborne precautions. The other clients do not need isolation.",
+  "xa": "مريض جدري الماء (varicella) يحتاج غرفة خاصة مع عزل هوائي (airborne)."
+ },
+ "14087": {
+  "q": "Which of the following types of food is best recommended post-operatively?",
+  "x": "Yogurt and parsley are light, easy to digest and not gas-forming, which suits a recovering bowel. Broccoli, cauliflower, corn and seeds cause gas and distension after surgery.",
+  "xa": "بعد العملية نفضل الأكل الخفيف غير المسبب للغازات مثل الزبادي والبقدونس."
+ },
+ "14088": {
+  "x": "Kidneys that fail cannot excrete water and sodium, so chronic renal failure leads to fluid overload. Ileostomy, loop diuretics and GI suction all cause fluid loss.",
+  "xa": "مريض الفشل الكلوي المزمن الأكثر عرضة لزيادة السوائل في الجسم."
+ },
+ "14090": {
+  "x": "A patient just arriving from the PACU is the least stable and needs immediate assessment of airway, vital signs and the surgical site. The others are stable with routine needs.",
+  "xa": "نبدأ بالمريض الراجع من غرفة الإفاقة (PACU) لأنه الأقل استقراراً."
+ },
+ "14091": {
+  "x": "Amniotomy (artificial rupture of membranes) releases fluid suddenly, which can sweep the cord below the presenting part, especially if the head is not engaged. Amniocentesis and ultrasound do not carry this risk.",
+  "xa": "تمزيق الأغشية الصناعي (amniotomy) يزيد خطر هبوط الحبل السري."
+ },
+ "14092": {
+  "q": "Which sign is most suggestive of postoperative pulmonary embolism?",
+  "x": "Sudden dyspnea and tachypnea are the most common signs of pulmonary embolism, often with chest pain and tachycardia. Bradycardia, hypertension and hypothermia are not typical.",
+  "xa": "ضيق التنفس وسرعة التنفس أهم علامات الانسداد الرئوي (PE)."
+ },
+ "14093": {
+  "x": "Epidural is regional anesthesia that blocks sensation in the lower body while the patient stays awake. It does not cause unconsciousness or permanent paralysis.",
+  "xa": "التخدير فوق الجافية (epidural) يخدر الجزء السفلي والمريض يبقى صاحياً."
+ },
+ "14094": {
+  "x": "Epidural is regional anesthesia, so the patient stays awake while pain in the lower body is blocked. It does not cause unconsciousness, amnesia or permanent paralysis.",
+  "xa": "نشرح للمريض أن الـ epidural تخدير موضعي (regional) ويبقى صاحياً."
+ },
+ "14095": {
+  "q": "While caring for a patient in skeletal traction, the nurse notices pus at the pin site. What is the priority action?",
+  "x": "Purulent drainage indicates pin-site infection that can progress to osteomyelitis, so the physician is notified for culture and antibiotics. Routine cleaning or dressing alone does not treat the infection.",
+  "xa": "وجود صديد عند مسمار الشد (pin site) علامة عدوى ويجب إبلاغ الطبيب."
+ },
+ "14096": {
+  "q": "While evaluating laboratory records and clinical profiles, the nurse identifies which patient as having the highest risk for intravascular fluid retention?",
+  "x": "End-stage renal disease prevents the kidneys from excreting fluid, and diabetes worsens renal and vascular function, leading to fluid retention. The other patients are losing fluid.",
+  "xa": "مريض الفشل الكلوي النهائي مع السكري الأكثر عرضة لاحتباس السوائل."
+ },
+ "14097": {
+  "x": "Aging reduces cardiac, renal, liver and lung reserve, so older adults tolerate anesthesia and surgical stress poorly and clear drugs slowly. Metabolism, muscle mass and immunity actually decline with age.",
+  "xa": "كبار السن أقل تحملاً للتخدير والضغط الجسدي بسبب ضعف وظائف الأعضاء."
+ },
+ "14098": {
+  "x": "Epidural gives effective pain control with less systemic opioid sedation, so patients can breathe deeply and mobilize early after surgery. It does not prevent all complications.",
+  "xa": "التخدير فوق الجافية يسيطر على الألم ويساعد على الحركة المبكرة بعد العملية."
+ }
+}

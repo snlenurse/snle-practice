@@ -1,0 +1,385 @@
+{
+ "13864": {
+  "x": "Epidural blockade causes vasodilation and hypotension, so an IV fluid preload is started first; fluid restriction, ambulation and an NG tube are not part of preparation.",
+  "xa": "قبل التخدير فوق الجافية (epidural) نبدأ محاليل وريدية لمنع هبوط الضغط."
+ },
+ "13865": {
+  "x": "Spinal anesthesia blocks sympathetic fibers and commonly drops the BP, so an IV fluid bolus is given beforehand to prevent hypotension.",
+  "xa": "قبل التخدير النخاعي (spinal) نعطي محاليل وريدية لتجنب هبوط الضغط."
+ },
+ "13866": {
+  "x": "A baseline assessment of visual acuity and the history of the cataract guides surgery and lets the nurse compare results afterward.",
+  "xa": "قبل عملية الماء الأبيض (cataract) نقيّم النظر وتاريخ المرض."
+ },
+ "13867": {
+  "x": "A sitz bath cleans the perineal and rectal area and soothes the tissues, which is why it is used around rectal surgery.",
+  "xa": "حمام المقعدة (sitz bath) هو المناسب في عمليات الشرج والمستقيم."
+ },
+ "13868": {
+  "x": "Numbness and tingling in a limb in traction signal nerve or circulation compromise and require prompt neurovascular assessment and reporting.",
+  "xa": "التنميل والوخز في الطرف مع الشد يعني خلل عصبي وعائي (neurovascular compromise)."
+ },
+ "13869": {
+  "x": "Caput succedaneum is soft scalp edema that crosses suture lines and disappears within a few days without treatment; a firm swelling limited by sutures is cephalhematoma.",
+  "xa": "ورم الرأس (caput succedaneum) يعبر خطوط الدروز ويختفي خلال أيام."
+ },
+ "13870": {
+  "x": "Caput succedaneum is edema that crosses suture lines and resolves within days; blood under the periosteum describes cephalhematoma, not caput.",
+  "xa": "Caput يعبر خطوط الدروز ويزول خلال أيام، أما الدم تحت السمحاق فهو cephalhematoma.",
+  "a": 0
+ },
+ "13871": {
+  "x": "Cleft lip repair is usually done early, at about 3 months (the 'rule of 10s'), to support feeding and bonding; cleft palate is repaired later, around 6–12 months.",
+  "xa": "إصلاح الشفة الأرنبية (cleft lip) يكون تقريباً عند عمر 3 شهور.",
+  "q": "Cleft lip: appropriate time for surgery?",
+  "o": [
+   "3 months",
+   "4 months",
+   "5 months",
+   "6 months"
+  ]
+ },
+ "13872": {
+  "x": "Continuous bubbling in the water-seal chamber indicates an air leak in the system or from the patient; only intermittent bubbling is expected.",
+  "xa": "الفقاعات المستمرة في غرفة الماء (water seal) تعني تسرب هواء (air leak)."
+ },
+ "13874": {
+  "x": "Water is absorbed as stool moves along the colon, so a descending or sigmoid colostomy produces formed, solid stool, unlike ascending (liquid) or transverse (semi-formed) stomas.",
+  "xa": "فغرة القولون النازل أو السيني (sigmoid) تعطي براز صلب متشكل."
+ },
+ "13875": {
+  "x": "A red rash with white patches around a stoma is typical of a fungal (Candida) infection, treated with antifungal powder.",
+  "xa": "طفح أحمر مع بقع بيضاء حول الفغرة يدل على فطريات (Candidiasis)."
+ },
+ "13877": {
+  "x": "A 15-year-old is a minor, so the parent or legal guardian signs the surgical consent; the physician obtains it and the nurse witnesses it.",
+  "xa": "القاصر عمره 15 سنة، فالموافقة يوقعها ولي الأمر (legal guardian)."
+ },
+ "13878": {
+  "x": "Surgery for a cortisol-secreting pituitary or adrenal tumor aims to remove the source of excess cortisol in Cushing syndrome.",
+  "xa": "هدف عملية متلازمة كوشينغ إزالة مصدر الكورتيزول الزائد (cortisol)."
+ },
+ "13879": {
+  "x": "Mild pain (3/10) can be managed with non-drug measures such as deep breathing and relaxation; placebos are unethical and local anesthesia is not a nursing action (numbness should also be checked neurovascularly).",
+  "xa": "الألم الخفيف نتعامل معه بتمارين التنفس العميق، والـ placebo غير أخلاقي.",
+  "q": "A patient with a hip fracture had surgery with external fixation and now reports pain of 3/10 and numbness in the limbs. What is the most appropriate nursing intervention?",
+  "o": [
+   "Give the patient a placebo analgesic",
+   "Teach the patient to do 5 deep breathing exercises",
+   "Give the patient local anesthesia",
+   "Allow the family to stay beside him"
+  ]
+ },
+ "13881": {
+  "x": "Massaging the residual limb desensitizes the area and helps reduce phantom limb sensation and pain, while also preparing the stump for a prosthesis.",
+  "xa": "تدليك الطرف المبتور يقلل ألم الطرف الوهمي (phantom pain)."
+ },
+ "13883": {
+  "x": "A pulsatile abdominal mass suggests an abdominal aortic aneurysm, and abdominal ultrasound is the first, noninvasive test to confirm it; the nurse must not palpate it deeply.",
+  "xa": "كتلة نابضة في البطن تشير إلى تمدد الأبهر (AAA) وأول فحص هو الأشعة الصوتية (ultrasound)."
+ },
+ "13884": {
+  "x": "The key safety step is checking the patient's identity and the blood unit against the order with a second nurse at the bedside; blood must be infused within 4 hours and not stored on the ward fridge.",
+  "xa": "أهم أمان في نقل الدم: التحقق من هوية المريض وكيس الدم مع ممرضة ثانية.",
+  "q": "During blood transfusion, what ensures patient safety?",
+  "o": [
+   "Verify patient identity and blood product with a second nurse",
+   "Keep blood in the ward refrigerator until use",
+   "Hang the blood for 6 hours",
+   "Give IV fluids only"
+  ]
+ },
+ "13885": {
+  "x": "A useful urine report includes color, clarity and the intake-output balance over 24 hours, which reflects renal and fluid status better than a single detail.",
+  "xa": "في التسليم نذكر لون البول وصفاؤه وميزان السوائل خلال 24 ساعة (I&O)."
+ },
+ "13886": {
+  "x": "A sharps injury must be reported at once so first aid, source testing and post-exposure prophylaxis can start promptly.",
+  "xa": "وخز الإبرة يجب إبلاغه فوراً للمشرف لبدء الإجراءات الوقائية."
+ },
+ "13887": {
+  "x": "Verbal assurance is not enough; the nurse must complete the time-out to confirm the correct patient, site and procedure before incision.",
+  "xa": "لازم نكمل الـ time-out ونتأكد من المكان والعملية مهما قال الطبيب."
+ },
+ "13888": {
+  "x": "An incorrect count means a retained sponge is possible, so the nurse insists on a recount and an X-ray before closure to protect the patient.",
+  "xa": "عند نقص شاش نعيد العد ونطلب أشعة (X-ray) قبل إغلاق الجرح."
+ },
+ "13889": {
+  "x": "The time-out is a mandatory safety check, so the nurse stops the procedure until it is done.",
+  "xa": "لا تبدأ العملية قبل إكمال الـ time-out."
+ },
+ "13890": {
+  "x": "The time-out confirms the correct patient, correct site and correct procedure just before the operation starts.",
+  "xa": "في الـ time-out نتأكد من اسم المريض والمكان والعملية."
+ },
+ "13891": {
+  "x": "A reported reaction should be clarified and documented accurately so the team can decide on drug choices; it should neither be ignored nor assumed to be anesthesia allergy.",
+  "xa": "نتحقق من تاريخ الحساسية ونوثقه بشكل صحيح."
+ },
+ "13892": {
+  "x": "Jewelry is removed before surgery because of burn, swelling and loss risks, and stored securely with documented valuables.",
+  "xa": "الخاتم ينزع ويحفظ مع أغراض المريض الثمينة ويوثق."
+ },
+ "13893": {
+  "x": "Malignant hyperthermia is inherited and triggered by some anesthetics, so the anesthesia team must be told immediately to plan safe agents and have dantrolene ready.",
+  "xa": "تاريخ عائلي لـ malignant hyperthermia يبلغ فوراً لفريق التخدير."
+ },
+ "13894": {
+  "x": "Handover to the OR nurse should cover pertinent assessment data, allergies, medications and surgical details to ensure continuity and safety.",
+  "xa": "عند التسليم لغرفة العمليات نذكر التقييم والحساسية والأدوية وتفاصيل العملية."
+ },
+ "13895": {
+  "x": "A red, tender calf suggests deep vein thrombosis, which needs immediate action before it embolizes; report it and avoid massaging the leg.",
+  "xa": "احمرار وألم في عضلة الساق يشير إلى جلطة الساق (DVT) ويحتاج تدخل فوري."
+ },
+ "13897": {
+  "x": "A sentinel event is an unexpected event causing death or serious harm, such as wrong-site surgery; an overdose without lasting harm does not qualify.",
+  "xa": "العملية في المكان الخطأ (wrong site surgery) مثال على sentinel event."
+ },
+ "13898": {
+  "x": "A fasciotomy wound is left open to relieve pressure, so infection is the main complication to watch for.",
+  "xa": "جرح الـ fasciotomy يترك مفتوح فأهم مضاعفة هي العدوى (infection)."
+ },
+ "13900": {
+  "x": "An ileostomy drains liquid output rich in water and electrolytes, putting the patient at high risk of fluid volume deficit; heart failure and steroids cause fluid excess.",
+  "xa": "فغرة اللفائفي (ileostomy) تفقد سوائل كثيرة فخطر الجفاف عالي."
+ },
+ "13901": {
+  "x": "After a posterior-approach hip replacement, flexion beyond 90°, crossing the midline (adduction) and internal rotation can dislocate the prosthesis; abduction and raised toilet seats are encouraged.",
+  "xa": "بعد تبديل الورك نتجنب ثني أكثر من 90° وتقاطع الرجلين والدوران للداخل."
+ },
+ "13902": {
+  "x": "A clean incision with well-approximated edges heals by primary intention with minimal scarring.",
+  "xa": "جرح نظيف وحوافه متقاربة يلتئم بالالتئام الأولي (primary intention)."
+ },
+ "13903": {
+  "x": "Before surgery the patient is kept NPO to reduce aspiration risk during anesthesia.",
+  "xa": "قبل العملية يكون المريض صائم (NPO)."
+ },
+ "13904": {
+  "x": "Chest tube drainage over 100–150 mL/hour after CABG suggests hemorrhage or tamponade risk and must be reported immediately; mild hypothermia, moderate pain and 50 mL/hr urine are expected or acceptable.",
+  "xa": "نزول أكثر من 100–150 مل بالساعة من أنبوب الصدر بعد CABG يدل على نزيف ويبلغ فوراً."
+ },
+ "13905": {
+  "x": "An asthma patient has a potential airway and breathing problem, which takes priority over stable, discharge or chronic-pain patients.",
+  "xa": "مريض الربو أولوية لأن مشكلته في التنفس (airway/breathing)."
+ },
+ "13906": {
+  "x": "General anesthetics depress the CNS and quickly depress respiration, so airway and breathing are the main concern.",
+  "xa": "التخدير العام يثبط التنفس، لذلك نراقب مجرى الهواء."
+ },
+ "13909": {
+  "x": "Incentive spirometry and deep breathing expand the alveoli and clear secretions, preventing postoperative atelectasis; bed rest worsens it.",
+  "xa": "الـ incentive spirometry والتنفس العميق يمنعان انخماص الرئة (atelectasis)."
+ },
+ "13910": {
+  "x": "The chest drainage system, including the water seal level and fluctuation, is checked at least every 4 hours (more often early on).",
+  "xa": "نفحص الـ water seal لأنبوب الصدر كل 4 ساعات على الأقل."
+ },
+ "13911": {
+  "x": "Wounds are cleaned from the incision outward (clean to less clean) so microorganisms are not carried into the wound.",
+  "xa": "تنظيف الجرح يكون من الداخل للخارج (clean to dirty)."
+ },
+ "13912": {
+  "x": "Tidaling (rising and falling with breathing) in the water-seal chamber shows the system is patent and working; clamping a chest tube is unsafe.",
+  "xa": "التموج (tidaling) في الـ water seal يدل على أن أنبوب الصدر يعمل."
+ },
+ "13914": {
+  "x": "An N95 is a fitted respirator that filters at least 95% of small airborne particles and is used for airborne precautions such as TB.",
+  "xa": "كمامة N95 تحمي من العدوى المنقولة بالهواء (airborne)."
+ },
+ "13916": {
+  "x": "Frequent swallowing after tonsillectomy suggests blood trickling down the throat, an early sign of hemorrhage.",
+  "xa": "البلع المتكرر بعد استئصال اللوزتين علامة نزيف (bleeding)."
+ },
+ "13917": {
+  "x": "Urine output below 30 mL/hour from a nephrostomy may indicate obstruction or poor perfusion and should be reported.",
+  "xa": "بول أقل من 30 مل/ساعة من النفروستومي لازم يبلغ للطبيب.",
+  "q": "Nephrostomy bag urine output is less than 30 mL/hr. What should the nurse do?",
+  "o": [
+   "Report it to the physician",
+   "No need to report",
+   "Consider it normal",
+   "Only increase oral fluids"
+  ]
+ },
+ "13921": {
+  "x": "A float nurse is moved temporarily from her usual unit to another unit that needs staff.",
+  "xa": "الممرضة اللي تنتقل مؤقتاً لقسم آخر تسمى float nurse."
+ },
+ "13922": {
+  "x": "Restlessness and confusion are early signs of hypoxia in a postoperative patient, so oxygenation should be checked first.",
+  "xa": "الارتباك بعد العملية أول ما نفكر فيه نقص الأكسجين (hypoxia)."
+ },
+ "13924": {
+  "x": "Smoking and peripheral vascular disease constrict and narrow vessels, so oxygen and nutrients reach the wound poorly and healing is delayed.",
+  "xa": "التدخين وأمراض الأوعية تقلل وصول الأكسجين والغذاء للجرح فيتأخر الالتئام.",
+  "o": [
+   "Wound healing will be excellent",
+   "Oxygen and nutrients will not reach the surgical site properly",
+   "Recovery will be rapid",
+   "Circulation will not be affected"
+  ]
+ },
+ "13925": {
+  "x": "Frequent swallowing soon after tonsillectomy indicates blood draining into the throat, a sign of bleeding; sore throat is expected.",
+  "xa": "البلع المتكرر بعد اللوزتين يدل على نزيف.",
+  "o": [
+   "Mild sore throat",
+   "Frequent swallowing",
+   "Low-grade temperature",
+   "Bradycardia"
+  ]
+ },
+ "13927": {
+  "x": "Without a gallbladder, bile flow is less regulated, so high-fat foods can cause discomfort and diarrhea and are limited at first.",
+  "xa": "بعد استئصال المرارة نقلل الأكل الدهني (high-fat)."
+ },
+ "13928": {
+  "x": "Sudden collapse within the first 1–2 days after gastrectomy most likely reflects hemorrhage causing shock; sepsis and infection usually appear later.",
+  "xa": "انهيار المريض خلال 36 ساعة بعد استئصال المعدة غالباً بسبب نزيف (hemorrhage)."
+ },
+ "13929": {
+  "x": "A realistic, measurable short-term goal after hip surgery is progressive ambulation such as walking to the end of the hallway; driving is not appropriate early.",
+  "xa": "هدف واقعي بعد عملية الورك هو المشي لنهاية الممر."
+ },
+ "13930": {
+  "x": "After percutaneous nephrolithotomy the nephrostomy site is a portal for infection and urine leakage can damage skin, so skin integrity and infection risk are priorities.",
+  "xa": "بعد PCNL نركز على خطر العدوى وسلامة الجلد حول النفروستومي."
+ },
+ "13931": {
+  "x": "Pain after tonsillectomy is managed with prescribed analgesics; coughing and suctioning are avoided because they can trigger bleeding.",
+  "xa": "بعد اللوزتين نعطي المسكن حسب الوصفة ونتجنب السعال والشفط."
+ },
+ "13932": {
+  "x": "Removal of thyroid tissue can leave too little hormone, causing hypothyroidism with fatigue and weight gain.",
+  "xa": "التعب وزيادة الوزن بعد استئصال جزء من الغدة الدرقية علامات قصور الدرقية (hypothyroidism)."
+ },
+ "13933": {
+  "x": "Bright red vomitus after thyroidectomy suggests bleeding and must be reported to the surgeon immediately; antiemetics or fluids would delay care.",
+  "xa": "قيء دم أحمر بعد عملية الغدة الدرقية يبلغ للجراح فوراً.",
+  "o": [
+   "Administer antiemetic medication",
+   "Notify the surgeon immediately",
+   "Encourage oral fluids",
+   "Position patient supine"
+  ]
+ },
+ "13937": {
+  "x": "NG drainage is bright to dark red during the first 12–24 hours after gastrectomy, then becomes brown and later yellow-green.",
+  "xa": "إفرازات الأنبوب الأنفي المعدي بعد استئصال المعدة تكون حمراء في أول 12 ساعة.",
+  "a": 0
+ },
+ "13939": {
+  "x": "Malignant hyperthermia is triggered by certain anesthetics, so this family history matters most to the anesthesia team.",
+  "xa": "تاريخ الـ malignant hyperthermia يهم فريق التخدير أكثر شيء."
+ },
+ "13941": {
+  "x": "A valid signed informed consent is required before any surgery can proceed.",
+  "xa": "أهم شيء قبل العملية الموافقة المستنيرة (consent)."
+ },
+ "13942": {
+  "x": "A competent patient may refuse surgery, so the nurse explores the fears and notifies the surgeon rather than forcing or sedating the patient.",
+  "xa": "إذا خاف المريض ورفض نستكشف مخاوفه ونبلغ الجراح.",
+  "o": [
+   "Proceed with surgery",
+   "Explore the patient's fears and notify the surgeon",
+   "Cancel surgery immediately",
+   "Sedate the patient"
+  ]
+ },
+ "13944": {
+  "x": "A disoriented patient should first be reoriented to person, place and time; persistent confusion is reported because it affects consent.",
+  "xa": "المريض المشوش نعيد توجيهه (reorient) للمكان والزمان."
+ },
+ "13945": {
+  "x": "Some bile drainage is expected after cholecystectomy as the biliary tract heals; frank blood or pus indicates a complication.",
+  "xa": "خروج عصارة صفراوية (bile) بعد استئصال المرارة متوقع."
+ },
+ "13946": {
+  "x": "Dumping syndrome is a classic complication after gastrectomy as food passes rapidly into the small intestine, causing cramps, sweating and dizziness.",
+  "xa": "متلازمة الإغراق (dumping syndrome) من أشهر مضاعفات استئصال المعدة.",
+  "a": 3
+ },
+ "13950": {
+  "x": "After an ileostomy, the patient needs ongoing follow-up visits even when well, along with stoma and diet teaching.",
+  "xa": "مريض الـ ileostomy يحتاج متابعة مستمرة حتى لو ما فيه مشاكل.",
+  "q": "Patient with ileostomy: discharge instructions?"
+ },
+ "13952": {
+  "x": "Throbbing pain under a cast may signal compartment syndrome, so the nurse first assesses neurovascular status such as pedal pulse, then reports findings.",
+  "xa": "ألم نابض تحت الجبس: أول شيء نفحص النبض والدورة الدموية."
+ },
+ "13954": {
+  "x": "Abdominal incisions cause shallow breathing and poor coughing due to pain, which raises the risk of atelectasis and pneumonia.",
+  "xa": "عمليات البطن تزيد خطر الالتهاب الرئوي (pneumonia) بسبب التنفس السطحي."
+ },
+ "13955": {
+  "x": "Pharmacokinetics describes what the body does to a drug: absorption, distribution, metabolism and excretion.",
+  "xa": "الـ Pharmacokinetics هي ADME: امتصاص وتوزيع واستقلاب وإخراج."
+ },
+ "13956": {
+  "x": "Yellow, purulent drainage at a pin site suggests infection and should be reported to the physician for evaluation and possible culture.",
+  "xa": "إفرازات صفراء من مكان المسمار علامة عدوى، نبلغ الطبيب."
+ },
+ "13957": {
+  "x": "Pain felt in the amputated part is phantom limb pain, which is real; the nurse explains it and manages it rather than dismissing it.",
+  "xa": "نشرح للمريض أن ألم الطرف الوهمي (phantom limb pain) حقيقي."
+ },
+ "13958": {
+  "x": "When a family member raises a concern, the nurse assesses the patient directly to verify the problem.",
+  "xa": "لما الزوج يشتكي، نقيّم المريض بأنفسنا."
+ },
+ "13963": {
+  "x": "Keeping the hip abducted (e.g., with an abduction pillow) prevents dislocation after hip replacement; bending to tie shoes or crossing legs is prohibited.",
+  "xa": "بعد تبديل الورك نحافظ على تبعيد الرجل (abduction)."
+ },
+ "13965": {
+  "x": "For external postoperative bleeding the immediate nursing action is direct pressure to control it, then notify the surgeon.",
+  "xa": "أول إجراء للنزيف بعد العملية الضغط المباشر ثم إبلاغ الطبيب."
+ },
+ "13966": {
+  "x": "A reaction to povidone-iodine is a new allergy that must be documented and reported so it is avoided in future care.",
+  "xa": "حساسية من البيتادين نوثقها ونبلغ الطبيب."
+ },
+ "13967": {
+  "x": "After thyroidectomy the neck is kept neutral and supported to avoid strain on the suture line, while the nurse checks the dressing and behind the neck for blood.",
+  "xa": "بعد عملية الغدة الدرقية نحافظ على الرقبة بوضع محايد (neutral) ونفحص خلف الرقبة للنزيف.",
+  "a": 2
+ },
+ "13968": {
+  "x": "Hemorrhage is the main risk after tonsillectomy, especially in the first 24 hours and again around days 5–10.",
+  "xa": "أهم خطر بعد استئصال اللوزتين هو النزيف (bleeding).",
+  "o": [
+   "Infection",
+   "Bleeding (hemorrhage)",
+   "Pain",
+   "Nausea"
+  ]
+ },
+ "13969": {
+  "x": "If pain is not controlled before the next PRN dose is due, the nurse informs the doctor for a review of the order; changing doses alone is not allowed.",
+  "xa": "إذا الألم قبل موعد الجرعة نبلغ الطبيب لتعديل العلاج."
+ },
+ "13971": {
+  "x": "In tracheoesophageal fistula, the blind upper pouch is suctioned continuously to prevent aspiration of saliva; oral feeds are forbidden and the head is elevated.",
+  "xa": "في الناسور الرغامي المريئي (TEF) نشفط الجيب العلوي لمنع الشفط للرئة."
+ },
+ "13972": {
+  "x": "Surgery should not proceed without a completed checklist, so the nurse stops and completes it or ensures the responsible nurse does.",
+  "xa": "بدون checklist نوقف النقل ونكمله."
+ },
+ "13973": {
+  "x": "A newborn with TEF is kept NPO with suction and IV fluids before surgery to prevent aspiration.",
+  "xa": "مريض TEF يكون NPO قبل العملية."
+ },
+ "13975": {
+  "x": "BP of 80/50 indicates hypotension and possible shock, making this the most unstable patient.",
+  "xa": "ضغط 80/50 هبوط يدل على صدمة فهو الأولوية."
+ },
+ "13976": {
+  "x": "Bleeding after thyroidectomy often pools behind the neck, so the nurse checks there and monitors for airway compromise.",
+  "xa": "بعد عملية الغدة الدرقية نفحص النزيف خلف الرقبة."
+ }
+}

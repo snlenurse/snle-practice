@@ -1,0 +1,238 @@
+{
+ "14099": {
+  "x": "Delaying some elective surgeries until about age 3 lets organs and the immune system mature, which lowers anesthetic and surgical risk and improves outcomes.",
+  "xa": "تأجيل العملية لعمر 3 سنوات يعطي الأعضاء والمناعة وقت تنضج فتكون النتائج أفضل."
+ },
+ "14101": {
+  "x": "Smoking causes vasoconstriction and lowers tissue oxygen (carbon monoxide), so stopping before surgery improves wound healing and reduces respiratory complications.",
+  "xa": "وقف التدخين قبل العملية يحسن التئام الجرح (wound healing) ويقلل مشاكل التنفس."
+ },
+ "14102": {
+  "x": "Nail polish blocks inspection of nail-bed color and capillary refill and can interfere with pulse oximetry, so it is removed to assess oxygenation and perfusion.",
+  "xa": "نشيل المناكير عشان نقدر نقيس الأكسجين (pulse oximetry) ونشوف لون الأظافر."
+ },
+ "14104": {
+  "q": "A woman had breast cancer surgery. Why should her arm be elevated?",
+  "x": "Removal of axillary lymph nodes impairs lymph drainage; elevating the affected arm promotes drainage and helps prevent lymphedema.",
+  "xa": "رفع اليد بعد عملية سرطان الثدي يمنع تورم اللمف (lymphedema)."
+ },
+ "14105": {
+  "q": "What is the primary nursing intervention for a patient with a new tracheostomy?",
+  "o": [
+   "Encourage the patient to speak",
+   "Ensure tracheostomy tube patency and provide frequent suctioning as needed",
+   "Restrict fluid intake to prevent secretions",
+   "Encourage vigorous coughing"
+  ],
+  "x": "Airway is the priority: a new tracheostomy must be kept patent with suctioning as needed; fluid restriction thickens secretions and the patient cannot speak normally.",
+  "xa": "الأولوية في الـ tracheostomy الجديدة: نحافظ على مجرى الهواء مفتوح ونشفط الإفرازات."
+ },
+ "14107": {
+  "q": "A 50-year-old male, days after a burr hole craniotomy for a subdural hematoma, is being assessed for signs of meningitis. Which of the following indicates he has meningitis?",
+  "x": "A positive Brudzinski's sign (neck flexion causes hip and knee flexion) reflects meningeal irritation; the other options are normal findings.",
+  "xa": "علامة Brudzinski الإيجابية تدل على التهاب السحايا (meningitis)."
+ },
+ "14109": {
+  "q": "What is the recommended frequency for emptying a colostomy bag?",
+  "x": "Emptying the pouch when it is one-third to one-half full prevents its weight from breaking the seal and causing leakage.",
+  "xa": "نفرغ كيس الـ colostomy لما يكون ثلثه إلى نصفه مليان."
+ },
+ "14110": {
+  "q": "A 44-year-old obese patient is scheduled for bariatric gastric bypass surgery. Which statement shows understanding of the procedure?",
+  "x": "Gastric bypass creates a small stomach pouch that limits intake; it is not liposuction, and lifelong diet and exercise are still needed.",
+  "xa": "عملية تحويل المسار (gastric bypass) تصغّر المعدة، ولازم رياضة وحمية بعدها."
+ },
+ "14111": {
+  "q": "What is the primary purpose of a \"time-out\" procedure before surgery?",
+  "x": "The time-out is a final team pause to confirm the right patient, right procedure and right site, preventing wrong-site surgery.",
+  "xa": "الـ time-out للتأكد من المريض الصحيح والعملية الصحيحة والمكان الصحيح."
+ },
+ "14112": {
+  "q": "What is the most common complication of chronic untreated hypertension?",
+  "a": 3,
+  "x": "Long-standing high pressure overloads the left ventricle, causing hypertrophy and eventually heart failure, the most frequent complication; stroke, MI and nephropathy also occur but less commonly.",
+  "xa": "أشهر مضاعفة لارتفاع الضغط المزمن هي فشل القلب (heart failure)."
+ },
+ "14113": {
+  "q": "What is the most common cause of hyperthyroidism?",
+  "o": [
+   "Hashimoto's thyroiditis",
+   "Graves' disease",
+   "Thyroidectomy",
+   "Iodine deficiency"
+  ],
+  "x": "Graves' disease, an autoimmune disorder in which antibodies stimulate the TSH receptor, is the most common cause of hyperthyroidism; Hashimoto's and thyroidectomy cause hypothyroidism.",
+  "xa": "أشهر سبب لفرط نشاط الغدة هو مرض Graves."
+ },
+ "14114": {
+  "q": "A patient presents with blood in stool and a sensation of the anal canal being open. You advise not to strain or stand for long. Which procedure are these instructions related to?",
+  "x": "Avoiding straining and prolonged standing reduces pressure on rectal veins, which is standard teaching after hemorrhoidectomy.",
+  "xa": "عدم الحزق والوقوف الطويل من تعليمات ما بعد عملية البواسير (hemorrhoidectomy)."
+ },
+ "14115": {
+  "q": "A patient with renal calculi is undergoing a percutaneous nephrostomy and asks the nurse to explain the procedure. What should the nurse's answer be?",
+  "x": "Percutaneous nephrostomy/nephrolithotomy uses a small skin incision in the flank to pass a scope and instruments into the kidney to remove stones; urethral scopes and sound waves are other procedures.",
+  "xa": "الـ percutaneous يعني فتحة صغيرة بالجلد ومنظار لإزالة الحصوة من الكلية."
+ },
+ "14116": {
+  "q": "A patient is undergoing a hernia repair. During the surgery, the surgeon discovers another hernia in a different location. How should the surgeon obtain consent for the second procedure?",
+  "o": [
+   "Proceed with the second procedure under implied consent.",
+   "Complete only the consented repair and obtain new written consent from the patient for the second procedure.",
+   "Call the patient's family to get verbal consent over the phone.",
+   "Continue the surgery and get consent from the patient later."
+  ],
+  "a": 1,
+  "x": "A non-emergency procedure needs the competent patient's own informed consent; family cannot consent for a competent adult, so the surgeon finishes the planned repair and obtains new written consent from the patient.",
+  "xa": "العملية الثانية غير طارئة تحتاج موافقة مكتوبة جديدة من المريض نفسه، مو من الأهل."
+ },
+ "14117": {
+  "q": "A patient reports a family history of serious reactions to general anesthesia. To whom would this information be most important?",
+  "o": [
+   "PACU nurse",
+   "Scrub nurse",
+   "Anesthesia team",
+   "Charge nurse"
+  ],
+  "x": "A history of anesthesia reactions (e.g., malignant hyperthermia risk) directly affects drug selection and monitoring, so the anesthesia team must know first.",
+  "xa": "تاريخ مشاكل التخدير أهم شي يعرفه فريق التخدير (anesthesia team)."
+ },
+ "14118": {
+  "q": "What is the primary nursing intervention for a patient with a new colostomy experiencing gas and bloating?",
+  "x": "Avoiding gas-forming foods (beans, carbonated drinks, cabbage) and chewing thoroughly reduces flatus; a tight binder could injure the stoma.",
+  "xa": "نقلل الغازات بتجنب الأكل المسبب للغازات ومضغ الأكل زين."
+ },
+ "14119": {
+  "q": "A hospitalized client displays escalating anger and overt aggressive behavior directed toward the nurse. What is the first priority action for the nurse?",
+  "x": "Safety comes first: the nurse keeps a safe distance and an exit route and calls for help before trying de-escalation; arguing or ignoring increases danger.",
+  "xa": "أول شي مع المريض العدواني: سلامة الممرضة نفسها."
+ },
+ "14120": {
+  "q": "What is the most common cause of hypothyroidism?",
+  "o": [
+   "Graves' disease",
+   "Hashimoto's thyroiditis",
+   "Iodine deficiency",
+   "Thyroidectomy"
+  ],
+  "x": "In iodine-sufficient regions, autoimmune Hashimoto's thyroiditis is the most common cause of hypothyroidism; Graves' causes hyperthyroidism.",
+  "xa": "أشهر سبب لقصور الغدة هو Hashimoto's thyroiditis."
+ },
+ "14121": {
+  "q": "After a thyroidectomy, which of the following juices should be offered to the patient?",
+  "x": "After thyroidectomy the throat is sore, so a cool, non-acidic drink like apple juice is better tolerated than acidic citrus or tomato juices.",
+  "xa": "بعد عملية الغدة نعطي عصير غير حامض مثل عصير التفاح."
+ },
+ "14123": {
+  "q": "After a fall, an elderly patient's leg appears shortened and rotated outward. What should the nurse expect?",
+  "o": [
+   "Fracture",
+   "Dislocation",
+   "Sprain",
+   "Strain"
+  ],
+  "a": 0,
+  "x": "A shortened, externally rotated leg after a fall is the classic sign of a hip fracture; posterior hip dislocation usually causes internal rotation.",
+  "xa": "قِصر الرجل ودورانها للخارج بعد السقوط علامة كسر الورك (hip fracture)."
+ },
+ "14125": {
+  "q": "A patient with a renal stone and left lumbar pain has a nephrostomy tube draining his left kidney. Which finding should the nurse report to the physician immediately?",
+  "o": [
+   "Abdominal discomfort and constipation",
+   "Severe pain and discomfort at the surgical site",
+   "Presence of blood and stone gravel in urine",
+   "Urine output less than the identified amount"
+  ],
+  "a": 3,
+  "x": "A drop in nephrostomy output suggests tube blockage or dislodgement, which can cause hydronephrosis and kidney damage and must be reported at once; some blood and gravel are expected.",
+  "xa": "نقص البول من أنبوب الـ nephrostomy يدل على انسداد ولازم نبلغ الطبيب فوراً."
+ },
+ "14127": {
+  "q": "A nurse is caring for a client who has undergone a tonsillectomy. Which post-operative finding is most concerning?",
+  "x": "Frequent swallowing after tonsillectomy suggests blood trickling down the throat, an early sign of hemorrhage; pain and low-grade fever are expected.",
+  "xa": "البلع المتكرر بعد استئصال اللوز علامة نزيف (bleeding)."
+ },
+ "14128": {
+  "q": "A patient scheduled for an operation from an outpatient clinic a day ago is admitted to the surgical ward. Who is responsible for informing the patient about the surgery?",
+  "x": "The surgeon who performs the operation is responsible for explaining the procedure, risks and alternatives and obtaining informed consent; the nurse witnesses and reinforces.",
+  "xa": "الجراح (surgeon) هو المسؤول عن شرح العملية للمريض وأخذ الموافقة."
+ },
+ "14130": {
+  "q": "A patient develops itching during a blood transfusion. What is the priority action?",
+  "x": "Any sign of a transfusion reaction, including itching, requires stopping the transfusion immediately, keeping the IV open with normal saline, and then assessing and notifying the physician.",
+  "xa": "أي علامة تفاعل أثناء نقل الدم نوقف النقل (stop transfusion) فوراً."
+ },
+ "14131": {
+  "q": "When changing a colostomy bag, the nurse notes the stoma is dry and shiny with a purple color. What is the nurse's next step?",
+  "x": "A healthy stoma is moist and pink-red; a dry, purple stoma indicates poor blood supply (ischemia/necrosis), so the nurse documents and notifies the doctor.",
+  "xa": "الستوما البنفسجية والناشفة تدل على نقص تروية ولازم نبلغ الطبيب."
+ },
+ "14132": {
+  "q": "What is the most appropriate blood test for a patient who is going to have surgery?",
+  "x": "Prothrombin time checks clotting ability, identifying bleeding risk before surgery; WBC and albumin are less specific for surgical safety.",
+  "xa": "فحص التخثر (PT) قبل العملية يكشف خطر النزيف."
+ },
+ "14134": {
+  "q": "A child with Hirschsprung disease is scheduled for surgery. Which of the following is the most common complication expected?",
+  "o": [
+   "Mechanical obstruction",
+   "Enterocolitis",
+   "Pleural effusion",
+   "Esophageal atresia"
+  ],
+  "x": "Enterocolitis is the most common and most serious complication of Hirschsprung disease, occurring before and after surgery, with fever, distension and explosive diarrhea.",
+  "xa": "أشهر مضاعفة لمرض Hirschsprung هي التهاب الأمعاء (enterocolitis)."
+ },
+ "14135": {
+  "q": "A patient has a purplish-black stoma after ileostomy surgery. What is the priority nursing action?",
+  "x": "A purple-black stoma indicates necrosis from loss of blood supply, a surgical emergency that must be reported to the physician immediately.",
+  "xa": "الستوما السوداء أو البنفسجية علامة موت النسيج ونبلغ الطبيب فوراً."
+ },
+ "14137": {
+  "q": "What is the initial treatment for hyperthyroidism?",
+  "x": "Antithyroid drugs such as methimazole are first-line to block hormone synthesis; beta-blockers only control symptoms, and radioiodine or surgery are definitive options later.",
+  "xa": "العلاج الأولي لفرط الغدة هو دواء methimazole."
+ },
+ "14140": {
+  "q": "What is the normal range for adult blood pressure?",
+  "x": "Current guidelines define normal adult blood pressure as below 120/80 mmHg; 130/85 and 140/90 fall into elevated or hypertensive ranges.",
+  "xa": "الضغط الطبيعي للبالغ أقل من 120/80."
+ },
+ "14141": {
+  "q": "What is the primary purpose of a chest tube?",
+  "o": [
+   "To administer medications directly into the lung",
+   "To drain air or fluid from the pleural space and restore lung expansion",
+   "To measure central venous pressure",
+   "To provide nutrition"
+  ],
+  "x": "A chest tube removes air, blood or fluid from the pleural space to restore negative pressure so the lung can re-expand.",
+  "xa": "أنبوب الصدر (chest tube) يسحب الهواء أو السوائل من الـ pleural space عشان الرئة تتمدد."
+ },
+ "14142": {
+  "q": "What is the normal range for adult heart rate?",
+  "o": [
+   "Less than 60 beats per minute",
+   "60–100 beats per minute",
+   "100–120 beats per minute",
+   "Above 120 beats per minute"
+  ],
+  "x": "A normal resting adult heart rate is 60–100 beats per minute; below 60 is bradycardia and above 100 is tachycardia.",
+  "xa": "نبض البالغ الطبيعي من 60 إلى 100 بالدقيقة."
+ },
+ "14143": {
+  "q": "A patient with benign prostatic hyperplasia (BPH) is experiencing urinary retention. What is the most common intervention to relieve this?",
+  "x": "Acute retention from BPH is relieved immediately by urinary catheterization; diuretics and extra fluids worsen bladder distension, and surgery is a later definitive step.",
+  "xa": "احتباس البول بسبب تضخم البروستاتا نعالجه بقسطرة بولية (urinary catheter)."
+ },
+ "14144": {
+  "q": "A patient who has recently undergone a limb amputation reports feeling pain in the missing limb. What is this type of pain called?",
+  "x": "Pain felt in an amputated limb is phantom limb pain, caused by persistent nerve signaling; it is real and should be treated.",
+  "xa": "الألم في الطرف المبتور اسمه phantom pain."
+ },
+ "14146": {
+  "q": "A nurse is transferring a patient with a chest tube to the X-ray department. Where should the nurse place the chest tube drainage system during transport?",
+  "x": "The drainage system must stay upright and below chest level to allow gravity drainage and prevent backflow into the pleural space; it should never be raised above the chest.",
+  "xa": "جهاز أنبوب الصدر يبقى واقف وتحت مستوى الصدر أثناء النقل."
+ }
+}
