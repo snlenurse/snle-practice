@@ -1,0 +1,386 @@
+{
+ "15779": {
+  "x": "Labor onset is triggered as progesterone (which keeps the uterus quiet) falls and prostaglandins rise, making the uterus contract and the cervix ripen.",
+  "xa": "قبل الولادة ينخفض البروجسترون (progesterone) ويرتفع البروستاجلاندين (prostaglandin)."
+ },
+ "15780": {
+  "x": "Giving full information and letting the patient choose freely respects her right to self-determination, which is autonomy.",
+  "xa": "ترك المريضة تختار بنفسها بعد الشرح هو احترام الاستقلالية (Autonomy)."
+ },
+ "15781": {
+  "x": "Oxytocin (Pitocin) stimulates uterine contractions and is the standard drug for labor induction; the other drugs have no role in induction.",
+  "xa": "دواء تحريض الولادة هو الأوكسيتوسين (Oxytocin)."
+ },
+ "15782": {
+  "x": "A CTG with normal baseline, normal variability and no decelerations is reassuring (normal), indicating a well-oxygenated fetus.",
+  "xa": "تخطيط CTG طبيعي بدون تباطؤات يعتبر مطمئن (Reassuring)."
+ },
+ "15783": {
+  "x": "Magnesium sulfate is the drug of choice to control and prevent eclamptic seizures (and is given in severe preeclampsia for prevention); it does not treat chronic hypertension or diabetes.",
+  "xa": "المغنيسيوم سلفات (MgSO4) يستخدم لمنع وعلاج تشنجات تسمم الحمل (Eclampsia)."
+ },
+ "15784": {
+  "x": "Complete (total) placenta previa covers the cervical os, so vaginal delivery is impossible and bleeding mandates cesarean section.",
+  "xa": "المشيمة المنزاحة الكاملة (Complete placenta previa) تحتاج ولادة قيصرية."
+ },
+ "15785": {
+  "x": "Unpasteurized dairy can carry Listeria, which can cause miscarriage, stillbirth or neonatal infection, so it must be avoided in pregnancy.",
+  "xa": "تتجنب الحامل الألبان غير المبسترة بسبب بكتيريا الليستيريا (Listeria)."
+ },
+ "15786": {
+  "x": "Leafy green vegetables are a good source of iron (and folate); milk inhibits iron absorption and soda and white bread provide little iron.",
+  "xa": "الخضار الورقية الخضراء مصدر جيد للحديد (Iron)."
+ },
+ "15787": {
+  "x": "Side-lying (especially left) keeps the uterus off the inferior vena cava, improving venous return, cardiac output and blood flow to the placenta.",
+  "xa": "النوم على الجنب يمنع ضغط الرحم على الوريد الأجوف (vena cava) ويحسن تروية المشيمة."
+ },
+ "15788": {
+  "x": "Folic acid taken before and in early pregnancy greatly lowers the risk of neural tube defects such as spina bifida and anencephaly.",
+  "xa": "حمض الفوليك (Folic acid) يمنع عيوب الأنبوب العصبي (NTD)."
+ },
+ "15789": {
+  "x": "Teaching breathing and relaxation techniques reduces anxiety and gives the mother coping tools; sedation or avoiding discussion does not prepare her.",
+  "xa": "أفضل تحضير نفسي للولادة هو تعليم تمارين التنفس والاسترخاء."
+ },
+ "15790": {
+  "x": "Just before labor, progesterone levels fall while prostaglandins (and oxytocin sensitivity) rise, starting contractions and cervical ripening.",
+  "xa": "قبل الطلق: البروجسترون ينخفض والبروستاجلاندين يرتفع."
+ },
+ "15791": {
+  "x": "Routine prenatal visits are every 4 weeks until 28 weeks, every 2 weeks from 28 to 36 weeks, then weekly until delivery.",
+  "xa": "من الأسبوع 28 إلى 36 تكون زيارة الحامل كل أسبوعين."
+ },
+ "15792": {
+  "x": "A 40-week pregnancy divided into three trimesters gives roughly 13 weeks per trimester.",
+  "xa": "كل ثلث من الحمل (trimester) تقريباً 13 أسبوع."
+ },
+ "15793": {
+  "q": "A pregnant woman is at highest risk for developing gestational diabetes during which trimester?",
+  "o": [
+   "First trimester",
+   "Second trimester",
+   "Third trimester",
+   "Risk is equal throughout pregnancy"
+  ],
+  "x": "Placental anti-insulin hormones (hPL, cortisol) peak in late pregnancy, so insulin resistance and gestational diabetes are most likely in the late second–third trimester.",
+  "xa": "خطر سكري الحمل (GDM) أعلى في الثلث الأخير بسبب هرمونات المشيمة."
+ },
+ "15795": {
+  "x": "Continued bleeding depletes circulating blood volume, leading to hypovolemia and possibly hypovolemic shock.",
+  "xa": "استمرار النزيف يسبب نقص حجم الدم (Hypovolemia)."
+ },
+ "15796": {
+  "x": "With polyhydramnios, the gush of excess fluid when membranes rupture can sweep the cord down ahead of the presenting part, causing cord prolapse.",
+  "xa": "زيادة السائل الأمنيوسي (Polyhydramnios) سبب لهبوط الحبل السري."
+ },
+ "15797": {
+  "x": "Folic acid deficiency in early pregnancy is the main nutritional cause of neural tube defects.",
+  "xa": "نقص حمض الفوليك يسبب عيوب الأنبوب العصبي (NTD)."
+ },
+ "15798": {
+  "x": "Neural tube closure in the first weeks of pregnancy depends on adequate folate, so folic acid deficiency is the key risk.",
+  "xa": "عيوب الأنبوب العصبي سببها الأهم نقص حمض الفوليك (Folic acid)."
+ },
+ "15799": {
+  "x": "Antenatal corticosteroids (betamethasone/dexamethasone) are most beneficial between 24 and 34 weeks to speed fetal lung maturity and reduce RDS.",
+  "xa": "الكورتيزون لنضج رئة الجنين يعطى بين الأسبوع 24 و34."
+ },
+ "15801": {
+  "x": "Multiple pregnancy markedly raises the risk of pregnancy-induced hypertension because of the larger placental mass; first pregnancy and age extremes are also risks but less strong.",
+  "xa": "الحمل بتوأم (Multiple pregnancy) من أقوى عوامل خطر ارتفاع ضغط الحمل."
+ },
+ "15802": {
+  "x": "Routine gestational diabetes screening (glucose challenge/OGTT) is done at 24–28 weeks, when insulin resistance becomes evident.",
+  "xa": "فحص سكري الحمل يكون بين الأسبوع 24 و28."
+ },
+ "15803": {
+  "x": "Gravida counts pregnancies (two previous plus the current twin pregnancy = 3) and para counts previous births past viability (2); twins count as one pregnancy, so G3P2.",
+  "xa": "التوأم يحسب حمل واحد، فتكون G3P2."
+ },
+ "15804": {
+  "x": "GTPAL (gravida, term, preterm, abortions, living) records the full obstetric history, and twins require careful counting since they are one pregnancy but two living children.",
+  "xa": "التاريخ الولادي يُحسب بنظام GTPAL."
+ },
+ "15805": {
+  "x": "The mother should do regular fetal movement (kick) counts and report reduced movement promptly; waiting or ignoring it can miss fetal compromise.",
+  "xa": "تُعلَّم الحامل عدّ حركات الجنين بانتظام (kick count) وتبلغ عند نقصها."
+ },
+ "15806": {
+  "x": "Gravida is the total number of pregnancies including the current one; this is her fourth pregnancy, so G4.",
+  "xa": "Gravida = عدد مرات الحمل مع الحالي، يعني G4."
+ },
+ "15807": {
+  "x": "In HELLP syndrome the liver is swollen and at risk of subcapsular hematoma or rupture, so abdominal palpation such as Leopold's maneuvers is avoided.",
+  "xa": "في متلازمة HELLP نتجنب جس البطن (Leopold) لخطر تمزق الكبد."
+ },
+ "15808": {
+  "a": 1,
+  "x": "In HELLP syndrome abdominal palpation (Leopold maneuver) is avoided because pressure on the enlarged liver can cause hepatic rupture; vaginal exam, ultrasound and BP monitoring are allowed.",
+  "xa": "في HELLP يُتجنب جس البطن (Leopold maneuver) خوفاً من تمزق الكبد."
+ },
+ "15809": {
+  "x": "Once membranes rupture the barrier to ascending bacteria is lost, so infection (chorioamnionitis) is the main concern.",
+  "xa": "أهم خطر في تمزق الأغشية المبكر (PROM) هو العدوى (Infection)."
+ },
+ "15810": {
+  "x": "In missed abortion the fetus has died but the products of conception are retained with a closed cervix.",
+  "xa": "الإجهاض المنسي (Missed abortion): جنين متوفى داخل الرحم وعنق الرحم مغلق."
+ },
+ "15811": {
+  "x": "Persistent vomiting causes starvation and fat breakdown, producing ketonuria along with weight loss and dehydration.",
+  "xa": "في القيء الحملي الشديد (Hyperemesis gravidarum) نتوقع وجود كيتونات في البول (Ketonuria)."
+ },
+ "15812": {
+  "o": [
+   "1–2%",
+   "2–4%",
+   "5–10%",
+   "10–20%"
+  ],
+  "x": "Hyperemesis gravidarum is defined by weight loss of at least 5% of pre-pregnancy weight, typically in the 5–10% range.",
+  "xa": "القيء الحملي الشديد يسبب نقص وزن 5% أو أكثر."
+ },
+ "15813": {
+  "x": "Hyperthyroidism raises metabolism, causing heat intolerance, tachycardia, weight loss and nervousness; the other options describe hypothyroidism.",
+  "xa": "فرط الغدة الدرقية (Hyperthyroidism): عدم تحمل الحرارة وسرعة القلب."
+ },
+ "15814": {
+  "x": "Placenta previa classically causes painless, bright red vaginal bleeding in the second half of pregnancy.",
+  "xa": "المشيمة المنزاحة: نزيف أحمر فاتح بدون ألم."
+ },
+ "15815": {
+  "x": "Painless bright red bleeding is typical of placenta previa; a painful rigid uterus suggests abruption instead.",
+  "xa": "المشيمة المنزاحة (Placenta previa) نزيف بدون ألم، والانفصال (abruption) نزيف مع ألم."
+ },
+ "15816": {
+  "x": "Placenta previa at term is usually delivered by cesarean section; instrumental vaginal delivery risks massive hemorrhage.",
+  "xa": "المشيمة المنزاحة تُولد غالباً بعملية قيصرية (C-section)."
+ },
+ "15817": {
+  "x": "The hallmark of placenta previa is sudden painless bright red vaginal bleeding with a soft, non-tender uterus.",
+  "xa": "علامة المشيمة المنزاحة المميزة: نزيف أحمر فاتح بدون ألم."
+ },
+ "15818": {
+  "a": 1,
+  "x": "Daily weight monitoring detects fluid retention and worsening preeclampsia; strict bed rest is no longer recommended (it raises thrombosis risk), and prenatal visits should be more frequent, not delayed.",
+  "xa": "في تسمم الحمل نراقب الوزن يومياً، والراحة التامة في السرير لم تعد موصى بها."
+ },
+ "15819": {
+  "x": "Hyperactive deep tendon reflexes (and clonus) reflect CNS irritability and warn of impending eclamptic seizures.",
+  "xa": "زيادة ردود الفعل الوترية (Hyperreflexia) تنذر بحدوث تشنجات (Eclampsia)."
+ },
+ "15820": {
+  "x": "The first therapeutic step is to acknowledge her feelings and offer emotional support before giving information or referrals.",
+  "xa": "أول خطوة علاجية هي تقدير مشاعرها وتقديم الدعم النفسي."
+ },
+ "15821": {
+  "x": "Depression in pregnancy needs professional evaluation, so referral to a mental health specialist is appropriate; it should not be dismissed and nurses cannot start medication.",
+  "xa": "الحامل المكتئبة تُحوَّل لأخصائي الصحة النفسية."
+ },
+ "15823": {
+  "x": "Non-urgent procedures for gallstones (e.g., elective cholecystectomy) are generally held and deferred when possible to avoid risks to the pregnancy, unless complications make surgery urgent.",
+  "xa": "حصى المرارة أثناء الحمل: نؤجل الإجراء غير الطارئ."
+ },
+ "15824": {
+  "x": "Cervical insufficiency is a structural weakness of the cervix that dilates painlessly in the second trimester, causing pregnancy loss; it is treated with cerclage.",
+  "xa": "ضعف عنق الرحم (Cervical insufficiency) خلل تركيبي يسبب الإجهاض."
+ },
+ "15825": {
+  "x": "Folic acid deficiency is the vitamin deficiency most strongly linked to neural tube defects; supplementation should start before conception.",
+  "xa": "نقص حمض الفوليك مرتبط بعيوب الأنبوب العصبي."
+ },
+ "15828": {
+  "x": "No fetal movement in an hour of kick counting suggests possible compromise, so she should come in for a non-stress test without delay.",
+  "xa": "عدم الإحساس بحركة الجنين لمدة ساعة يستدعي الحضور للمستشفى لعمل NST."
+ },
+ "15829": {
+  "x": "Blunt abdominal trauma with fetal compromise raises concern for uterine rupture or placental abruption, both life-threatening emergencies.",
+  "xa": "الحادث المروري مع ضيق الجنين يشير لتمزق الرحم أو انفصال المشيمة."
+ },
+ "15830": {
+  "a": 1,
+  "o": [
+   "Put mother on side",
+   "Continue routine monitoring; no intervention needed",
+   "Check maternal vitals",
+   "Notify physician"
+  ],
+  "x": "Early decelerations mirror contractions and result from benign fetal head compression; with a normal baseline of 140 bpm no intervention is needed, just continued monitoring.",
+  "xa": "التباطؤ المبكر (Early decelerations) طبيعي بسبب ضغط رأس الجنين ولا يحتاج تدخل."
+ },
+ "15831": {
+  "x": "Left lateral positioning relieves aortocaval compression, which prevents supine hypotension and improves placental blood flow and fetal oxygenation.",
+  "xa": "وضعية الجنب الأيسر تمنع هبوط الضغط وتحسن وصول الأكسجين للجنين."
+ },
+ "15832": {
+  "x": "Drinking plenty of water prevents dehydration and reduces DVT risk during flight; immobility increases clot risk and compression stockings are helpful.",
+  "xa": "الحامل المسافرة بالطائرة تشرب ماء كثير وتتحرك لتقليل الجلطات."
+ },
+ "15833": {
+  "x": "Vitamin C (orange juice) increases iron absorption, while milk and tea reduce it; dark stools are an expected harmless effect.",
+  "xa": "يؤخذ الحديد مع عصير البرتقال (Vitamin C) لزيادة امتصاصه."
+ },
+ "15834": {
+  "x": "Magnesium sulfate is given to prevent or control seizures in severe preeclampsia/eclampsia.",
+  "xa": "المغنيسيوم سلفات يدل على تسمم الحمل (Eclampsia)."
+ },
+ "15835": {
+  "x": "A magnesium sulfate infusion is used as seizure prophylaxis or treatment in severe preeclampsia or eclampsia.",
+  "xa": "إعطاء MgSO4 يعني تسمم الحمل الشديد أو Eclampsia."
+ },
+ "15836": {
+  "x": "Magnesium toxicity first causes loss of deep tendon reflexes, then respiratory depression, so reflexes and respirations are the priority checks.",
+  "xa": "مع MgSO4 نراقب ردود الفعل الوترية والتنفس أولاً."
+ },
+ "15837": {
+  "x": "Left lateral positioning improves uterine blood flow and helps reduce uterine irritability while tocolytics work; ambulation and fluid restriction are not indicated.",
+  "xa": "مع أدوية إيقاف الطلق (tocolytics) توضع الحامل على الجنب الأيسر."
+ },
+ "15838": {
+  "a": 2,
+  "o": [
+   "Force administration of insulin",
+   "Refer to psychiatric/mental health support",
+   "Explore her concerns and educate her that insulin is safe for the fetus",
+   "Discharge patient"
+  ],
+  "x": "Her refusal comes from a misconception, so the nurse should explore her fears and teach that insulin does not cross the placenta and protects the fetus; forcing treatment violates autonomy.",
+  "xa": "نستكشف مخاوفها ونثقفها أن الإنسولين آمن ولا يعبر المشيمة."
+ },
+ "15839": {
+  "x": "Emptying the bladder improves comfort for prolonged monitoring; fasting, lying flat (supine hypotension) and caffeine are not appropriate.",
+  "xa": "قبل مراقبة الجنين تفرغ الحامل المثانة."
+ },
+ "15840": {
+  "x": "PROM is confirmed by sterile speculum exam with nitrazine (alkaline pH turns blue) and fern tests on the fluid.",
+  "xa": "تشخيص PROM يكون باختبار Nitrazine وFern عبر منظار معقم."
+ },
+ "15841": {
+  "x": "Sterile speculum examination with nitrazine/fern testing confirms PROM without introducing infection; digital vaginal exams should be avoided.",
+  "xa": "في PROM نستخدم المنظار المعقم واختبار Nitrazine/Fern ونتجنب الفحص بالأصابع."
+ },
+ "15842": {
+  "o": [
+   "Blood pressure and urine protein",
+   "Blood sugar",
+   "Heart rate only",
+   "Temperature"
+  ],
+  "x": "Preeclampsia is defined by hypertension with proteinuria, so blood pressure and urine protein require close monitoring.",
+  "xa": "في تسمم الحمل نراقب الضغط والبروتين في البول."
+ },
+ "15844": {
+  "x": "Digital vaginal exams are avoided in suspected PROM because they introduce bacteria and increase infection risk.",
+  "xa": "في PROM نتجنب الفحص المهبلي بالأصابع لتقليل العدوى."
+ },
+ "15845": {
+  "x": "Iron is best absorbed on an empty stomach between meals; food, tea and coffee reduce absorption (it can be taken with food only if GI upset is severe).",
+  "xa": "الحديد يُؤخذ بين الوجبات لأفضل امتصاص، وليس مع الشاي أو القهوة."
+ },
+ "15846": {
+  "x": "Folic acid supplementation primarily prevents neural tube defects such as spina bifida.",
+  "xa": "حمض الفوليك يمنع عيوب الأنبوب العصبي (NTD)."
+ },
+ "15847": {
+  "x": "A non-judgmental approach that calms her and explores her feelings and alternatives is therapeutic; agreeing, judging or ignoring are not.",
+  "xa": "نهدئها ونستكشف مشاعرها والبدائل بدون حكم عليها."
+ },
+ "15849": {
+  "a": 1,
+  "o": [
+   "Follow-up visit",
+   "Assessment visit",
+   "Systematic visit",
+   "Routine visit"
+  ],
+  "x": "A home visit made to assess the mother's and fetus's condition is an assessment visit.",
+  "xa": "الزيارة المنزلية لتقييم الأم والجنين تسمى زيارة تقييم (Assessment visit)."
+ },
+ "15850": {
+  "x": "Green leafy vegetables and folic acid support fetal development and prevent anemia and neural tube defects; restricting foods or fluids is harmful.",
+  "xa": "تُنصح الحامل بالخضار الورقية وحمض الفوليك."
+ },
+ "15852": {
+  "q": "A pregnant woman needs a home visit for assessment of both her and the fetus. What type of visit is this?",
+  "o": [
+   "Follow-up visit",
+   "Assessment visit",
+   "Systematic visit",
+   "Routine visit"
+  ],
+  "x": "A home visit whose purpose is evaluating maternal and fetal status is classified as an assessment visit.",
+  "xa": "زيارة تقييم الأم والجنين في البيت هي Assessment visit."
+ },
+ "15853": {
+  "x": "Regular fluids and periodic walking/leg movement during flights prevent dehydration and deep vein thrombosis.",
+  "xa": "أثناء الطيران تشرب الحامل سوائل وتتحرك كل فترة لمنع الجلطات (DVT)."
+ },
+ "15854": {
+  "x": "A competent pregnant woman decides her own mode of delivery, so the nurse supports her autonomy rather than family pressure.",
+  "xa": "دور الممرضة دعم حق المريضة في قرارها (Autonomy)."
+ },
+ "15855": {
+  "x": "Abdominal trauma can shear the placenta off the uterine wall, causing painful bleeding typical of abruptio placentae.",
+  "xa": "بعد الحادث: ألم بطن ونزيف يدل على انفصال المشيمة (Abruptio placentae)."
+ },
+ "15856": {
+  "a": 1,
+  "q": "A pregnant woman presents to the ER with severe bleeding and needs immediate surgery. Who should give consent?",
+  "o": [
+   "Her husband",
+   "Patient can consent herself",
+   "Hospital administrator",
+   "Emergency physician"
+  ],
+  "x": "A conscious, competent adult woman gives her own informed consent; others decide only if she lacks capacity (and in a true emergency treatment proceeds under implied consent).",
+  "xa": "المريضة البالغة الواعية توقّع الموافقة بنفسها (Informed consent)."
+ },
+ "15857": {
+  "x": "Seizures in a woman with severe hypertension and proteinuria define eclampsia.",
+  "xa": "التشنجات مع ضغط عالي وبروتين في البول = تسمم حمل (Eclampsia)."
+ },
+ "15858": {
+  "x": "Marked hypertension without proteinuria or other organ findings, presumably present before pregnancy or before 20 weeks, fits chronic hypertension rather than preeclampsia.",
+  "xa": "ضغط عالي بدون بروتين أو أعراض أخرى (قبل 20 أسبوع) = ضغط مزمن (Chronic hypertension)."
+ },
+ "15859": {
+  "x": "Placental abruption can present with abdominal pain and fetal distress even without visible bleeding (concealed hemorrhage), unlike placenta previa.",
+  "xa": "انفصال المشيمة قد يكون بدون نزيف ظاهر مع ألم وضيق جنين."
+ },
+ "15861": {
+  "x": "Fetal death with loss of pregnancy symptoms, absent heart sounds and falling hCG while the products remain inside indicates missed abortion.",
+  "xa": "غياب نبض الجنين وانخفاض الهرمون مع بقاء الحمل = إجهاض منسي (Missed abortion)."
+ },
+ "15862": {
+  "x": "Ultrasound is done first to locate the placenta and assess the fetus; a vaginal exam must be avoided until placenta previa is ruled out.",
+  "xa": "في نزيف الحمل نعمل سونار (Ultrasound) أولاً ونتجنب الفحص المهبلي."
+ },
+ "15863": {
+  "x": "True labor has regular contractions that grow stronger and closer and cause progressive cervical change.",
+  "xa": "الطلق الحقيقي: انقباضات منتظمة وقوية مع تغير في عنق الرحم."
+ },
+ "15864": {
+  "x": "Cramping and spotting with a closed cervix indicate threatened abortion, where the pregnancy may still continue.",
+  "xa": "نزيف خفيف مع عنق رحم مغلق = إجهاض منذر (Threatened abortion)."
+ },
+ "15865": {
+  "x": "Dark red bleeding with abdominal pain and a tender uterus is typical of placental abruption; previa bleeding is bright red and painless.",
+  "xa": "نزيف داكن مع ألم = انفصال المشيمة (Placental abruption)."
+ },
+ "15866": {
+  "x": "Dark brownish discharge with a negative pregnancy test reflects fetal death with falling hCG and retained products, consistent with missed abortion.",
+  "xa": "نزيف داكن مع اختبار حمل سلبي يشير لإجهاض منسي (Missed abortion)."
+ },
+ "15867": {
+  "a": 1,
+  "o": [
+   "Prepare for C-section",
+   "Continue routine monitoring (no intervention needed)",
+   "Reposition patient",
+   "Give medication"
+  ],
+  "x": "Early decelerations are a benign response to fetal head compression during contractions and need no intervention beyond continued monitoring.",
+  "xa": "التباطؤ المبكر طبيعي ولا يحتاج إلا متابعة المراقبة."
+ }
+}

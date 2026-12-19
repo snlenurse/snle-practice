@@ -1,0 +1,339 @@
+{
+ "15868": {
+  "x": "Severe headache in a hypertensive pregnant woman is a warning sign of severe preeclampsia or impending eclampsia (cerebral involvement); mild headache, nausea and fatigue are common and less specific.",
+  "xa": "الصداع الشديد مع ارتفاع الضغط في الحمل علامة خطر لتسمم الحمل الشديد (severe preeclampsia)."
+ },
+ "15869": {
+  "x": "Hypertension plus proteinuria (often with edema) after 20 weeks defines preeclampsia; eclampsia requires seizures, and chronic hypertension exists before pregnancy or before 20 weeks.",
+  "xa": "ضغط مرتفع + بروتين في البول بعد ٢٠ أسبوع = تسمم الحمل (preeclampsia)."
+ },
+ "15870": {
+  "x": "False labor (Braxton Hicks) produces irregular contractions that do not change the cervix; true, preterm and active labor all involve progressive cervical dilation.",
+  "xa": "انقباضات غير منتظمة بدون توسع عنق الرحم = طلق كاذب (false labor)."
+ },
+ "15871": {
+  "x": "Threatened abortion presents with light bleeding while the cervix stays closed and the pregnancy may continue; inevitable and incomplete abortions have an open cervix.",
+  "xa": "نزيف خفيف مع عنق رحم مغلق = إجهاض مهدد (threatened abortion)."
+ },
+ "15872": {
+  "x": "Painless bright red bleeding in the third trimester is the classic sign of placenta previa; abruption is painful with a tender, rigid uterus.",
+  "xa": "نزيف أحمر فاتح بدون ألم في الثلث الأخير = المشيمة المنزاحة (placenta previa)."
+ },
+ "15873": {
+  "x": "Placenta previa causes painless bleeding because the placenta over the os separates as the cervix changes, without uterine tenderness; pain and rigidity suggest abruption.",
+  "xa": "علامة المشيمة المنزاحة (placenta previa) هي النزيف بدون ألم."
+ },
+ "15874": {
+  "x": "Painless vaginal bleeding late in pregnancy points to placenta previa; abruption is painful, and ectopic pregnancy and abortion occur in early pregnancy.",
+  "xa": "نزيف بدون ألم في آخر الحمل = placenta previa."
+ },
+ "15878": {
+  "x": "When the placenta completely covers the internal cervical os it is total (complete) placenta previa, which requires cesarean delivery.",
+  "xa": "إذا غطت المشيمة فتحة عنق الرحم بالكامل = total placenta previa وتحتاج قيصرية."
+ },
+ "15879": {
+  "x": "After membranes rupture, the priority is to monitor fetal heart rate (to detect cord prolapse or distress) and watch for infection; immediate surgery or induction is not automatic and discharge is unsafe.",
+  "xa": "بعد تمزق الأغشية (PROM) الأولوية مراقبة نبض الجنين (FHR)."
+ },
+ "15880": {
+  "x": "Seizures in a pregnant woman with severe hypertension indicate eclampsia, a life-threatening emergency.",
+  "xa": "تشنجات + ضغط مرتفع في الحمل = تسمم الحمل التشنجي (eclampsia)."
+ },
+ "15881": {
+  "x": "Placental abruption causes sudden severe pain with a rigid, board-like, tender uterus due to bleeding behind the placenta; placenta previa is painless.",
+  "xa": "ألم شديد + رحم صلب كالخشب = انفصال المشيمة (placental abruption)."
+ },
+ "15882": {
+  "x": "Most first-trimester spontaneous abortions are caused by fetal chromosomal abnormalities; infection, trauma and stress are much less common causes.",
+  "xa": "أكثر سبب للإجهاض التلقائي هو التشوهات الكروموسومية (chromosomal abnormalities)."
+ },
+ "15883": {
+  "x": "After a sudden gush of fluid (rupture of membranes), the first action is to check fetal heart rate to detect cord prolapse; a vaginal exam is not done first.",
+  "xa": "عند نزول ماء مفاجئ أول شيء نفحص نبض الجنين (FHR) للتأكد من عدم هبوط الحبل السري."
+ },
+ "15884": {
+  "x": "Premature separation of a normally implanted placenta from the uterine wall, with painful bleeding, is placental abruption (abruptio placentae).",
+  "xa": "انفصال المشيمة قبل الولادة مع ألم ونزيف = placental abruption.",
+  "q": "A pregnant woman presents with sudden severe abdominal pain and painful vaginal bleeding due to premature separation of the placenta from the uterine wall. What is this condition called?"
+ },
+ "15885": {
+  "x": "A missed abortion is fetal death with retained products and a closed cervix; bleeding may be minimal and there is no fetal heartbeat.",
+  "xa": "جنين متوفى بدون نبض مع عنق رحم مغلق = إجهاض فائت (missed abortion)."
+ },
+ "15886": {
+  "x": "Fetal parts at an open cervical os with bleeding and pain mean part of the products has been passed and part retained, i.e. incomplete abortion.",
+  "xa": "وجود أجزاء من الجنين عند فتحة عنق الرحم = إجهاض غير كامل (incomplete abortion)."
+ },
+ "15888": {
+  "x": "Bleeding with significant abdominal cramping typically accompanies expulsion of tissue, as in incomplete abortion; threatened abortion usually has only light bleeding and mild or no pain.",
+  "xa": "نزيف مع ألم بطن واضح غالباً = إجهاض غير كامل (incomplete abortion)."
+ },
+ "15889": {
+  "x": "Partial expulsion of the products of conception with bleeding defines incomplete abortion; in complete abortion everything has been expelled.",
+  "xa": "خروج جزء من محتويات الحمل = incomplete abortion."
+ },
+ "15890": {
+  "x": "Bleeding with a closed cervix and products of conception still in the uterus indicates threatened abortion, where the pregnancy may continue.",
+  "xa": "نزيف مع عنق رحم مغلق ووجود الحمل داخل الرحم = threatened abortion."
+ },
+ "15892": {
+  "x": "The nurse's first action for vaginal bleeding is to assess maternal vital signs to detect hemorrhage and shock; a vaginal exam must be avoided until placenta previa is excluded, and ultrasound is ordered after initial assessment.",
+  "xa": "أول إجراء عند النزيف في الحمل هو قياس العلامات الحيوية للأم (vital signs)، ولا نعمل فحص مهبلي.",
+  "a": 3
+ },
+ "15893": {
+  "x": "Among these options, ultrasound comes first to locate the placenta and exclude placenta previa before any vaginal exam; immediate delivery and uterine massage are not first steps.",
+  "xa": "نعمل أشعة صوتية (ultrasound) أولاً لتحديد مكان المشيمة قبل أي فحص مهبلي."
+ },
+ "15894": {
+  "x": "Maternal hemodynamic status is assessed first because fetal oxygenation depends on maternal circulation; blood pressure (with pulse) reveals hemorrhage and shock, followed by fetal heart rate.",
+  "xa": "عند النزيف نقيّم حالة الأم أولاً (ضغط الدم والنبض) لأن سلامة الجنين تعتمد على دورة الأم الدموية.",
+  "a": 0
+ },
+ "15895": {
+  "x": "Very high blood pressure with +3 proteinuria indicates severe preeclampsia, which needs urgent management to prevent eclampsia.",
+  "xa": "ضغط مرتفع جداً + بروتين +3 = تسمم حمل شديد (severe preeclampsia)."
+ },
+ "15896": {
+  "x": "Oxytocin can cause uterine tachysystole (hyperstimulation: very frequent, strong contractions) that reduces placental blood flow, so the infusion is stopped.",
+  "xa": "انقباضات قوية ومتكررة مع الأوكسيتوسين = فرط تحفيز الرحم (tachysystole) فنوقف الدواء."
+ },
+ "15897": {
+  "x": "Beta-agonist tocolytics such as terbutaline commonly cause maternal tachycardia, palpitations and possible pulmonary edema, so heart rate is monitored.",
+  "xa": "أدوية تثبيط الطلق مثل terbutaline تسبب تسارع نبض القلب (tachycardia)."
+ },
+ "15898": {
+  "x": "An urge to bear down or defecate in labor suggests full dilation and fetal descent, so the nurse should perform a vaginal exam to assess progress; an enema or ignoring it is inappropriate.",
+  "xa": "الإحساس بالرغبة في التبرز أثناء الولادة يدل على اكتمال التوسع، فنعمل فحص مهبلي."
+ },
+ "15899": {
+  "x": "Smoking with chronic cough reflects respiratory compromise that reduces maternal and fetal oxygenation and raises risks such as growth restriction; the other choices are unrelated.",
+  "xa": "التدخين والكحة المزمنة في الحمل يسببان مشاكل تنفسية تؤثر على الحمل والجنين."
+ },
+ "15900": {
+  "x": "Regular contractions every 2–3 minutes with increasing intensity suggest true labor, so the nurse first assesses cervical dilation to determine the stage before other interventions.",
+  "xa": "انقباضات منتظمة كل ٢-٣ دقائق = نقيّم توسع عنق الرحم (cervical dilation) أولاً."
+ },
+ "15901": {
+  "x": "Pica is craving and eating non-food substances such as clay, ice or starch, often linked to iron deficiency.",
+  "xa": "اشتهاء أكل أشياء غير غذائية مثل الطين = Pica."
+ },
+ "15903": {
+  "x": "In late pregnancy the enlarged uterus pushes the diaphragm upward, causing physiological shortness of breath; embolism, pneumonia or heart failure are less likely without other signs.",
+  "xa": "ضيق النفس في آخر الحمل سببه ضغط الرحم الكبير على الحجاب الحاجز (diaphragm)."
+ },
+ "15904": {
+  "x": "Pica exposes the fetus to toxins (e.g., lead in clay) and displaces nutrients, worsening maternal iron-deficiency anemia, which is linked to low birth weight and preterm birth.",
+  "xa": "الـ Pica يعرّض الجنين للسموم ويسبب فقر دم عند الأم مما يؤدي لنقص وزن المولود."
+ },
+ "15905": {
+  "x": "She has never delivered a pregnancy beyond 20 weeks, so she is nullipara (para 0) even though she is gravida 4.",
+  "xa": "الحامل اللي ما ولدت بعد ٢٠ أسبوع أبداً = nullipara."
+ },
+ "15907": {
+  "x": "Wetness the woman thinks is urine may actually be ruptured membranes, so the nurse helps her to the bathroom and assesses the fluid (e.g., nitrazine/fern test) and fetal status.",
+  "xa": "البلل قد يكون نزول ماء الجنين، فنساعدها ونقيّم السائل."
+ },
+ "15908": {
+  "x": "Epidural anesthesia causes vasodilation and maternal hypotension, so an IV fluid preload/bolus is the priority before insertion.",
+  "xa": "قبل الإبرة الظهرية (epidural) نعطي سوائل وريدية (IV fluids) لمنع هبوط الضغط."
+ },
+ "15909": {
+  "x": "The nurse should respond non-judgmentally, provide counseling and refer the woman to the appropriate physician, following institutional policy and law.",
+  "xa": "عند طلب إنهاء الحمل الممرضة تقدم استشارة وتحوّل للطبيب."
+ },
+ "15910": {
+  "x": "A competent adult pregnant woman gives her own informed consent for surgery; the husband, doctor or nurse do not sign on her behalf.",
+  "xa": "الحامل الواعية البالغة هي من توقّع على الموافقة (consent) بنفسها."
+ },
+ "15911": {
+  "x": "Saying light smoking improves the baby's condition is false and shows a need for more teaching; any smoking can harm the fetus (e.g., low birth weight).",
+  "xa": "قولها إن التدخين الخفيف يفيد الجنين خطأ ويحتاج تثقيف إضافي."
+ },
+ "15912": {
+  "x": "Lithotripsy (shock wave therapy) is contraindicated in pregnancy, so the procedure should be stopped and the provider notified to choose an alternative.",
+  "xa": "تفتيت الحصى (lithotripsy) ممنوع في الحمل، فنوقف الإجراء."
+ },
+ "15914": {
+  "x": "Pregnant women should avoid raw or undercooked meat, unpasteurized dairy (Listeria, Toxoplasma) and high-mercury fish; fruits and cooked vegetables are encouraged.",
+  "xa": "تتجنب الحامل اللحم النيء والحليب غير المبستر والسمك عالي الزئبق (mercury).",
+  "q": "Which food should a pregnant woman avoid?"
+ },
+ "15915": {
+  "x": "Goodell sign is softening of the cervix; Chadwick is bluish discoloration of the cervix/vagina and Hegar is softening of the lower uterine segment.",
+  "xa": "ليونة عنق الرحم = علامة Goodell."
+ },
+ "15916": {
+  "x": "A conscious, competent adult woman signs her own consent for cesarean section; the physician obtains it and the nurse witnesses.",
+  "xa": "المريضة نفسها توقّع على موافقة العملية القيصرية."
+ },
+ "15917": {
+  "x": "Smoking causes vasoconstriction and reduced placental perfusion, leading to fetal growth restriction and low birth weight.",
+  "xa": "التدخين في الحمل يسبب نقص وزن المولود (low birth weight)."
+ },
+ "15918": {
+  "x": "Seizures added to hypertension and proteinuria indicate eclampsia.",
+  "xa": "ضغط + بروتين + تشنجات = eclampsia."
+ },
+ "15919": {
+  "x": "Amniotomy can allow the umbilical cord to slip down ahead of the presenting part (cord prolapse), compressing it and causing sudden FHR decelerations.",
+  "xa": "هبوط نبض الجنين بعد تمزيق الأغشية (amniotomy) يدل على هبوط الحبل السري (cord prolapse)."
+ },
+ "15920": {
+  "x": "Cocaine causes intense vasoconstriction and hypertension, which commonly leads to placental abruption.",
+  "xa": "الكوكايين في الحمل يسبب انفصال المشيمة (placental abruption)."
+ },
+ "15921": {
+  "x": "Pregnancy tests detect human chorionic gonadotropin (hCG), produced by the trophoblast soon after implantation.",
+  "xa": "هرمون الحمل اللي تكشفه التحاليل هو hCG."
+ },
+ "15922": {
+  "x": "The nurse remains non-judgmental, follows health policy (sex-selective abortion is not permitted) and offers counseling, without breaching confidentiality or forcing a decision.",
+  "xa": "الممرضة تتبع سياسة النظام الصحي وتقدم استشارة بدون إفشاء السر."
+ },
+ "15924": {
+  "x": "BMI is about 17.1 (underweight), and 1800 kcal/day is below pregnancy needs, so the diagnosis is imbalanced nutrition: less than body requirements.",
+  "xa": "مؤشر كتلتها ١٧ (نحيفة) و١٨٠٠ سعرة قليلة للحمل = تغذية أقل من احتياج الجسم."
+ },
+ "15925": {
+  "x": "With a BMI around 17 (underweight) and an intake below pregnancy requirements, she has a nutritional imbalance needing intervention.",
+  "xa": "وزنها قليل (BMI ~17) وسعراتها أقل من احتياج الحمل = خلل في التغذية."
+ },
+ "15926": {
+  "x": "With a history of preterm birth, intercourse is usually avoided in the third trimester because orgasm, nipple stimulation and semen prostaglandins can trigger contractions.",
+  "xa": "مع تاريخ ولادة مبكرة يُمنع الجماع في الثلث الأخير لأنه قد يحفز الانقباضات."
+ },
+ "15927": {
+  "x": "High blood pressure without proteinuria after 20 weeks is gestational hypertension; preeclampsia requires proteinuria or end-organ signs.",
+  "xa": "ضغط مرتفع بدون بروتين في البول بعد ٢٠ أسبوع = gestational hypertension."
+ },
+ "15928": {
+  "x": "Active management of the third stage (uterotonic such as oxytocin, controlled cord traction, uterine massage) is the most effective way to prevent postpartum hemorrhage.",
+  "xa": "أفضل وقاية من نزيف ما بعد الولادة هي الإدارة النشطة للمرحلة الثالثة (active management)."
+ },
+ "15929": {
+  "x": "Sexual activity is generally safe after the first trimester unless contraindicated; with a preterm labor history she should avoid it if contractions, bleeding or later-pregnancy risk occur.",
+  "xa": "الجماع آمن غالباً بعد الثلث الأول إلا إذا وُجد مانع طبي."
+ },
+ "15930": {
+  "x": "Active genital herpes lesions at labor require cesarean section to prevent neonatal herpes transmission through the birth canal.",
+  "xa": "وجود قرح هربس تناسلي نشطة وقت الولادة = ولادة قيصرية."
+ },
+ "15933": {
+  "x": "Maternal hyperglycemia causes fetal hyperinsulinemia and excessive growth, so macrosomia is the classic complication.",
+  "xa": "سكر الحمل يسبب كبر حجم الجنين (macrosomia)."
+ },
+ "15934": {
+  "x": "Magnesium sulfate is a CNS depressant given mainly to prevent and control seizures; it is not primarily an antihypertensive.",
+  "xa": "المغنيسيوم سلفات يُعطى لمنع التشنجات (prevent convulsions)."
+ },
+ "15935": {
+  "x": "Gestational diabetes raises fetal insulin levels and growth, increasing the risk of a large (macrosomic) baby and shoulder dystocia.",
+  "xa": "سكر الحمل يزيد خطر ولادة طفل كبير الحجم (macrosomia).",
+  "o": [
+   "Delivering a large baby",
+   "Delivering a small baby",
+   "Preterm labor only",
+   "Decreased fetal movement"
+  ]
+ },
+ "15936": {
+  "x": "Gestational diabetes usually resolves after delivery, so stating she will not need insulin forever shows understanding; a large baby is a risk, not a certainty, and stopping exercise or food is wrong.",
+  "xa": "سكر الحمل غالباً يختفي بعد الولادة، فلن تحتاج الأنسولين للأبد.",
+  "a": 2
+ },
+ "15937": {
+  "x": "During a seizure the priority is airway and oxygenation (side-lying, suction, oxygen), followed by magnesium sulfate and BP control.",
+  "xa": "عند التشنج الأولوية مجرى الهواء والأكسجين (oxygenation)."
+ },
+ "15938": {
+  "x": "Gestational hypertension can progress to preeclampsia and eclampsia, so the woman is monitored for seizures and related warning signs.",
+  "xa": "ارتفاع ضغط الحمل قد يتطور لتشنجات (seizures) فنراقبها."
+ },
+ "15939": {
+  "x": "Pregnancy increases cardiac workload, so a woman with heart disease needs more frequent prenatal visits to detect decompensation early; strict bed rest, vigorous exercise and fluid restriction are not appropriate.",
+  "xa": "الحامل مريضة القلب تحتاج زيارات متابعة أكثر (more frequent prenatal visits)."
+ },
+ "15940": {
+  "x": "Women with heart disease should balance adequate rest periods with light activity to limit cardiac strain while avoiding the risks of immobility such as thrombosis.",
+  "xa": "مريضة القلب الحامل تحتاج توازن بين الراحة والنشاط الخفيف."
+ },
+ "15941": {
+  "x": "With a history of preterm labor, sexual activity in the third trimester should be avoided because it can stimulate uterine contractions.",
+  "xa": "مع تاريخ ولادة مبكرة تتجنب الجماع في الثلث الأخير."
+ },
+ "15942": {
+  "x": "Small, frequent, low-fat, dry carbohydrate meals reduce nausea and vomiting; large or high-fat meals and fasting worsen symptoms.",
+  "xa": "مع القيء الشديد في الحمل ننصح بوجبات صغيرة ومتكررة."
+ },
+ "15943": {
+  "x": "Small, frequent meals help control nausea; fluids are best taken between meals rather than with them, and carbohydrates are usually well tolerated.",
+  "xa": "وجبات صغيرة ومتكررة وتشرب السوائل بين الوجبات."
+ },
+ "15944": {
+  "x": "Hyperemesis gravidarum causes dehydration and electrolyte loss, so management is IV fluids as needed and then gradual small, frequent meals.",
+  "xa": "القيء الشديد (hyperemesis gravidarum) يحتاج سوائل وريدية ووجبات صغيرة متكررة."
+ },
+ "15945": {
+  "x": "Small, frequent meals are the best dietary advice for hyperemesis gravidarum; large or high-fat meals and fasting increase nausea.",
+  "xa": "النصيحة: وجبات صغيرة ومتكررة (small frequent meals)."
+ },
+ "15946": {
+  "x": "Hypertension and proteinuria with seizures define eclampsia.",
+  "xa": "ضغط + بروتين + تشنجات = eclampsia."
+ },
+ "15947": {
+  "x": "Iron-deficiency anemia in pregnancy is associated with preterm birth, fetal growth restriction and low birth weight.",
+  "xa": "فقر الدم بنقص الحديد في الحمل يسبب ولادة مبكرة وضعف نمو الجنين."
+ },
+ "15948": {
+  "x": "Home care for mild preeclampsia includes regular weight and BP monitoring and reporting sudden gain, headache or visual changes; follow-up is essential.",
+  "xa": "مع تسمم الحمل الخفيف تراقب الوزن والضغط وتبلغ عن أي تغيرات."
+ },
+ "15949": {
+  "x": "Headache and blurred vision signal worsening (severe) preeclampsia and possible impending eclampsia, so the provider must be notified immediately.",
+  "xa": "الصداع وزغللة النظر مع تسمم الحمل = نبلغ الطبيب فوراً."
+ },
+ "15950": {
+  "x": "Ginger is a safe, effective remedy for mild nausea in pregnancy; spicy and citrus foods may worsen symptoms.",
+  "xa": "الزنجبيل (ginger) يخفف غثيان الحمل."
+ },
+ "15952": {
+  "x": "For a normal pre-pregnancy BMI, recommended weight gain is about 11.5–16 kg (25–35 lb).",
+  "xa": "زيادة الوزن المناسبة لحامل وزنها طبيعي ١١–١٦ كجم."
+ },
+ "15953": {
+  "x": "Bleeding with an open (dilating) cervix means pregnancy loss cannot be prevented: inevitable abortion; threatened abortion has a closed cervix.",
+  "xa": "نزيف مع عنق رحم مفتوح = إجهاض حتمي (inevitable abortion)."
+ },
+ "15954": {
+  "x": "Pica displaces nutritious food and may introduce toxins, leading to nutritional deficiencies (especially iron) and pregnancy complications.",
+  "xa": "الـ Pica يسبب نقص تغذية ومضاعفات في الحمل."
+ },
+ "15955": {
+  "x": "Placenta previa at home requires reduced activity/pelvic rest and no vaginal examinations or intercourse, which could provoke bleeding.",
+  "xa": "مع المشيمة المنزاحة: راحة وتجنب الفحص المهبلي."
+ },
+ "15956": {
+  "x": "In concealed abruption blood collects behind the placenta, making the uterus rigid and board-like even without visible bleeding; maternal BP may fall late.",
+  "xa": "في انفصال المشيمة الداخلي يصبح البطن صلباً (rigid abdomen) كعلامة للنزيف الداخلي."
+ },
+ "15957": {
+  "x": "Preeclampsia and prior postpartum hemorrhage both raise PPH risk, so the nurse prepares for active management of the third stage and close postpartum monitoring.",
+  "xa": "مع تاريخ نزيف بعد الولادة نجهز للإدارة النشطة ومراقبة دقيقة بعد الولادة."
+ },
+ "15958": {
+  "x": "Magnesium sulfate is the drug of choice to prevent eclamptic seizures; oxytocin and methylergonovine are uterotonics and terbutaline is a tocolytic.",
+  "xa": "دواء منع التشنجات في تسمم الحمل هو magnesium sulfate.",
+  "o": [
+   "Oxytocin",
+   "Methylergonovine",
+   "Terbutaline",
+   "Magnesium sulfate"
+  ]
+ },
+ "15959": {
+  "x": "Magnesium toxicity causes loss of deep tendon reflexes and respiratory depression, so DTRs and respiratory rate (plus urine output) are priority checks.",
+  "xa": "مع المغنيسيوم سلفات نراقب ردود الأوتار (DTR) ومعدل التنفس."
+ }
+}
