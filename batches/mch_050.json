@@ -1,0 +1,352 @@
+{
+ "19555": {
+  "x": "Used needles must never be recapped because recapping is a leading cause of needlestick injuries; they go directly into a sharps container without bending or reuse.",
+  "xa": "لا تُعاد تغطية الإبرة المستعملة، تُرمى مباشرة في sharps container."
+ },
+ "19557": {
+  "x": "An unidentified person trying to remove a baby is a possible infant abduction, so the nurse immediately activates the infant-abduction code and calls security; ignoring or delaying puts the baby at risk.",
+  "xa": "محاولة خطف رضيع: فعّلي كود الأمن واتصلي بالأمن فوراً."
+ },
+ "19558": {
+  "x": "An open, therapeutic invitation to talk lets the grieving nurse express her feelings; transferring, dismissing, or sedating blocks communication.",
+  "xa": "أفضل رد هو تشجيعها على التعبير عن مشاعرها (Go on, tell me)."
+ },
+ "19559": {
+  "x": "After a pediatric death, colleagues best support the nurse by allowing her to express her feelings, which helps healthy grieving; dismissing it as 'part of the job' or telling her to leave avoids the emotions.",
+  "xa": "الدعم الأفضل: اسمحي لها تعبّر عن مشاعرها."
+ },
+ "19560": {
+  "x": "A tepid sponge bath cools the child through evaporation and conduction, so its purpose is to lower fever, not to warm, prevent infection, or improve appetite.",
+  "xa": "الحمام الفاتر (tepid bath) لخفض الحرارة."
+ },
+ "19562": {
+  "x": "RSV spreads by direct contact with secretions and contaminated surfaces, so Contact precautions with gown and gloves are required; an N95 or sterile gown is not needed.",
+  "xa": "RSV يحتاج Contact precautions: جاون وقفازات."
+ },
+ "19563": {
+  "x": "Folic acid 400–800 mcg daily, started before conception, significantly lowers the risk of neural tube defects like spina bifida and anencephaly.",
+  "xa": "حمض الفوليك (Folic acid) 400–800 mcg يومياً يمنع عيوب الأنبوب العصبي."
+ },
+ "19564": {
+  "x": "A nurse experiencing work-related stress and anxiety needs supportive counseling first; reporting, ignoring, or abruptly transferring her does not address the problem.",
+  "xa": "الممرضة المتوترة تحتاج إرشاد ودعم نفسي (Counseling)."
+ },
+ "19565": {
+  "x": "Incidence is the rate of new cases in a population over a period, so data showing more new cases among children reflect a higher incidence rate.",
+  "xa": "الحالات الجديدة خلال فترة = Incidence rate."
+ },
+ "19566": {
+  "x": "Fractures at different stages of healing are a classic sign of physical abuse, and nurses are mandated reporters who must report suspicion to the authorities without waiting for proof.",
+  "xa": "كسور قديمة وجديدة معاً = اشتباه إساءة، بلّغي الجهات المختصة فوراً."
+ },
+ "19568": {
+  "x": "Suspected child abuse must be reported to the proper authorities; nurses are legally required to report suspicion and do not need confirmation or the parents' agreement.",
+  "xa": "عند الاشتباه بإساءة الطفل: التبليغ للجهات المختصة هو الأولوية."
+ },
+ "19569": {
+  "x": "The legal and priority duty when abuse is suspected is to report it to the appropriate authorities; documentation and photos support the report but do not replace it, and the family should not be warned.",
+  "xa": "الأولوية عند الشك بالإساءة: التبليغ (Report)."
+ },
+ "19570": {
+  "x": "When interviewing a possibly abused child, the nurse builds trust and speaks calmly in a private, non-threatening way; confronting parents or questioning siblings can endanger the child.",
+  "xa": "تكلمي مع الطفل بهدوء وابني الثقة، لا تواجهي الأهل."
+ },
+ "19571": {
+  "x": "Teaching an adolescent to manage insulin independently builds self-care ability and control over their own health, which is empowerment.",
+  "xa": "تعليم المراهق الاعتماد على نفسه بالإنسولين = Empowerment.",
+  "q": "A nurse teaches a 13-year-old adolescent with diabetes how to self-administer insulin safely and independently. Which concept is being promoted?"
+ },
+ "19573": {
+  "x": "Teaching measures that protect the infant from harm is doing good for the patient, which is beneficence; 'safety' is a goal, not an ethical principle.",
+  "xa": "عمل الخير وحماية الرضيع = Beneficence."
+ },
+ "19574": {
+  "x": "Showing the skill and having parents perform it repeatedly is demonstration with return demonstration, the best method for psychomotor skills like injections.",
+  "xa": "تعليم المهارة العملية بالتطبيق = Demonstration."
+ },
+ "19575": {
+  "x": "A child's photo is protected health information, so written consent from the parent or legal guardian is required before posting; physician permission or blurring the face is not enough.",
+  "xa": "قبل نشر صورة الطفل لازم موافقة الوالدين (parental consent)."
+ },
+ "19576": {
+  "x": "Infants should always be placed on their back to sleep (Back to Sleep), since prone and side positions increase SIDS risk.",
+  "xa": "الرضيع ينام على ظهره لتقليل خطر SIDS."
+ },
+ "19577": {
+  "x": "A grieving parent who feels guilty needs a chance to express those feelings; ignoring, changing the topic, or giving advice blocks therapeutic communication.",
+  "xa": "الأهل الحزينين: اسمحي لهم بالتعبير عن مشاعرهم."
+ },
+ "19578": {
+  "x": "Avoiding environmental triggers (dust, smoke, pet dander, mold) reduces asthma attacks; controllers must not be stopped when symptoms improve and antibiotics do not treat asthma.",
+  "xa": "تقليل المهيّجات والمسببات (triggers) يقلل نوبات الربو."
+ },
+ "19579": {
+  "x": "Disorganized speech, silly inappropriate laughter, and regressed childlike behavior are typical of hebephrenic (disorganized) schizophrenia.",
+  "xa": "الكلام المشوش والضحك السخيف والسلوك الطفولي = Hebephrenic schizophrenia."
+ },
+ "19581": {
+  "x": "RSV is spread by contact with secretions, so the child is placed in a private room (or cohorted) with Contact precautions; negative pressure is for airborne diseases and protective isolation is for immunocompromised patients.",
+  "xa": "مريض RSV: غرفة خاصة مع Contact precautions.",
+  "o": [
+   "Positive pressure room",
+   "Negative pressure room",
+   "Private room with contact precautions",
+   "Protective isolation"
+  ]
+ },
+ "19582": {
+  "x": "The Barlow test adducts the hip while pushing backward to see if it dislocates; Ortolani uses abduction to reduce a dislocated hip.",
+  "xa": "Barlow = adduction (يخلع الورك)، Ortolani = abduction."
+ },
+ "19583": {
+  "x": "A tuft of hair, dimple, or birthmark over the lower spine is a skin marker of an underlying occult spinal dysraphism such as spina bifida occulta.",
+  "xa": "خصلة شعر أسفل الظهر علامة على spina bifida occulta."
+ },
+ "19584": {
+  "x": "The knee-chest (or squatting) position increases systemic vascular resistance, pushing more blood to the lungs and relieving a hypercyanotic 'tet' spell.",
+  "xa": "نوبة الزرقة في Tetralogy of Fallot: وضعية الركبة للصدر (knee-chest)."
+ },
+ "19585": {
+  "x": "Liquid iron can stain the teeth, so the child should take it through a straw and brush the teeth afterward; milk reduces absorption and dark stools are a normal effect.",
+  "xa": "الحديد السائل يصبغ الأسنان، لذلك نظّف الأسنان بعده."
+ },
+ "19586": {
+  "x": "A low-sodium diet limits fluid retention and edema in nephrotic syndrome; protein is kept normal rather than high.",
+  "xa": "متلازمة الكلوية (Nephrotic syndrome): قلّل الملح (low sodium)."
+ },
+ "19587": {
+  "x": "Fever with a rash starting on the face and spreading downward suggests measles (rubeola), which requires Airborne precautions.",
+  "xa": "طفح يبدأ بالوجه وينزل للأسفل = حصبة (Measles) تحتاج Airborne."
+ },
+ "19588": {
+  "x": "An accurate toddler weight is obtained undressed on a calibrated, zeroed infant scale; a standing scale with support or using the mother's weight gives inaccurate results.",
+  "xa": "الوزن الدقيق: الطفل بدون ملابس على ميزان أطفال مُصفّر."
+ },
+ "19589": {
+  "x": "Applying direct pressure after venipuncture stops bleeding and prevents a hematoma; heat or massage is not appropriate.",
+  "xa": "بعد سحب الدم: اضغطي على مكان السحب."
+ },
+ "19590": {
+  "x": "Burnout from excessive workload is best addressed by reducing working hours and workload to allow recovery; ignoring complaints or telling staff to accept it worsens burnout.",
+  "xa": "الإرهاق الوظيفي (Burnout): تقليل ساعات العمل.",
+  "a": 3,
+  "o": [
+   "Tell them to accept it",
+   "Discipline the staff who complain",
+   "Ignore the complaints",
+   "Reduce working hours"
+  ]
+ },
+ "19591": {
+  "x": "Rotavirus is transmitted by the fecal-oral route, so handwashing and proper diaper disposal are key to prevention.",
+  "xa": "الروتا فيروس ينتقل عن طريق البراز والفم (fecal-oral)."
+ },
+ "19592": {
+  "x": "Explanations for children and parents should be honest and simple: the vaccine is a small needle poke that protects against disease.",
+  "xa": "اشرحي التطعيم ببساطة وصدق: وخزة صغيرة تحمي من الأمراض."
+ },
+ "19594": {
+  "x": "Epiglottitis can cause sudden complete airway obstruction and is a medical emergency, so this child is assessed first.",
+  "xa": "التهاب لسان المزمار (Epiglottitis) طوارئ تنفسية، يُقيَّم أولاً."
+ },
+ "19597": {
+  "x": "Competing with parents for the child's affection signals over-involvement and crossed professional boundaries; the other questions do not assess boundaries.",
+  "xa": "منافسة الأهل على حب الطفل علامة تجاوز الحدود المهنية.",
+  "q": "A pediatric patient diagnosed with Sanjad-Sakati syndrome has been hospitalized for several weeks. The nurse states that a strong bond has developed between the nurse and the child, and that the child has become highly dependent on the nurse for comfort and support. Which question would best help assess whether the nurse is maintaining appropriate professional boundaries?"
+ },
+ "19599": {
+  "x": "Ultrasound uses sound waves to show organs and tissues, so it is used to evaluate structural congenital abnormalities without radiation.",
+  "xa": "الألتراساوند يُستخدم لتقييم التشوهات البنيوية (structural)."
+ },
+ "19600": {
+  "x": "Unexplained abdominal distension needs diagnostic workup such as imaging to identify the cause before treatment; giving medication blindly or discharging is unsafe.",
+  "xa": "انتفاخ البطن غير المفسر يحتاج فحوصات تصوير لمعرفة السبب."
+ },
+ "19602": {
+  "x": "Holliday-Segar: 100 mL/kg for the first 10 kg (1000) + 50 mL/kg for the next 10 kg (500) + 20 mL/kg for the remaining 5 kg (100) = 1600 mL/day.",
+  "xa": "طفل 25 kg يحتاج 1000+500+100 = 1600 mL/day.",
+  "o": [
+   "1000 mL/day",
+   "1250 mL/day",
+   "1600 mL/day",
+   "2000 mL/day"
+  ]
+ },
+ "19604": {
+  "x": "When a parent removes the child from the hospital against the physician's recommendation, it is Discharge Against Medical Advice (DAMA), and the parent signs a DAMA form.",
+  "xa": "خروج الطفل رغم رفض الطبيب = DAMA."
+ },
+ "19607": {
+  "x": "Clay (geophagia) binds minerals like potassium and iron, and the resulting electrolyte loss can disturb maternal and fetal acid-base balance more than ice, which is mainly water.",
+  "xa": "أكل الطين (Clay) يربط المعادن ويؤثر على توازن الحمض والقاعدة."
+ },
+ "19608": {
+  "x": "The mother's fear that her baby will be harmed by her disease is a fear of danger and threat, which is a safety and security need.",
+  "xa": "خوفها من أن يصاب طفلها بالمرض = حاجة الأمان (Safety and security).",
+  "a": 0
+ },
+ "19609": {
+  "x": "She is currently pregnant (G4: 2 births + 1 abortion + this pregnancy), with 1 term birth (38 weeks), 1 preterm (35 weeks), 1 abortion, and 2 living children: G4 T1 P1 A1 L2.",
+  "xa": "الحامل حالياً: G4 T1 P1 A1 L2."
+ },
+ "19610": {
+  "x": "Having mixed feelings, loving her children yet not wanting another pregnancy, is ambivalence, which is common in early pregnancy.",
+  "xa": "المشاعر المختلطة تجاه الحمل = Ambivalence."
+ },
+ "19611": {
+  "x": "A woman with normal pre-pregnancy BMI should gain about 11–16 kg; excessive gain raises the risk of gestational diabetes, macrosomia, and cesarean birth.",
+  "xa": "زيادة الوزن الطبيعية في الحمل حوالي 11–16 kg."
+ },
+ "19612": {
+  "x": "Planning to continue smoking without seeking help shows she has not understood the risks and needs more teaching; the other statements show correct understanding.",
+  "xa": "الاستمرار بالتدخين بدون استشارة يعني تحتاج تثقيف إضافي."
+ },
+ "19613": {
+  "x": "Her fears are best addressed first with empathy, active listening, and emotional support that build a therapeutic relationship; immediate psychiatric referral or teaching is not the first step.",
+  "xa": "الأولوية: التعاطف والإصغاء والدعم العاطفي."
+ },
+ "19615": {
+  "x": "The nurse addresses the anxiety with support and realistic reassurance, which also helps control blood pressure; promising a good outcome is false reassurance and sedatives are not first-line.",
+  "xa": "قدّمي دعم عاطفي وطمأنة واقعية لتقليل القلق."
+ },
+ "19616": {
+  "x": "Surfactant is given directly into the lungs through an endotracheal tube to reduce alveolar surface tension in preterm infants with RDS.",
+  "xa": "الـ Surfactant يُعطى عن طريق الأنبوب الحنجري (endotracheal)."
+ },
+ "19617": {
+  "x": "Retractions and falling saturation during weaning show the infant is not ready, so CPAP is resumed and continued; weaning stops for now and immediate ventilation is not needed.",
+  "xa": "إذا فشل الفطام من CPAP (retractions) ارجعي للـ CPAP."
+ },
+ "19619": {
+  "x": "Referring the mother for counseling is an intervention carried out during the action (in-home) phase of the visit, after assessment and before termination.",
+  "xa": "التحويل والتدخل أثناء الزيارة = مرحلة Action."
+ },
+ "19621": {
+  "x": "Following the same children repeatedly over 6 years to see how immunization relates to outcomes is a longitudinal correlational design; there is no manipulation, so it is not experimental.",
+  "xa": "متابعة نفس الأطفال لسنوات = Longitudinal study."
+ },
+ "19622": {
+  "x": "A written plan developed by the nurse with teachers and parents to manage a specific child's asthma at school is an individualized care (health) plan.",
+  "xa": "خطة خاصة لطفل الربو في المدرسة = Individualized Care Plan."
+ },
+ "19623": {
+  "x": "Speaking up for the child's needs and linking the family with healthcare providers reflects the advocate and referral role of the school nurse.",
+  "xa": "تنسيق الرعاية والتحويل للطفل = Advocate and referral agent."
+ },
+ "19624": {
+  "x": "Kyphosis is an exaggerated outward (posterior) curve of the thoracic spine; scoliosis is a lateral curve and lordosis an inward lumbar curve.",
+  "xa": "Kyphosis = تحدب زائد في الظهر العلوي (thoracic)."
+ },
+ "19625": {
+  "x": "Brittle, spoon-shaped, or ridged nails reflect deficiencies of protein, iron, and other nutrients and are a common sign of malnutrition; moist skin and white teeth are normal.",
+  "xa": "الأظافر الهشة (brittle nails) علامة سوء تغذية."
+ },
+ "19626": {
+  "x": "Childhood obesity prevention relies on health education about healthy diet and physical activity; medication and surgery are not preventive measures.",
+  "xa": "منع السمنة عند الأطفال: التثقيف عن الغذاء والرياضة."
+ },
+ "19627": {
+  "x": "Primary school children can understand and practice self-management skills like using inhalers, making them the best target for school-based asthma education.",
+  "xa": "أطفال المرحلة الابتدائية الأنسب لتثقيف الربو في المدرسة."
+ },
+ "19628": {
+  "x": "Rheumatic fever follows an untreated throat infection with Group A beta-hemolytic Streptococcus (S. pyogenes), which triggers an autoimmune reaction affecting the heart.",
+  "xa": "الحمى الروماتيزمية سببها Group A beta-hemolytic Streptococcus."
+ },
+ "19629": {
+  "x": "During an acute asthma attack the priority is a rescue bronchodilator (e.g., salbutamol) to open the airways; antibiotics have no role.",
+  "xa": "نوبة الربو: موسع شعب سريع (bronchodilator) أولاً."
+ },
+ "19631": {
+  "x": "Failure to gain weight needs assessment of diet, lifestyle, and activity together with parent education, with referral if needed; ignoring it or admitting immediately is inappropriate.",
+  "xa": "عدم زيادة الوزن: قيّمي نمط الحياة وثقّفي الأهل."
+ },
+ "19632": {
+  "x": "Identifying the child's unmet health need and connecting the family to a healthcare facility demonstrates the advocacy and referral role.",
+  "xa": "اكتشاف المشكلة وتحويل الطفل = Advocacy and referral."
+ },
+ "19633": {
+  "x": "Reaching out to the Ministry of Health to obtain programs for a whole group of students reflects community advocacy, speaking for the population's needs.",
+  "xa": "التواصل مع وزارة الصحة لبرامج للطلاب = Community advocate."
+ },
+ "19634": {
+  "x": "Scoliosis is a lateral (sideways) deviation of the spine, often with rotation, screened in school by the forward-bend test.",
+  "xa": "Scoliosis = انحراف جانبي في العمود الفقري."
+ },
+ "19635": {
+  "x": "Treating an existing disease episode promptly to limit its effects is secondary prevention; primary prevents disease onset and tertiary focuses on rehabilitation.",
+  "xa": "علاج نوبة الربو = وقاية ثانوية (Secondary prevention)."
+ },
+ "19636": {
+  "x": "Giving a nebulized bronchodilator for an acute asthma attack is an emergency intervention to relieve bronchospasm.",
+  "xa": "النيبولايزر لنوبة الربو تدخل طارئ (Emergency)."
+ },
+ "19638": {
+  "x": "Wiping front to back keeps fecal bacteria such as E. coli away from the urethra, the key preventive teaching for girls; regular voiding and fluids also help.",
+  "xa": "المسح من الأمام للخلف يمنع تكرار التهاب المسالك عند البنات."
+ },
+ "19639": {
+  "x": "Rheumatic fever classically causes migratory polyarthritis and carditis (major Jones criteria) after a group A strep infection.",
+  "xa": "الحمى الروماتيزمية: ألم المفاصل والتهاب القلب (carditis)."
+ },
+ "19640": {
+  "x": "A finding reported by a student must be verified by the nurse, so the nurse first reassesses the child personally before notifying the physician.",
+  "xa": "الممرضة تعيد تقييم الطفل بنفسها قبل أي إجراء."
+ },
+ "19641": {
+  "x": "The study examines the relationship between measles vaccination and reduced transmission without manipulating variables, which is a correlational design.",
+  "xa": "دراسة العلاقة بين التطعيم وقلة العدوى = Correlational study.",
+  "q": "A study conducted in Saudi Arabia examined measles vaccination among children aged 1–6 years and its effect on reducing the level of infection transmission in Saudi Arabia. What type of study is this?"
+ },
+ "19642": {
+  "x": "Measuring the same children at 1 and 6 years to study the relationship between vaccination and disease decline is a longitudinal correlational study.",
+  "xa": "قياس نفس الأطفال في وقتين مختلفين = Longitudinal study."
+ },
+ "19643": {
+  "x": "If the disease is more common in under-5s with the same duration, more new cases occur in that group, so the incidence rate is higher in younger children.",
+  "xa": "المرض أكثر عند الأصغر مع نفس المدة = Incidence أعلى عندهم."
+ },
+ "19644": {
+  "x": "Children with ADHD do best with predictable routines, short clear one-step instructions, and planned movement breaks; punishment or forced stillness worsens behavior.",
+  "xa": "طفل ADHD يحتاج روتين ثابت وتعليمات قصيرة وفترات حركة.",
+  "o": [
+   "Provide predictable routines, clear and concise one-step instructions, and planned movement breaks",
+   "Implement punitive measures for any physical restlessness",
+   "Demand prolonged periods of complete physical stillness",
+   "Eliminate all physical education and recess periods"
+  ]
+ },
+ "19646": {
+  "x": "The girl is being yelled at and pressured while physically compromised, so her most urgent need among the options is safety and security; physiological needs are addressed together with protection.",
+  "xa": "الحاجة الأهم هنا هي الأمان (Safety and security)."
+ },
+ "19647": {
+  "x": "Intense fear of weight gain with food refusal and low weight is anorexia nervosa; bulimia involves binge eating followed by purging.",
+  "xa": "الخوف من السمنة ورفض الأكل = Anorexia nervosa."
+ },
+ "19648": {
+  "x": "Amenorrhea usually reflects anovulation, so no ovum is released in those cycles.",
+  "xa": "انقطاع الدورة (Amenorrhea) يعني غالباً عدم وجود إباضة، صفر بويضات."
+ },
+ "19649": {
+  "x": "Weight-loss injections are not suitable for a teenager without medical supervision, and vomiting is a side effect, so she should stop them and see her healthcare provider.",
+  "xa": "إبر التنحيف غير مناسبة لعمرها بدون إشراف طبي، توقفي عنها."
+ },
+ "19650": {
+  "x": "Right lower quadrant pain with rebound tenderness indicates peritoneal irritation from appendicitis; cholecystitis and pancreatitis cause upper abdominal pain.",
+  "xa": "ألم أسفل البطن الأيمن مع rebound tenderness = الزائدة (Appendicitis)."
+ },
+ "19651": {
+  "x": "Recurrent binge eating followed by self-induced vomiting (purging) is bulimia nervosa; binge eating disorder has no compensatory purging.",
+  "xa": "الأكل بشراهة ثم التقيؤ المتعمد = Bulimia nervosa.",
+  "q": "A teenage girl reports episodes of eating excessive amounts of food followed by self-induced vomiting. What is the most likely diagnosis?"
+ },
+ "19652": {
+  "x": "Oral piercings carry a high risk of local infection, so the nurse first assesses the site for redness, swelling, or discharge before dental care.",
+  "xa": "مع ثقب الفم: قيّمي علامات العدوى أولاً."
+ },
+ "19653": {
+  "x": "Insisting on extreme thinness with a distorted body image despite normal weight is characteristic of an eating disorder such as anorexia nervosa.",
+  "xa": "الانشغال الزائد بالنحافة وصورة الجسم = اضطراب أكل (Eating disorder)."
+ }
+}

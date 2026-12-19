@@ -1,0 +1,329 @@
+{
+ "19343": {
+  "x": "Planned home visits to families in their community are the core of community health nursing; critical care, surgical and emergency nursing are hospital-based specialties.",
+  "xa": "الزيارات المنزلية للأسر هي تمريض صحة المجتمع (Community health nursing)."
+ },
+ "19344": {
+  "x": "Children with diabetes should have snacks, especially before physical activity, because exercise lowers blood glucose; skipping meals or cutting carbohydrates increases hypoglycemia risk.",
+  "xa": "أعطِ الطفل السكري وجبة خفيفة (snack) خاصة قبل النشاط البدني لمنع هبوط السكر."
+ },
+ "19345": {
+  "x": "A large, low-resource family with special-needs children benefits most from community support and home care services that keep the family together; hospitalization or institutional placement is not indicated.",
+  "xa": "الأولوية هي دعم المجتمع والرعاية المنزلية (home care) للأسرة محدودة الموارد."
+ },
+ "19346": {
+  "x": "Empowerment means giving the client knowledge and support so they can make their own informed choices; paternalism and coercion override the client's autonomy.",
+  "xa": "مساعدة الأم على اتخاذ قرارها بنفسها بعد التثقيف تسمى التمكين (Empowerment)."
+ },
+ "19347": {
+  "x": "After a SIDS loss, the priority is to allow and support the parents' grief; detailed explanations of causes or pregnancy advice are not appropriate at this time.",
+  "xa": "بعد وفاة الرضيع بـ SIDS الأولوية هي دعم الوالدين والسماح لهم بالحزن."
+ },
+ "19348": {
+  "x": "Sickle cell anemia is autosomal recessive, so two carrier parents have a 25% chance with each pregnancy of a child with the disease (50% carrier, 25% unaffected).",
+  "xa": "إذا كان الأبوان حاملين للأنيميا المنجلية فاحتمال إصابة الطفل 25%."
+ },
+ "19350": {
+  "x": "Occupational radiation exposure can damage sperm production and reduce male fertility, making it the most likely factor in this scenario.",
+  "xa": "التعرض للإشعاع (radiation) في العمل قد يضعف الحيوانات المنوية ويسبب تأخر الإنجاب."
+ },
+ "19351": {
+  "x": "Exercise uses glucose and can cause hypoglycemia, so a diabetic child should eat extra carbohydrates before activity rather than skip meals or take extra insulin.",
+  "xa": "قبل الرياضة يأكل الطفل السكري كربوهيدرات إضافية لمنع هبوط السكر."
+ },
+ "19354": {
+  "x": "The nurse's role is to support the family and educate them about the disorder so they can cope and make their own decisions; decisions should not be made for them.",
+  "xa": "دور الممرض هو الدعم والتثقيف (support and education) للأسرة."
+ },
+ "19355": {
+  "x": "After the loss of a child, the priority is emotional support and allowing the family to express their grief; avoiding the subject blocks healthy grieving.",
+  "xa": "عند وفاة طفل قدّم الدعم النفسي واسمح للأسرة بالتعبير عن حزنها."
+ },
+ "19356": {
+  "x": "Carbohydrates are the body's main and quickest source of energy, which active children need during a camping trip.",
+  "xa": "الكربوهيدرات (Carbohydrates) هي المصدر الرئيسي للطاقة."
+ },
+ "19357": {
+  "x": "Repeated ridicule and poor treatment by a parent cause a child to feel worthless, leading to low self-esteem.",
+  "xa": "السخرية المتكررة من الطفل تؤدي إلى تدني تقدير الذات (Low self-esteem)."
+ },
+ "19358": {
+  "q": "A frightened, crying child requires a blood draw (venipuncture). The nurse prepares to explain the procedure. How should the nurse explain it?",
+  "x": "Procedures should be explained directly to the child in simple, age-appropriate words (ideally with parents present) to reduce fear and gain cooperation.",
+  "xa": "اشرح الإجراء للطفل بكلمات تناسب عمره (age-appropriate)."
+ },
+ "19359": {
+  "x": "When breast milk is not taken, the standard substitute for a healthy term infant is cow's milk-based infant formula; soy formula is reserved for special cases such as galactosemia.",
+  "xa": "البديل المعتاد للرضاعة الطبيعية للرضيع السليم هو الحليب الصناعي المصنوع من حليب البقر (cow's milk-based formula)."
+ },
+ "19360": {
+  "x": "Effective vaccination coverage should cause measles cases to decline gradually over time as population immunity increases.",
+  "xa": "بعد التطعيم ضد الحصبة تنخفض نسبة الإصابة تدريجيًا."
+ },
+ "19361": {
+  "x": "Following the same children and measuring them at two different time points (age 1 and age 6) is a longitudinal design.",
+  "xa": "متابعة نفس المجموعة على فترات زمنية هي دراسة طولية (Longitudinal)."
+ },
+ "19362": {
+  "q": "A growth chart is reviewed during a child’s clinic visit. What is the primary purpose of the chart?",
+  "x": "Growth charts track a child's weight, height and head circumference over time to show whether growth is progressing appropriately; they do not record vaccines or measure IQ.",
+  "xa": "الغرض من منحنى النمو (growth chart) هو متابعة هل النمو يسير بشكل طبيعي."
+ },
+ "19363": {
+  "q": "A growth chart shows an infant born at 24 weeks' gestation weighing 1000 g. Which percentile is most likely indicated?",
+  "x": "The average weight at 24 weeks' gestation is roughly 600-700 g, so 1000 g plots near the upper end of the chart, around the 90th percentile.",
+  "xa": "وزن 1000 جرام عند 24 أسبوع حمل أعلى من المتوسط فيقع تقريبًا عند المئين 90 (90th percentile)."
+ },
+ "19364": {
+  "x": "Measurements between the 5th and 95th percentiles are within normal limits, so the 90th percentile indicates normal growth (the child is larger than 90% of peers).",
+  "xa": "المئين 90 يقع ضمن النطاق الطبيعي للنمو (بين 5 و95)."
+ },
+ "19366": {
+  "x": "A post-discharge home visit is mainly for follow-up care: checking recovery, reinforcing teaching and identifying problems early.",
+  "xa": "الزيارة المنزلية بعد الخروج من المستشفى هدفها المتابعة (Follow-up care)."
+ },
+ "19367": {
+  "x": "Separation anxiety is best reduced by increasing parental presence (e.g., rooming-in) and keeping caregivers consistent; isolation or limiting communication worsens it.",
+  "xa": "لتخفيف قلق الانفصال شجّع وجود الوالدين مع الطفل."
+ },
+ "19368": {
+  "x": "Maslow's hierarchy places physiological needs (food, hygiene) first, so the child's refusal to eat and poor hygiene must be addressed before love/belonging or esteem needs.",
+  "xa": "حسب ماسلو تأتي الاحتياجات الجسدية (Physiological) أولًا مثل الأكل والنظافة."
+ },
+ "19369": {
+  "x": "Turning the infant at least every 2 hours relieves pressure on the skin; massaging bony prominences and heating pads can damage tissue.",
+  "xa": "تغيير وضعية الرضيع كل ساعتين يمنع قرح الفراش."
+ },
+ "19370": {
+  "x": "Protest is the first stage of separation anxiety, marked by loud crying, screaming and calling for the parent; despair and detachment come later.",
+  "xa": "البكاء والصراخ ومناداة الأم هي مرحلة الاحتجاج (Protest)."
+ },
+ "19371": {
+  "x": "Minimal handling, a calm environment and keeping the head midline help prevent fluctuations in cerebral blood flow that cause intraventricular hemorrhage; Trendelenburg increases intracranial pressure.",
+  "xa": "تقليل لمس وإزعاج الخديج يقلل خطر نزيف الدماغ (IVH)."
+ },
+ "19372": {
+  "x": "Cryptorchidism is failure of one or both testes to descend into the scrotum.",
+  "xa": "عدم نزول الخصية يسمى Cryptorchidism."
+ },
+ "19373": {
+  "a": 0,
+  "x": "A congenital hydrocele in an infant is common and usually resolves on its own by about 12 months, so it is observed without intervention; surgery is considered only if it persists or is linked to a hernia.",
+  "xa": "القيلة المائية (Hydrocele) عند الرضيع غالبًا طبيعية وتختفي وحدها خلال السنة الأولى بدون تدخل."
+ },
+ "19374": {
+  "x": "Maternal health is prioritized because a healthy mother is essential for the survival and health of the fetus and child.",
+  "xa": "في رعاية الأم والطفل تُعطى الأولوية لصحة الأم لأن صحتها أساس صحة الطفل."
+ },
+ "19375": {
+  "x": "After BCG, a small papule then ulcer forms normally; the site should be left uncovered and clean, without rubbing, compresses or creams, to heal into a small scar.",
+  "xa": "بعد لقاح BCG لا تغطِّ مكان الإبرة واتركي القرحة الصغيرة تلتئم وحدها."
+ },
+ "19376": {
+  "x": "MMR is a live vaccine, so mild fever and sometimes a mild rash can appear about 7-12 days later; immediate severe fever, neck stiffness or frequent seizures are not expected.",
+  "xa": "بعد لقاح MMR قد تظهر حرارة خفيفة وطفح بسيط بعد 1-2 أسبوع."
+ },
+ "19377": {
+  "x": "Children with moderate intellectual disability can learn self-care and simple skills with training and support, though they usually need some supervision.",
+  "xa": "الطفل ذو الإعاقة الذهنية المتوسطة يستطيع تعلم العناية بنفسه مع الدعم."
+ },
+ "19378": {
+  "x": "The nurse should teach the family coping strategies and home management (medication adherence, warning signs of relapse) to support the child at home.",
+  "xa": "علّمي الأم طرق التعامل والإدارة المنزلية لطفل الفصام (schizophrenia)."
+ },
+ "19380": {
+  "x": "Fortified milk and fatty fish (e.g., salmon) are rich sources of vitamin D; rice, citrus and potatoes contain little or none.",
+  "xa": "أفضل مصادر فيتامين D هي الحليب المدعم والأسماك الدهنية."
+ },
+ "19382": {
+  "x": "Solid foods should be introduced at about 6 months, when the infant's gut and oral skills are ready and breast milk alone no longer meets iron needs.",
+  "xa": "يبدأ إدخال الطعام الصلب عند عمر 6 أشهر."
+ },
+ "19383": {
+  "x": "Respecting the family's religious and cultural practices is part of holistic care, so playing Quran is allowed as long as it does not interfere with treatment or hospital policy.",
+  "xa": "اسمح بتشغيل القرآن للطفل ما دام لا يتعارض مع العلاج أو سياسة المستشفى."
+ },
+ "19384": {
+  "a": 2,
+  "x": "In Rubin's maternal phases, letting-go is when the mother accepts separation from the infant and resumes her roles (e.g., returning to work and using daycare); taking-in and taking-hold occur in the first days.",
+  "xa": "تقبّل الأم الانفصال عن طفلها وإرساله للحضانة يكون في مرحلة Letting-go."
+ },
+ "19385": {
+  "x": "The first weaning foods are smooth purees such as iron-fortified cereal or vegetables; honey (botulism risk) and whole cow's milk are avoided before age 1.",
+  "xa": "أول طعام عند الفطام هو المهروس مثل السيريلاك المدعم بالحديد أو الخضار."
+ },
+ "19386": {
+  "x": "Weaning starts with pureed, mashed or strained foods that are easy to swallow; honey and whole cow's milk are not given before 12 months, and eggs come later.",
+  "xa": "ابدئي الفطام بالأطعمة المهروسة أو المصفّاة (pureed)."
+ },
+ "19387": {
+  "x": "Infants should start with soft, semi-solid foods (purees) before progressing to more textured and solid foods.",
+  "xa": "أول طعام للرضيع يكون طريًا شبه صلب (semi-solid)."
+ },
+ "19388": {
+  "x": "Chickenpox remains contagious until all lesions have crusted over, usually about 5-7 days after the rash starts.",
+  "xa": "طفل الجديري (chickenpox) غير معدٍ عندما تجف كل الحبوب وتتقشر (crusted)."
+ },
+ "19389": {
+  "x": "Among the options, diabetes (especially type 2) is the one associated with overweight in children; high activity and low appetite would lower weight.",
+  "xa": "من بين الخيارات، السكري (خاصة النوع الثاني) مرتبط بزيادة الوزن عند الأطفال."
+ },
+ "19390": {
+  "x": "Acute glomerulonephritis causes fluid retention and hypertension, which can lead to encephalopathy or heart failure, so frequent BP checks detect it early.",
+  "xa": "في التهاب كبيبات الكلى (AGN) نقيس الضغط كثيرًا لاكتشاف ارتفاعه مبكرًا."
+ },
+ "19392": {
+  "x": "Therapeutic listening uses eye contact, nodding and open-ended invitations to share feelings; false reassurance, changing the subject or advising block communication.",
+  "xa": "الإنصات العلاجي: تواصل بالعين وإيماءة وسؤال مفتوح مثل: حدثيني أكثر عن شعورك."
+ },
+ "19393": {
+  "a": 0,
+  "q": "A mother brings her 5-month-old infant for a well-child visit. The nurse reviews growth charts. What is the expected average monthly weight gain for an infant during the first 5 months?",
+  "x": "Infants gain about 680 g (1.5 lb) per month during the first 5-6 months, doubling birth weight by about 5 months.",
+  "xa": "يزيد وزن الرضيع حوالي 680 جرام شهريًا في أول 5 أشهر."
+ },
+ "19395": {
+  "x": "In the Saudi schedule, the 6-month visit includes the DTaP-containing (hexavalent) vaccine; MMR and varicella are given at 12 months or later and BCG at birth.",
+  "xa": "عند عمر 6 أشهر يُعطى لقاح DTaP (ضمن السداسي)."
+ },
+ "19396": {
+  "x": "MMR stands for measles, mumps and rubella, a combined live attenuated vaccine.",
+  "xa": "MMR = الحصبة والنكاف والحصبة الألمانية."
+ },
+ "19397": {
+  "x": "The varicella vaccine protects against chickenpox, which is caused by the varicella-zoster virus.",
+  "xa": "لقاح الجديري المائي هو Varicella vaccine."
+ },
+ "19399": {
+  "x": "Assessment comes first: checking the temperature and hydration status guides further care before giving drugs or ordering tests.",
+  "xa": "أول خطوة هي التقييم: قياس الحرارة وتقييم الترطيب."
+ },
+ "19400": {
+  "x": "Adding extra powder makes concentrated formula that can cause dehydration and kidney strain, so this statement needs correction; the others are correct practices.",
+  "xa": "إضافة بودرة زيادة للحليب خطأ وتسبب جفافًا وإجهادًا للكلى."
+ },
+ "19402": {
+  "x": "Fever, local pain and poor appetite are common mild reactions to DPT and are managed with paracetamol as prescribed; they are not a reason to stop vaccines or give antibiotics.",
+  "xa": "الحرارة والألم بعد لقاح DPT أعراض بسيطة تُعالج بالباراسيتامول."
+ },
+ "19403": {
+  "x": "Rheumatic fever follows group A streptococcal throat infection, so the nurse should ask about recent tonsillitis/sore throat 2-4 weeks earlier.",
+  "xa": "الحمى الروماتيزمية تأتي بعد التهاب اللوزتين البكتيري (Strep throat)، فاسألي عنه."
+ },
+ "19404": {
+  "x": "A familiar object such as a favorite toy gives the child comfort and security when the parent cannot be present.",
+  "xa": "إحضار لعبة الطفل المفضلة يخفف قلق الانفصال عند غياب الأم."
+ },
+ "19405": {
+  "x": "The mother's rejection of the newborn threatens bonding, so the nurse should counsel the mother and family and support attachment rather than dismiss her feelings.",
+  "xa": "عند رفض الأم لمولودتها، قدّم الإرشاد للأم والأسرة لدعم الترابط."
+ },
+ "19406": {
+  "x": "Folic acid deficiency in early pregnancy greatly increases the risk of neural tube defects such as spina bifida and anencephaly.",
+  "xa": "نقص حمض الفوليك (folic acid) يسبب عيوب الأنبوب العصبي (Neural tube defects)."
+ },
+ "19409": {
+  "x": "Focusing on strengths and providing stimulation helps the child reach maximum potential; institutionalization or comparisons are harmful.",
+  "xa": "ركّزي على نقاط قوة الطفل ووفري له التحفيز."
+ },
+ "19410": {
+  "x": "Giving oxygen when needed prevents hypoxia, which triggers sickling; fluids should be increased, not restricted, and vaccines are essential.",
+  "xa": "تجنب نقص الأكسجين بإعطاء O2 عند الحاجة يمنع نوبات الأنيميا المنجلية."
+ },
+ "19411": {
+  "x": "Folic acid supplementation before and during early pregnancy reduces recurrence of neural tube defects like spina bifida (a higher dose is used after a previous affected child).",
+  "xa": "بعد طفل مصاب بـ spina bifida يُنصح بحمض الفوليك في الحمل القادم."
+ },
+ "19412": {
+  "x": "Maternal hypertension can cause placental insufficiency, so the newborn should be monitored for complications such as low birth weight, prematurity and hypoglycemia.",
+  "xa": "ضغط الأم المرتفع يستلزم مراقبة المولود لمضاعفاته."
+ },
+ "19413": {
+  "x": "In the denial phase of grief, staying with the mother and offering quiet emotional support is most therapeutic; leaving her or starting paperwork is inappropriate.",
+  "xa": "ابقَ مع الأم وقدّم الدعم النفسي عند صدمة وفاة طفلها."
+ },
+ "19415": {
+  "x": "Teaching the mother glucose monitoring and diabetes management (and coordinating with the school) reduces anxiety and keeps the child safe at school.",
+  "xa": "علّمي الأم قياس السكر والتعامل معه لتطمئن على طفلها في المدرسة."
+ },
+ "19416": {
+  "x": "Emotional support helps the mother cope with the shock and fear of her child's cancer diagnosis.",
+  "xa": "قدّمي الدعم النفسي للأم القلقة بعد تشخيص طفلها بالسرطان."
+ },
+ "19417": {
+  "x": "Anxiety often comes from uncertainty, so giving clear information about the child's condition helps relieve it; telling her to calm down is dismissive.",
+  "xa": "تقديم المعلومات عن حالة الطفل يخفف قلق الأم."
+ },
+ "19418": {
+  "x": "In moderate sedation the child still responds purposefully to verbal commands with stable breathing; responding only to painful stimuli indicates deep sedation, so that statement needs correction.",
+  "xa": "في التخدير المتوسط يستجيب الطفل للأوامر الكلامية، أما الاستجابة للألم فقط فهي تخدير عميق."
+ },
+ "19419": {
+  "x": "Keeping the baby's head elevated and burping after feeds reduces regurgitation; stopping breastfeeding or giving water is not appropriate.",
+  "xa": "ارفعي رأس الرضيع بعد الرضاعة لتقليل الترجيع."
+ },
+ "19420": {
+  "x": "Hyperthyroidism increases metabolism, causing hyperactivity, irritability and poor weight gain; constipation and lethargy suggest hypothyroidism.",
+  "xa": "فرط الغدة (hyperthyroidism) عند الرضيع: نشاط زائد ونقص وزن."
+ },
+ "19421": {
+  "x": "Infants have a shorter, wider and more horizontal eustachian tube, allowing nasopharyngeal secretions to reach the middle ear easily.",
+  "xa": "قناة استاكيوس عند الرضيع قصيرة وعريضة وأفقية، لذلك يكثر التهاب الأذن الوسطى."
+ },
+ "19422": {
+  "x": "Baby blues cause tearfulness and mood swings in the first days to 2 weeks after birth while the mother can still care for her baby; depression and psychosis are more severe and impair function.",
+  "xa": "البكاء والتقلبات في الأيام الأولى بعد الولادة مع القدرة على رعاية الطفل هي Baby blues."
+ },
+ "19423": {
+  "x": "Placing the baby on the back on a firm surface without pillows, blankets or loose objects reduces SIDS risk; prone sleeping and bed-sharing increase it.",
+  "xa": "للوقاية من SIDS: نوم الرضيع على ظهره بدون أغراض مرتخية."
+ },
+ "19424": {
+  "x": "Liquid iron can stain teeth, so it should be given through a straw or dropper and the teeth brushed afterward; milk reduces absorption.",
+  "xa": "بعد إعطاء الحديد السائل يجب تفريش الأسنان لمنع التصبغ."
+ },
+ "19425": {
+  "x": "Tea (tannins) and milk reduce iron absorption, so giving iron with tea is incorrect; orange juice (vitamin C) enhances absorption.",
+  "xa": "لا يُعطى الحديد مع الشاي لأنه يقلل الامتصاص، والأفضل مع عصير البرتقال."
+ },
+ "19426": {
+  "x": "First foods should be smooth mashed or pureed strained foods; honey is unsafe before 1 year and juice and egg whites are not first foods.",
+  "xa": "أول طعام للرضيع هو المهروس أو المصفّى."
+ },
+ "19428": {
+  "x": "When a learner shows impatience, the nurse should give only the most important information briefly to avoid overload and arrange further teaching later.",
+  "xa": "إذا كانت الأم مستعجلة أعطها أهم المعلومات باختصار."
+ },
+ "19429": {
+  "x": "Vomiting in a child with type 1 diabetes is a warning sign of DKA and prevents food intake, so it needs urgent attention.",
+  "xa": "القيء عند طفل السكري النوع الأول علامة خطر (DKA) تحتاج تدخلًا سريعًا."
+ },
+ "19430": {
+  "x": "Children cope better with honest, age-appropriate information; the nurse should explain this to the mother while respecting her role in how the child is told.",
+  "xa": "اشرحي للأم أهمية الصدق مع الطفل بما يناسب عمره."
+ },
+ "19431": {
+  "x": "The sociopolitical model views disability as caused by social barriers, stigma and injustice rather than by the person's impairment alone.",
+  "xa": "النموذج الاجتماعي السياسي (Sociopolitical) يرى الإعاقة ظلمًا ناتجًا عن وصمة المجتمع."
+ },
+ "19432": {
+  "x": "A woman who has given birth five or more times is a grand multipara.",
+  "xa": "الأم التي ولدت 5 مرات أو أكثر تسمى Grand multipara."
+ },
+ "19434": {
+  "x": "Monitoring and supporting a family in their home after referral is follow-up home care.",
+  "xa": "متابعة الأسرة في منزلها هي رعاية منزلية للمتابعة (Follow-up home care)."
+ },
+ "19435": {
+  "x": "Vaccine refusal based on misinformation is best addressed by educating the mother about how vaccines prevent disease.",
+  "xa": "عند رفض التطعيم بسبب معلومات خاطئة، ثقّفي الأم عن الوقاية من الأمراض."
+ },
+ "19437": {
+  "x": "The priority is education on the benefits and risks of immunization so the mother can make an informed decision; forcing, reporting or ignoring are inappropriate first actions.",
+  "xa": "الأولوية تثقيف الأم بفوائد ومخاطر التطعيم."
+ },
+ "19439": {
+  "x": "Educating parents about the benefits and risks of vaccination respects their autonomy and supports an informed decision.",
+  "xa": "عند رفض التطعيم اشرحي الفوائد والمخاطر."
+ }
+}

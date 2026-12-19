@@ -1,0 +1,359 @@
+{
+ "19440": {
+  "x": "Parents who refuse vaccines need education about benefits and risks so they can make an informed decision; forcing, ignoring or reporting is inappropriate.",
+  "xa": "عند رفض الأم للتطعيم، الممرضة تثقّفها عن فوائده ومخاطر عدمه."
+ },
+ "19443": {
+  "x": "Ribbon-like, foul-smelling stools suggest Hirschsprung disease, so the nurse should ask whether the infant passed meconium within the first 24–48 hours after birth.",
+  "xa": "البراز الشريطي الكريه يدل على Hirschsprung، فنسأل عن تأخر نزول العقي (meconium).",
+  "o": [
+   "About diet changes",
+   "About passage of meconium after birth",
+   "About toilet training",
+   "About recent illness"
+  ]
+ },
+ "19444": {
+  "x": "Low-grade fever with cold-like symptoms is usually viral and treated symptomatically with an antipyretic; antivirals, cough medicines and menthol are not recommended for infants.",
+  "xa": "الحرارة الخفيفة مع أعراض الزكام عند الرضيع تُعالج بخافض حرارة (antipyretic)."
+ },
+ "19445": {
+  "x": "Mild fever is a common, expected reaction after vaccination, so the nurse reassures the mother and teaches comfort measures and warning signs.",
+  "xa": "الحرارة الخفيفة بعد التطعيم عرض جانبي طبيعي، نطمّن الأم ونثقّفها."
+ },
+ "19446": {
+  "x": "Bulimia nervosa involves binge eating followed by compensatory behaviors such as self-induced vomiting, usually with near-normal weight.",
+  "xa": "الأكل بكميات كبيرة ثم التقيؤ المتعمد = بوليميا (Bulimia nervosa)."
+ },
+ "19447": {
+  "x": "Anorexia nervosa is marked by severe food restriction and intense fear of weight gain despite being underweight.",
+  "xa": "تقليل الأكل الشديد مع الخوف من زيادة الوزن رغم النحافة = Anorexia nervosa."
+ },
+ "19448": {
+  "x": "A swallowed foreign object can cause airway or GI obstruction (e.g., button batteries), so the child should be evaluated in the emergency department.",
+  "xa": "إذا بلع الطفل جسماً غريباً، يُؤخذ للطوارئ للتقييم."
+ },
+ "19449": {
+  "x": "Leaning forward, keeping eye contact and listening attentively are non-verbal signs of active listening.",
+  "xa": "الإنصات الفعّال: الميل للأمام والتواصل البصري والاستماع باهتمام."
+ },
+ "19451": {
+  "x": "Complementary foods are recommended starting at about 6 months while breastfeeding continues.",
+  "xa": "تبدأ الأغذية التكميلية للرضيع عند عمر 6 أشهر."
+ },
+ "19452": {
+  "x": "Wiping back to front carries fecal bacteria to the urethra, raising the risk of UTI; girls should wipe front to back.",
+  "xa": "المسح من الخلف للأمام يزيد خطر التهاب المسالك البولية (UTI) عند البنات."
+ },
+ "19453": {
+  "x": "Staying beyond the allowed period requires an extension/discharge form that documents the extra stay before discharge.",
+  "xa": "بقاء الأم أطول من المسموح يحتاج توقيع نموذج تمديد/خروج."
+ },
+ "19454": {
+  "x": "A small, smooth object in a child without respiratory distress usually passes on its own; give fluids and check stools, and never induce vomiting.",
+  "xa": "إذا بلع الطفل جسماً صغيراً بدون ضيق تنفس: سوائل ومراقبة البراز، ولا نحفّز التقيؤ."
+ },
+ "19455": {
+  "x": "Leaving before the planned discharge against medical advice requires a DAMA form that shows the risks were explained.",
+  "xa": "الخروج قبل الموعد ضد النصيحة الطبية يحتاج توقيع نموذج DAMA."
+ },
+ "19456": {
+  "x": "Weaning should be gradual with small amounts of soft, mashed foods; honey is unsafe under 1 year and stopping suddenly is not advised.",
+  "xa": "الفطام يكون تدريجياً بأطعمة مهروسة بكميات قليلة، والعسل ممنوع تحت السنة."
+ },
+ "19457": {
+  "x": "Acknowledging the mother's feelings while gently correcting the self-blame is therapeutic; clichés and minimizing statements block communication.",
+  "xa": "نتقبّل مشاعر الأم الحزينة ونطمئنها أنها ليست سبب وفاة طفلها."
+ },
+ "19459": {
+  "x": "A large family with many children has social and resource needs best addressed through a social policy approach that links the family to community support.",
+  "xa": "الأم ذات العدد الكبير من الأطفال تحتاج نموذج السياسات الاجتماعية (Social policy)."
+ },
+ "19460": {
+  "x": "Breastfeeding is encouraged for mothers with COVID-19 using precautions such as hand hygiene and a mask, because its benefits outweigh the low transmission risk.",
+  "xa": "الأم المصابة بكورونا ترضع طبيعياً مع الكمامة وغسل اليدين.",
+  "a": 2
+ },
+ "19461": {
+  "x": "Family religious practices should be supported, but in the ICU the nurse first coordinates with the team to make sure it does not interfere with care or equipment.",
+  "xa": "تشغيل القرآن في العناية المركزة مقبول بعد التنسيق مع الفريق الطبي حتى لا يتعارض مع العلاج."
+ },
+ "19462": {
+  "x": "After the placenta is delivered, insulin resistance drops quickly, so a mother with gestational diabetes (especially on insulin) is at risk for hypoglycemia.",
+  "xa": "بعد الولادة تقل مقاومة الإنسولين، فأم سكري الحمل معرضة لهبوط السكر (Hypoglycemia)."
+ },
+ "19463": {
+  "x": "Selective home visits target high-risk families to provide focused interventions and teaching tailored to their needs.",
+  "xa": "الزيارة المنزلية الانتقائية تستهدف الأسر عالية الخطورة بتدخلات مركّزة."
+ },
+ "19464": {
+  "x": "The socio-political model sees disability as created mainly by social barriers, stigma and discrimination rather than by the impairment itself.",
+  "xa": "النموذج الاجتماعي السياسي (Socio-political) يفسر الإعاقة بالوصمة والتمييز الاجتماعي."
+ },
+ "19467": {
+  "x": "In the taking-in phase (first 1–2 days postpartum) the mother is passive and focused on her own rest and needs.",
+  "xa": "في أول يومين بعد الولادة تكون الأم في مرحلة Taking-in وتركّز على راحتها."
+ },
+ "19468": {
+  "x": "Infants should sleep on their back in their own crib near the parents (room-sharing without bed-sharing) to reduce SIDS risk.",
+  "xa": "لتقليل SIDS: ينام الرضيع على ظهره في سرير منفصل قرب الوالدين."
+ },
+ "19469": {
+  "x": "Keeping professional boundaries shows a healthy therapeutic relationship; the other questions point to over-involvement.",
+  "xa": "العلاقة العلاجية السليمة تحافظ على الحدود المهنية."
+ },
+ "19470": {
+  "x": "Competency validation confirms a nurse has the skills to practice independently after evaluation.",
+  "xa": "تقييم الممرضة والسماح لها بالعمل باستقلالية = Competency validation."
+ },
+ "19471": {
+  "x": "Separation from parents is the main stressor for young hospitalized children and shows as persistent crying and distress.",
+  "xa": "بكاء الطفل المستمر بعد دخول المستشفى غالباً بسبب قلق الانفصال (Separation anxiety).",
+  "a": 2
+ },
+ "19473": {
+  "x": "Skin turgor and mucous membrane moisture are key clinical signs used to grade how severe dehydration is.",
+  "xa": "مرونة الجلد ورطوبة الأغشية المخاطية تحدد شدة الجفاف."
+ },
+ "19474": {
+  "x": "Rickets causes enlarged costochondral junctions that look like beads along the ribs, called the rachitic rosary.",
+  "xa": "في الكساح (Rickets) تظهر انتفاخات على الأضلاع تسمى Rachitic rosary."
+ },
+ "19476": {
+  "x": "Caput succedaneum is scalp edema that crosses suture lines and goes away by itself within a few days, so the nurse reassures the parents.",
+  "xa": "Caput succedaneum تورم يزول وحده خلال أيام، نطمّن الأهل فقط.",
+  "a": 3
+ },
+ "19477": {
+  "x": "Serial occipitofrontal head circumference measurements detect the abnormal head growth caused by hydrocephalus.",
+  "xa": "في استسقاء الرأس (Hydrocephalus) نقيس محيط الرأس بشكل متكرر."
+ },
+ "19478": {
+  "x": "Scoliosis shows as asymmetry such as uneven shoulders, scapulae or hips, especially on the forward-bend test.",
+  "xa": "علامة الجنف (Scoliosis) عدم تساوي ارتفاع الكتفين أو الوركين."
+ },
+ "19479": {
+  "x": "Safe sleep means supine on a firm, flat mattress with no loose bedding, bumpers or toys.",
+  "xa": "النوم الآمن: على الظهر وعلى فرشة صلبة بدون وسائد أو ألعاب."
+ },
+ "19480": {
+  "x": "A confidentiality breach must be reported through the chain of command to the unit supervisor so it can be dealt with properly.",
+  "xa": "إفشاء معلومات المريض لشخص غير مخوّل يُبلّغ عنه المشرف/مدير القسم."
+ },
+ "19481": {
+  "x": "When parents are upset, the nurse first addresses their emotions and clarifies information before going on with teaching.",
+  "xa": "إذا انزعج الأهل من التشخيص، نقدّم الدعم العاطفي ونوضّح المعلومات أولاً."
+ },
+ "19482": {
+  "x": "Following the Saudi schedule, hepatitis B vaccine is given at birth and then at 2, 4 and 6 months (within the combined vaccines).",
+  "xa": "لقاح الكبد B في الجدول السعودي: عند الولادة ثم 2 و4 و6 أشهر.",
+  "a": 1,
+  "o": [
+   "0 – 1 – 6 months",
+   "Birth – 2 – 4 – 6 months",
+   "0 – 2 – 6 months",
+   "1 – 3 – 6 months"
+  ]
+ },
+ "19485": {
+  "x": "The Ortolani maneuver abducts the flexed hips to put a dislocated femoral head back in place, producing a clunk; Barlow pushes it out by adduction.",
+  "xa": "صوت الطقطقة عند فتح الوركين = اختبار Ortolani لخلع الورك."
+ },
+ "19486": {
+  "x": "Preschoolers cope better with simple, honest explanations given directly to them, ideally with the parent present.",
+  "xa": "نشرح للطفل عمر 4 سنوات مباشرة بكلمات بسيطة."
+ },
+ "19487": {
+  "x": "Any medication error, even without harm, must be reported with an incident report, as well as notifying the physician.",
+  "xa": "أي خطأ دوائي حتى بدون ضرر يتطلب كتابة تقرير حادث (Incident report)."
+ },
+ "19488": {
+  "x": "Contacting parents to discuss a child's asthma is collaboration with the family to plan the child's care.",
+  "xa": "تواصل ممرضة المدرسة مع الأهل بخصوص الربو = تعاون مع الأسرة في التخطيط للرعاية."
+ },
+ "19491": {
+  "x": "Bath water transfers heat directly to the skin by contact, which is conduction.",
+  "xa": "انتقال الحرارة من ماء الاستحمام للجلد بالتلامس = التوصيل (Conduction)."
+ },
+ "19494": {
+  "x": "Cyanosis from poorly oxygenated blood is a hallmark sign of many congenital heart defects, especially cyanotic ones.",
+  "xa": "الزرقة (Cyanosis) من أشهر علامات أمراض القلب الخلقية عند الأطفال."
+ },
+ "19496": {
+  "x": "Poor responsiveness, avoiding eye contact and resisting comfort are signs of non-organic failure to thrive linked to a disturbed parent–infant bond.",
+  "xa": "ضعف التفاعل ورفض الاحتضان عند الرضيع يشير إلى فشل النمو (Failure to thrive)."
+ },
+ "19499": {
+  "x": "Spina bifida occulta is usually hidden and may only show as a tuft of hair, dimple or birthmark over the lower spine.",
+  "xa": "Spina bifida occulta تظهر غالباً بخصلة شعر أسفل الظهر."
+ },
+ "19502": {
+  "x": "Government policies and social laws are sociopolitical factors; the other options are medical or biological.",
+  "xa": "السياسات الحكومية والقوانين الاجتماعية عوامل اجتماعية سياسية."
+ },
+ "19503": {
+  "x": "Blood in the stool is abnormal and needs evaluation; yellow, occasionally green, or frequent loose stools can be normal in infants.",
+  "xa": "البراز الدموي عند الأطفال غير طبيعي ويحتاج تقييم."
+ },
+ "19504": {
+  "x": "For children over 3 years, the pinna is pulled up and back to straighten the ear canal, as in adults.",
+  "xa": "فحص الأذن لطفل فوق 3 سنوات: نسحب صيوان الأذن للأعلى والخلف."
+ },
+ "19505": {
+  "x": "(Age × 2) + 8 estimates a child's weight in kg, and that weight is then used to calculate maintenance fluids (Holliday-Segar).",
+  "xa": "معادلة (العمر × 2) + 8 تحسب وزن الطفل، ثم نحسب السوائل من الوزن.",
+  "q": "A nurse uses the formula (Age × 2) + 8 before calculating a child’s maintenance fluid requirement. What is the correct interpretation of this step?",
+  "o": [
+   "Multiply age by 10 then divide",
+   "Use age to estimate weight, then use weight to calculate fluid needs",
+   "Give IV fluids immediately",
+   "No need for calculation"
+  ]
+ },
+ "19506": {
+  "x": "When weight cannot be measured, age-based formulas such as (Age × 2) + 8 are commonly used to estimate a child's weight.",
+  "xa": "يُقدّر وزن الطفل بمعادلات تعتمد على العمر."
+ },
+ "19507": {
+  "x": "Holliday-Segar: 100 mL/kg for the first 10 kg (1000) + 50 mL/kg for the next 10 kg (500) + 20 mL/kg for the remaining 5 kg (100) = 1600 mL/day.",
+  "xa": "طفل 25 كغ يحتاج 1000+500+100 = 1600 مل سوائل يومياً."
+ },
+ "19510": {
+  "x": "A familiar toy from home gives comfort and security and lowers the child's distress in hospital.",
+  "xa": "لعبة مألوفة من البيت تريّح الطفل الباكي في المستشفى."
+ },
+ "19511": {
+  "x": "One-on-one teaching lets the nurse tailor instruction and check return demonstration of insulin injection.",
+  "xa": "تعليم إعطاء الإنسولين يكون فردياً (One-on-one) مع إعادة العرض."
+ },
+ "19512": {
+  "x": "The MMR vaccine protects against measles, mumps and rubella.",
+  "xa": "لقاح MMR يحمي من الحصبة والنكاف والحصبة الألمانية."
+ },
+ "19513": {
+  "x": "During a hypercyanotic (tet) spell, the knee-chest position raises systemic vascular resistance and sends more blood to the lungs.",
+  "xa": "في نوبة الزرقة لرباعية فالو (Tetralogy of Fallot): وضعية الركبة للصدر أولاً."
+ },
+ "19515": {
+  "x": "A mask that is splashed or wet is contaminated and loses its protection, so it must be replaced right away.",
+  "xa": "إذا تلوّث الكمام بالسوائل يُستبدل فوراً."
+ },
+ "19516": {
+  "x": "Delayed capillary refill (>3 s) and lethargy show poor perfusion, which means severe dehydration.",
+  "xa": "تأخر امتلاء الشعيرات (>3 ثوان) مع الخمول = جفاف شديد."
+ },
+ "19517": {
+  "x": "Sunken eyes point to significant (moderate–severe) dehydration; the other options are normal findings.",
+  "xa": "العيون الغائرة من علامات الجفاف الشديد."
+ },
+ "19520": {
+  "x": "Feeding upright and burping lowers the reflux of milk into the eustachian tube, which helps prevent ear infection.",
+  "xa": "في التهاب الأذن الوسطى: إرضاع الطفل وهو معتدل مع التجشؤ."
+ },
+ "19522": {
+  "x": "Infants grow about 2.5 cm per month in the first 6 months, roughly 15 cm in total.",
+  "xa": "يزيد طول الرضيع حوالي 15 سم في أول 6 أشهر."
+ },
+ "19523": {
+  "x": "At about 2.5 cm per month, length increases by about 15 cm from birth to 6 months.",
+  "xa": "الزيادة في الطول حتى عمر 6 أشهر حوالي 15 سم.",
+  "a": 0
+ },
+ "19525": {
+  "x": "Bottle/formula feeding, especially lying down, raises otitis media risk, while breastfeeding protects; children's eustachian tubes are short and horizontal, not long.",
+  "xa": "الرضاعة الصناعية من عوامل خطر التهاب الأذن الوسطى، والرضاعة الطبيعية تحمي."
+ },
+ "19526": {
+  "x": "Back-to-sleep (supine) positioning is the main way to reduce SIDS risk.",
+  "xa": "لتقليل SIDS ينام الرضيع على ظهره."
+ },
+ "19528": {
+  "x": "The supine position is recommended for every sleep to prevent SIDS.",
+  "xa": "وضعية النوم على الظهر (Supine) تمنع SIDS."
+ },
+ "19532": {
+  "x": "Spontaneous eye opening (4) + oriented (5) + obeys commands (6) = GCS 15, the highest score.",
+  "xa": "فتح العين تلقائياً 4 + مدرك 5 + ينفذ الأوامر 6 = GCS 15.",
+  "o": [
+   "3",
+   "8",
+   "12",
+   "15"
+  ]
+ },
+ "19534": {
+  "x": "A hydrocele is a soft, painless fluid collection in the scrotum that often transilluminates; torsion and orchitis are painful.",
+  "xa": "تورم طري غير مؤلم في كيس الصفن = قيلة مائية (Hydrocele)."
+ },
+ "19535": {
+  "x": "The vastus lateralis is the preferred IM site for infants and young children because it is well developed and away from major nerves.",
+  "xa": "أفضل موقع للحقن العضلي عند الرضع: Vastus lateralis."
+ },
+ "19536": {
+  "x": "The vastus lateralis remains the recommended IM site for toddlers; the deltoid is small and the dorsogluteal site risks sciatic nerve injury.",
+  "xa": "للطفل عمر سنتين، الحقن العضلي في Vastus lateralis."
+ },
+ "19537": {
+  "x": "MMR is a live vaccine given subcutaneously, usually in the outer upper arm over the triceps for children 12 months and older.",
+  "xa": "لقاح MMR يُعطى تحت الجلد (Subcut) في أعلى الذراع."
+ },
+ "19538": {
+  "x": "MMR is given subcutaneously, usually in the upper outer arm, for a 15-month-old.",
+  "xa": "لقاح MMR تحت الجلد في الجزء الخارجي العلوي من الذراع."
+ },
+ "19539": {
+  "x": "The vastus lateralis is the safest and best-developed IM site in infants.",
+  "xa": "الحقن العضلي للرضيع في Vastus lateralis."
+ },
+ "19540": {
+  "x": "Infant compressions go in the center of the chest on the lower sternum, just below the nipple line, using two fingers or two thumbs.",
+  "xa": "ضغطات الإنعاش للرضيع في منتصف الصدر تحت خط الحلمتين."
+ },
+ "19544": {
+  "x": "Growth is interpreted by plotting the child's measurements against standard percentile curves for age and sex.",
+  "xa": "تفسير منحنى النمو بمقارنته بالمئينات القياسية حسب العمر."
+ },
+ "19545": {
+  "x": "Higher rates of new infections in one age group reflect a higher incidence rate in that group.",
+  "xa": "ارتفاع معدل العدوى الجديدة عند عمر 5 سنوات = معدل حدوث (Incidence) أعلى."
+ },
+ "19546": {
+  "x": "Seasonal influenza vaccine can first be given at 6 months of age; BCG is given at birth, and measles-containing vaccine comes later.",
+  "xa": "لقاح الإنفلونزا يبدأ من عمر 6 أشهر، أما BCG فيُعطى عند الولادة.",
+  "a": 2,
+  "o": [
+   "BCG",
+   "Measles vaccine only",
+   "Influenza vaccine",
+   "No vaccines at this age"
+  ]
+ },
+ "19547": {
+  "x": "The first MMR dose is routinely given at 12 months of age.",
+  "xa": "لقاح MMR يُعطى عند عمر 12 شهراً."
+ },
+ "19548": {
+  "x": "In PDA, left-to-right shunting increases pulmonary blood flow, which leads to frequent respiratory infections.",
+  "xa": "في PDA يزيد تدفق الدم للرئة فتتكرر التهابات الجهاز التنفسي."
+ },
+ "19550": {
+  "x": "A cuff that is too large gives a falsely low reading; a cuff that is too small gives a falsely high one.",
+  "xa": "الكفة الكبيرة تعطي قراءة ضغط منخفضة كاذبة."
+ },
+ "19551": {
+  "x": "Explaining the procedure to the child in simple, age-appropriate words lowers fear and builds cooperation.",
+  "xa": "نشرح للطفل الإجراء بكلمات بسيطة قبل تركيب الكانيولا."
+ },
+ "19552": {
+  "x": "Bruises at different stages of healing suggest repeated injury; nurses are mandated to report suspected abuse.",
+  "xa": "كدمات بمراحل شفاء مختلفة = اشتباه إساءة، والتبليغ واجب."
+ },
+ "19553": {
+  "x": "FLACC is a validated behavioral pain scale for young or nonverbal children, so staff should be trained to use it with other assessments.",
+  "xa": "نُدرّب الطاقم على استخدام مقياس FLACC للألم مع باقي التقييمات."
+ },
+ "19554": {
+  "x": "Unexplained bruises must be documented objectively and reported through proper channels, without confronting the parents.",
+  "xa": "الكدمات غير المبررة نوثقها ونبلّغ عنها بالطريقة الصحيحة."
+ }
+}
