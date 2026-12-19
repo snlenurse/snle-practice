@@ -1,0 +1,352 @@
+{
+ "8704": {
+  "x": "Helping a newly diagnosed patient reach appointments and resources is advocacy: the nurse supports the patient's access to care and rights. Caregiving is direct physical care, and educating/counseling focus on teaching or emotional support.",
+  "xa": "مساعدة المريض في الوصول للمواعيد والموارد هو دور المدافع (Advocate)."
+ },
+ "8705": {
+  "x": "Authorization controls what an already-identified user is allowed to see or do; restricting results to the primary physician is an access permission. Authentication only confirms who the user is.",
+  "xa": "تحديد صلاحية من يشوف النتائج اسمه Authorization."
+ },
+ "8706": {
+  "x": "After two failed attempts the nurse should stop and ask a more experienced colleague, to protect the veins and limit patient pain. Repeated attempts by the same nurse are not recommended.",
+  "xa": "بعد محاولتين فاشلتين للكانيولا، اطلب ممرض أكثر خبرة."
+ },
+ "8707": {
+  "x": "Wheezes are high-pitched, musical sounds heard mainly on expiration from narrowed airways. Crackles are discontinuous popping sounds and a pleural rub is a grating sound.",
+  "xa": "الصوت الموسيقي العالي أثناء الزفير هو الأزيز (Wheezing)."
+ },
+ "8708": {
+  "x": "Peplau's interpersonal relations theory describes the nurse–patient relationship moving through orientation, working (identification/exploitation) and termination (resolution) phases.",
+  "xa": "مراحل العلاقة العلاجية (توجيه، عمل، إنهاء) هي نظرية بيبلاو Peplau."
+ },
+ "8709": {
+  "a": 0,
+  "x": "Oral intake is 200 mL × 4 = 800 mL, so the remaining allowance is 1400 − 800 = 600 mL.",
+  "xa": "200×4=800 مل، والباقي 1400−800 = 600 مل."
+ },
+ "8710": {
+  "q": "A nurse caring for patients from different cultures should:",
+  "x": "Culturally competent care means respecting each patient's culture, values and beliefs and adapting care accordingly. Imposing one's own culture or ignoring differences leads to poor care.",
+  "xa": "الممرض يحترم ثقافة وقيم ومعتقدات كل مريض."
+ },
+ "8711": {
+  "x": "Formative evaluation happens during the program to check understanding and adjust teaching before moving on. Summative evaluation is done at the end.",
+  "xa": "التقييم أثناء البرنامج قبل الإكمال هو Formative evaluation."
+ },
+ "8712": {
+  "x": "Repeated tardiness and leaving early is a persistent professional problem that should be reported to the supervisor, who is responsible for managing staff performance. Ignoring it or confronting publicly is inappropriate.",
+  "xa": "التأخير المتكرر والخروج المبكر يُبلَّغ عنه للمشرف."
+ },
+ "8713": {
+  "o": [
+   "Acknowledge their strengths and weaknesses",
+   "Always appear confident in front of patients",
+   "Avoid asking for help from colleagues",
+   "Focus only on their professional achievements"
+  ],
+  "x": "A positive, realistic self-concept means accepting both one's strengths and weaknesses. Avoiding help or always hiding uncertainty reflects insecurity rather than healthy self-concept.",
+  "xa": "مفهوم الذات الإيجابي = الاعتراف بنقاط القوة والضعف."
+ },
+ "8714": {
+  "a": 2,
+  "x": "Patient satisfaction with care is a recognized nursing-sensitive outcome indicator that directly reflects the quality of nursing care. Staffing is a structure measure and length of stay depends mainly on medical factors.",
+  "xa": "رضا المريض مؤشر مهم لجودة الرعاية التمريضية."
+ },
+ "8715": {
+  "x": "The first priority is to assess the patient for injury and level of consciousness before moving them, since moving could worsen a fracture or spinal injury. The incident report is completed afterward.",
+  "xa": "أول شيء: قيّم المريض للإصابات ومستوى الوعي قبل تحريكه."
+ },
+ "8716": {
+  "x": "In RACE the first step is Rescue: remove anyone in immediate danger. Then Alarm, Confine (close doors) and Extinguish/Evacuate.",
+  "xa": "أول خطوة في RACE هي الإنقاذ (Rescue)."
+ },
+ "8717": {
+  "x": "The nurse should assess the patient (especially blood glucose) and notify the provider/pharmacist per policy; TPN must never be sped up to catch up, because this can cause hyperglycemia and fluid overload.",
+  "xa": "لا تسرّع التغذية الوريدية TPN للتعويض؛ قيّم المريض وبلّغ الطبيب."
+ },
+ "8718": {
+  "x": "Demographic and identifying data are part of the patient's health record, the permanent legal document of care. A Kardex or flow sheet is a quick-reference or trending tool.",
+  "xa": "بيانات المريض الشخصية جزء من السجل الطبي (Record)."
+ },
+ "8719": {
+  "x": "Name, age and identifying information form part of the patient's record, the official legal document of care. The Kardex and flow sheets are summary or monitoring tools.",
+  "xa": "معلومات تعريف المريض تكون في السجل (Record)."
+ },
+ "8720": {
+  "o": [
+   "Authentication",
+   "Authorization",
+   "Validation",
+   "Verification"
+  ],
+  "x": "Entering an ID and password proves the user's identity, which is authentication. Authorization then decides what that user is allowed to access.",
+  "xa": "إدخال اسم المستخدم وكلمة المرور = التحقق من الهوية (Authentication)."
+ },
+ "8722": {
+  "a": 0,
+  "o": [
+   "Wash the site immediately with soap and water",
+   "Report the incident to the supervisor",
+   "Start antibiotics",
+   "Ignore if no bleeding occurs"
+  ],
+  "x": "The immediate first step after a needle-stick is to wash the area with soap and water; the injury is then reported promptly so post-exposure evaluation and prophylaxis can start. Antibiotics are not indicated and the injury must never be ignored.",
+  "xa": "أول خطوة بعد وخز الإبرة: اغسل المكان بالماء والصابون ثم بلّغ."
+ },
+ "8723": {
+  "x": "Most people form detectable HIV antibodies within a few weeks of infection (often around 2–4 weeks, with nearly all by about 12 weeks); this gap is the window period.",
+  "xa": "الأجسام المضادة لـ HIV تظهر غالباً خلال 2–4 أسابيع (فترة النافذة)."
+ },
+ "8724": {
+  "x": "Dysphagia means difficulty swallowing. Difficulty urinating is dysuria and inability to speak is aphasia.",
+  "xa": "Dysphagia تعني صعوبة البلع."
+ },
+ "8725": {
+  "x": "A broken controlled-substance ampule must be reported and documented, with a witness, according to narcotic policy. It must never just be thrown away or ignored.",
+  "xa": "الأمبولة المخدرة المكسورة تُبلَّغ للمشرف وتُوثَّق بشاهد."
+ },
+ "8726": {
+  "x": "An unconscious diabetic patient is treated as hypoglycemic and given glucagon (IM/SC) or IV dextrose. Nothing is given by mouth because of aspiration risk.",
+  "xa": "مريض السكر الفاقد للوعي يُعطى Glucagon، ولا شيء بالفم."
+ },
+ "8728": {
+  "x": "The nurse should correct the rate per order and notify the doctor of the discrepancy, without trying to catch up by speeding the infusion. Ignoring it or stopping without reason is inappropriate.",
+  "xa": "إذا كان معدل المغذي خطأ، بلّغ الطبيب ولا تسرّعه للتعويض."
+ },
+ "8729": {
+  "x": "Before moving a fallen client the nurse checks for injuries and vital signs, because moving them could worsen a fracture or head injury.",
+  "xa": "المريض الساقط: افحص الإصابات والعلامات الحيوية أولاً."
+ },
+ "8730": {
+  "x": "After confirming scene safety, the next BLS step is to check responsiveness, then call for help and check breathing/pulse. Moving the person or looking for ID delays care.",
+  "xa": "بعد التأكد من أمان المكان، افحص استجابة الشخص."
+ },
+ "8732": {
+  "x": "Incorrect documentation should be handled through hospital policy, by informing the colleague/supervisor so the author corrects it properly. A nurse must not alter another person's entry or ignore the error.",
+  "xa": "الخطأ في توثيق زميل يُبلَّغ حسب سياسة المستشفى."
+ },
+ "8733": {
+  "x": "Redness and warmth at the IV site indicate phlebitis, so the infusion is stopped and the catheter removed, then a new site is used. Continuing or slowing the infusion worsens the inflammation.",
+  "xa": "احمرار وحرارة مكان الكانيولا = التهاب وريد؛ أوقف وانزع الكانيولا."
+ },
+ "8734": {
+  "x": "Leaving the bed rails down for an elderly patient is a safety error that increases the risk of falls.",
+  "xa": "عدم رفع حواجز السرير لكبير السن يزيد خطر السقوط."
+ },
+ "8735": {
+  "x": "The best first step for unprofessional behavior is to speak to the colleague privately and professionally; escalation to the supervisor follows if it continues.",
+  "xa": "السلوك غير المهني: انصح الزميل على انفراد أولاً."
+ },
+ "8737": {
+  "o": [
+   "Original nurse after the break",
+   "Nurse who received the endorsement",
+   "Supervisor",
+   "Patient"
+  ],
+  "x": "Once a patient is endorsed, the nurse who accepted the handover is accountable for that patient during the break, so this nurse is responsible for the elopement.",
+  "xa": "بعد التسليم، المسؤول هو الممرض الذي استلم المريض."
+ },
+ "8738": {
+  "x": "The horn effect occurs when one negative impression leads to an overly negative overall evaluation. The halo effect is the opposite (overly positive).",
+  "xa": "التقييم السلبي المبالغ فيه بسبب انطباع سيئ = Horn effect."
+ },
+ "8740": {
+  "x": "Low oxygen saturation is an airway/breathing problem and takes priority over routine medications, discharge teaching or routine labs.",
+  "xa": "الأولوية لمريض نقص الأكسجين (ABC)."
+ },
+ "8741": {
+  "x": "Chest pain may signal myocardial ischemia, a life-threatening problem, so this patient is seen first. The other requests are non-urgent.",
+  "xa": "ألم الصدر أولوية لأنه قد يكون جلطة قلبية."
+ },
+ "8742": {
+  "x": "Correct identification uses at least two identifiers, such as checking the ID band and asking the patient's name and date of birth. Room or bed number is never an identifier.",
+  "xa": "التعرف على المريض: سوار الهوية + سؤال المريض، وليس رقم الغرفة."
+ },
+ "8744": {
+  "x": "Crackles are produced when air passes through fluid or secretions in the alveoli and small airways, as in pneumonia or pulmonary edema.",
+  "xa": "الخراخر (Crackles) تدل على سوائل في الحويصلات الهوائية."
+ },
+ "8745": {
+  "x": "Rhonchi are low-pitched, gurgling or snoring sounds caused by secretions in the large airways, often cleared by coughing.",
+  "xa": "الصوت المُقرقِر (gurgling) هو Rhonchi."
+ },
+ "8746": {
+  "x": "Patient safety requires that wrong information be corrected professionally so the patient leaves with accurate information. Ignoring it or only documenting it leaves the patient at risk.",
+  "xa": "صحّح المعلومة الخاطئة بطريقة مهنية لسلامة المريض."
+ },
+ "8748": {
+  "x": "The nurse should tactfully correct the wrong information so the patient receives accurate health teaching right away. Waiting or reporting without clarifying leaves the patient misinformed.",
+  "xa": "صحّح المعلومة الصحية الخاطئة فوراً وبأسلوب مهني."
+ },
+ "8749": {
+  "a": 1,
+  "x": "The nurse should address the breach immediately by speaking to the students privately about confidentiality; the clinical instructor can be informed if it continues. Ignoring or joining in violates privacy.",
+  "xa": "إذا الطلاب يتكلمون عن مريض علناً، نبّههم على انفراد بالسرية."
+ },
+ "8750": {
+  "x": "The nurse should politely and immediately remind colleagues to stop, because discussing a diagnosis in public breaches patient confidentiality.",
+  "xa": "ذكّر الزملاء بلطف بالتوقف لحماية سرية المريض."
+ },
+ "8751": {
+  "x": "The nurse should speak to the colleagues directly and remind them that discussing patient information in public areas violates confidentiality. Ignoring or joining is unacceptable.",
+  "xa": "تكلم مع الزملاء مباشرة وقل لهم إن هذا يخالف السرية."
+ },
+ "8752": {
+  "x": "Reminding colleagues about confidentiality stops the breach immediately and professionally. Police are not involved and ignoring it allows the violation to continue.",
+  "xa": "ذكّرهم بسرية معلومات المريض."
+ },
+ "8755": {
+  "x": "In Saudi Arabia, obesity and a sedentary lifestyle are the leading modifiable drivers of hypertension, so lifestyle change is the main nursing focus.",
+  "xa": "السمنة وقلة الحركة السبب الرئيسي لارتفاع الضغط في السعودية."
+ },
+ "8756": {
+  "x": "Vitamin B12 is needed for red blood cell formation and nerve (myelin) function; deficiency causes pernicious/megaloblastic anemia and neuropathy. Vitamin K is for clotting, D for bone and A for vision.",
+  "xa": "فيتامين B12 مهم لتكوين كريات الدم الحمراء والأعصاب."
+ },
+ "8757": {
+  "x": "Eye drops are instilled into the lower conjunctival sac, not directly on the cornea, and the patient closes the eye gently without squeezing.",
+  "xa": "قطرة العين توضع في الكيس الملتحمي السفلي (Conjunctival sac)."
+ },
+ "8758": {
+  "x": "SWOT analysis examines Strengths, Weaknesses, Opportunities and Threats. PICO frames research questions and root cause analysis investigates errors.",
+  "xa": "تحليل القوة والضعف والفرص والتهديدات = SWOT."
+ },
+ "8759": {
+  "x": "AI in healthcare supports clinicians through data analysis, prediction and decision support; it does not replace nurses and is not limited to billing or research.",
+  "xa": "الذكاء الاصطناعي يساعد في تحليل البيانات ودعم القرار ولا يستبدل الممرض."
+ },
+ "8760": {
+  "x": "Without the patient's authorization, information cannot be shared even with family, so the nurse politely refuses and maintains confidentiality.",
+  "xa": "بدون إذن المريض لا تُعطى معلوماته حتى للأهل."
+ },
+ "8761": {
+  "x": "The hypoglossal nerve (CN XII) controls tongue movement, so it is tested by asking the patient to stick out the tongue and check for deviation. Shoulder shrug tests CN XI and smiling tests CN VII.",
+  "xa": "العصب XII يُفحص بإخراج اللسان وتحريكه."
+ },
+ "8764": {
+  "x": "Acute glomerulonephritis causes hematuria, giving red, smoky or cola-colored urine.",
+  "xa": "التهاب كبيبات الكلى يسبب بولاً بلون الكولا (cola-colored)."
+ },
+ "8768": {
+  "x": "Redness, swelling and tenderness suggest phlebitis or infiltration, so the infusion is stopped and the catheter removed, then the IV is restarted at another site.",
+  "xa": "احمرار وتورم وألم مكان المغذي: أوقفه وانزع الكانيولا."
+ },
+ "8770": {
+  "x": "In dark-skinned patients cyanosis is best seen in areas with little pigment, such as the conjunctiva and oral mucosa.",
+  "xa": "الزرقة عند أصحاب البشرة الداكنة تُرى في ملتحمة العين (Conjunctiva)."
+ },
+ "8771": {
+  "x": "Coarctation narrows the aorta, so blood pressure is higher in the arms and lower in the legs, with weak femoral pulses.",
+  "xa": "تضيق الأبهر: ضغط الذراعين أعلى من الرجلين."
+ },
+ "8773": {
+  "x": "Excess cortisol in Cushing syndrome redistributes fat, causing central obesity, moon face and a buffalo hump. Weight loss and hyperpigmentation suggest Addison disease.",
+  "xa": "كوشينغ: سمنة مركزية وحدبة الجاموس (Buffalo hump)."
+ },
+ "8774": {
+  "x": "Polyuria, polydipsia and unexplained weight loss are the classic triad of type 1 diabetes, from insulin deficiency and fat/protein breakdown.",
+  "xa": "كثرة التبول والعطش ونقص الوزن = سكري النوع الأول."
+ },
+ "8775": {
+  "x": "An indentation that remains after pressing the skin is pitting edema, a sign of excess interstitial fluid.",
+  "xa": "بقاء أثر الضغط على الجلد = وذمة انطباعية (Pitting edema)."
+ },
+ "8777": {
+  "x": "Stridor is a harsh, high-pitched sound from upper-airway narrowing and signals a life-threatening obstruction. Vesicular and bronchial sounds are normal in their locations.",
+  "xa": "الصرير (Stridor) علامة انسداد خطير في مجرى الهواء."
+ },
+ "8778": {
+  "x": "Blood pressure, pulse and urine output directly reflect circulating volume, whereas respiratory status is not a primary measure of fluid balance.",
+  "xa": "الحالة التنفسية ليست مؤشراً أساسياً لحجم السوائل."
+ },
+ "8779": {
+  "x": "A healthy stoma is moist and pink-to-red. A pale, purple or black stoma indicates poor blood supply.",
+  "xa": "الفتحة السليمة (Stoma) لونها وردي ورطب."
+ },
+ "8780": {
+  "x": "Adolescent accidents are mainly due to risk-taking behavior such as speeding, not wearing seat belts and substance use.",
+  "xa": "حوادث المراهقين سببها الأساسي السلوك المتهور."
+ },
+ "8781": {
+  "x": "CN XII (hypoglossal) moves the tongue, so the patient sticks it out and moves it side to side. Shoulder shrug tests CN XI, facial expressions CN VII and eye tracking CN III, IV, VI.",
+  "xa": "فحص العصب XII: أخرج لسانك وحركه يمين ويسار."
+ },
+ "8783": {
+  "x": "After hip replacement, careful, gradual movement with limited weight-bearing and avoidance of hip flexion beyond 90° and adduction prevents dislocation of the prosthesis.",
+  "xa": "الحركة التدريجية بعد تبديل الورك تمنع خلع المفصل."
+ },
+ "8784": {
+  "x": "After two unsuccessful attempts the nurse should ask a more experienced colleague, to protect veins and reduce patient discomfort.",
+  "xa": "بعد محاولتين فاشلتين، اطلب مساعدة شخص أكثر خبرة."
+ },
+ "8788": {
+  "x": "A needed respiratory treatment should not be delayed, so the nurse gives it or delegates to another qualified nurse.",
+  "xa": "لا تؤخر جلسة البخار؛ أعطها أو فوّضها لممرض آخر."
+ },
+ "8791": {
+  "x": "Active range-of-motion exercises use the calf muscle pump to improve venous return and prevent DVT. Pillows under the knees and fluid restriction increase clot risk.",
+  "xa": "تمارين الحركة النشطة للساقين تمنع جلطات الأوردة DVT."
+ },
+ "8792": {
+  "x": "Right-sided heart failure causes systemic venous congestion, such as jugular vein distention, peripheral edema and hepatomegaly. Crackles, orthopnea and dyspnea are left-sided signs.",
+  "xa": "فشل القلب الأيمن: انتفاخ وريد الرقبة (JVD) ووذمة."
+ },
+ "8796": {
+  "x": "High-fiber foods such as bran/oats and figs add bulk and promote bowel movements. Cheese, eggs, rice and bananas tend to be constipating.",
+  "xa": "النخالة والشوفان والتين أطعمة مليّنة لأنها غنية بالألياف."
+ },
+ "8798": {
+  "x": "Regular exercise and ambulation help maintain mobility, flexibility and balance in Parkinson's disease. Rest alone worsens rigidity.",
+  "xa": "مريض باركنسون يُشجَّع على التمارين والمشي."
+ },
+ "8800": {
+  "x": "First-morning urine is the most concentrated and gives the most accurate bacterial count for a suspected UTI, collected as a clean-catch midstream sample.",
+  "xa": "أفضل عينة بول للالتهاب: أول بول الصباح."
+ },
+ "8802": {
+  "x": "A cross-sectional study collects data from participants at one point in time. Cohort studies follow people over time.",
+  "xa": "جمع البيانات في وقت واحد = دراسة مقطعية (Cross-sectional)."
+ },
+ "8804": {
+  "x": "Used consistently and correctly, condoms form a mechanical barrier that lowers pregnancy risk and reduces most STI transmission. They do not sterilize, oil-based lubricants damage latex, and HPV risk is only reduced, not removed.",
+  "xa": "الواقي الذكري يقلل الحمل ومعظم الأمراض الجنسية عند الاستخدام الصحيح."
+ },
+ "8805": {
+  "x": "Pancreatic cancer is usually found late and has a very poor prognosis, so mortality far exceeds survival.",
+  "xa": "سرطان البنكرياس نسبة الوفاة فيه أعلى من النجاة."
+ },
+ "8806": {
+  "x": "Used needles go straight into a puncture-resistant sharps container without recapping, to prevent needle-stick injuries.",
+  "xa": "الإبر المستعملة توضع في حاوية الأدوات الحادة (Sharps container)."
+ },
+ "8807": {
+  "x": "A puncture-resistant sharps container is required for used needles; bags and regular trash can be pierced and cause injuries.",
+  "xa": "الإبر تُرمى في حاوية الأدوات الحادة فقط."
+ },
+ "8808": {
+  "x": "Eating or drinking in clinical hallways while in uniform is unprofessional and an infection-control concern; breaks should be taken in designated areas.",
+  "xa": "شرب القهوة في الممر بالزي الرسمي سلوك غير مهني."
+ },
+ "8809": {
+  "x": "Vaccines protect children from serious and life-threatening diseases. They do not cause autism, and they prevent rather than treat disease.",
+  "xa": "اللقاحات تحمي من أمراض خطيرة ومهددة للحياة."
+ },
+ "8810": {
+  "x": "Breast self-examination is done monthly, a few days after menstruation ends, when the breasts are least tender and swollen.",
+  "xa": "الفحص الذاتي للثدي شهرياً بعد الدورة."
+ },
+ "8812": {
+  "q": "A nurse is educating expectant parents. Which topic is important?",
+  "x": "Teaching the recommended number and timing of antenatal visits supports early detection of pregnancy complications. Diet, exercise or sleep alone is incomplete.",
+  "xa": "مهم تعليم الوالدين عدد زيارات متابعة الحمل."
+ },
+ "8815": {
+  "x": "Professional, direct communication is the first step in resolving workplace exclusion; escalation follows if it continues. Aggression or ignoring it is ineffective.",
+  "xa": "تعامل مع الاستبعاد بالتواصل المهني المباشر."
+ },
+ "8816": {
+  "x": "At the onset of labor, estrogen rises relative to progesterone and prostaglandins increase, which ripen the cervix and stimulate contractions together with oxytocin.",
+  "xa": "عند الولادة يزيد الإستروجين والبروستاجلاندين."
+ }
+}

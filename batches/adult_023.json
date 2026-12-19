@@ -1,0 +1,340 @@
+{
+ "8920": {
+  "x": "For eye drops the patient tilts the head back and looks up, so the drop falls into the lower conjunctival sac without touching the cornea; rubbing or blinking hard pushes the drug out.",
+  "xa": "عند قطرة العين: يميل الرأس للخلف وينظر للأعلى، ولا يفرك العين."
+ },
+ "8924": {
+  "x": "Using video conferencing or other digital technology to deliver or support health work is e-health; telemetry is remote monitoring of physiological data such as ECG.",
+  "xa": "استخدام التقنية مثل الاجتماعات بالفيديو في الصحة يسمى E-health."
+ },
+ "8925": {
+  "x": "Sudden confusion in an elderly person can come from hypoglycemia, stroke, infection or drug effects, so the nurse first checks blood glucose and does a quick physical assessment before gathering history.",
+  "xa": "المسن المشوش فجأة: افحص السكر وقيّم حالته الجسدية أولاً."
+ },
+ "8926": {
+  "x": "HbA1c shows the average blood glucose over the past 2-3 months, so it is the best test for long-term control; random and fasting glucose show only one moment.",
+  "xa": "فحص HbA1c يبين متوسط السكر لآخر 2-3 أشهر."
+ },
+ "8927": {
+  "x": "A urine output of at least 30 mL/hr means the kidneys are well perfused; tachycardia, dry mucosa and delayed capillary refill point to poor perfusion.",
+  "xa": "إخراج بول 30 مل/ساعة أو أكثر يدل على تروية جيدة."
+ },
+ "8928": {
+  "x": "A care plan is judged by whether the expected patient outcomes are reached, along with patient satisfaction; documentation and given medications show activity, not results.",
+  "xa": "تقييم خطة الرعاية يكون بنتائج المريض (outcomes) ورضاه."
+ },
+ "8929": {
+  "x": "A nurse moving to a new specialty such as the ER needs orientation to its policies and procedures before taking a full workload, to keep patients safe.",
+  "xa": "الممرضة المنقولة لقسم جديد تحتاج تعريف (orientation) بسياسات القسم."
+ },
+ "8931": {
+  "x": "Disrespectful behavior toward a colleague should be reported through the chain of command, starting with the charge nurse, rather than ignored or escalated.",
+  "xa": "إذا صرخت ممرضة على متدرب: بلّغ رئيسة الوردية (charge nurse)."
+ },
+ "8932": {
+  "x": "Patient satisfaction measured at discharge reflects the patient's whole experience of nursing care and is a key quality indicator; attendance and documentation details do not measure care quality directly.",
+  "xa": "رضا المريض عند الخروج مؤشر مهم لجودة الرعاية التمريضية."
+ },
+ "8933": {
+  "x": "A poster presentation is a visual way to summarize and share study findings with others at a conference; it does not replace publication or collect data.",
+  "xa": "هدف الملصق العلمي (poster) هو تلخيص ونشر نتائج الدراسة."
+ },
+ "8934": {
+  "x": "Pathology is the study of diseases, including their causes and effects on the body; pharmacology is the study of drugs.",
+  "xa": "علم الأمراض (Pathology) هو دراسة الأمراض."
+ },
+ "8936": {
+  "x": "The fetus lives in a low-oxygen environment, which drives red blood cell production; full-term babies have had longer exposure to this stimulus, so their RBC count is higher than that of premature babies.",
+  "xa": "المولود المكتمل عنده كريات حمراء أكثر بسبب حاجته للأكسجين داخل الرحم."
+ },
+ "8938": {
+  "x": "In PICO, P is population, I is intervention, C is comparison and O is outcome, here the change in blood glucose control.",
+  "xa": "في PICO حرف O يعني النتيجة (Outcome)."
+ },
+ "8939": {
+  "x": "Massaging the site after some IM injections (e.g., Z-track, iron) can push the drug into tissue, so massage is avoided when indicated; IM needles go in at 90 degrees.",
+  "xa": "بعد بعض حقن العضل (مثل Z-track) لا تدلك مكان الإبرة."
+ },
+ "8940": {
+  "x": "Self-awareness is recognizing one's own strengths, weaknesses, feelings and values; self-concept is the overall picture a person has of themselves.",
+  "xa": "معرفة نقاط القوة والضعف تسمى الوعي الذاتي (Self-awareness)."
+ },
+ "8941": {
+  "x": "Vaccine timing follows the national immunization schedule set by the Ministry of Health, not personal preference or school rules.",
+  "xa": "مواعيد التطعيم تتبع جدول التطعيمات الوطني."
+ },
+ "8942": {
+  "x": "The nurse explains that contacting the doctor at night is done to keep the patient safe when the condition needs medical review.",
+  "xa": "اشرح للأهل أن الاتصال بالطبيب ليلاً لسلامة المريض."
+ },
+ "8945": {
+  "x": "After a head injury the patient needs clinic follow-up and must return at once for warning signs such as worsening headache, vomiting, confusion or drowsiness.",
+  "xa": "بعد إصابة الرأس: مراجعة العيادة والرجوع فوراً إذا ساءت الأعراض."
+ },
+ "8946": {
+  "x": "During thyroidectomy the parathyroid glands may be injured or removed, so PTH falls and hypocalcemia follows.",
+  "xa": "بعد استئصال الغدة الدرقية خطر نقص الكالسيوم (Hypocalcemia) بسبب الغدد الجاردرقية."
+ },
+ "8947": {
+  "x": "In trauma, airway with cervical spine protection comes first, especially in an intoxicated patient whose findings may be unreliable.",
+  "xa": "في الحوادث: مجرى الهواء مع تثبيت الرقبة أولاً."
+ },
+ "8948": {
+  "x": "Bad news such as a spouse's death should be given by the physician in a planned, supportive way, not bluntly by the nurse during acute care.",
+  "xa": "خبر الوفاة يبلغه الطبيب بطريقة مناسبة."
+ },
+ "8949": {
+  "x": "With a suspected spinal injury the neck must stay immobilized to prevent further cord damage; moving, sitting up or raising the head can worsen the injury.",
+  "xa": "عند الشك بإصابة العمود الفقري: ثبّت الرقبة ولا تحركها."
+ },
+ "8950": {
+  "x": "Following ABC, securing the airway comes before controlling bleeding or checking other vital signs.",
+  "xa": "أول أولوية بعد الحادث: فتح وتأمين مجرى الهواء (Airway)."
+ },
+ "8951": {
+  "x": "Ordering tests for every patient without a clinical indication is overuse, meaning care whose potential harm or cost outweighs its benefit; underuse is failing to give needed care.",
+  "xa": "طلب فحوصات بدون داعٍ لكل المرضى يسمى Overuse."
+ },
+ "8952": {
+  "x": "Vitamin D increases calcium absorption from the intestine; vitamin K is for clotting and vitamin C helps iron absorption.",
+  "xa": "فيتامين D يزيد امتصاص الكالسيوم."
+ },
+ "8953": {
+  "x": "News of a death should be given by the physician, with support, in a planned way; the nurse should not avoid the patient but should arrange for proper disclosure.",
+  "xa": "خبر وفاة الزوجة يبلغه الطبيب."
+ },
+ "8954": {
+  "x": "The nurse informs the physician so the death can be disclosed properly and with support; the nurse should not tell bluntly, avoid the question, or hand it to family.",
+  "xa": "أبلغ الطبيب ليخبر المريض بوفاة زوجته."
+ },
+ "8955": {
+  "x": "Tea, coffee and dairy reduce iron absorption, so iron should not be taken with them; vitamin C (e.g., orange juice) improves absorption.",
+  "xa": "لا تأخذ الحديد مع الشاي أو القهوة أو الحليب."
+ },
+ "8957": {
+  "x": "Condoms are the only listed method that forms a barrier against STIs; pills, withdrawal and rhythm methods do not protect against infection.",
+  "xa": "الواقي الذكري (Condom) هو أفضل وسيلة للوقاية من الأمراض الجنسية."
+ },
+ "8958": {
+  "x": "Ginger is a well-known complementary remedy that may lessen nausea, and the nurse can say so while advising the patient to tell the provider.",
+  "xa": "الزنجبيل قد يساعد في تخفيف الغثيان."
+ },
+ "8959": {
+  "x": "Green salad gives vegetable fiber; the other choices are mostly meat, refined pasta or dairy, which are low in fiber.",
+  "xa": "السلطة الخضراء مصدر جيد للألياف."
+ },
+ "8961": {
+  "x": "Sharing a personal phone number crosses professional boundaries; the nurse politely declines and explains the proper ways to contact the unit.",
+  "xa": "لا تعطي رقمك الشخصي؛ حافظ على الحدود المهنية."
+ },
+ "8962": {
+  "x": "Patient confidentiality must be respected; health information is not shared with family without the competent patient's consent.",
+  "xa": "احترم طلب المريض بعدم إخبار أهله (السرية)."
+ },
+ "8963": {
+  "x": "AI health information may be useful but can be wrong, so it should be checked with qualified healthcare professionals.",
+  "xa": "معلومات الذكاء الاصطناعي لازم تتأكد منها مع المختصين."
+ },
+ "8964": {
+  "x": "A competent patient has the right to refuse treatment; the nurse respects the choice and focuses on comfort, including non-drug pain relief.",
+  "xa": "احترم قرار المريض بإيقاف العلاج الكيماوي وقدّم الراحة."
+ },
+ "8966": {
+  "x": "Moisture from sweat or incontinence softens the skin and raises pressure ulcer risk, so the skin should be kept clean and dry.",
+  "xa": "للوقاية من قرح الفراش: حافظ على الجلد جافاً ونظيفاً."
+ },
+ "8967": {
+  "x": "Anger is often a response to fear or loss of control; the nurse stays calm and does not take it personally, which helps de-escalate.",
+  "xa": "مع المريض الغاضب: كن هادئاً ولا تأخذ الأمر بشكل شخصي."
+ },
+ "8968": {
+  "x": "During a seizure the patient should be turned on their side, not on their back, to keep the airway open and let secretions drain; preparing oxygen, timing the seizure and staying close are all correct.",
+  "xa": "أثناء التشنج لا تضع المريض على ظهره؛ اقلبه على جنبه.",
+  "a": 3
+ },
+ "8969": {
+  "x": "For a patient with a poisoning delusion, letting them prepare or open their own (e.g., sealed) food builds trust and makes sure they eat; the nurse should not argue or taste the food to prove it.",
+  "xa": "المريضة التي تظن الأكل مسموم: اسمح لها تحضّر أكلها بنفسها أو أعطها أكل مغلف.",
+  "a": 2
+ },
+ "8971": {
+  "x": "A contracture is a permanent shortening of muscle or tendon that limits joint movement; atrophy is muscle wasting.",
+  "xa": "قِصر العضلة الذي يمنع مد الذراع يسمى Contracture."
+ },
+ "8972": {
+  "x": "Urge incontinence is a sudden strong need to void with leakage before reaching the toilet; stress incontinence occurs with coughing or sneezing.",
+  "xa": "عدم القدرة على حبس البول حتى الوصول للحمام = Urge incontinence."
+ },
+ "8973": {
+  "x": "A warm, non-caffeinated drink such as milk at bedtime can help sleep; TV in bed, coffee and vigorous exercise near bedtime keep a person awake.",
+  "xa": "الحليب الدافئ قبل النوم يساعد على النوم."
+ },
+ "8974": {
+  "x": "A professional medical interpreter gives accurate, confidential translation; family members may leave things out or change the meaning.",
+  "xa": "مع اختلاف اللغة استخدم مترجماً محترفاً (Professional interpreter)."
+ },
+ "8975": {
+  "x": "Pain is best assessed by the patient's own report, so a qualified translator should be used; nonverbal cues only add to that information.",
+  "xa": "لتقييم الألم مع اختلاف اللغة استخدم مترجماً.",
+  "a": 1
+ },
+ "8976": {
+  "x": "The nurse explains the reason for the evidence-based protocol and continues care according to hospital policy, so needed chest pain treatment is not delayed.",
+  "xa": "علّم المريض واتبع بروتوكول المستشفى، لا نصيحة الذكاء الاصطناعي."
+ },
+ "8978": {
+  "x": "Fever with yellow productive sputum suggests pneumonia, where fluid in the alveoli produces crackles; wheezing suggests narrowed airways and stridor suggests upper airway blockage.",
+  "xa": "الالتهاب الرئوي (Pneumonia) يُسمع فيه Crackles."
+ },
+ "8979": {
+  "x": "Epigastric pain with vomiting of blood is typical of a bleeding peptic ulcer; the other conditions do not cause hematemesis.",
+  "xa": "تقيؤ الدم مع ألم أعلى البطن يدل على قرحة المعدة (Peptic ulcer)."
+ },
+ "8980": {
+  "x": "Bone pain and fatigue can come from vitamin D deficiency; fatty fish is a rich natural source of vitamin D.",
+  "xa": "السمك غني بفيتامين D المفيد للعظام."
+ },
+ "8981": {
+  "x": "Chronic right lower quadrant pain with diarrhea and weight loss suggests Crohn's disease, which often affects the terminal ileum; appendicitis is acute.",
+  "xa": "ألم مزمن أسفل يمين البطن مع إسهال ونقص وزن = Crohn's disease."
+ },
+ "8982": {
+  "x": "A high-fiber diet, along with good fluid intake, adds bulk and softens stool to relieve constipation.",
+  "xa": "للإمساك: غذاء عالي الألياف (High fiber)."
+ },
+ "8984": {
+  "x": "ADH is released from the posterior pituitary; when it is lacking, diabetes insipidus causes polyuria and polydipsia.",
+  "xa": "السكري الكاذب (Diabetes insipidus) سببه خلل في الغدة النخامية الخلفية."
+ },
+ "8985": {
+  "x": "A bedside commode or bedpan cuts night-time walking and the risk of falls; restricting all fluids risks dehydration.",
+  "xa": "مع التبول الليلي: استخدم كرسي حمام بجانب السرير لتقليل السقوط."
+ },
+ "8986": {
+  "x": "Raising the head of the bed uses gravity to keep stomach acid out of the esophagus; lying flat after meals and fatty foods make reflux worse.",
+  "xa": "للحموضة الليلية (GERD): ارفع رأس السرير."
+ },
+ "8987": {
+  "x": "Subjective data is what the patient reports, such as having watery diarrhea; lab values and a visible rash are objective findings.",
+  "xa": "البيانات الذاتية (Subjective) هي ما يقوله المريض، مثل الإسهال."
+ },
+ "8988": {
+  "x": "Pain, swelling and a stopped infusion suggest infiltration, so the nurse stops the infusion first and then removes the cannula; flushing would push fluid into the tissue.",
+  "xa": "ألم وتورم مكان الكانيولا: أوقف المحلول أولاً."
+ },
+ "8989": {
+  "x": "Dim light and a quiet setting lower stimulation and can ease a severe headache, especially migraine.",
+  "xa": "للصداع الشديد: خفف الإضاءة وقلل الإزعاج."
+ },
+ "8990": {
+  "x": "Avoiding the present issues by dwelling on the past is a form of resistance to therapy and care.",
+  "xa": "تجنب الحديث عن الحاضر والتركيز على الماضي يسمى مقاومة (Resistance)."
+ },
+ "8991": {
+  "x": "Coughing while eating suggests swallowing difficulty; sitting fully upright lowers aspiration risk, and abdominal thrusts are only for complete airway obstruction.",
+  "xa": "إذا كح المريض أثناء الأكل: اجعله في وضع الجلوس المستقيم."
+ },
+ "8992": {
+  "x": "Tetany after thyroidectomy is caused by low calcium from damage to the parathyroid glands.",
+  "xa": "التكزز (Tetany) بعد استئصال الدرقية سببه نقص الكالسيوم."
+ },
+ "8993": {
+  "x": "In Addisonian crisis, the lack of cortisol and aldosterone causes sodium and fluid loss, leading to severe hypotension and shock, often with hypoglycemia.",
+  "xa": "أزمة أديسون تسبب هبوطاً شديداً في الضغط."
+ },
+ "8994": {
+  "x": "Addison's disease is primary adrenal insufficiency, most often from autoimmune destruction of the adrenal cortex (also TB); radioactive iodine affects the thyroid, not the adrenals.",
+  "xa": "أشهر سبب لمرض أديسون هو تدمير مناعي ذاتي لقشرة الغدة الكظرية.",
+  "o": [
+   "Long-standing hypothyroidism",
+   "Autoimmune destruction of the adrenal cortex",
+   "Hyperparathyroidism",
+   "Excess insulin production"
+  ]
+ },
+ "8995": {
+  "x": "Most pulmonary emboli are clots that break off from a deep vein thrombosis in the legs.",
+  "xa": "الجلطة الرئوية غالباً تأتي من جلطة الساق (DVT)."
+ },
+ "8996": {
+  "x": "After stopping the blood, the nurse keeps the vein open with normal saline through new tubing so drugs can be given, then notifies the physician.",
+  "xa": "بعد إيقاف الدم: أبقِ الوريد مفتوحاً بمحلول ملحي (Normal saline)."
+ },
+ "8997": {
+  "x": "In anaphylaxis the suspected drug is stopped at once to end exposure, and then emergency treatment such as epinephrine is given.",
+  "xa": "في الحساسية الشديدة أثناء الكيماوي: أوقف المحلول فوراً."
+ },
+ "8998": {
+  "x": "A full bladder is the most common trigger of autonomic dysreflexia, so the nurse checks for bladder distention first.",
+  "xa": "في Autonomic dysreflexia افحص امتلاء المثانة أولاً."
+ },
+ "9000": {
+  "x": "After stopping a suspected reaction, the IV line is kept open with normal saline using new tubing so emergency drugs can be given; the line must not be removed.",
+  "xa": "بعد إيقاف نقل الدم: أبقِ الوريد مفتوحاً بالمحلول الملحي."
+ },
+ "9001": {
+  "x": "Chills and dyspnea early in a transfusion suggest a reaction, so the nurse stops the blood and keeps the line open with normal saline, then notifies the physician.",
+  "xa": "أعراض تفاعل نقل الدم: أوقف النقل وأبقِ الوريد بالمحلول الملحي."
+ },
+ "9002": {
+  "x": "Helping a dizzy patient sit or lie down prevents falls and injury; walking increases the risk.",
+  "xa": "المريض الدايخ: ساعده يجلس فوراً لمنع السقوط."
+ },
+ "9003": {
+  "x": "Any suspected transfusion reaction is managed by stopping the transfusion first, then keeping the line open with saline and notifying the physician.",
+  "xa": "أول إجراء في تفاعل نقل الدم: أوقف النقل."
+ },
+ "9004": {
+  "x": "Dyspnea on exertion is an early sign of left-sided heart failure, where fluid in the alveoli causes crackles; wheezing is typical of asthma.",
+  "xa": "ضيق النفس مع المجهود (فشل القلب الأيسر) يُسمع فيه Crackles.",
+  "a": 0
+ },
+ "9005": {
+  "x": "Fever and back pain during a transfusion suggest a hemolytic reaction, so the transfusion is stopped immediately.",
+  "xa": "حرارة وألم ظهر أثناء نقل الدم: أوقف النقل فوراً."
+ },
+ "9008": {
+  "x": "Gagging can lead to vomiting and aspiration, so turning the patient to the side protects the airway.",
+  "xa": "عند الغثيان أثناء الإجراء: ضع المريض على جنبه لمنع الشفط."
+ },
+ "9009": {
+  "x": "A headache that gets worse on sitting up after lumbar puncture is due to CSF leaking from the puncture site; lying flat and fluids help.",
+  "xa": "صداع بعد البزل القطني سببه تسرب السائل الشوكي (CSF)."
+ },
+ "9010": {
+  "x": "Jaundice is the yellow color caused by raised serum bilirubin.",
+  "xa": "اليرقان (Jaundice) سببه ارتفاع البيليروبين."
+ },
+ "9011": {
+  "x": "Right-sided heart failure backs blood into the venous system, causing peripheral edema and jugular vein distention; pulmonary edema and cough are left-sided signs.",
+  "xa": "فشل القلب الأيمن: تورم الأطراف وانتفاخ وريد الرقبة (JVD)."
+ },
+ "9012": {
+  "x": "Pink frothy sputum is a classic sign of pulmonary edema, usually from left-sided heart failure.",
+  "xa": "البلغم الوردي الرغوي علامة الوذمة الرئوية (Pulmonary edema)."
+ },
+ "9013": {
+  "x": "Pneumothorax typically causes sudden shortness of breath and sharp chest pain on the affected side.",
+  "xa": "الريح الصدرية (Pneumothorax): ضيق نفس مفاجئ وألم صدر."
+ },
+ "9014": {
+  "x": "Most pulmonary emboli come from untreated deep vein thrombosis that travels to the lungs.",
+  "xa": "أكثر سبب للجلطة الرئوية هو جلطة الساق غير المعالجة (DVT)."
+ },
+ "9015": {
+  "x": "Right upper quadrant pain after a fatty meal is typical of cholecystitis, because fat makes the gallbladder contract.",
+  "xa": "ألم أعلى يمين البطن بعد الأكل الدسم = التهاب المرارة (Cholecystitis)."
+ },
+ "9017": {
+  "x": "A sudden drop in blood pressure is an emergency, so the nurse puts patient safety first and assesses the patient right away; teaching the student can wait.",
+  "xa": "عند هبوط الضغط المفاجئ: قيّم المريض أولاً قبل تعليم الطالب.",
+  "q": "A patient develops sudden hypotension during a transfer while a student nurse is asking about the dialysis machine. What should the nurse do?",
+  "o": [
+   "Teach the student",
+   "Continue the transfer",
+   "Call for help",
+   "Assess the hypotensive patient"
+  ],
+  "a": 3
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "8817": {
+  "x": "\"How have you been feeling?\" invites the patient to answer freely in their own words, so it is open-ended; closed or direct questions get a yes/no or short fact.",
+  "xa": "السؤال المفتوح (open-ended) يخلي المريض يتكلم بحرية مو بس نعم أو لا."
+ },
+ "8818": {
+  "x": "In primary nursing one nurse takes full responsibility for a patient's total care, giving complete, continuous care; functional nursing splits care into tasks.",
+  "xa": "التمريض الأولي (Primary nursing) ممرضة وحدة مسؤولة عن كل رعاية المريض."
+ },
+ "8821": {
+  "x": "Poor performance that may affect patient safety should be reported through the chain of command to the supervisor; ignoring it or acting aggressively is unprofessional.",
+  "xa": "إذا الممرضة ما تؤدي شغلها صح، نبلغ المشرف (supervisor)."
+ },
+ "8823": {
+  "x": "A Mantoux (PPD) test is read 48–72 hours after injection by measuring induration; earlier or later readings are unreliable.",
+  "xa": "فحص مانتو (Mantoux) يُقرأ بعد 48–72 ساعة.",
+  "o": [
+   "24 to 48 hours",
+   "48 to 72 hours",
+   "72 to 96 hours",
+   "1 week"
+  ]
+ },
+ "8824": {
+  "x": "The Weber test uses a vibrating tuning fork placed on the middle of the head to check whether sound lateralizes, distinguishing conductive from sensorineural hearing loss.",
+  "xa": "فحص Weber يستخدم الشوكة الرنانة (tuning fork)."
+ },
+ "8825": {
+  "x": "In adults the ear canal curves upward, so the pinna is pulled up and back to straighten it; down and back is used for children under 3.",
+  "xa": "قطرة الأذن للكبار: نسحب صيوان الأذن لفوق وللخلف (up and back)."
+ },
+ "8826": {
+  "x": "COPD care focuses on airway clearance and oxygenation, so effective coughing and controlled oxygen therapy are priority; fluids help thin secretions and activity should be paced, not stopped.",
+  "xa": "أولوية مريض COPD: تنظيف مجرى الهواء والأكسجين."
+ },
+ "8827": {
+  "x": "Stable vital signs and the ability to care for oneself show the patient can manage safely at home; severe pain, unsafe walking and medication confusion all signal unreadiness.",
+  "xa": "المريض جاهز للخروج إذا علاماته الحيوية مستقرة ويقدر يعتني بنفسه."
+ },
+ "8828": {
+  "x": "The PPD (tuberculin) test is given intradermally to raise a small wheal that can be read for induration.",
+  "xa": "فحص PPD يُعطى داخل الجلد (intradermal)."
+ },
+ "8829": {
+  "x": "Intradermal allergy tests are injected almost parallel to the skin (bevel up, about 5–15°) to form a small bleb in the dermis.",
+  "xa": "الحقن داخل الجلد يكون تقريباً موازي للجلد."
+ },
+ "8830": {
+  "x": "Intradermal injections use a very shallow 5–15° angle with the bevel up so the drug stays in the dermis; 45° is subcutaneous and 90° is IM.",
+  "xa": "زاوية الحقن داخل الجلد (intradermal) من 5 إلى 15 درجة."
+ },
+ "8831": {
+  "x": "For an adult, about 3 mL is the generally accepted maximum volume for a single IM injection into a large muscle (e.g. ventrogluteal); larger volumes cause pain and poor absorption, and the deltoid takes only about 1 mL.",
+  "xa": "أقصى كمية آمنة للحقنة العضلية عند الكبار تقريباً 3 مل (deltoid بس 1 مل).",
+  "q": "A nurse is preparing to administer an intramuscular (IM) injection to an adult. What is the maximum recommended volume for a single injection into a large muscle?",
+  "o": [
+   "3 mL",
+   "6 mL",
+   "8 mL",
+   "10 mL"
+  ],
+  "a": 0
+ },
+ "8832": {
+  "x": "Before a home visit the nurse calls to confirm the appointment, making sure the patient is available and agrees, which also supports safety and respect.",
+  "xa": "قبل الزيارة المنزلية نتصل بالمريض ونأكد الموعد."
+ },
+ "8833": {
+  "x": "Assessment is the first step of the nursing process; documenting, informing or delegating all depend on assessment findings.",
+  "xa": "التقييم (Assessment) دايماً أول خطوة."
+ },
+ "8834": {
+  "x": "Keeping skin clean and dry reduces moisture-related breakdown; a regular mattress, fluid restriction and massaging reddened areas all increase ulcer risk.",
+  "xa": "نشف جلد المريض زين بعد التنظيف يمنع قرح الفراش."
+ },
+ "8836": {
+  "x": "BSE is done monthly about 5–7 days after menstruation starts, when breasts are least swollen and tender; postmenopausal women choose the same day each month.",
+  "xa": "فحص الثدي الذاتي بعد حوالي 7 أيام من بداية الدورة."
+ },
+ "8837": {
+  "x": "Speaking privately with a silent participant respects their dignity and lets the nurse find out about barriers and encourage participation; isolating or ignoring them is not helpful.",
+  "xa": "المشارك الساكت نكلمه على انفراد ونشجعه."
+ },
+ "8838": {
+  "x": "Most vaccines must be refrigerated at 2–8°C (cold chain); room temperature or freezing can destroy potency.",
+  "xa": "تُحفظ اللقاحات في الثلاجة بين 2 و 8 درجات مئوية."
+ },
+ "8839": {
+  "x": "Primary nursing gives one nurse responsibility for all the care of assigned patients; team and functional nursing divide the work among staff.",
+  "xa": "التمريض الأولي: الممرضة تسوي كل الرعاية لمرضاها."
+ },
+ "8840": {
+  "x": "High potassium and magnesium both depress nerve and muscle function, causing muscle weakness and dangerous cardiac arrhythmias.",
+  "xa": "ارتفاع البوتاسيوم والمغنيسيوم يسبب ضعف عضلات واضطراب نبض القلب."
+ },
+ "8841": {
+  "x": "Measles vaccination (in MMR) is estimated by WHO to have prevented more deaths than any other childhood vaccine, because measles is highly contagious and often fatal in young children.",
+  "xa": "لقاح الحصبة (MMR) أنقذ أكثر الأرواح بين اللقاحات.",
+  "o": [
+   "DTaP",
+   "MMR",
+   "Polio",
+   "Hep B"
+  ],
+  "a": 1
+ },
+ "8844": {
+  "x": "MMR is the combined vaccine against Measles, Mumps and Rubella.",
+  "xa": "MMR يعني الحصبة والنكاف والحصبة الألمانية."
+ },
+ "8845": {
+  "x": "A lactate of 18 mmol/L is far above the critical level (>4) and indicates severe tissue hypoperfusion or shock needing immediate action; the other values are normal or only mildly abnormal.",
+  "xa": "اللاكتات 18 قيمة حرجة جداً تدل على صدمة (shock)."
+ },
+ "8846": {
+  "x": "Scoliosis is a sideways (lateral) curvature of the spine; kyphosis is an exaggerated forward thoracic curve, lordosis an inward lumbar curve, and osteomyelitis a bone infection.",
+  "xa": "الانحناء الجانبي للعمود الفقري اسمه Scoliosis."
+ },
+ "8848": {
+  "x": "\"Ineffective airway clearance\" is an approved NANDA nursing diagnosis for breathing problems; the other phrases are not standard diagnostic labels.",
+  "xa": "التشخيص التمريضي الصحيح: Ineffective airway clearance."
+ },
+ "8849": {
+  "x": "Safe transfer uses good body mechanics, enough helpers and moving the patient smoothly in one direction with the body aligned, avoiding friction and injury.",
+  "xa": "ننقل المريض بحركة وحدة مع محاذاة الجسم وبمساعدة."
+ },
+ "8850": {
+  "x": "If the bag runs out early, the nurse hangs the next prescribed solution, checks and correctly resets the pump rate, and assesses the patient for fluid overload.",
+  "xa": "إذا خلص الكيس بدري نركب الكيس الجديد ونضبط سرعة المضخة صح."
+ },
+ "8851": {
+  "x": "Addressing the abuse privately and following the facility's policy is professional and safe; ignoring it or confronting publicly is inappropriate.",
+  "xa": "إذا الطبيب أساء لفظياً: نكلمه على انفراد ونتبع سياسة المستشفى."
+ },
+ "8853": {
+  "x": "Airborne precautions require a fitted N95 respirator (and a negative-pressure room); gown and gloves alone do not protect against airborne particles.",
+  "xa": "العزل الهوائي (airborne) يحتاج كمامة N95."
+ },
+ "8854": {
+  "x": "The nurse should promptly remind the colleague about confidentiality and move the discussion to a private place; continuing or ignoring breaches privacy.",
+  "xa": "نذكّر الزميلة بسرية المريض (confidentiality)."
+ },
+ "8856": {
+  "x": "A tourniquet left on too long blocks venous flow, causing stasis and hemoconcentration that can falsely alter lab results; it should stay on no longer than about 1 minute.",
+  "xa": "ترك الرباط الضاغط (tourniquet) فترة طويلة يقلل تدفق الدم ويغير نتائج التحاليل."
+ },
+ "8857": {
+  "x": "Objectivity means staying neutral and not letting personal opinions affect judgment; transference and countertransference involve projected feelings.",
+  "xa": "الحياد وعدم تأثير الرأي الشخصي اسمه الموضوعية (Objectivity)."
+ },
+ "8858": {
+  "x": "Logging out or locking the workstation protects patient data and prevents others using your account.",
+  "xa": "لما تتركين الكمبيوتر اقفلي أو اطلعي من الحساب."
+ },
+ "8859": {
+  "x": "Personal login credentials restrict record access to authorized users, mainly protecting patient privacy and confidentiality.",
+  "xa": "الدخول باسم وكلمة مرور يحمي خصوصية المريض."
+ },
+ "8860": {
+  "x": "A cuff that is too large compresses the artery too easily and gives a falsely low reading, while a too-small cuff gives a falsely high one.",
+  "xa": "الكفة الكبيرة تعطي قراءة ضغط أقل من الحقيقية."
+ },
+ "8861": {
+  "x": "Respecting patients' values and beliefs reflects cultural awareness and sensitivity.",
+  "xa": "احترام قيم ومعتقدات المريض يسمى الوعي الثقافي (Cultural awareness).",
+  "o": [
+   "Confidentiality",
+   "Safety",
+   "Cultural awareness",
+   "Standard precautions"
+  ]
+ },
+ "8862": {
+  "x": "A bed scale or hoist (sling) scale gives an accurate weight for a patient who cannot stand; estimates are unreliable.",
+  "xa": "المريض اللي ما يقدر يوقف نوزنه بميزان السرير (bed scale)."
+ },
+ "8863": {
+  "x": "Petechiae suggest low platelets from chemotherapy, so the nurse monitors for bleeding and starts bleeding precautions.",
+  "xa": "النمش (petechiae) مع الكيماوي يعني نراقب النزيف."
+ },
+ "8864": {
+  "x": "Fluid leaking into tissue means infiltration, so the infusion must be stopped first to limit tissue damage.",
+  "xa": "إذا تسرب المحلول تحت الجلد نوقف التسريب فوراً."
+ },
+ "8865": {
+  "x": "Sudden hypotension is a potential emergency, so the patient is assessed first; the student's question can wait.",
+  "xa": "انخفاض الضغط المفاجئ أولوية؛ نقيّم المريض أول."
+ },
+ "8867": {
+  "x": "A documentation error by a colleague is first addressed privately so it can be corrected properly; public announcement is unprofessional and ignoring it risks patient harm.",
+  "xa": "خطأ الزميل في التوثيق نكلمه فيه على انفراد أولاً."
+ },
+ "8868": {
+  "x": "Unsafe practice threatens patients and must be reported to the supervisor through the proper channels.",
+  "xa": "الممارسة غير الآمنة نبلغ عنها المشرف."
+ },
+ "8869": {
+  "x": "For a conscious adult with complete airway obstruction, the immediate action is abdominal thrusts (Heimlich maneuver); the other options are unrelated procedures.",
+  "xa": "الشخص اللي يختنق نسوي له ضغطات البطن (Heimlich maneuver).",
+  "o": [
+   "Leopold maneuvers",
+   "Trendelenburg position",
+   "Abdominal thrusts (Heimlich maneuver)",
+   "Valsalva maneuver"
+  ]
+ },
+ "8870": {
+  "x": "Addressing the colleague directly and assertively with \"I\" statements stops the behavior and protects the patient; gossip, public criticism and ignoring it are inappropriate (report it if it continues or harms the patient).",
+  "xa": "نكلم الزميل مباشرة بأسلوب حازم (I statements)."
+ },
+ "8871": {
+  "x": "The first step is to talk to the nurse privately about the false documentation; if it is not corrected, it is reported to the supervisor.",
+  "xa": "أول خطوة نكلم الممرضة على انفراد، وإذا ما تصحح نبلغ."
+ },
+ "8872": {
+  "x": "Speaking directly with the nurse addresses the disrespectful behavior and protects patient dignity; police are not needed and ignoring it is wrong.",
+  "xa": "نكلم الممرضة مباشرة عن تصرفها مع المريض."
+ },
+ "8873": {
+  "x": "Unsafe practice puts patients at risk, so it is reported to the charge nurse or supervisor.",
+  "xa": "الممارسة غير الآمنة نبلغ عنها رئيسة القسم."
+ },
+ "8874": {
+  "x": "If the person cannot breathe, speak or cough effectively, abdominal thrusts (Heimlich) are done immediately; giving water could worsen the obstruction.",
+  "xa": "الاختناق الكامل: نسوي Heimlich فوراً."
+ },
+ "8875": {
+  "x": "The nurse educates the students that documenting care not performed is falsification and makes them correct it; ignoring or joining is unethical.",
+  "xa": "نعلّم الطلاب ونصحح لهم: ما نوثق شي ما سويناه."
+ },
+ "8876": {
+  "x": "Swelling, coolness and pallor at the IV site indicate infiltration, so the infusion is stopped first, then the arm is elevated.",
+  "xa": "تورم وبرودة وشحوب مكان الكانيولا = تسرب (infiltration)؛ نوقف التسريب أول."
+ },
+ "8877": {
+  "x": "A barrel chest (increased AP diameter) results from air trapping and hyperinflation in emphysema.",
+  "xa": "الصدر البرميلي (barrel chest) علامة انتفاخ الرئة (Emphysema)."
+ },
+ "8878": {
+  "x": "Billing for care not given is fraud and must be reported to the manager.",
+  "xa": "الفوترة بدون علاج احتيال؛ نبلغ المدير."
+ },
+ "8879": {
+  "x": "The nurse should privately remind the colleague about patient confidentiality; joining in or ignoring breaches privacy.",
+  "xa": "نذكّر الزميل على انفراد بسرية المريض.",
+  "o": [
+   "Privately remind the colleague about patient confidentiality",
+   "Ignore",
+   "Join discussion",
+   "Report immediately"
+  ]
+ },
+ "8881": {
+  "x": "Speaking privately with the assistant and educating them corrects the breach respectfully; public confrontation is unprofessional.",
+  "xa": "نكلم المساعد على انفراد ونعلمه عن السرية."
+ },
+ "8882": {
+  "x": "The nurse reminds the colleague about confidentiality right away to stop the breach.",
+  "xa": "نذكّر الممرضة بالسرية (confidentiality)."
+ },
+ "8883": {
+  "x": "Reminding colleagues about confidentiality stops the privacy breach immediately and professionally.",
+  "xa": "نذكّر الزملاء بسرية معلومات المريض."
+ },
+ "8887": {
+  "x": "A planned study to gather new knowledge about mothers from different cultures is research.",
+  "xa": "الدراسة على أمهات من ثقافات مختلفة هدفها البحث (Research)."
+ },
+ "8888": {
+  "x": "Posting patient photos without consent is a serious privacy violation that must be reported.",
+  "xa": "نشر صور المرضى بدون إذن مخالفة خطيرة؛ نبلغ عنها."
+ },
+ "8890": {
+  "x": "The Mantoux test is given intradermally (0.1 mL PPD) on the inner forearm.",
+  "xa": "فحص مانتو يُعطى داخل الجلد (intradermal)."
+ },
+ "8893": {
+  "x": "Cell phones should be kept at least about 15 cm from the pacemaker (use the opposite ear, not in a chest pocket); microwaves and normal walking are safe.",
+  "xa": "مريض منظم القلب (pacemaker) لا يحط الجوال فوق مكان الجهاز."
+ },
+ "8894": {
+  "x": "A missed entry is added as a late entry with the current date and time, clearly labeled; inserting it in old blank spaces is falsification.",
+  "xa": "نسيت التوثيق؟ اكتبي ملاحظة متأخرة (late entry) بالتاريخ والوقت الحالي."
+ },
+ "8895": {
+  "x": "Patient information cannot be given to unverified callers over the phone, to protect confidentiality.",
+  "xa": "ما نعطي معلومات المريض بالتلفون."
+ },
+ "8898": {
+  "x": "The omission is recorded as a late entry with the current date, time and reason; altering or deleting notes is illegal.",
+  "xa": "نكتب ملاحظة متأخرة (late entry) مع التاريخ والوقت والسبب."
+ },
+ "8899": {
+  "x": "Repeated lateness and leaving early compromise coverage and safety, so it is reported to the supervisor.",
+  "xa": "التأخير المتكرر يأثر على المرضى؛ نبلغ المشرف."
+ },
+ "8900": {
+  "x": "Justifying one's actions is a defensive response; empathy, encouraging discussion and clarifying feelings are therapeutic.",
+  "xa": "تبرير التصرفات يعتبر رد دفاعي (defensive)."
+ },
+ "8903": {
+  "x": "Saying things will look better tomorrow is false reassurance; it dismisses the patient's feelings and blocks communication.",
+  "xa": "\"بكرة بتصير أحسن\" طمأنة كاذبة (false reassurance)."
+ },
+ "8904": {
+  "x": "\"Tell me how you feel\" invites the colleague to express grief; telling them to be strong or not worry dismisses feelings.",
+  "xa": "الرد العلاجي: \"قولي لي وش تحسين\"."
+ },
+ "8905": {
+  "x": "Restraining without an order is unsafe and illegal, so the nurse protects the patient immediately and reports to the nurse in charge.",
+  "xa": "التقييد بدون أمر طبي: نحمي المريض ونبلغ المسؤولة."
+ },
+ "8906": {
+  "x": "After scene safety, the rescuer checks responsiveness and breathing before starting CPR or calling for help.",
+  "xa": "بعد التأكد من أمان المكان نتأكد من استجابة المصاب."
+ },
+ "8907": {
+  "x": "A sharps container is a puncture-resistant box for disposing of needles and sharp objects to prevent needlestick injuries.",
+  "xa": "حاوية الأدوات الحادة (sharps container) للإبر والأدوات الحادة."
+ },
+ "8908": {
+  "x": "The nurse talks to them privately and reminds them about confidentiality, as hallway talk can be overheard.",
+  "xa": "نكلمهم على انفراد ونذكرهم بالسرية."
+ },
+ "8909": {
+  "x": "Burnout is best managed with stress management strategies and education; a vacation or unit change alone does not fix the cause.",
+  "xa": "الاحتراق الوظيفي (burnout) علاجه إدارة الضغوط والتثقيف."
+ },
+ "8911": {
+  "x": "Following a group (factory workers) over time to see who develops a disease is a cohort study.",
+  "xa": "متابعة مجموعة مع الوقت لمعرفة من يصاب بمرض = دراسة أترابية (Cohort)."
+ },
+ "8913": {
+  "x": "A group discussion is a form of group psychotherapy, where patients share experiences and gain insight; behavior therapy focuses on changing behavior with reinforcement.",
+  "xa": "جلسة النقاش الجماعي نوع من العلاج النفسي (Psychotherapy).",
+  "a": 2
+ },
+ "8914": {
+  "x": "Patient satisfaction is a direct outcome indicator of care quality; staffing numbers are structure measures.",
+  "xa": "رضا المريض مؤشر لجودة الرعاية."
+ },
+ "8915": {
+  "x": "Suspected impairment endangers patients and must be reported to the nursing supervisor; confronting alone or gossiping is inappropriate.",
+  "xa": "إذا شككت إن زميل سكران نبلغ المشرفة."
+ },
+ "8916": {
+  "x": "Physiologic jaundice appears after 24 hours and peaks around day 3–4, then resolves within 1–2 weeks.",
+  "xa": "اليرقان الفسيولوجي يبلغ ذروته في اليوم 3–4."
+ },
+ "8917": {
+  "x": "Vitamin D increases calcium absorption from the intestine.",
+  "xa": "فيتامين D يساعد على امتصاص الكالسيوم."
+ },
+ "8918": {
+  "x": "Not taking aggression personally helps the nurse stay calm and therapeutic; arguing or responding aggressively escalates it.",
+  "xa": "مع المريض العدواني: لا تأخذين تصرفه بشكل شخصي."
+ },
+ "8919": {
+  "x": "BSE uses the finger pads with light, medium and deep pressure to feel all tissue layers, done monthly and also lying down.",
+  "xa": "فحص الثدي بثلاث درجات ضغط: خفيف ومتوسط وعميق."
+ }
+}
