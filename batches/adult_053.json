@@ -1,0 +1,371 @@
+{
+ "12079": {
+  "x": "Hemoglobin electrophoresis identifies abnormal or reduced hemoglobin chains, which confirms thalassemia; CT, liver biopsy and troponin do not diagnose it.",
+  "xa": "فحص الهيموغلوبين الكهربائي (Hb electrophoresis) يشخّص الثلاسيميا."
+ },
+ "12080": {
+  "x": "The forward bending (Adams) test shows a rib hump or uneven back, revealing scoliosis; Romberg tests balance and Kernig's sign tests meningeal irritation.",
+  "xa": "اختبار الانحناء للأمام (Forward bending) يكشف انحناء العمود الفقري."
+ },
+ "12081": {
+  "x": "Hemoglobin electrophoresis detects hemoglobin S and confirms sickle cell disease; a CBC only shows anemia without identifying the hemoglobin type.",
+  "xa": "تأكيد الأنيميا المنجلية يكون بفحص Hb electrophoresis."
+ },
+ "12082": {
+  "x": "The confrontation test compares the patient's visual fields with the examiner's to check peripheral vision; Snellen measures central acuity and Rinne tests hearing.",
+  "xa": "فحص المجال البصري الجانبي يكون بـ Confrontation test."
+ },
+ "12083": {
+  "x": "Bacterial meningitis typically lowers CSF glucose and raises WBCs and protein, so a normal glucose level argues against meningitis.",
+  "xa": "سكر طبيعي في سائل النخاع (CSF) يدل على عدم وجود التهاب السحايا."
+ },
+ "12085": {
+  "x": "A stethoscope is the instrument used to listen to both heart and lung sounds; the others measure pressure, oxygen saturation or blood flow.",
+  "xa": "السماعة (Stethoscope) تُستخدم لسماع أصوات القلب والرئة."
+ },
+ "12086": {
+  "x": "A stethoscope is the instrument used to listen to both heart and lung sounds; the others measure pressure, oxygen saturation or blood flow.",
+  "xa": "السماعة (Stethoscope) تُستخدم لسماع أصوات القلب والرئة.",
+  "q": "Which tool allows the nurse to auscultate both heart and lung sounds?"
+ },
+ "12087": {
+  "x": "SBAR (Situation, Background, Assessment, Recommendation) is the structured tool for handover communication; PICO is for research questions and SOAP for documentation.",
+  "xa": "أداة التسليم بين الشفتات هي SBAR."
+ },
+ "12088": {
+  "x": "The hypoglossal nerve (CN XII) controls tongue movement; the patient pushes the tongue against a tongue depressor to test its strength.",
+  "xa": "العصب تحت اللسان (CN XII) يُفحص بخافض اللسان (Tongue depressor) لقياس قوة اللسان."
+ },
+ "12090": {
+  "x": "ST-segment elevation on ECG together with a rise in cardiac troponin confirms acute MI; the other combinations are not diagnostic.",
+  "xa": "تأكيد الجلطة القلبية: ارتفاع ST مع ارتفاع التروبونين (Troponin)."
+ },
+ "12091": {
+  "x": "In adults, vitamin D deficiency causes poor bone mineralization (osteomalacia), leading to bone pain and muscle weakness; bruising suggests vitamin K or C deficiency.",
+  "xa": "نقص فيتامين D عند الكبار يسبب ضعف العضلات وألم ولين العظام (Osteomalacia).",
+  "a": 2,
+  "o": [
+   "Nausea and vomiting",
+   "Tremors and confusion",
+   "Muscle weakness and generalized bone pain/softening (osteomalacia)",
+   "Excessive bruising and easy bleeding"
+  ]
+ },
+ "12092": {
+  "x": "Vitamin B12 deficiency causes megaloblastic (pernicious) anemia and nerve damage such as peripheral neuropathy; bleeding gums point to vitamin C deficiency.",
+  "xa": "نقص فيتامين B12 يسبب فقر دم ضخم الخلايا واعتلال الأعصاب الطرفية.",
+  "a": 2
+ },
+ "12094": {
+  "x": "Older adults are routinely advised to get annual influenza vaccine and pneumococcal vaccine because they face high risk of severe respiratory infections.",
+  "xa": "كبار السن يُعطون لقاح الإنفلونزا ولقاح المكورات الرئوية (Pneumococcal)."
+ },
+ "12096": {
+  "x": "A tonic seizure causes sudden sustained muscle stiffening, which can include the neck; absence and atonic seizures involve loss of awareness or tone instead.",
+  "xa": "النوبة التوترية (Tonic seizure) تسبب تيبّس العضلات ومنها الرقبة."
+ },
+ "12097": {
+  "x": "Among the listed designs, the randomized controlled trial gives the strongest evidence because randomization reduces bias; expert opinion ranks lowest.",
+  "xa": "أقوى دليل من بين الخيارات هو التجربة العشوائية المنضبطة (RCT).",
+  "q": "Which type of study provides the strongest level of evidence in evidence-based practice?"
+ },
+ "12099": {
+  "x": "Measles-containing vaccine is the vaccine classically linked to the 9-month visit, so MMR/varicella is the best choice; BCG and hepatitis B are given at birth.",
+  "xa": "في عمر 9 أشهر يُعطى لقاح الحصبة (MMR)."
+ },
+ "12100": {
+  "x": "The oral rotavirus vaccine contains live attenuated virus and may cause mild, short-lived diarrhea or irritability in infants.",
+  "xa": "لقاح الروتا (Rotavirus) قد يسبب إسهالاً خفيفاً للرضيع."
+ },
+ "12102": {
+  "x": "The varicella vaccine is a live vaccine that protects against chickenpox; BCG protects against TB and DTaP against diphtheria, tetanus and pertussis.",
+  "xa": "لقاح الجديري المائي هو Varicella vaccine."
+ },
+ "12103": {
+  "x": "At 18 months children receive booster and second doses such as DTaP, polio, MMR and varicella; hepatitis B birth dose and rotavirus are given much earlier.",
+  "xa": "في عمر 18 شهر تُعطى جرعات منشطة مثل DTaP وشلل الأطفال وMMR والجديري."
+ },
+ "12104": {
+  "x": "Annual influenza vaccine is especially recommended for the elderly because they have a high risk of flu complications and death.",
+  "xa": "لقاح الإنفلونزا مهم جداً لكبار السن."
+ },
+ "12105": {
+  "x": "Around 11–12 years a booster of tetanus, diphtheria and pertussis (Tdap) is given; BCG is a birth dose and MMR is completed in early childhood.",
+  "xa": "في عمر 12 سنة تُعطى جرعة منشطة من DPT (Tdap).",
+  "a": 3
+ },
+ "12106": {
+  "x": "Diabetic patients are at high risk of invasive pneumococcal disease, so the pneumococcal vaccine is strongly recommended (along with yearly influenza vaccine).",
+  "xa": "مريض السكري يحتاج لقاح المكورات الرئوية (Pneumococcal) مع لقاح الإنفلونزا السنوي."
+ },
+ "12108": {
+  "x": "The influenza vaccine, given yearly, lowers the risk of pneumonia, hospitalization and death from flu in adults and the elderly.",
+  "xa": "لقاح الإنفلونزا السنوي يقي كبار السن من مضاعفات الإنفلونزا."
+ },
+ "12109": {
+  "x": "In the Saudi schedule, hepatitis A vaccine is given at 18 months; BCG and hepatitis B start at birth and rotavirus ends in early infancy.",
+  "xa": "في الجدول السعودي يُعطى لقاح التهاب الكبد A في عمر 18 شهر."
+ },
+ "12110": {
+  "x": "Annual influenza vaccination is routinely recommended for all adults; BCG and OPV are childhood vaccines.",
+  "xa": "لقاح الإنفلونزا يُنصح به لكل البالغين سنوياً."
+ },
+ "12112": {
+  "x": "Smallpox vaccine uses the live vaccinia virus, which gives cross-protection against variola; it was the vaccine used to eradicate smallpox.",
+  "xa": "لقاح الجدري هو فيروس Vaccinia."
+ },
+ "12114": {
+  "x": "The varicella vaccine protects against chickenpox; MMR covers measles, mumps and rubella only.",
+  "xa": "لقاح الجديري المائي هو Varicella vaccine."
+ },
+ "12115": {
+  "x": "MMR is a combined live vaccine against measles, mumps and rubella; DTaP, IPV and Hib protect against other diseases.",
+  "xa": "لقاح MMR يحمي من الحصبة والنكاف والحصبة الألمانية."
+ },
+ "12117": {
+  "x": "Measles vaccination (MMR) has prevented millions of child deaths worldwide and is one of the vaccines with the greatest measured impact on mortality.",
+  "xa": "لقاح الحصبة (MMR) قلّل وفيات الأطفال بشكل كبير.",
+  "a": 0,
+  "o": [
+   "MMR vaccine",
+   "BCG vaccine",
+   "Hepatitis B",
+   "Polio vaccine"
+  ]
+ },
+ "12118": {
+  "x": "MMR is given at 12 months in the Saudi schedule (with OPV, PCV and meningococcal); hepatitis B doses are completed at 6 months.",
+  "xa": "في عمر 12 شهر يُعطى لقاح MMR.",
+  "a": 2
+ },
+ "12119": {
+  "x": "Adults are advised to get influenza vaccine every year and a Tdap/Td booster every 10 years; rotavirus, Hib and BCG are childhood vaccines.",
+  "xa": "البالغون يحتاجون لقاح الإنفلونزا وجرعة منشطة Tdap."
+ },
+ "12120": {
+  "x": "Vitamin B6 (pyridoxine) is needed to make serotonin and melatonin, so its deficiency is linked to insomnia and disturbed sleep.",
+  "xa": "نقص فيتامين B6 مرتبط باضطرابات النوم لأنه يدخل في تصنيع الميلاتونين."
+ },
+ "12121": {
+  "x": "Vitamin A is needed to form rhodopsin in the retina, so its deficiency causes night blindness first.",
+  "xa": "نقص فيتامين A يسبب العشى الليلي (Night blindness)."
+ },
+ "12122": {
+  "x": "Low folic acid (vitamin B9) before and early in pregnancy increases the risk of neural tube defects such as spina bifida.",
+  "xa": "نقص حمض الفوليك (B9) يسبب عيوب الأنبوب العصبي."
+ },
+ "12123": {
+  "x": "Vitamin B12 comes almost only from animal foods, so strict vegetarians are most likely to be deficient.",
+  "xa": "النباتيون أكثر عرضة لنقص فيتامين B12."
+ },
+ "12124": {
+  "x": "Vegans eat no animal products, which are the main source of vitamin B12, so B12 deficiency is the most common.",
+  "xa": "النباتي الصرف (Vegan) أكثر عرضة لنقص فيتامين B12."
+ },
+ "12125": {
+  "x": "Vitamin D (as calcitriol) increases calcium absorption from the intestine; vitamin K is for clotting.",
+  "xa": "فيتامين D يزيد امتصاص الكالسيوم."
+ },
+ "12127": {
+  "x": "Vitamin D is essential for absorbing calcium from the gut and maintaining bone mineralization.",
+  "xa": "فيتامين D ضروري لامتصاص الكالسيوم."
+ },
+ "12128": {
+  "x": "Vitamin A supports the retina and cornea and is essential for normal vision.",
+  "xa": "فيتامين A مهم لصحة العين والنظر."
+ },
+ "12130": {
+  "x": "Vitamin A forms visual pigment (rhodopsin) needed for night vision and keeps the cornea healthy.",
+  "xa": "فيتامين A مهم للرؤية الليلية وصحة العين."
+ },
+ "12133": {
+  "x": "Isoniazid depletes pyridoxine, so vitamin B6 is given with INH to prevent peripheral neuropathy.",
+  "xa": "يُعطى فيتامين B6 مع دواء INH للوقاية من اعتلال الأعصاب."
+ },
+ "12135": {
+  "x": "Each user must enter orders under their own login for security and accountability, so the nurse logs off and asks the resident to use their own credentials.",
+  "xa": "لا تترك حسابك مفتوحاً لغيرك؛ سجّل خروج وكل شخص يدخل بحسابه."
+ },
+ "12136": {
+  "x": "Pain and resistance when extending the knee after flexing the hip and knee to 90 degrees is a positive Kernig's sign, indicating meningeal irritation.",
+  "xa": "ألم عند فرد الركبة بعد ثني الورك = علامة كيرنج (Kernig's sign)."
+ },
+ "12137": {
+  "x": "Stridor is a high-pitched, harsh crowing sound on inspiration caused by upper airway narrowing; wheezes are musical sounds from narrowed lower airways.",
+  "xa": "الصوت الحاد الخشن أثناء الشهيق هو Stridor."
+ },
+ "12138": {
+  "x": "Stridor signals upper airway obstruction that can quickly become complete, so it needs immediate intervention.",
+  "xa": "الـ Stridor يدل على انسداد المجرى الهوائي العلوي ويحتاج تدخل فوري."
+ },
+ "12139": {
+  "x": "Right lower quadrant pain on internal rotation of the flexed right hip is the obturator sign, suggesting an inflamed appendix near the obturator muscle.",
+  "xa": "ألم عند تدوير الورك المثني للداخل = علامة Obturator في الزائدة."
+ },
+ "12142": {
+  "x": "Carpal spasm during cuff inflation (Trousseau's sign) reflects neuromuscular irritability caused by low calcium.",
+  "xa": "علامة تروسو (Trousseau's sign) تدل على نقص الكالسيوم."
+ },
+ "12143": {
+  "x": "In passive ROM the joint should be moved only to the point of resistance; forcing it can injure the joint, so the nurse stops the movement.",
+  "xa": "عند الشعور بمقاومة في تمارين ROM توقف فوراً ولا تضغط."
+ },
+ "12144": {
+  "x": "The nurse should first speak to the colleagues privately and remind them of confidentiality, escalating to a supervisor only if the behaviour continues.",
+  "xa": "كلّم الزملاء على انفراد وذكّرهم بسرية معلومات المريض.",
+  "a": 2
+ },
+ "12146": {
+  "x": "The whisper test checks hearing, which is a function of the vestibulocochlear nerve (CN VIII).",
+  "xa": "اختبار الهمس يفحص السمع (العصب الثامن VIII).",
+  "q": "The whisper test from 1 meter assesses:"
+ },
+ "12147": {
+  "x": "A white pupillary reflex (leukocoria), especially in a child, is the classic warning sign of retinoblastoma and needs urgent referral.",
+  "xa": "البقعة البيضاء في بؤبؤ عين الطفل تدل على Retinoblastoma.",
+  "q": "A white spot (white pupillary reflex) in a child's eye suggests which diagnosis?"
+ },
+ "12148": {
+  "x": "Pregnant women are a recognized vulnerable population because of increased health risks for both mother and fetus.",
+  "xa": "الحوامل من الفئات المستضعفة (Vulnerable population)."
+ },
+ "12149": {
+  "x": "Early osteoporotic fractures commonly involve the distal radius (wrist, Colles fracture) after a fall on an outstretched hand.",
+  "xa": "أول كسور هشاشة العظام غالباً في الرسغ (Colles fracture).",
+  "q": "Which site is affected first in early osteoporosis?"
+ },
+ "12151": {
+  "x": "Placing drops in the lower conjunctival sac avoids dropping them directly on the sensitive cornea and prevents corneal injury.",
+  "xa": "القطرة توضع في الكيس الملتحمي لتجنب إيذاء القرنية."
+ },
+ "12152": {
+  "x": "Breast milk is low in vitamin D, so breastfed infants receive daily vitamin D supplements to prevent rickets.",
+  "xa": "حليب الأم قليل في فيتامين D لذلك يُعطى الرضيع مكمل فيتامين D."
+ },
+ "12153": {
+  "x": "Laxatives increase bowel motility and pressure, which can rupture an inflamed appendix and cause peritonitis.",
+  "xa": "الملينات ممنوعة في الزائدة لأنها قد تسبب انفجارها."
+ },
+ "12154": {
+  "x": "High fluid intake dilutes urine and helps excrete uric acid, preventing crystal and kidney stone formation.",
+  "xa": "شرب السوائل يمنع تكوّن بلورات حمض اليوريك (Uric acid)."
+ },
+ "12155": {
+  "x": "Women have a short urethra close to the anus, and wiping back to front brings bacteria to the urethra, raising UTI risk.",
+  "xa": "المرأة أكثر عرضة لالتهاب البول بسبب قصر الإحليل والنظافة الخاطئة."
+ },
+ "12156": {
+  "x": "Uniforms help patients identify staff roles and reduce transfer of microorganisms from street clothes.",
+  "xa": "الزي الرسمي للتعريف المهني والوقاية من العدوى."
+ },
+ "12157": {
+  "x": "Hospital uniforms mainly allow patients and staff to recognize each professional's role.",
+  "xa": "الزي الرسمي يساعد على التعريف المهني."
+ },
+ "12158": {
+  "x": "Aspirin inhibits platelet aggregation, limiting further clot growth in the coronary artery during MI.",
+  "xa": "الأسبرين يمنع تجمع الصفائح الدموية في الجلطة."
+ },
+ "12161": {
+  "x": "Among the options, the key purpose of a clean uniform worn only at work is to reduce the spread of infection.",
+  "xa": "الزي الرسمي يقلل انتقال العدوى."
+ },
+ "12162": {
+  "x": "Mannitol is an osmotic diuretic; in diabetics who may already have osmotic diuresis and kidney disease it can worsen dehydration and renal function.",
+  "xa": "المانيتول يسبب إدرار بولي أسموزي قد يزيد الجفاف ويضر الكلى عند مريض السكري."
+ },
+ "12163": {
+  "x": "Taking pills with a full glass of water helps them reach the stomach and prevents them from irritating or sticking in the esophagus.",
+  "xa": "شرب الماء مع الحبوب يمنع تهيج المريء."
+ },
+ "12164": {
+  "x": "MAOIs block breakdown of tyramine, which then releases norepinephrine and can cause a hypertensive crisis with severe occipital headache.",
+  "xa": "مع MAOIs تجنب الأكل الغني بالتيرامين لأنه يسبب ارتفاع ضغط حاد مع صداع."
+ },
+ "12165": {
+  "x": "Formula prepared with unsafe water or wrong dilution can cause infection and complications, which is why correct preparation is essential.",
+  "xa": "الحليب الصناعي إذا حُضّر بشكل خاطئ يزيد خطر العدوى والمضاعفات."
+ },
+ "12167": {
+  "x": "TPN is highly concentrated glucose, so it is started slowly to let the pancreas adjust insulin output and prevent hyperglycemia.",
+  "xa": "نبدأ التغذية الوريدية (TPN) ببطء لمنع ارتفاع السكر.",
+  "q": "Why is TPN started slowly?"
+ },
+ "12168": {
+  "x": "Rh immune globulin (RhoGAM) given to an Rh-negative mother destroys fetal Rh-positive cells before she forms antibodies, protecting future pregnancies.",
+  "xa": "حقنة Anti-D (RhoGAM) تمنع الأم من تكوين أجسام مضادة.",
+  "q": "Why is Rh immune globulin (Anti-D) given to the Rh-negative mother?"
+ },
+ "12170": {
+  "x": "A competent adult has the right to refuse treatment, so the nurse respects her decision, ensures she is informed and offers support.",
+  "xa": "احترم قرار المريضة برفض العلاج وقدّم لها الدعم.",
+  "q": "A woman with cancer refuses to continue treatment. What should the nurse do?"
+ },
+ "12171": {
+  "x": "A cystocele is the bladder bulging into the vagina, which commonly causes stress urinary incontinence and frequency.",
+  "xa": "القيلة المثانية (Cystocele) تسبب سلس البول.",
+  "q": "A woman with a cystocele most likely experiences:"
+ },
+ "12172": {
+  "x": "Right lower quadrant pain and tenderness with fever is the classic picture of appendicitis; diverticulitis usually causes left lower quadrant pain.",
+  "xa": "ألم وحساسية في أسفل البطن الأيمن مع حرارة = التهاب الزائدة (Appendicitis).",
+  "a": 3,
+  "q": "A woman has pain and tenderness in the right lower iliac region with fever. What is the most likely diagnosis?"
+ },
+ "12174": {
+  "x": "The thyroid actively takes up iodine, so it concentrates radioactive iodine; potassium iodide saturates the gland to block this uptake.",
+  "xa": "الغدة الدرقية أكثر عضو يمتص اليود المشع."
+ },
+ "12175": {
+  "x": "Under WHO/Saudi color coding, the yellow puncture-resistant sharps container is for needles and other sharps.",
+  "xa": "حاوية الأدوات الحادة الصفراء للإبر والأدوات الحادة (Sharps).",
+  "a": 2,
+  "q": "A yellow sharps container is used for:"
+ },
+ "12176": {
+  "x": "A question that can be answered with yes or no is a closed-ended question; open-ended questions invite a full response.",
+  "xa": "السؤال اللي جوابه نعم أو لا هو سؤال مغلق (Closed-ended).",
+  "q": "A question that can be answered with yes or no is called:"
+ },
+ "12177": {
+  "x": "The appropriate step is to remind the nurses politely about patient confidentiality and to stop discussing it in public.",
+  "xa": "ذكّر الممرضات بسرية معلومات المريض."
+ },
+ "12178": {
+  "x": "Bleeding with cramping and a dilated cervix means the pregnancy cannot be saved, which is an inevitable abortion; threatened abortion has a closed cervix.",
+  "xa": "نزيف مع مغص وعنق رحم مفتوح = إجهاض حتمي (Inevitable).",
+  "q": "A pregnant woman presents with vaginal bleeding, abdominal cramping pain and a dilated cervix. What is the possible diagnosis the nurse should suspect?"
+ },
+ "12179": {
+  "x": "Iron is best absorbed on an empty stomach, and vitamin C enhances absorption; milk and antacids reduce it, and black stools are expected.",
+  "xa": "الحديد يؤخذ على معدة فارغة مع فيتامين C لزيادة الامتصاص.",
+  "q": "What is the most important instruction for a patient taking iron supplements?"
+ },
+ "12180": {
+  "x": "The nurse should first talk to the patient privately and calmly to de-escalate and protect others' privacy before escalating.",
+  "xa": "تكلم مع المريض على انفراد بهدوء أولاً.",
+  "q": "A patient is arguing loudly with another patient. What should the nurse do first?"
+ },
+ "12181": {
+  "x": "Calcium oxalate stones are the most common type of kidney stone; uric acid, struvite and cystine stones are less common.",
+  "xa": "أكثر أنواع حصى الكلى شيوعاً هي Calcium oxalate.",
+  "q": "What is the most common type of renal calculi (kidney stone)?",
+  "o": [
+   "Uric acid stones",
+   "Cystine stones",
+   "Calcium oxalate stones",
+   "Struvite stones"
+  ]
+ },
+ "12182": {
+  "x": "A normal adult respiratory rate is 12–20 breaths per minute; rates above 20 suggest tachypnea and below 12 bradypnea.",
+  "xa": "معدل التنفس الطبيعي للبالغ 12–20 نفس بالدقيقة.",
+  "q": "What is the normal range for adult respiratory rate?",
+  "o": [
+   "8–10 breaths per minute",
+   "12–20 breaths per minute",
+   "22–28 breaths per minute",
+   "30–40 breaths per minute"
+  ]
+ }
+}

@@ -1,0 +1,397 @@
+{
+ "12431": {
+  "x": "Empathy (acknowledging the mother's grief and guilt without agreeing she is to blame) is the therapeutic response; agreeing with her reinforces guilt and sympathy focuses on the nurse's own feelings.",
+  "xa": "الأفضل إظهار التعاطف (Empathy) مع مشاعرها بدون الموافقة على لوم نفسها.",
+  "q": "A depressed mother says her son died in a swimming pool and she is responsible. What should the nurse do?"
+ },
+ "12436": {
+  "x": "Choosing words by their sound (rhyming) rather than meaning, as in 'shop, hop, bop, top', is clang association.",
+  "xa": "ربط الكلمات بالقافية والصوت بدل المعنى اسمه Clang association.",
+  "q": "A nurse is trying to establish a therapeutic relationship with a patient with schizophrenia. During the conversation he says, \"I go shop, hop, bop, top.\" Which symptom does this speech pattern reflect?"
+ },
+ "12437": {
+  "x": "Panic causes hyperventilation, which blows off CO2 and lowers PaCO2, producing respiratory alkalosis.",
+  "xa": "فرط التنفس في نوبة الهلع يطرد CO2 فيسبب قلاء تنفسي (Respiratory alkalosis)."
+ },
+ "12440": {
+  "x": "Staying with the patient and calmly exploring what they are experiencing right now is the best first response; 'just relax' is dismissive and changing the subject ignores the patient.",
+  "xa": "أول خطوة: البقاء مع المريض وسؤاله بهدوء عما يشعر به الآن."
+ },
+ "12441": {
+  "x": "Lithium is handled by the kidneys like sodium, so a steady sodium and fluid intake keeps lithium levels stable; low sodium or fluid restriction raises the risk of toxicity.",
+  "xa": "مريض الليثيوم يحافظ على كمية صوديوم وسوائل ثابتة لتجنب التسمم."
+ },
+ "12444": {
+  "x": "Alcohol is a CNS depressant that adds to the sedative and respiratory-depressant effects of benzodiazepines, so it must be avoided.",
+  "xa": "مع البنزوديازيبينات يجب تجنب الكحول (Alcohol) لأنه يزيد تثبيط الجهاز العصبي والتنفس.",
+  "o": [
+   "Caffeine",
+   "Alcohol",
+   "Tobacco",
+   "Dairy products"
+  ]
+ },
+ "12445": {
+  "x": "Antidepressants need 2–4 weeks to work, so sudden marked elation three days after diagnosis suggests the original diagnosis was wrong (e.g., bipolar disorder).",
+  "xa": "مضادات الاكتئاب تحتاج أسابيع لتعمل، فالفرح المفاجئ بعد 3 أيام يدل على تشخيص خاطئ."
+ },
+ "12446": {
+  "x": "Manipulative, deceitful clients need clear, consistent limits enforced by all staff to prevent manipulation and protect others.",
+  "xa": "مع اضطراب الشخصية المعادية للمجتمع: وضع حدود واضحة وثابتة."
+ },
+ "12449": {
+  "x": "Positive symptoms are added experiences such as hallucinations and delusions; flat affect, withdrawal and poverty of speech are negative symptoms.",
+  "xa": "الهلوسة (Hallucinations) من الأعراض الإيجابية للفصام."
+ },
+ "12452": {
+  "x": "Anhedonia (loss of pleasure) is a deficit in normal function, so it is a negative symptom.",
+  "xa": "فقدان الاستمتاع (Anhedonia) من الأعراض السلبية للفصام."
+ },
+ "12456": {
+  "x": "Empathy (acknowledging the mother's grief and guilt without agreeing she is to blame) is the therapeutic response; agreeing with her reinforces guilt and sympathy focuses on the nurse's own feelings.",
+  "xa": "الأفضل إظهار التعاطف (Empathy) مع مشاعرها بدون الموافقة على لوم نفسها.",
+  "a": 3,
+  "q": "A depressed mother tells the nurse that her son died in a swimming pool and she is responsible. What should the nurse do?",
+  "o": [
+   "You are right",
+   "Show sympathy",
+   "Repeat the mother's words to clarify",
+   "Empathy"
+  ]
+ },
+ "12460": {
+  "x": "On admission, the PTSD client should not be pushed into detailed trauma discussion; teaching distraction and grounding techniques helps manage intrusive memories and anxiety safely.",
+  "xa": "مريض PTSD: نعلمه طرق التشتيت والتهدئة ولا نجبره على تفاصيل الصدمة."
+ },
+ "12467": {
+  "x": "Agranulocytosis is the classic serious adverse effect of clozapine, an atypical antipsychotic, so WBC/ANC must be monitored.",
+  "xa": "نقص الخلايا المحببة (Agranulocytosis) أشهر أثر جانبي لـ Clozapine وهو مضاد ذهان غير نمطي.",
+  "q": "A patient receiving a psychotropic medication develops agranulocytosis. Which type of medication most likely caused this side effect?",
+  "o": [
+   "Typical antipsychotic",
+   "Atypical antipsychotic",
+   "Selective serotonin reuptake inhibitor",
+   "Noradrenaline reuptake inhibitor"
+  ]
+ },
+ "12469": {
+  "x": "Padding bony prominences prevents skin breakdown and injury under restraints; restraints are tied to the fixed bed frame (not side rails) and never applied tightly.",
+  "xa": "عند تقييد المريض نضع وسائد على البروزات العظمية لمنع الإصابة.",
+  "q": "A patient with Alzheimer's disease has a physician's order for restraints, and the family has given informed consent. What is the first safety measure to prevent injury to the patient?",
+  "o": [
+   "Tie the extremities to the side rails",
+   "Tie the extremities to a fixed part of the bed",
+   "Put pads on bony prominences",
+   "Apply the restraints tightly so the patient cannot move freely"
+  ]
+ },
+ "12476": {
+  "x": "A placebo is an inactive substance given for its psychological effect, not for a pharmacological action.",
+  "xa": "الدواء الذي يعطى لتأثير نفسي بدون مادة فعالة اسمه Placebo.",
+  "q": "The doctor orders an injection that is not an actual treatment but is given for its psychological effect, to make the patient calmer and more cooperative. What is this called?",
+  "o": [
+   "Pain relief",
+   "Drug addiction",
+   "Tolerance",
+   "Placebo"
+  ]
+ },
+ "12480": {
+  "x": "Screening for gestational diabetes with a glucose tolerance test is done at 24–28 weeks of gestation, when insulin resistance rises.",
+  "xa": "فحص تحمل الجلوكوز للحامل يكون بين 24-28 أسبوع.",
+  "a": 2,
+  "q": "When should a nurse schedule a pregnant woman for a glucose tolerance test?",
+  "o": [
+   "12 weeks",
+   "16 weeks",
+   "24-28 weeks",
+   "36 weeks"
+  ]
+ },
+ "12481": {
+  "x": "SSRIs have the most favourable side-effect profile; TCAs cause anticholinergic and cardiac effects and MAOIs carry dietary and hypertensive-crisis risks.",
+  "xa": "مضادات الاكتئاب SSRIs هي الأقل في الأعراض الجانبية."
+ },
+ "12482": {
+  "x": "Clear, consistent limits and boundaries counter manipulation; ignoring or encouraging dependency reinforces the behaviour.",
+  "xa": "مع الشخصية المعادية للمجتمع: حدود واضحة وثابتة."
+ },
+ "12483": {
+  "x": "Haloperidol is a high-potency typical antipsychotic that strongly blocks dopamine, commonly causing extrapyramidal symptoms.",
+  "xa": "أشهر أثر جانبي للهالوبيريدول هو الأعراض خارج الهرمية (EPS)."
+ },
+ "12484": {
+  "x": "Typical antipsychotics cause more troublesome side effects (especially extrapyramidal symptoms and tardive dyskinesia) than atypical agents.",
+  "xa": "مضادات الذهان النمطية (Typical) أعراضها الجانبية أكثر من غير النمطية.",
+  "q": "Which type of drug causes the most side-effect problems for psychiatric patients?",
+  "o": [
+   "Atypical antipsychotic",
+   "Typical antipsychotic",
+   "Serotonin reuptake inhibitor",
+   "Dopamine agonist"
+  ]
+ },
+ "12486": {
+  "x": "Coarse tremor, vomiting and diarrhea suggest lithium toxicity, so the nurse first withholds the next dose, then notifies the prescriber and checks the serum level.",
+  "xa": "عند ظهور علامات تسمم الليثيوم أول شيء نوقف الجرعة ثم نبلغ الطبيب ونفحص المستوى.",
+  "q": "A patient on a regular dose of lithium carbonate presents with hand tremors, polyuria, diarrhea, and vomiting. What is the immediate action the nurse should take?",
+  "o": [
+   "Call the psychiatrist",
+   "Monitor serum lithium level",
+   "Administer diuretics",
+   "Withhold the lithium dose"
+  ]
+ },
+ "12489": {
+  "x": "Clozapine is an atypical (second-generation) antipsychotic; haloperidol, chlorpromazine and thioridazine are typical agents.",
+  "xa": "Clozapine مضاد ذهان غير نمطي (Atypical).",
+  "q": "Which of the following is an example of an atypical antipsychotic drug?",
+  "o": [
+   "Haloperidol",
+   "Chlorpromazine",
+   "Clozapine",
+   "Thioridazine"
+  ]
+ },
+ "12500": {
+  "x": "Projection is attributing one's own unacceptable weakness to others; she blames others' voices instead of admitting her own voice is poor.",
+  "xa": "نسب العيب الذي فينا للآخرين اسمه الإسقاط (Projection).",
+  "q": "A 22-year-old girl studying at a music institute, whose own voice is poor, says that the other students' voices are bad. Which defense mechanism is she using?",
+  "o": [
+   "Denial",
+   "Displacement",
+   "Projection",
+   "Repression"
+  ]
+ },
+ "12501": {
+  "x": "Adolescent anorexia is best treated with family-based therapy within a multidisciplinary team (medical, nutritional and psychological care).",
+  "xa": "علاج فقدان الشهية عند المراهقين: علاج أسري وفريق متعدد التخصصات."
+ },
+ "12502": {
+  "x": "Persistent eating of non-food substances such as clay for at least a month is pica (it may coexist with iron deficiency, which should be checked).",
+  "xa": "أكل مواد غير غذائية مثل الطين اسمه Pica."
+ },
+ "12504": {
+  "x": "ADHD management should continue during stressful periods; combining medication with behavioural support gives the best outcome.",
+  "xa": "ADHD: نستمر على العلاج الدوائي مع الدعم السلوكي."
+ },
+ "12505": {
+  "x": "Signs of self-harm must be addressed directly: the nurse talks with the patient to assess self-harm and suicide risk; asking about suicide does not increase risk.",
+  "xa": "عند علامات إيذاء النفس نسأل المريض مباشرة ونقيّم خطر الانتحار."
+ },
+ "12506": {
+  "x": "Unexplained lacerations require immediate assessment of self-harm and suicide risk and safety precautions before anything else.",
+  "xa": "الجروح غير المفسرة: تقييم فوري لخطر إيذاء النفس والانتحار وتأمين السلامة."
+ },
+ "12507": {
+  "x": "The first step is to discuss the cuts openly with the patient to assess intent and suicide risk; observation and safety plans follow the assessment.",
+  "xa": "أول خطوة: نتكلم مع المريض مباشرة عن إيذاء النفس لتقييم الخطر."
+ },
+ "12508": {
+  "x": "pH above 7.45 with low PCO2 (27) and normal HCO3 (22) is respiratory alkalosis caused by hyperventilation.",
+  "xa": "pH مرتفع و PCO2 منخفض مع HCO3 طبيعي = قلاء تنفسي (Respiratory alkalosis)."
+ },
+ "12509": {
+  "x": "Her fearfulness and isolation indicate she does not feel secure, which is a deficit in safety needs on Maslow's hierarchy.",
+  "xa": "الخوف وعدم الإحساس بالأمان = نقص في حاجة الأمان (Safety) حسب ماسلو."
+ },
+ "12510": {
+  "x": "A regular rhythm at 130/min with a normal P wave before every QRS and a narrow QRS is sinus tachycardia.",
+  "xa": "نظم منتظم 130 مع موجة P طبيعية قبل كل QRS = Sinus tachycardia."
+ },
+ "12511": {
+  "x": "An aggressive, agitated, sleepless client needs firm limits and a calm, low-stimulus, structured environment to keep everyone safe.",
+  "xa": "المريض العدواني المضطرب: حدود واضحة وبيئة هادئة ومنظمة."
+ },
+ "12512": {
+  "x": "Returning to childlike behaviours such as thumb sucking and playing with dolls is regression.",
+  "xa": "الرجوع لتصرفات الطفولة مثل مص الإصبع اسمه النكوص (Regression)."
+ },
+ "12513": {
+  "x": "Reverting to childish behaviour under stress is regression.",
+  "xa": "الرجوع لسلوك الطفولة وقت الضغط = Regression."
+ },
+ "12515": {
+  "x": "People with ADHD focus better when tasks are broken down and completed one at a time; multitasking worsens distraction.",
+  "xa": "مريض ADHD يركز أفضل إذا اشتغل على مهمة وحدة في كل مرة."
+ },
+ "12516": {
+  "x": "Bipolar II is defined by major depressive episodes plus hypomanic episodes (no hospitalization, psychosis or major impairment) and no full manic episode.",
+  "xa": "ثنائي القطب النوع الثاني = اكتئاب شديد + نوبات هوس خفيف (Hypomania)."
+ },
+ "12517": {
+  "x": "Feeling detached from one's own body or self is depersonalization; derealization is feeling that the surroundings are unreal.",
+  "xa": "الإحساس بأن جسمك ليس لك اسمه Depersonalization."
+ },
+ "12518": {
+  "x": "A sleeping patient should not be woken for a sleeping pill; the nurse holds the dose, documents why and reports it.",
+  "xa": "إذا المريض نائم لا نوقظه لحبة النوم؛ نؤجلها ونوثق ونبلغ."
+ },
+ "12520": {
+  "x": "Kübler-Ross stages in order are denial, anger, bargaining, depression and acceptance.",
+  "xa": "مراحل الحزن: إنكار، غضب، مساومة، اكتئاب، تقبّل."
+ },
+ "12522": {
+  "x": "Manic clients are too active to sit for meals, so high-calorie, high-protein finger foods they can eat on the move are provided.",
+  "xa": "مريض الهوس: نعطيه وجبات خفيفة عالية السعرات يأكلها وهو يتحرك."
+ },
+ "12523": {
+  "x": "Listening to the client's concerns and revising the plan collaboratively respects autonomy and improves adherence.",
+  "xa": "نستمع للمريض ونعدل الخطة معه بالتعاون."
+ },
+ "12524": {
+  "x": "After ECT the patient is drowsy and confused from anesthesia, so the nurse must confirm a responsible escort, transportation and support at home.",
+  "xa": "بعد جلسة ECT المريض يحتاج مرافق ووسيلة نقل، فنتأكد منها أولاً."
+ },
+ "12525": {
+  "x": "Sudden aggression is handled by setting clear limits and redirecting the client to protect the client and the group; ignoring or punishing is inappropriate.",
+  "xa": "العدوانية المفاجئة: نضع حدود واضحة ونعيد توجيه السلوك."
+ },
+ "12526": {
+  "x": "Expressing trust in the treatment and a sense of improvement shows reduced anxiety; the other statements reflect fear, hopelessness or dependence.",
+  "xa": "ثقة المريض بالعلاج وشعوره بالتحسن تدل على قلة القلق."
+ },
+ "12527": {
+  "x": "Avoiding eye contact and lowering the head are signs of poor self-worth, common in children with ADHD who receive frequent criticism.",
+  "xa": "تجنب النظر وخفض الرأس علامات ضعف تقدير الذات (Low self-esteem)."
+ },
+ "12528": {
+  "x": "Engaging the client in reality-based activities distracts from voices; arguing that the voices are not real or increasing stimulation is unhelpful.",
+  "xa": "مع الهلوسة السمعية: نشغل المريض بأنشطة واقعية."
+ },
+ "12529": {
+  "x": "Aerophobia is fear of flying (air travel); acrophobia is fear of heights and claustrophobia is fear of closed spaces.",
+  "xa": "Aerophobia هو الخوف من الطيران."
+ },
+ "12530": {
+  "x": "A pervasive pattern of distrust and suspicion that others intend harm is paranoid personality disorder.",
+  "xa": "الشك وعدم الثقة الدائم بالناس = اضطراب الشخصية الارتيابية (Paranoid)."
+ },
+ "12531": {
+  "x": "Believing that outside forces are placing thoughts into one's mind is thought insertion.",
+  "xa": "الاعتقاد بأن جهة خارجية تضع أفكاراً في رأسه اسمه Thought insertion."
+ },
+ "12534": {
+  "x": "Inappropriate laughter, flat or silly affect and bizarre, disorganized behaviour characterize disorganized (hebephrenic) schizophrenia.",
+  "xa": "الضحك غير المناسب والتصرفات الغريبة = الفصام غير المنتظم (Disorganized)."
+ },
+ "12535": {
+  "x": "Recurrent major depression with hypomania but no full mania is bipolar II disorder.",
+  "xa": "اكتئاب شديد مع هوس خفيف بدون هوس كامل = Bipolar II."
+ },
+ "12536": {
+  "x": "Any suicidal ideation, even passive and without a plan, is documented as a risk for self-harm/suicide and monitored.",
+  "xa": "أي أفكار انتحارية حتى بدون خطة توثق كخطر إيذاء النفس."
+ },
+ "12537": {
+  "x": "After smoke inhalation, new confusion and agitation point to hypoxia (and possible carbon monoxide poisoning) until proven otherwise.",
+  "xa": "بعد استنشاق الدخان، التشوش والعدوانية سببها نقص الأكسجين (Hypoxia)."
+ },
+ "12538": {
+  "x": "Bipolar I requires at least one manic episode; depressive episodes may or may not occur.",
+  "xa": "Bipolar I = نوبة هوس واحدة على الأقل مع أو بدون اكتئاب."
+ },
+ "12539": {
+  "x": "Cyclothymia involves at least 2 years of many periods of hypomanic and mild depressive symptoms that never meet full episode criteria.",
+  "xa": "Cyclothymia = فترات كثيرة من هوس خفيف واكتئاب خفيف."
+ },
+ "12540": {
+  "x": "Inability to recall personal identity, sometimes with wandering (fugue), is dissociative amnesia.",
+  "xa": "نسيان الاسم والهوية مع التجوال = فقدان ذاكرة تفارقي (Dissociative amnesia)."
+ },
+ "12541": {
+  "x": "When sodium is low the kidneys retain lithium in its place, raising lithium levels and the risk of toxicity.",
+  "xa": "نقص الصوديوم يزيد احتباس الليثيوم ويرفع خطر التسمم."
+ },
+ "12542": {
+  "x": "Refusing to believe the diagnosis and blaming a lab mix-up is denial, the first stage of grief.",
+  "xa": "رفض تصديق التشخيص = مرحلة الإنكار (Denial)."
+ },
+ "12543": {
+  "x": "Preferring solitude, lacking interest in relationships and showing emotional coldness define schizoid personality disorder.",
+  "xa": "حب العزلة وبرود المشاعر = اضطراب الشخصية الفصامانية (Schizoid)."
+ },
+ "12545": {
+  "x": "Alcoholic drinks, especially red wine and tap beer, are rich in tyramine and can trigger hypertensive crisis with MAOIs.",
+  "xa": "مع MAOIs يجب تجنب الكحول لأنه غني بالتيرامين ويسبب ارتفاع ضغط خطير."
+ },
+ "12546": {
+  "x": "A level of 2.4 mEq/L is moderate-to-severe toxicity, shown by coarse tremor, ataxia, confusion and persistent vomiting; fine tremor and mild thirst are expected side effects.",
+  "xa": "تسمم الليثيوم الشديد: رعشة خشنة، عدم اتزان، تشوش، وقيء مستمر.",
+  "q": "A client taking lithium carbonate for bipolar disorder has a serum lithium concentration of 2.4 mEq/L. Which clinical manifestation is most consistent with severe toxicity?"
+ },
+ "12547": {
+  "x": "Tyramine in red wine and aged cheese interacting with an MAOI causes hypertensive crisis, marked by severe occipital headache, palpitations and very high BP.",
+  "xa": "التيرامين مع MAOIs يسبب أزمة ارتفاع ضغط (Hypertensive crisis)."
+ },
+ "12548": {
+  "x": "Dry mouth, blurred vision, urinary hesitancy and constipation are anticholinergic effects typical of tricyclic antidepressants.",
+  "xa": "جفاف الفم وتشوش الرؤية واحتباس البول والإمساك = أعراض Anticholinergic."
+ },
+ "12549": {
+  "x": "Involuntary chewing, lip and head movements after years of antipsychotic use are tardive dyskinesia, a late and often irreversible effect.",
+  "xa": "حركات المضغ اللاإرادية بعد سنوات من الهالوبيريدول = Tardive dyskinesia."
+ },
+ "12551": {
+  "x": "A wandering Alzheimer's client needs a safe, supervised environment (secured exits, ID band) rather than restraint or sedation.",
+  "xa": "مريض الزهايمر الذي يتجول نوفر له بيئة آمنة."
+ },
+ "12552": {
+  "x": "Good lighting and a consistent, familiar arrangement of furniture and belongings reduce confusion and falls in Alzheimer's disease.",
+  "xa": "إضاءة جيدة وترتيب ثابت للأثاث يحافظ على سلامة مريض الزهايمر."
+ },
+ "12553": {
+  "x": "Pairing relaxation with gradual, stepwise exposure to the feared object is systematic desensitization; flooding is sudden full exposure.",
+  "xa": "التعرض التدريجي مع الاسترخاء اسمه Systematic desensitization."
+ },
+ "12554": {
+  "x": "Anorexia nervosa is defined by severe food restriction leading to markedly low body weight, whereas bulimia patients usually have near-normal weight with bingeing and purging.",
+  "xa": "فقدان الشهية العصبي: نقص تغذية شديد ووزن منخفض جداً."
+ },
+ "12555": {
+  "x": "With a client who manipulates and harms others, the nurse's primary focus is the safety of the client, staff and other patients.",
+  "xa": "الأولوية مع الشخصية المعادية للمجتمع: سلامة المريض والآخرين."
+ },
+ "12556": {
+  "x": "Adequate, consistent sodium intake prevents the kidneys from retaining lithium, which happens when sodium is low.",
+  "xa": "مع الليثيوم يجب الحفاظ على كمية صوديوم (Sodium) ثابتة وكافية."
+ },
+ "12557": {
+  "x": "Repeated hypomanic and mild depressive symptoms that never reach major episodes describe cyclothymic disorder.",
+  "xa": "هوس خفيف مع اكتئاب خفيف = Cyclothymic disorder."
+ },
+ "12558": {
+  "x": "Loose associations are shifts between unrelated topics with little logical link; repeating words is perseveration/echolalia and new words are neologisms.",
+  "xa": "تفكك الأفكار (Loose associations) = القفز بين مواضيع غير مترابطة."
+ },
+ "12559": {
+  "x": "Echoing another person's words is echolalia; echopraxia is imitating movements.",
+  "xa": "تكرار كلام الآخرين = Echolalia."
+ },
+ "12560": {
+  "x": "Believing that an outside force is controlling or putting thoughts into one's mind reflects thought insertion/control rather than grandeur or a simple hallucination.",
+  "xa": "الاعتقاد بأن جهة تتحكم بأفكاره = Thought insertion."
+ },
+ "12561": {
+  "x": "Rituals relieve anxiety, so initially the nurse allows time for them and then works with the client on a schedule to reduce them gradually; forbidding or confronting increases anxiety.",
+  "xa": "مع الوسواس القهري: نسمح بالطقوس في البداية ثم نقللها تدريجياً."
+ },
+ "12562": {
+  "x": "Following an exposed group forward over time to see who develops outcomes is a cohort study.",
+  "xa": "متابعة مجموعة معرضة لمادة مع الوقت = دراسة أترابية (Cohort study)."
+ },
+ "12563": {
+  "x": "A sudden stop in the train of thought with the mind going blank is thought blocking.",
+  "xa": "التوقف المفاجئ عن الكلام وفراغ الذهن = Thought blocking."
+ },
+ "12564": {
+  "x": "A sudden switch from depression to extravagant, impulsive behaviour suggests a manic episode, i.e., bipolar I disorder.",
+  "xa": "الانتقال المفاجئ من الاكتئاب لتصرفات مبالغ فيها = هوس (Bipolar I)."
+ },
+ "12565": {
+  "x": "When words and body language don't match, the therapeutic response gently points out the discrepancy so the client can express true feelings; false reassurance and advice block communication.",
+  "xa": "إذا الكلام يختلف عن لغة الجسد، نوضح الملاحظة بلطف للمريض ليعبّر عن مشاعره.",
+  "a": 0
+ }
+}

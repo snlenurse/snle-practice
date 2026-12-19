@@ -1,0 +1,490 @@
+{
+ "12291": {
+  "x": "Cortisol and aldosterone loss causes sodium and water loss with vascular collapse, so hypotension (shock) is the hallmark of adrenal crisis; hypoglycemia, not hyperglycemia, and hyperkalemia may accompany it but are not the primary sign.",
+  "xa": "العلامة الأساسية لأزمة الغدة الكظرية (adrenal crisis) هي انخفاض الضغط (hypotension).",
+  "q": "A 30-year-old man is brought to the ER with an adrenal crisis. Which is the primary sign of acute adrenal insufficiency?"
+ },
+ "12292": {
+  "x": "The stomach churns food mechanically and mixes it with acid and pepsin to begin protein digestion, turning it into chyme; most absorption occurs in the small intestine, bile comes from the liver, and feces are stored in the rectum.",
+  "xa": "وظيفة المعدة الهضم الميكانيكي والكيميائي وتحويل الطعام إلى كيموس (chyme).",
+  "q": "What is the primary function of the stomach?"
+ },
+ "12293": {
+  "x": "A normal adult blood pressure is a systolic below 120 and diastolic below 80 mmHg; higher readings fall into elevated or hypertension categories.",
+  "xa": "الضغط الطبيعي للبالغ أقل من 120/80 mmHg.",
+  "q": "What is the normal range for adult blood pressure?"
+ },
+ "12294": {
+  "x": "In hyperthyroidism excess T4 suppresses pituitary TSH by negative feedback, giving low TSH with high T4; high TSH with low T4 indicates primary hypothyroidism.",
+  "xa": "فرط الغدة الدرقية: TSH منخفض و T4 مرتفع.",
+  "q": "Which of the following test results is diagnostic of hyperthyroidism?"
+ },
+ "12296": {
+  "x": "Children have thick, well-vascularized periosteum, so most pediatric fractures unite in about 4–8 weeks, faster than in adults.",
+  "xa": "كسور الأطفال تلتئم عادة خلال 4 إلى 8 أسابيع.",
+  "q": "A parent asks how long their daughter's fractured bone will take to heal. What is the nurse's best response?",
+  "o": [
+   "1 week",
+   "4–8 weeks",
+   "6 months",
+   "1 year"
+  ]
+ },
+ "12298": {
+  "x": "The adult ear canal curves upward, so pulling the pinna up and back straightens it for otoscopy; down and back is used for children under about 3 years.",
+  "xa": "عند فحص أذن البالغ نسحب الصيوان للأعلى وللخلف (up and back).",
+  "q": "When examining an adult's tympanic membrane with an otoscope, in which direction should the nurse move the pinna?"
+ },
+ "12300": {
+  "x": "Small, frequent meals avoid stomach distension and reduce reflux; lying down after meals worsens reflux, and fluids should not be restricted.",
+  "xa": "لتخفيف الحموضة: وجبات صغيرة ومتكررة وعدم الاستلقاء بعد الأكل.",
+  "q": "A mother reports heartburn (acid reflux). What is the best nursing advice?"
+ },
+ "12304": {
+  "x": "Anticoagulant therapy is the key intervention in DVT because it stops clot extension and prevents pulmonary embolism; elevation helps symptoms but does not treat the clot, and cold compresses are not used (warm compresses are).",
+  "xa": "أهم تدخل في الجلطة الوريدية العميقة (DVT) هو إعطاء مضادات التخثر (anticoagulant) لمنع الانصمام الرئوي.",
+  "a": 2,
+  "q": "What is the most important nursing intervention for a patient with deep vein thrombosis (DVT)?"
+ },
+ "12306": {
+  "x": "During a tonic-clonic seizure the nurse protects the patient from injury, loosens tight clothing and turns them to the side to keep the airway clear; nothing is put in the mouth and limbs are never restrained.",
+  "xa": "أثناء التشنج: احمِ المريض، فك الملابس الضيقة، ولفه على جنبه، ولا تضع شيئاً في فمه.",
+  "q": "What is the primary nursing intervention for a patient experiencing a tonic-clonic seizure?"
+ },
+ "12307": {
+  "x": "Painless gross or microscopic hematuria is the most common first sign of bladder cancer; dysuria and frequency are less common and flank pain suggests advanced disease.",
+  "xa": "أشهر عرض لسرطان المثانة هو دم في البول بدون ألم (painless hematuria).",
+  "q": "What is the most common presenting symptom of bladder cancer?"
+ },
+ "12308": {
+  "x": "A 24-hour collection starts with the patient emptying the bladder and discarding that first urine, which was formed before the test period; all urine after that is saved, and the start time can be any hour.",
+  "xa": "في جمع بول 24 ساعة نتخلص من أول بول ثم نجمع كل البول بعده.",
+  "q": "The physician has ordered a 24-hour urine collection for a special laboratory test. Which of the following should the nurse realize prior to urine collection?"
+ },
+ "12310": {
+  "x": "Parkinson's disease results from degeneration of dopamine-producing neurons in the substantia nigra, causing dopamine deficiency in the basal ganglia.",
+  "xa": "سبب مرض باركنسون فقدان الخلايا المنتجة للدوبامين (dopamine).",
+  "q": "What is the main cause of Parkinson's disease?"
+ },
+ "12312": {
+  "x": "ACE inhibitors block angiotensin-converting enzyme so angiotensin I is not converted to angiotensin II, causing vasodilation and less aldosterone-driven fluid retention.",
+  "xa": "مثبطات ACE تمنع تحويل Angiotensin I إلى Angiotensin II فتوسع الأوعية.",
+  "q": "What is the primary action of ACE inhibitors (e.g., lisinopril)?"
+ },
+ "12313": {
+  "x": "Platelets adhere at injury sites and form a plug that starts clotting; WBCs fight infection and RBCs carry oxygen.",
+  "xa": "وظيفة الصفائح الدموية (platelets) تخثر الدم.",
+  "q": "What is the primary function of platelets in the blood?"
+ },
+ "12314": {
+  "x": "Premarital screening aims to detect carrier status of genetic blood disorders and infectious diseases early so the couple can make informed decisions; the test itself detects, it does not prevent disease or improve the relationship.",
+  "xa": "الهدف من فحص ما قبل الزواج هو الكشف المبكر عن الأمراض الوراثية والمعدية.",
+  "q": "A couple is undergoing premarital screening testing. What outcome is the most desired?"
+ },
+ "12315": {
+  "x": "Maternal serum alpha-fetoprotein (AFP) is elevated when the fetal neural tube is open, so it screens for neural tube defects such as spina bifida and anencephaly.",
+  "xa": "فحص AFP يكشف عيوب الأنبوب العصبي (neural tube defects).",
+  "q": "A pregnant woman is scheduled for a maternal serum alpha-fetoprotein (AFP) test. Which condition can this test detect?"
+ },
+ "12316": {
+  "x": "IV insulin with glucose shifts potassium into cells quickly, and potassium binders remove it from the body; potassium supplements or high-potassium diet worsen the problem and large fluid volumes risk overload in AKI.",
+  "xa": "علاج ارتفاع البوتاسيوم: إنسولين مع جلوكوز وأدوية رابطة للبوتاسيوم.",
+  "q": "What is the primary nursing intervention for a patient with acute kidney injury (AKI) and hyperkalemia?"
+ },
+ "12317": {
+  "x": "In primary hypothyroidism the thyroid makes too little hormone, so T3 and T4 are decreased (with a compensatory high TSH).",
+  "xa": "قصور الغدة الدرقية: نقص T3 و T4 مع ارتفاع TSH.",
+  "q": "Which laboratory findings are expected in hypothyroidism?"
+ },
+ "12318": {
+  "x": "In mastitis the mother should continue breastfeeding or pumping to empty the breast, so saying she will stop breastfeeding shows a need for more teaching; antibiotics, analgesics and a supportive bra are correct.",
+  "xa": "في التهاب الثدي (mastitis) تستمر الأم في الرضاعة، والتوقف عنها خطأ.",
+  "q": "A breastfeeding mother with mastitis receives discharge teaching. Which statement indicates that additional education is needed?",
+  "o": [
+   "I will take my antibiotics.",
+   "I will use analgesics for the pain.",
+   "I will wear a supportive bra.",
+   "I will stop breast-feeding."
+  ]
+ },
+ "12320": {
+  "x": "Needing several pillows to breathe while lying flat is orthopnea, a sign of left heart failure with pulmonary congestion that fits the crackles and S3 gallop.",
+  "xa": "الحاجة لعدة وسائد للتنفس تسمى ضيق النفس عند الاستلقاء (orthopnea).",
+  "q": "A patient reports insomnia and needs three pillows to sleep; crackles are heard and auscultation of the heart confirms an S3 gallop. Which of the following best describes the patient's breathing problem?"
+ },
+ "12321": {
+  "x": "Normal serum chloride is about 96–106 mEq/L, so 105 mEq/L is within range; 90 is low and 120 or 135 are high.",
+  "xa": "الكلورايد الطبيعي تقريباً 96–106 mEq/L.",
+  "q": "Which value is within the normal range for adult serum chloride?"
+ },
+ "12323": {
+  "x": "Thick secretions block the airways in cystic fibrosis, so airway clearance with chest physiotherapy is the key daily nursing intervention to prevent infection and obstruction.",
+  "xa": "أهم تدخل تمريضي في التليف الكيسي (cystic fibrosis) هو العلاج الطبيعي للصدر لطرد البلغم.",
+  "q": "What is the most important nursing intervention for a patient with cystic fibrosis?"
+ },
+ "12324": {
+  "x": "Anaphylaxis is most often triggered by foods (e.g., nuts, shellfish), insect stings, drugs such as penicillin, and latex.",
+  "xa": "أشهر أسباب الحساسية المفرطة (anaphylaxis): الأطعمة، لسعات الحشرات، الأدوية، واللاتكس.",
+  "q": "What is the most common cause of anaphylaxis?"
+ },
+ "12326": {
+  "x": "The stem is incomplete in the source; the keyed answer is hypertension, a persistent blood pressure of 140/90 mmHg or higher.",
+  "xa": "الإجابة المعتمدة هي ارتفاع ضغط الدم (hypertension).",
+  "q": "What is the sign of?"
+ },
+ "12328": {
+  "x": "Normal hemoglobin is about 12–16 g/dL in women and 13.5–17.5 g/dL in men; values like 10 g/dL indicate anemia and above 18 suggest polycythemia.",
+  "xa": "الهيموجلوبين الطبيعي: 12–16 للنساء و13.5–17.5 g/dL للرجال.",
+  "q": "What is the normal range for adult hemoglobin (Hb) levels?",
+  "o": [
+   "10 g/dL",
+   "12 g/dL",
+   "12–16 g/dL (women) and 13.5–17.5 g/dL (men)",
+   "Above 18 g/dL"
+  ]
+ },
+ "12330": {
+  "x": "A loosely wrapped (or too narrow) cuff needs extra pressure to compress the artery, giving a falsely high reading; a cuff that is too wide or an arm above heart level gives falsely low readings.",
+  "xa": "الكفة المربوطة بشكل رخو تعطي قراءة ضغط مرتفعة كاذبة.",
+  "q": "Registered nurses must be able to measure blood pressure accurately. What could result in an incorrectly high blood pressure reading?",
+  "o": [
+   "Bladder cuff is too wide",
+   "Cuff is deflated too quickly",
+   "Cuff is wrapped too loosely",
+   "Arm is above the level of the heart"
+  ]
+ },
+ "12331": {
+  "x": "Cystic fibrosis treatment is multimodal: antibiotics for lung infections, pancreatic enzymes for malabsorption and chest physiotherapy for airway clearance, so all are used.",
+  "xa": "علاج التليف الكيسي يشمل المضادات الحيوية والإنزيمات والعلاج الطبيعي للصدر معاً.",
+  "a": 3,
+  "q": "What is the treatment for cystic fibrosis?"
+ },
+ "12332": {
+  "x": "The horn effect lets one negative trait or event dominate the whole evaluation; the halo effect is the opposite, where one positive trait inflates the rating.",
+  "xa": "تأثير القرن (horn effect): تقييم سيئ بسبب موقف سلبي واحد.",
+  "q": "A nurse is conducting a performance appraisal for a colleague and rates the colleague poorly overall based on one recent negative incident, ignoring positive contributions. What is this evaluation bias?"
+ },
+ "12333": {
+  "x": "Frequent bloody diarrhea in ulcerative colitis causes dehydration and electrolyte loss (especially potassium), so monitoring fluid and electrolyte balance is the priority.",
+  "xa": "في التهاب القولون التقرحي نراقب السوائل والأملاح بسبب الإسهال.",
+  "q": "What is the most important nursing intervention for a patient with ulcerative colitis?"
+ },
+ "12335": {
+  "x": "Open-ended questions invite the patient to describe feelings and experiences in their own words, gathering the most information; closed or focused questions limit the answer.",
+  "xa": "الأسئلة المفتوحة (open-ended) تشجع المريض على التعبير بحرية.",
+  "q": "Which type of question would be the most effective for encouraging the patient to express their concerns?"
+ },
+ "12337": {
+  "x": "A high-fiber diet with bran, whole grains, fruits and vegetables softens stool and lowers colonic pressure in diverticulosis, so choosing bran products shows understanding; white bread and low-fiber foods are wrong choices.",
+  "xa": "مريض الرتوج (diverticulosis) يحتاج غذاء غني بالألياف مثل النخالة (bran).",
+  "a": 3,
+  "q": "A patient with diverticulosis is taught about diet. Which food choice verbalized by the patient indicates that the teaching was understood?",
+  "o": [
+   "White bread and chicken",
+   "Restricted dietary protein",
+   "Increased intake of low-fiber foods",
+   "Bran-containing products"
+  ]
+ },
+ "12338": {
+  "x": "Palliative care relieves symptoms and supports patients and families to improve quality of life at any stage of serious illness, not only at the end of life and not to cure.",
+  "xa": "هدف الرعاية التلطيفية تحسين جودة الحياة للمريض وأسرته.",
+  "q": "What is the primary goal of palliative care?",
+  "o": [
+   "To cure a terminal illness",
+   "To extend the patient's life at any cost",
+   "To improve the quality of life for patients and their families facing serious illness",
+   "To provide care only at the end of life"
+  ]
+ },
+ "12339": {
+  "x": "Using ATP, the Na+/K+ pump moves 3 sodium ions out of the cell and 2 potassium ions in, maintaining the resting membrane potential.",
+  "xa": "مضخة الصوديوم والبوتاسيوم تُخرج 3 صوديوم وتُدخل 2 بوتاسيوم.",
+  "q": "What is the function of the sodium-potassium pump?"
+ },
+ "12340": {
+  "x": "When language is a barrier, the nurse relies on nonverbal cues such as facial expression, guarding and restlessness, or a faces pain scale (ideally with a professional interpreter); family interpretation is less reliable.",
+  "xa": "عند اختلاف اللغة نقيّم الألم بالعلامات غير اللفظية مثل تعابير الوجه.",
+  "q": "A 70-year-old patient does not speak the nurse's language. Which method is best to assess pain?"
+ },
+ "12341": {
+  "x": "Most peptic ulcers are caused by Helicobacter pylori infection (NSAIDs are the second main cause); stress, spicy food and alcohol aggravate but do not usually cause them.",
+  "xa": "السبب الأشهر لقرحة المعدة هو جرثومة H. pylori.",
+  "q": "What is the most common cause of peptic ulcer disease (PUD)?"
+ },
+ "12342": {
+  "x": "Left-sided heart failure backs blood into the lungs, causing dyspnea, orthopnea and crackles; right-sided failure causes peripheral edema and jugular venous distension.",
+  "xa": "فشل القلب الأيسر يسبب احتقان الرئة وضيق نفس وخرخرة (crackles).",
+  "q": "A patient presents with dyspnea, orthopnea and crackles. Which is the most likely diagnosis?"
+ },
+ "12344": {
+  "x": "Skim milk supplies calcium and vitamin D without excess fat, supporting bone density; carbonated drinks, caffeine and large amounts of red meat increase calcium loss.",
+  "xa": "لمريض هشاشة العظام ننصح بالحليب قليل الدسم لغناه بالكالسيوم.",
+  "q": "A patient with osteoporosis asks about dietary modifications. Which food is best to recommend?"
+ },
+ "12346": {
+  "x": "The stem is truncated, but for some dehydration ORS is given at about 75 mL/kg over 4 hours, so a child of about 20 kg needs about 1500 mL, plus replacement for ongoing losses.",
+  "xa": "محلول الإرواء للجفاف المتوسط تقريباً 75 مل لكل كجم خلال 4 ساعات.",
+  "q": "A child (about 20 kg) has vomited 3 times and had diarrhea 2 times. How much oral rehydration solution should be given?"
+ },
+ "12348": {
+  "x": "Older age (especially over 65) is a major risk factor for bleeding on anticoagulants because of fragile vessels, reduced kidney clearance and more drug interactions.",
+  "xa": "كبر السن يزيد خطر النزيف مع أدوية السيولة (anticoagulants).",
+  "q": "A patient with MI and hypertension is on anticoagulants. Which factor most increases the risk of bleeding?"
+ },
+ "12349": {
+  "x": "In cystic fibrosis thick secretions block pancreatic ducts, so pancreatic enzymes are given with every meal and snack to allow fat and protein absorption.",
+  "xa": "في التليف الكيسي تُعطى الإنزيمات البنكرياسية مع كل وجبة.",
+  "q": "A patient with cystic fibrosis is admitted. What is the expected nursing intervention?"
+ },
+ "12350": {
+  "x": "Needing three pillows to breathe at night is orthopnea; with crackles and an S3 gallop it reflects pulmonary congestion from left heart failure. Paroxysmal nocturnal dyspnea is sudden waking with breathlessness.",
+  "xa": "الحاجة لثلاث وسائد للتنفس تعني orthopnea.",
+  "q": "A patient has insomnia, needs 3 pillows to sleep, and has crackles and an S3 gallop. Which term best describes the breathing problem?"
+ },
+ "12354": {
+  "x": "Bargaining is an attempt to postpone death or loss by making promises, often to God, such as promising to change one's life if recovered.",
+  "xa": "المساومة (bargaining): المريض يعد بتغيير حياته مقابل الشفاء.",
+  "q": "A patient says, \"If I recover, I promise I will change my life.\" This indicates which stage of grief?"
+ },
+ "12355": {
+  "x": "In sickle cell anemia, sickled red cells block small vessels, causing vaso-occlusive (painful) crises with ischemia and severe pain.",
+  "xa": "أزمة الانسداد (vaso-occlusive crisis) خاصة بفقر الدم المنجلي (sickle cell).",
+  "q": "\"Vaso-occlusive crisis\" is most associated with:"
+ },
+ "12356": {
+  "x": "In Addison disease, lack of cortisol and aldosterone leads to sodium and water loss and reduced vascular tone, causing hypotension.",
+  "xa": "انخفاض الضغط في مرض أديسون سببه نقص الكورتيزول والألدوستيرون وفقد السوائل.",
+  "q": "A patient with Addison disease presents with hypotension. What is the most likely underlying cause?"
+ },
+ "12365": {
+  "x": "For a recent oral overdose of diazepam, activated charcoal binds the drug in the gut to limit absorption (flumazenil is the specific antidote); naloxone reverses opioids, not benzodiazepines.",
+  "xa": "في تسمم الديازيبام حديثاً نعطي الفحم النشط (activated charcoal)، والنالوكسون للأفيونات فقط.",
+  "q": "A 25-year-old woman presents to the emergency room with decreased reflexes, hypoventilation, hypotension and fixed pupils. A family member has a bottle of diazepam that was recently filled and says the patient has depression. Which intervention should the nurse expect to administer?",
+  "o": [
+   "Naloxone",
+   "Activated charcoal",
+   "Tap water enema",
+   "Magnesium sulfate to reduce the risk of seizure"
+  ]
+ },
+ "12366": {
+  "x": "Psychotherapy, especially trauma-focused therapy, is the main treatment for dissociative disorders; medications only treat associated symptoms such as depression or anxiety.",
+  "xa": "العلاج الأساسي للاضطراب التفارقي (dissociative) هو العلاج النفسي.",
+  "q": "What is the main treatment for dissociative disorder?"
+ },
+ "12367": {
+  "x": "Hyperventilation during a panic attack blows off CO2, lowering PaCO2 and raising pH, producing respiratory alkalosis.",
+  "xa": "نوبة الهلع تسبب فرط التنفس وقلاء تنفسي (respiratory alkalosis).",
+  "q": "A patient experiencing a panic attack is expected to have which acid-base imbalance?"
+ },
+ "12368": {
+  "x": "In bargaining the person moves from denial ('No, not me') to partial acceptance ('Yes, me, but...') and tries to negotiate for more time.",
+  "xa": "مرحلة المساومة: \"نعم أنا، ولكن...\" (bargaining).",
+  "q": "According to Dr. Elisabeth Kübler-Ross, which stage of dying is characterized by the transition from \"No, not me\" to \"Yes, me, but...\"?"
+ },
+ "12369": {
+  "x": "Palilalia is the involuntary repetition of one's own words or phrases; echolalia is repeating another person's words.",
+  "xa": "تكرار المريض لكلماته هو palilalia، وتكرار كلام الآخرين echolalia.",
+  "q": "A psychiatric patient repeats his own words: \"boat, boat, boat.\" Which term best describes this?"
+ },
+ "12370": {
+  "x": "Cyclothymic disorder involves at least two years of alternating hypomanic and depressive symptoms that do not meet criteria for full major depressive or manic episodes.",
+  "xa": "اضطراب المزاج الدوري (cyclothymic): تقلب بين هوس خفيف واكتئاب خفيف لمدة سنتين.",
+  "q": "While taking the history of a new patient, the nurse identifies hypomanic symptoms alternating with mild depressive symptoms for the last two years. What is the most likely diagnosis?"
+ },
+ "12371": {
+  "x": "An intense fear of gaining weight, even when underweight, is a core diagnostic criterion of anorexia nervosa; binge eating defines a different disorder.",
+  "xa": "الخوف الشديد من زيادة الوزن معيار أساسي لتشخيص فقدان الشهية العصبي (anorexia).",
+  "q": "A 27-year-old woman is brought to the ER by her husband with marked weight loss and episodes of vomiting over three months. She is diagnosed with anorexia nervosa. Which of the following best describes a diagnostic criterion for anorexia?"
+ },
+ "12372": {
+  "x": "Seizures after a depressed skull fracture threaten physical safety, so risk for injury related to seizures takes priority over coping, communication or comfort problems.",
+  "xa": "الأولوية لخطر الإصابة بسبب التشنجات (risk for injury).",
+  "q": "A 45-year-old man is admitted for surgical elevation of a depressed skull fracture. He has episodic severe headache with seizures and is unable to concentrate. Which initial nursing problem needs the most attention?"
+ },
+ "12373": {
+  "x": "Vitamin D deficiency commonly causes fatigue, muscle weakness, bone pain and low mood, and is very common in Saudi Arabia despite sunshine.",
+  "xa": "نقص فيتامين D يسبب تعب وضعف عضلات واكتئاب.",
+  "q": "A patient complains of depression, muscle weakness and continuous fatigue. Which deficiency is suspected?"
+ },
+ "12375": {
+  "x": "Clang association is choosing words by their sound or rhyme rather than meaning, as in 'kite, night, right'; neologisms are invented words.",
+  "xa": "ربط الكلمات بالقافية مثل kite, night, right يسمى clang association.",
+  "q": "A nurse is interviewing a client with schizophrenia when the client begins to say, \"Kite, night, right, height, fright.\" The nurse documents this as:"
+ },
+ "12378": {
+  "x": "Restraint is a last resort used only when needed for safety, for a limited time with close monitoring; it should not be used routinely or as punishment, and PRN restraint orders are discouraged.",
+  "xa": "التقييد يُستخدم فقط عند الحاجة ولفترة محدودة مع المراقبة.",
+  "q": "The physician writes a PRN restraint order for an overly aggressive psychiatric patient. What should the nurse do?",
+  "o": [
+   "Call the doctor to restrain the patient himself while the patient is aggressive",
+   "Apply the restraint only when needed and for a limited time",
+   "Close the patient's room and do not apply the restraint",
+   "State that the order is unacceptable and complain to the supervisor"
+  ]
+ },
+ "12379": {
+  "x": "Uncontrolled panic causes hyperventilation, excessive CO2 loss and respiratory alkalosis (with dizziness and tingling).",
+  "xa": "الهلع غير المسيطر عليه يسبب قلاء تنفسي (respiratory alkalosis).",
+  "q": "A patient in the ER says, \"My heart will jump out of my chest; I feel I will die.\" He is diagnosed with a panic attack. Which problem will develop if the panic is not controlled?"
+ },
+ "12380": {
+  "x": "Acknowledging the observed feeling and offering availability ('You appear sad. I am here to help you') respects the patient while keeping communication open; simply leaving may miss risk.",
+  "xa": "نعترف بمشاعر المريض ونعرض المساعدة: \"تبدو حزيناً، أنا هنا لمساعدتك\".",
+  "q": "A psychiatric patient is crying and says, \"I want to be alone. Leave me to cry.\" What is the best action for the nurse?"
+ },
+ "12381": {
+  "x": "Offering self means making oneself available to the patient without conditions, such as 'I will stay here with you.'",
+  "xa": "\"سأبقى معك\" تقنية تواصل تسمى offering self.",
+  "q": "The nurse tells a psychiatric patient, \"I will stay here with you.\" Which therapeutic communication technique is the nurse using?"
+ },
+ "12382": {
+  "x": "Relapse in schizophrenia is most often due to stopping antipsychotics, so medication adherence is the treatment priority.",
+  "xa": "الأولوية في الفصام هي الالتزام بالدواء (medication compliance).",
+  "q": "What is the priority for a patient with schizophrenia?",
+  "o": [
+   "Self-esteem",
+   "Medication compliance",
+   "Family support",
+   "Impaired thought process"
+  ]
+ },
+ "12384": {
+  "x": "Ideas of reference are the false belief that public events or messages, like a TV broadcast, are directed specifically at oneself.",
+  "xa": "الاعتقاد أن التلفزيون يرسل رسالة خاصة للمريض يسمى ideas of reference.",
+  "q": "A client tells the nurse that the television newscaster is sending a secret message to her. The nurse suspects the client is experiencing:"
+ },
+ "12389": {
+  "x": "An unkempt, actively hallucinating client may neglect food, fluids, hygiene and sleep, so basic physical needs are assessed first per Maslow's hierarchy.",
+  "xa": "الأولوية تقييم الاحتياجات الجسدية لمريض الفصام المهمل لنفسه.",
+  "q": "The nurse is performing an admission assessment for a client with schizophrenia who is unkempt and appears to be actively hallucinating. Which should be the nurse's priority assessment?"
+ },
+ "12390": {
+  "x": "Loud speech, inappropriate laughter, flamboyant dress and makeup indicate a full manic episode, which with prior depression defines bipolar I; bipolar II has only hypomania.",
+  "xa": "نوبة هوس كاملة مع تاريخ اكتئاب = اضطراب ثنائي القطب النوع الأول (Bipolar I).",
+  "q": "A psychiatric patient is speaking and laughing loudly, wearing a brightly colored dress and inconsistent makeup, and has a history of depression. What is her diagnosis?"
+ },
+ "12391": {
+  "x": "ECT is used most often for severe or treatment-resistant major depression, especially with suicidal or psychotic features.",
+  "xa": "أشهر استخدام للعلاج بالجلسات الكهربائية (ECT) هو الاكتئاب الشديد.",
+  "q": "What is the most common indication for ECT?",
+  "o": [
+   "Generalized anxiety disorder",
+   "Manic episodes",
+   "Schizophrenia",
+   "Major depression"
+  ]
+ },
+ "12395": {
+  "x": "Since the patient is already asleep, the PRN sleeping medication is held, the reason is documented and the prescriber informed; meds are never left at the bedside.",
+  "xa": "إذا كان المريض نائماً نوقف دواء النوم ونوثق ونبلغ.",
+  "q": "A restless psychiatric patient has not slept for two nights and is ordered a sleeping medication at 10 pm. At medication time he is found asleep. What action should the nurse take regarding the medication?"
+ },
+ "12396": {
+  "x": "The first priority for a suicidal patient is safety: remove harmful objects and keep the patient under close observation; no-suicide contracts are not reliable, and teaching comes later.",
+  "xa": "أول تدخل لمريض لديه أفكار انتحارية هو ضمان سلامته ومراقبته عن قرب.",
+  "q": "A patient is admitted with suicidal ideation. The nurse understands the most important initial nursing intervention is to:",
+  "o": [
+   "Educate the patient on coping mechanisms.",
+   "Encourage the patient to talk about their feelings.",
+   "Implement a suicide prevention contract.",
+   "Ensure safety by removing harmful objects and maintaining close observation."
+  ]
+ },
+ "12397": {
+  "x": "Tremor, polyuria, diarrhea and vomiting suggest lithium toxicity, so the next dose is withheld first, then the level is checked and the prescriber notified; diuretics raise lithium levels.",
+  "xa": "عند ظهور علامات تسمم الليثيوم نوقف الدواء فوراً (withhold lithium).",
+  "q": "A patient on regular lithium carbonate develops hand tremor, polyuria, diarrhea and vomiting. What immediate action should the nurse take?"
+ },
+ "12399": {
+  "x": "Lack of motivation and poor self-regard reflect an unmet self-esteem need on Maslow's hierarchy.",
+  "xa": "ضعف النظرة للذات يعني نقص في حاجة تقدير الذات (self-esteem).",
+  "q": "According to Maslow's hierarchy, a patient with schizophrenia has lost motivation and regard for herself. Which need is unmet?"
+ },
+ "12401": {
+  "x": "Valid informed consent requires competence and comprehension; a disoriented patient with dementia lacks the capacity to understand information and make decisions, so a surrogate is needed.",
+  "xa": "مريض الزهايمر يفتقد الأهلية والفهم (competence & comprehension) لإعطاء الموافقة.",
+  "a": 2,
+  "q": "An 80-year-old man with Alzheimer's disease frequently cannot remember family members' names and is not oriented to person, place or time. The provider asks his son to become medical power of attorney. Which two elements of informed consent does the father lack?",
+  "o": [
+   "Risk-taking and disclosure",
+   "Confidentiality and justice",
+   "Competence and comprehension",
+   "Voluntariness and autonomy"
+  ]
+ },
+ "12402": {
+  "x": "A nightlight reduces nighttime disorientation (sundowning) in a new environment; sedatives can worsen confusion and falls in older adults.",
+  "xa": "ضوء الليل (nightlight) يقلل ارتباك مريض الزهايمر في الليل.",
+  "q": "An 82-year-old woman with Alzheimer's disease moved into a long-term care facility two weeks ago. Staff find her wandering the halls at night, confused and frustrated, often forgetting where she is. Which intervention would most likely decrease her confusion?"
+ },
+ "12406": {
+  "x": "MAOIs prevent breakdown of tyramine, so tyramine-rich foods (aged cheese, cured meats, fermented foods) can cause a hypertensive crisis.",
+  "xa": "مع أدوية MAOI نتجنب الأطعمة الغنية بالتيرامين (tyramine).",
+  "q": "During health education for a patient on a monoamine oxidase inhibitor (MAOI), the nurse instructs him to avoid certain foods. Foods containing which of the following should be avoided?",
+  "o": [
+   "Alcohol",
+   "Caffeine",
+   "Tyramine",
+   "Folic acid"
+  ]
+ },
+ "12408": {
+  "x": "Neologisms are new words invented by the patient that have meaning only to them; word salad is a meaningless jumble of real words.",
+  "xa": "الكلمات المخترعة التي يفهمها المريض فقط تسمى neologism.",
+  "q": "A psychiatric patient uses words unknown to the nurse, but the patient understands them. Which term best describes this?"
+ },
+ "12409": {
+  "x": "Constant hyperactivity, no sleep and poor judgment in mania put the patient at high risk for injury and exhaustion, which is the priority nursing diagnosis.",
+  "xa": "مريض الهوس الأولوية عنده خطر الإصابة (risk for injury) بسبب فرط النشاط.",
+  "q": "A patient with bipolar mania is hyperactive, constantly moving and talking, has lost appetite, is very thin and does not sleep. What is the most appropriate nursing diagnosis?"
+ },
+ "12410": {
+  "x": "Orientation is assessed by asking about time (date), place and person.",
+  "xa": "تقييم التوجه (orientation) بسؤال المريض عن الزمان والمكان والأشخاص.",
+  "q": "A patient has bipolar disorder or schizophrenia. What should the nurse ask to assess the patient's orientation?"
+ },
+ "12411": {
+  "x": "Anxiety threatens the sense of security, so the safety need is addressed as the priority here.",
+  "xa": "القلق يمس حاجة الأمان (safety) في هرم ماسلو.",
+  "q": "A patient with schizophrenia complains of anxiety episodes. Which need in Maslow's hierarchy is the highest priority?"
+ },
+ "12416": {
+  "x": "Engaging the patient in reality-based activities distracts from voices and keeps them in touch with reality; isolation and telling them to stop hallucinating are not therapeutic.",
+  "xa": "مع الهلاوس السمعية نشغل المريض في أنشطة واقعية.",
+  "q": "A patient with schizophrenia has auditory hallucinations. What should the nurse do?"
+ },
+ "12420": {
+  "x": "Sublimation channels unacceptable feelings like anger into socially acceptable activities, such as sports or martial arts.",
+  "xa": "تحويل الغضب لنشاط مقبول مثل الرياضة يسمى التسامي (sublimation).",
+  "q": "A man whose father died channels his sadness and anger into learning martial arts. Which defense mechanism is he using?"
+ },
+ "12421": {
+  "x": "Dissociative disorders most often develop after severe trauma, especially childhood abuse, as a way to escape overwhelming experiences.",
+  "xa": "السبب الأشهر للاضطراب التفارقي هو التعرض لصدمة (trauma).",
+  "q": "Which of the following is the most common cause of dissociative disorder?"
+ },
+ "12422": {
+  "x": "An illusion is misinterpreting a real stimulus (IV tubing seen as a snake); a hallucination occurs with no stimulus, and a delusion is a fixed false belief.",
+  "xa": "رؤية أنبوب المحلول كأنه ثعبان تسمى خداع حسي (illusion).",
+  "q": "A patient with delirium sees the IV tubing and believes it is a snake. How should this behavior be documented?"
+ },
+ "12423": {
+  "x": "Speaking calmly and quietly while keeping a safe distance de-escalates agitation; restraint, isolation or medication are used only if less restrictive measures fail.",
+  "xa": "مع المريض المهتاج نتحدث بهدوء ونحافظ على مسافة آمنة.",
+  "q": "A patient with schizophrenia starts shouting loudly at anyone who speaks to him in the ward. What should the nurse do?",
+  "o": [
+   "Administer a tranquilizer IM",
+   "Call security",
+   "Isolate the patient",
+   "Speak quietly to the patient and be cautious"
+  ]
+ },
+ "12430": {
+  "x": "Rhyming words strung together by sound rather than meaning is clang association, common in schizophrenia and mania.",
+  "xa": "الكلام المقفى بدون معنى يسمى clang association.",
+  "q": "A client with schizophrenia says, \"Kite, night, right, height, fright.\" The nurse documents this as what?"
+ }
+}

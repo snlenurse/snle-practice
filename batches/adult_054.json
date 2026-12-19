@@ -1,0 +1,484 @@
+{
+ "12183": {
+  "q": "The nurse is assessing a patient's glossopharyngeal (IX) and vagus (X) cranial nerves. Which test should she perform?",
+  "x": "CN IX and X control the soft palate, pharynx and gag reflex, so saying \"ah\" to watch the uvula rise and testing the gag reflex checks them. Shoulder shrug tests CN XI, tongue movement CN XII, and jaw clench CN V.",
+  "xa": "العصب 9 و10 نفحصهم بقول \"آه\" وارتفاع اللهاة (uvula) و gag reflex."
+ },
+ "12184": {
+  "q": "What is the most appropriate initial nursing intervention for a patient experiencing severe epistaxis (nosebleed)?",
+  "o": [
+   "Tilt the head backward and apply a cold compress",
+   "Pack the nose with gauze",
+   "Pinch the soft part of the nose for 10-15 minutes while leaning forward",
+   "Have the patient blow their nose forcefully"
+  ],
+  "x": "Leaning forward and applying continuous pressure to the soft part of the nose for 10-15 minutes compresses the bleeding vessels and keeps blood from being swallowed or aspirated. Tilting the head back causes swallowing of blood, and packing is a later step if pressure fails.",
+  "xa": "في الرعاف: انحناء للأمام والضغط على طرف الأنف 10-15 دقيقة."
+ },
+ "12185": {
+  "q": "What are the signs and symptoms of cystic fibrosis?",
+  "a": 3,
+  "x": "Thick secretions in cystic fibrosis cause recurrent lung infections, malabsorption with fatty diarrhea (steatorrhea), and intestinal blockage causing constipation (meconium ileus/DIOS), so all options apply.",
+  "xa": "التليف الكيسي (CF) يسبب التهابات صدرية متكررة وإسهال دهني وإمساك، فكل الخيارات صحيحة."
+ },
+ "12186": {
+  "q": "What is the most important nursing intervention for a patient with appendicitis?",
+  "x": "A patient with suspected appendicitis is kept NPO in preparation for likely surgery. Laxatives and enemas increase bowel motility and can cause the appendix to rupture.",
+  "xa": "مريض الزائدة يكون صائم (NPO) استعداداً للعملية، ولا نعطي ملين أو حقنة شرجية."
+ },
+ "12187": {
+  "q": "A patient reports abdominal cramps radiating to the shoulder. Where is the pain most likely located?",
+  "x": "Pain from the gallbladder or liver in the upper right quadrant irritates the diaphragm and is referred to the right shoulder through the phrenic nerve.",
+  "xa": "ألم البطن اللي ينتشر للكتف الأيمن غالباً من الربع العلوي الأيمن (RUQ) مثل المرارة."
+ },
+ "12188": {
+  "q": "A patient is suspected of having meningitis. What are the most common signs and symptoms?",
+  "x": "The classic triad of meningitis is fever, headache and neck stiffness (nuchal rigidity) caused by inflamed meninges. Rash appears mainly in meningococcal disease and is not universal.",
+  "xa": "الثلاثي المعروف لالتهاب السحايا: حرارة وصداع وتيبس الرقبة."
+ },
+ "12189": {
+  "q": "A lumbar puncture is performed on a client suspected of having meningitis. Which cerebrospinal fluid (CSF) profile strongly points toward a bacterial cause?",
+  "x": "Bacteria consume glucose and attract neutrophils, so bacterial meningitis shows low CSF glucose, high neutrophils and high protein, often with cloudy fluid. Clear fluid with normal glucose suggests a viral cause.",
+  "xa": "السحايا البكتيرية: سكر CSF منخفض وكريات بيضاء متعادلة (neutrophils) مرتفعة."
+ },
+ "12190": {
+  "q": "What is the primary nursing intervention for a patient with a newly inserted permanent pacemaker?",
+  "o": [
+   "Encourage immediate vigorous arm movement.",
+   "Monitor heart rate and rhythm, and observe for signs of infection.",
+   "Restrict all fluid intake.",
+   "Instruct the patient to shower immediately."
+  ],
+  "x": "After pacemaker insertion the nurse monitors the ECG to confirm proper pacing and checks the incision for infection. Vigorous arm movement on the insertion side is avoided initially to prevent lead displacement.",
+  "xa": "بعد تركيب جهاز تنظيم القلب (pacemaker) نراقب النبض والإيقاع وعلامات الالتهاب."
+ },
+ "12191": {
+  "q": "What is the main characteristic of a tension pneumothorax?",
+  "x": "In tension pneumothorax, trapped air builds pressure that pushes the mediastinum and trachea away from the affected side. Tracheal deviation is toward the unaffected side, and hyper-resonance is on the affected side.",
+  "xa": "في الاسترواح الضاغط (tension pneumothorax) ينزاح المنصف والقصبة بعيد عن الجهة المصابة."
+ },
+ "12193": {
+  "q": "Which of the following is an expected finding in a patient with a tension pneumothorax?",
+  "x": "The collapsed lung on the affected side does not move air, so breath sounds are absent there. Patients are tachypneic and tachycardic, and the trachea shifts away from the affected side.",
+  "xa": "في tension pneumothorax أصوات التنفس غائبة في الجهة المصابة."
+ },
+ "12194": {
+  "q": "What is the normal range for adult serum potassium levels?",
+  "o": [
+   "2.5-3.0 mEq/L",
+   "3.5-5.0 mEq/L",
+   "5.5-6.5 mEq/L",
+   "6.5-7.5 mEq/L"
+  ],
+  "x": "Normal adult serum potassium is about 3.5-5.0 mEq/L. Below 3.5 is hypokalemia, and above 5.0 is hyperkalemia, which can cause dangerous arrhythmias.",
+  "xa": "البوتاسيوم الطبيعي 3.5-5.0 mEq/L."
+ },
+ "12195": {
+  "q": "What is the normal range for adult platelet count?",
+  "o": [
+   "50-100 x 10^9/L",
+   "100-150 x 10^9/L",
+   "150-400 x 10^9/L",
+   "500-800 x 10^9/L"
+  ],
+  "x": "A normal adult platelet count is 150-400 x 10^9/L (150,000-400,000/mm³). Below 150 is thrombocytopenia, which increases bleeding risk.",
+  "xa": "الصفائح الطبيعية 150-400 ألف (x10^9/L)."
+ },
+ "12196": {
+  "q": "What is the normal range for adult serum sodium levels?",
+  "o": [
+   "120-130 mEq/L",
+   "135-145 mEq/L",
+   "150-160 mEq/L",
+   "Above 160 mEq/L"
+  ],
+  "x": "Normal adult serum sodium is 135-145 mEq/L. Lower values are hyponatremia and higher values are hypernatremia.",
+  "xa": "الصوديوم الطبيعي 135-145 mEq/L."
+ },
+ "12198": {
+  "q": "What are the symptoms of cystocele?",
+  "o": [
+   "Urinary retention",
+   "Urinary incontinence",
+   "Abdominal pain",
+   "Constipation"
+  ],
+  "x": "A cystocele is the bladder bulging into the anterior vaginal wall. It typically causes stress urinary incontinence, frequency and a feeling of pelvic pressure. Constipation is more typical of a rectocele.",
+  "xa": "القيلة المثانية (cystocele) تسبب سلس البول، والإمساك يكون مع rectocele."
+ },
+ "12199": {
+  "x": "A follow-up study tracks the same group over time, so it is the best design when outcomes need to be observed after an exposure or intervention. Selective, field trip and systemic are not study designs for this purpose.",
+  "xa": "الدراسة التتبعية (follow-up) تتابع نفس المجموعة مع الوقت."
+ },
+ "12200": {
+  "q": "What is the primary difference between rheumatoid arthritis (RA) and osteoarthritis (OA)?",
+  "o": [
+   "RA is a degenerative joint disease, OA is an autoimmune disease.",
+   "RA is an autoimmune disease, OA is a degenerative joint disease.",
+   "RA affects large joints, OA affects small joints.",
+   "RA is caused by aging, OA is caused by a virus."
+  ],
+  "x": "RA is a systemic autoimmune inflammation of the synovium that usually affects small joints on both sides. OA is a wear-and-tear breakdown of cartilage, often in large weight-bearing joints.",
+  "xa": "الروماتويد (RA) مرض مناعي ذاتي، والخشونة (OA) تآكل وتنكس في المفصل."
+ },
+ "12201": {
+  "q": "What is the normal central venous pressure (CVP) range?",
+  "o": [
+   "10-15 mmHg",
+   "2-6 mmHg",
+   "15-20 mmHg",
+   "0-1 mmHg"
+  ],
+  "x": "Normal CVP is about 2-6 mmHg (roughly 3-8 cm H2O). It reflects right atrial pressure and fluid status: low values suggest hypovolemia and high values suggest fluid overload or right heart failure.",
+  "xa": "الضغط الوريدي المركزي (CVP) الطبيعي تقريباً 2-6 mmHg."
+ },
+ "12202": {
+  "q": "What is the primary nursing intervention for a patient with a suspected fractured limb?",
+  "o": [
+   "Encourage the patient to move the limb to check for pain",
+   "Apply a cold compress and immobilize the limb",
+   "Apply heat to the affected limb",
+   "Administer oral pain medication only"
+  ],
+  "x": "Immobilizing a suspected fracture prevents further tissue, nerve and vessel injury, and cold reduces swelling and pain. Moving the limb or applying heat can make the injury and swelling worse.",
+  "xa": "الكسر المشتبه: تثبيت الطرف (immobilize) وكمادات باردة."
+ },
+ "12203": {
+  "q": "What is the primary purpose of a living will (advance directive)?",
+  "x": "A living will records a person's wishes about medical treatment, such as resuscitation or life support, for use when they cannot speak for themselves. Financial, funeral and property matters are handled by other legal documents.",
+  "xa": "الوصية الطبية (living will) توضح رغبات المريض بالعلاج إذا ما قدر يتكلم."
+ },
+ "12205": {
+  "q": "What is the most important nursing intervention for a patient with peptic ulcer disease?",
+  "x": "NSAIDs block protective prostaglandins in the stomach and are a leading cause of peptic ulcers, so avoiding them is key. Antibiotics are used only when H. pylori is confirmed.",
+  "xa": "أهم شيء في قرحة المعدة تجنب مسكنات NSAIDs مثل البروفين."
+ },
+ "12206": {
+  "q": "What is the primary function of the large intestine?",
+  "x": "The large intestine absorbs water and electrolytes and forms and stores feces. Most nutrient digestion and absorption takes place in the small intestine.",
+  "xa": "الأمعاء الغليظة تمتص الماء والأملاح وتكوّن البراز."
+ },
+ "12207": {
+  "q": "What is the primary nursing intervention for a patient with deep vein thrombosis (DVT) on anticoagulant therapy?",
+  "x": "Anticoagulants increase bleeding risk, so the nurse monitors for bleeding (gums, urine, stool, bruising) and checks coagulation labs. Massaging or exercising the leg can dislodge the clot and cause a pulmonary embolism.",
+  "xa": "مريض DVT على مضاد تخثر: نراقب علامات النزيف، ولا نعمل مساج للرجل."
+ },
+ "12208": {
+  "q": "What is the most common cause of acute pancreatitis?",
+  "x": "Gallstones blocking the common bile and pancreatic duct are the most common cause of acute pancreatitis, followed closely by alcohol use.",
+  "xa": "أشهر سبب لالتهاب البنكرياس الحاد حصوات المرارة (gallstones) ثم الكحول."
+ },
+ "12209": {
+  "x": "Developmental concerns about appearance make alteration in body image a priority psychosocial diagnosis at this age when illness or treatment changes how the patient looks.",
+  "xa": "في هذا العمر الاهتمام بالشكل كبير، فاضطراب صورة الجسم (body image) أولوية."
+ },
+ "12210": {
+  "q": "A nurse reviewing a patient's lab results notes high levels of potassium (K+) and magnesium (Mg2+). The nurse knows these electrolyte imbalances can lead to which of the following?",
+  "x": "Excess potassium and magnesium depress nerve and muscle excitability, causing muscle weakness, and disturb cardiac conduction, causing bradycardia and arrhythmias. Numbness and tingling are more typical of low calcium.",
+  "xa": "ارتفاع البوتاسيوم والمغنيسيوم يسبب ضعف العضلات واضطراب نبض القلب."
+ },
+ "12211": {
+  "q": "What is the normal urine color when well hydrated?",
+  "x": "Well-diluted urine is pale or light yellow. Dark yellow or amber urine suggests dehydration, and brown urine may indicate liver or muscle problems.",
+  "xa": "البول الطبيعي مع شرب ماء كافي لونه أصفر فاتح."
+ },
+ "12213": {
+  "q": "What is the most important nursing intervention for a patient with peritonitis?",
+  "o": [
+   "Administer an antibiotic.",
+   "Administer a diuretic.",
+   "NPO.",
+   "Administer a sedative."
+  ],
+  "x": "In peritonitis the bowel is inflamed and often ileus is present, so the patient is kept NPO, usually with NG decompression, to rest the gut and prepare for possible surgery. IV antibiotics are also given, but bowel rest is the key nursing measure.",
+  "xa": "مريض التهاب الصفاق (peritonitis) يكون صائم NPO لراحة الأمعاء."
+ },
+ "12214": {
+  "q": "A nurse assesses a patient's pain using a numeric rating scale (0-10). The patient rates their pain as 8. What is the appropriate nursing action?",
+  "x": "A score of 8 is severe pain, so the nurse should give the prescribed analgesic and reassess within 30-60 minutes to check that it worked. Waiting 4 hours or using distraction alone leaves severe pain untreated.",
+  "xa": "ألم 8 من 10 شديد: نعطي المسكن الموصوف ونعيد التقييم بعد 30-60 دقيقة."
+ },
+ "12216": {
+  "q": "A postoperative patient complains of severe nausea along with abdominal discomfort. Which nursing problem should be prioritized?",
+  "x": "The active complaint is severe nausea due to slowed gut motility after surgery (anesthesia and opioids), which threatens fluid balance and wound stress, so it is the priority problem to address.",
+  "xa": "بعد العملية الغثيان والتقيؤ بسبب بطء حركة الأمعاء هو المشكلة الأولى."
+ },
+ "12218": {
+  "q": "An admitted client declines to use the ward's restroom, expressing fears that it is unsanitary, despite it having been thoroughly disinfected by environmental services earlier that morning. Which verbal response by the nurse is the most therapeutic?",
+  "x": "Giving the client accurate information that the restroom is cleaned regularly addresses the specific fear respectfully. Comparing the client with others dismisses the concern, and avoiding the restroom does not meet the client's needs.",
+  "xa": "نطمّن المريض بمعلومة صحيحة إن الحمام يتنظف باستمرار بدل ما نتجاهل خوفه."
+ },
+ "12219": {
+  "q": "Patients ate contaminated food and were diagnosed with hepatitis A as a result. Which of the following is related to hepatitis A?",
+  "x": "Hepatitis A spreads by the fecal-oral route and has a short incubation period of about 2-7 weeks (average 4 weeks). Blood and sexual transmission and a months-long incubation describe hepatitis B.",
+  "xa": "التهاب الكبد A ينتقل بالأكل الملوث وفترة الحضانة تقريباً 3-5 أسابيع."
+ },
+ "12220": {
+  "q": "A client has a potassium level of 5.7 mEq/L (hyperkalemia). Which pattern would the nurse watch for on the cardiac monitor?",
+  "x": "Hyperkalemia slows conduction, producing tall peaked T waves, a prolonged PR interval and widened QRS complexes. ST depression and a prominent U wave are signs of hypokalemia.",
+  "xa": "ارتفاع البوتاسيوم: موجة T مدببة و QRS عريض، أما U wave فهي لنقص البوتاسيوم."
+ },
+ "12221": {
+  "q": "An elderly patient living alone receives a home nurse visit. How can the nurse ensure safety?",
+  "x": "Medications that cause dizziness or unsteadiness are a major, modifiable cause of falls in older adults, so reviewing them is a key nursing safety action. Forcing a move or hiring a caregiver is not the nurse's first decision.",
+  "xa": "في الزيارة المنزلية للمسن نراجع الأدوية اللي تسبب دوخة أو عدم اتزان لمنع السقوط."
+ },
+ "12223": {
+  "q": "What is the most common type of stroke?",
+  "x": "Ischemic stroke, caused by a thrombus or embolus blocking a cerebral artery, accounts for about 85% of strokes. Hemorrhagic strokes are less common.",
+  "xa": "أشهر نوع جلطة دماغية هو الإقفاري (ischemic) بنسبة تقريباً 85%."
+ },
+ "12224": {
+  "q": "A hospital graph shows vaccination (DTP and measles) rates and death rates between 1986 and 1999. What is the relationship between vaccination and mortality?",
+  "x": "As vaccination coverage rises, fewer people get vaccine-preventable diseases, so deaths fall. This is an inverse (negative) relationship.",
+  "xa": "كل ما زاد التطعيم قلّت الوفيات (علاقة عكسية)."
+ },
+ "12225": {
+  "q": "An 11-year-old has diabetes insipidus. Which gland is affected?",
+  "x": "Central diabetes insipidus results from a lack of ADH (vasopressin), which is released from the posterior pituitary, leading to large volumes of dilute urine.",
+  "xa": "السكري الكاذب (DI) سببه نقص ADH من الغدة النخامية الخلفية."
+ },
+ "12226": {
+  "q": "During a resuscitation, a family member insists on witnessing the resuscitation efforts. What would be the most appropriate action by the unit nurse?",
+  "o": [
+   "Allow the family member to stay, with a staff member assigned to support them and explain what is happening",
+   "Wait and ask permission from the team leader",
+   "Call security to escort the family member out",
+   "Refuse because there is not enough space in the room"
+  ],
+  "x": "Current guidelines support family presence during resuscitation when a staff member stays with the family to explain and support them. It helps the grieving process and does not hinder the team. Removing them by force or refusing is not appropriate.",
+  "xa": "نسمح لأهل المريض يحضرون الإنعاش مع وجود موظف يشرح لهم ويدعمهم."
+ },
+ "12227": {
+  "q": "What is the primary function of the thyroid gland?",
+  "x": "Thyroid hormones (T3 and T4) control the body's metabolic rate. Calcium is mainly regulated by the parathyroid glands, and glucose by the pancreas.",
+  "xa": "الغدة الدرقية تنظّم الأيض (metabolism)."
+ },
+ "12228": {
+  "q": "What is the primary function of the hippocampus?",
+  "x": "The hippocampus is central to forming new memories and to spatial navigation. Temperature is regulated by the hypothalamus, and emotions mainly by the amygdala.",
+  "xa": "الحُصين (hippocampus) مسؤول عن تكوين الذاكرة الجديدة."
+ },
+ "12230": {
+  "q": "What is the most important nursing intervention for a patient with a hiatal hernia?",
+  "x": "Raising the head of the bed uses gravity to keep stomach acid from refluxing into the esophagus, which is the main problem in hiatal hernia.",
+  "xa": "في الفتق الحجابي نرفع رأس السرير لمنع الارتجاع."
+ },
+ "12231": {
+  "q": "A client rates pain as 6 on a scale from 0 to 10. What should the nurse document as this client's pain intensity?",
+  "x": "On the 0-10 scale, 1-3 is mild, 4-6 is moderate and 7-10 is severe, so a rating of 6 is moderate pain.",
+  "xa": "ألم 4-6 من 10 يعتبر متوسط (moderate)."
+ },
+ "12232": {
+  "q": "What is the primary nursing intervention for a patient experiencing a grand mal seizure?",
+  "x": "During a tonic-clonic seizure the nurse protects the patient from injury and keeps the airway open, for example by turning them on the side. Nothing should be put in the mouth, and the limbs should not be restrained.",
+  "xa": "أثناء التشنج نحمي المريض من الإصابة ونحافظ على مجرى الهواء، بدون وضع شيء في فمه."
+ },
+ "12233": {
+  "q": "What is the main characteristic of a cluster headache?",
+  "x": "Cluster headaches cause severe pain on one side, around the eye, with tearing, nasal congestion and restlessness on the same side, occurring in clusters. Aura is a feature of migraine.",
+  "xa": "صداع الكتلة (cluster) شديد بجهة وحدة مع دموع وانسداد أنف."
+ },
+ "12234": {
+  "q": "What are the common side effects of quinine?",
+  "x": "Quinine commonly causes cinchonism: tinnitus, nausea, headache and blurred vision. Hearing and vision changes should be reported.",
+  "xa": "الكينين (quinine) يسبب طنين الأذن وغثيان وصداع وزغللة."
+ },
+ "12237": {
+  "q": "What is the incubation period for German measles (rubella)?",
+  "o": [
+   "1 week",
+   "2-3 weeks",
+   "4 weeks",
+   "6 weeks"
+  ],
+  "x": "Rubella has an incubation period of about 14-21 days (2-3 weeks). The duplicated option was corrected.",
+  "xa": "فترة حضانة الحصبة الألمانية (rubella) أسبوعين إلى 3 أسابيع."
+ },
+ "12239": {
+  "q": "A nurse is assessing a patient with a family history of diabetes. The patient has been experiencing polyuria, polydipsia, and unexplained weight loss. The nurse suspects:",
+  "x": "Polyuria, polydipsia and unexplained weight loss are the classic signs of high blood glucose. Weight loss happens because insulin deficiency causes the body to break down fat and muscle, which is typical of type 1 diabetes.",
+  "xa": "كثرة التبول والعطش ونقص الوزن علامات السكري من النوع الأول."
+ },
+ "12241": {
+  "q": "A patient shows signs of hypoglycemia (sweating, tremors, confusion). What is the priority nursing intervention if the patient is conscious and able to swallow?",
+  "x": "A conscious patient who can swallow should get 15-20 g of fast-acting carbohydrate (juice, glucose tablets), with glucose rechecked after 15 minutes. IV dextrose or glucagon is for patients who cannot swallow.",
+  "xa": "هبوط السكر والمريض واعي: نعطيه 15-20 جرام سكر سريع مثل العصير."
+ },
+ "12242": {
+  "q": "What is the most common cause of infective endocarditis?",
+  "x": "Infective endocarditis is most often caused by bacteria, mainly Staphylococcus aureus and viridans streptococci, that settle on the heart valves.",
+  "xa": "التهاب بطانة القلب المعدي سببه غالباً بكتيريا مثل Staph aureus."
+ },
+ "12243": {
+  "q": "What is the most common cause of non-specific vaginitis?",
+  "x": "Non-specific vaginitis refers to bacterial vaginosis, an overgrowth of anaerobes such as Gardnerella that causes a thin, gray, fishy-smelling discharge.",
+  "xa": "الالتهاب المهبلي غير النوعي هو bacterial vaginosis (Gardnerella)."
+ },
+ "12244": {
+  "q": "What is the primary nursing intervention for a patient with a new arteriovenous (AV) fistula for hemodialysis?",
+  "x": "The nurse checks the fistula for patency by feeling the thrill and hearing the bruit, and protects the arm: no BP, IV access, blood draws, tight clothing or heavy lifting on that side.",
+  "xa": "الناسور الشرياني الوريدي (AV fistula): نتأكد من وجود thrill و bruit ونحمي الذراع."
+ },
+ "12245": {
+  "q": "What is the primary nursing intervention for a patient with acute glaucoma?",
+  "x": "In acute angle-closure glaucoma, miotics such as pilocarpine constrict the pupil, opening the drainage angle and lowering intraocular pressure. Mydriatics would worsen the blockage.",
+  "xa": "في الجلوكوما الحادة نعطي قابض للحدقة (miotic) مثل pilocarpine."
+ },
+ "12246": {
+  "q": "What is the most common complication following a myocardial infarction (MI)?",
+  "x": "Damaged, irritable myocardium commonly causes dysrhythmias, the most frequent complication after MI and a major cause of early death.",
+  "xa": "أشهر مضاعفة بعد الجلطة القلبية اضطراب النظم (arrhythmia)."
+ },
+ "12247": {
+  "q": "During a fire in a hospital, which category of patients should be evacuated first?",
+  "x": "In hospital fire evacuation, ambulatory patients are moved first because they can leave quickly with guidance, followed by wheelchair-bound and then bedridden or critically ill patients. Patients in immediate danger near the fire are rescued before anyone else.",
+  "xa": "في حريق المستشفى نخلي المرضى اللي يمشون أولاً، ثم الكراسي المتحركة، ثم طريحي الفراش."
+ },
+ "12248": {
+  "q": "A nurse refused to provide care for a patient. What should the supervisor do?",
+  "x": "The supervisor should first find out why the nurse refused, for example a safety, competence or ethical concern, before taking any action. Punishing or reassigning without discussion skips this assessment.",
+  "xa": "المشرف يسأل الممرضة عن السبب أولاً قبل أي إجراء."
+ },
+ "12249": {
+  "q": "What is the most common cause of acute pancreatitis?",
+  "x": "Gallstones and alcohol abuse together cause most cases of acute pancreatitis.",
+  "xa": "أشهر أسباب التهاب البنكرياس الحاد: الكحول وحصوات المرارة."
+ },
+ "12250": {
+  "q": "The nurse is monitoring a client with acute renal failure. Which findings are expected?",
+  "x": "In acute renal failure the kidneys cannot excrete fluid and waste, causing oliguria, fluid retention with hypertension, and rising BUN and creatinine.",
+  "xa": "الفشل الكلوي الحاد: قلة البول وارتفاع الضغط وارتفاع BUN والكرياتينين."
+ },
+ "12253": {
+  "q": "Which lab value is most indicative of acute kidney injury (AKI)?",
+  "x": "Creatinine and BUN are cleared by the kidneys, so they rise when kidney filtration drops suddenly in AKI.",
+  "xa": "ارتفاع الكرياتينين و BUN أهم مؤشر لإصابة الكلى الحادة (AKI)."
+ },
+ "12254": {
+  "q": "A patient develops tachycardia and distress immediately after a subclavian central venous line (CVL) insertion. The nurse suspects a common mechanical complication. What is the expected complication?",
+  "x": "The subclavian vein lies just above the lung apex, so the needle can puncture the pleura and cause a pneumothorax, the classic mechanical complication right after insertion. A chest X-ray confirms placement and rules it out.",
+  "xa": "بعد تركيب قسطرة وريدية تحت الترقوة أشهر مضاعفة الاسترواح الصدري (pneumothorax)."
+ },
+ "12255": {
+  "q": "Spoon nails (koilonychia) are due to which of the following?",
+  "x": "Koilonychia, thin concave spoon-shaped nails, is a classic sign of chronic iron deficiency anemia.",
+  "xa": "الأظافر الملعقية (koilonychia) علامة نقص الحديد."
+ },
+ "12256": {
+  "q": "What is the goal of occupational therapy?",
+  "x": "Occupational therapy helps patients regain the skills needed for daily living and work activities (occupations). Walking is mainly the focus of physiotherapy, and speech and swallowing of speech therapy.",
+  "xa": "العلاج الوظيفي يساعد المريض يرجع لأنشطته اليومية وعمله."
+ },
+ "12257": {
+  "q": "What is the risk of giving a laxative to a patient with appendicitis?",
+  "x": "Laxatives increase bowel movement and pressure, which can cause an inflamed appendix to rupture and lead to peritonitis.",
+  "xa": "الملين مع الزائدة الملتهبة قد يسبب انفجارها (rupture)."
+ },
+ "12260": {
+  "x": "Dopamine is the neurotransmitter involved in movement and reward. Its deficiency underlies Parkinson's disease, and its excess is linked to schizophrenia.",
+  "xa": "الدوبامين (dopamine) ناقص في باركنسون وزائد في الفصام."
+ },
+ "12262": {
+  "q": "What is the primary purpose of hospice care?",
+  "x": "Hospice provides comfort-focused care, including symptom control and emotional and spiritual support, for terminally ill patients and their families, rather than cure. It is often delivered at home.",
+  "xa": "الرعاية التلطيفية النهائية (hospice) هدفها الراحة والدعم للمريض وأهله وليس العلاج."
+ },
+ "12263": {
+  "q": "What is the normal range for adult respiratory rate?",
+  "o": [
+   "6-10 breaths per minute",
+   "12-20 breaths per minute",
+   "24-30 breaths per minute",
+   "30-40 breaths per minute"
+  ],
+  "x": "A normal adult respiratory rate is 12-20 breaths per minute. Below 12 is bradypnea and above 20 is tachypnea.",
+  "xa": "معدل التنفس الطبيعي للبالغ 12-20 نفس بالدقيقة."
+ },
+ "12265": {
+  "q": "A nurse diagnoses a patient with \"readiness for enhanced family coping.\" This diagnosis is classified within which type of nursing diagnoses?",
+  "x": "Diagnoses that start with \"readiness for enhanced\" describe a healthy state the client wants to improve, which makes them wellness (health promotion) diagnoses.",
+  "xa": "أي تشخيص يبدأ بـ readiness for enhanced هو تشخيص صحي (wellness)."
+ },
+ "12269": {
+  "q": "A patient with cirrhosis shows signs of hepatic encephalopathy (confusion, asterixis). What is the primary nursing intervention?",
+  "x": "Lactulose traps ammonia in the bowel and removes it in stool, lowering blood ammonia levels and improving mental status. High protein raises ammonia, and sedatives can worsen encephalopathy.",
+  "xa": "اعتلال الدماغ الكبدي: نعطي lactulose لتقليل الأمونيا."
+ },
+ "12270": {
+  "q": "Any restriction or lack of ability to perform an activity in the manner considered normal is called:",
+  "x": "By the WHO definition, disability is a restriction or lack of ability to perform an activity. Impairment is the loss of a body structure or function, and handicap is the social disadvantage that results.",
+  "xa": "العجز (disability) هو عدم القدرة على أداء نشاط بالشكل الطبيعي."
+ },
+ "12271": {
+  "q": "How often should a woman perform a breast self-examination?",
+  "x": "Breast self-examination is done monthly, ideally a few days after menstruation ends when breasts are least tender, so changes can be noticed.",
+  "xa": "الفحص الذاتي للثدي مرة كل شهر بعد الدورة."
+ },
+ "12273": {
+  "q": "Which position is best for giving an enema so the solution flows into the lower part of the intestine?",
+  "x": "The left lateral (Sims') position lets the solution flow by gravity along the natural curve of the rectum and sigmoid colon, which lie on the left side.",
+  "xa": "الحقنة الشرجية تُعطى والمريض على جنبه الأيسر (left lateral)."
+ },
+ "12274": {
+  "q": "What is the most common cause of viral gastroenteritis?",
+  "x": "Norovirus is the leading cause of viral gastroenteritis overall, especially in adults and outbreaks. Rotavirus mainly affects unvaccinated young children, and E. coli and Salmonella are bacteria.",
+  "xa": "أشهر سبب لالتهاب المعدة والأمعاء الفيروسي هو norovirus."
+ },
+ "12275": {
+  "q": "What is the most common route of transmission for Hepatitis A virus?",
+  "x": "Hepatitis A spreads mainly by the fecal-oral route through contaminated food or water and poor hand hygiene.",
+  "xa": "التهاب الكبد A ينتقل عن طريق البراز-الفم (fecal-oral)."
+ },
+ "12280": {
+  "q": "During her break, a nurse notices a colleague in the cafeteria grasping her neck and unable to speak. Which maneuver should be performed by the nurse?",
+  "x": "Clutching the throat and being unable to speak indicate complete airway obstruction, so abdominal thrusts (Heimlich maneuver) are needed. Epley treats vertigo, and Leopold's maneuvers are for pregnancy.",
+  "xa": "الشخص اللي يمسك رقبته وما يقدر يتكلم مختنق، نسوي له مناورة هيمليك (Heimlich)."
+ },
+ "12281": {
+  "q": "A doctor has ordered an IV line. After selecting a vein, what is the next step the nurse should take?",
+  "x": "Once the vein is chosen, the site is cleaned with an antiseptic such as alcohol or chlorhexidine and allowed to dry before the catheter is inserted, to prevent infection.",
+  "xa": "بعد اختيار الوريد ننظف المكان بالمطهر قبل إدخال الكانيولا."
+ },
+ "12282": {
+  "q": "Which of the following models views disability as a form of social injustice due to stigma or discrimination?",
+  "x": "The sociopolitical (social) model sees disability as caused by social barriers, stigma and discrimination rather than by the person's body. The biomedical model focuses on the disease itself.",
+  "xa": "النموذج الاجتماعي السياسي (sociopolitical) يعتبر الإعاقة ظلم اجتماعي بسبب الوصمة والتمييز."
+ },
+ "12284": {
+  "q": "A patient reports frequent heartburn and regurgitation, especially after meals and when lying down. What is the most likely diagnosis?",
+  "x": "Heartburn and regurgitation that worsen after meals and when lying flat are classic signs of GERD, in which stomach acid flows back into the esophagus.",
+  "xa": "حرقة وارتجاع بعد الأكل وعند الاستلقاء = ارتجاع المريء (GERD)."
+ },
+ "12285": {
+  "q": "What is the main characteristic of a benign tumor?",
+  "x": "Benign tumors grow slowly, stay localized (often encapsulated), have well-differentiated cells and do not metastasize. Rapid growth and spread describe malignancy.",
+  "xa": "الورم الحميد بطيء النمو ومحصور وخلاياه متمايزة وما ينتشر."
+ },
+ "12286": {
+  "q": "Indomethacin was prescribed for a premature infant with patent ductus arteriosus. Which of the following is the function of indomethacin?",
+  "o": [
+   "Respiratory problems",
+   "Prevent infection",
+   "Improve tissue perfusion",
+   "Preserve hormone level"
+  ],
+  "x": "Indomethacin inhibits prostaglandins and closes a patent ductus arteriosus. This reduces the left-to-right shunt and pulmonary overload, which relieves the infant's respiratory distress.",
+  "xa": "الإندوميثاسين يقفل القناة الشريانية (PDA) فيخفف مشاكل التنفس عند الخديج."
+ },
+ "12288": {
+  "q": "A patient reports severe abdominal pain, nausea, vomiting, and inability to pass gas or stool. What is the most likely diagnosis?",
+  "x": "Inability to pass flatus or stool with pain, nausea and vomiting is the classic presentation of bowel obstruction.",
+  "xa": "ألم وتقيؤ مع عدم خروج غازات أو براز = انسداد الأمعاء."
+ },
+ "12289": {
+  "q": "What is the priority nursing intervention for a patient experiencing a mild-to-moderate allergic reaction (not anaphylaxis)?",
+  "x": "The first step in any allergic reaction is to stop or remove the offending agent, for example stopping the infusion, to prevent the reaction from worsening. Antihistamines and monitoring follow.",
+  "xa": "أول خطوة في الحساسية إيقاف المادة المسببة."
+ },
+ "12290": {
+  "q": "A doctor writes a DNR order for a patient with end-stage cancer. The patient tells the nurse that he wants to be resuscitated. What is the nursing action?",
+  "x": "A DNR order requires the competent patient's informed wishes. When the patient disagrees, the nurse follows hospital policy, for example by informing the physician and the ethics process, rather than ignoring the patient or forcing acceptance.",
+  "xa": "إذا المريض رافض أمر DNR نتبع سياسة المستشفى ونبلغ الطبيب."
+ }
+}
