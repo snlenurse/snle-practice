@@ -1,0 +1,389 @@
+{
+ "14935": {
+  "a": 2,
+  "q": "How often should the midwife perform a vaginal examination on a woman in active labor?",
+  "o": [
+   "With each contraction",
+   "As often as possible",
+   "Every 4 hours",
+   "Only once at admission"
+  ],
+  "x": "In active labor, vaginal examinations are done about every 4 hours (or when clinically indicated) because frequent exams raise the risk of infection and cause discomfort.",
+  "xa": "الفحص المهبلي في الولادة النشطة يكون كل 4 ساعات تقريباً لتقليل خطر العدوى."
+ },
+ "14940": {
+  "q": "What is a common side effect of BCG vaccination?",
+  "o": [
+   "A small papule that ulcerates and heals with a scar at the injection site",
+   "Diarrhea",
+   "No symptoms",
+   "Seizure"
+  ],
+  "x": "BCG normally produces a local papule at the injection site that may ulcerate and heal with a small scar over weeks; this is an expected reaction, not a complication.",
+  "xa": "لقاح BCG يسبب حبة صغيرة مكان الإبرة تتقرح ثم تترك ندبة، وهذا طبيعي."
+ },
+ "14941": {
+  "q": "At what gestational age (weeks) does the fetal lung begin to secrete surfactant?",
+  "x": "Type II pneumocytes start producing surfactant at about 24 weeks, with adequate amounts usually reached around 34-35 weeks.",
+  "xa": "الرئة تبدأ إفراز السيرفاكتانت (surfactant) تقريباً في الأسبوع 24."
+ },
+ "14949": {
+  "x": "The second stage of labor starts at full cervical dilation (10 cm) and ends with the birth of the baby; the placenta is delivered in the third stage.",
+  "xa": "المرحلة الثانية من الولادة تبدأ من الاتساع الكامل وتنتهي بخروج الطفل."
+ },
+ "14959": {
+  "x": "Staphylococcus aureus, often from the infant's mouth entering through cracked nipples, is the most common cause of mastitis.",
+  "xa": "أشهر سبب لالتهاب الثدي (mastitis) هو بكتيريا Staphylococcus aureus."
+ },
+ "14960": {
+  "x": "Cardiotocography (CTG) records fetal heart rate together with uterine contractions to assess fetal well-being; imaging tests do not give heart rate tracings.",
+  "xa": "جهاز CTG يسجل نبض الجنين مع الانقباضات لتقييم صحة الجنين."
+ },
+ "14965": {
+  "x": "Routine antenatal visits are every 4 weeks until 28 weeks, then every 2 weeks until 36 weeks, then weekly until delivery.",
+  "xa": "زيارات الحمل كل 4 أسابيع حتى الأسبوع 28."
+ },
+ "14968": {
+  "o": [
+   "Within first 24 hours",
+   "After the first week (breast milk jaundice)",
+   "At birth",
+   "After 6 months"
+  ],
+  "x": "Late-onset (breast milk) jaundice appears after the first week, related to substances in breast milk; early breastfeeding jaundice in the first days is the type linked to poor milk intake.",
+  "xa": "يرقان حليب الأم المتأخر يظهر بعد الأسبوع الأول من الولادة."
+ },
+ "14974": {
+  "x": "Oxytocin is synthesized in the hypothalamus and then stored and released by the posterior pituitary.",
+  "xa": "هرمون الأوكسيتوسين يُصنع في الهايبوثالامس (hypothalamus) ويُفرز من الغدة النخامية الخلفية."
+ },
+ "14977": {
+  "x": "Estrogen stimulates growth of the uterine muscle and development of the breast ducts during pregnancy; progesterone mainly maintains the pregnancy and relaxes smooth muscle.",
+  "xa": "الإستروجين (estrogen) مسؤول عن نمو الرحم وتكبير الثدي أثناء الحمل."
+ },
+ "14979": {
+  "x": "Uterine atony (failure of the uterus to contract) is the leading cause of postpartum hemorrhage; involution is a normal process.",
+  "xa": "ارتخاء الرحم (uterine atony) هو أشهر سبب لنزيف ما بعد الولادة."
+ },
+ "14980": {
+  "x": "Fundal massage keeps the uterus contracted and assessing bleeding detects hemorrhage early, which is the priority after placental delivery.",
+  "xa": "بعد خروج المشيمة الأولوية تدليك قاع الرحم ومراقبة النزيف."
+ },
+ "14982": {
+  "a": 0,
+  "x": "A primipara has an unstretched perineum during her first vaginal birth, making her the highest risk for perineal lacerations among these mothers.",
+  "xa": "المرأة في أول ولادة (primipara) أكثر عرضة لتمزق العجان."
+ },
+ "14989": {
+  "x": "Oxytocin is made by neurons of the hypothalamus and released from the posterior pituitary gland.",
+  "xa": "الأوكسيتوسين يُنتج في الهايبوثالامس ويُخزن في النخامية الخلفية."
+ },
+ "14991": {
+  "x": "The latent phase has mild to moderate, irregular contractions every 5-10 minutes lasting 30-45 seconds; strong frequent contractions and the urge to push occur later.",
+  "xa": "في المرحلة الكامنة (latent phase) الانقباضات خفيفة كل 5-10 دقائق."
+ },
+ "14997": {
+  "q": "Which oxygen delivery device provides the highest oxygen concentration?",
+  "x": "A non-rebreather mask with a reservoir bag can deliver about 60-90% oxygen, far more than a nasal cannula or simple mask.",
+  "xa": "قناع non-rebreather يعطي أعلى تركيز أكسجين."
+ },
+ "14999": {
+  "q": "A pregnant woman comes to the gynecology ward with vaginal bleeding and a closed (undilated) cervix. The problem occurred before, settled with bed rest, and returned with exertion. She is diagnosed with threatened abortion. What treatment should the nurse expect?",
+  "o": [
+   "Surgical treatment",
+   "Induction of labor (Syntocinon)",
+   "Dilation and curettage",
+   "Repeat bed rest"
+  ],
+  "x": "Threatened abortion (bleeding with a closed cervix) is managed conservatively with bed rest and avoiding exertion; D&C or induction would end a pregnancy that may still continue.",
+  "xa": "الإجهاض المهدد (threatened abortion) علاجه الراحة في السرير."
+ },
+ "15002": {
+  "x": "Variable decelerations indicate umbilical cord compression, so the first action is to change the mother's position to relieve pressure on the cord.",
+  "xa": "التباطؤ المتغير (variable decelerations) سببه ضغط الحبل السري، فنغيّر وضعية الأم."
+ },
+ "15003": {
+  "o": [
+   "Partial placenta previa",
+   "Marginal placenta previa",
+   "Total placenta previa",
+   "Placental abruption"
+  ],
+  "x": "When the placenta completely covers the internal cervical os it is a total (complete) placenta previa; partial covers part of it and marginal reaches its edge.",
+  "xa": "إذا غطت المشيمة عنق الرحم بالكامل تسمى total placenta previa."
+ },
+ "15004": {
+  "x": "Late decelerations reflect uteroplacental insufficiency, so the nurse first turns the mother to her left side to improve placental blood flow (and stops oxytocin if running).",
+  "xa": "التباطؤ المتأخر (late decelerations) أول إجراء تحويل الأم على جنبها الأيسر."
+ },
+ "15006": {
+  "q": "A nurse is teaching a 33-week pregnant primigravida how to use a kick chart for fetal movement counting. Which statement indicates the client understands the teaching?",
+  "x": "Regular fetal movement is a reassuring sign of fetal well-being; counting is best done lying on the left side and is not used to record first movements.",
+  "xa": "حركة الجنين المنتظمة علامة مطمئنة على صحته."
+ },
+ "15020": {
+  "q": "A pregnant woman arrives in labor at full dilatation. A midwife nurse and an intern student are with her. The student asks the nurse what they should do when the woman enters the second stage of labor. What is the most appropriate answer?",
+  "x": "During the second stage, close monitoring of fetal heart rate and contraction strength detects fetal distress and guides safe progress; extra oxytocin is not routine and the placenta comes in the third stage.",
+  "xa": "في المرحلة الثانية نراقب نبض الجنين وقوة الانقباضات."
+ },
+ "15023": {
+  "x": "An Rh-negative woman needs RhoGAM within 72 hours of any abortion to prevent sensitization, regardless of gestational age.",
+  "xa": "المرأة Rh سالب تأخذ RhoGAM خلال 72 ساعة بعد الإجهاض."
+ },
+ "15025": {
+  "x": "The mode of delivery must be decided on medical indications with informed counseling, so the nurse refers the girl to the physician rather than agreeing or ignoring the issue.",
+  "xa": "قرار طريقة الولادة يكون بعد استشارة الطبيب حسب الحالة الطبية."
+ },
+ "15026": {
+  "x": "Heavy bleeding with retained products of conception in the uterus defines an incomplete abortion.",
+  "xa": "بقاء أجزاء من الحمل داخل الرحم مع نزيف يعني incomplete abortion."
+ },
+ "15027": {
+  "x": "Hypotension and tachycardia with raised WBCs after delivery point to postpartum sepsis with circulatory compromise.",
+  "xa": "انخفاض الضغط وسرعة النبض مع ارتفاع كريات الدم البيضاء بعد الولادة يدل على تسمم الدم (sepsis)."
+ },
+ "15028": {
+  "x": "A 19-year-old is a legal adult, so the competent patient herself signs consent, not her husband or father.",
+  "xa": "المريضة البالغة الواعية توقع الموافقة بنفسها."
+ },
+ "15029": {
+  "x": "In a life-threatening emergency with an unconscious patient, implied consent allows the life-saving transfusion without waiting for family.",
+  "xa": "في الطوارئ والمريضة فاقدة الوعي نعطي الدم بالموافقة الضمنية (implied consent)."
+ },
+ "15030": {
+  "x": "An adult, competent patient signs her own consent even in emergencies; others sign only if she cannot.",
+  "xa": "المرأة البالغة الواعية هي التي توقع على الموافقة."
+ },
+ "15031": {
+  "x": "With full dilation, good descent, a strong urge to bear down and a reassuring FHR, the woman is in the second stage and should push with contractions.",
+  "xa": "عند الاتساع الكامل والرغبة القوية بالدفع نشجعها على الدفع مع كل انقباضة."
+ },
+ "15032": {
+  "x": "Painless bright-red bleeding in the second or third trimester is the classic sign of placenta previa; abruption is usually painful.",
+  "xa": "النزيف بدون ألم في الحمل المتقدم علامة المشيمة المنزاحة (placenta previa)."
+ },
+ "15033": {
+  "x": "A competent adult woman gives her own informed consent; the physician obtains it but does not give it.",
+  "xa": "المرأة البالغة الواعية تعطي الموافقة بنفسها."
+ },
+ "15034": {
+  "x": "A conscious adult patient has the legal right to give her own consent for surgery.",
+  "xa": "المريضة الواعية البالغة توقع الموافقة بنفسها."
+ },
+ "15035": {
+  "x": "She is in early active labor with frequent painful contractions and back pain, so an epidural provides the most effective pain relief.",
+  "xa": "الإبرة فوق الجافية (epidural) أفضل مسكن لألم الولادة النشطة."
+ },
+ "15036": {
+  "x": "Elevated maternal serum alpha-fetoprotein suggests open neural tube defects such as spina bifida or anencephaly.",
+  "xa": "تحليل AFP يكشف عيوب الأنبوب العصبي (neural tube defects)."
+ },
+ "15037": {
+  "x": "A 'grape-like' (snowstorm) appearance on ultrasound with early bleeding is typical of a hydatidiform (molar) pregnancy.",
+  "xa": "الشكل العنقودي في الأشعة يدل على الحمل العنقودي (hydatidiform mole)."
+ },
+ "15038": {
+  "x": "An exhausted mother with a reassuring FHR needs physical and emotional support, position changes and rest between contractions; prolonged breath-holding, raising oxytocin, or fundal pressure are unsafe.",
+  "xa": "الأم المتعبة في المرحلة الثانية نحتاج ندعمها ونغير وضعيتها ونخليها ترتاح بين الانقباضات."
+ },
+ "15040": {
+  "x": "Folic acid in early pregnancy is essential for neural tube closure and prevents brain and spinal cord defects.",
+  "xa": "حمض الفوليك (folic acid) مهم في بداية الحمل لتكوين الدماغ والحبل الشوكي."
+ },
+ "15041": {
+  "x": "Premature separation of the placenta from the uterine wall with pain, tenderness and bleeding, often after trauma, is abruptio placentae.",
+  "xa": "انفصال المشيمة المبكر مع ألم ونزيف يسمى abruptio placentae."
+ },
+ "15042": {
+  "x": "In placenta previa, vaginal exams and oxytocin are avoided; with a stable mother and preterm fetus care is expectant, with cesarean delivery if bleeding persists.",
+  "xa": "في المشيمة المنزاحة نتجنب الفحص المهبلي، ونجهز لقيصرية إذا استمر النزيف."
+ },
+ "15043": {
+  "x": "Epidural (regional) anesthesia blocks pain for cesarean section while keeping the mother awake; the other blocks are only for vaginal birth.",
+  "xa": "التخدير فوق الجافية (epidural) يخليها صاحية بدون ألم أثناء القيصرية."
+ },
+ "15044": {
+  "o": [
+   "Uterine atony",
+   "Perineal or vaginal lacerations",
+   "Sepsis",
+   "Retained placenta"
+  ],
+  "x": "Heavy bleeding with a firm, contracted fundus rules out atony and points to a genital tract laceration as the bleeding source.",
+  "xa": "النزيف مع رحم متماسك (firm) يدل غالباً على تمزقات."
+ },
+ "15045": {
+  "x": "An unsensitized Rh-negative woman (negative indirect Coombs) with an Rh-positive partner must receive anti-D within 72 hours of the abortion, so it should be given before discharge.",
+  "xa": "الأم Rh سالب بعد الإجهاض تأخذ anti-D خلال 72 ساعة قبل خروجها."
+ },
+ "15047": {
+  "x": "Severe preeclampsia threatens both mother and fetus and is a common reason for urgent preterm cesarean delivery; gestational diabetes alone is not.",
+  "xa": "تسمم الحمل الشديد (severe preeclampsia) سبب شائع للقيصرية المبكرة الطارئة."
+ },
+ "15050": {
+  "x": "After amniotomy the priority is fetal heart rate, because cord prolapse or compression can occur when the membranes rupture.",
+  "xa": "بعد تمزيق الأغشية أهم شيء نقيس نبض الجنين بسبب خطر هبوط الحبل السري."
+ },
+ "15052": {
+  "x": "Severe anemia reduces oxygen delivery to the fetus, so giving prescribed oxygen protects fetal oxygenation until transfusion; supine position decreases placental flow.",
+  "xa": "في فقر الدم الشديد نعطي أكسجين لحماية الجنين."
+ },
+ "15053": {
+  "x": "Magnesium sulfate is the drug of choice to stop and prevent eclamptic seizures; labetalol controls blood pressure only.",
+  "xa": "علاج تشنجات تسمم الحمل هو magnesium sulfate."
+ },
+ "15054": {
+  "a": 2,
+  "x": "With suspected preterm rupture of membranes, the first step is checking fetal heart rate for distress or cord compression; digital cervical exams are avoided because of infection risk.",
+  "xa": "عند الاشتباه بنزول ماء الجنين المبكر نراقب نبض الجنين أولاً ونتجنب الفحص المهبلي."
+ },
+ "15055": {
+  "x": "A fetus in persistent transverse lie cannot be delivered vaginally, so cesarean delivery is required.",
+  "xa": "الجنين بالوضع العرضي (transverse lie) يحتاج ولادة قيصرية."
+ },
+ "15056": {
+  "x": "A soft, boggy, elevated uterus after a large baby and prolonged oxytocin labor indicates uterine atony, the 'Tone' cause and the most common cause of PPH.",
+  "xa": "الرحم الرخو (boggy) يعني مشكلة في Tone، وهي أشهر سبب للنزيف بعد الولادة."
+ },
+ "15057": {
+  "x": "Variable decelerations are caused by umbilical cord compression; late decels reflect placental insufficiency and early decels head compression.",
+  "xa": "التباطؤ المتغير سببه ضغط الحبل السري (cord compression)."
+ },
+ "15058": {
+  "x": "Intercourse can resume once bleeding stops, usually around 2 weeks, to reduce infection risk.",
+  "xa": "الجماع بعد الإجهاض يكون بعد توقف النزيف، تقريباً أسبوعين."
+ },
+ "15059": {
+  "x": "A sudden fluid gush with cramps suggests ruptured membranes, so fetal heart assessment is the priority to detect cord compression or distress.",
+  "xa": "عند نزول الماء فجأة الأولوية فحص نبض الجنين."
+ },
+ "15061": {
+  "x": "Cervical dilation of about 4-7 cm (6 cm here) is the active phase of the first stage of labor.",
+  "xa": "اتساع 6 سم يعني المرحلة النشطة (active phase)."
+ },
+ "15062": {
+  "a": 0,
+  "x": "Before any surgery, even an emergency one, a completed and valid informed consent is the essential requirement when the patient can give it.",
+  "xa": "قبل العملية الطارئة لازم نتأكد إن الموافقة مكتملة."
+ },
+ "15063": {
+  "x": "Cocaine use affects maternal and fetal care (risk of abruption, distress), so it must be reported to the obstetrician as part of the care team; confidentiality does not exclude the treating physician.",
+  "xa": "نبلغ طبيب النساء عن استخدام الكوكايين لأنه يؤثر على الأم والجنين."
+ },
+ "15064": {
+  "x": "A pregnant woman with class III heart disease needs closer surveillance with more frequent antenatal visits, rest, and early hospitalization if symptoms worsen.",
+  "xa": "الحامل بمرض قلب درجة III تحتاج زيارات متابعة أكثر."
+ },
+ "15065": {
+  "x": "Irregular contractions with a closed cervix are false labor; walking usually eases them, whereas true labor contractions intensify.",
+  "xa": "الانقباضات غير المنتظمة مع عنق مغلق (false labor) ننصح بالمشي."
+ },
+ "15066": {
+  "x": "At 36 weeks many breech babies still turn spontaneously, so follow-up is continued (with external cephalic version considered at about 37 weeks).",
+  "xa": "في الأسبوع 36 مع وضع مقعدي نتابع لأن الجنين ممكن ينقلب لحاله."
+ },
+ "15067": {
+  "a": 0,
+  "x": "A complete, valid informed consent must be ensured before emergency surgery; signing 'later' is not acceptable.",
+  "xa": "قبل القيصرية الطارئة لازم نتأكد من اكتمال الموافقة."
+ },
+ "15068": {
+  "a": 1,
+  "x": "Parity counts births after 20 weeks; three first-trimester abortions with no viable births make her a nullipara.",
+  "xa": "إذا ما ولدت أي طفل بعد 20 أسبوع تعتبر nullipara."
+ },
+ "15069": {
+  "x": "Verifying signed informed consent is the priority legal step before taking a patient to surgery.",
+  "xa": "قبل العملية نتأكد إن الموافقة موقعة."
+ },
+ "15070": {
+  "x": "Craving and eating non-food substances such as clay or starch is pica, often associated with iron deficiency.",
+  "xa": "الرغبة بأكل أشياء غير غذائية مثل الطين تسمى pica."
+ },
+ "15071": {
+  "x": "Fetal bradycardia with reduced variability needs immediate intrauterine resuscitation, starting with left lateral positioning to improve placental flow, then notifying the physician.",
+  "xa": "نبض الجنين أقل من 100 أول إجراء نحط الأم على الجنب الأيسر."
+ },
+ "15073": {
+  "x": "Pica is the craving for non-food substances during pregnancy, often linked to iron deficiency.",
+  "xa": "اشتهاء أكل أشياء غير غذائية يسمى pica."
+ },
+ "15074": {
+  "x": "After rupture of membranes the priority is fetal heart rate monitoring to detect cord prolapse or compression.",
+  "xa": "بعد نزول ماء الجنين أول شيء نراقب نبض الجنين."
+ },
+ "15075": {
+  "x": "High blood pressure in a woman with no mention of pregnancy and normal labs (no proteinuria or organ damage) fits chronic hypertension, not a pregnancy-related disorder.",
+  "xa": "ارتفاع الضغط بدون حمل ومع تحاليل طبيعية يعني ضغط مزمن (chronic hypertension)."
+ },
+ "15077": {
+  "o": [
+   "Vaginal mucosa and perineal skin only.",
+   "Perineal body, and external anal sphincter.",
+   "Vaginal mucosa, perineal body, external anal sphincter, and rectal mucosa.",
+   "Vagina and labia minora."
+  ],
+  "x": "A fourth-degree tear extends through the vaginal mucosa, perineal body and anal sphincter into the rectal mucosa; a tear reaching only the sphincter is third degree.",
+  "xa": "التمزق من الدرجة الرابعة يوصل إلى غشاء المستقيم (rectal mucosa)."
+ },
+ "15078": {
+  "x": "Chronic coughing from smoking repeatedly raises intra-abdominal pressure, weakening the pelvic floor and causing stress incontinence.",
+  "xa": "الكحة المزمنة من التدخين تضعف عضلات الحوض وتسبب سلس البول."
+ },
+ "15079": {
+  "x": "Abnormal fetal heart rate patterns on CTG are classified as non-reassuring and require further evaluation and intervention.",
+  "xa": "تخطيط CTG غير الطبيعي يسمى non-reassuring."
+ },
+ "15080": {
+  "a": 3,
+  "o": [
+   "Prepare for emergency C-section",
+   "Reposition the mother to left lateral position",
+   "Increase oxytocin infusion",
+   "Continue monitoring and document; no intervention needed"
+  ],
+  "x": "Early decelerations come from fetal head compression and are a benign finding, so the nurse continues monitoring and documents without intervention.",
+  "xa": "التباطؤ المبكر (early decelerations) طبيعي، نوثق ونستمر بالمراقبة."
+ },
+ "15081": {
+  "q": "A community nurse provides antenatal education for a group of pregnant women. What is the goal of this program?",
+  "x": "Antenatal education aims mainly to reduce risks and complications of pregnancy and childbirth through health promotion and early recognition of problems.",
+  "xa": "هدف تثقيف الحوامل هو تقليل المخاطر والمشاكل."
+ },
+ "15083": {
+  "x": "Rh-negative women need RhoGAM within 72 hours after any abortion, regardless of gestational age, to prevent sensitization.",
+  "xa": "Rh سالب بعد الإجهاض تأخذ RhoGAM خلال 72 ساعة."
+ },
+ "15084": {
+  "x": "RhoGAM is given within 72 hours after an abortion in an Rh-negative woman to prevent antibody formation.",
+  "xa": "نعطي RhoGAM خلال 72 ساعة بعد الإجهاض."
+ },
+ "15085": {
+  "a": 2,
+  "x": "RhoGAM should be given within 72 hours of the abortion to prevent Rh sensitization.",
+  "xa": "RhoGAM يعطى خلال 72 ساعة."
+ },
+ "15087": {
+  "q": "A breastfeeding mother asks about the natural laxative in breast milk. What is it?",
+  "x": "Colostrum has a natural laxative effect that helps the newborn pass meconium and reduces jaundice.",
+  "xa": "اللبأ (colostrum) ملين طبيعي يساعد الطفل يخرج العقي (meconium)."
+ },
+ "15088": {
+  "a": 0,
+  "x": "In mastitis the mother should keep breastfeeding from both breasts; emptying the affected breast helps clear infection and the milk is safe for the baby.",
+  "xa": "في التهاب الثدي تستمر الرضاعة من الثديين."
+ },
+ "15089": {
+  "x": "Warm compresses before feeding promote let-down and milk flow; cold packs are used after feeds for swelling.",
+  "xa": "الكمادات الدافئة قبل الرضاعة تساعد على تدفق الحليب."
+ },
+ "15090": {
+  "a": 0,
+  "x": "For engorgement, warm compresses before feeding help milk flow and emptying, followed by frequent feeding; stopping breastfeeding or restricting fluids worsens it.",
+  "xa": "احتقان الثدي: كمادات دافئة قبل الرضاعة والإكثار من الرضاعة."
+ },
+ "15091": {
+  "x": "Warm compresses improve circulation and milk flow in mastitis, along with continued breastfeeding and prescribed antibiotics.",
+  "xa": "في التهاب الثدي نستخدم كمادات دافئة ونستمر بالرضاعة."
+ }
+}

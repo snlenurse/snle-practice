@@ -1,0 +1,481 @@
+{
+ "14723": {
+  "x": "A routine low-risk prenatal schedule (monthly to 28 weeks, every 2 weeks to 36 weeks, then weekly) adds up to roughly 10–12 visits; 4–6 is too few and 15–18 is excessive.",
+  "xa": "الحامل الطبيعية تحتاج تقريباً 10–12 زيارة متابعة (antenatal visits)."
+ },
+ "14724": {
+  "q": "How many milliliters of fluid should a breastfeeding woman add to her usual daily needs?",
+  "x": "Milk production needs extra water, so a lactating mother should add roughly 800–1000 ml of fluid per day; smaller amounts do not cover milk output.",
+  "xa": "المرضعة تزيد السوائل تقريباً 800 مل يومياً فوق احتياجها."
+ },
+ "14725": {
+  "q": "In marginal placenta previa, the placenta is found at the:",
+  "x": "In marginal previa the placenta implants in the lower uterine segment with its edge reaching the margin of the internal os but not covering it; partial covers part of the os and total covers it completely.",
+  "xa": "المشيمة المنزاحة الهامشية (marginal) حافتها عند فتحة عنق الرحم الداخلية بدون ما تغطيها."
+ },
+ "14726": {
+  "q": "In the 12th week of gestation, a client completely expels the products of conception. Because the client is Rh-negative, the nurse must:",
+  "o": [
+   "Administer RhoGAM within 72 hours",
+   "Make certain she receives RhoGAM on her first clinic visit",
+   "Not give RhoGAM since it is not the birth of a stillborn",
+   "Make certain the client does not receive RhoGAM since the gestation only lasted 12 weeks"
+  ],
+  "x": "Any abortion or miscarriage in an Rh-negative woman can sensitize her to fetal Rh-positive cells, so Rh immune globulin is given within 72 hours; waiting for a clinic visit or withholding it is wrong.",
+  "xa": "الأم Rh سالب بعد الإجهاض تأخذ RhoGAM خلال 72 ساعة."
+ },
+ "14729": {
+  "x": "The first stage of labor runs from the onset of true contractions to full dilatation (10 cm), so 6 cm is still the first stage; the second stage starts at full dilatation.",
+  "xa": "توسع 6 سم يعني المرحلة الأولى من الولادة (first stage)."
+ },
+ "14730": {
+  "o": [
+   "Don't let her go to bathroom",
+   "Let her go to bathroom",
+   "Instruct mother to sit on the bed then put her legs down gradually",
+   "Keep her in bed and provide bed pan"
+  ],
+  "x": "After hemorrhage she is at risk of orthostatic hypotension and fainting, so she should sit up first and lower her legs slowly before walking with help; early voiding is still encouraged.",
+  "xa": "بعد النزيف تجلس الأم أول ثم تنزل رجولها تدريجياً قبل ما تقوم للحمام لتجنب الدوخة (orthostatic hypotension)."
+ },
+ "14731": {
+  "q": "A postpartum mother is 4 days after cesarean section and has a BMI of 29. Which teaching should the nurse provide?",
+  "o": [
+   "Infection",
+   "Puerperal sepsis",
+   "Diet and exercises",
+   "Bleeding"
+  ],
+  "x": "A BMI of 29 is overweight, so her individualized teaching need is healthy diet and gradual exercise; infection and bleeding are general topics not linked to the given data.",
+  "xa": "الأم وزنها زايد (BMI 29) فنعلمها عن الأكل الصحي والرياضة."
+ },
+ "14733": {
+  "q": "A pregnant woman at 15 weeks' gestation who is Rh-negative has had an abortion and is admitted to the ward. What should the nurse do?",
+  "x": "Rh-negative women need Rh immune globulin within 72 hours after any abortion, regardless of gestational age, to prevent sensitization in future pregnancies.",
+  "xa": "أي إجهاض لأم Rh سالب يحتاج RhoGAM خلال 72 ساعة."
+ },
+ "14735": {
+  "q": "A pregnant woman has cervical dilatation of 6 cm and 100% effacement. What is the phase of labor?",
+  "x": "Dilatation of about 4–7 cm (6 cm onward in newer guidelines) is the active phase of the first stage; latent is earlier, transition is 8–10 cm, and the second stage begins at 10 cm.",
+  "xa": "توسع 6 سم = المرحلة النشطة (active phase)."
+ },
+ "14736": {
+  "q": "A pregnant woman has cervical dilatation of 7 cm and the fetal head at zero station. What is the phase of labor?",
+  "x": "7 cm still falls within the active phase of the first stage; transition is 8–10 cm, and station describes descent, not the phase.",
+  "xa": "توسع 7 سم = المرحلة النشطة (active phase)."
+ },
+ "14738": {
+  "q": "A pregnant woman at 9 weeks comes to the ER with vaginal bleeding and lower abdominal cramps. Ultrasound shows the products of conception in the lower uterus. What is the diagnosis?",
+  "x": "Bleeding and cramps with products already descended into the lower uterus/cervix mean the pregnancy cannot be saved, which is an inevitable abortion; threatened has a closed os with an intact pregnancy.",
+  "xa": "نزيف وتقلصات مع نزول الحمل لأسفل الرحم = إجهاض حتمي (inevitable abortion)."
+ },
+ "14741": {
+  "a": 3,
+  "q": "A community nurse visits a postpartum mother who complains of abdominal pain during breastfeeding, which she did not feel after her previous delivery. What is the most appropriate action?",
+  "x": "These are afterpains: oxytocin released during suckling makes the uterus contract, and they are often stronger in multiparas; it is a normal finding, so she should continue breastfeeding.",
+  "xa": "ألم البطن مع الرضاعة (afterpains) طبيعي بسبب الأوكسيتوسين، تكمل الرضاعة."
+ },
+ "14747": {
+  "q": "On reviewing the pregnant client's blood test results, the nurse notes traces of mercury even after dietary modifications. Which client habit should the nurse discuss to reduce the risk?",
+  "o": [
+   "Client has five soaked walnuts every day",
+   "Client consumes king mackerel very often",
+   "Client eats one medium bowl of flax seeds daily",
+   "Client has cooked soybean seeds as an evening snack"
+  ],
+  "x": "King mackerel is a large predatory fish high in methylmercury and should be avoided in pregnancy; walnuts, flax seeds and soybeans contain no mercury.",
+  "xa": "سمك الماكريل الملكي (king mackerel) فيه زئبق عالي ويُمنع في الحمل."
+ },
+ "14749": {
+  "q": "What is the action/function of Ringer's Lactate?",
+  "o": [
+   "Increase intracellular fluids",
+   "Decrease intracellular fluids",
+   "Expand extracellular fluids",
+   "Decrease extracellular fluids"
+  ],
+  "x": "Ringer's lactate is an isotonic crystalloid that stays in the extracellular space, expanding intravascular and interstitial volume without shifting fluid into cells.",
+  "xa": "محلول رينجر لاكتيت (isotonic) يزيد السوائل خارج الخلايا (extracellular)."
+ },
+ "14750": {
+  "q": "Which food should be limited during pregnancy?",
+  "o": [
+   "Pasteurized milk",
+   "Processed cheese",
+   "Soft cheese",
+   "Yogurt"
+  ],
+  "x": "Soft (often unpasteurized) cheeses can carry Listeria, which can cause miscarriage or fetal infection; pasteurized milk, processed cheese and yogurt are safe.",
+  "xa": "الجبن الطري (soft cheese) يُقلل في الحمل لخطر الليستيريا (Listeria)."
+ },
+ "14754": {
+  "q": "A 28-year-old pregnant woman at 9 weeks presents with vaginal bleeding. On assessment, the fundal height is 12 cm. What is the most likely diagnosis?",
+  "x": "Bleeding in the first trimester with a uterus much larger than dates is typical of hydatidiform mole; previa and abruption occur later, and ectopic pregnancy does not enlarge the uterus.",
+  "xa": "نزيف بالثلث الأول مع رحم أكبر من عمر الحمل = حمل عنقودي (hydatidiform mole)."
+ },
+ "14757": {
+  "a": 1,
+  "q": "Which dietary item should be avoided or limited by a pregnant woman?",
+  "o": [
+   "Yogurt",
+   "Soft cheese",
+   "Processed cheese",
+   "Pasteurized milk"
+  ],
+  "x": "Soft cheese may be unpasteurized and carry Listeria, so it should be avoided; yogurt, processed cheese and pasteurized milk are safe calcium sources.",
+  "xa": "الحامل تتجنب الجبن الطري (soft cheese) بسبب الليستيريا."
+ },
+ "14758": {
+  "q": "Which hormone determines the male gender development of the fetus?",
+  "o": [
+   "Progesterone",
+   "Testosterone",
+   "Genetics",
+   "Estrogen"
+  ],
+  "x": "Genetic sex is set by the X/Y chromosomes, but testosterone from the fetal testes drives male sexual differentiation; progesterone and estrogen do not determine sex.",
+  "xa": "هرمون التستوستيرون (testosterone) هو اللي يكوّن الأعضاء الذكرية للجنين."
+ },
+ "14759": {
+  "a": 1,
+  "x": "Bright red bleeding that continues while the uterus is firm and contracted points to a laceration of the birth canal, because atony has been ruled out; a saturated pad per hour indicates hemorrhage but not its cause.",
+  "xa": "نزيف مستمر مع رحم صلب ومنقبض (firm uterus) يدل على تمزق (laceration)."
+ },
+ "14763": {
+  "q": "Which of the following clients is at most risk for complications during pregnancy and labor?",
+  "o": [
+   "G4P3, 34-year-old nurse",
+   "G1P0, 18-year-old housewife",
+   "G2P1, 28-year-old teacher",
+   "G3P2, 30-year-old factory worker"
+  ],
+  "x": "A young primigravida has an untested pelvis and higher rates of preeclampsia, prolonged labor and dystocia; the others are multiparas within the safe age range of 20–34.",
+  "xa": "البكرية صغيرة السن (18 سنة) أكثر عرضة لمضاعفات الحمل والولادة."
+ },
+ "14764": {
+  "o": [
+   "Shave the perineum",
+   "Administer enema to the woman",
+   "Careful evaluation of prenatal history",
+   "Watch breathing and bear down with each contraction"
+  ],
+  "x": "During the second stage the nurse coaches breathing and effective pushing with each contraction; shaving and enemas are no longer routine, and history review belongs to admission.",
+  "xa": "في المرحلة الثانية نساعد الأم على التنفس والدفع (bear down) مع كل طلق."
+ },
+ "14765": {
+  "q": "Which of the following statements describes the latent phase of labor?",
+  "o": [
+   "From onset of labor until about 3–4 cm cervical dilatation",
+   "From onset of labour to full dilatation",
+   "When the cervix is 100% effaced",
+   "Time of progress from 4 cm to 7 cm"
+  ],
+  "x": "The latent phase is the early part of the first stage, from the onset of regular contractions to about 3–4 cm; onset to full dilatation is the whole first stage and 4–7 cm is the active phase.",
+  "xa": "المرحلة الكامنة (latent phase) من بداية الطلق إلى توسع 3–4 سم."
+ },
+ "14766": {
+  "q": "Which sign should the nurse include in discharge teaching as one that a postpartum patient must report immediately?",
+  "o": [
+   "Fever above 38°C or foul-smelling lochia",
+   "Nipples become red",
+   "Lochia decreases in amount",
+   "After pains increase with breastfeeding"
+  ],
+  "x": "Fever or foul-smelling lochia suggests puerperal infection and needs prompt reporting; decreasing lochia and afterpains with breastfeeding are normal, and mild nipple redness is common early.",
+  "xa": "الحرارة فوق 38 أو رائحة كريهة للنفاس (lochia) علامة التهاب لازم تبلغ عنها فوراً."
+ },
+ "14768": {
+  "a": 3,
+  "q": "A 28-year-old multipara delivered a full-term infant weighing 3500 g. Fetal heart monitoring during the active phase showed variable decelerations. On inspecting the placenta, which type is most likely?",
+  "x": "Variable decelerations reflect cord compression; in velamentous insertion the cord vessels run unprotected by Wharton's jelly through the membranes and are easily compressed.",
+  "xa": "التباطؤ المتغير (variable decelerations) يدل على ضغط الحبل السري، وهذا يحصل مع المشيمة velamentous."
+ },
+ "14769": {
+  "q": "A nurse in the antenatal clinic is teaching pregnant women about danger signs in pregnancy. Which sign should prompt them to come to the hospital immediately?",
+  "x": "Vaginal bleeding may signal placenta previa, abruption or miscarriage and needs immediate evaluation; mild headache, a few days past the due date, and more than 10 fetal movements a day are not emergencies.",
+  "xa": "النزيف المهبلي في الحمل علامة خطر تستدعي المجيء للمستشفى فوراً."
+ },
+ "14771": {
+  "q": "A woman at 32 weeks' gestation weighed 66 kg last month and 78 kg today. What is the best nursing action?",
+  "x": "A 12 kg gain in one month is far above the normal ~0.5 kg/week and suggests fluid retention from preeclampsia, so BP and urine protein must be checked.",
+  "xa": "زيادة الوزن المفاجئة في الحمل نفحص لها الضغط والبروتين بالبول (preeclampsia)."
+ },
+ "14772": {
+  "q": "A married woman is admitted to the Gynecology Ward for observation after a miscarriage. She has had three miscarriages in the three years since marriage and has not sustained any pregnancy. What intervention is most appropriate first?",
+  "x": "Recurrent miscarriage requires a full workup, and assessment starts with a detailed past medical and obstetric history to guide the targeted examination and laboratory tests.",
+  "xa": "في الإجهاض المتكرر نبدأ بأخذ التاريخ المرضي السابق (past medical history)."
+ },
+ "14781": {
+  "a": 0,
+  "x": "Dark brown discharge with falling hCG means the fetus has died but has been retained, which is a missed abortion; threatened abortion has a viable pregnancy with rising hCG.",
+  "xa": "إفرازات بنية مع نزول هرمون hCG = إجهاض فائت (missed abortion)."
+ },
+ "14787": {
+  "o": [
+   "Intravenous fluids and medicines need to be administered.",
+   "Observation is necessary to identify premature labor.",
+   "Pain and fluid flow both need to be controlled.",
+   "Fetal heart sound monitoring is necessary."
+  ],
+  "x": "With membranes ruptured at 34 weeks and mild contractions, she must be admitted for observation to detect preterm labor and infection, so she cannot simply wait at home.",
+  "xa": "نزول ماء مع طلق خفيف في 34 أسبوع يحتاج مراقبة بالمستشفى لاكتشاف الولادة المبكرة (preterm labor)."
+ },
+ "14788": {
+  "o": [
+   "Painless, bright red vaginal bleeding",
+   "Profuse, painless bleeding with soft uterus",
+   "Dark red vaginal bleeding and severe, continuous abdominal pain",
+   "Moderate bleeding with normal uterine tone and fetal movement"
+  ],
+  "x": "Abruptio placentae classically presents with dark red bleeding plus sudden, severe, constant abdominal pain and a rigid tender uterus; painless bright red bleeding with a soft uterus suggests previa.",
+  "xa": "انفصال المشيمة (abruptio placentae) = نزيف غامق مع ألم شديد مستمر بالبطن."
+ },
+ "14795": {
+  "q": "A client with uterine prolapse should be taught:",
+  "x": "Kegel exercises strengthen the pelvic floor muscles that support the uterus and are first-line conservative care for mild prolapse; bed rest and immediate surgery are not routine.",
+  "xa": "تمارين كيجل (Kegel) تقوي عضلات الحوض وتفيد في هبوط الرحم."
+ },
+ "14797": {
+  "x": "No labor by 42 weeks is a post-term pregnancy with risk of placental insufficiency, so the mother must contact the hospital; back pain at night and breathlessness on exertion are common third-trimester discomforts.",
+  "xa": "عدم وجود طلق بعد 42 أسبوع (post-term) لازم تراجع المستشفى."
+ },
+ "14798": {
+  "x": "In a slow latent phase, walking and upright positions use gravity and improve contractions and fetal descent; epidural or opioids may slow early labor, and there is no indication for cesarean.",
+  "xa": "المشي (ambulation) يساعد على تقدم الولادة في بدايتها."
+ },
+ "14799": {
+  "x": "Where safe formula is available (as in Saudi Arabia), HIV-positive mothers are advised to avoid breastfeeding completely because breast milk can transmit the virus; the infant receives antiretroviral prophylaxis.",
+  "xa": "الأم المصابة بالإيدز (HIV) لا ترضع رضاعة طبيعية وتستخدم الحليب الصناعي."
+ },
+ "14801": {
+  "o": [
+   "12 weeks",
+   "15 weeks",
+   "13 weeks",
+   "10 weeks"
+  ],
+  "x": "A 40-week pregnancy divided into three gives about 13 weeks per trimester (approximately 13–14 weeks each).",
+  "xa": "كل ثلث من الحمل (trimester) تقريباً 13 أسبوع."
+ },
+ "14809": {
+  "q": "A nurse assesses the uterus of a G5P4 patient immediately after delivery and finds the fundus is not contracted. What is the most appropriate immediate action?",
+  "o": [
+   "Massage the fundus",
+   "Assess the bladder",
+   "Elevate the mother's legs",
+   "Encourage the mother to void"
+  ],
+  "x": "A boggy uterus after delivery (common in grand multiparas) is treated first with fundal massage to stimulate contraction and stop bleeding; bladder assessment follows.",
+  "xa": "إذا الرحم رخو بعد الولادة أول إجراء تدليك قاع الرحم (fundal massage)."
+ },
+ "14825": {
+  "x": "Of the options, low-lying placenta is closest, since the placenta lies in the lower segment without reaching the os; total, partial and marginal previa all involve the os itself. (Strictly, low-lying means within 2 cm of the os.)",
+  "xa": "المشيمة في الجزء السفلي بدون ما توصل لعنق الرحم = منخفضة (low-lying placenta)."
+ },
+ "14826": {
+  "x": "Oxytocin (Pitocin) is the IV drug used to induce labor; Cervidil and Cytotec are vaginal/oral prostaglandins for cervical ripening, and Cytoxan is chemotherapy.",
+  "xa": "لتحريض الولادة بالوريد نستخدم الأوكسيتوسين (Oxytocin)."
+ },
+ "14827": {
+  "x": "Continued bleeding despite a firm contracted uterus means the bleeding is not from atony and is most likely from a cervical, vaginal or perineal laceration.",
+  "xa": "نزيف مع رحم صلب = تمزق في قناة الولادة (laceration)."
+ },
+ "14828": {
+  "x": "A boggy uterus pushed up and displaced by a full bladder needs fundal massage to control bleeding plus bladder emptying (voiding or straight catheter) so the uterus can contract properly.",
+  "xa": "رحم رخو ومرتفع مع مثانة ممتلئة: نسوي تدليك للرحم ونفرغ المثانة."
+ },
+ "14831": {
+  "x": "Dizziness, pallor and clamminess when lying supine is supine hypotensive syndrome caused by the uterus compressing the vena cava; turning her to the side relieves it immediately.",
+  "xa": "دوخة الحامل وهي مستلقية على ظهرها نعالجها بقلبها على جنبها (left side)."
+ },
+ "14832": {
+  "x": "Severe maternal anemia reduces oxygen delivery to the fetus, causing growth restriction, low birth weight and preterm birth; it does not cause macrosomia or neural tube defects.",
+  "xa": "فقر الدم الشديد في الحمل يسبب نقص وزن المولود (low birth weight)."
+ },
+ "14833": {
+  "a": 2,
+  "x": "At 34 weeks many breech fetuses still turn spontaneously, so the plan is continued monitoring; external cephalic version is offered at about 36–37 weeks, and immediate cesarean is not indicated.",
+  "xa": "المجيء المقعدي (breech) في 34 أسبوع نتابع فقط، والتدوير الخارجي (ECV) يكون بعد 36–37 أسبوع."
+ },
+ "14843": {
+  "x": "Abdominal trauma such as a car accident is a major cause of placental abruption, which presents with abdominal pain and vaginal bleeding.",
+  "xa": "الحوادث والضربات على البطن تسبب انفصال المشيمة (abruptio placenta)."
+ },
+ "14844": {
+  "x": "Severe headache and visual disturbances indicate cerebral irritability and warn of impending eclamptic seizures, so they are more concerning than mild edema, proteinuria or BP of 150/90.",
+  "xa": "الصداع الشديد وزغللة النظر في تسمم الحمل علامة قرب التشنجات (eclampsia)."
+ },
+ "14845": {
+  "x": "Preeclampsia (hypertension and proteinuria) becomes eclampsia once seizures occur.",
+  "xa": "ضغط مرتفع وبروتين مع تشنجات = تسمم حمل تشنجي (eclampsia)."
+ },
+ "14846": {
+  "x": "Painless bright red bleeding in late pregnancy is the classic sign of placenta previa, whereas abruption is painful.",
+  "xa": "النزيف بدون ألم = مشيمة منزاحة (placenta previa)."
+ },
+ "14847": {
+  "x": "Pica is the craving for and eating of non-food substances such as clay, ice or starch, and is often linked to iron deficiency.",
+  "xa": "أكل الطين أو أشياء غير غذائية اسمه (Pica)."
+ },
+ "14848": {
+  "x": "When the placenta completely covers the internal cervical os it is total (complete) placenta previa.",
+  "xa": "المشيمة تغطي عنق الرحم بالكامل = (total placenta previa)."
+ },
+ "14850": {
+  "x": "New hypertension with proteinuria after 20 weeks defines preeclampsia.",
+  "xa": "ضغط مرتفع مع بروتين بالبول بعد 20 أسبوع = تسمم الحمل (preeclampsia)."
+ },
+ "14856": {
+  "x": "Tailor sitting stretches and strengthens the back and pelvic muscles and improves posture, which relieves lower back ache in pregnancy; leg lifting strains the back and shoulder circling targets the upper back.",
+  "xa": "جلسة الخياط (tailor sitting) تخفف ألم أسفل الظهر للحامل."
+ },
+ "14861": {
+  "x": "Pregnancy loss is a grieving experience, so emotional support is the key nursing action; drugs and physician calls depend on orders and physical findings.",
+  "xa": "بعد الإجهاض أهم شي الدعم النفسي (emotional support)."
+ },
+ "14864": {
+  "x": "A large fibroid in the fundus prevents the uterus from contracting effectively after delivery, leading to atony and postpartum hemorrhage.",
+  "xa": "الورم الليفي (fibroid) يمنع انقباض الرحم ويسبب نزيف بعد الولادة."
+ },
+ "14868": {
+  "x": "Giving oxygen raises maternal saturation and prevents sickling, which improves fetal oxygenation; fluid restriction would worsen sickling.",
+  "xa": "الحامل بأنيميا منجلية (sickle cell) في الولادة نعطيها أكسجين."
+ },
+ "14870": {
+  "q": "A 13-week pregnant multigravida with five children is anxious and apprehensive and does not want to continue the pregnancy; she asks the midwife to abort the fetus. She is underweight, malnourished and overworked (BMI 17 kg/m2). What intervention is desired immediately?",
+  "o": [
+   "Admission and intravenous line management for induction",
+   "Family planning and birth control measures",
+   "Dietary management and supplements",
+   "Support, reassurance and counselling"
+  ],
+  "x": "Her immediate need is emotional: an anxious woman requesting termination needs support, reassurance and counselling first; nutrition and family planning come later.",
+  "xa": "الحامل القلقة الرافضة للحمل نبدأ معها بالدعم والطمأنة والإرشاد (counselling)."
+ },
+ "14873": {
+  "o": [
+   "Lubricate her nipples with expressed breast milk before and after feeding.",
+   "Dry her nipples with a soft towel after feeding.",
+   "Apply warm compresses to her nipples just before feeding.",
+   "Apply soap directly to her nipples, and then rinse."
+  ],
+  "x": "Expressed breast milk has healing and antibacterial properties and soothes sore nipples; rubbing with a towel and soap dry the skin and worsen cracking.",
+  "xa": "لتقرح الحلمة نمسحها بحليب الأم نفسه (expressed breast milk)."
+ },
+ "14876": {
+  "q": "To prevent and relieve fetal distress related to maternal hypotension, which position should be applied?",
+  "x": "The left lateral position moves the uterus off the inferior vena cava and aorta, improving venous return, maternal BP and placental perfusion.",
+  "xa": "الوضعية على الجنب الأيسر (left side) تحسن ضغط الأم ووصول الدم للجنين."
+ },
+ "14877": {
+  "x": "BP of 160/110 or higher (here systolic 190) with heavy proteinuria (+3) meets the criteria for preeclampsia with severe features.",
+  "xa": "ضغط عالي جداً مع بروتين +3 = تسمم حمل شديد (severe preeclampsia)."
+ },
+ "14878": {
+  "x": "Painless bleeding in the third trimester with the placenta completely covering the os on ultrasound is total placenta previa.",
+  "xa": "نزيف بدون ألم والمشيمة تغطي عنق الرحم كاملاً = (total placenta previa)."
+ },
+ "14883": {
+  "x": "Small frequent meals avoid stomach distension and reduce reflux in pregnancy; spicy food worsens heartburn. Not lying down after eating also helps, but small meals are the core advice.",
+  "xa": "لحرقة المعدة في الحمل: وجبات صغيرة ومتكررة."
+ },
+ "14884": {
+  "x": "Diagnostic ultrasound should be used when the expected benefits outweigh the possible risks (the ALARA principle), rather than being stopped or done without justification.",
+  "xa": "نسوي الأشعة الصوتية إذا الفائدة أكبر من الخطر (benefits outweigh risks)."
+ },
+ "14891": {
+  "x": "The fourth stage (first 1–2 hours after delivery of the placenta) carries the highest risk of postpartum hemorrhage, so bleeding and fundal tone are the priority; fetal heart rate no longer applies.",
+  "xa": "في المرحلة الرابعة الأولوية متابعة النزيف (bleeding)."
+ },
+ "14897": {
+  "x": "The WHO (2016) recommends a minimum of eight antenatal contacts to reduce perinatal deaths and improve care, up from the older four-visit model.",
+  "xa": "منظمة الصحة العالمية (WHO) توصي بـ 8 زيارات حمل على الأقل."
+ },
+ "14898": {
+  "x": "Pitting edema is graded from 1+ to 4+ by the depth and duration of the pit, giving four grades.",
+  "xa": "الوذمة (pitting edema) لها 4 درجات من +1 إلى +4."
+ },
+ "14899": {
+  "x": "The fundus is at the symphysis pubis at about 12 weeks, midway to the umbilicus at about 16 weeks, and at the umbilicus at about 20 weeks.",
+  "xa": "قاع الرحم بين العانة والسرة = 16 أسبوع."
+ },
+ "14900": {
+  "x": "Maternal blood volume rises by about 40–50% (around 1500 ml) to perfuse the uterus and placenta and to buffer blood loss at delivery.",
+  "xa": "حجم الدم يزيد في الحمل 40–50%."
+ },
+ "14901": {
+  "x": "Each vaginal examination can carry bacteria upward, especially after membranes rupture, so limiting the number of exams is the key infection-prevention measure.",
+  "xa": "نقلل الفحص المهبلي أثناء الولادة لتقليل العدوى."
+ },
+ "14903": {
+  "q": "Identify the condition shown in the image (placenta completely covering the internal cervical os).",
+  "x": "A placenta completely covering the internal os is complete (total) placenta previa; vasa previa involves fetal vessels over the os, and accreta is abnormal adherence of the placenta.",
+  "xa": "المشيمة تغطي عنق الرحم كاملاً = (complete placenta previa)."
+ },
+ "14907": {
+  "a": 2,
+  "x": "After the fourth stage (vitals every 15 minutes in the first hour), maternal vital signs are routinely checked every 4 hours for the rest of the first 24 hours if stable.",
+  "xa": "بعد أول ساعتين من الولادة نقيس العلامات الحيوية كل 4 ساعات في أول 24 ساعة."
+ },
+ "14908": {
+  "q": "Fundal height is midway between the symphysis pubis and the umbilicus. How many weeks?",
+  "x": "The fundus reaches midway between the symphysis pubis and the umbilicus at about 16 weeks, and reaches the umbilicus at about 20 weeks.",
+  "xa": "قاع الرحم في النص بين العانة والسرة = 16 أسبوع."
+ },
+ "14909": {
+  "x": "Magnesium sulfate is a CNS depressant given mainly to prevent eclamptic seizures; it is not a primary antihypertensive.",
+  "xa": "المغنيسيوم سلفات (MgSO4) يعطى لمنع التشنجات في تسمم الحمل."
+ },
+ "14910": {
+  "q": "An infant is born to an HIV-positive mother. What is the correct advice regarding breastfeeding?",
+  "x": "In settings where safe formula feeding is available, HIV-positive mothers should not breastfeed because HIV passes in breast milk; the infant gets antiretroviral prophylaxis, not antibiotics.",
+  "xa": "الأم المصابة بـ HIV ما ترضع طبيعي إذا الحليب الصناعي متوفر وآمن."
+ },
+ "14911": {
+  "a": 1,
+  "x": "Subinvolution is treated with an oral ergot alkaloid, methylergonovine (Methergine), which keeps the uterus contracted over several days; IV oxytocin is for acute atony, and Toradol and ibuprofen are analgesics.",
+  "xa": "علاج تأخر رجوع الرحم (subinvolution) هو Methergine بالفم."
+ },
+ "14913": {
+  "x": "Heavy bright red lochia on day 2 suggests a boggy uterus, so the first action is to assess and massage the fundus; vital signs and notifying the physician follow.",
+  "xa": "نزيف أحمر غزير بعد الولادة: أول شي تدليك قاع الرحم (fundal massage)."
+ },
+ "14916": {
+  "q": "A pregnant woman has a BP of 200/90 mmHg. What is the likely condition?",
+  "x": "Severely raised BP in pregnancy without seizures most likely indicates preeclampsia (with severe features); eclampsia requires seizures.",
+  "xa": "ضغط عالي جداً للحامل بدون تشنجات = تسمم حمل (preeclampsia)."
+ },
+ "14919": {
+  "a": 2,
+  "q": "A postpartum mother comes to the ER with colicky pain and dysuria. Her temperature is 38°C and WBC is 12,000. What is the initial nursing intervention?",
+  "x": "Suspected UTI needs a midstream urine culture collected first, before antibiotics are started, so the organism can be identified; antibiotics and fluids follow.",
+  "xa": "في التهاب البول نأخذ عينة بول (midstream urine) قبل المضاد الحيوي."
+ },
+ "14921": {
+  "a": 0,
+  "q": "A postpartum patient has a firm uterus and bright red bleeding. What is the likely cause?",
+  "x": "Bright red bleeding with a firm, well-contracted uterus points to a laceration of the birth canal; atony causes bleeding with a boggy uterus.",
+  "xa": "رحم صلب مع نزيف أحمر فاتح = تمزق (laceration)."
+ },
+ "14925": {
+  "x": "The uterus normally descends about 1 cm a day and is no longer palpable abdominally by about 10–14 days postpartum, so this is a normal finding.",
+  "xa": "عدم الإحساس بالرحم بعد أسبوعين من الولادة شي طبيعي."
+ },
+ "14931": {
+  "q": "A pregnant woman has 4 children and has had 2 abortions; her first pregnancy was twins. How should the nurse record her obstetric history?",
+  "o": [
+   "G3 P3+2",
+   "G5 P4+2",
+   "G6 P3+2",
+   "G7 P4+2"
+  ],
+  "x": "The twins count as one delivery, so 4 children come from 3 deliveries (P3) plus 2 abortions; with the current pregnancy the total is 6 pregnancies, giving G6 P3+2.",
+  "xa": "التوأم يُحسب ولادة وحدة، فالجواب G6 P3+2."
+ },
+ "14934": {
+  "a": 1,
+  "q": "A pregnant woman diagnosed with preeclampsia comes to the ER crying and anxious that her condition may affect her baby. Which level of Maslow's hierarchy describes her situation?",
+  "x": "Fear and anxiety about harm to herself or her baby reflect an unmet safety and security need; there is no physiological deficit described.",
+  "xa": "خوف الأم على سلامة الجنين يندرج تحت حاجة الأمان (safety) في هرم ماسلو."
+ }
+}

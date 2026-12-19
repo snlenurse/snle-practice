@@ -1,0 +1,403 @@
+{
+ "15092": {
+  "x": "Cold compresses between feeds reduce swelling and relieve breast pain from engorgement; breastfeeding should continue, vigorous massage can injure tissue, and antibiotics are only for confirmed infection.",
+  "xa": "الكمادات الباردة بين الرضعات تخفف ألم الثدي واحتقانه."
+ },
+ "15093": {
+  "x": "Breast milk contains fats and antibodies that moisturize and protect the nipple, so a few expressed drops applied to the nipple help dryness; soap dries the skin further.",
+  "xa": "دهن الحلمة بقطرات من حليب الأم يرطبها ويحميها، وتجنبي الصابون."
+ },
+ "15094": {
+  "a": 3,
+  "o": [
+   "Do not wear a bra",
+   "Continue breastfeeding from the right breast only",
+   "Stop breastfeeding completely",
+   "Continue breastfeeding from both breasts"
+  ],
+  "x": "In engorgement and mastitis the affected breast must be emptied frequently, so the mother should keep feeding from both breasts; stopping or avoiding the affected side causes milk stasis and worsens infection.",
+  "xa": "في التهاب الثدي (mastitis) تستمر الرضاعة من الثديين لتفريغ الحليب."
+ },
+ "15095": {
+  "x": "Mastitis is treated with prescribed antibiotics while breastfeeding continues, because frequent emptying clears milk stasis and the milk is safe for the baby.",
+  "xa": "مع التهاب الثدي: استمري بالرضاعة وخذي المضاد الحيوي الموصوف."
+ },
+ "15096": {
+  "x": "A supportive (not tight) bra and frequent emptying of the breasts relieve stasis and pain in mastitis; fluids should be increased, not restricted.",
+  "xa": "لبس صدرية داعمة وتفريغ الثدي باستمرار يساعد في علاج mastitis."
+ },
+ "15097": {
+  "x": "With mastitis the mother should continue breastfeeding from both breasts; emptying the affected breast speeds recovery and the milk is not harmful to the infant.",
+  "xa": "الرضاعة تستمر من الثديين في حالة التهاب الثدي."
+ },
+ "15098": {
+  "x": "Breast milk does not transmit COVID-19 and provides protective antibodies, so breastfeeding continues with hand hygiene and a mask to prevent droplet spread.",
+  "xa": "الأم المصابة بكورونا ترضع مع غسل اليدين ولبس الكمام."
+ },
+ "15099": {
+  "x": "Feeding from the healthy right breast while expressing the left keeps milk supply going and prevents engorgement; formula or water are unnecessary.",
+  "xa": "ترضع من الثدي السليم وتشفط الحليب من الثدي المصاب للحفاظ على الإدرار."
+ },
+ "15100": {
+  "a": 1,
+  "o": [
+   "Do not use a bra",
+   "Continue breastfeeding from both breasts",
+   "Stop breastfeeding",
+   "Use an antipyretic"
+  ],
+  "x": "The most important measure in engorgement and mastitis is continued, frequent breastfeeding from both breasts to empty them; antipyretics only treat symptoms.",
+  "xa": "أهم نصيحة في احتقان والتهاب الثدي: استمرار الرضاعة من الثديين."
+ },
+ "15101": {
+  "x": "Cracked nipples heal with continued feeding (after checking latch) and a moisturizer such as purified lanolin; alcohol and powder dry and irritate the skin.",
+  "xa": "تشقق الحلمة: استمري بالرضاعة واستخدمي اللانولين (lanolin)."
+ },
+ "15102": {
+  "x": "Breastfeeding should continue from both breasts in mastitis because emptying the affected breast relieves blockage and the milk remains safe for the baby.",
+  "xa": "الرضاعة من الثديين تستمر مع التهاب الثدي."
+ },
+ "15103": {
+  "x": "Continuing to feed from both breasts, including the affected one if tolerated, prevents milk stasis and helps mastitis resolve.",
+  "xa": "تستمر الأم بالرضاعة من الثديين حتى الثدي المصاب إذا تحملت."
+ },
+ "15104": {
+  "x": "Mastitis is not a reason to stop or switch to formula; frequent feeding from both breasts is part of treatment.",
+  "xa": "التهاب الثدي لا يستدعي إيقاف الرضاعة، بل تستمر من الثديين."
+ },
+ "15105": {
+  "x": "The best management of mastitis is continued breastfeeding plus antibiotics as prescribed, with rest and good fluid intake.",
+  "xa": "علاج mastitis: استمرار الرضاعة مع المضاد الحيوي."
+ },
+ "15106": {
+  "x": "Expressed breast milk soothes and protects sore nipples; frequent soap washing dries the skin and avoiding feeds leads to engorgement.",
+  "xa": "ضعي قطرات من حليبك على الحلمة لتخفيف الألم."
+ },
+ "15107": {
+  "x": "A supportive bra and frequent emptying of the breasts are key comfort and treatment measures in mastitis.",
+  "xa": "صدرية داعمة وتفريغ الثدي باستمرار هما الأساس في التهاب الثدي."
+ },
+ "15108": {
+  "x": "Applying expressed breast milk after feeds and letting the nipples air dry promotes healing; soap and alcohol irritate and dry the skin.",
+  "xa": "ادهني الحلمة بحليبك بعد الرضعة واتركيها تجف بالهواء."
+ },
+ "15109": {
+  "x": "The mother should breastfeed from both breasts; emptying the infected breast helps clear the infection and does not harm the infant.",
+  "xa": "ترضع من الثديين حتى مع التهاب الثدي الأيمن."
+ },
+ "15110": {
+  "x": "Regular emptying of the breast by feeding or pumping is the most important intervention, as milk stasis drives mastitis.",
+  "xa": "أهم تدخل: تفريغ الثدي بانتظام بالرضاعة أو الشفط."
+ },
+ "15111": {
+  "x": "Frequent breastfeeding from both breasts is recommended in mastitis; the milk does not need to be discarded.",
+  "xa": "الرضاعة المتكررة من الثديين، ولا داعي لرمي الحليب."
+ },
+ "15112": {
+  "x": "Continuing to breastfeed from both breasts is the correct advice; pumping and discarding is unnecessary because the milk is safe.",
+  "xa": "استمري بالرضاعة من الثديين، الحليب آمن للطفل."
+ },
+ "15113": {
+  "x": "Mastitis is a bacterial infection (usually Staphylococcus aureus), so the priority is giving the prescribed antibiotics while breastfeeding continues.",
+  "xa": "التهاب الثدي بكتيري، فالأولوية إعطاء المضاد الحيوي."
+ },
+ "15114": {
+  "x": "Washing the nipples with soap removes natural oils and causes dryness and cracking, so it should be avoided; air drying, lanolin, and checking position are helpful.",
+  "xa": "لا تغسلي الحلمة بالصابون لأنه يسبب الجفاف والتشقق."
+ },
+ "15115": {
+  "a": 0,
+  "x": "Continuing to feed from the affected breast is the key instruction because it empties the breast and treats milk stasis; avoiding a tight bra helps but is secondary, and ice alone or heating pads are not the main treatment.",
+  "xa": "أهم شيء في mastitis: الاستمرار في الرضاعة من الثدي المصاب."
+ },
+ "15116": {
+  "q": "A breastfeeding mother reports pain in the breast. What advice should the nurse give?",
+  "x": "Breast pain in lactation is usually from engorgement or blocked ducts, so emptying the breast regularly by feeding or pumping relieves it.",
+  "xa": "تفريغ الثدي بانتظام يخفف ألم الثدي عند المرضع."
+ },
+ "15117": {
+  "x": "Redness, swelling, and pain suggest mastitis, which is treated with continued breastfeeding and antibiotics.",
+  "xa": "احمرار وتورم وألم الثدي = mastitis: رضاعة مستمرة ومضاد حيوي."
+ },
+ "15118": {
+  "x": "Freshly expressed breast milk can be safely kept at room temperature for up to about 4 hours, so the statement is correct.",
+  "xa": "حليب الأم المشفوط يبقى في حرارة الغرفة حتى 4 ساعات تقريبًا."
+ },
+ "15119": {
+  "x": "Cold or ice application between feeds reduces swelling and pain; tight bras, stopping feeds, and fluid restriction worsen the problem.",
+  "xa": "الثلج أو الكمادات الباردة تخفف ألم الثدي."
+ },
+ "15120": {
+  "x": "Suspected inhalation injury needs the highest possible oxygen concentration, so 100% humidified oxygen by non-rebreather mask is used, with readiness for intubation if the airway worsens.",
+  "xa": "حروق الوجه مع استنشاق الدخان: أكسجين 100% بقناع non-rebreather."
+ },
+ "15123": {
+  "q": "A charge nurse is assigning a nurse who is 5 months pregnant to the day shift. Which client is safest to assign to her?",
+  "o": [
+   "A client with measles",
+   "A client with cytomegalovirus (CMV) infection",
+   "A client with Clostridium difficile infection",
+   "A client with a fractured femur"
+  ],
+  "x": "A pregnant nurse should avoid clients with infections that can harm the fetus, such as measles (rubeola) and CMV, so a client with a non-infectious problem like a fracture is safest.",
+  "xa": "الممرضة الحامل تُعطى مريضًا غير معدٍ، مثل مريض الكسر."
+ },
+ "15124": {
+  "q": "A client at 10 weeks of gestation presents with painless vaginal bleeding and an abnormally elevated serum beta-hCG level. Ultrasound reveals a \"snowstorm\" appearance with hydropic chorionic villi. Which condition is present?",
+  "x": "Very high hCG, bleeding, and a snowstorm pattern of grape-like hydropic villi on ultrasound are classic for a hydatidiform mole.",
+  "xa": "ارتفاع hCG مع صورة snowstorm = الحمل العنقودي (hydatidiform mole)."
+ },
+ "15125": {
+  "x": "An Rh-negative woman who miscarries may be sensitized, so Rh immune globulin (RhoGAM) is given within 72 hours of the event.",
+  "xa": "الأم Rh سالب بعد الإجهاض تأخذ RhoGAM خلال 72 ساعة."
+ },
+ "15126": {
+  "q": "A client in labor is fully dilated (10 cm). What is the priority nursing action?",
+  "x": "Full dilation marks entry into the second stage, so the nurse first reassesses the mother and fetus (contractions, FHR, station, urge to push) before guiding pushing.",
+  "xa": "عند الاتساع الكامل 10 سم: أعيدي تقييم الأم والجنين أولًا."
+ },
+ "15127": {
+  "o": [
+   "\"I should call the doctor if I develop a fever or foul-smelling discharge.\"",
+   "\"I will use sanitary pads instead of tampons until my next period.\"",
+   "\"I can start trying to get pregnant again as soon as I feel emotionally ready next week.\"",
+   "\"I need to eat foods high in iron to help replenish my blood supply.\""
+  ],
+  "x": "After a D&C the woman is usually advised to wait at least one normal menstrual cycle before trying to conceive, so planning pregnancy next week needs correction; the other statements are correct.",
+  "xa": "بعد تنظيف الرحم يُنصح بالانتظار دورة شهرية واحدة على الأقل قبل الحمل."
+ },
+ "15128": {
+  "x": "In an incomplete abortion the cervix is open and part of the products of conception has been passed while some remain in the uterus.",
+  "xa": "الإجهاض غير الكامل: عنق الرحم مفتوح وخروج جزء من محتويات الحمل."
+ },
+ "15129": {
+  "x": "Contractions every 3–5 minutes lasting 60–80 seconds with a normal FHR are an adequate, safe pattern, so the nurse documents and keeps monitoring.",
+  "xa": "انقباضات كل 3-5 دقائق مع نبض جنين طبيعي = نمط طبيعي، نوثق ونراقب."
+ },
+ "15130": {
+  "x": "Instrumentation of the uterus during D&C opens a route for bacteria, so infection (fever, foul discharge, pain) is a key complication to monitor.",
+  "xa": "بعد عملية التنظيف D&C نراقب علامات الالتهاب."
+ },
+ "15131": {
+  "o": [
+   "Left lateral positioning",
+   "Leopold’s maneuvers (deep abdominal palpation)",
+   "Hourly urine output monitoring",
+   "Seizure precautions"
+  ],
+  "x": "In HELLP syndrome the liver capsule is distended and may rupture, so deep abdominal palpation such as Leopold's maneuvers is avoided; the other measures are part of routine care.",
+  "xa": "في متلازمة HELLP نتجنب الضغط على البطن (Leopold) لخطر تمزق الكبد."
+ },
+ "15132": {
+  "x": "HIV can be transmitted through breast milk, so where safe formula is available the mother is advised to avoid breastfeeding.",
+  "xa": "الأم المصابة بالإيدز (HIV) لا ترضع طبيعيًا لأن الفيروس ينتقل بالحليب."
+ },
+ "15133": {
+  "x": "Gestational hypertension is defined by elevated blood pressure after 20 weeks, and labor often raises it further, so increased BP is expected.",
+  "xa": "في ارتفاع ضغط الحمل نتوقع ضغط دم مرتفع."
+ },
+ "15134": {
+  "x": "Placental abruption causes painful, often dark red bleeding with a tender, board-like rigid uterus; painless bright red bleeding suggests placenta previa.",
+  "xa": "انفصال المشيمة: نزيف مؤلم داكن مع رحم صلب."
+ },
+ "15136": {
+  "x": "Folic acid 400 mcg daily from before conception through the first trimester prevents neural tube defects, since the neural tube closes by about 4 weeks.",
+  "xa": "حمض الفوليك 400 mcg يوميًا قبل الحمل وفي الأشهر الأولى يمنع تشوهات الأنبوب العصبي."
+ },
+ "15137": {
+  "x": "At 38 weeks labor is near, so teaching about labor signs and pain management is most relevant now.",
+  "xa": "في الأسبوع 38 نعلم الأم عن الولادة وتخفيف ألمها."
+ },
+ "15138": {
+  "o": [
+   "Preterm labor",
+   "Gestational diabetes",
+   "Preeclampsia",
+   "PROM"
+  ],
+  "x": "Preeclampsia is classically more common in primigravidas/primiparas, while placenta previa is more common in multiparas.",
+  "xa": "تسمم الحمل (preeclampsia) أكثر شيوعًا في الحمل الأول."
+ },
+ "15139": {
+  "x": "Amniocentesis (or chorionic villus sampling) obtains fetal cells for DNA testing to show whether the fetus has sickle cell disease or trait; CBC, ultrasound, and urinalysis cannot.",
+  "xa": "لمعرفة إصابة الجنين بالأنيميا المنجلية نعمل بزل السائل الأمنيوسي (amniocentesis)."
+ },
+ "15140": {
+  "x": "A non-rebreather mask with reservoir bag delivers the highest FiO2 (about 60–90%) of the standard devices.",
+  "xa": "قناع non-rebreather يعطي أعلى نسبة أكسجين."
+ },
+ "15141": {
+  "x": "In total (complete) placenta previa the placenta covers the whole internal os, so vaginal birth is impossible and cesarean section is required.",
+  "xa": "المشيمة المنزاحة الكاملة (total previa) تحتاج قيصرية."
+ },
+ "15142": {
+  "x": "A ruptured ectopic pregnancy can cause life-threatening internal bleeding, so the priority is assessing abdominal pain and signs of hemorrhage and shock.",
+  "xa": "في الحمل خارج الرحم الأولوية تقييم النزيف وألم البطن."
+ },
+ "15144": {
+  "q": "A female patient came to the ER two weeks after delivery with hemorrhage. What type of postpartum hemorrhage is the nurse expecting?",
+  "o": [
+   "Late (secondary) postpartum hemorrhage",
+   "Early (primary) postpartum hemorrhage",
+   "Atonic hemorrhage within the first 24 hours",
+   "Traumatic hemorrhage during delivery"
+  ],
+  "x": "Bleeding occurring after 24 hours and up to 6–12 weeks postpartum is late (secondary) PPH, often from retained placental fragments or subinvolution; early PPH occurs within 24 hours.",
+  "xa": "النزيف بعد 24 ساعة من الولادة يسمى نزيف متأخر (late PPH)."
+ },
+ "15145": {
+  "x": "Variable decelerations reflect cord compression; if oxytocin is running it is stopped, along with repositioning the mother and giving oxygen and fluids.",
+  "xa": "التباطؤ المتغير (variable) سببه ضغط الحبل السري: نوقف الأوكسيتوسين ونغير وضعية الأم."
+ },
+ "15146": {
+  "x": "Accelerations of the fetal heart rate show a well-oxygenated fetus with an intact nervous system and are reassuring.",
+  "xa": "تسارع نبض الجنين (accelerations) علامة مطمئنة."
+ },
+ "15147": {
+  "x": "Cardiotocography (CTG) records the fetal heart rate together with uterine contractions.",
+  "xa": "جهاز CTG يقيس نبض الجنين وانقباضات الرحم."
+ },
+ "15148": {
+  "x": "A fetal heart rate below the normal 110–160 bpm may signal fetal compromise, so after initial measures the physician must be informed promptly; documenting or just monitoring is not enough.",
+  "xa": "إذا نزل نبض الجنين عن الطبيعي نبلغ الطبيب فورًا."
+ },
+ "15149": {
+  "a": 0,
+  "x": "Normal baseline FHR is 110–160 bpm; a baseline that falls to 100 bpm between contractions is fetal bradycardia and must be reported. (A dip that occurs only during a contraction and recovers is an early deceleration, which is normal.)",
+  "xa": "نبض الجنين 100 بين الانقباضات أقل من الطبيعي (110-160)، نبلغ الطبيب."
+ },
+ "15150": {
+  "x": "The embryonic stage runs from about the third week (after implantation) to the end of week 8, so the 2–4 week period is best described as the embryo stage.",
+  "xa": "من الأسبوع الثالث حتى الثامن يسمى الجنين embryo."
+ },
+ "15151": {
+  "x": "In occiput posterior position the fetal head presses on the maternal sacrum, causing intense low back pain (back labor).",
+  "xa": "وضعية الرأس الخلفية (OP) تسبب ألم شديد أسفل الظهر."
+ },
+ "15152": {
+  "a": 2,
+  "x": "A fetus weighs about 1000 g (1 kg) at around 28 weeks; at 24 weeks it is only about 600 g.",
+  "xa": "وزن الجنين حوالي 1000 جرام في الأسبوع 28."
+ },
+ "15153": {
+  "x": "Tearfulness, mood swings, and poor sleep starting a few days after birth and lasting less than 2 weeks are typical of postpartum (baby) blues.",
+  "xa": "البكاء وقلة النوم في الأيام الأولى بعد الولادة = baby blues."
+ },
+ "15154": {
+  "x": "A distracted, uninterested new mother may have bonding problems, so mother–infant attachment is the priority teaching focus.",
+  "xa": "الأولوية تعزيز الترابط بين الأم والطفل (bonding)."
+ },
+ "15155": {
+  "o": [
+   "12 weeks",
+   "10 weeks",
+   "13 weeks",
+   "20 weeks"
+  ],
+  "x": "Dividing a 40-week pregnancy into three trimesters gives about 13 weeks each (roughly 13–14 weeks).",
+  "xa": "كل ثلث من الحمل (trimester) حوالي 13 أسبوعًا."
+ },
+ "15156": {
+  "a": 0,
+  "o": [
+   "Assess the fetal heart rate",
+   "Assess cervical dilation",
+   "Encourage walking",
+   "Send her home"
+  ],
+  "x": "After fluid leakage (possible rupture of membranes) the first action is to check the fetal heart rate to detect cord prolapse or compression, then assess the fluid and cervix.",
+  "xa": "بعد نزول الماء أول شيء نفحص نبض الجنين."
+ },
+ "15157": {
+  "a": 0,
+  "q": "A group of mothers in their third trimester attend an education session on warning signs that require them to contact the hospital immediately. Which response shows correct understanding?",
+  "o": [
+   "A sudden gush of fluid from the vagina without any urge to urinate",
+   "Low back pain at night and difficulty sleeping",
+   "Activity intolerance and breathlessness on exertion",
+   "No labor contractions by 42 weeks of pregnancy"
+  ],
+  "x": "A sudden gush of fluid without urge to void suggests rupture of membranes, which needs immediate hospital evaluation for infection and cord prolapse; back pain and exertional breathlessness are common third-trimester discomforts.",
+  "xa": "نزول سائل مفاجئ من المهبل علامة خطر تستدعي الذهاب للمستشفى فورًا."
+ },
+ "15158": {
+  "x": "In functional nursing, care is divided by task, with each nurse doing one job (e.g., medications) for all patients.",
+  "xa": "التمريض الوظيفي: كل ممرضة تقوم بمهمة واحدة لكل المرضى."
+ },
+ "15159": {
+  "x": "At 37 weeks with normal findings the pregnancy is term and healthy, so routine weekly monitoring continues while awaiting spontaneous labor; no intervention is needed.",
+  "xa": "حامل 37 أسبوع وكل شيء طبيعي: نستمر بالمتابعة وننتظر الولادة الطبيعية."
+ },
+ "15160": {
+  "x": "For a low-risk pregnancy, visits are monthly until 28 weeks, every 2 weeks until 36 weeks, then weekly.",
+  "xa": "زيارات الحمل كل شهر حتى الأسبوع 28."
+ },
+ "15161": {
+  "x": "Functional nursing assigns tasks to staff by skill and is considered the most efficient and economical model, which suits a newly opened unit.",
+  "xa": "التمريض الوظيفي (functional) هو الأكثر كفاءة وتوفيرًا."
+ },
+ "15162": {
+  "x": "Adequate labor contractions occur 3–5 times in 10 minutes; only 1–2 in 10 minutes indicates hypotonic (weak, infrequent) contractions.",
+  "xa": "انقباضة أو اثنتين كل 10 دقائق = انقباضات ضعيفة (hypotonic)."
+ },
+ "15163": {
+  "x": "Only 1–2 contractions per 10 minutes is too infrequent for effective labor and is classed as hypotonic uterine dysfunction.",
+  "xa": "1-2 انقباضة كل 10 دقائق = hypotonic contractions."
+ },
+ "15164": {
+  "x": "Very strong, frequent contractions on oxytocin mean hyperstimulation, which reduces placental blood flow, so the infusion is stopped at once and the physician notified.",
+  "xa": "انقباضات قوية ومتكررة مع الأوكسيتوسين: أوقفيه فورًا وأبلغي الطبيب."
+ },
+ "15165": {
+  "x": "Late decelerations start after the contraction peak and reflect uteroplacental insufficiency (reduced oxygen to the fetus); early decels are head compression and variable decels are cord compression.",
+  "xa": "التباطؤ المتأخر (late deceleration) سببه قصور المشيمة."
+ },
+ "15166": {
+  "x": "Cervical dilation of 6–7 cm falls in the active phase of the first stage; transition is about 8–10 cm and the second stage begins at full dilation.",
+  "xa": "اتساع 7 سم = المرحلة النشطة (active phase)."
+ },
+ "15167": {
+  "x": "Uterine hyperstimulation on oxytocin threatens fetal oxygenation, so the priority is to stop the infusion.",
+  "xa": "فرط انقباض الرحم: أوقفي الأوكسيتوسين أولًا."
+ },
+ "15168": {
+  "a": 0,
+  "o": [
+   "Epidural or spinal anesthesia",
+   "Pudendal block",
+   "Meperidine injection",
+   "General anesthesia"
+  ],
+  "x": "Regional epidural or spinal anesthesia blocks pain for cesarean surgery while the mother stays awake; a pudendal block only numbs the perineum for vaginal birth and general anesthesia makes her unconscious.",
+  "xa": "التخدير النصفي (epidural/spinal) يسمح للأم أن تبقى واعية أثناء القيصرية."
+ },
+ "15169": {
+  "x": "False labor contractions do not cause cervical dilation or effacement, which distinguishes them from true labor.",
+  "xa": "الطلق الكاذب لا يسبب توسع أو ترقق عنق الرحم."
+ },
+ "15170": {
+  "x": "In the active phase contractions come every 2–5 minutes and last about 45–60 seconds with moderate to strong intensity.",
+  "xa": "في المرحلة النشطة الانقباضات كل 2-5 دقائق ومدتها 45-60 ثانية."
+ },
+ "15171": {
+  "x": "Excessive contractions during oxytocin infusion require stopping the infusion first to restore uterine relaxation and fetal oxygenation.",
+  "xa": "عند كثرة الانقباضات مع الأوكسيتوسين أول إجراء إيقافه."
+ },
+ "15172": {
+  "x": "Tachysystole (more than 5 contractions in 10 minutes) with late decelerations is an emergency; the first step is to stop oxytocin, then reposition, give fluids and oxygen, and notify the provider.",
+  "xa": "أكثر من 5 انقباضات في 10 دقائق مع late decelerations: أوقفي الأوكسيتوسين فورًا."
+ },
+ "15174": {
+  "x": "The side-lying position lets a tired mother rest while feeding at night and also suits mothers recovering from cesarean birth.",
+  "xa": "وضعية الاستلقاء على الجنب (side-lying) مريحة للرضاعة الليلية."
+ },
+ "15175": {
+  "x": "Mastitis does not require stopping; continued exclusive breastfeeding on demand empties the breasts and supports recovery.",
+  "xa": "مع التهاب الثدي تستمر الرضاعة الطبيعية حسب الطلب."
+ },
+ "15176": {
+  "a": 1,
+  "x": "Regular fundal checks and massage keep the uterus firm and contracted, which is the main way to prevent postpartum hemorrhage from uterine atony; routine pain medication does not reduce bleeding.",
+  "xa": "فحص قاع الرحم وتدليكه بانتظام يمنع نزيف ما بعد الولادة."
+ }
+}

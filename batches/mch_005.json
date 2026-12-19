@@ -1,0 +1,512 @@
+{
+ "14595": {
+  "x": "Absence of menses for 3 months or more in a woman who previously menstruated is secondary amenorrhea; primary amenorrhea means menses never started.",
+  "xa": "انقطاع الدورة 3 شهور أو أكثر بعد ما كانت تجي = انقطاع ثانوي (secondary amenorrhea).",
+  "q": "A woman taking oral contraceptives has had no period for 5 months. This is called:"
+ },
+ "14597": {
+  "x": "Women 40 and older should have screening mammography to detect breast cancer early; Pap smear screens for cervical cancer.",
+  "xa": "المرأة فوق 40 تسوي أشعة الثدي (mammography) للكشف المبكر."
+ },
+ "14598": {
+  "x": "In IVF, eggs are retrieved and fertilized in the laboratory, then the embryo is transferred to the uterus; placing washed sperm in the uterus is IUI and placing gametes in the tube is GIFT.",
+  "xa": "أطفال الأنابيب (IVF): التخصيب في المختبر ثم نقل الجنين للرحم.",
+  "q": "A couple undergoing infertility treatment asks about in vitro fertilization (IVF). Which statement correctly describes it?"
+ },
+ "14599": {
+  "x": "Pinching the soft part of the nose while leaning forward compresses the bleeding vessels and prevents swallowing or aspirating blood; tilting the head back is wrong.",
+  "xa": "في الرعاف (epistaxis): اضغط على الجزء اللين من الأنف ومِل للأمام.",
+  "q": "What is the primary nursing intervention for a patient experiencing a nosebleed (epistaxis)?"
+ },
+ "14602": {
+  "x": "Routine screening mammography is recommended to start at age 40 for average-risk women.",
+  "xa": "فحص الماموجرام الروتيني يبدأ من عمر 40.",
+  "q": "At what age should a woman start mammogram screening?"
+ },
+ "14604": {
+  "x": "Hypertension is a contraindication to combined oral contraceptives because estrogen raises the risk of stroke, MI and thrombosis; acne and regular cycles are not contraindications.",
+  "xa": "ارتفاع ضغط الدم (hypertension) يمنع استخدام حبوب منع الحمل المركبة.",
+  "q": "What is a common contraindication for the use of oral contraceptives?"
+ },
+ "14606": {
+  "x": "In inevitable abortion the cervix is dilated and the pregnancy cannot be saved, so the uterus is evacuated by dilatation and curettage (D&C); bed rest is for threatened abortion.",
+  "xa": "الإجهاض الحتمي (inevitable abortion) علاجه تنظيف الرحم (D&C).",
+  "q": "A pregnant woman is diagnosed with inevitable abortion. What is the possible management of this patient?",
+  "o": [
+   "Bed rest",
+   "Cervical cerclage",
+   "Tocolytic therapy",
+   "Dilatation and curettage"
+  ]
+ },
+ "14607": {
+  "x": "Naegele's rule: first day of LMP + 7 days - 3 months + 1 year, so April 8, 2005 gives January 15, 2006.",
+  "xa": "قاعدة نيجل (Naegele): أول يوم آخر دورة + 7 أيام - 3 شهور + سنة = 15 يناير 2006.",
+  "q": "A pregnant woman's last menstrual period began on April 8, 2005. Using Naegele's rule, what is her estimated date of birth?"
+ },
+ "14610": {
+  "x": "Thin, frothy, yellow-green, foul-smelling discharge is typical of trichomoniasis; candidiasis gives thick white curd-like discharge and bacterial vaginosis a gray fishy discharge.",
+  "xa": "إفرازات صفراء رغوية وريحتها كريهة = داء المشعرات (Trichomoniasis).",
+  "q": "A 33-year-old woman comes to the clinic with a yellowish, thin, frothy, and offensive-smelling vaginal discharge. What is the most likely diagnosis?"
+ },
+ "14611": {
+  "x": "Missing menses for 3 months or more after previously regular periods is secondary amenorrhea.",
+  "xa": "غياب الدورة بعد ما كانت منتظمة = انقطاع ثانوي (secondary amenorrhea).",
+  "q": "A woman who previously had regular periods misses her menstruation for 5 months. What is this considered?"
+ },
+ "14612": {
+  "x": "Infertility is diagnosed after 12 months of regular unprotected intercourse without conception (6 months if the woman is over 35).",
+  "xa": "العقم يُشخص بعد سنة من الجماع بدون موانع وبدون حمل.",
+  "q": "When can a couple be diagnosed with infertility?"
+ },
+ "14614": {
+  "x": "Irregular contractions with a closed cervix at 36 weeks suggest false (Braxton Hicks) labor, which often eases with walking or a change of activity; tocolytics or surgery are not indicated.",
+  "xa": "انقباضات غير منتظمة وعنق رحم مغلق = طلق كاذب، والمشي يخففه."
+ },
+ "14615": {
+  "x": "Mastitis is treated with antibiotics while breastfeeding continues, because emptying the breast helps clear the infection and the milk is safe for the baby.",
+  "xa": "التهاب الثدي (mastitis): مضاد حيوي مع الاستمرار في الرضاعة."
+ },
+ "14622": {
+  "x": "Lactated Ringer's contains about 130 mEq/L sodium, much more than its potassium (4), calcium (about 3) and chloride is the only other major ion.",
+  "xa": "أعلى عنصر في محلول رينجر لاكتات هو الصوديوم (Sodium).",
+  "q": "A client was admitted to the Emergency Room with mild metabolic acidosis associated with dehydration, and the doctor ordered Hartmann's (lactated Ringer's) solution. Which element of lactated Ringer's solution has the highest concentration?"
+ },
+ "14625": {
+  "x": "Abrupt decelerations that occur both with and between contractions and recover quickly are variable decelerations from cord compression; with ruptured membranes and a high station (-2), cord prolapse must be suspected.",
+  "xa": "تباطؤ متغير (variable deceleration) مع ماء نازل ورأس عالي = احتمال هبوط الحبل السري.",
+  "q": "A nurse is caring for a multipara at 38 weeks in active labor. Her cervix is 5 cm dilated at -2 station with ruptured membranes. The FHR baseline is 150 bpm with decelerations to 100 bpm that occur both during and between contractions and return quickly to baseline. What should the nurse anticipate?"
+ },
+ "14626": {
+  "x": "Oxytocin (Pitocin) is the IV drug used for labor induction; Cervidil and Cytotec are prostaglandins given vaginally/orally, and Cytoxan is chemotherapy.",
+  "xa": "دواء تحريض الولادة بالوريد هو الأوكسيتوسين (Oxytocin)."
+ },
+ "14628": {
+  "x": "After abdominal trauma, a painful, tender abdomen with vaginal bleeding points to abruptio placentae; placenta previa causes painless bleeding.",
+  "xa": "نزيف مع ألم وبطن مشدود بعد حادث = انفصال المشيمة (abruptio placenta).",
+  "o": [
+   "Placenta previa",
+   "Tubal pregnancy",
+   "Abruptio placenta",
+   "Inevitable abortion"
+  ]
+ },
+ "14629": {
+  "x": "Labor raises oxygen demand and can trigger sickling, so giving oxygen to the mother keeps the placenta and fetus well oxygenated.",
+  "xa": "الحامل المصابة بالأنيميا المنجلية أثناء الولادة نعطيها أكسجين لحماية الجنين."
+ },
+ "14630": {
+  "x": "Encouraging the woman to express her concerns is therapeutic communication; telling her not to worry or giving false reassurance blocks communication.",
+  "xa": "خلي الحامل تعبّر عن مخاوفها، لا تقول لها لا تقلقين."
+ },
+ "14631": {
+  "x": "Starting the feed on the unaffected (right) breast lets the let-down reflex begin with less pain, after which the affected breast is emptied; antibiotics must be finished as a full course, not stopped when soreness eases.",
+  "xa": "في التهاب الثدي: ابدئي الرضاعة من الثدي السليم، وكملي المضاد الحيوي كامل.",
+  "a": 1
+ },
+ "14633": {
+  "x": "Frequent, effective breastfeeding empties the breasts and is the best relief for engorgement; binders and suppressing drugs are for mothers who are not breastfeeding.",
+  "xa": "احتقان الثدي يخف بالرضاعة المتكررة."
+ },
+ "14634": {
+  "x": "Her symptoms persist despite reusing an old cream, so she should stop self-treating and see the doctor, especially because she is pregnant.",
+  "xa": "الحامل لا تعالج نفسها، لازم تراجع الطبيب.",
+  "q": "A 28-week pregnant woman has vaginal itching and thick white discharge diagnosed as candidiasis. She has been using a vaginal cream prescribed before the pregnancy, but her symptoms are not relieved. What should the nurse emphasize?"
+ },
+ "14636": {
+  "x": "The antepartum (prenatal) period lasts from the diagnosis of pregnancy until the onset of labor and birth; the 40 days after birth are the postpartum period.",
+  "xa": "فترة ما قبل الولادة (antepartum) من تشخيص الحمل حتى الولادة.",
+  "a": 1,
+  "q": "A midwife is giving a health education session on antepartum care to primigravid mothers. Which statement made by a mother shows correct understanding of the antepartum period?"
+ },
+ "14637": {
+  "x": "Teaching her to express and store breast milk lets the baby keep getting breast milk at day care while she works.",
+  "xa": "علّمي الأم كيف تشفط الحليب وتحفظه عشان ترجع للدوام."
+ },
+ "14639": {
+  "x": "Fluid leakage (ruptured membranes) with bleeding and cramping in early pregnancy means the abortion cannot be stopped: inevitable abortion.",
+  "xa": "نزول ماء مع نزيف ومغص في بداية الحمل = إجهاض حتمي (inevitable).",
+  "o": [
+   "Missed abortion",
+   "Inevitable abortion",
+   "Incomplete abortion",
+   "Threatened abortion"
+  ]
+ },
+ "14640": {
+  "x": "After the baby is born, uterine contractions continue to separate and expel the placenta (third stage), so the nurse observes the mother for signs of placental separation and her response.",
+  "xa": "بعد خروج الطفل تستمر الانقباضات لإخراج المشيمة، والممرضة تراقب الأم.",
+  "q": "A primigravida has a normal vaginal delivery. The baby is completely delivered but the mother is still having uterine contractions. What is the most appropriate nursing action?",
+  "o": [
+   "Observe patient behavior",
+   "Indication of increase in vaginal bleeding",
+   "Need for reducing the rate of intravenous oxytocin",
+   "Uterine contraction will gradually reduce then stop"
+  ]
+ },
+ "14641": {
+  "x": "H1N1 influenza spreads by droplets, so placing her in a private room with droplet precautions comes first to protect others.",
+  "xa": "إنفلونزا H1N1 = غرفة خاصة مع احتياطات الرذاذ (droplet) أولاً."
+ },
+ "14642": {
+  "x": "Contractions every 2-5 minutes lasting 40-60 seconds with increasing bloody show describe the active part of the first stage of labor.",
+  "xa": "انقباضات كل 2-5 دقائق مع إفرازات دموية = المرحلة الأولى من الولادة.",
+  "q": "In the labor room, the nurse gathers these data: contractions every 2-5 minutes lasting 40-60 seconds, increasing bloody show, and leg discomfort with heaviness. What is the significance of the data?"
+ },
+ "14643": {
+  "x": "6 cm of cervical dilation is in the active phase of the first stage (about 4-7 cm); transition is 8-10 cm.",
+  "xa": "توسع 6 سم = الطور النشط (active phase)."
+ },
+ "14644": {
+  "x": "After fertilization the zygote reaches the uterus in about 3-4 days and implants about 7-10 days after fertilization.",
+  "xa": "انغراس البويضة الملقحة يحدث بعد 7-10 أيام من التلقيح.",
+  "q": "Fertilization occurs in the fallopian tube, where the egg and sperm unite to form a zygote that travels to the uterus. How long after fertilization does implantation occur?",
+  "o": [
+   "3 days",
+   "5 days",
+   "7–10 days",
+   "14 days"
+  ]
+ },
+ "14645": {
+  "x": "Uncontrolled hyperthyroidism in pregnancy increases the risk of pre-eclampsia (along with preterm birth and heart failure).",
+  "xa": "فرط الغدة الدرقية في الحمل يزيد خطر تسمم الحمل (pre-eclampsia).",
+  "q": "A pregnant mother with hyperthyroidism is at high risk for:",
+  "o": [
+   "Post-term pregnancy",
+   "Pre-eclampsia",
+   "Hemorrhage",
+   "Congenital anomalies"
+  ]
+ },
+ "14647": {
+  "x": "When prioritizing, the team should first address the patients with the greatest care needs and highest acuity.",
+  "xa": "الأولوية للمرضى اللي يحتاجون رعاية أكثر.",
+  "q": "When Henry uses team nursing as a care delivery system, he and his team need to assess the priority of care for a group of patients. Which should be the priority?"
+ },
+ "14650": {
+  "x": "Uterine contractions temporarily reduce blood flow to the placenta, making them the most common cause of fetal hypoxia in labor.",
+  "xa": "انقباضات الرحم تقلل دم المشيمة وهي أشهر سبب لنقص أكسجين الجنين.",
+  "q": "What is the most common cause of fetal hypoxia during labor?",
+  "o": [
+   "Fetal descent",
+   "Full cervical dilation",
+   "Uterine contractions",
+   "Cervical effacement"
+  ]
+ },
+ "14651": {
+  "x": "The zygote (as a morula) enters the uterus about 3-4 days after fertilization, then implants around day 7-10.",
+  "xa": "البويضة الملقحة تدخل الرحم بعد حوالي 4 أيام."
+ },
+ "14652": {
+  "x": "During the first hour after placental delivery (fourth stage), vital signs, fundus and bleeding are checked every 15 minutes to detect hemorrhage early.",
+  "xa": "بعد خروج المشيمة: العلامات الحيوية كل 15 دقيقة في الساعة الأولى.",
+  "o": [
+   "Monitor the mother's hemoglobin",
+   "Assess maternal vital signs every 15 minutes",
+   "Ensure that the mother mobilizes and empties her bladder",
+   "Administer 10 units of oxytocin via IV line to ensure the uterus is well contracted"
+  ]
+ },
+ "14655": {
+  "x": "Assessment comes first: collecting family history (including the father's status) is needed before discussing risk or planning genetic tests.",
+  "xa": "أول خطوة: جمع معلومات عن العائلة (assessment) قبل أي شرح أو فحص."
+ },
+ "14656": {
+  "x": "Abortion for fetal sex is not permitted; the best plan is family counselling with religious guidance to support the mother.",
+  "xa": "الإجهاض بسبب جنس الجنين غير مسموح، نقدم استشارة أسرية وتوجيه ديني."
+ },
+ "14657": {
+  "x": "Bleeding at 9 weeks with a fundal height far larger than dates (12 cm) is characteristic of hydatidiform mole.",
+  "xa": "نزيف مع رحم أكبر من عمر الحمل = حمل عنقودي (hydatidiform mole).",
+  "q": "A 28-year-old woman at 9 weeks of pregnancy presents with vaginal bleeding. The nurse finds the fundal height is 12 cm. What is the most likely diagnosis?"
+ },
+ "14660": {
+  "x": "A laboring woman lying in bed should be positioned on her left side to prevent supine hypotension and improve placental blood flow.",
+  "xa": "الحامل في الولادة تنام على الجنب الأيسر لتحسين الدم للمشيمة.",
+  "q": "A full-term woman with mild contractions and watery vaginal discharge is admitted to labor and delivery and is lying in bed. What is the first intervention?",
+  "o": [
+   "Left side positioning",
+   "Medication and induction",
+   "Reassurance and support",
+   "Mode of delivery"
+  ]
+ },
+ "14661": {
+  "x": "6 cm dilation is the active phase of the first stage of labor.",
+  "xa": "توسع 6 سم = الطور النشط (active phase)."
+ },
+ "14662": {
+  "x": "Drops/min = (2000 mL x 15 gtt/mL) / 720 min = 41.7, about 42 gtt/min.",
+  "xa": "المعادلة: (2000 × 15) ÷ 720 = 42 نقطة بالدقيقة.",
+  "o": [
+   "14",
+   "24",
+   "42",
+   "56"
+  ]
+ },
+ "14665": {
+  "x": "Palpating the mother's radial pulse while listening confirms the heard rate is fetal (110-160) and not maternal.",
+  "xa": "جس نبض الأم أثناء سماع نبض الجنين يفرّق بينهم.",
+  "q": "A nurse caring for a woman in labor auscultates the fetal heart rate with a Doppler. How does the nurse confirm that the fetal heart sounds are heard correctly?"
+ },
+ "14666": {
+  "x": "Excessive vaginal discharge in pregnancy should be assessed for infection (and for leaking fluid or early labor).",
+  "xa": "إفرازات مهبلية زائدة في الحمل = نقيّم علامات العدوى.",
+  "o": [
+   "Fetal heart rate",
+   "Fundal height",
+   "Signs of infection or labor",
+   "Fetal presentation and position"
+  ]
+ },
+ "14667": {
+  "x": "Maternal blood volume rises by roughly 40-50% (about 1500 mL) by late pregnancy, causing physiologic anemia.",
+  "xa": "حجم الدم في الحمل يزيد تقريباً 40-50%.",
+  "o": [
+   "10%",
+   "20%",
+   "40–50%",
+   "70%"
+  ]
+ },
+ "14669": {
+  "x": "The fourth stage (first 1-4 hours after placental delivery) carries the highest risk of postpartum hemorrhage, so the mother is watched closely for bleeding.",
+  "xa": "المرحلة الرابعة من الولادة: نراقب النزيف.",
+  "a": 2,
+  "q": "For which issue should the nurse observe the mother closely during the fourth stage of labor?",
+  "o": [
+   "Signs of dehydration",
+   "Signs of infection",
+   "Signs of bleeding",
+   "Fetal attitude"
+  ]
+ },
+ "14670": {
+  "x": "Glucose screening for gestational diabetes is done at 24-28 weeks, about the 6th-7th month.",
+  "xa": "فحص سكر الحمل في الأسبوع 24-28 (الشهر 6-7)."
+ },
+ "14672": {
+  "x": "Ginger is a proven home remedy that reduces pregnancy nausea and vomiting.",
+  "xa": "الزنجبيل (Ginger) يخفف غثيان الحمل."
+ },
+ "14675": {
+  "x": "Lochia alba starts around day 10 and normally stops by about 3 weeks (it can last up to 6 weeks); day 10 is when it begins, not ends.",
+  "xa": "الإفرازات البيضاء (lochia alba) تختفي تقريباً بعد 3 أسابيع.",
+  "a": 2
+ },
+ "14676": {
+  "x": "Heavy lochia with a foul smell suggests postpartum uterine infection (endometritis).",
+  "xa": "الدم النفاس بريحة كريهة = عدوى (infection).",
+  "q": "A postpartum woman has heavy red lochia with a foul smell during the first 3-10 days. What should the nurse suspect?",
+  "o": [
+   "Lochia pink",
+   "Abnormal hemoglobin",
+   "Infection",
+   "Severe anxiety"
+  ]
+ },
+ "14678": {
+  "x": "G5 (four past pregnancies plus the current one; twins count once), T2 (40 and 38 weeks), P1 (twins at 35 weeks), A1 (loss at 10 weeks), L4 living children.",
+  "xa": "G5 T2 P1 A1 L4: التوأم يحسب ولادة وحدة بس طفلين أحياء.",
+  "o": [
+   "G4 T3 P2 A1 L4",
+   "G5 T2 P2 A1 L4",
+   "G5 T2 P1 A1 L4",
+   "G4 T3 P1 A1 L4"
+  ]
+ },
+ "14680": {
+  "x": "Routine gestational diabetes screening is done at 24-28 weeks.",
+  "xa": "فحص سكر الحمل الروتيني في الأسبوع 24-28."
+ },
+ "14684": {
+  "x": "Prenatal visits are every 4 weeks until 28 weeks, every 2 weeks from 28-36 weeks, then weekly.",
+  "xa": "الزيارات كل 4 أسابيع حتى الأسبوع 28."
+ },
+ "14685": {
+  "x": "Vaginal examination is contraindicated in placenta previa because it may disrupt the placenta and cause severe hemorrhage.",
+  "xa": "ممنوع الفحص المهبلي في المشيمة المنزاحة (placenta previa).",
+  "a": 0,
+  "o": [
+   "Placenta previa",
+   "Molar pregnancy",
+   "Abruptio placenta",
+   "Active labor"
+  ]
+ },
+ "14686": {
+  "x": "About one in five ectopic pregnancies (roughly 20-25%) shows a normal hCG rise, so hCG must be interpreted with ultrasound.",
+  "xa": "حوالي ربع حالات الحمل خارج الرحم يكون ارتفاع الـ hCG فيها طبيعي."
+ },
+ "14687": {
+  "x": "When the placental edge reaches the margin of the internal os without covering it, the placenta previa is marginal; partial covers part of the os and total covers all of it.",
+  "xa": "حافة المشيمة عند طرف عنق الرحم = مشيمة منزاحة حدّية (marginal).",
+  "q": "Which classification of placenta previa applies when the placental edge reaches the margin of the internal cervical os without covering it?",
+  "o": [
+   "Total",
+   "Partial",
+   "Marginal",
+   "Complete"
+  ]
+ },
+ "14688": {
+  "x": "Lochia rubra is normal on day 2, so the nurse first finds out how quickly the pad became saturated to judge whether the bleeding is excessive.",
+  "xa": "أول شي نسأل متى آخر تغيير للفوطة عشان نعرف كمية النزيف.",
+  "q": "A primipara on her second postpartum day after vaginal delivery has a perineal pad saturated with bright red lochia rubra. What is the priority nursing intervention?"
+ },
+ "14689": {
+  "x": "Lochia serosa normally appears around days 4-10; seeing it on day 2 is earlier than expected and needs further assessment.",
+  "xa": "الإفرازات الوردية (serosa) في اليوم الثاني غير طبيعية، تحتاج تقييم.",
+  "q": "A nurse assesses a postpartum mother on her second day after a normal vaginal delivery and observes lochia serosa. What is the correct interpretation?"
+ },
+ "14690": {
+  "x": "In shoulder dystocia (turtle sign), suprapubic pressure with McRoberts maneuver frees the anterior shoulder; fundal pressure worsens impaction.",
+  "xa": "عسر الكتف (shoulder dystocia): ضغط فوق العانة (suprapubic pressure)، لا تضغط على قاع الرحم.",
+  "q": "A nurse is assisting at a vaginal delivery for a 22-year-old diabetic patient. After the head delivers, it retracts against the perineum and the physician calls for help with shoulder dystocia. What is the appropriate nursing action?",
+  "o": [
+   "Fracture the infant's clavicle",
+   "Prepare the patient for immediate cesarean section",
+   "Apply fundal pressure to displace the anterior shoulder",
+   "Apply suprapubic pressure to release the anterior shoulder"
+  ]
+ },
+ "14692": {
+  "x": "With antiretroviral therapy and adherence, mother-to-child HIV transmission drops to below about 1-2%, so the baby is not destined to be HIV positive.",
+  "xa": "مع أدوية فيروس الإيدز (antiretrovirals) احتمال انتقاله للجنين قليل جداً."
+ },
+ "14694": {
+  "x": "Before the physician examines a perineal wound, the nurse ensures privacy (screens, drape) to protect the patient's dignity.",
+  "xa": "قبل فحص الطبيب: حافظي على خصوصية المريضة.",
+  "q": "A 26-year-old on her second postnatal day has pain, swelling, redness, foul smell and purulent discharge at her episiotomy site. Vital signs: HR 132, RR 28, temperature 39.8 C. What should the nurse do before the gynecologist examines the patient?",
+  "o": [
+   "Arrange dressing instruments",
+   "Maintain patient privacy",
+   "Arrange a stitch removal kit",
+   "Collect a detailed history"
+  ]
+ },
+ "14695": {
+  "x": "Raising the head of the bed uses gravity to reduce acid reflux; lying down after meals makes heartburn worse.",
+  "xa": "حرقة المعدة في الحمل: ارفعي رأس السرير."
+ },
+ "14696": {
+  "x": "The nurse provided accurate information (sex is determined by the father's sperm) and involved the husband, influencing an informed decision to continue the pregnancy.",
+  "xa": "الممرضة أثّرت على اتخاذ القرار (decision making) بإعطاء معلومة صحيحة.",
+  "q": "A 33-year-old at 13 weeks has a female fetus. She already has 3 daughters and her family wants a boy, so she asks the nurse about terminating the pregnancy. The nurse explains that the baby's sex is determined by the father, involves the husband, and the father agrees to continue the pregnancy. What professional obligation is fulfilled?"
+ },
+ "14698": {
+  "x": "A full bladder blocks fetal descent and weakens the urge to bear down, so emptying the bladder is the first step when a woman cannot push effectively.",
+  "xa": "المثانة الممتلئة تعيق نزول الجنين، فرّغيها أول.",
+  "a": 2,
+  "q": "A client in the second stage of labor is unable to push and lacks the urge to bear down. What is the most appropriate next step?",
+  "o": [
+   "Place the client flat on her back",
+   "Infuse intravenous fluids",
+   "Empty the client's bladder",
+   "Administer oxygen to the mother"
+  ]
+ },
+ "14699": {
+  "x": "During oxytocin induction, a falling fetal heart rate signals fetal distress (possible uterine hyperstimulation) and needs immediate action.",
+  "xa": "انخفاض نبض الجنين أثناء التحريض علامة خطر."
+ },
+ "14700": {
+  "x": "The placenta provides oxygen and nutrients and removes wastes; amniotic fluid cushions and keeps temperature, and some antibodies and viruses do cross the placenta.",
+  "xa": "المشيمة توصل الأكل والأكسجين للجنين.",
+  "q": "A nurse explains the purposes of the placenta during a prenatal visit. Which client statement shows understanding?",
+  "o": [
+   "It cushions and protects the baby.",
+   "It maintains the temperature of the baby.",
+   "It is the way the baby gets food and oxygen.",
+   "It prevents all antibodies and viruses from passing to the baby."
+  ]
+ },
+ "14701": {
+  "x": "With a prolapsed cord, the nurse stays with the client, relieves pressure on the cord (knee-chest or Trendelenburg, lifting the presenting part) and calls for help; never push the cord back.",
+  "xa": "هبوط الحبل السري: وضعية الركبة للصدر وخففي الضغط على الحبل، لا ترجعينه.",
+  "q": "A nurse performing a vaginal assessment on a laboring client notes the umbilical cord protruding from the vagina. What is the initial nursing action?",
+  "o": [
+   "Place the client in knee-chest position and relieve pressure on the cord",
+   "Call the delivery room to notify the staff that the client will be transported immediately",
+   "Gently push the cord into the vagina",
+   "Find the closest telephone and stat page the physician"
+  ]
+ },
+ "14702": {
+  "x": "The umbilical cord has two arteries carrying deoxygenated blood away from the fetus and one vein carrying oxygenated blood to it.",
+  "xa": "الحبل السري: شريانين ووريد واحد (2 arteries, 1 vein)."
+ },
+ "14704": {
+  "x": "Pre-eclampsia is defined by hypertension (140/90 or more) after 20 weeks plus proteinuria.",
+  "xa": "تسمم الحمل = ضغط مرتفع + بروتين في البول."
+ },
+ "14705": {
+  "x": "Exercise helps control blood glucose in GDM, so saying she should not exercise shows a need for more teaching.",
+  "xa": "الرياضة مفيدة لسكر الحمل، فقول لا أتمرن غلط."
+ },
+ "14706": {
+  "x": "In Saudi Arabia abortion is allowed mainly to save the mother's life or health (under medical committee approval), not on request.",
+  "xa": "في السعودية الإجهاض مسموح إذا حياة الأم في خطر."
+ },
+ "14707": {
+  "x": "At crowning the exhausted mother needs comfort and support (cooling her face, holding hands) while the head is delivered in a controlled way; fundal pressure, more oxytocin or forceful pushing risk tears and hyperstimulation.",
+  "xa": "وقت ظهور الرأس: ادعمي الأم وريحيها، لا تضغطين على البطن ولا تزيدين الأوكسيتوسين.",
+  "a": 2,
+  "q": "A mother in active labor is fully effaced and dilated with crowning of the fetal head. She is exhausted, perspiring and having increasingly painful, strong contractions. Which intervention by the assisting midwife is best?"
+ },
+ "14710": {
+  "x": "Between 20 and 36 weeks, fundal height in cm roughly equals gestational age in weeks, so 20 cm is about 20 weeks.",
+  "xa": "ارتفاع قاع الرحم بالسنتيمتر = عمر الحمل بالأسابيع (20 سم = 20 أسبوع)."
+ },
+ "14712": {
+  "x": "Hyperemesis gravidarum causes dehydration and electrolyte loss, so strict intake and output monitoring is the key nursing action.",
+  "xa": "القيء الشديد في الحمل (hyperemesis): سجّلي الداخل والخارج بدقة.",
+  "q": "A woman at 5 weeks' gestation is diagnosed with hyperemesis gravidarum. What is the most important nursing action?"
+ },
+ "14713": {
+  "x": "Antenatal corticosteroids such as dexamethasone speed fetal surfactant production and lung maturity before preterm birth.",
+  "xa": "الديكساميثازون يسرّع نضج رئة الجنين."
+ },
+ "14714": {
+  "x": "After a molar pregnancy, she should avoid pregnancy (with reliable contraception) for about a year so hCG can be monitored for choriocarcinoma.",
+  "xa": "بعد الحمل العنقودي: تجنبي الحمل سنة عشان متابعة hCG."
+ },
+ "14715": {
+  "x": "An anxious woman requesting abortion first needs support, reassurance and counselling; abortion for social reasons is not appropriate.",
+  "xa": "نقدم دعم واستشارة للأم القلقة قبل أي شيء."
+ },
+ "14716": {
+  "x": "Chronic diarrhea, cramping abdominal pain worse after eating and relieved by passing stool fit Crohn's disease; the patient is male, so ectopic pregnancy is impossible.",
+  "xa": "إسهال ومغص يزيد بالأكل ويخف بالإخراج = داء كرون (Crohn's)."
+ },
+ "14719": {
+  "x": "The indirect Coombs test detects maternal anti-Rh antibodies that can hemolyze fetal red cells, causing hemolytic disease and pathologic hyperbilirubinemia in the newborn.",
+  "xa": "فحص كومبس غير المباشر يتوقع تكسر دم الجنين وصفار مرضي (hyperbilirubinemia).",
+  "a": 3,
+  "q": "During a prenatal examination, the nurse draws blood from a young Rh-negative client for an indirect Coombs test. This test predicts whether the fetus is at risk for:",
+  "o": [
+   "Endometritis",
+   "Respiratory distress syndrome",
+   "Protein metabolic deficiency",
+   "Pathologic hyperbilirubinemia"
+  ]
+ },
+ "14721": {
+  "x": "Most gestational diabetes is controlled by diet (medical nutrition therapy) and exercise; insulin is added only if needed.",
+  "xa": "سكر الحمل غالباً يُعالج بالحمية الغذائية."
+ },
+ "14722": {
+  "x": "Absent accelerations (a non-reactive pattern) suggest the fetus may be poorly oxygenated; accelerations are a reassuring sign.",
+  "xa": "غياب التسارع (absent acceleration) في نبض الجنين يدل على نقص أكسجين.",
+  "q": "How can the nurse detect poor fetal oxygenation?",
+  "o": [
+   "Absent decelerations",
+   "Absent accelerations",
+   "Moderate baseline variability",
+   "Fetal breathing movements"
+  ]
+ }
+}
