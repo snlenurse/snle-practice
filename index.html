@@ -47,6 +47,11 @@ h2{margin:4px 0 0;font-size:18px;font-weight:800}
 .week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;text-align:center;font-size:12px;font-weight:700;color:#78350f}
 .week i{display:flex;width:38px;height:38px;margin:0 auto 3px;border-radius:19px;align-items:center;justify-content:center;font-style:normal;background:#fffbeb}
 .week i.on{background:#fde68a}
+.fire{display:flex;flex-direction:column;align-items:center;justify-content:center;width:54px;height:54px;border-radius:27px;background:#fef3c7;color:#92400e;border:2px solid #fcd34d;font-weight:800;font-size:14px;line-height:1;flex:none}
+.fire span{font-size:18px}
+.topr{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.trb{align-self:flex-start;min-height:36px;border-radius:99px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-size:13px;font-weight:700;padding:0 12px}
+.tr{font-size:15px;color:var(--mut);margin-top:-6px}
 .hero{color:#fff;border-radius:24px;padding:18px;display:flex;flex-direction:column;gap:2px}
 .hero b{font-size:26px;line-height:1.1}
 .plant{background:#f0fdf4;color:#14532d;border-radius:24px;padding:16px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
@@ -102,7 +107,7 @@ h2{margin:4px 0 0;font-size:18px;font-weight:800}
 :root[data-theme=white]{color-scheme:light}
 :root[data-theme=light]{color-scheme:light;--bg:#f4f6fb;--card:#e6ebf4;--line:#d6dce8}
 :root[data-theme=pink]{color-scheme:light;--bg:#fff1f6;--card:#fde2ec;--line:#f7c4d7;--mut:#6b4a57}
-.themes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.themes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .themes button{min-height:44px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;gap:6px;padding:0 4px}
 .themes button i{width:16px;height:16px;border-radius:8px;flex:none;border:1px solid #9ca3af}
 .themes button[aria-pressed=true]{border-color:#1d4ed8;box-shadow:0 0 0 2px #93c5fd}
@@ -139,8 +144,8 @@ if (!window.supabase || !cfg.SUPABASE_URL || cfg.SUPABASE_URL.startsWith('PASTE'
 const db = window.supabase.createClient(cfg.SUPABASE_URL, cfg.SUPABASE_KEY);
 
 /* ---------- theme (لون الموقع) ---------- */
-const THEMES = [{ k: 'dark', ar: 'داكن', c: '#111827' }, { k: 'pink', ar: 'وردي', c: '#f9a8d4' }, { k: 'white', ar: 'أبيض', c: '#ffffff' }, { k: 'light', ar: 'فاتح', c: '#e6ebf4' }];
-const getTheme = () => { try { return localStorage.getItem('snle-theme') || ''; } catch (e) { return ''; } };
+const THEMES = [{ k: 'dark', ar: 'داكن', c: '#111827' }, { k: 'pink', ar: 'وردي', c: '#f9a8d4' }, { k: 'light', ar: 'فاتح', c: '#e6ebf4' }];
+const getTheme = () => { let t = ''; try { t = localStorage.getItem('snle-theme') || ''; } catch (e) {} return t === 'white' ? 'light' : t; };
 function setTheme(k) {
   if (k) document.documentElement.dataset.theme = k; else delete document.documentElement.dataset.theme;
   try { k ? localStorage.setItem('snle-theme', k) : localStorage.removeItem('snle-theme'); } catch (e) {}
@@ -305,7 +310,7 @@ async function loadUser(user) {
     data = r.data;
   }
   U = data; U.done = U.done || {}; U.saved = U.saved || []; U.days = U.days || []; U.prefs = U.prefs || {};
-  if (U.prefs.theme && U.prefs.theme !== getTheme()) setTheme(U.prefs.theme);
+  if (U.prefs.theme && U.prefs.theme !== getTheme()) setTheme(U.prefs.theme === 'white' ? 'light' : U.prefs.theme);
 }
 
 function streakInfo(u) {
@@ -397,10 +402,7 @@ function homeView() {
   if (pl && pl.past) planLine = `<span class="ar" style="font-size:12px;text-align:left">📅 موعد اختبارك فات، ${f ? 'حدّثيه' : 'حدّثه'} من هنا</span>`;
   else if (pl && pl.examDay) planLine = `<span class="ar" style="font-size:12px;text-align:left">🤲 اليوم اختبارك! الله يوفقك ويسهّل عليك</span>`;
   else if (pl) planLine = `<span class="ar" style="font-size:12px;text-align:left">⏳ باقي <b>${pl.days}</b> يوم · خطة اليوم: ${pl.doneToday}/${pl.perDay} ${pl.cur ? SEC[pl.cur.s].e : ''}</span>`;
-  app.innerHTML = header(`<button class="ghost" id="out">Log out</button>`) + themeBar() + `
-  <section class="streak"><div style="display:flex;gap:12px;align-items:center"><span style="font-size:34px">🔥</span><div><div class="ar" style="font-size:17px;font-weight:600;color:#78350f;text-align:left">${greet}</div><b style="font-size:14px">${st.n}-day streak · daily goal 1 test</b></div></div>
-  <div class="week">${st.week.map(d => `<div><i class="${d.on ? 'on' : ''}">${d.on ? '🔥' : '·'}</i>${d.d}</div>`).join('')}</div>
-  <div class="ar" style="font-size:13px;color:#78350f;text-align:left">(${f ? 'خلّصتي' : 'خلّصت'} ${td} اختبار من ${all})</div></section>
+  app.innerHTML = header(`<div class="topr"><div class="fire" role="img" aria-label="${st.n}-day streak" title="${st.n}-day streak · خلّصت ${td} اختبار من ${all}"><span>🔥</span>${st.n}</div><button class="ghost" id="out">Log out</button></div>`) + themeBar() + `
   <section class="garden"><div style="flex:none">${gardenSVG(SEC.map((_, i) => secPct(i)), pr.plant || 'rose', pr.pot || 'clay', 104)}</div>
   <div style="flex:1;display:flex;flex-direction:column;gap:5px"><b>🪴 My garden <span class="ar" style="font-size:13px">(زرعتي)</span></b>
   ${SEC.map((S, i) => `<div class="gl"><span>${S.e}</span><span class="ar" style="text-align:left">${BUILD[i]}</span><div class="bar sm"><i style="width:${Math.round(secPct(i) * 100)}%;background:${S.c}"></i></div><span>${Math.round(secPct(i) * 100)}%</span></div>`).join('')}
@@ -575,7 +577,8 @@ function quizView() {
   ${saved ? '<div class="ar" style="font-size:13px;color:#166534;background:#dcfce7;padding:8px 12px;border-radius:12px;text-align:left">🔖 انحفظ في قسم المحفوظات</div>' : ''}
   ${q.img ? `<a href="${esc(q.img)}" target="_blank" rel="noopener" aria-label="Open image full size"><img class="qimg" src="${esc(q.img)}" alt="Question image"></a>` : ''}
   <div class="qtext">${esc(q.q)}</div>
-  ${q.qa ? `<div class="ar" style="font-size:15px">${esc(q.qa)}</div>` : '<div class="ar sub" style="text-align:left">(الترجمة العربية قيد الإضافة)</div>'}
+  ${(z.tr || {})[z.i] ? `<div class="ar tr">(${q.qa ? esc(q.qa) : 'الترجمة العربية لهذا السؤال قيد الإضافة'})</div>` : ''}
+  <button class="trb ar" id="trb" aria-pressed="${!!(z.tr || {})[z.i]}">${(z.tr || {})[z.i] ? 'إخفاء الترجمة' : '🌐 ترجم السؤال'}</button>
   <div class="opts">${opts}</div>
   ${shown ? `<div class="why"><b>${picked === q.a ? '✓ Correct! <span class="ar">(إجابة صحيحة)</span>' : `✗ The answer is ${'ABCD'[q.a]} <span class="ar">(هذي الإجابة الصحيحة)</span>`}</b>${q.x ? `<span>${esc(q.x)}</span>` : ''}${q.xa ? `<span class="ar" style="font-size:14px">${esc(q.xa)}</span>` : (q.x ? '' : '<span class="ar" style="font-size:14px;text-align:left">(الشرح قيد الإضافة)</span>')}</div>` : ''}
   ${shown && (z.i + 1) % 10 === 0 ? ((z.i + 1) % 20 === 0 ? ayahHTML(z.i + dayNum()) : motiveHTML(z.i + dayNum())) : ''}
@@ -583,6 +586,7 @@ function quizView() {
   document.getElementById('bk').onclick = () => { if (z.sim && !confirm('Leave the simulation? Your answers will be lost. (تبي تطلع؟ إجاباتك بتروح)')) return; go(z.back ? z.back.name : z.kind === 'test' ? 'section' : 'home', z.back || (z.kind === 'test' ? { s: z.s } : {})); };
   document.getElementById('sv').onclick = () => { U.saved = U.saved.includes(q.id) ? U.saved.filter(x => x !== q.id) : U.saved.concat(q.id); saveUser(); render(); };
   app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { if (!z.sim && z.ans[z.i] !== undefined) return; z.ans[z.i] = +b.dataset.k; render(); });
+  document.getElementById('trb').onclick = () => { z.tr = z.tr || {}; z.tr[z.i] = !z.tr[z.i]; render(); };
   document.getElementById('pv').onclick = () => { z.i--; render(); };
   document.getElementById('nx').onclick = () => {
     if (!last) { z.i++; render(); scrollTo(0, 0); return; }
