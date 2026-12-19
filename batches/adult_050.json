@@ -1,0 +1,358 @@
+{
+ "11783": {
+  "x": "The PMI (apical pulse) is normally felt at the 5th intercostal space at the left midclavicular line, over the apex of the heart.",
+  "xa": "نبض القمة PMI يكون في المسافة الضلعية الخامسة على خط منتصف الترقوة الأيسر."
+ },
+ "11784": {
+  "x": "Under ACC/AHA guidelines, Stage 1 hypertension is a systolic of 130–139 or diastolic of 80–89 mmHg; 120/80 is elevated/normal and >180/120 is a hypertensive crisis.",
+  "xa": "ضغط المرحلة الأولى = 130–139 / 80–89."
+ },
+ "11785": {
+  "x": "A raised white cell count in CSF signals infection such as meningitis; normal CSF is clear with few or no WBCs, and infection usually raises protein.",
+  "xa": "زيادة كريات الدم البيضاء WBC في سائل النخاع تدل على التهاب أو عدوى."
+ },
+ "11786": {
+  "x": "Herpes simplex virus spreads through sexual and skin-to-skin genital contact; influenza and TB are respiratory and malaria is mosquito-borne.",
+  "xa": "فيروس الهربس HSV ينتقل جنسياً، أما الإنفلونزا والسل فتنفسية والملاريا بالبعوض."
+ },
+ "11787": {
+  "x": "A result outside the normal range may reflect a real clinical problem, so it needs priority follow-up and reporting; normal or stable values do not.",
+  "xa": "القيمة الخارجة عن الطبيعي هي الأولوية للمتابعة والإبلاغ."
+ },
+ "11789": {
+  "x": "Strong passwords that are kept private protect electronic records; sharing or writing down passwords breaches confidentiality.",
+  "xa": "حماية السجلات الإلكترونية تكون بكلمة مرور قوية وعدم مشاركتها."
+ },
+ "11790": {
+  "x": "A cuff that is too narrow or applied loosely needs extra pressure to compress the artery, giving a falsely high reading; a cuff that is too large reads falsely low.",
+  "xa": "الكفة الصغيرة أو المرخية تعطي قراءة ضغط مرتفعة كاذبة."
+ },
+ "11791": {
+  "x": "Turning the patient on the side keeps the airway open and lets secretions drain; nothing should be put in the mouth and the patient should not be restrained.",
+  "xa": "أثناء التشنج نلف المريض على جنبه ولا نضع شيئاً في فمه ولا نقيده."
+ },
+ "11792": {
+  "x": "Of these options, positioning the arm incorrectly is the error that alters the reading; the arm should be supported at heart level, and a cuff that is too wide reads falsely low.",
+  "xa": "وضع الذراع بشكل غير صحيح يغيّر القراءة؛ والصحيح أن تكون الذراع بمستوى القلب."
+ },
+ "11793": {
+  "x": "The outside of a used glove is contaminated, so gloves are removed glove-to-glove and skin-to-skin without touching the outer surface; snapping them off can spray contaminants.",
+  "xa": "عند خلع القفازات لا نلمس السطح الخارجي الملوث."
+ },
+ "11794": {
+  "x": "Bivariate analysis looks at the relationship between two variables; univariate studies one and multivariate studies three or more.",
+  "xa": "التحليل الثنائي Bivariate يدرس متغيرين."
+ },
+ "11795": {
+  "x": "SWOT analysis looks at internal Strengths and Weaknesses and external Opportunities and Threats for planning; root cause and fishbone analyses look for the causes of errors.",
+  "xa": "تحليل SWOT = نقاط القوة والضعف والفرص والتهديدات."
+ },
+ "11798": {
+  "x": "Vitamin C in orange juice changes iron to a form that is absorbed more easily; milk, tea, and coffee reduce absorption.",
+  "xa": "يؤخذ الحديد مع عصير البرتقال (فيتامين C) وليس مع الحليب أو الشاي أو القهوة."
+ },
+ "11799": {
+  "x": "A reading of 149/88 mmHg is above the hypertension thresholds (≥130 systolic and ≥80 diastolic) and is clearly hypertensive; the other readings are normal or borderline.",
+  "xa": "قراءة 149/88 تعتبر ارتفاع ضغط."
+ },
+ "11800": {
+  "x": "FFP contains all the clotting factors and is given to correct coagulopathy, such as bleeding with a high INR; red cells carry oxygen and platelets are given separately.",
+  "xa": "البلازما الطازجة المجمدة FFP تعوّض عوامل التخثر."
+ },
+ "11801": {
+  "x": "Skin dimpling (retraction) can mean an underlying tumor pulling on the ligaments and needs evaluation; symmetry and smooth, painless skin are normal.",
+  "xa": "تنقّر جلد الثدي Dimpling علامة غير طبيعية قد تدل على ورم."
+ },
+ "11802": {
+  "x": "Rhonchi are low-pitched gurgling or snoring sounds caused by secretions in the large airways; wheezes are high-pitched and crackles are discontinuous.",
+  "xa": "Rhonchi صوت منخفض قرقرة بسبب الإفرازات في الممرات الكبيرة."
+ },
+ "11803": {
+  "x": "Rhonchi come from mucus in the large airways, so they are continuous and snore-like and often clear after coughing; wheezes are high-pitched and stridor is upper-airway.",
+  "xa": "Rhonchi صوت شخير منخفض يختفي غالباً بعد الكحة."
+ },
+ "11804": {
+  "x": "In asthma, the narrowed lower airways make high-pitched wheezes, mostly on expiration; stridor means upper-airway obstruction.",
+  "xa": "الصفير Wheezing هو الصوت المميز لانسداد الممرات السفلية في الربو."
+ },
+ "11805": {
+  "x": "SSRIs are the first-line antidepressants because they have fewer anticholinergic, cardiac, and dietary problems than TCAs and MAOIs.",
+  "xa": "مضادات الاكتئاب SSRIs أقلها أعراضاً جانبية."
+ },
+ "11807": {
+  "x": "Excess cortisol redistributes fat, causing moon face, buffalo hump, weight gain, and hypertension; bronze skin and hypotension point to Addison's disease.",
+  "xa": "الوجه القمري Moon face من علامات كوشينغ Cushing."
+ },
+ "11808": {
+  "x": "Diabetes insipidus is a lack of ADH (or a poor kidney response to it), which causes large volumes of dilute urine (polyuria) with thirst, not weight gain or edema.",
+  "xa": "أهم علامة للسكري الكاذب DI هي كثرة التبول Polyuria.",
+  "o": [
+   "Polyuria",
+   "Edema",
+   "Weight gain",
+   "Hypertension"
+  ]
+ },
+ "11811": {
+  "x": "In thalassemia, ongoing red cell destruction and extramedullary blood production enlarge the spleen and liver (hepatosplenomegaly).",
+  "xa": "الثلاسيميا تسبب تضخم الطحال والكبد."
+ },
+ "11813": {
+  "x": "COPD patients have poor mucus clearance and damaged airways, so pneumonia is a common complication; emphysema and chronic bronchitis are forms of COPD, not complications of it.",
+  "xa": "الالتهاب الرئوي Pneumonia من مضاعفات COPD، أما الانتفاخ والتهاب القصبات فهي أنواع منه.",
+  "a": 2
+ },
+ "11814": {
+  "x": "BCG is a live vaccine and is contraindicated in immunocompromised children (e.g., HIV, high-dose steroids) because it can cause disseminated infection.",
+  "xa": "لقاح BCG حي ولا يُعطى لطفل ضعيف المناعة."
+ },
+ "11815": {
+  "x": "Immunosuppression from steroid therapy is a contraindication, especially for live vaccines; mild fever, colds, and mild diarrhea are not reasons to delay vaccination.",
+  "xa": "العلاج بالستيرويد (ضعف المناعة) مانع للتطعيم، أما الزكام والحرارة الخفيفة فلا."
+ },
+ "11816": {
+  "x": "Chronic air trapping in COPD (emphysema) increases the anteroposterior chest diameter, which produces a barrel chest.",
+  "xa": "الصدر البرميلي Barrel chest علامة لمرض COPD.",
+  "a": 0,
+  "o": [
+   "COPD",
+   "Pneumonia",
+   "Pleural effusion",
+   "Acute bronchitis"
+  ]
+ },
+ "11817": {
+  "x": "Excess thyroid hormone raises metabolism and heat production, so the patient cannot tolerate heat; weight gain, bradycardia, and cold intolerance are features of hypothyroidism.",
+  "xa": "فرط الغدة الدرقية يسبب عدم تحمل الحرارة."
+ },
+ "11818": {
+  "x": "In thalassemia major, bone marrow expansion deforms the facial bones (frontal bossing and maxillary overgrowth, or 'chipmunk face').",
+  "xa": "الثلاسيميا تسبب تشوه عظم الفك العلوي (وجه السنجاب)."
+ },
+ "11819": {
+  "x": "Thalassemia is a genetic defect in globin chain production that results in microcytic hypochromic anemia; iron deficiency is microcytic but the hemoglobin is structurally normal.",
+  "xa": "الثلاسيميا = فقر دم صغير الكريات مع خلل في تركيب الهيموغلوبين."
+ },
+ "11820": {
+  "x": "Scoliosis is a sideways (lateral) curve of the spine; kyphosis is an exaggerated thoracic hunch and lordosis is an exaggerated lumbar curve.",
+  "xa": "الجنف Scoliosis = انحناء جانبي للعمود الفقري."
+ },
+ "11821": {
+  "x": "The hypoglossal nerve (CN XII) supplies the tongue muscles and is tested by asking the patient to stick out the tongue.",
+  "xa": "العصب القحفي 12 Hypoglossal يحرك اللسان."
+ },
+ "11822": {
+  "x": "The vestibulocochlear nerve (CN VIII) has a cochlear branch for hearing and a vestibular branch for balance.",
+  "xa": "العصب الثامن CN VIII مسؤول عن السمع والتوازن."
+ },
+ "11823": {
+  "x": "Hearing travels through the cochlear part of the vestibulocochlear (acoustic) nerve, CN VIII.",
+  "xa": "السمع عن طريق العصب القحفي الثامن CN VIII."
+ },
+ "11824": {
+  "x": "A fourth-degree tear goes through the anal sphincter and into the rectal mucosa; a tear that reaches the sphincter without passing through it is third-degree.",
+  "xa": "تمزق الدرجة الرابعة يصل إلى غشاء المستقيم بعد عضلة الشرج."
+ },
+ "11825": {
+  "x": "Conductive loss is a problem with sound transmission, and a hearing aid that amplifies sound usually helps; cochlear implants are for severe sensorineural loss.",
+  "xa": "فقدان السمع التوصيلي يُعالج غالباً بسماعة Hearing aid."
+ },
+ "11826": {
+  "x": "A tonometer measures intraocular pressure, which is used to screen for glaucoma; an ophthalmoscope views the retina and an otoscope examines the ear.",
+  "xa": "جهاز Tonometer يقيس ضغط العين."
+ },
+ "11828": {
+  "x": "After birth, a chest X-ray confirms CDH by showing bowel loops in the chest with the mediastinum shifted; ultrasound is mainly for prenatal detection.",
+  "xa": "تشخيص فتق الحجاب الحاجز الخلقي بعد الولادة يكون بأشعة الصدر X-ray.",
+  "a": 0
+ },
+ "11829": {
+  "x": "A chest X-ray showing abdominal contents in the thoracic cavity confirms congenital diaphragmatic hernia in the newborn.",
+  "xa": "أشعة الصدر X-ray تؤكد فتق الحجاب الحاجز الخلقي."
+ },
+ "11831": {
+  "x": "A chest X-ray in meconium aspiration shows patchy infiltrates and hyperinflation, which confirms the diagnosis.",
+  "xa": "أشعة الصدر X-ray تُستخدم لتشخيص استنشاق العقي."
+ },
+ "11832": {
+  "x": "Ultrasound is the first-line imaging test for an abdominal wall hernia because it is quick, cheap, radiation-free, and can be done while the patient strains; MRI or CT is kept for unclear cases.",
+  "xa": "السونار Ultrasound هو الفحص الأول لتقييم فتق البطن.",
+  "a": 0,
+  "q": "Which diagnostic test is first-line to assess an abdominal hernia?",
+  "o": [
+   "Ultrasound",
+   "X-ray",
+   "MRI abdomen",
+   "Endoscopy"
+  ]
+ },
+ "11833": {
+  "x": "Celiac disease is an immune reaction to gluten, so wheat, barley, and rye must be avoided for life.",
+  "xa": "مريض السيلياك يتجنب الجلوتين Gluten (القمح والشعير)."
+ },
+ "11834": {
+  "x": "Processed foods are high in sodium, so cutting them down helps lower blood pressure (DASH diet); more salt, fried foods, and caffeine have the opposite effect.",
+  "xa": "مريض الضغط يقلل الأطعمة المصنعة لأنها غنية بالملح."
+ },
+ "11836": {
+  "x": "Home oxygen is a prescribed therapy and the patient should not reduce it on their own; pursed-lip breathing, avoiding irritants, and the flu vaccine are all correct teaching.",
+  "xa": "مريض COPD لا يقلل الأكسجين من نفسه في البيت."
+ },
+ "11837": {
+  "x": "SARS (2003) spread widely in Hong Kong, where it caused large outbreaks in hospitals and the community.",
+  "xa": "مرض سارس SARS انتشر بشكل واسع في هونغ كونغ."
+ },
+ "11838": {
+  "x": "Vitamin C in orange juice improves non-heme iron absorption, while calcium in milk and tannins in tea and coffee reduce it.",
+  "xa": "عصير البرتقال يزيد امتصاص الحديد."
+ },
+ "11839": {
+  "x": "Both high and low potassium change cardiac conduction and can cause fatal arrhythmias, so potassium is the top-priority electrolyte.",
+  "xa": "البوتاسيوم K أخطر إلكتروليت لأنه يسبب اضطراب نظم القلب.",
+  "q": "Which electrolyte has the highest priority because abnormalities may cause life-threatening cardiac complications?"
+ },
+ "11840": {
+  "x": "Sodium is the main extracellular cation and controls water movement and serum osmolality, so it closely reflects hydration status.",
+  "xa": "الصوديوم Na أكثر إلكتروليت مرتبط بحالة السوائل في الجسم."
+ },
+ "11841": {
+  "x": "A scheduling system manages patient appointments and resources; the EHR stores clinical data and financial systems handle billing.",
+  "xa": "نظام الجدولة Scheduling System يُستخدم لمواعيد المرضى."
+ },
+ "11843": {
+  "x": "Only barrier methods like condoms prevent contact with body fluids and protect against STIs; hormonal methods and IUDs do not.",
+  "xa": "الواقي الذكري Condom هو الوسيلة الوحيدة التي تحمي من الأمراض الجنسية."
+ },
+ "11844": {
+  "x": "Oliguria is low urine output (under about 400 mL/day or 0.5 mL/kg/h in adults); no urine at all is anuria.",
+  "xa": "قلة البول Oliguria = نقص كمية البول، أما انعدامه فهو Anuria."
+ },
+ "11845": {
+  "x": "When the appendix ruptures, the pressure is released and pain eases suddenly, then spreading peritonitis brings diffuse pain, rigidity, and fever.",
+  "xa": "زوال الألم فجأة ثم علامات التهاب البريتون يدل على انفجار الزائدة."
+ },
+ "11846": {
+  "x": "A fourth-degree laceration goes through the anal sphincter into the rectal mucosa; involvement of the sphincter only is third-degree.",
+  "xa": "تمزق الدرجة الرابعة يمتد عبر عضلة الشرج إلى غشاء المستقيم.",
+  "o": [
+   "Involves the perineal muscles only",
+   "Involves the perineal skin and vaginal mucosa only",
+   "Extends to the anal sphincter but not the rectal mucosa",
+   "Extends through the anal sphincter into the rectal mucosa"
+  ]
+ },
+ "11847": {
+  "x": "DVT usually causes a warm, swollen, tender, red calf from venous obstruction and inflammation; a cool pale leg with absent pulses suggests arterial occlusion.",
+  "xa": "الجلطة الوريدية DVT: ساق دافئة ومتورمة."
+ },
+ "11848": {
+  "x": "A positive Chvostek's sign is twitching of the facial muscles when the facial nerve is tapped in front of the ear, which indicates hypocalcemia; hand spasm with a BP cuff is Trousseau's sign.",
+  "xa": "علامة Chvostek = ارتعاش الوجه عند النقر على العصب الوجهي."
+ },
+ "11849": {
+  "x": "Gonorrhea is often silent, especially in women, so an infected person may have no symptoms at all, which is why screening matters.",
+  "xa": "السيلان قد يكون بدون أعراض خاصة عند النساء."
+ },
+ "11850": {
+  "x": "Lack of ADH means the kidneys cannot concentrate urine, which causes large volumes of dilute urine (low specific gravity) and intense thirst.",
+  "xa": "السكري الكاذب DI: بول كثير مخفف وعطش شديد."
+ },
+ "11851": {
+  "x": "Diuretics remove fluid and lower circulating volume, so a drop in blood pressure (with more urine and weight loss) shows the therapy is working.",
+  "xa": "انخفاض الضغط يدل على فعالية مدرّات البول."
+ },
+ "11852": {
+  "x": "Fluid overload backs up into the lungs and causes crackles, along with weight gain, edema, and hypertension; the other options are signs of fluid deficit.",
+  "xa": "الخراخر Crackles في الرئة علامة زيادة السوائل."
+ },
+ "11853": {
+  "x": "Low calcium makes nerves and muscles more excitable, which produces a positive Trousseau's sign (carpal spasm under a BP cuff); hypoactive reflexes and constipation fit hypercalcemia.",
+  "xa": "علامة Trousseau الإيجابية تدل على نقص الكالسيوم."
+ },
+ "11854": {
+  "x": "Low potassium reduces muscle excitability, causing weakness, cramps, and hyporeflexia, and may also cause constipation and U waves on the ECG.",
+  "xa": "نقص البوتاسيوم يسبب ضعف العضلات."
+ },
+ "11855": {
+  "x": "Left ventricular failure backs blood up into the pulmonary circulation, causing pulmonary congestion with dyspnea and crackles; liver enlargement and peripheral edema are right-sided signs.",
+  "xa": "فشل القلب الأيسر يسبب احتقان الرئة."
+ },
+ "11856": {
+  "x": "Brittle nails point to protein, iron, or vitamin deficiency, which suggests malnutrition; strong nails and a pink tongue are normal.",
+  "xa": "الأظافر الهشة علامة سوء تغذية."
+ },
+ "11857": {
+  "x": "Sunken eyes, low urine output, and poor skin turgor are classic signs of dehydration; a raised respiratory rate is not a typical marker.",
+  "xa": "زيادة معدل التنفس ليست علامة أساسية للجفاف."
+ },
+ "11858": {
+  "x": "Systemic infection triggers pyrogens that cause fever and malaise, usually with tachycardia and a raised metabolic rate.",
+  "xa": "العدوى الجهازية تسبب ارتفاع الحرارة والتعب العام."
+ },
+ "11859": {
+  "x": "Aortic rupture or dissection can reduce flow to one subclavian artery, causing a blood pressure difference between the arms (more than about 20 mmHg).",
+  "xa": "اختلاف الضغط بين الذراعين علامة تمزق الأبهر."
+ },
+ "11860": {
+  "x": "Restlessness, anxiety, and tachycardia appear early in hypoxia; cyanosis, bradycardia, and hypotension are late signs.",
+  "xa": "القلق والتململ Restlessness علامة مبكرة لنقص الأكسجين، والزرقة متأخرة."
+ },
+ "11861": {
+  "x": "Magnesium depresses nerves and muscles, so a high level causes hyporeflexia, bradycardia, and respiratory depression.",
+  "xa": "زيادة المغنيسيوم تسبب تثبيط التنفس."
+ },
+ "11862": {
+  "x": "B12 deficiency causes a smooth, beefy-red tongue (glossitis) and neurologic signs such as numbness and tingling from nerve damage.",
+  "xa": "نقص B12: لسان أحمر أملس مع تنميل."
+ },
+ "11863": {
+  "x": "DKA causes metabolic acidosis, which brings deep, rapid Kussmaul breathing, and osmotic diuresis from hyperglycemia, which causes severe dehydration.",
+  "xa": "السكري الكيتوني DKA: تنفس كوسماول Kussmaul وجفاف."
+ },
+ "11864": {
+  "x": "Hyperthyroidism speeds up metabolism, which causes weight loss despite a good appetite, along with tachycardia and heat intolerance.",
+  "xa": "فرط الغدة الدرقية يسبب نقص الوزن."
+ },
+ "11865": {
+  "x": "Secondary syphilis classically causes a generalized, non-itchy rash that often involves the palms and soles; a painless chancre is primary syphilis.",
+  "xa": "الزهري الثانوي يسبب طفح جلدي عام."
+ },
+ "11866": {
+  "x": "Because the scalp is highly vascular, injury usually shows as a laceration, swelling, or hematoma, often with heavy bleeding.",
+  "xa": "إصابة فروة الرأس تظهر كجرح أو تورم."
+ },
+ "11867": {
+  "x": "Vitamin D deficiency reduces calcium absorption, which leads to osteomalacia (rickets in children) with bone pain and muscle weakness; night blindness is vitamin A and bleeding gums is vitamin C.",
+  "xa": "نقص فيتامين D يسبب ألم العظام وضعف العضلات."
+ },
+ "11868": {
+  "x": "Chemotherapy can cause neutropenia, so a fever of 38°C may mean a life-threatening infection and must be reported right away; hair loss, nausea, and fatigue are expected.",
+  "xa": "الحرارة 38 عند مريض الكيماوي يجب الإبلاغ عنها فوراً (خطر عدوى)."
+ },
+ "11869": {
+  "x": "Appendicitis pain typically settles in the right lower quadrant at McBurney's point; RUQ pain radiating to the shoulder suggests gallbladder disease.",
+  "xa": "ألم الزائدة في الربع السفلي الأيمن عند نقطة McBurney."
+ },
+ "11870": {
+  "x": "Rupture relieves the pressure inside the appendix, so pain eases briefly, then diffuse pain and peritonitis (rigidity, rebound tenderness) develop.",
+  "xa": "تحسن الألم ثم ألم منتشر وعلامات التهاب البريتون يدل على انفجار الزائدة."
+ },
+ "11871": {
+  "x": "Prunes contain fiber and sorbitol, which soften stool and stimulate bowel movements; cheese, white rice, and bananas tend to constipate.",
+  "xa": "البرقوق Prunes ملين طبيعي."
+ },
+ "11872": {
+  "x": "Plain pasta with tomato sauce has little iron compared with red meat, beans, and spinach, which are good iron sources.",
+  "xa": "المعكرونة بصلصة الطماطم أقل الأطعمة حديداً."
+ },
+ "11873": {
+  "x": "Kidney patients must limit potassium, and apples are a low-potassium fruit; bananas, orange juice, dried fruits, and avocado are all high in potassium.",
+  "xa": "مريض الغسيل يأكل فاكهة قليلة البوتاسيوم مثل التفاح.",
+  "o": [
+   "Apples",
+   "Banana",
+   "Orange juice",
+   "Dried fruits"
+  ]
+ }
+}

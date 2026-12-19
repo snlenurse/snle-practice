@@ -1,0 +1,386 @@
+{
+ "11672": {
+  "x": "Smoking raises exhaled carbon monoxide, so a CO breath monitor/detector quickly identifies recent smokers; ketones and spirometry do not show smoking.",
+  "xa": "جهاز قياس أول أكسيد الكربون (CO) يكشف المدخنين."
+ },
+ "11674": {
+  "x": "Without scenario details the marked design is case-control, which starts from people with and without an outcome and looks back for exposures.",
+  "xa": "دراسة الحالات والشواهد (case-control) تبدأ بالمرض وترجع تدور السبب."
+ },
+ "11675": {
+  "x": "Asthma narrows the airways through bronchospasm, producing high-pitched wheezing, especially on expiration.",
+  "xa": "الربو يسبب صفير (wheezing) بسبب ضيق الشعب الهوائية."
+ },
+ "11676": {
+  "x": "Using the same IM site repeatedly injures the tissue, causing fibrosis, lipodystrophy and poor absorption, so sites should be rotated.",
+  "xa": "تكرار الإبرة بنفس المكان يتلف الأنسجة، لازم تغيير المكان."
+ },
+ "11677": {
+  "x": "Accidental injuries are the most common health problem and leading cause of death in school-age children because of increased activity and independence.",
+  "xa": "الحوادث هي الأشهر عند أطفال سن المدرسة."
+ },
+ "11678": {
+  "x": "Intradermal injections use a fine short needle (25–27G) so the antigen forms a small bleb just under the epidermis.",
+  "xa": "الحقن داخل الجلد بإبرة رفيعة 25-27G."
+ },
+ "11679": {
+  "x": "Corticosteroids such as dexamethasone stabilise the blood-brain barrier and are used to prevent (vasogenic) cerebral edema, while mannitol and hypertonic saline mainly treat existing raised ICP.",
+  "xa": "الكورتيزون (dexamethasone) يمنع وذمة الدماغ."
+ },
+ "11680": {
+  "x": "Rheumatic fever follows group A streptococcal infection, so long-term antibiotic prophylaxis (e.g., benzathine penicillin) prevents recurrence; NSAIDs and steroids only treat inflammation.",
+  "xa": "المضاد الحيوي (penicillin) يمنع رجوع الحمى الروماتيزمية.",
+  "a": 1
+ },
+ "11681": {
+  "x": "In PICOT, I stands for the Intervention being tested; P is population, C comparison, O outcome, T time.",
+  "xa": "حرف I في PICOT يعني التدخل (Intervention)."
+ },
+ "11682": {
+  "x": "Vitamin D increases intestinal absorption of calcium, so they are given together.",
+  "xa": "فيتامين D يزيد امتصاص الكالسيوم."
+ },
+ "11683": {
+  "x": "Vitamin C (citrus juice) keeps iron in its ferrous form and increases absorption, whereas calcium and dairy reduce it.",
+  "xa": "فيتامين C (العصير الحمضي) يزيد امتصاص الحديد."
+ },
+ "11684": {
+  "x": "Vision and hearing loss limit communication and activity, putting older adults at high risk of social isolation and depression.",
+  "xa": "ضعف السمع والنظر عند كبار السن يسبب عزلة اجتماعية."
+ },
+ "11686": {
+  "x": "Methergine (methylergonovine) causes vasoconstriction and can raise blood pressure, so it is withheld if the patient is hypertensive.",
+  "xa": "قبل الـ Methergine لازم نقيس ضغط الدم."
+ },
+ "11688": {
+  "x": "Asthma is managed with beta-2 agonists to dilate the bronchi and corticosteroids to reduce airway inflammation; beta blockers can worsen bronchospasm.",
+  "xa": "الربو يُعالج بموسع beta agonist مع الكورتيزون."
+ },
+ "11690": {
+  "x": "After sigmoidoscopy the main risks are bowel perforation and bleeding, so watch for abdominal pain, distension, fever and rectal bleeding.",
+  "xa": "بعد منظار القولون نراقب الانثقاب والنزيف."
+ },
+ "11691": {
+  "x": "Strong MRI magnetic fields can interfere with a pacemaker, so patients avoid MRI unless the device is MRI-compatible; normal activity and household devices are fine.",
+  "xa": "مريض منظم القلب يتجنب الرنين المغناطيسي MRI."
+ },
+ "11693": {
+  "x": "Only experimental studies, with manipulation, control and randomisation, can establish cause and effect; correlational studies show association only.",
+  "xa": "الدراسة التجريبية (experimental) هي اللي تثبت السبب والنتيجة."
+ },
+ "11694": {
+  "x": "Trousseau sign (carpal spasm when a BP cuff is inflated) indicates hypocalcemia; Brudzinski and Kernig are meningeal signs, Allen tests hand circulation.",
+  "xa": "علامة Trousseau تدل على نقص الكالسيوم."
+ },
+ "11695": {
+  "x": "Myopia reduces distance vision, which is detected with a visual acuity test using the Snellen chart.",
+  "xa": "قصر النظر يُكشف بلوحة سنلن (Snellen chart)."
+ },
+ "11697": {
+  "x": "In any suspected transfusion reaction the nurse first stops the transfusion, keeps the IV open with normal saline and notifies the physician.",
+  "xa": "عند تفاعل نقل الدم أول شيء نوقف النقل."
+ },
+ "11698": {
+  "x": "A personal health record is kept by the individual and is used to track their own vaccinations and appointments.",
+  "xa": "السجل الصحي الشخصي يُستخدم لمواعيد التطعيم الخاصة."
+ },
+ "11699": {
+  "x": "Each single item of data such as name or date of birth is entered into a field of a record or form.",
+  "xa": "كل معلومة مثل الاسم وتاريخ الميلاد تُكتب في خانة (field)."
+ },
+ "11700": {
+  "x": "0.45% NaCl (half-normal saline) has lower osmolality than plasma, so it is hypotonic.",
+  "xa": "محلول 0.45% NaCl منخفض التركيز (hypotonic)."
+ },
+ "11701": {
+  "x": "0.45% NaCl is hypotonic; 0.9% NaCl and Lactated Ringer's are isotonic, and D5W is isotonic in the bag.",
+  "xa": "المحلول منخفض التركيز هو 0.45% NaCl.",
+  "o": [
+   "0.45% NaCl",
+   "0.9% NaCl",
+   "D5W",
+   "Lactated Ringer’s"
+  ]
+ },
+ "11702": {
+  "x": "Half-normal saline (0.45% NaCl) is less concentrated than plasma, so it is a hypotonic crystalloid that moves water into cells.",
+  "xa": "0.45% NaCl محلول hypotonic.",
+  "q": "What type of IV fluid is 0.45% sodium chloride?"
+ },
+ "11704": {
+  "x": "Appendicitis pain typically starts around the umbilicus and settles in the right lower quadrant at McBurney's point.",
+  "xa": "ألم الزائدة يكون في الجهة اليمنى السفلية من البطن."
+ },
+ "11705": {
+  "x": "Renal colic is caused by ureteral spasm around a stone, producing severe, intermittent cramping (colicky) pain radiating from flank to groin.",
+  "xa": "ألم حصى الكلى تقلصي متقطع (colicky)."
+ },
+ "11706": {
+  "x": "0.45% sodium chloride is hypotonic because its solute concentration is below that of plasma.",
+  "xa": "0.45% NaCl محلول hypotonic."
+ },
+ "11709": {
+  "x": "In the Saudi schedule, the 18-month visit includes MMR (second dose), hepatitis A and varicella, along with DTaP/OPV boosters.",
+  "xa": "عند 18 شهر تُعطى MMR والكبد A والجديري."
+ },
+ "11710": {
+  "x": "Chickenpox is prevented by the varicella vaccine; MMR covers measles, mumps and rubella only.",
+  "xa": "لقاح الجديري المائي هو Varicella vaccine."
+ },
+ "11711": {
+  "x": "Measles vaccination is credited with preventing more child deaths than other single vaccines, because measles was a leading killer of young children.",
+  "xa": "لقاح الحصبة أكثر لقاح قلل الوفيات."
+ },
+ "11712": {
+  "x": "Vitamin A is needed for retinal pigment (rhodopsin); deficiency causes night blindness, so it is given for poor vision.",
+  "xa": "فيتامين A مهم للنظر ونقصه يسبب العشى الليلي."
+ },
+ "11714": {
+  "x": "Wheezes are continuous high-pitched, musical sounds caused by air moving through narrowed airways.",
+  "xa": "الصفير (wheezing) صوت عالي الحدة بسبب ضيق المجاري."
+ },
+ "11715": {
+  "x": "A trained professional interpreter ensures accurate, confidential communication; family members may distort information.",
+  "xa": "إذا المريض ما يتكلم إنجليزي نطلب مترجم محترف."
+ },
+ "11720": {
+  "x": "A headache is reported by the patient and cannot be directly measured, so it is subjective data.",
+  "xa": "كلام المريض مثل 'عندي صداع' معلومة ذاتية (subjective)."
+ },
+ "11721": {
+  "x": "When discussion fails, negotiation lets both sides give and take to reach a mutually acceptable agreement.",
+  "xa": "إذا ما انحلت المشكلة بالنقاش نستخدم التفاوض (negotiation)."
+ },
+ "11722": {
+  "x": "In adults the ear canal curves upward, so the pinna is pulled up and back to straighten it; down and back is for children under 3.",
+  "xa": "قطرة الأذن للكبار: نسحب الأذن لفوق وللخلف."
+ },
+ "11723": {
+  "x": "Eye drops are placed into the lower conjunctival sac, not directly on the sensitive cornea.",
+  "xa": "قطرة العين تنحط في الجيب السفلي للملتحمة."
+ },
+ "11724": {
+  "x": "For adults the pinna is pulled up and back to straighten the ear canal before instilling drops.",
+  "xa": "للكبار نسحب صيوان الأذن لفوق وللخلف.",
+  "o": [
+   "Down and back",
+   "Up and back",
+   "Straight back",
+   "Down and forward"
+  ]
+ },
+ "11725": {
+  "x": "Childhood obesity is linked to family eating and activity habits, so the nurse assesses the family lifestyle and educates the whole family.",
+  "xa": "سمنة الأطفال: نقيّم نمط حياة العائلة ونثقفهم."
+ },
+ "11726": {
+  "x": "The foot is examined mainly by inspection (skin, deformity, ulcers) and palpation (pulses, temperature, tenderness).",
+  "xa": "فحص القدم يكون بالنظر واللمس."
+ },
+ "11728": {
+  "x": "Culturally competent care means respecting the patient's beliefs and including their practices in the plan when safe.",
+  "xa": "نحترم ثقافة المريض وندخلها في الخطة قدر الإمكان."
+ },
+ "11729": {
+  "x": "If the head delivers but the shoulders are stuck (shoulder dystocia), suprapubic pressure helps free the anterior shoulder; fundal pressure is contraindicated.",
+  "xa": "عند تعسر الكتف نضغط فوق العانة (suprapubic) مو على قاع الرحم."
+ },
+ "11730": {
+  "x": "Collecting data from different people at a single point in time is a cross-sectional design; longitudinal studies follow the same people over time.",
+  "xa": "جمع البيانات مرة وحدة في وقت محدد = دراسة مقطعية (cross-sectional).",
+  "a": 2,
+  "q": "When data is collected from people at one specific time period (same age group at the same time), what type of study is this?"
+ },
+ "11731": {
+  "x": "Following the same participants repeatedly over a long time is a longitudinal study.",
+  "xa": "متابعة نفس الأشخاص لفترة طويلة = دراسة طولية (longitudinal)."
+ },
+ "11732": {
+  "x": "Injury documentation must be objective and factual: size, location and appearance of wounds, without opinions or guesses about the cause.",
+  "xa": "نوثق الإصابة بشكل موضوعي: الحجم والمكان والشكل."
+ },
+ "11734": {
+  "x": "Breast milk jaundice starts late, around days 4–7 (end of the first week), and may last several weeks.",
+  "xa": "يرقان حليب الأم يبدأ تقريباً من اليوم 4 إلى 7."
+ },
+ "11735": {
+  "x": "Jaundice in the first 24 hours is pathological; delayed (late) jaundice related to breast milk appears after the first few days, around day 4 onward.",
+  "xa": "اليرقان المتأخر يظهر بعد اليوم الرابع تقريباً، أما خلال 24 ساعة فهو مرضي.",
+  "a": 1
+ },
+ "11736": {
+  "x": "Late breast milk jaundice usually appears around the end of the first week (about day 7) and peaks in the second to third week.",
+  "xa": "يرقان حليب الأم المتأخر يظهر حوالي اليوم السابع."
+ },
+ "11738": {
+  "x": "Safe handover for a non-English speaker must ensure language support (interpreter) and cultural safety so care and consent are understood.",
+  "xa": "عند تسليم مريض ما يتكلم إنجليزي الأهم دعم اللغة والسلامة الثقافية."
+ },
+ "11740": {
+  "x": "Drops go into the lower conjunctival sac without touching the eye, and the patient closes gently, not tightly.",
+  "xa": "قطرة العين في الجيب السفلي بدون لمس العين."
+ },
+ "11741": {
+  "x": "For adults, pulling the pinna upward and back straightens the ear canal so drops reach the canal.",
+  "xa": "للكبار نسحب الأذن لفوق وللخلف."
+ },
+ "11743": {
+  "x": "The primary DTaP series is given at 2, 4 and 6 months, followed by boosters.",
+  "xa": "لقاح DTaP يُعطى عند 2 و4 و6 شهور."
+ },
+ "11744": {
+  "x": "In the Saudi schedule hepatitis B vaccine is given at birth, then at 2, 4 and 6 months with the combined vaccines.",
+  "xa": "لقاح الكبد B: عند الولادة ثم 2 و4 و6 شهور.",
+  "o": [
+   "At birth, then 2, 4, 6 months",
+   "At 2, 4, 6 months",
+   "At 1, 6, 12 months",
+   "At 6 months only"
+  ]
+ },
+ "11747": {
+  "x": "Physical examination always starts with inspection; for the abdomen auscultation follows before palpation and percussion.",
+  "xa": "الفحص السريري يبدأ بالنظر (inspection)."
+ },
+ "11748": {
+  "x": "Intradermal testing uses a 5–15° angle to raise a small wheal, and the site is checked for reaction, with observation for allergy afterward.",
+  "xa": "اختبار الحساسية داخل الجلد بزاوية 5-15 درجة مع المراقبة."
+ },
+ "11749": {
+  "x": "Identifying details such as name and address are recorded in the patient chart (record) at admission.",
+  "xa": "بيانات المريض مثل الاسم والعنوان تُسجل في ملف المريض (chart)."
+ },
+ "11751": {
+  "x": "Following the Saudi schedule, hepatitis B vaccine is given at 0 (birth), 2, 4 and 6 months.",
+  "xa": "لقاح الكبد B في السعودية: 0 و2 و4 و6 شهور.",
+  "a": 0,
+  "o": [
+   "0, 2, 4, 6 months",
+   "0, 2, 6 months",
+   "0, 1, 6 months",
+   "2, 4, 6 months"
+  ]
+ },
+ "11752": {
+  "x": "RhoGAM is given to Rh-negative mothers (with an Rh-positive fetus/baby) to prevent anti-D sensitisation.",
+  "xa": "الـ RhoGAM يُعطى للأم سالبة الـ Rh."
+ },
+ "11753": {
+  "x": "Rho(D) immune globulin should be given within 72 hours after delivery or a sensitising event.",
+  "xa": "الـ RhoGAM يُعطى خلال 72 ساعة بعد الولادة.",
+  "o": [
+   "Within 24 hours",
+   "Within 48 hours",
+   "Within 72 hours",
+   "Within 1 week"
+  ]
+ },
+ "11754": {
+  "x": "Extubation is appropriate when the patient is awake, oxygenating well and can protect the airway with intact cough and gag reflexes.",
+  "xa": "نشيل أنبوب التنفس لما يكون الأكسجين مستقر والمريض يحمي مجرى الهواء."
+ },
+ "11756": {
+  "x": "Corticosteroids are given in the morning to mimic the natural cortisol peak and reduce adrenal suppression and insomnia.",
+  "xa": "الكورتيزون يُعطى الصبح."
+ },
+ "11757": {
+  "x": "Postural drainage is done before meals (or 1–2 hours after) to avoid vomiting and aspiration.",
+  "xa": "التصريف الوضعي يكون قبل الأكل لتجنب الترجيع."
+ },
+ "11758": {
+  "x": "Bed-bound patients should be repositioned at least every 2 hours to relieve pressure and prevent pressure ulcers.",
+  "xa": "نقلب المريض كل ساعتين لمنع قرح الفراش.",
+  "q": "When should the nurse turn a patient to prevent bedsores?",
+  "o": [
+   "Every 2 hours",
+   "Every 3 hours",
+   "Every 4 hours",
+   "Every 8 hours"
+  ]
+ },
+ "11759": {
+  "x": "The Mantoux (PPD) test is read 48–72 hours after injection by measuring the induration.",
+  "xa": "اختبار السل PPD يُقرأ بعد 48-72 ساعة."
+ },
+ "11762": {
+  "x": "After fertilisation in the fallopian tube, the zygote (morula) reaches the uterus in about 3–4 days and implants around day 6–10.",
+  "xa": "البويضة الملقحة توصل الرحم بعد حوالي 4 أيام.",
+  "q": "When does the zygote enter the uterus after fertilization?",
+  "o": [
+   "2 days",
+   "4 days",
+   "6 days",
+   "8 days"
+  ]
+ },
+ "11764": {
+  "x": "A patient who performs their own ADLs without help is documented as independent.",
+  "xa": "المريض اللي يسوي أنشطته اليومية بنفسه = مستقل (independent).",
+  "a": 0
+ },
+ "11765": {
+  "x": "Uncovering the patient exposes skin to cooler air and surroundings, so heat is lost mainly by radiation and convection.",
+  "xa": "لما نشيل البطانية يفقد المريض حرارة بالإشعاع والحمل (radiation & convection).",
+  "a": 2,
+  "o": [
+   "Evaporation and convection",
+   "Evaporation and conduction",
+   "Radiation and convection",
+   "Conduction only"
+  ]
+ },
+ "11766": {
+  "x": "Breast self-examination is done about 7–10 days after the period starts, when breasts are least tender and swollen.",
+  "xa": "فحص الثدي الذاتي بعد الدورة بـ 7-10 أيام من بدايتها."
+ },
+ "11767": {
+  "x": "Gestational diabetes screening with the glucose tolerance test is done at 24–28 weeks of pregnancy.",
+  "xa": "فحص سكر الحمل بين الأسبوع 24 و28."
+ },
+ "11769": {
+  "x": "Locking the wheels of both the wheelchair and stretcher first prevents them moving and the patient falling.",
+  "xa": "أول شيء نقفل عجلات الكرسي والنقالة."
+ },
+ "11770": {
+  "x": "Log rolling keeps the head, neck and spine aligned as one unit, preventing further spinal cord injury.",
+  "xa": "إصابة العمود الفقري: نقلب المريض بطريقة log rolling."
+ },
+ "11771": {
+  "x": "PASS = Pull the pin, Aim at the base, Squeeze the handle, Sweep side to side.",
+  "xa": "حرف P يعني اسحب المسمار (Pull the pin)."
+ },
+ "11774": {
+  "x": "Peripheral arterial disease most often causes ischemic pain (intermittent claudication) in the calf muscles, reflecting femoral-popliteal obstruction.",
+  "xa": "تصلب الشرايين الطرفية يسبب ألم في عضلة الساق (calf)."
+ },
+ "11775": {
+  "x": "In dark skin, cyanosis is best seen in the lips, oral mucosa, conjunctiva and nail beds where pigment is minimal.",
+  "xa": "الزرقة عند أصحاب البشرة الداكنة تُشاهد في الشفايف والأغشية المخاطية."
+ },
+ "11776": {
+  "x": "Fecal impaction most commonly occurs in the rectum (and sigmoid colon), where hard stool accumulates and can be felt on digital exam.",
+  "xa": "انحشار البراز غالباً يكون في المستقيم (rectum).",
+  "o": [
+   "Ascending colon",
+   "Transverse colon",
+   "Descending colon",
+   "Rectum"
+  ]
+ },
+ "11778": {
+  "x": "In dark-skinned infants, jaundice is best seen in the sclera (and hard palate or gums) rather than the skin.",
+  "xa": "اليرقان عند الأطفال ذوي البشرة الداكنة يُشاهد في بياض العين (sclera)."
+ },
+ "11779": {
+  "x": "Malaria is most prevalent in tropical regions, especially sub-Saharan Africa and parts of Asia.",
+  "xa": "الملاريا منتشرة أكثر في أفريقيا وآسيا."
+ },
+ "11780": {
+  "x": "In the Weber test the vibrating tuning fork is placed in the midline of the forehead or top of the head; the Rinne test uses the mastoid.",
+  "xa": "اختبار Weber نحط الشوكة الرنانة في منتصف الجبهة."
+ },
+ "11782": {
+  "x": "Peripheral IVs are most commonly placed in the veins of the hand and forearm; lower-limb veins carry higher thrombosis risk.",
+  "xa": "أكثر مكان للكانيولا هو أوردة اليد والساعد."
+ }
+}

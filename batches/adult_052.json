@@ -1,0 +1,398 @@
+{
+ "11972": {
+  "x": "Dysuria (burning), frequency and urgency are the classic lower UTI symptoms caused by bladder mucosa irritation; dilute polyuria suggests diabetes insipidus, not infection.",
+  "xa": "أعراض التهاب المسالك: حرقان وتكرار وإلحاح في التبول."
+ },
+ "11973": {
+  "x": "Because a pacemaker is an implanted device inserted through the skin, infection at the pocket or insertion site is a recognized complication; the other options are unrelated.",
+  "xa": "من مضاعفات جهاز تنظيم القلب (pacemaker) الالتهاب مكان التركيب."
+ },
+ "11975": {
+  "x": "HIV spreads through blood, sexual fluids and breast milk, so sharing needles transmits it; casual contact, utensils and mosquitoes do not.",
+  "xa": "الإيدز (HIV) ينتقل عن طريق الدم مثل مشاركة الإبر، وليس باللمس أو البعوض."
+ },
+ "11976": {
+  "x": "Modifiable risk factors can be changed by treatment or lifestyle, such as high lipids and smoking; gender, age and family history cannot be changed.",
+  "xa": "عوامل الخطر القابلة للتعديل مثل ارتفاع الدهون والتدخين."
+ },
+ "11977": {
+  "x": "Chronic constipation causes urinary stasis and incomplete bladder emptying and keeps bowel bacteria near the urethra, raising the risk of recurrent UTI.",
+  "xa": "الإمساك المزمن يزيد خطر تكرار التهاب المسالك البولية."
+ },
+ "11979": {
+  "x": "Low glucose deprives the brain (confusion) and triggers adrenaline release (sweating, tremor); polyuria, dry skin and Kussmaul breathing point to hyperglycemia/DKA.",
+  "xa": "من علامات انخفاض السكر: التشوش والتعرق."
+ },
+ "11980": {
+  "x": "Condoms are cheap, need no prescription and are available in many sizes, shapes and textures, which can improve acceptance; they lower but do not eliminate STI risk.",
+  "xa": "الواقي الذكري متوفر بأشكال وأنواع مختلفة ولا يحتاج وصفة، لكنه لا يمنع كل الأمراض 100%."
+ },
+ "11982": {
+  "o": [
+   "Animal bite",
+   "Infection from a family member",
+   "Infection acquired in the hospital",
+   "Seasonal flu"
+  ],
+  "x": "A healthcare-acquired (nosocomial) infection is one the patient picks up while receiving care in a facility, not present on admission.",
+  "xa": "عدوى المستشفى (HAI) هي العدوى التي يكتسبها المريض أثناء تواجده في المستشفى."
+ },
+ "11983": {
+  "x": "Excess cortisol redistributes fat to the face (moon face) and upper back; Cushing causes weight gain and hypertension, not weight loss or low cortisol.",
+  "xa": "الوجه القمري (moon face) من علامات متلازمة كوشينغ."
+ },
+ "11987": {
+  "x": "Airflow obstruction and air trapping in COPD make dyspnea the hallmark symptom, often with increased (not decreased) secretions and a faster breathing rate.",
+  "xa": "ضيق التنفس (dyspnea) هو العرض الأساسي في مرض الانسداد الرئوي المزمن COPD."
+ },
+ "11988": {
+  "x": "Feedback is most effective when it is given regularly and promptly so staff can correct and improve their performance, rather than only once a year or occasionally.",
+  "xa": "التغذية الراجعة الفعالة تكون منتظمة ومستمرة عن أداء الممرض."
+ },
+ "11990": {
+  "q": "Which of the following is NOT a life-threatening cause of chest pain?",
+  "o": [
+   "Pulmonary embolism",
+   "MI (myocardial infarction)",
+   "Acute coronary syndrome",
+   "Costochondritis"
+  ],
+  "x": "Costochondritis is a benign inflammation of the rib cartilage; pulmonary embolism, MI and acute coronary syndrome are emergencies that can cause death.",
+  "xa": "التهاب الغضروف الضلعي (costochondritis) سبب غير خطير لألم الصدر."
+ },
+ "11993": {
+  "x": "Type 2 diabetes, linked to insulin resistance and obesity, accounts for about 90–95% of all diabetes cases.",
+  "xa": "النوع الثاني هو أكثر أنواع السكري انتشاراً."
+ },
+ "11994": {
+  "x": "Early ambulation activates the calf muscle pump and prevents venous stasis, the main cause of DVT; bed rest, immobility and fluid restriction increase the risk.",
+  "xa": "المشي المبكر أهم إجراء لمنع جلطة الساق (DVT)."
+ },
+ "11995": {
+  "x": "Antibody production reflects immune function and tells nothing about fluid status, whereas skin turgor, mucous membranes and urine output are used to assess dehydration.",
+  "xa": "إنتاج الأجسام المضادة لا علاقة له بتقييم الجفاف."
+ },
+ "11996": {
+  "o": [
+   "Used gloves",
+   "Gauze saturated with blood",
+   "Used needles",
+   "Paper towels"
+  ],
+  "x": "The yellow puncture-resistant sharps container is for needles and other sharps to prevent needlestick injuries and infection; soft contaminated waste goes in biohazard bags and paper towels in general waste.",
+  "xa": "الحاوية الصفراء الصلبة (Sharps container) للإبر والأدوات الحادة."
+ },
+ "12002": {
+  "q": "Which term does the nurse use to describe normal respiratory rate, rhythm and depth in a patient?",
+  "o": [
+   "Apnea",
+   "Eupnea",
+   "Bradypnea",
+   "Tachypnea"
+  ],
+  "x": "Eupnea means normal, effortless breathing with regular rate and depth; apnea is absent breathing, bradypnea slow and tachypnea fast breathing.",
+  "xa": "التنفس الطبيعي يسمى Eupnea."
+ },
+ "12005": {
+  "x": "The Weber test is done by placing a vibrating tuning fork on the midline of the skull to see whether sound lateralizes to one ear.",
+  "xa": "اختبار Weber يتم باستخدام الشوكة الرنانة (tuning fork)."
+ },
+ "12007": {
+  "x": "The thyroid actively takes up iodine, so radioactive iodine concentrates there and mainly affects the thyroid gland.",
+  "xa": "اليود المشع يؤثر بشكل رئيسي على الغدة الدرقية."
+ },
+ "12010": {
+  "x": "The cerebellum coordinates voluntary movement, posture and balance; the cerebrum handles thought and voluntary motor commands.",
+  "xa": "المخيخ (cerebellum) مسؤول عن التوازن والتناسق."
+ },
+ "12011": {
+  "x": "The cerebellum fine-tunes movement and maintains balance and posture, so cerebellar damage causes ataxia.",
+  "xa": "المخيخ (cerebellum) يتحكم في الحركة المتناسقة والتوازن."
+ },
+ "12012": {
+  "x": "Balance and coordination are cerebellar functions; the medulla controls breathing and heart rate and the hypothalamus controls hormones and temperature.",
+  "xa": "المخيخ (cerebellum) هو المسؤول عن التوازن والتناسق."
+ },
+ "12014": {
+  "o": [
+   "Cerebellum",
+   "Cerebrum",
+   "Brainstem",
+   "Medulla oblongata"
+  ],
+  "x": "The cerebellum coordinates movement and keeps balance; the medulla oblongata and brainstem regulate vital functions like breathing and heart rate.",
+  "xa": "المخيخ (cerebellum) مسؤول عن الحركة المتناسقة والتوازن."
+ },
+ "12017": {
+  "x": "LPNs can care for stable patients with predictable needs such as routine insulin; initial assessments and unstable or changing patients need an RN.",
+  "xa": "الممرض العملي (LPN) يُكلَّف بالمريض المستقر ذي الرعاية الروتينية."
+ },
+ "12018": {
+  "x": "Corticosteroids suppress the immune system, so the patient responds poorly to vaccines and live vaccines may even cause infection.",
+  "xa": "المريض على الكورتيزون (steroids) مناعته ضعيفة فهو الأكثر عرضة للعدوى بعد التطعيم."
+ },
+ "12019": {
+  "x": "A potassium of 7 mEq/L is severe hyperkalemia that can cause fatal arrhythmias; the other values are normal.",
+  "xa": "البوتاسيوم 7 خطير جداً على القلب ويحتاج تدخل فوري."
+ },
+ "12020": {
+  "x": "Diuretics, especially thiazides, cause sodium loss in the urine and commonly lead to hyponatremia; hyperaldosteronism, Cushing and corticosteroids retain sodium.",
+  "xa": "مدرات البول (diuretics) تسبب نقص الصوديوم."
+ },
+ "12021": {
+  "x": "The strong magnetic field of MRI can disrupt or move a cardiac pacemaker, so it is usually a contraindication unless the device is MRI-conditional.",
+  "xa": "مريض جهاز تنظيم القلب (pacemaker) لا يدخل جهاز الرنين المغناطيسي MRI."
+ },
+ "12023": {
+  "x": "Potassium 7.5 mEq/L is life-threatening hyperkalemia with risk of cardiac arrest, while 3.5 and sodium 140 are normal and mild fever is less urgent.",
+  "xa": "البوتاسيوم 7.5 حالة طارئة لها الأولوية."
+ },
+ "12024": {
+  "x": "Moon face from cortisol-related fat deposition is typical of Cushing syndrome; exophthalmos and goiter suggest hyperthyroidism and clubbing chronic hypoxia.",
+  "xa": "الوجه القمري (moon face) علامة مميزة لكوشينغ."
+ },
+ "12025": {
+  "x": "Charting each intervention right after doing it keeps records accurate and timely; documenting in advance, late, or by someone else causes errors and is unsafe.",
+  "xa": "وثّق كل إجراء مباشرة بعد تنفيذه."
+ },
+ "12026": {
+  "x": "Each user must keep personal login credentials private; sharing them breaches confidentiality and makes entries untraceable.",
+  "xa": "مشاركة اسم المستخدم وكلمة المرور مخالفة لأمن السجل الإلكتروني (EHR)."
+ },
+ "12027": {
+  "x": "The liver lies mainly under the right diaphragm, so most of it is in the right upper quadrant.",
+  "xa": "الكبد يقع في الربع العلوي الأيمن من البطن."
+ },
+ "12028": {
+  "x": "Diuretics remove excess fluid and sodium through the kidneys, reducing edema; extra IV fluids or salt worsen it.",
+  "xa": "مدرات البول (diuretics) تقلل الوذمة (edema)."
+ },
+ "12029": {
+  "x": "Deep tendon reflexes such as the patellar reflex are routinely tested to evaluate the reflex arc of peripheral nerves and spinal cord.",
+  "xa": "المنعكسات الوترية العميقة (deep tendon reflex) تقيّم وظيفة الأعصاب."
+ },
+ "12031": {
+  "x": "A near-miss report documents an error caught before it reached the patient so the system can be fixed before harm occurs.",
+  "xa": "الخطأ الذي لم يصل للمريض يُبلَّغ عنه بتقرير near-miss."
+ },
+ "12032": {
+  "x": "Otic refers to the ear (otic drops); ophthalmic is eye, nasal is nose and topical is skin.",
+  "xa": "كلمة Otic تعني الأذن."
+ },
+ "12033": {
+  "x": "For a high-risk (e.g. confused or sedated) patient, raising side rails with the bed low helps prevent falls; leaving the patient alone in the dark increases risk.",
+  "xa": "رفع حواجز السرير للمريض عالي الخطورة لمنع السقوط."
+ },
+ "12034": {
+  "o": [
+   "0–2",
+   "3–4",
+   "5–6",
+   "7 or more"
+  ],
+  "x": "In early warning scores such as NEWS, a higher total means worse deterioration, and a score of 7 or more triggers an emergency response.",
+  "xa": "في مقياس الإنذار المبكر (NEWS) الدرجة 7 أو أكثر تحتاج تدخل فوري."
+ },
+ "12035": {
+  "o": [
+   "Patient/Population/Problem, Intervention, Comparison, Outcome",
+   "Purpose, Implementation, Cost, Outcome",
+   "Plan, Intervention, Control, Observation",
+   "Patient, Issue, Comparison, Outcome"
+  ],
+  "x": "PICO stands for Patient/Population/Problem, Intervention, Comparison and Outcome and is used to build a focused clinical question.",
+  "xa": "PICO = المريض/الفئة، التدخل، المقارنة، النتيجة."
+ },
+ "12036": {
+  "x": "Brudzinski's sign (neck flexion causes hip and knee flexion) shows meningeal irritation; Babinski is upper motor neuron, Homan's DVT and Chvostek's hypocalcemia.",
+  "xa": "علامة Brudzinski تدل على تهيج السحايا."
+ },
+ "12037": {
+  "o": [
+   "Systemic hypertension",
+   "Weak pulse",
+   "Ascites",
+   "Bradycardia"
+  ],
+  "x": "Raised pressure in the portal vein pushes fluid into the peritoneal cavity, causing ascites, along with varices and splenomegaly.",
+  "xa": "الاستسقاء (ascites) علامة على ارتفاع ضغط الوريد البابي."
+ },
+ "12038": {
+  "o": [
+   "Homan's sign",
+   "Brudzinski's sign",
+   "Babinski reflex",
+   "Romberg test"
+  ],
+  "x": "Brudzinski's sign is a classic indicator of meningeal irritation in meningitis; Homan's relates to DVT, Babinski to upper motor neuron lesions and Romberg to balance.",
+  "xa": "علامة Brudzinski من أهم علامات التهاب السحايا."
+ },
+ "12039": {
+  "x": "Koplik spots, tiny white spots on the buccal mucosa, appear before the measles rash and are diagnostic; strawberry tongue suggests scarlet fever and mixed-stage vesicles chickenpox.",
+  "xa": "بقع كوبلك (Koplik spots) في الفم تظهر قبل طفح الحصبة."
+ },
+ "12041": {
+  "x": "Pain on internal rotation of the flexed right hip is the obturator sign, showing an inflamed appendix touching the obturator muscle; the psoas sign uses hip extension.",
+  "xa": "ألم عند تدوير الورك للداخل وهو مثني = علامة Obturator في الزائدة."
+ },
+ "12042": {
+  "x": "Brudzinski's sign is used to detect meningeal irritation; Babinski tests motor pathways, Romberg balance and Ortolani infant hip dislocation.",
+  "xa": "علامة Brudzinski تُستخدم لتقييم تهيج السحايا."
+ },
+ "12044": {
+  "x": "The vastus lateralis is the best developed muscle in infants and away from major nerves, so it is the preferred IM site; the deltoid is too small and dorsogluteal risks sciatic injury.",
+  "xa": "العضلة الجانبية للفخذ (vastus lateralis) هي مكان حقن الرضع."
+ },
+ "12045": {
+  "x": "Collaboration means professionals from different disciplines share input and work together toward common patient goals.",
+  "xa": "التعاون هو عمل الفريق متعدد التخصصات معاً لرعاية المريض."
+ },
+ "12046": {
+  "x": "Impetigo, a superficial bacterial skin infection, produces honey-colored crusts; silvery scales suggest psoriasis and a ring with central clearing ringworm.",
+  "xa": "القوباء (impetigo) تتميز بقشور بلون العسل."
+ },
+ "12047": {
+  "x": "Psoriasis causes well-defined red plaques covered with silvery scales due to rapid skin cell turnover.",
+  "xa": "الصدفية (psoriasis) تتميز بقشور فضية."
+ },
+ "12048": {
+  "x": "Stage 1 NREM is the first, lightest stage of sleep, the transition between wakefulness and sleep.",
+  "xa": "المرحلة الأولى (Stage 1) هي بداية النوم وأخفه."
+ },
+ "12049": {
+  "o": [
+   "3% saline",
+   "0.9% saline",
+   "0.45% saline",
+   "D5W"
+  ],
+  "x": "3% saline has a higher concentration than plasma and pulls water out of cells, so it is hypertonic; 0.9% is isotonic, 0.45% hypotonic, and D5W acts hypotonic once glucose is metabolized.",
+  "xa": "محلول الملح 3% محلول عالي التركيز (hypertonic)."
+ },
+ "12050": {
+  "x": "The normal umbilical cord has two arteries carrying deoxygenated blood to the placenta and one vein carrying oxygenated blood to the fetus.",
+  "xa": "الحبل السري فيه شريانان ووريد واحد."
+ },
+ "12051": {
+  "x": "Incident reporting records unexpected events so causes can be analyzed and patient safety improved; it is not meant to punish staff.",
+  "xa": "تقرير الحوادث هدفه تحسين سلامة المريض وليس العقاب."
+ },
+ "12052": {
+  "x": "The cord stump usually falls off in about 10–14 days (up to 3 weeks), so saying 3–7 days needs correction; the other statements show correct care.",
+  "xa": "الحبل السري يسقط عادة خلال 10-14 يوم وليس 3-7 أيام."
+ },
+ "12053": {
+  "x": "The cord should be kept clean and dry to promote drying and prevent infection; soaking it in water delays separation and needs correction.",
+  "xa": "لا يُنقع الحبل السري في الماء، بل يُحافظ عليه نظيفاً وجافاً."
+ },
+ "12054": {
+  "a": 1,
+  "x": "Tea contains tannins that bind iron and reduce its absorption, so taking iron with tea is incorrect; iron is best taken on an empty stomach with vitamin C or orange juice.",
+  "xa": "لا تؤخذ حبوب الحديد مع الشاي لأنه يقلل امتصاصها."
+ },
+ "12055": {
+  "x": "Double-checking (independent verification) catches mistakes before they reach the patient, especially with high-alert medications.",
+  "xa": "نظام التحقق المزدوج (double-check) يقلل الأخطاء الطبية."
+ },
+ "12057": {
+  "x": "Only experimental designs manipulate the independent variable with control and randomization, allowing cause-and-effect conclusions; correlational studies show association only.",
+  "xa": "الدراسة التجريبية (experimental) تثبت العلاقة السببية."
+ },
+ "12058": {
+  "x": "Randomized controlled trials minimize bias through randomization and control groups, giving the highest level of single-study evidence for interventions; expert opinion is the lowest.",
+  "xa": "التجربة العشوائية المضبوطة (RCT) أعلى مستوى دليل للتدخلات."
+ },
+ "12059": {
+  "x": "Among the listed designs, the randomized controlled trial gives the strongest evidence because randomization reduces bias and confounding.",
+  "xa": "الـ RCT يعطي أقوى دليل بين هذه الدراسات."
+ },
+ "12060": {
+  "a": 1,
+  "x": "Vitamin C converts dietary iron to the more absorbable ferrous form, so iron is the supplement best paired with vitamin C.",
+  "xa": "فيتامين C يُؤخذ مع الحديد لزيادة امتصاصه."
+ },
+ "12061": {
+  "x": "Vitamin C enhances iron absorption by keeping it in the ferrous state, while calcium decreases iron absorption.",
+  "xa": "فيتامين C يزيد امتصاص الحديد، والكالسيوم يقلله."
+ },
+ "12062": {
+  "x": "High magnesium depresses the nervous system and neuromuscular junction, causing hyporeflexia, bradycardia and respiratory depression.",
+  "xa": "ارتفاع المغنيسيوم يسبب هبوط التنفس وضعف المنعكسات."
+ },
+ "12063": {
+  "x": "MS demyelinates central nerves, and optic neuritis with blurred or double vision is a common early symptom.",
+  "xa": "مشاكل النظر (رؤية مزدوجة أو ضبابية) شائعة في التصلب المتعدد MS."
+ },
+ "12064": {
+  "x": "Crohn's disease causes transmural inflammation and malabsorption, leading to abdominal pain (often right lower quadrant), diarrhea and weight loss; bloody diarrhea is more typical of ulcerative colitis.",
+  "xa": "داء كرون يسبب ألم البطن ونقص الوزن."
+ },
+ "12065": {
+  "x": "Raised intraocular pressure in glaucoma damages the optic nerve and gradually causes loss of peripheral vision (tunnel vision).",
+  "xa": "الجلوكوما تسبب فقدان الرؤية الجانبية (peripheral vision)."
+ },
+ "12066": {
+  "x": "A clot blocking the pulmonary artery causes sudden dyspnea, chest pain and tachycardia, not bradycardia.",
+  "xa": "ضيق التنفس المفاجئ أشهر عرض للجلطة الرئوية."
+ },
+ "12067": {
+  "x": "Lack of ADH in diabetes insipidus stops water reabsorption, producing large volumes of dilute urine with low specific gravity and thirst.",
+  "xa": "السكري الكاذب (DI) يسبب كثرة التبول مع بول مخفف جداً."
+ },
+ "12068": {
+  "x": "Excess thyroid hormone raises metabolism, causing heat intolerance, tachycardia and weight loss; the other options fit hypothyroidism.",
+  "xa": "فرط الغدة الدرقية يسبب عدم تحمل الحرارة وتسارع القلب."
+ },
+ "12069": {
+  "x": "Hypoglycemia triggers a sympathetic response producing cool, clammy, sweaty skin; hot dry skin, polyuria and Kussmaul respirations indicate hyperglycemia.",
+  "xa": "انخفاض السكر يسبب جلد بارد ورطب (cool, clammy)."
+ },
+ "12070": {
+  "o": [
+   "SOAP",
+   "SBAR",
+   "OVR (Occurrence Variance Report)",
+   "ABC"
+  ],
+  "x": "Hospitals (including in Saudi Arabia) use the Occurrence Variance Report (OVR) system to report incidents; SOAP is a charting format and SBAR a communication tool.",
+  "xa": "نظام الإبلاغ عن الحوادث في المستشفيات هو OVR."
+ },
+ "12071": {
+  "x": "Measuring vital signs on stable patients is a routine task that can be delegated to assistive personnel; medications, teaching and care planning require a licensed nurse.",
+  "xa": "قياس العلامات الحيوية مهمة يمكن تفويضها لمساعد التمريض."
+ },
+ "12072": {
+  "o": [
+   "45-degree angle",
+   "Massage vigorously",
+   "Use Z-track technique",
+   "Inject slowly without stability"
+  ],
+  "x": "The Z-track technique seals the medication in the muscle and prevents leakage into tissue; IM injections are given at 90 degrees and the site is not massaged.",
+  "xa": "طريقة Z-track هي الطريقة الصحيحة للحقن العضلي."
+ },
+ "12073": {
+  "x": "Z-track displaces the skin before injection so the needle track is sealed afterward, preventing medication leakage and tissue irritation, making it the recommended safe IM method.",
+  "xa": "طريقة Z-track هي الأكثر أماناً في الحقن العضلي."
+ },
+ "12074": {
+  "x": "In WHO terminology, a disability is a restriction or lack of ability to perform an activity normally, resulting from an impairment.",
+  "xa": "الإعاقة (disability) هي عدم القدرة على أداء نشاط بشكل طبيعي."
+ },
+ "12075": {
+  "x": "Hemoglobin electrophoresis identifies HbS and its amount, confirming sickle cell disease and distinguishing it from trait; Sickledex is only a screening test.",
+  "xa": "الفصل الكهربائي للهيموجلوبين (Hb electrophoresis) يؤكد تشخيص الأنيميا المنجلية."
+ },
+ "12076": {
+  "x": "Visual evoked potential records the brain's electrical response to visual stimuli and evaluates optic nerve conduction; Snellen tests acuity and tonometry eye pressure.",
+  "xa": "اختبار VEP يقيس وظيفة العصب البصري."
+ },
+ "12077": {
+  "x": "PCR detects viral RNA within days of infection, before antibodies appear, so it is best in early (window period) HIV infection; ELISA and Western blot depend on antibodies.",
+  "xa": "تحليل PCR يكشف الإيدز (HIV) في المرحلة المبكرة."
+ },
+ "12078": {
+  "x": "Hemoglobin electrophoresis is the standard test to diagnose sickle cell disease by identifying abnormal hemoglobin S.",
+  "xa": "تشخيص الأنيميا المنجلية يتم بالفصل الكهربائي للهيموجلوبين."
+ }
+}

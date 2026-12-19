@@ -1,0 +1,397 @@
+{
+ "11874": {
+  "x": "Vegetables and green salad are plant foods rich in fiber; eggs, cheese, and refined white bread contain little or no fiber.",
+  "xa": "الخضار والسلطة الخضراء غنية بالألياف (fiber)."
+ },
+ "11875": {
+  "x": "CHF patients need a low-sodium diet; a plain boiled egg is low in salt, while pickles, processed cheese, and salted snacks are high in sodium and worsen fluid retention.",
+  "xa": "مريض فشل القلب (CHF) يحتاج أكل قليل الملح، والبيض المسلوق مناسب."
+ },
+ "11876": {
+  "x": "Lentils (legumes) are a rich plant protein source for vegetarians; rice, bread, and apples are mainly carbohydrates.",
+  "xa": "العدس (legumes) أفضل مصدر بروتين للنباتي."
+ },
+ "11877": {
+  "x": "Cod liver oil is one of the richest natural sources of vitamin D; oranges, spinach, and whole grains provide little vitamin D.",
+  "xa": "زيت كبد الحوت (cod liver oil) غني جداً بفيتامين D."
+ },
+ "11880": {
+  "o": [
+   "Fish and egg yolk",
+   "Fruits and vegetables",
+   "Bread and pasta",
+   "Cheese and yogurt"
+  ],
+  "x": "Fatty fish and egg yolk naturally contain vitamin D; fruits, vegetables, bread, and pasta are poor sources.",
+  "xa": "السمك وصفار البيض من مصادر فيتامين D."
+ },
+ "11881": {
+  "x": "Figs and oats are high in fiber and promote bowel movements; white rice, cheese, and white bread tend to be constipating.",
+  "xa": "التين والشوفان مليّنة لأنها غنية بالألياف."
+ },
+ "11882": {
+  "x": "Daily foot inspection detects cuts, blisters, or infection early in diabetics with neuropathy; walking barefoot, lotion between toes, and hot soaks increase injury and infection risk.",
+  "xa": "مريض السكري يفحص قدميه يومياً، وما يمشي حافي ولا يحط كريم بين الأصابع."
+ },
+ "11883": {
+  "x": "MAP = DBP + 1/3 (SBP − DBP), because the heart spends about two-thirds of the cycle in diastole; SBP − DBP is the pulse pressure.",
+  "xa": "معادلة MAP = الانبساطي + ثلث (الانقباضي − الانبساطي)."
+ },
+ "11884": {
+  "x": "Cowper's (bulbourethral) glands lie beside the male urethra and secrete a clear lubricating fluid into it; Bartholin glands lubricate the vaginal opening rather than the urethra.",
+  "xa": "غدد Cowper بجانب الإحليل (urethra) وتفرز سائلاً مرطباً."
+ },
+ "11886": {
+  "x": "In TEF, feeding enters the airway, causing the classic coughing, choking, and cyanosis during feeds, often with excessive drooling.",
+  "xa": "علامات TEF: كحة واختناق وزرقة (cyanosis) أثناء الرضاعة."
+ },
+ "11888": {
+  "x": "Avian influenza H5N1 is considered the greatest threat because of its very high mortality in humans and pandemic potential.",
+  "xa": "إنفلونزا الطيور H5N1 أخطر سلالة على الإنسان."
+ },
+ "11889": {
+  "x": "Current guidance is dry cord care: keep the stump clean, dry, and exposed to air with the diaper folded below it; routine alcohol, ointments, or tight covering are not recommended.",
+  "xa": "الحبل السري يبقى نظيف وناشف (clean and dry)."
+ },
+ "11890": {
+  "x": "Caffeine is a bladder irritant and diuretic, and evening fluids cause nocturia, so avoiding caffeine and limiting fluids before bed reduces frequency; severe fluid restriction causes dehydration and concentrated urine.",
+  "xa": "لتقليل كثرة التبول: قلل الكافيين والسوائل قبل النوم."
+ },
+ "11891": {
+  "x": "Hyperthyroidism increases metabolism and causes weight loss, so a high-calorie, high-protein diet is needed; patients prefer a cool environment and should avoid caffeine and thyroid hormone.",
+  "xa": "مريض فرط الغدة (hyperthyroidism) يحتاج أكل عالي السعرات والبروتين."
+ },
+ "11892": {
+  "x": "Daily foot inspection prevents unnoticed injuries in diabetic neuropathy; warm compresses risk burns, eye exams should be yearly, and extra insulin for sweets is unsafe.",
+  "xa": "أهم تعليمات السكري: افحص قدميك يومياً."
+ },
+ "11893": {
+  "x": "Pursed-lip breathing slows exhalation, keeps airways open, and reduces air trapping in COPD; high-flow oxygen can suppress the hypoxic drive and lying flat worsens breathing.",
+  "xa": "مريض COPD يتعلم التنفس بشفاه مزمومة (pursed-lip breathing)."
+ },
+ "11894": {
+  "o": [
+   "Stop the medication if symptoms improve",
+   "Complete the full prescribed course, even if symptoms improve",
+   "Take with antacids",
+   "Avoid fluids"
+  ],
+  "x": "Antibiotics such as azithromycin must be taken for the full course to eradicate infection and prevent resistance; antacids containing aluminum or magnesium reduce its absorption.",
+  "xa": "المضاد الحيوي (azithromycin) يُكمل كامل المدة حتى لو تحسن المريض."
+ },
+ "11895": {
+  "o": [
+   "Following hospital protocols strictly",
+   "Involving the patient in decisions about their care",
+   "Completing tasks efficiently",
+   "Documenting care thoroughly"
+  ],
+  "x": "Patient-centered care respects the patient's preferences and values by involving them in care decisions; the other options are task- or system-focused.",
+  "xa": "الرعاية المتمحورة حول المريض تعني إشراكه في قرارات علاجه."
+ },
+ "11896": {
+  "x": "A warm, non-caffeinated drink such as milk promotes relaxation before sleep; caffeine, vigorous evening exercise, and screen time disturb sleep.",
+  "xa": "الحليب الدافئ قبل النوم يساعد على النوم، والكافيين والشاشات تمنعه."
+ },
+ "11897": {
+  "x": "Dengue is spread by Aedes mosquitoes, so eliminating breeding sites and preventing bites is the main control measure; antibiotics do not treat this virus.",
+  "xa": "الضنك (dengue) ينتقل بالبعوض، فالوقاية بمكافحة البعوض."
+ },
+ "11900": {
+  "x": "Compassion (caring) is a core professional nursing value; knowledge, skill, and speed are competencies rather than values.",
+  "xa": "الرحمة والتعاطف (compassion) من القيم الأساسية للتمريض."
+ },
+ "11901": {
+  "x": "DVT is managed with anticoagulants and compression to prevent clot extension and embolism; the leg must never be massaged because it can dislodge the clot.",
+  "xa": "علاج DVT: مميعات وضغط (compression)، وممنوع تدليك الرجل."
+ },
+ "11902": {
+  "x": "Severe diarrhea causes fluid loss, so signs of dehydration such as dry mucous membranes, poor skin turgor, and low urine output are the priority to assess.",
+  "xa": "أهم شيء في الإسهال الشديد علامات الجفاف (dehydration)."
+ },
+ "11903": {
+  "x": "Nephritic syndrome is marked by hematuria (cola-colored urine), oliguria, hypertension, and edema; polyuria and clear urine are not features.",
+  "xa": "المتلازمة الكلوية الالتهابية (nephritic) علامتها دم في البول (hematuria)."
+ },
+ "11904": {
+  "x": "A 5-year development plan is long-term strategic planning, such as opening new departments; shift schedules, supplies, and daily assignments are short-term operational plans.",
+  "xa": "الخطة طويلة المدى (5 سنوات) مثل فتح أقسام جديدة."
+ },
+ "11906": {
+  "x": "Among these options, auscultating equal bilateral breath sounds (and no sounds over the epigastrium) is the bedside check; end-tidal CO2 and chest X-ray give definitive confirmation.",
+  "xa": "نتأكد من مكان أنبوب التنفس (ETT) بسماع أصوات التنفس على الجهتين."
+ },
+ "11908": {
+  "q": "Which lab value is low in hepatic dysfunction?",
+  "x": "The liver makes albumin, so it falls in liver dysfunction; ALT, AST, and bilirubin rise.",
+  "xa": "الألبومين (albumin) ينخفض في أمراض الكبد، والإنزيمات والبيليروبين ترتفع."
+ },
+ "11909": {
+  "x": "Gentamicin is nephrotoxic (and ototoxic), so BUN and creatinine must be monitored along with drug levels.",
+  "xa": "الجنتاميسين (gentamicin) يضر الكلى، فنراقب BUN و creatinine."
+ },
+ "11910": {
+  "o": [
+   "High T4 and T3, low TSH",
+   "Low T4 and T3, high TSH",
+   "Normal T4, T3, and TSH",
+   "High T4 and T3, high TSH"
+  ],
+  "x": "In primary hypothyroidism the thyroid makes little T3/T4, so the pituitary raises TSH in response.",
+  "xa": "قصور الغدة (hypothyroidism): T3 و T4 منخفضة و TSH مرتفع."
+ },
+ "11911": {
+  "o": [
+   "D-dimer 0.3",
+   "CRP 0.3",
+   "Prolonged aPTT",
+   "Normal CBC"
+  ],
+  "x": "A prolonged aPTT means blood takes longer to clot, pointing to a clotting factor problem or anticoagulant effect; the other values are normal.",
+  "xa": "إطالة aPTT تدل على مشكلة في تجلط الدم."
+ },
+ "11912": {
+  "x": "Failing kidneys cannot excrete potassium, so rising serum potassium indicates kidney dysfunction; normal creatinine and sodium do not.",
+  "xa": "ارتفاع البوتاسيوم (hyperkalemia) يدل على ضعف الكلى."
+ },
+ "11913": {
+  "x": "Infection stimulates the bone marrow to release more white blood cells, so an elevated WBC count (leukocytosis) is typical.",
+  "xa": "ارتفاع كريات الدم البيضاء (WBC) يدل على عدوى."
+ },
+ "11914": {
+  "x": "Hypothyroidism shows low T3/T4 with a compensatory high TSH; the reverse pattern indicates hyperthyroidism.",
+  "xa": "قصور الغدة: T3/T4 منخفضة و TSH مرتفع."
+ },
+ "11915": {
+  "x": "Loop diuretics like furosemide cause significant potassium loss, so potassium is the key lab to monitor to prevent dysrhythmias.",
+  "xa": "مدرات البول (loop diuretics) مثل Lasix تسبب نقص البوتاسيوم."
+ },
+ "11917": {
+  "x": "Primary hypothyroidism produces a high TSH with a low T4 because the pituitary tries to stimulate an underactive gland.",
+  "xa": "قصور الغدة: TSH مرتفع و T4 منخفض."
+ },
+ "11918": {
+  "x": "Beta-thalassemia trait causes mild microcytic anemia (low MCV) with raised HbA2 and normal iron/ferritin, distinguishing it from iron deficiency; transfusions are needed only in thalassemia major.",
+  "xa": "حامل الثلاسيميا بيتا: MCV منخفض و HbA2 مرتفع والحديد طبيعي."
+ },
+ "11919": {
+  "a": 1,
+  "x": "Hypothyroidism is shown by decreased T3 and T4 with increased TSH as the pituitary tries to stimulate the gland.",
+  "xa": "قصور الغدة: ↓T3 و ↓T4 و ↑TSH."
+ },
+ "11920": {
+  "x": "A lactate of 18 mmol/L is critically high (normal under 2), indicating severe tissue hypoperfusion or shock, and must be reported at once; the other values are normal.",
+  "xa": "اللاكتات 18 (lactate) مرتفع جداً ويُبلغ للطبيب فوراً."
+ },
+ "11921": {
+  "x": "Decreased T3/T4 with elevated TSH is the classic pattern of primary hypothyroidism.",
+  "xa": "قصور الغدة: T3 و T4 منخفضة و TSH مرتفع."
+ },
+ "11922": {
+  "x": "Troponin is the most sensitive and specific cardiac marker for myocardial injury and is the standard test for diagnosing MI.",
+  "xa": "التروبونين (troponin) أهم تحليل لتشخيص الجلطة القلبية."
+ },
+ "11923": {
+  "x": "HbA1c reflects glucose attached to hemoglobin over the red cell lifespan, showing average control over 2–3 months; the other tests show a single moment.",
+  "xa": "تحليل HbA1c يبين معدل السكر خلال 2–3 شهور."
+ },
+ "11924": {
+  "x": "Dehydration concentrates the blood, so hematocrit (and BUN, sodium) rise; a low hematocrit suggests overhydration or anemia.",
+  "xa": "ارتفاع الهيماتوكريت (hematocrit) يدل على الجفاف."
+ },
+ "11925": {
+  "x": "A prolonged PT is abnormal and indicates impaired clotting; D-dimer 0.3, CRP 0.3, and aPTT around 24–35 seconds are within normal limits.",
+  "xa": "إطالة PT قيمة غير طبيعية تدل على مشكلة تجلط."
+ },
+ "11926": {
+  "x": "Potassium has the greatest effect on cardiac conduction; both high and low levels can cause life-threatening dysrhythmias.",
+  "xa": "البوتاسيوم (potassium) أهم إلكتروليت لمريض القلب."
+ },
+ "11927": {
+  "o": [
+   "Platelets",
+   "White Blood Cells (WBCs)",
+   "Hemoglobin",
+   "Serum Albumin"
+  ],
+  "x": "White blood cells are the body's defense cells, so the WBC count and differential reflect immune function.",
+  "xa": "كريات الدم البيضاء (WBCs) تقيس المناعة."
+ },
+ "11929": {
+  "x": "Asthma narrows the bronchi, producing a high-pitched whistling wheeze, mostly on expiration.",
+  "xa": "الصفير (wheezing) علامة الربو (asthma)."
+ },
+ "11930": {
+  "x": "Wheezing signals narrowing of the airway (bronchospasm), an airway problem that takes priority because it can progress to obstruction and respiratory failure.",
+  "xa": "الصفير (wheezing) يدل على تضيق مجرى الهواء وهو أولوية."
+ },
+ "11931": {
+  "a": 2,
+  "x": "Flexing the right hip and knee (or drawing the knees up) relaxes the abdominal and psoas muscles and eases appendicitis pain; walking and straining worsen it.",
+  "xa": "ثني الركبة اليمنى أو ضم الركب للصدر يخفف ألم الزائدة (appendicitis)."
+ },
+ "11932": {
+  "x": "Green salad provides vegetable fiber, while steak, shrimp, chicken, and milk contain no fiber.",
+  "xa": "السلطة الخضراء تعطي ألياف، واللحوم والحليب ما فيها ألياف."
+ },
+ "11933": {
+  "x": "Green vegetables supply fiber, making this meal highest in fiber; fried chicken with white rice, meat with potatoes, and cheese sandwiches are low in fiber.",
+  "xa": "الوجبة مع الخضار الخضراء أعلى في الألياف."
+ },
+ "11934": {
+  "x": "Grilled fish, vegetables, and whole grains are low in saturated fat and rich in fiber and omega-3, which help lower cholesterol; fried foods, red meat, butter, and egg yolks raise it.",
+  "xa": "مريض الكوليسترول: سمك مشوي وخضار وخبز أسمر."
+ },
+ "11935": {
+  "o": [
+   "Air mattress (pressure-relieving surface)",
+   "Keep skin dry",
+   "Massage the bony prominences",
+   "Use a donut-shaped cushion"
+  ],
+  "x": "A pressure-relieving air mattress redistributes pressure over bony areas (along with turning every 2 hours); massaging bony prominences and donut cushions damage tissue and reduce blood flow.",
+  "xa": "المرتبة الهوائية (air mattress) تخفف الضغط وتمنع قرح الفراش."
+ },
+ "11936": {
+  "x": "Excess cortisol in Cushing syndrome raises blood glucose by promoting gluconeogenesis and insulin resistance, causing hyperglycemia.",
+  "xa": "كوشينغ (Cushing) يسبب ارتفاع السكر (hyperglycemia)."
+ },
+ "11937": {
+  "x": "SBAR (Situation, Background, Assessment, Recommendation) gives a structured, standardized handover that reduces missed information and errors.",
+  "xa": "التسليم الفعال بين الممرضين يكون بطريقة SBAR."
+ },
+ "11938": {
+  "q": "Which method is more effective in removing visible dirt?",
+  "x": "Visibly soiled hands need washing with soap and water, which physically removes dirt; alcohol hand rub does not clean visible soil.",
+  "xa": "إذا اليد متسخة بشكل واضح نغسلها بالماء والصابون."
+ },
+ "11939": {
+  "x": "The vastus lateralis is the preferred IM site in infants because it is well developed and away from major nerves and vessels; the deltoid is too small and the gluteal site risks sciatic injury.",
+  "xa": "إبرة العضل للرضيع تكون في الفخذ (vastus lateralis)."
+ },
+ "11940": {
+  "q": "Which finding indicates systemic infection?",
+  "x": "Fever reflects a whole-body inflammatory response, so it indicates systemic infection; redness, pain, and swelling are local signs.",
+  "xa": "الحرارة (fever) علامة عدوى عامة، والاحمرار والتورم علامات موضعية."
+ },
+ "11941": {
+  "x": "The sciatic nerve runs through the buttock, so gluteal injections must avoid it; the ventrogluteal site is preferred because it is far from the nerve.",
+  "xa": "في إبر العضل بالأرداف نتجنب العصب الوركي (sciatic nerve)."
+ },
+ "11942": {
+  "x": "Lotions and ointments can cause burns under phototherapy lights, so the skin is kept clean and dry; as much skin as possible is exposed while the eyes and genitals are covered.",
+  "xa": "أثناء العلاج الضوئي (phototherapy) لا نحط كريمات، والجلد يبقى نظيف وناشف."
+ },
+ "11943": {
+  "x": "With a violent patient, the nurse keeps a safe distance and a clear exit route for safety; standing face-on, touching, or arguing can escalate aggression.",
+  "xa": "مع المريض العنيف: حافظ على مسافة آمنة وطريق خروج."
+ },
+ "11944": {
+  "x": "Strict hand hygiene is the most important way to protect a neutropenic patient from infection; fresh flowers/fruits, shared rooms, and live vaccines increase risk.",
+  "xa": "مريض نقص المناعة (neutropenia) أهم شيء له غسل اليدين."
+ },
+ "11945": {
+  "x": "Florence Nightingale's environmental theory held that fresh air, light, cleanliness, and quiet help the body heal.",
+  "xa": "نظرية البيئة (environment) لفلورنس نايتنجيل."
+ },
+ "11946": {
+  "x": "Vitamin B12 is found almost only in animal foods, so vegetarians, especially vegans, are at risk of deficiency.",
+  "xa": "النباتيون معرضون لنقص فيتامين B12."
+ },
+ "11948": {
+  "x": "Antidepressant classes include SSRIs, SNRIs, TCAs, and MAOIs; the other options list cardiac drugs, sedatives/antipsychotics, and antibiotics.",
+  "xa": "أنواع مضادات الاكتئاب: SSRIs و SNRIs و TCAs و MAOIs."
+ },
+ "11951": {
+  "x": "ARDS results from increased permeability of the alveolar-capillary membrane, letting fluid flood the alveoli and decreasing lung compliance.",
+  "xa": "في ARDS تزيد نفاذية الأغشية في الرئة فيدخل السائل للحويصلات."
+ },
+ "11952": {
+  "x": "A safety culture encourages open reporting of all errors without blame so systems can be improved; punishment and blame discourage reporting.",
+  "xa": "ثقافة السلامة تعني الإبلاغ عن كل الأخطاء بدون لوم."
+ },
+ "11953": {
+  "x": "Recognizing warning signs such as sudden weight gain, worsening dyspnea, and edema lets the CHF patient seek help early and avoid decompensation; restricting potassium is not routinely advised.",
+  "xa": "أهم تعليمات خروج مريض CHF: معرفة العلامات اللي تحتاج مراجعة فورية."
+ },
+ "11955": {
+  "a": 1,
+  "o": [
+   "Chloride",
+   "Sodium",
+   "Calcium",
+   "Magnesium"
+  ],
+  "x": "Low sodium (hyponatremia) commonly causes nausea, vomiting, general weakness, and confusion as water shifts into cells.",
+  "xa": "نقص الصوديوم (hyponatremia) يسبب ترجيع وضعف عام."
+ },
+ "11956": {
+  "x": "Dyspnea at rest with SpO2 of 85% shows worsening hypoxemia, signalling complications such as respiratory failure or effusion; productive cough, mild fever, and fatigue are expected in pneumonia.",
+  "xa": "ضيق التنفس مع تشبع أكسجين 85% علامة مضاعفات في الالتهاب الرئوي."
+ },
+ "11957": {
+  "q": "Which of the following foods is rich in potassium?",
+  "o": [
+   "Broccoli, tomatoes, strawberries, potatoes",
+   "Tofu",
+   "Butter",
+   "Milk"
+  ],
+  "x": "Fruits and vegetables like broccoli, tomatoes, strawberries, and potatoes are rich in potassium; butter has almost none.",
+  "xa": "الخضار والفواكه مثل البطاطس والطماطم غنية بالبوتاسيوم."
+ },
+ "11958": {
+  "q": "Which of the following foods should the cancer patient avoid?",
+  "o": [
+   "Fatty food",
+   "High sodium food",
+   "Fiber food",
+   "Bran products containing food"
+  ],
+  "x": "Fatty, greasy foods are hard to digest and worsen nausea in cancer patients receiving treatment, so they are best avoided.",
+  "xa": "مريض السرطان يتجنب الأكل الدسم (fatty food) لأنه يزيد الغثيان."
+ },
+ "11959": {
+  "x": "Bananas are a well-known high-potassium food; apples, rice, and bread contain relatively little.",
+  "xa": "الموز غني بالبوتاسيوم."
+ },
+ "11960": {
+  "x": "Lentils contain much more protein than rice, apples, or lettuce.",
+  "xa": "العدس أعلى في البروتين."
+ },
+ "11962": {
+  "o": [
+   "External cephalic version",
+   "Rectal examination",
+   "Magnesium sulfate for eclampsia",
+   "Antenatal corticosteroids for preterm birth"
+  ],
+  "x": "Routine rectal examination has little research support, whereas ECV, magnesium sulfate for eclampsia, and antenatal steroids are backed by strong trial evidence.",
+  "xa": "الفحص الشرجي الروتيني أضعف دليل علمي (evidence)."
+ },
+ "11963": {
+  "x": "Joining a support group shows active, healthy coping; avoidance, refusing treatment, and hopelessness indicate ineffective coping.",
+  "xa": "الانضمام لمجموعة دعم علامة تكيف جيد (coping)."
+ },
+ "11966": {
+  "x": "Excess cortisol causes sodium and water retention, leading to hypertension, along with hyperglycemia, moon face, and central obesity.",
+  "xa": "كوشينغ (Cushing) يسبب ارتفاع ضغط الدم (hypertension)."
+ },
+ "11967": {
+  "a": 1,
+  "x": "Pulling or tugging at the affected ear is the classic sign of ear pain in a child with acute otitis media, often with fever and irritability.",
+  "xa": "شد الأذن علامة التهاب الأذن الوسطى (otitis media) عند الطفل."
+ },
+ "11968": {
+  "x": "Skin dimpling (peau d'orange) from tumor involvement of the suspensory ligaments is a classic sign of breast cancer; tenderness is more typical of benign conditions.",
+  "xa": "تنقر الجلد (dimpling) علامة كلاسيكية لسرطان الثدي."
+ },
+ "11970": {
+  "x": "DVT typically causes swelling, warmth, redness, and pain in one leg; chest pain would suggest pulmonary embolism.",
+  "xa": "جلطة الساق (DVT) تسبب تورم واحمرار في رجل واحدة."
+ },
+ "11971": {
+  "x": "Vitamin D deficiency impairs calcium absorption and bone mineralization, causing rickets in children (osteomalacia in adults).",
+  "xa": "نقص فيتامين D يسبب الكساح (rickets)."
+ }
+}
