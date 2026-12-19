@@ -1,0 +1,363 @@
+{
+ "9393": {
+  "x": "Green, bile-stained vomiting means intestinal contents are refluxing from beyond the duodenum, which points to a bowel obstruction. Gastritis usually causes non-bilious vomiting, and bilious vomiting is never a normal finding.",
+  "xa": "القيء الأخضر (bilious) يدل على انسداد الأمعاء (bowel obstruction)."
+ },
+ "9394": {
+  "q": "A patient presents with heat intolerance and elevated T4 levels. The nurse recognizes these as signs of which condition?",
+  "o": [
+   "Hyperthyroidism",
+   "Hypothyroidism",
+   "Addison's disease",
+   "Cushing's syndrome"
+  ],
+  "x": "Excess thyroid hormone (high T4) speeds metabolism and heat production, causing heat intolerance, which is typical of hyperthyroidism. Hypothyroidism causes cold intolerance and low T4.",
+  "xa": "عدم تحمل الحرارة مع ارتفاع T4 يدل على فرط نشاط الغدة الدرقية (hyperthyroidism)."
+ },
+ "9395": {
+  "x": "Hematemesis (vomiting blood) comes from the upper GI tract, most often gastric or duodenal bleeding such as a peptic ulcer. Hemorrhoids and lower GI bleeding cause blood per rectum, not in vomitus.",
+  "xa": "القيء الدموي (hematemesis) سببه نزيف في الجهاز الهضمي العلوي مثل المعدة."
+ },
+ "9396": {
+  "x": "Red cell casts with hematuria and proteinuria show damage within the kidney tissue itself (e.g., glomerulonephritis), so the problem is intra-renal. Pre-renal and post-renal causes usually do not produce cellular casts.",
+  "xa": "وجود casts مع دم وبروتين في البول يدل على مشكلة داخل الكلية (intra-renal)."
+ },
+ "9398": {
+  "x": "Addison's disease (adrenal insufficiency) causes loss of cortisol and aldosterone, leading to sodium and fluid loss with hypotension and compensatory tachycardia. Cushing's syndrome causes hypertension instead.",
+  "xa": "هبوط الضغط مع تسارع النبض من علامات مرض أديسون (Addison's disease)."
+ },
+ "9399": {
+  "x": "Jaundice, fatigue, and palmar erythema (red palms) are classic signs of chronic liver disease, especially cirrhosis, due to impaired bilirubin handling and altered estrogen metabolism. Hepatitis A is acute and does not usually cause palmar erythema.",
+  "xa": "اليرقان مع احمرار راحة اليد (palmar erythema) يدل على تليف الكبد (liver cirrhosis)."
+ },
+ "9400": {
+  "x": "Jaundice results from excess bilirubin in the blood, so a serum bilirubin level confirms it and helps identify the cause. Hemoglobin, platelets, and sodium do not directly confirm jaundice.",
+  "xa": "لتأكيد اليرقان نفحص مستوى البيليروبين (bilirubin)."
+ },
+ "9401": {
+  "x": "Rheumatoid arthritis is a systemic autoimmune disease causing symmetrical involvement of many joints with morning stiffness lasting over an hour. Osteoarthritis often affects single weight-bearing joints and pain improves with rest.",
+  "xa": "تيبس الصباح وإصابة عدة مفاصل يدعم الروماتويد (rheumatoid arthritis)."
+ },
+ "9403": {
+  "x": "Unilateral calf pain, warmth, swelling, and tenderness are typical of deep vein thrombosis. Arterial insufficiency causes a cool, pale limb with weak pulses.",
+  "xa": "ألم ودفء وانتفاخ في بطة الساق يدل على جلطة الأوردة العميقة (DVT)."
+ },
+ "9404": {
+  "x": "Unconsciousness with Kussmaul breathing suggests DKA, where severe osmotic diuresis causes major fluid loss; restoring circulating volume with IV isotonic fluids is the first priority before insulin. Giving glucose would worsen the hyperglycemia.",
+  "xa": "في DKA الأولوية تعويض السوائل الوريدية (IV fluids) قبل الإنسولين."
+ },
+ "9405": {
+  "x": "Very dry mucous membranes, poor skin turgor, tachycardia, and lethargy together reflect large fluid loss and impaired perfusion, which is severe dehydration. Mild or moderate dehydration does not cause altered consciousness.",
+  "xa": "الخمول مع جفاف شديد وتسارع النبض يعني جفاف شديد (severe dehydration)."
+ },
+ "9406": {
+  "x": "Muscle rigidity and spasms after a wound are characteristic of tetanus, caused by Clostridium tetani toxin entering through the injury. Stroke and seizures are not linked to a preceding wound.",
+  "xa": "تيبس وتشنج العضلات بعد جرح يدل على الكزاز (tetanus)."
+ },
+ "9407": {
+  "x": "Vitamin A is needed to make rhodopsin in the retina, so its deficiency causes night blindness and dry eyes. Vitamins B, C, and D deficiencies do not cause night blindness.",
+  "xa": "العشى الليلي (night blindness) سببه نقص فيتامين A."
+ },
+ "9409": {
+  "x": "Assessment comes first: the nurse should examine the skin and take an allergy history to identify the cause and severity of the reaction. Ignoring the rash, discharging, or applying heat could worsen the condition.",
+  "xa": "أول خطوة هي تقييم الجلد وسؤال المريض عن الحساسية (allergy history)."
+ },
+ "9410": {
+  "x": "Low hemoglobin reduces oxygen delivery, causing pallor, fatigue on exertion, and compensatory tachypnea and palpitations, which together suggest anemia. Pallor is not typical of panic attacks or asthma.",
+  "xa": "الشحوب والتعب مع خفقان القلب علامات فقر الدم (anemia)."
+ },
+ "9411": {
+  "q": "A patient presents with paronychia. Which description best fits this condition?",
+  "o": [
+   "Infection of the skin fold around the nail",
+   "Generalized skin rash",
+   "Fever without local signs",
+   "Fungal infection of the scalp"
+  ],
+  "x": "Paronychia is an infection of the nail fold, presenting with redness, swelling, pain, and sometimes pus around the nail. It is a localized problem, not a generalized rash or fever.",
+  "xa": "الداحس (paronychia) هو التهاب الجلد حول الظفر."
+ },
+ "9412": {
+  "o": [
+   "Blood glucose level",
+   "Blood pressure",
+   "Temperature",
+   "Heart rate"
+  ],
+  "x": "Diaphoresis and confusion are signs of a glucose disturbance in a diabetic patient, and polyuria suggests poorly controlled diabetes, so checking blood glucose first guides immediate treatment. Vital signs are important but will not identify the cause.",
+  "xa": "التعرق والتشوش عند مريض السكري يتطلب فحص سكر الدم (blood glucose) أولاً."
+ },
+ "9415": {
+  "x": "Projectile vomiting is typical of gastric outlet (pyloric) obstruction because food cannot pass from the stomach and is forcefully expelled. Distal obstruction such as the colon causes distension and feculent vomiting later.",
+  "xa": "القيء المندفع (projectile) يدل على انسداد مخرج المعدة (gastric outlet/pyloric)."
+ },
+ "9416": {
+  "x": "Chickenpox (varicella) causes an itchy rash that progresses to fluid-filled vesicles appearing in crops all over the body. Measles and rubella cause maculopapular rashes without vesicles.",
+  "xa": "الطفح مع حويصلات مائية في كل الجسم يدل على جدري الماء (chickenpox)."
+ },
+ "9417": {
+  "x": "Rebound tenderness in the right lower quadrant with fever indicates peritoneal irritation from an inflamed appendix. Cholecystitis causes right upper quadrant pain, and pancreatitis causes epigastric pain.",
+  "xa": "ألم ارتدادي في الجهة اليمنى السفلية مع حرارة يدل على الزائدة (appendicitis)."
+ },
+ "9418": {
+  "x": "Rebound tenderness at McBurney's point in the right lower quadrant is a classic sign of appendicitis. Cholecystitis, gastritis, and pancreatitis cause upper abdominal pain.",
+  "xa": "الألم الارتدادي في الربع الأيمن السفلي علامة الزائدة الدودية (appendicitis)."
+ },
+ "9419": {
+  "x": "Red currant-jelly stool (blood mixed with mucus) is a classic sign of intussusception, where the bowel telescopes into itself and the mucosa becomes ischemic. Hemorrhoids cause bright red blood on the stool surface.",
+  "xa": "البراز الأحمر الهلامي (currant jelly) علامة انغلاف الأمعاء (intussusception)."
+ },
+ "9421": {
+  "x": "Right-sided (lower) abdominal pain with a raised WBC count of 18,000/mm³ points to an acute inflammatory process such as appendicitis. Gastritis and pancreatitis cause epigastric pain.",
+  "xa": "ألم في الجهة اليمنى مع ارتفاع كريات الدم البيضاء يدل على الزائدة (appendicitis)."
+ },
+ "9422": {
+  "x": "Severe pain with rebound tenderness suggests peritonitis or a surgical abdomen, so the patient is kept NPO in preparation for possible surgery. Laxatives can cause perforation, and fluids by mouth or ambulation are unsafe.",
+  "xa": "مع ألم شديد وألم ارتدادي نُبقي المريض صائماً (NPO) لاحتمال الجراحة."
+ },
+ "9423": {
+  "x": "Severe back pain with low hemoglobin suggests bleeding from a leaking abdominal aortic aneurysm, and hypertension is a major risk factor. Renal colic and muscle strain do not lower hemoglobin.",
+  "xa": "ألم ظهر شديد مع انخفاض الهيموغلوبين وارتفاع الضغط يدل على تمدد الشريان الأبهر البطني (AAA)."
+ },
+ "9424": {
+  "x": "Epiglottitis causes rapid swelling of the epiglottis, producing severe breathing difficulty together with dysphagia and drooling; it is an airway emergency. Pneumonia and asthma do not typically cause difficulty swallowing.",
+  "xa": "صعوبة التنفس مع صعوبة البلع تدل على التهاب لسان المزمار (epiglottitis)."
+ },
+ "9425": {
+  "q": "A patient presents with severe vomiting and diarrhea for three days. Laboratory results reveal a serum sodium level of 130 mEq/L. Which intravenous fluid should the nurse expect to be prescribed?",
+  "o": [
+   "0.45% sodium chloride (hypotonic)",
+   "0.9% sodium chloride (isotonic)",
+   "3% sodium chloride (hypertonic)",
+   "5% sodium chloride (hypertonic)"
+  ],
+  "x": "Fluid loss from vomiting and diarrhea with mild hyponatremia (130 mEq/L) is treated with isotonic 0.9% saline, which restores volume and sodium safely. Hypertonic saline is reserved for severe symptomatic hyponatremia, and hypotonic fluid would lower sodium further.",
+  "xa": "في الجفاف مع نقص صوديوم بسيط نعطي محلول ملحي متساوي التوتر (0.9% NS)."
+ },
+ "9426": {
+  "x": "Kernig's sign (pain and resistance when extending the knee with the hip flexed) indicates meningeal irritation, as does Brudzinski's sign. Tinel's sign is for carpal tunnel and Murphy's sign is for cholecystitis.",
+  "xa": "علامة كيرنيغ (Kernig's sign) من علامات التهاب السحايا."
+ },
+ "9427": {
+  "x": "Scabies causes an intensely itchy rash with small papules and burrows, especially between fingers and on wrists, caused by the Sarcoptes mite. Impetigo shows honey-colored crusts, and psoriasis shows silvery plaques.",
+  "xa": "الجرب (scabies) يسبب طفح وحكة شديدة خاصة بين الأصابع."
+ },
+ "9428": {
+  "x": "Telangiectasia refers to small, permanently dilated superficial blood vessels visible as fine red or blue lines on the skin. Petechiae are pinpoint bleeds and ecchymosis is a bruise.",
+  "xa": "الأوعية الدموية الصغيرة الظاهرة على الجلد تسمى توسع الشعيرات (telangiectasia)."
+ },
+ "9429": {
+  "x": "Sore throat, fever, and painful swallowing are classic features of tonsillitis. Otitis media causes ear pain, and glaucoma and asthma are unrelated.",
+  "xa": "ألم الحلق مع حرارة وصعوبة البلع يدل على التهاب اللوزتين (tonsillitis)."
+ },
+ "9430": {
+  "x": "Stridor is a high-pitched sound caused by narrowing of the upper airway (larynx/trachea), so its presence indicates upper airway obstruction. It is never a normal breath sound and is not caused by pleural effusion.",
+  "xa": "الصرير (stridor) يدل على انسداد المجرى التنفسي العلوي."
+ },
+ "9431": {
+  "x": "Sudden onset of dyspnea, pleuritic chest pain, and tachycardia is the classic triad of pulmonary embolism. Pneumonia and heart failure usually develop more gradually.",
+  "xa": "ضيق نفس مفاجئ مع ألم صدر وتسارع نبض يدل على الانصمام الرئوي (PE)."
+ },
+ "9432": {
+  "x": "A D-dimer of 1.5 µg/mL is above normal (about <0.5 µg/mL) and, with sudden dyspnea and chest pain, supports pulmonary embolism, so it must be reported. The other values are within normal limits.",
+  "xa": "ارتفاع D-dimer مع ضيق نفس وألم صدر يجب إبلاغه فوراً لاحتمال PE."
+ },
+ "9433": {
+  "x": "Appendicitis pain typically starts around the umbilicus and then localizes to the right lower quadrant at McBurney's point. Right upper quadrant pain suggests gallbladder disease.",
+  "xa": "ألم الزائدة يكون في الربع الأيمن السفلي (RLQ)."
+ },
+ "9434": {
+  "x": "With a suspected DVT, the leg should be rested and the physician notified to prevent the clot from dislodging and causing a pulmonary embolism. Massaging the leg is contraindicated.",
+  "xa": "في حالة DVT: راحة في السرير وإبلاغ الطبيب، وممنوع تدليك الساق."
+ },
+ "9435": {
+  "x": "Appendicitis classically causes right lower quadrant pain, often with rebound tenderness, nausea, and fever. Left lower quadrant pain suggests diverticulitis.",
+  "xa": "ألم الربع الأيمن السفلي هو العرض المتوقع للزائدة (appendicitis)."
+ },
+ "9436": {
+  "x": "Polyuria is a classic symptom of diabetes because high blood glucose causes osmotic diuresis, along with polydipsia and polyphagia. Weight loss, not gain, is typical in uncontrolled type 1 diabetes.",
+  "xa": "كثرة التبول (polyuria) من الأعراض الكلاسيكية للسكري."
+ },
+ "9437": {
+  "x": "Exophthalmos is a hallmark of Graves' disease, so severe thyrotoxicosis without it suggests other causes of hyperthyroidism such as a toxic nodular goiter. Hypothyroidism is the opposite condition.",
+  "xa": "فرط الدرقية بدون جحوظ العين يرجح سبباً غير Graves مثل العقد الدرقية (hyperthyroidism)."
+ },
+ "9441": {
+  "x": "Vomiting, abdominal pain, confusion, and hypotension are features of adrenal (Addisonian) insufficiency due to lack of cortisol and aldosterone. Cushing syndrome and thyrotoxicosis usually cause hypertension.",
+  "xa": "القيء وألم البطن وهبوط الضغط مع تشوش من علامات مرض أديسون (Addison disease)."
+ },
+ "9442": {
+  "x": "Weight loss despite increased appetite, sweating, and high T3 and T4 levels are classic findings of hyperthyroidism due to increased metabolic rate. Hypothyroidism causes weight gain and low hormone levels.",
+  "xa": "نقص الوزن مع زيادة الشهية وارتفاع T3 وT4 يدل على فرط نشاط الدرقية (hyperthyroidism)."
+ },
+ "9443": {
+  "x": "Graves' disease is the most common cause of hyperthyroidism, producing weight loss, heat intolerance, and a high metabolic rate. Hashimoto thyroiditis usually leads to hypothyroidism.",
+  "xa": "مرض جريفز (Graves' disease) أشهر سبب لفرط الدرقية مع نقص الوزن وعدم تحمل الحرارة."
+ },
+ "9444": {
+  "x": "Excess iodine intake (e.g., contrast media or amiodarone) can trigger excess thyroid hormone production, supporting hyperthyroidism. Iodine deficiency, low metabolic rate, and cold intolerance point toward hypothyroidism.",
+  "xa": "التعرض لكمية زائدة من اليود (excess iodine) قد يسبب فرط نشاط الدرقية."
+ },
+ "9446": {
+  "x": "On the 0–10 numeric scale, 1–3 is mild, 4–6 is moderate, and 7–10 is severe, so a score of 6 is moderate pain.",
+  "xa": "درجة الألم 6 من 10 تعتبر متوسطة (moderate)."
+ },
+ "9447": {
+  "x": "A score of 6/10 falls within the 4–6 range, which is classified as moderate pain; 7–10 would be severe.",
+  "xa": "الألم 6/10 يصنف متوسط (moderate)."
+ },
+ "9448": {
+  "q": "A patient has prolonged methanol exposure (methanol toxicity). What complication is most likely?",
+  "x": "Methanol is metabolized to formic acid, which damages the optic nerve and retina, causing blurred vision and possible blindness, along with metabolic acidosis. Hypertension, bradycardia, and hyperglycemia are not its typical effects.",
+  "xa": "تسمم الميثانول (methanol) يسبب اضطرابات في الرؤية وقد يسبب العمى."
+ },
+ "9449": {
+  "x": "The tuberculin skin test is read 48–72 hours after injection by measuring the induration, not the redness. Reading earlier or later can give inaccurate results.",
+  "xa": "تُقرأ نتيجة اختبار السل (PPD) بعد 48–72 ساعة."
+ },
+ "9450": {
+  "o": [
+   "Denial",
+   "Anger",
+   "Depression",
+   "Bargaining"
+  ],
+  "x": "Refusing to believe the diagnosis (\"this is not mine\") is the denial stage of Kübler-Ross's grief model, usually the first reaction to bad news. Anger, bargaining, and depression come later.",
+  "xa": "رفض تصديق التشخيص هو مرحلة الإنكار (denial)."
+ },
+ "9451": {
+  "x": "Infiltration occurs when IV fluid leaks into surrounding tissue, causing swelling, coolness, and pallor at the site. Phlebitis causes warmth, redness, and pain along the vein.",
+  "xa": "التورم والبرودة مكان الكانيولا يدل على تسرب المحلول (infiltration)."
+ },
+ "9452": {
+  "x": "Phlebitis is inflammation of the vein, producing redness (pink discoloration), warmth, swelling, and tenderness along the vein. Infiltration causes a cool, pale site instead.",
+  "xa": "الاحمرار والتورم مكان الكانيولا يدل على التهاب الوريد (phlebitis)."
+ },
+ "9453": {
+  "x": "TPN contains concentrated dextrose, so hyperglycemia is the most common metabolic complication and blood glucose must be monitored closely. Infection is also a serious risk, but the option limits it and hyperglycemia is the expected priority.",
+  "xa": "أكثر مضاعفة شائعة للتغذية الوريدية (TPN) هي ارتفاع السكر (hyperglycemia)."
+ },
+ "9454": {
+  "a": 3,
+  "x": "After stopping the transfusion, the nurse keeps the vein open with normal saline through new tubing so IV access is preserved for treatment, then checks vital signs and notifies the physician. The transfusion must never be restarted.",
+  "xa": "بعد إيقاف نقل الدم نوصل محلول ملحي (normal saline) لإبقاء الوريد مفتوحاً ثم نبلغ الطبيب."
+ },
+ "9455": {
+  "x": "Chills, fever, and low back pain suggest an acute hemolytic transfusion reaction, so stopping the transfusion immediately limits exposure to incompatible blood. Notifying the provider and giving medications follow.",
+  "xa": "عند ظهور قشعريرة وحرارة وألم أسفل الظهر أوقف نقل الدم فوراً."
+ },
+ "9456": {
+  "x": "Cold, clammy skin may signal shock from a transfusion reaction, so the nurse stops the transfusion immediately and runs normal saline to maintain access and volume. Slowing or continuing the transfusion is unsafe.",
+  "xa": "عند أي رد فعل لنقل الدم: أوقف النقل فوراً وابدأ محلول ملحي (NS)."
+ },
+ "9457": {
+  "x": "After stopping the transfusion, normal saline is infused through new tubing to keep the IV line open without giving more blood from the old tubing. The blood bag is kept and sent back to the blood bank, and the reaction is reported.",
+  "xa": "بعد إيقاف نقل الدم نعطي محلول ملحي (NS) بأنبوب جديد ونحتفظ بكيس الدم."
+ },
+ "9460": {
+  "x": "Chills and fever during a transfusion may indicate a febrile or hemolytic reaction, so the first action is to stop the transfusion. Notifying the physician and giving antipyretics come afterward.",
+  "xa": "أول إجراء عند الحرارة والقشعريرة أثناء نقل الدم هو إيقاف النقل."
+ },
+ "9461": {
+  "x": "A fever early in a transfusion may signal a serious reaction, so the transfusion is stopped and the physician is called. Continuing the transfusion, even with an antipyretic, is unsafe.",
+  "xa": "الحرارة أثناء نقل الدم: أوقف النقل وبلّغ الطبيب."
+ },
+ "9462": {
+  "x": "Back pain and chills suggest an acute hemolytic reaction, so the transfusion must be stopped immediately to limit harm. Slowing the rate still delivers incompatible blood.",
+  "xa": "ألم الظهر والقشعريرة أثناء نقل الدم: أوقف النقل فوراً."
+ },
+ "9463": {
+  "x": "Chemotherapy commonly causes nausea, vomiting, mouth sores, and taste changes, which reduce appetite and food intake. It does not improve digestion or increase motility in a way that reduces appetite.",
+  "xa": "العلاج الكيميائي يسبب غثيان وتغير في التذوق فيقل الأكل."
+ },
+ "9464": {
+  "o": [
+   "Apple",
+   "Banana",
+   "Orange juice",
+   "Dried fruits"
+  ],
+  "x": "Dialysis patients must limit potassium, and apples are a low-potassium fruit. Bananas, orange juice, dried fruits, and avocados are all high in potassium.",
+  "xa": "مريض الغسيل الكلوي يختار فواكه قليلة البوتاسيوم مثل التفاح (apple)."
+ },
+ "9466": {
+  "x": "Joint pain (migratory polyarthritis) a few weeks after a streptococcal throat infection suggests rheumatic fever, an immune reaction to group A strep. Osteoarthritis and gout are not linked to strep infection.",
+  "xa": "ألم المفاصل بعد التهاب بكتيريا العقدية يدل على الحمى الروماتيزمية (rheumatic fever)."
+ },
+ "9469": {
+  "x": "A competent patient has the right to accept or refuse a DNR order, so the nurse respects the patient's decision and documents it. Family wishes do not override a competent patient's choice.",
+  "xa": "نحترم قرار المريض الواعي بخصوص الإنعاش (DNR)."
+ },
+ "9470": {
+  "x": "The nurse protects the patient's confidentiality and dignity by explaining privately that the refusal is based on beliefs that must be respected. Discussing it loudly in rounds breaches privacy, and pressuring the patient violates autonomy.",
+  "xa": "الممرض يشرح للفريق بشكل خاص أن قرار المريض مبني على معتقداته ويجب احترامه."
+ },
+ "9471": {
+  "x": "Respecting autonomy means accepting the refusal while exploring the patient's beliefs and possible alternatives, then informing the physician. Giving blood against consent is battery.",
+  "xa": "نحترم رفض المريض لنقل الدم ونستكشف معتقداته وبدائل العلاج."
+ },
+ "9473": {
+  "x": "A suspicious patient feels safer with food they prepare or that is sealed, so allowing them to prepare their own meals respects their fear while maintaining nutrition. Forcing food or tasting it for them does not build trust appropriately.",
+  "xa": "المريض الخائف من الأكل نسمح له بتحضير أكله بنفسه أو نعطيه أكل مغلف."
+ },
+ "9474": {
+  "x": "The nurse should respond assertively yet caringly: explore the reasons for refusal, educate the patient, and respect their autonomy. Ignoring or immediately escalating does not address the patient's concerns.",
+  "xa": "عند رفض المريض للتعليمات نتعامل بحزم واهتمام (assertive and caring) ونفهم السبب."
+ },
+ "9475": {
+  "x": "Phone or text reminders are a simple, effective way to improve attendance, and the nurse can also explore barriers to coming. Discharging or ignoring the patient does not solve the problem.",
+  "xa": "لتقليل غياب المريض عن المواعيد نرسل تذكيرات بالهاتف أو الرسائل."
+ },
+ "9476": {
+  "x": "Hemorrhoids are swollen anal veins that may form a mass around the anus and bleed bright red blood, especially with straining. An anal fissure causes sharp pain rather than a mass.",
+  "xa": "كتلة حول فتحة الشرج تنزف مع الحزق تدل على البواسير (hemorrhoids)."
+ },
+ "9477": {
+  "x": "On the 0–10 scale, scores of 7–10 represent severe pain, so 7/10 is severe. Moderate pain is 4–6.",
+  "xa": "الألم 7 من 10 يعتبر شديد (severe)."
+ },
+ "9479": {
+  "x": "Orthopnea is difficulty breathing when lying flat that is relieved by sitting up, commonly seen in heart failure. Dyspnea is general breathlessness and apnea is absence of breathing.",
+  "xa": "صعوبة التنفس عند الاستلقاء تسمى (orthopnea)."
+ },
+ "9480": {
+  "x": "Vitamin A is needed for rhodopsin formation in retinal rods, so deficiency causes night blindness. Vitamin K deficiency causes bleeding and vitamin D deficiency causes bone problems.",
+  "xa": "صعوبة الرؤية ليلاً سببها نقص فيتامين A."
+ },
+ "9481": {
+  "x": "Visual field defects and blind spots relate to the optic nerve (CN II), which carries visual information from the retina. CN III controls most eye movements and pupil constriction.",
+  "xa": "عيوب مجال الرؤية مرتبطة بالعصب البصري (CN II - optic nerve)."
+ },
+ "9482": {
+  "x": "Vitamin D may interfere with melatonin production, so taking it late in the day can contribute to insomnia; it is best taken in the morning. Vitamins A, C, and K are not commonly linked to this effect.",
+  "xa": "تناول فيتامين D في وقت متأخر قد يسبب الأرق، والأفضل أخذه صباحاً."
+ },
+ "9483": {
+  "x": "Low vitamin D levels are associated with poor sleep quality and shorter sleep duration, likely through its role in sleep-regulating brain areas. The other vitamins are less strongly linked to sleep problems.",
+  "xa": "نقص فيتامين D مرتبط بصعوبة النوم."
+ },
+ "9484": {
+  "x": "Reduced oxygen-carrying capacity in anemia causes dizziness, fatigue, and palpitations as the heart compensates. Hypertension and asthma do not typically produce this combination.",
+  "xa": "الدوخة والتعب والخفقان من أعراض فقر الدم (anemia)."
+ },
+ "9485": {
+  "x": "H. pylori infection inflames the stomach lining, causing gastritis (and peptic ulcers) with epigastric pain after eating. It does not cause colitis, hepatitis, or pancreatitis.",
+  "xa": "جرثومة المعدة (H. pylori) تسبب التهاب المعدة (gastritis)."
+ },
+ "9487": {
+  "x": "AI tools cannot examine the patient or replace professional judgment, so the nurse advises consulting a healthcare provider before following any treatment plan. Encouraging unsupervised use is unsafe.",
+  "xa": "ننصح المريض باستشارة مقدم الرعاية الصحية بدل الاعتماد على الذكاء الاصطناعي."
+ },
+ "9488": {
+  "x": "The safest response is to advise the patient to follow physician guidance, since AI-generated plans are not individualized or supervised. Accepting or encouraging the plan could cause harm.",
+  "xa": "ننصح المريض باتباع تعليمات الطبيب وليس خطط الذكاء الاصطناعي."
+ },
+ "9489": {
+  "x": "The nurse presents reality without arguing by stating they do not hear the voices while acknowledging the patient's experience. Denying, dismissing, or asking 'why' increases distrust.",
+  "xa": "مع الهلوسة السمعية نقول: أنا لا أسمع الأصوات لكني أفهم أنك تسمعها."
+ },
+ "9490": {
+  "x": "The whisper test assesses hearing, which is the function of the vestibulocochlear nerve (CN VIII). CN V is sensation and chewing, CN VII is facial movement, and CN IX is swallowing and taste.",
+  "xa": "اختبار الهمس يقيم السمع وهو وظيفة العصب الثامن (CN VIII)."
+ }
+}

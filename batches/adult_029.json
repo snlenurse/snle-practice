@@ -1,0 +1,359 @@
+{
+ "9491": {
+  "x": "Ginger is a well-known natural antiemetic that can help relieve mild nausea, but it supplements rather than replaces prescribed medication.",
+  "xa": "الزنجبيل (Ginger) قد يساعد في تخفيف الغثيان."
+ },
+ "9492": {
+  "x": "On the 0–10 scale, scores of 4–6 are documented as moderate pain, so 6/10 is moderate.",
+  "xa": "الألم 6/10 يعتبر ألم متوسط (Moderate)."
+ },
+ "9493": {
+  "x": "Symmetrical inflammatory involvement of many small hand joints with stiffness is typical of rheumatoid arthritis; osteoarthritis is degenerative, and gout usually affects one joint.",
+  "xa": "التهاب المفاصل الصغيرة في اليدين بشكل متعدد يدل على الروماتويد (Rheumatoid arthritis)."
+ },
+ "9494": {
+  "x": "Pain at the cannula site suggests infiltration or phlebitis, so the infusion should be stopped first before assessing and resiting; increasing the rate or flushing forcefully causes more harm.",
+  "xa": "ألم مكان الكانيولا: أوقف المحلول (Stop infusion) أولاً."
+ },
+ "9495": {
+  "x": "A pain score of 4–6 out of 10 is classified as moderate pain.",
+  "xa": "الألم 6 من 10 = متوسط (Moderate)."
+ },
+ "9496": {
+  "x": "Sudden black spots (floaters) in vision are a warning sign of retinal detachment, which needs urgent evaluation.",
+  "xa": "ظهور نقاط سوداء فجأة في النظر علامة على انفصال الشبكية (Retinal detachment)."
+ },
+ "9497": {
+  "x": "Macular degeneration damages the central retina and produces central blind spots (scotomas); glaucoma causes peripheral loss and cataracts cause cloudy vision.",
+  "xa": "البقع العمياء في وسط النظر تدل على تنكس البقعة (Macular degeneration)."
+ },
+ "9498": {
+  "x": "Floaters that keep moving, especially with flashes, indicate vitreous traction and possible retinal detachment, an emergency.",
+  "xa": "النقاط العائمة المتحركة قد تدل على انفصال الشبكية (Retinal detachment)."
+ },
+ "9499": {
+  "a": 1,
+  "x": "An anal fissure classically causes severe, sharp pain during defecation with bright red blood; internal hemorrhoids usually bleed painlessly.",
+  "xa": "ألم شديد في الشرج مع دم في البراز يدل على الشرخ (Fissure)."
+ },
+ "9500": {
+  "a": 3,
+  "x": "Blood and mucus in stool can be a sign of colorectal cancer, the most serious cause, which must be ruled out first.",
+  "xa": "الدم والمخاط في البراز يتطلب استبعاد السرطان (Cancer) أولاً."
+ },
+ "9502": {
+  "x": "Weight loss with increased appetite, heat intolerance, palpitations and sweating indicate hyperthyroidism, which shows elevated T3 and T4 (with low TSH).",
+  "xa": "فرط الغدة الدرقية: ارتفاع T3 و T4."
+ },
+ "9503": {
+  "x": "Postural drainage is done before meals (or 1–2 hours after) to prevent vomiting and aspiration.",
+  "xa": "التصريف الوضعي (Postural drainage) يكون قبل الأكل."
+ },
+ "9506": {
+  "x": "Daily painkiller use to cope with stress is an unhealthy coping pattern that risks misuse; the nurse should teach healthy stress management and refer for support.",
+  "xa": "علّمه طرق صحية للتعامل مع الضغط وحوّله للمساعدة."
+ },
+ "9507": {
+  "x": "Any statement about suicide must be taken seriously; the priority is to explore feelings and directly assess suicide risk.",
+  "xa": "أي كلام عن الانتحار: قيّم خطر الانتحار (Suicide risk) فوراً."
+ },
+ "9509": {
+  "a": 0,
+  "x": "Making an observation that points out the mismatch between the patient's words and nonverbal behavior is therapeutic and invites the patient to share true feelings.",
+  "xa": "لاحظ للمريض التناقض بين كلامه وتعابيره بلطف."
+ },
+ "9510": {
+  "a": 2,
+  "x": "A pacemaker is a metal implanted device that can malfunction in the MRI magnetic field, so it must be reported before the scan.",
+  "xa": "يجب الإبلاغ عن جهاز تنظيم القلب (Pacemaker) قبل الرنين المغناطيسي."
+ },
+ "9511": {
+  "x": "Explaining the procedure and obtaining informed consent is the physician's responsibility, so the nurse notifies the physician and does not proceed.",
+  "xa": "إذا المريض ما فهم الإجراء، بلّغ الطبيب (Notify physician)."
+ },
+ "9512": {
+  "o": [
+   "Retinal detachment",
+   "Vitreous floaters",
+   "Glaucoma",
+   "Cataracts"
+  ],
+  "x": "Black spots or specks moving in the visual field are vitreous floaters, caused by clumps in the vitreous gel.",
+  "xa": "النقاط السوداء في النظر غالباً هي عوائم زجاجية (Vitreous floaters)."
+ },
+ "9513": {
+  "x": "Cheyne-Stokes respiration is a cyclic pattern of deepening then shallow breaths alternating with periods of apnea.",
+  "xa": "التنفس مع فترات توقف ثم عميق = Cheyne-Stokes."
+ },
+ "9515": {
+  "x": "Anhedonia (loss of pleasure) is a negative symptom of schizophrenia, meaning a loss of normal function.",
+  "xa": "فقدان المتعة (Anhedonia) عرض سلبي (Negative symptom)."
+ },
+ "9516": {
+  "x": "Positive Chvostek (facial twitch) and Trousseau (carpal spasm) signs indicate neuromuscular irritability from hypocalcemia.",
+  "xa": "علامات Chvostek و Trousseau تدل على نقص الكالسيوم (Hypocalcemia)."
+ },
+ "9517": {
+  "x": "If a choking victim becomes unresponsive, lower them to the ground, activate help and begin CPR starting with chest compressions, checking the mouth for the object before breaths.",
+  "xa": "إذا فقد المختنق وعيه ابدأ ضغطات الصدر (CPR)."
+ },
+ "9519": {
+  "a": 2,
+  "x": "Agoraphobia is fear of places where escape is difficult, such as crowded places; fear of elevators is claustrophobia.",
+  "xa": "رهاب الأماكن المفتوحة/المزدحمة (Agoraphobia) يظهر في الأماكن المزدحمة."
+ },
+ "9520": {
+  "x": "Needing several pillows to breathe comfortably while lying down is orthopnea, commonly seen in heart failure.",
+  "xa": "النوم على عدة مخدات = ضيق تنفس عند الاستلقاء (Orthopnea)."
+ },
+ "9523": {
+  "o": [
+   "Reduce smoking",
+   "Quit smoking",
+   "Change brand",
+   "Use e-cigarettes"
+  ],
+  "x": "Complete smoking cessation is the most beneficial advice; reducing, switching brands or e-cigarettes still carry risk.",
+  "xa": "أفضل نصيحة للمدخن: الإقلاع التام (Quit smoking)."
+ },
+ "9524": {
+  "x": "A professional medical interpreter ensures accurate, confidential communication; family members may distort information.",
+  "xa": "استخدم مترجم طبي محترف (Professional interpreter)."
+ },
+ "9525": {
+  "x": "Calmly stepping back restores personal space while staying professional and non-confrontational.",
+  "xa": "ارجع خطوة للخلف بهدوء لحفظ المسافة الشخصية."
+ },
+ "9527": {
+  "x": "Hopeless statements may signal suicidal thinking, so the nurse should ask directly about thoughts of self-harm.",
+  "xa": "اسأل مباشرة عن أفكار إيذاء النفس عند كلام اليأس."
+ },
+ "9528": {
+  "x": "Asking directly about suicidal thoughts is the priority and does not increase risk; false reassurance or 'why' questions are non-therapeutic.",
+  "xa": "اسأل المريض مباشرة: هل تفكر بإنهاء حياتك؟"
+ },
+ "9529": {
+  "x": "The nurse should respect the concern but correct misinformation by explaining the risks of stopping treatment and educating the patient.",
+  "xa": "اشرح المخاطر وثقّف المريض بدل تجاهله أو إجباره."
+ },
+ "9530": {
+  "x": "During a seizure the priority is safety: clear objects, protect the head and prevent injury; nothing should be forced into the mouth.",
+  "xa": "أثناء التشنج: الأولوية سلامة المريض وحماية رأسه."
+ },
+ "9531": {
+  "x": "Turning the patient on the side keeps the airway open and lets secretions drain; never insert objects into the mouth or restrain movements.",
+  "xa": "أثناء التشنج: اقلب المريض على جنبه (Side-lying)."
+ },
+ "9532": {
+  "x": "Air in the pleural space causing lung collapse is a pneumothorax; atelectasis is alveolar collapse without pleural air.",
+  "xa": "الهواء في غشاء الجنب مع انهيار الرئة = Pneumothorax."
+ },
+ "9533": {
+  "x": "Sudden slurred speech and unilateral weakness suggest stroke; an urgent CT is needed to rule out hemorrhage before thrombolytics can be given.",
+  "xa": "أعراض الجلطة الدماغية: أشعة CT عاجلة قبل أي مذيب جلطات."
+ },
+ "9534": {
+  "x": "Helping the dizzy patient sit down immediately prevents a fall and injury, then the nurse can assess.",
+  "xa": "عند الدوخة: ساعد المريض يجلس فوراً لمنع السقوط."
+ },
+ "9535": {
+  "x": "Remaining silent is a therapeutic technique that gives the patient time to gather thoughts and continue when ready.",
+  "xa": "الصمت (Silence) يعطي المريض وقت للتفكير."
+ },
+ "9536": {
+  "x": "The frontal lobe contains the primary motor cortex, which controls voluntary movement.",
+  "xa": "الفص الأمامي (Frontal lobe) يتحكم بالحركة الإرادية."
+ },
+ "9537": {
+  "a": 1,
+  "o": [
+   "Positive Brudzinski sign",
+   "Positive Kernig sign",
+   "Babinski reflex",
+   "No sign"
+  ],
+  "x": "Inability to extend the knee with pain when the hip is flexed is a positive Kernig sign, indicating meningeal irritation.",
+  "xa": "عدم القدرة على مد الركبة = علامة Kernig إيجابية."
+ },
+ "9538": {
+  "x": "CSF rhinorrhea most often results from fracture of the ethmoid bone's cribriform plate in basilar skull fractures.",
+  "xa": "تسرب السائل الشوكي من الأنف غالباً بسبب كسر العظم الغربالي (Ethmoid)."
+ },
+ "9540": {
+  "x": "Irregular levothyroxine intake leads to hypothyroidism, showing low T4 and a compensatory high TSH.",
+  "xa": "عدم انتظام الليفوثيروكسين: T4 منخفض و TSH مرتفع."
+ },
+ "9543": {
+  "x": "Tea contains tannins that reduce iron absorption, so taking iron with tea shows incorrect understanding.",
+  "xa": "الشاي يقلل امتصاص الحديد، لا تأخذ الحديد مع الشاي."
+ },
+ "9544": {
+  "x": "Vitamin C converts iron to a more absorbable form and increases its absorption.",
+  "xa": "فيتامين C يزيد امتصاص الحديد."
+ },
+ "9546": {
+  "x": "Spironolactone is potassium-sparing, so potassium-rich foods and salt substitutes should be avoided to prevent hyperkalemia.",
+  "xa": "السبيرونولاكتون يحفظ البوتاسيوم، تجنب الأكل الغني بالبوتاسيوم."
+ },
+ "9548": {
+  "x": "Moist mucous membranes indicate restored hydration; the other findings show ongoing dehydration.",
+  "xa": "رطوبة الأغشية المخاطية تدل على تحسن الجفاف."
+ },
+ "9549": {
+  "x": "Diet changes (avoiding irritants like spicy foods, caffeine, alcohol) are central to managing gastritis at home.",
+  "xa": "أهم تعليم لمريض التهاب المعدة: النظام الغذائي."
+ },
+ "9550": {
+  "x": "Removing the sternocleidomastoid (radical neck dissection) exposes the carotid artery, so hemorrhage/carotid rupture is a major complication.",
+  "xa": "بعد استئصال عضلة القصية الترقوية: خطر النزيف (Hemorrhage)."
+ },
+ "9551": {
+  "x": "Disequilibrium syndrome causes cerebral edema, producing headache, nausea, vomiting, restlessness and confusion that may progress to seizures.",
+  "xa": "متلازمة اختلال التوازن: صداع، غثيان، تشوش وقد تصل لتشنجات."
+ },
+ "9552": {
+  "x": "Hemodialysis patients are prone to hypotension from fluid removal and infection through the vascular access.",
+  "xa": "مريض الغسيل الدموي معرض للعدوى وهبوط الضغط."
+ },
+ "9553": {
+  "x": "Rapid urea removal from blood makes plasma hypotonic relative to the brain, so water shifts into brain cells causing cerebral edema.",
+  "xa": "سبب المتلازمة: إزالة اليوريا بسرعة تسبب وذمة دماغية."
+ },
+ "9554": {
+  "x": "Immunosuppressive drugs after transplant make infection (along with rejection) a priority concern.",
+  "xa": "بعد زراعة القلب: العدوى (Infection) أولوية بسبب مثبطات المناعة."
+ },
+ "9555": {
+  "x": "Compression stockings support venous return and help prevent recurrence after varicose vein treatment; walking is encouraged.",
+  "xa": "الجوارب الضاغطة (Compression stockings) تحافظ على نتيجة علاج الدوالي."
+ },
+ "9557": {
+  "q": "A patient using a transdermal fentanyl patch suddenly develops shortness of breath. What is the likely cause?",
+  "x": "Heat over a fentanyl patch increases drug absorption, which can cause respiratory depression and shortness of breath.",
+  "xa": "الحرارة على لصقة الفنتانيل تزيد الامتصاص وتسبب ضعف التنفس."
+ },
+ "9559": {
+  "x": "Fatigue, weight gain, cold intolerance, constipation and low thyroid hormones indicate hypothyroidism.",
+  "xa": "التعب وزيادة الوزن وعدم تحمل البرد = قصور الغدة (Hypothyroidism)."
+ },
+ "9560": {
+  "x": "Morning stiffness and swelling of multiple joints from an autoimmune process are characteristic of rheumatoid arthritis.",
+  "xa": "تيبس صباحي وتورم مفاصل متعددة مناعي = Rheumatoid arthritis."
+ },
+ "9561": {
+  "x": "Limiting fluids (especially caffeine) before bedtime reduces nocturia.",
+  "xa": "قلّل السوائل قبل النوم لتقليل التبول الليلي."
+ },
+ "9562": {
+  "x": "The patient has autonomy, so the nurse respects the decision while explaining the health risks so the choice is informed.",
+  "xa": "احترم قرار المريض واشرح له المخاطر الصحية."
+ },
+ "9563": {
+  "x": "Safety comes first: the nurse explains the risk of falling and why assistance is needed, without using restraints or sedation.",
+  "xa": "اشرح للمريض أن حالته تمنع المشي وحده لسلامته."
+ },
+ "9564": {
+  "x": "Devices with motors or magnets like hair dryers should be kept at least 6 inches (15 cm) from the pacemaker site to avoid interference.",
+  "xa": "أبعد مجفف الشعر عن مكان جهاز تنظيم القلب."
+ },
+ "9565": {
+  "x": "After a short-term goal is met, the plan is updated with a long-term goal to maintain the ideal weight.",
+  "xa": "بعد تحقيق الهدف: ضع هدف طويل المدى للمحافظة على الوزن."
+ },
+ "9566": {
+  "x": "Vitamin A is needed to form rhodopsin in the retina and is essential for vision.",
+  "xa": "فيتامين A مهم للنظر."
+ },
+ "9567": {
+  "x": "Night blindness is the classic early sign of vitamin A deficiency.",
+  "xa": "العمى الليلي سببه نقص فيتامين A."
+ },
+ "9568": {
+  "x": "A trained professional interpreter gives accurate and confidential communication.",
+  "xa": "استخدم مترجم محترف للمريض اللي ما يتكلم اللغة."
+ },
+ "9570": {
+  "o": [
+   "Sleep apnea",
+   "Heart failure with orthopnea",
+   "Asthma",
+   "Pneumonia"
+  ],
+  "x": "Orthopnea with crackles and an S3 gallop indicates left-sided heart failure with pulmonary congestion.",
+  "xa": "مخدات متعددة + Crackles + S3 = فشل القلب (Heart failure)."
+ },
+ "9572": {
+  "x": "Addison's patients must balance rest and manage stress, since stress raises steroid needs; salt is not restricted and medication must not be stopped.",
+  "xa": "مريض أديسون: راحة كافية وإدارة الضغوط ولا يوقف الدواء."
+ },
+ "9573": {
+  "x": "High ACTH in Addison's disease stimulates melanocytes, causing skin hyperpigmentation.",
+  "xa": "مرض أديسون يسبب تصبغ الجلد (Hyperpigmentation)."
+ },
+ "9574": {
+  "o": [
+   "Replaces deficient cortisol (glucocorticoid replacement)",
+   "Thyroid stimulation",
+   "Parathyroid stimulation",
+   "Adrenal suppression"
+  ],
+  "x": "In Addison's disease, prednisolone acts as glucocorticoid replacement for the cortisol the adrenal glands no longer produce.",
+  "xa": "البريدنيزولون في أديسون يعوض الكورتيزول الناقص."
+ },
+ "9576": {
+  "x": "B12 deficiency causes megaloblastic (pernicious) anemia and neurological damage such as numbness and memory problems.",
+  "xa": "نقص B12 يسبب أنيميا ومشاكل عصبية."
+ },
+ "9577": {
+  "x": "New inability to move the toes after the procedure points to peripheral nerve injury, which needs prompt reporting.",
+  "xa": "عدم تحريك أصابع القدم يدل على إصابة عصب طرفي."
+ },
+ "9580": {
+  "x": "Retained secretions in COPD provide a medium for bacteria, making pneumonia the highest risk.",
+  "xa": "تراكم الإفرازات في COPD يزيد خطر الالتهاب الرئوي (Pneumonia)."
+ },
+ "9581": {
+  "x": "Alveolar destruction causes air trapping and lung hyperinflation, producing a barrel chest.",
+  "xa": "الصدر البرميلي سببه تدمير الحويصلات واحتباس الهواء."
+ },
+ "9582": {
+  "x": "High-pitched whistling sounds from narrowed airways are wheezes.",
+  "xa": "الأصوات العالية الصفيرية = Wheezing."
+ },
+ "9583": {
+  "x": "Small, frequent, high-calorie, high-protein meals with rest beforehand reduce dyspnea and fatigue; high carbohydrates increase CO2 production.",
+  "xa": "مريض COPD: وجبات صغيرة متكررة عالية السعرات والبروتين."
+ },
+ "9585": {
+  "x": "Progressive airflow limitation in COPD can lead to respiratory failure.",
+  "xa": "COPD قد يؤدي إلى فشل تنفسي (Respiratory failure)."
+ },
+ "9586": {
+  "x": "Readmission with worsening symptoms is most often due to an acute exacerbation, usually triggered by infection.",
+  "xa": "سبب رجوع مريض COPD غالباً هجمة حادة بسبب عدوى."
+ },
+ "9587": {
+  "x": "Chronic bronchitis is defined by a productive cough with sputum for at least 3 months in 2 consecutive years.",
+  "xa": "الكحة مع البلغم المزمن = التهاب القصبات المزمن (Chronic bronchitis)."
+ },
+ "9589": {
+  "x": "COPD patients often have chronically elevated CO2, typically up to about 55 mmHg; much higher values indicate acute failure.",
+  "xa": "مريض COPD عادةً CO2 عنده 55 أو أقل."
+ },
+ "9590": {
+  "x": "Acknowledging fear and offering emotional support and reassurance is therapeutic; dismissing feelings is not.",
+  "xa": "قدّم دعم نفسي وطمأنة للمريض الخائف."
+ },
+ "9591": {
+  "x": "Use of accessory muscles and the tripod position show respiratory distress, so assessing and supporting gas exchange is the priority.",
+  "xa": "استخدام عضلات التنفس المساعدة: الأولوية تقييم ودعم تبادل الغازات."
+ },
+ "9592": {
+  "x": "Sudden severe pain with peritoneal signs suggests bowel perforation, a surgical emergency.",
+  "xa": "ألم مفاجئ مع التهاب البريتون = انثقاب (Perforation)."
+ },
+ "9594": {
+  "x": "Abdominal pain that eases after a bowel movement is a typical pattern in inflammatory bowel disease like Crohn's.",
+  "xa": "ألم كرون يخف بعد التبرز."
+ }
+}
