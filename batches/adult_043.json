@@ -1,0 +1,431 @@
+{
+ "10966": {
+  "x": "Moving a patient found face down with a head wound risks worsening a possible spinal injury, and leaving the room is unsafe, so the nurse first calls for help with the call button while staying with the patient.",
+  "xa": "أول شيء: اطلب المساعدة بزر النداء وابقَ مع المريض ولا تحركه (خوفاً من إصابة العمود الفقري).",
+  "a": 1,
+  "q": "A nurse enters a room and finds a patient lying face down on the floor and bleeding from a gash in the head. Which action should the nurse perform first?",
+  "o": [
+   "Check the client's vital signs",
+   "Push the call button for help",
+   "Turn the client face up to assess",
+   "Go out in the hall to get the nursing assistant to stay with the client while the nurse calls the physician"
+  ]
+ },
+ "10967": {
+  "x": "Functional nursing divides tasks among workers, making it economical, controllable and secure for staff, but it does not provide holistic assessment of patient needs and problems.",
+  "xa": "التمريض الوظيفي (Functional nursing) اقتصادي ومنظم لكنه لا يقيّم احتياجات المريض بشكل شامل.",
+  "q": "Functional nursing has some advantages. Which one is an exception?"
+ },
+ "10968": {
+  "x": "Self-report is direct and versatile, but it depends on honesty and recall, so it is not the most accurate or valid method of data collection.",
+  "xa": "التقرير الذاتي (Self-report) مباشر ومرن لكنه ليس الأدق لأنه يعتمد على صدق المشارك.",
+  "q": "He opts to use a self-report method. Which of the following is not true about this method?"
+ },
+ "10969": {
+  "x": "A Likert scale asks respondents to rate statements on a graded scale (strongly agree to strongly disagree), so it measures the degree of agreement or disagreement with attitudes.",
+  "xa": "مقياس ليكرت (Likert scale) يقيس درجة الموافقة أو عدم الموافقة.",
+  "a": 3,
+  "q": "He plans to use a Likert Scale to determine:",
+  "o": [
+   "Sensitivity",
+   "Compliance to expected standards",
+   "Level of satisfaction",
+   "Degree of agreement and disagreement"
+  ]
+ },
+ "10970": {
+  "x": "Sister Callista Roy's Adaptation Model describes four adaptive modes: physiological, self-concept, role function and interdependence.",
+  "xa": "نظرية روي (Roy) فيها أربعة أنماط للتكيّف (adaptation modes).",
+  "q": "He thinks of an appropriate theoretical framework. Whose theory addresses the four modes of adaptation?"
+ },
+ "10971": {
+  "x": "A horizontal organizational chart reads left to right, with top authority at the leftmost box and the lowest-level worker at the rightmost box.",
+  "xa": "في الهيكل الأفقي، أدنى موظف يكون في أقصى اليمين.",
+  "q": "In a horizontal chart, the lowest level worker is located at the:"
+ },
+ "10973": {
+  "x": "Span of control is the number of staff who report directly to one manager; unity of command means each worker has only one boss.",
+  "xa": "نطاق الإشراف (Span of control) هو عدد الموظفين الذين يتبعون مديراً واحداً.",
+  "q": "Ms. Valencia is responsible for the number of personnel reporting to her. This principle refers to:",
+  "o": [
+   "Span of control",
+   "Unity of command",
+   "Carrot and stick principle",
+   "Esprit d'corps"
+  ]
+ },
+ "10975": {
+  "x": "Elevating the legs uses gravity to promote venous and lymphatic return, reducing dependent ankle edema; fluid restriction needs an order and bandages or ROM are less effective.",
+  "xa": "رفع الساقين يقلل تورم القدمين (edema) بمساعدة الجاذبية.",
+  "q": "An elderly patient is admitted to the hospital with swollen ankles. The best way to limit edema of the feet is for the nurse to:"
+ },
+ "10976": {
+  "x": "When the nurse believes an order may harm the patient, the correct action is to contact the prescriber to clarify it before carrying it out.",
+  "xa": "إذا كان الأمر الطبي قد يضر المريض، تواصل مع الطبيب وناقشه قبل التنفيذ.",
+  "q": "An 84-year-old man has arthritis and is admitted for a severely edematous knee. The physician orders heat packs every 2 hours and you feel this order may worsen the tissue congestion. An appropriate nursing action would be:"
+ },
+ "10977": {
+  "x": "Diabetic patients should file toenails straight across and square rather than cutting, to avoid cuts and ingrown nails that can become infected.",
+  "xa": "مريض السكري يبرد أظافر القدم بشكل مستقيم (straight across) بدل قصها لتجنب الجروح.",
+  "q": "The correct way to trim the toenails of a patient with diabetes is to:"
+ },
+ "10978": {
+  "x": "Diuretics plus vomiting and diarrhea cause potassium loss, and hypokalemia can lead to dangerous cardiac arrhythmias.",
+  "xa": "المدرات مع القيء والإسهال تسبب نقص البوتاسيوم (Hypokalemia) واضطراب نظم القلب.",
+  "q": "A patient on diuretics has had vomiting and diarrhea for the past 3 days. Which of the following is this patient most at risk for developing?"
+ },
+ "10979": {
+  "x": "Humidified air moistens and thins thick secretions so they are easier to expectorate; the other measures help move secretions but do not loosen them as directly.",
+  "xa": "الهواء المرطب (humidified air) يميّع البلغم السميك ويسهل خروجه.",
+  "q": "A patient with pneumonia is coughing up purulent thick sputum. Which one of the following nursing measures is most likely helpful to loosen the secretions?"
+ },
+ "10980": {
+  "x": "A therapeutic relationship focuses on the patient's needs and helps the patient develop their own coping and problem-solving abilities, not on mutual benefit or sympathy.",
+  "xa": "العلاقة العلاجية هدفها مساعدة المريض ليساعد نفسه.",
+  "q": "Which of the following indicates the nurse is engaging in a therapeutic nurse-patient relationship?"
+ },
+ "10981": {
+  "x": "Acute pancreatitis typically causes severe, steady epigastric pain that radiates to the back.",
+  "xa": "ألم التهاب البنكرياس (pancreatitis) شديد في أعلى البطن ويمتد للظهر.",
+  "q": "When caring for a patient with acute pancreatitis, the patient is most likely to complain of pain which is:"
+ },
+ "10982": {
+  "x": "Serum amylase and lipase are released from the inflamed pancreas, so their elevation is a hallmark of pancreatitis.",
+  "xa": "ارتفاع الأميليز والليبيز (amylase & lipase) علامة التهاب البنكرياس.",
+  "q": "Elevated levels of amylase and lipase in the blood are common in:"
+ },
+ "10983": {
+  "x": "Caffeine and other stimulants can alter brain wave activity, so they are withheld before an EEG; meals are allowed, hair is washed not shaved, and sedatives are avoided unless ordered.",
+  "xa": "قبل تخطيط الدماغ (EEG) يُمنع الكافيين (القهوة والشاي).",
+  "q": "In preparing the patient for an electroencephalogram (EEG), the nurse should:"
+ },
+ "10984": {
+  "x": "Aluminum-containing antacids commonly cause constipation, whereas magnesium antacids cause diarrhea.",
+  "xa": "هيدروكسيد الألومنيوم (Aluminum hydroxide) يسبب الإمساك.",
+  "q": "A patient has been taking aluminum hydroxide daily for 3 weeks. The nurse should be alert for which of the following side effects?"
+ },
+ "10985": {
+  "x": "Restlessness is an early sign of hypoxia in respiratory failure; cyanosis is a late sign.",
+  "xa": "التململ (restlessness) علامة مبكرة لنقص الأكسجين، والزرقة (cyanosis) علامة متأخرة.",
+  "q": "An early sign of acute respiratory failure is:"
+ },
+ "10986": {
+  "x": "Proper hand hygiene is the single most effective measure to prevent hospital-acquired infections.",
+  "xa": "غسل اليدين الصحيح أهم وسيلة لمنع عدوى المستشفيات.",
+  "q": "Which of the following actions is the most effective measure to reduce hospital-acquired infections?"
+ },
+ "10987": {
+  "x": "Emptying the bladder before paracentesis keeps it out of the trocar's path and prevents accidental bladder puncture.",
+  "xa": "يفرغ المريض المثانة قبل بزل البطن (paracentesis) لمنع ثقب المثانة.",
+  "q": "The rationale for having the patient void before an abdominal paracentesis procedure is to:"
+ },
+ "10988": {
+  "x": "Soft lenses are removed by gently pinching the lens between thumb and finger and lifting it off the eye; suction cups are for hard lenses and cotton can injure the cornea.",
+  "xa": "العدسة اللينة تُزال بقرصها بلطف بين الإصبعين ورفعها عن العين.",
+  "q": "To remove soft contact lenses from the eyes of an unconscious patient, the nurse should:",
+  "o": [
+   "Use a small suction cup placed on the lenses",
+   "Pinch the lens off the eye then slide it off the cornea",
+   "Lift the lenses with a dry cotton ball that adheres to the lenses",
+   "Tense the lateral canthus while stimulating a blink reflex by the patient"
+  ]
+ },
+ "10989": {
+  "x": "Chemotherapy drugs such as cyclophosphamide are hazardous and require special certification and training before a nurse administers them.",
+  "xa": "إعطاء العلاج الكيميائي (Chemotherapy) يحتاج تدريب وشهادة خاصة.",
+  "q": "Which of the following tasks requires specialized education and should be performed by the nurse only after the training has been completed?"
+ },
+ "10990": {
+  "x": "Level of consciousness is assessed through arousal and responsiveness, such as verbal response (part of the Glasgow Coma Scale).",
+  "xa": "مستوى الوعي يُقيّم بالاستجابة اللفظية (verbal response) ضمن مقياس جلاسكو (GCS).",
+  "q": "A 65-year-old patient is admitted with ischemic stroke. Which of the following would be initially assessed by the nurse to determine the patient's level of consciousness?"
+ },
+ "10991": {
+  "x": "Most glucose meter errors come from user technique, so periodically re-evaluating and retraining patients keeps self-monitoring accurate.",
+  "xa": "إعادة تدريب المريض دورياً على جهاز السكر تحسّن دقة القياس.",
+  "q": "To promote accuracy of self-monitoring of blood glucose by patients, the nurse should:"
+ },
+ "10992": {
+  "x": "Hypotonic fluids have lower osmolality than plasma, so water moves from the vessels into the cells.",
+  "xa": "المحلول ناقص التوتر (Hypotonic) يُدخل السوائل إلى داخل الخلايا.",
+  "q": "The administration of which of the following types of parenteral fluids would result in a lowering of the osmotic pressure and cause the fluid to move into the cells?"
+ },
+ "10993": {
+  "x": "Ongoing continuing education keeps nursing knowledge and skills current, maintaining competence.",
+  "xa": "التعليم المستمر يحافظ على كفاءة الممرض.",
+  "q": "A nurse can ensure she maintains her competency to practice through:"
+ },
+ "10994": {
+  "x": "Albumin raises oncotic pressure, pulling ascitic and interstitial fluid back into the vessels, which is then excreted, so increased urine output shows the desired effect.",
+  "xa": "الألبومين يسحب السوائل للأوعية فيزيد إدرار البول، وهذا دليل فعاليته.",
+  "q": "A patient with liver cirrhosis receives 100 mL of 25% serum albumin intravenously. Which of the following findings would best indicate that the albumin is having its desired effect?"
+ },
+ "10995": {
+  "x": "Blood from the upper GI tract is digested as it passes through the intestine, producing black, tarry stools (melena); bright red suggests lower GI bleeding.",
+  "xa": "البراز الأسود (melena) يدل على نزيف في الجهاز الهضمي العلوي.",
+  "q": "The nurse should suspect that a patient has bleeding in the upper gastrointestinal tract when the color of the patient's stool is:"
+ },
+ "10996": {
+  "x": "Vitamin D is required for intestinal absorption of calcium, so its deficiency reduces calcium absorption.",
+  "xa": "فيتامين د (Vitamin D) ضروري لامتصاص الكالسيوم.",
+  "q": "A deficiency of which of the following vitamins can affect the absorption of calcium?"
+ },
+ "10997": {
+  "x": "Sudden hypotension, tachycardia, cyanosis, tachypnea and mental status change in a patient with a central line suggest an air embolism.",
+  "xa": "هبوط مفاجئ بالضغط وزرقة وضيق نفس مع القسطرة المركزية يدل على انصمام هوائي (air embolism).",
+  "q": "A patient with a central venous line develops sudden clinical manifestations that include a decrease in blood pressure, an elevated heart rate, cyanosis, tachypnea, and changes in mental status. Which of the following is the most likely cause of these symptoms?"
+ },
+ "10998": {
+  "x": "Urine left standing in the drainage bag is a medium for bacterial growth, so regular emptying reduces the risk of contamination and catheter-associated infection.",
+  "xa": "تفريغ كيس البول بانتظام يمنع تكاثر البكتيريا.",
+  "q": "A urine collection bag should be emptied as necessary and at least every 8 hours to prevent:"
+ },
+ "10999": {
+  "x": "Dyspnea is common at end of life from many causes, and when it results from fluid overload, diuretics can relieve it.",
+  "xa": "ضيق النفس الناتج عن زيادة السوائل في نهاية الحياة يتحسن بالمدرات (diuretics).",
+  "q": "Which of the following statements accurately describes the occurrence of dyspnea in patients who are receiving end-of-life care?"
+ },
+ "11000": {
+  "x": "A history of multiple allergies and asthma means an atopic patient at higher risk of hypersensitivity reactions to new medications.",
+  "xa": "المريض كثير الحساسية معرّض لتفاعل تحسسي (hypersensitivity) من الأدوية.",
+  "q": "While assessing a patient, the nurse learns that he has a history of allergic rhinitis, asthma, and multiple food allergies. The nurse must:"
+ },
+ "11001": {
+  "x": "Crossing the legs causes adduction and can dislocate the new hip prosthesis; a pillow between the legs and abduction are encouraged.",
+  "xa": "بعد تبديل مفصل الورك يُمنع وضع رجل على رجل لتجنب خلع المفصل.",
+  "q": "The nurse teaches a patient recovering from a total hip replacement that it is important to avoid:"
+ },
+ "11002": {
+  "x": "Duodenal ulcer pain is a gnawing or burning epigastric pain that typically occurs when the stomach is empty and is relieved by food.",
+  "xa": "ألم قرحة الاثني عشر (duodenal ulcer) يخف مع الأكل.",
+  "q": "A patient with a duodenal peptic ulcer would describe his pain as:"
+ },
+ "11003": {
+  "x": "Giving an analgesic before exercise reduces pain so the patient can participate fully in the rehabilitation program.",
+  "xa": "أعطِ مسكناً قبل التمارين ليتمكن المريض من أدائها.",
+  "q": "A patient has had a total hip joint replacement. Which of the following actions should the nurse consider for the patient's daily recommended exercise program?",
+  "o": [
+   "Administering an analgesic before exercising",
+   "Discontinuing the program if the patient dislikes it",
+   "Continuing exercises in spite of severe pain",
+   "Evaluating effectiveness of exercise based on pain scale"
+  ]
+ },
+ "11004": {
+  "x": "The liver synthesizes albumin, so its level falls in hepatic dysfunction, while bilirubin, ammonia and liver enzymes rise.",
+  "xa": "في أمراض الكبد ينخفض الألبومين (Albumin) وترتفع البقية.",
+  "q": "Which of the following laboratory blood values is expected to be decreased in hepatic dysfunction?"
+ },
+ "11005": {
+  "x": "Keeping a diary helps identify allergens and triggers so the patient can avoid them, which is the basis of controlling allergic rhinitis.",
+  "xa": "تسجيل مذكرات بأوقات الحساسية ومسبباتها يساعد على تجنب المحفزات.",
+  "q": "A patient with allergic rhinitis reports severe nasal congestion, sneezing, and watery eyes at various times of the year. To help the patient control these symptoms, the nurse advises the patient to:"
+ },
+ "11006": {
+  "x": "For a piggyback (secondary) infusion to run, the secondary bag must hang higher than the primary, so the primary is lowered using the extension hook.",
+  "xa": "في المحلول الثانوي (piggyback) يكون المحلول الأساسي أخفض من الثانوي.",
+  "q": "A nurse prepares to set up a secondary (piggyback) intravenous infusion. The primary IV infusing is normal saline. In order for the secondary infusion to run correctly, the nurse should set up the primary IV to:"
+ },
+ "11007": {
+  "x": "During a tonic-clonic seizure the priority is safety: protect the patient from injury, never restrain or put anything in the mouth.",
+  "xa": "أثناء نوبة الصرع: احمِ المريض من الإصابة ولا تقيّده.",
+  "q": "Which of the following actions is the most appropriate when the nurse is responding to a patient during a tonic-clonic seizure?"
+ },
+ "11008": {
+  "x": "The first step on finding a client on the floor is to check responsiveness (and airway/breathing) before moving the client or asking questions.",
+  "xa": "أول خطوة عند إيجاد مريض على الأرض: تأكد هل يستجيب (responsive).",
+  "q": "A nurse enters a room and finds a client lying on the floor. Which of the following actions should the nurse perform first?"
+ },
+ "11009": {
+  "x": "Bleeding after colposcopy with biopsy is the physiological priority, so assisting with silver nitrate to control it comes before teaching or emotional support.",
+  "xa": "السيطرة على النزيف بعد التنظير المهبلي (colposcopy) أولوية.",
+  "q": "A nurse is planning care for a client who has undergone colposcopy. Which of the following actions should the RN take first?"
+ },
+ "11010": {
+  "x": "Tingling, carpal spasm and rapid deep breathing under stress indicate anxiety-induced hyperventilation and respiratory alkalosis; rebreathing exhaled CO2 (paper bag) corrects it.",
+  "xa": "فرط التنفس بسبب القلق يسبب قلوية تنفسية، والتنفس في كيس ورقي يرفع CO2.",
+  "q": "Before an oral defense, a 21-year-old nursing student goes to the clinic with tingling sensations, palpitations, and chest tightness. Deep, rapid breathing and carpal spasms are also observed. What is the nursing priority action?"
+ },
+ "11011": {
+  "x": "Values are the foundation of an organization; standards and criteria are derived from them, so identifying departmental values is the primary task for an effective control system.",
+  "xa": "القيم (values) هي الأساس الذي تُبنى عليه المعايير في نظام الرقابة.",
+  "q": "St. Raphael Medical Center just opened its new Performance Improvement Department. Ms. Valencia is appointed as the Quality Control Officer. Which of the following is a primary task that they should perform to have an effective control system?"
+ },
+ "11012": {
+  "x": "Facial twitching (Chvostek's sign) indicates hypocalcemia, so the nurse should check the calcium level.",
+  "xa": "ارتعاش الوجه (Chvostek sign) يدل على نقص الكالسيوم.",
+  "q": "The LPN reports that a client's blood pressure and heart rate have decreased, and that one side of her face twitches when assessed. What is the most appropriate action for the nurse?"
+ },
+ "11013": {
+  "x": "Controlling involves setting standards, measuring performance, comparing it to standards and correcting deviations; identifying possible courses of action belongs to planning/decision making.",
+  "xa": "تحديد البدائل (courses of action) من التخطيط وليس من خطوات الرقابة.",
+  "q": "The following are basic steps in the controlling process of the department. Which of the following is not included?"
+ },
+ "11014": {
+  "x": "Prominent U waves on the ECG are a classic sign of hypokalemia, so potassium should be monitored.",
+  "xa": "موجة U على تخطيط القلب تدل على نقص البوتاسيوم (Hypokalemia).",
+  "q": "The telemetry monitor watcher informs the nurse that the client developed prominent U waves. Which laboratory value should the nurse monitor?"
+ },
+ "11015": {
+  "x": "A magnesium of 0.8 mEq/L is well below normal (about 1.5–2.5) and risks arrhythmias and seizures; the other values are only slightly abnormal.",
+  "xa": "المغنيسيوم 0.8 منخفض جداً وهو الأخطر (الطبيعي 1.5–2.5).",
+  "q": "The nurse just received the client's morning laboratory results. Which of these results is of most concern?"
+ },
+ "11016": {
+  "x": "Madeleine Leininger developed transcultural nursing theory (culture care diversity and universality).",
+  "xa": "ليننجر (Leininger) صاحبة نظرية التمريض عبر الثقافات."
+ },
+ "11017": {
+  "x": "Written nursing procedures describe how care is delivered, so they are process standards; structure refers to resources and outcome to results.",
+  "xa": "الإجراءات التمريضية من معايير العملية (Process standards).",
+  "q": "When she presents the nursing procedures to be followed, she refers to what type of standards?",
+  "o": [
+   "Process",
+   "Outcome",
+   "Structure",
+   "Criteria"
+  ]
+ },
+ "11018": {
+  "x": "An effective control process improves results, and a measurable rise in customer satisfaction is evidence of that; span of control is an organizing concept, not an outcome.",
+  "xa": "زيادة رضا المرضى دليل على فعالية الرقابة.",
+  "a": 3,
+  "q": "Which of the following is evidence that the controlling process is effective?"
+ },
+ "11020": {
+  "x": "Criteria are the specific measurable characteristics used to judge whether a standard of care has been met.",
+  "xa": "المعايير التفصيلية (Criteria) هي صفات تُستخدم لقياس مستوى الرعاية."
+ },
+ "11021": {
+  "x": "Validity is the degree to which an instrument measures what it is intended to measure; reliability is its consistency.",
+  "xa": "الصدق (Validity) يعني أن الأداة تقيس ما وُضعت لقياسه.",
+  "q": "Which of the following terms refers to the degree to which an instrument measures what it is supposed to measure?",
+  "o": [
+   "Validity",
+   "Reliability",
+   "Meaningfulness",
+   "Sensitivity"
+  ]
+ },
+ "11022": {
+  "x": "A study of quality of nursing care looks at competence, caring and responsiveness; nurses' salary is not a quality-of-care variable and would be excluded.",
+  "xa": "راتب الممرض ليس من متغيرات جودة الرعاية.",
+  "q": "Which of the following variables will he likely exclude in his study of quality of nursing care?"
+ },
+ "11023": {
+  "x": "Modular nursing assigns a small team led by an RN to patients grouped in one geographic area, often with similar conditions.",
+  "xa": "التمريض المعياري (Modular nursing) فريق بقيادة ممرض لمرضى في منطقة جغرافية واحدة."
+ },
+ "11024": {
+  "x": "Induction is the phase after selection in which the new employee completes paperwork and is placed on the payroll, before orientation.",
+  "xa": "مرحلة الاستقراء (Induction) تشمل التسجيل في الرواتب وإكمال الأوراق."
+ },
+ "11025": {
+  "x": "SLE can involve the kidneys (lupus nephritis), which commonly causes hypertension; it is multisystem and not always fatal.",
+  "xa": "الذئبة (SLE) قد تسبب ارتفاع الضغط بسبب إصابة الكلى.",
+  "q": "Which statement about systemic lupus erythematosus (SLE) is correct?"
+ },
+ "11027": {
+  "x": "Radiation is energy emitted and transmitted through space as waves or particles.",
+  "xa": "الإشعاع (Radiation) طاقة تنتقل عبر الفراغ."
+ },
+ "11028": {
+  "x": "High-risk conditions threatening life, such as pre-eclampsia, take priority when planning a health program.",
+  "xa": "الحالات الخطرة مثل تسمم الحمل (Pre-eclampsia) لها الأولوية في البرنامج.",
+  "q": "A health program is being planned for the community. Which of the following should be given priority in the program?"
+ },
+ "11030": {
+  "x": "Rebound tenderness indicates peritoneal irritation and is a classic sign of appendicitis.",
+  "xa": "الألم الارتدادي (Rebound tenderness) علامة كلاسيكية لالتهاب الزائدة."
+ },
+ "11031": {
+  "x": "Rebound tenderness, especially at McBurney's point, is commonly associated with appendicitis.",
+  "xa": "الألم الارتدادي يرتبط غالباً بالتهاب الزائدة (Appendicitis)."
+ },
+ "11033": {
+  "x": "Impetigo is a contagious bacterial skin infection with red lesions around the mouth that become pustular, rupture and form honey-colored crusts.",
+  "xa": "الحصف (Impetigo) بثور حول الفم تنفجر وتكوّن قشوراً عسلية.",
+  "q": "Red lesions become pustular, rupture and crust around the mouth. What is this?"
+ },
+ "11034": {
+  "x": "Redness, warmth and tenderness along the vein are signs of phlebitis; infiltration causes coolness, pallor and swelling.",
+  "xa": "احمرار وسخونة وألم مكان الكانيولا = التهاب الوريد (Phlebitis)."
+ },
+ "11037": {
+  "x": "Cohort studies follow exposed and unexposed groups over time to measure incidence, so relative risk can be calculated directly; case-control studies give odds ratios.",
+  "xa": "الخطر النسبي (Relative risk) يُحسب مباشرة من دراسة الأتراب (Cohort)."
+ },
+ "11039": {
+  "x": "Wheezing is the hallmark of bronchial asthma, caused by narrowed airways; restlessness reflects hypoxia and fever may accompany a triggering infection.",
+  "xa": "الصفير (wheezing) علامة مميزة للربو (Asthma).",
+  "q": "A patient presents with fever, restlessness, and wheezing. What is the most likely diagnosis?"
+ },
+ "11042": {
+  "x": "Rheumatic fever can permanently damage heart valves, causing rheumatic heart disease.",
+  "xa": "الحمى الروماتيزمية قد تسبب مرض القلب الروماتيزمي (Rheumatic heart disease)."
+ },
+ "11043": {
+  "x": "Rheumatic fever typically follows a recent streptococcal (group A) throat infection.",
+  "xa": "الحمى الروماتيزمية يسبقها عادة التهاب حلق بالبكتيريا العقدية (Streptococcus).",
+  "q": "What history is typically associated with rheumatic fever?"
+ },
+ "11044": {
+  "x": "Rheumatic fever is an autoimmune complication of group A beta-hemolytic streptococcal pharyngitis.",
+  "xa": "سببها البكتيريا العقدية من المجموعة أ (Group A beta-hemolytic Streptococcus)."
+ },
+ "11045": {
+  "x": "The mitral valve is most often affected in rheumatic heart disease, followed by the aortic valve.",
+  "xa": "الصمام الأكثر إصابة في الحمى الروماتيزمية هو الصمام الميترالي (Mitral)."
+ },
+ "11046": {
+  "x": "Rheumatoid arthritis causes morning stiffness lasting more than an hour that improves with activity.",
+  "xa": "التهاب المفاصل الروماتويدي يسبب تيبساً صباحياً (morning stiffness).",
+  "q": "Which is characteristic of rheumatoid arthritis?"
+ },
+ "11047": {
+  "x": "Chronic RA damages joints and tendons, producing swan neck deformity and ulnar deviation of the fingers.",
+  "xa": "الروماتويد يسبب تشوه عنق البجعة (Swan neck) وانحراف الأصابع للزندي."
+ },
+ "11048": {
+  "x": "Children's short, wide, horizontal eustachian tubes and bottle/formula feeding (especially lying flat) increase the risk of acute otitis media; breastfeeding is protective.",
+  "xa": "قناة استاكيوس القصيرة العريضة والرضاعة الصناعية تزيد خطر التهاب الأذن الوسطى.",
+  "q": "Which are risk factors for acute otitis media?"
+ },
+ "11051": {
+  "x": "Rovsing's sign is pain felt in the right lower quadrant when the left lower quadrant is palpated, suggesting appendicitis.",
+  "xa": "علامة روفسينج (Rovsing): ألم في الجهة اليمنى السفلى عند الضغط على اليسرى.",
+  "q": "Which describes Rovsing's sign?"
+ },
+ "11052": {
+  "x": "A positive Rovsing's sign (RLQ pain on LLQ pressure) suggests appendicitis.",
+  "xa": "علامة روفسينج تدل على التهاب الزائدة (Appendicitis)."
+ },
+ "11054": {
+  "x": "Rovsing's sign is positive in appendicitis due to peritoneal irritation in the RLQ.",
+  "xa": "علامة روفسينج إيجابية في التهاب الزائدة.",
+  "q": "Rovsing's sign is positive in:"
+ },
+ "11055": {
+  "x": "Lochia rubra should have a fleshy, non-offensive smell; a foul odor suggests postpartum infection (endometritis).",
+  "xa": "رائحة كريهة في دم النفاس (lochia) تدل على عدوى.",
+  "q": "Lochia rubra with a foul (bad) odor indicates infection?"
+ },
+ "11056": {
+  "x": "SMART goals are Specific, Measurable, Achievable, Relevant and Time-bound; 'random' is not part of it.",
+  "xa": "أهداف SMART: محددة، قابلة للقياس، قابلة للتحقيق، واقعية، ومحددة بوقت."
+ },
+ "11057": {
+  "x": "STEMI is an emergency: activate the response team, give aspirin and oxygen if hypoxic, and prepare for rapid reperfusion with PCI or thrombolytics.",
+  "xa": "جلطة STEMI طارئة: أسبرين وأكسجين وتجهيز لإعادة التروية (PCI أو مذيبات الجلطة).",
+  "q": "What are the immediate actions for an ST-elevation MI (STEMI)?"
+ },
+ "11058": {
+  "x": "Leads II, III and aVF view the inferior wall of the heart, usually supplied by the right coronary artery.",
+  "xa": "ارتفاع ST في II وIII وaVF يدل على جلطة الجدار السفلي (Inferior)."
+ },
+ "11059": {
+  "x": "SWOT analysis relies on the judgment of those performing it to classify strengths, weaknesses, opportunities and threats, so it is considered subjective.",
+  "xa": "تحليل SWOT يعتمد على رأي الأشخاص لذلك يعتبر ذاتياً (subjective).",
+  "a": 0
+ }
+}

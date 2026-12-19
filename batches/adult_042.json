@@ -1,0 +1,434 @@
+{
+ "10873": {
+  "q": "Patient with splenomegaly and growth retardation most likely has:",
+  "o": [
+   "Iron deficiency anemia",
+   "Sickle cell anemia",
+   "Aplastic anemia",
+   "Vitamin B12 deficiency anemia"
+  ],
+  "x": "Chronic hemolytic anemias such as sickle cell disease (and thalassemia) cause splenic sequestration/enlargement and poor growth in children. Iron deficiency, aplastic and B12 anemias do not typically cause splenomegaly with growth failure.",
+  "xa": "تضخم الطحال مع تأخر النمو يدل على أنيميا انحلالية مثل الأنيميا المنجلية (Sickle cell)."
+ },
+ "10876": {
+  "x": "Regular blood transfusions keep hemoglobin adequate, suppress ineffective erythropoiesis and prevent bone deformities and growth failure in thalassemia. Iron supplements are avoided because these patients already suffer iron overload.",
+  "xa": "مريض الثلاسيميا يحتاج نقل دم منتظم (Blood transfusion) ولا يُعطى حديد."
+ },
+ "10877": {
+  "x": "Thyroid storm is a hypermetabolic crisis producing tachycardia, high fever, agitation/anxiety and weight loss. Bradycardia, hypothermia and weight gain point to hypothyroidism.",
+  "xa": "العاصفة الدرقية (Thyroid storm) تسبب تسارع القلب وحرارة عالية وقلق."
+ },
+ "10878": {
+  "x": "An unconscious diabetic is assumed hypoglycemic, and since nothing can be given by mouth, glucagon IM (or IV dextrose) raises blood glucose quickly. Oral juice or water risks aspiration and insulin would worsen hypoglycemia.",
+  "xa": "مريض السكري الفاقد للوعي يُعطى جلوكاجون بالعضل (Glucagon IM) وليس شيئًا بالفم."
+ },
+ "10879": {
+  "x": "Seeing walk-in patients without appointments (with triage) allows the nurse to identify urgent or critical conditions early so they are treated without delay.",
+  "xa": "استقبال المرضى بدون موعد يساعد على اكتشاف الحالات الحرجة مبكرًا."
+ },
+ "10880": {
+  "x": "For lumbar puncture the patient is placed side-lying (lateral decubitus) with knees drawn to the chest and chin tucked to widen the intervertebral spaces; sitting bent forward is an alternative.",
+  "xa": "وضعية البزل القطني (Lumbar puncture) هي الاستلقاء على الجنب مع ضم الركبتين للصدر."
+ },
+ "10881": {
+  "x": "Cluster A (paranoid, schizoid, schizotypal) disorders are described as odd and eccentric. Cluster B is dramatic/emotional and Cluster C is anxious/fearful.",
+  "xa": "اضطرابات الشخصية من الفئة A تتميز بالغرابة والشذوذ (Odd and eccentric)."
+ },
+ "10882": {
+  "x": "Ordering stress tests without a clear clinical indication is overuse (misuse) of healthcare services, adding cost and risk without benefit.",
+  "xa": "طلب فحوصات بدون داعٍ طبي يعتبر إفراطًا في استخدام الخدمات الصحية (Overuse)."
+ },
+ "10883": {
+  "x": "Red meat (and organ meats, some seafood) is rich in purines, which are broken down to uric acid and can trigger gout attacks. Eggs, nuts and chicken are lower in purines.",
+  "xa": "مريض النقرس (Gout) يتجنب اللحوم الحمراء لأنها غنية بالبيورين (Purines)."
+ },
+ "10884": {
+  "x": "Red meat is a high-protein, high-purine food that raises uric acid and should be limited in gout. Eggs, milk and vegetables are acceptable low-purine choices.",
+  "xa": "مريض النقرس يقلل اللحوم الحمراء لأنها ترفع حمض اليوريك (Uric acid)."
+ },
+ "10885": {
+  "x": "Pernicious anemia results from lack of intrinsic factor, so vitamin B12 cannot be absorbed, causing megaloblastic anemia and neurological signs.",
+  "xa": "الأنيميا الخبيثة (Pernicious anemia) سببها نقص فيتامين B12 لنقص العامل الداخلي."
+ },
+ "10886": {
+  "x": "Phlebitis is inflammation of a vein, shown by redness, warmth, pain and a cord-like vein at the IV site. Leakage of fluid into tissue is infiltration.",
+  "xa": "التهاب الوريد (Phlebitis) هو التهاب في جدار الوريد."
+ },
+ "10887": {
+  "x": "The abdomen is examined by inspection, then auscultation, then percussion and palpation, because touching the abdomen first can alter bowel sounds.",
+  "xa": "ترتيب فحص البطن: نظر ثم سماع ثم قرع ثم جس (I-A-P-P)."
+ },
+ "10888": {
+  "x": "Physiologic jaundice appears after the first 24 hours of life (usually day 2–3); jaundice within 24 hours is pathologic until proven otherwise.",
+  "xa": "الصفار الفسيولوجي يظهر بعد أول 24 ساعة من الولادة."
+ },
+ "10889": {
+  "x": "Physiologic jaundice typically appears after 24 hours of age as the immature liver handles bilirubin slowly; jaundice in the first 24 hours suggests a pathologic cause such as hemolysis.",
+  "xa": "الصفار الطبيعي يبدأ بعد 24 ساعة، أما خلال أول يوم فهو مرضي."
+ },
+ "10890": {
+  "x": "Physiologic jaundice usually becomes visible on day 2–3 of life and resolves within about 1–2 weeks. Onset in the first 24 hours is pathologic.",
+  "xa": "الصفار الفسيولوجي يظهر غالبًا في اليوم الثاني إلى الثالث."
+ },
+ "10892": {
+  "x": "Physiological jaundice begins after 24 hours of birth; earlier onset (within 6–12 hours or first day) indicates pathologic jaundice.",
+  "xa": "الصفار الفسيولوجي يبدأ بعد 24 ساعة من الولادة."
+ },
+ "10893": {
+  "x": "Physiological jaundice is most commonly seen around day 2–3 after birth and usually fades by the end of the first week or two.",
+  "xa": "الصفار الفسيولوجي يكون أوضح في اليوم 2–3 بعد الولادة."
+ },
+ "10894": {
+  "q": "Picture of a yellow safety box. What is it used for?",
+  "x": "The yellow puncture-resistant safety box is the sharps container for needles, blades and other sharps, which are dropped in immediately after use without recapping.",
+  "xa": "الصندوق الأصفر المقاوم للثقب للأدوات الحادة (Sharps) مثل الإبر."
+ },
+ "10896": {
+  "x": "A positive Kernig sign (pain/resistance on extending the knee with hip flexed) indicates meningeal irritation, as in meningitis.",
+  "xa": "علامة كيرنيغ (Kernig sign) الإيجابية تدل على تهيج السحايا."
+ },
+ "10897": {
+  "x": "Both Kernig's and Brudzinski's signs are classic indicators of meningeal irritation in meningitis.",
+  "xa": "علامتا Kernig و Brudzinski كلتاهما تدلان على التهاب السحايا."
+ },
+ "10898": {
+  "x": "A headache that worsens when sitting/standing and eases lying flat after lumbar puncture is a post-dural puncture headache from CSF leakage; treat with lying flat, fluids and analgesia.",
+  "xa": "الصداع الذي يزيد عند الجلوس بعد البزل القطني سببه تسرب السائل النخاعي (Post-dural puncture headache)."
+ },
+ "10899": {
+  "x": "The posterior pituitary releases oxytocin and ADH (vasopressin). FSH, LH and prolactin come from the anterior pituitary.",
+  "xa": "الغدة النخامية الخلفية تفرز الأوكسيتوسين (Oxytocin) و ADH."
+ },
+ "10900": {
+  "q": "A multiparous patient has just delivered. How often should postpartum vital signs be taken?",
+  "o": [
+   "Every hour for the first 2 hours",
+   "Every 30 minutes for the first hour",
+   "Every 15 minutes for the first hour",
+   "Every 5 minutes for the first 30 minutes"
+  ],
+  "a": 2,
+  "x": "During the fourth stage of labor, vital signs, fundus and lochia are checked every 15 minutes for the first hour (then every 30 minutes for the second hour) to detect hemorrhage early.",
+  "xa": "بعد الولادة تُقاس العلامات الحيوية كل 15 دقيقة في الساعة الأولى."
+ },
+ "10901": {
+  "x": "Postural drainage is stopped once secretions are cleared (minimal/clear sputum and clear breath sounds), as its goal is mobilizing secretions.",
+  "xa": "يُوقف التصريف الوضعي (Postural drainage) عندما تخف الإفرازات وتصبح صافية."
+ },
+ "10903": {
+  "q": "How can conduction and evaporation heat loss be prevented in newborns?",
+  "x": "Covering the head (and drying) limits evaporative loss, and placing the baby on a warm surface prevents conductive loss. The other options address convection or radiation, or only one mechanism.",
+  "xa": "تغطية رأس المولود ووضعه على سطح دافئ يمنع فقد الحرارة بالتبخر والتوصيل."
+ },
+ "10904": {
+  "x": "Turner syndrome (45,X) with ovarian dysgenesis is a leading cause of primary amenorrhea and must be ruled out in a 15-year-old who has never menstruated.",
+  "xa": "انقطاع الدورة الأولي عند بنت 15 سنة يستدعي استبعاد متلازمة تيرنر (Turner syndrome)."
+ },
+ "10905": {
+  "x": "In primary nursing one registered nurse is responsible for a patient's care throughout the stay, planning 24-hour care with associate nurses covering other shifts.",
+  "xa": "التمريض الأولي (Primary nursing): ممرضة واحدة مسؤولة عن المريض طوال إقامته."
+ },
+ "10906": {
+  "x": "Primary nursing means one nurse holds responsibility and accountability for the total care of assigned patients; task-based care is functional nursing.",
+  "xa": "في التمريض الأولي ممرضة واحدة مسؤولة عن الرعاية الكاملة للمريض."
+ },
+ "10907": {
+  "a": 0,
+  "x": "A nursing care plan's main purpose is to identify and address the individual patient's needs, guiding individualized, goal-directed care; nursing diagnoses are one step within it, and medical diagnosis is the physician's role.",
+  "xa": "الهدف الأساسي من خطة الرعاية التمريضية هو تحديد احتياجات المريض وتلبيتها."
+ },
+ "10908": {
+  "q": "Primary role of the nurse (regarding pain and discomfort):",
+  "o": [
+   "Only administer meds",
+   "Document findings",
+   "Promote comfort and relieve pain",
+   "Assist physician only"
+  ],
+  "x": "A core nursing role is promoting comfort and relieving pain using both medications and non-drug measures; documentation and assisting are part of care but not the primary goal.",
+  "xa": "دور الممرضة الأساسي تجاه الألم هو تخفيفه وتعزيز راحة المريض."
+ },
+ "10909": {
+  "x": "Before implementing a barcode medication administration system, planning should start by analyzing current workflows so the system fits real practice; skipping pilots, removing scanners or sharing logins undermines safety.",
+  "xa": "أول خطوة قبل تطبيق نظام إلكتروني للأدوية هي تحليل سير العمل الحالي."
+ },
+ "10911": {
+  "x": "Hypoglycemia in a conscious patient is treated first with 15 g of fast-acting simple carbohydrate, then glucose is rechecked in 15 minutes. Insulin would worsen it.",
+  "xa": "أول إجراء لهبوط السكر عند المريض الواعي إعطاء سكريات بسيطة سريعة (15 g)."
+ },
+ "10912": {
+  "x": "Trained medical interpreters ensure accurate communication and protect confidentiality; family members may omit or change information.",
+  "xa": "المترجم الطبي المختص يضمن دقة التواصل والحفاظ على السرية."
+ },
+ "10913": {
+  "q": "Prolapsed cord: what is the priority intervention?",
+  "x": "With cord prolapse, the nurse relieves pressure on the cord by positioning (Trendelenburg or knee-chest) and covers an exposed cord with sterile saline-moistened gauze; the cord must never be pushed back.",
+  "xa": "في هبوط الحبل السري: غطِّه بشاش مبلل بمحلول ملحي وضع الأم في وضع Trendelenburg أو knee-chest."
+ },
+ "10914": {
+  "x": "Umbilical cord care means keeping the stump clean and dry, folding the diaper below it and sponge bathing until it falls off; routine ointments and submersion are not recommended.",
+  "xa": "العناية بالحبل السري: إبقاؤه نظيفًا وجافًا."
+ },
+ "10915": {
+  "x": "Psoriasis commonly affects extensor surfaces such as the scalp, elbows and knees with silvery scaly plaques; among these options the scalp is the classic site.",
+  "xa": "الصدفية (Psoriasis) تصيب عادة فروة الرأس والمرفقين والركبتين."
+ },
+ "10917": {
+  "q": "A patient admitted to the medical ward 10 days ago keeps repeating that he will die. What should the nurse do?",
+  "x": "Asking the patient to explore and express why he feels this way is therapeutic and assesses his fear or possible depression; false reassurance or ignoring blocks communication.",
+  "xa": "اسأل المريض عن سبب شعوره ليعبر عن مخاوفه، ولا تعطه طمأنة زائفة."
+ },
+ "10918": {
+  "q": "A patient with hyperparathyroidism has symptoms of high calcium. What is the initial treatment?",
+  "x": "Acute hypercalcemia is treated first with IV isotonic saline to dilute calcium and promote renal excretion, plus calcitonin for rapid lowering; bisphosphonates act more slowly.",
+  "xa": "علاج ارتفاع الكالسيوم الحاد: محلول ملحي وريدي (Normal saline) مع الكالسيتونين."
+ },
+ "10919": {
+  "x": "Near-miss reporting aims to improve patient safety by identifying system weaknesses before harm occurs, within a non-punitive culture.",
+  "xa": "الهدف من الإبلاغ عن الحوادث الوشيكة (Near miss) هو تحسين السلامة ومنع الأخطاء."
+ },
+ "10920": {
+  "a": 1,
+  "x": "Pursed-lip breathing creates back-pressure that keeps small airways open, preventing air trapping and improving CO2 removal and oxygenation; it reduces, not increases, anxiety and CO2.",
+  "xa": "التنفس بالشفاه المزمومة يمنع احتباس الهواء (Air trapping) ويحسن الأكسجة."
+ },
+ "10921": {
+  "q": "When caring for a patient at risk of aspiration due to decreased level of consciousness, the nurse should:",
+  "o": [
+   "Restrict fluids",
+   "Feed the patient quickly",
+   "Place the patient supine",
+   "Position side-lying with the head of bed elevated"
+  ],
+  "a": 3,
+  "x": "Side-lying (lateral) positioning with the head elevated lets secretions drain from the mouth and protects the airway; the supine position and oral feeding increase aspiration risk.",
+  "xa": "المريض قليل الوعي يوضع على جنبه مع رفع الرأس لمنع الشفط (Aspiration)."
+ },
+ "10922": {
+  "q": "What is the primary cause of osteoporosis?",
+  "x": "Aging and estrogen loss after menopause accelerate bone resorption, the main causes of osteoporosis; weight-bearing exercise and adequate calcium are protective.",
+  "xa": "سبب هشاشة العظام الرئيسي هو التقدم في العمر ونقص الإستروجين (Estrogen)."
+ },
+ "10923": {
+  "q": "What is the most common complication of uncontrolled hypertension?",
+  "x": "Uncontrolled hypertension is the major risk factor for stroke, its classic and most feared complication, though it also damages the heart and kidneys.",
+  "xa": "أشهر مضاعفات الضغط غير المنضبط هي السكتة الدماغية (Stroke)."
+ },
+ "10926": {
+  "q": "What is the primary purpose of administering activated charcoal in poisoning cases?",
+  "x": "Activated charcoal binds (adsorbs) toxins in the GI tract and prevents their absorption into the blood; it does not induce vomiting or neutralize acids.",
+  "xa": "الفحم النشط (Activated charcoal) يمتص السموم في الجهاز الهضمي ويمنع امتصاصها."
+ },
+ "10927": {
+  "q": "What is the primary nursing intervention for a patient with acute heart failure exacerbation?",
+  "x": "Acute heart failure is managed with diuretics to remove excess fluid plus oxygen and upright positioning; sodium, rapid fluids and strenuous exercise worsen overload.",
+  "xa": "علاج قصور القلب الحاد: مدرات البول (Diuretics) والأكسجين."
+ },
+ "10929": {
+  "q": "What is the primary function of the kidneys?",
+  "x": "The kidneys filter blood, excrete waste and regulate fluid, electrolytes and acid-base balance; bile storage and fat digestion are GI functions.",
+  "xa": "وظيفة الكلى الأساسية تنقية الدم وتنظيم السوائل والأملاح وإخراج الفضلات."
+ },
+ "10930": {
+  "q": "What is the most common complication of immobility in elderly patients?",
+  "x": "Pressure injuries are the most common and serious complication of immobility in older adults due to sustained pressure over bony prominences and fragile skin.",
+  "xa": "أشهر مضاعفات عدم الحركة عند كبار السن قرح الفراش (Pressure ulcers)."
+ },
+ "10931": {
+  "q": "A patient is experiencing severe shortness of breath and wheezing. What is the priority nursing intervention?",
+  "x": "A short-acting bronchodilator such as albuterol rapidly opens the airways and is the priority; steroids act slowly and assessing every 4 hours or waiting for an x-ray delays treatment.",
+  "xa": "الأولوية لضيق النفس مع الصفير إعطاء موسع شعب سريع مثل Albuterol."
+ },
+ "10932": {
+  "q": "What is the primary nursing intervention for a patient with a new diagnosis of HIV/AIDS?",
+  "x": "Education on safe practices to prevent transmission and strict antiretroviral adherence is the priority; isolation and social restriction are unnecessary since standard precautions suffice.",
+  "xa": "مريض الإيدز الجديد يحتاج تثقيف حول الوقاية والالتزام بالأدوية (ART)."
+ },
+ "10933": {
+  "q": "What is the most common cause of peptic ulcer disease (PUD)?",
+  "x": "H. pylori infection and NSAID use are the leading causes of peptic ulcers; stress and spicy food may aggravate symptoms but are not primary causes.",
+  "xa": "أهم أسباب قرحة المعدة جرثومة H. pylori واستخدام NSAIDs."
+ },
+ "10934": {
+  "q": "A patient with Parkinson's disease is experiencing bradykinesia and rigidity. What is the primary goal of pharmacological treatment?",
+  "x": "Parkinson's results from dopamine deficiency, so drugs like levodopa or dopamine agonists raise or mimic dopamine; none reverses the disease, and blocking dopamine would worsen it.",
+  "xa": "علاج باركنسون يهدف لزيادة الدوبامين (Dopamine) مثل Levodopa."
+ },
+ "10935": {
+  "q": "A patient with diabetes is experiencing numbness and tingling in their feet. What is this complication called?",
+  "x": "Numbness and tingling in the feet reflect diabetic peripheral neuropathy from nerve damage due to chronic hyperglycemia; retinopathy affects eyes and nephropathy the kidneys.",
+  "xa": "التنميل في القدمين عند مريض السكري يسمى اعتلال الأعصاب السكري (Diabetic neuropathy)."
+ },
+ "10936": {
+  "q": "Tidal volume calculation: if the patient's weight is 70 kg, what is the typical tidal volume?",
+  "o": [
+   "350 ml",
+   "560 ml",
+   "750 ml",
+   "1000 ml"
+  ],
+  "x": "Ventilator tidal volume is set at about 6–8 ml/kg; 8 ml/kg × 70 kg = 560 ml.",
+  "xa": "حجم النفس (Tidal volume) = 8 ml × 70 kg = 560 ml."
+ },
+ "10937": {
+  "q": "What is the primary purpose of a glucose tolerance test?",
+  "x": "The oral glucose tolerance test measures how the body clears a glucose load and is used to diagnose diabetes mellitus or impaired glucose tolerance (including gestational diabetes).",
+  "xa": "فحص تحمل الجلوكوز (OGTT) لتشخيص السكري أو ضعف تحمل الجلوكوز."
+ },
+ "10939": {
+  "q": "A patient is experiencing dysphagia. What is the most important nursing intervention during meal times?",
+  "x": "Upright positioning (90°) and thickened liquids slow the swallow and reduce aspiration risk in dysphagia; supine positioning, large bites and sedatives increase it.",
+  "xa": "مريض صعوبة البلع يجلس معتدلًا ويُعطى سوائل مكثفة (Thickened liquids)."
+ },
+ "10940": {
+  "q": "A patient with chronic kidney disease (CKD) is experiencing pruritus (itching). What is the primary cause?",
+  "x": "Uremic pruritus results from accumulated uremic toxins (and calcium-phosphate deposits) in the skin when the kidneys fail to excrete waste.",
+  "xa": "الحكة في الفشل الكلوي سببها تراكم السموم البولية (Uremic toxins)."
+ },
+ "10941": {
+  "q": "What is the primary nursing intervention for a patient with acute gastroenteritis and severe vomiting?",
+  "x": "Controlling vomiting with antiemetics and monitoring/replacing fluids prevents dehydration and electrolyte imbalance; solids, routine antibiotics and fluid restriction are inappropriate.",
+  "xa": "في التهاب المعدة والأمعاء مع قيء شديد: مضادات القيء ومراقبة الجفاف."
+ },
+ "10943": {
+  "q": "A patient is experiencing a sudden, severe, unilateral headache, sensitivity to light and sound, nausea, and vomiting. What is the most likely diagnosis?",
+  "x": "Unilateral throbbing headache with photophobia, phonophobia, nausea and vomiting is classic migraine; cluster headache is periorbital with tearing and nasal congestion, without prominent nausea.",
+  "xa": "صداع نصفي مع حساسية للضوء والصوت وغثيان = الشقيقة (Migraine)."
+ },
+ "10944": {
+  "q": "A patient has difficulty walking straight. What part of the brain is affected?",
+  "x": "The cerebellum coordinates balance and movement, so damage causes ataxia and an unsteady gait.",
+  "xa": "المخيخ (Cerebellum) مسؤول عن التوازن وتنسيق المشي."
+ },
+ "10945": {
+  "q": "What is the primary nursing intervention for a patient experiencing a severe allergic reaction (anaphylaxis) and hypotension?",
+  "o": [
+   "Administer intravenous fluids and epinephrine.",
+   "Administer oral antihistamines.",
+   "Keep the patient upright.",
+   "Wait for symptoms to subside."
+  ],
+  "x": "Epinephrine (IM first line) reverses vasodilation and bronchospasm, and IV fluids restore volume in anaphylactic shock; the patient should lie flat with legs raised, not upright.",
+  "xa": "علاج الحساسية المفرطة (Anaphylaxis): إبينفرين (Epinephrine) وسوائل وريدية."
+ },
+ "10947": {
+  "q": "A patient's lab results show a platelet count of 100 x 10^9/L (normal: 150-400 x 10^9/L). What is the priority nursing concern?",
+  "x": "Thrombocytopenia impairs clotting, so the priority is risk for bleeding; low WBCs, not platelets, raise infection risk.",
+  "xa": "انخفاض الصفائح الدموية (Platelets) يزيد خطر النزيف."
+ },
+ "10948": {
+  "q": "What is the initial nursing action for a patient experiencing a grand mal seizure?",
+  "x": "During a tonic-clonic seizure the nurse protects the patient from injury (clear area, cushion head, turn to side); never restrain or force anything into the mouth.",
+  "xa": "أثناء نوبة الصرع الكبرى: احمِ المريض من الإصابة ولا تقيده ولا تضع شيئًا في فمه."
+ },
+ "10949": {
+  "q": "What is the most common electrolyte abnormality associated with chronic kidney disease?",
+  "x": "Failing kidneys cannot excrete potassium, so hyperkalemia is the most common and dangerous electrolyte disturbance in CKD.",
+  "xa": "أشهر خلل في الأملاح بالفشل الكلوي ارتفاع البوتاسيوم (Hyperkalemia)."
+ },
+ "10950": {
+  "q": "What is the priority nursing intervention for a patient experiencing an acute asthma exacerbation?",
+  "o": [
+   "Administer corticosteroids",
+   "Administer a bronchodilator (e.g., albuterol) via nebulizer or MDI",
+   "Draw arterial blood gases (ABGs)",
+   "Encourage deep breathing exercises"
+  ],
+  "x": "An inhaled short-acting beta-agonist like albuterol is first-line for acute asthma because it relieves bronchospasm within minutes; steroids work over hours.",
+  "xa": "أول علاج لنوبة الربو الحادة موسع الشعب Albuterol بالبخار أو البخاخ."
+ },
+ "10951": {
+  "q": "A patient reports dizziness and lightheadedness upon standing. What is this condition called?",
+  "x": "Orthostatic (postural) hypotension is a drop in blood pressure on standing that reduces brain perfusion, causing dizziness.",
+  "xa": "الدوخة عند الوقوف تسمى هبوط الضغط الانتصابي (Orthostatic hypotension)."
+ },
+ "10952": {
+  "q": "Which vaccine is typically administered at birth?",
+  "x": "Hepatitis B vaccine is given at birth (with BCG in Saudi Arabia), then at 2, 4 and 6 months; MMR, DTaP and varicella are given later.",
+  "xa": "لقاح الكبد الوبائي B (Hepatitis B) يُعطى عند الولادة."
+ },
+ "10953": {
+  "q": "A patient with a head injury develops clear fluid leaking from the nose. What is this likely indicative of?",
+  "x": "Clear nasal drainage after head injury suggests a CSF leak from a basal skull fracture; it tests positive for glucose and forms a halo sign.",
+  "xa": "سائل شفاف من الأنف بعد إصابة الرأس يدل على تسرب السائل النخاعي (CSF leak)."
+ },
+ "10954": {
+  "q": "What is the primary action of Beta-blockers (e.g., Metoprolol)?",
+  "x": "Beta-blockers block beta-1 receptors, reducing heart rate, contractility and myocardial oxygen demand.",
+  "xa": "حاصرات بيتا (Beta-blockers) تقلل سرعة القلب وقوة انقباضه."
+ },
+ "10955": {
+  "q": "A patient with cirrhosis develops ascites. What is the primary nursing intervention?",
+  "x": "Ascites is managed by restricting sodium (and fluids as ordered), with diuretics and daily weight/abdominal girth monitoring.",
+  "xa": "علاج الاستسقاء (Ascites) في تليف الكبد: تقليل الصوديوم والسوائل."
+ },
+ "10956": {
+  "q": "What is the primary goal of cardiac rehabilitation after a myocardial infarction?",
+  "o": [
+   "To prevent future heart attacks",
+   "To restore the patient to an optimal physical, psychological, social, and vocational state",
+   "To reduce the need for medication",
+   "To extend life by any means"
+  ],
+  "x": "Cardiac rehabilitation aims to return the patient to the best possible physical, psychological, social and vocational functioning; preventing recurrence is one component.",
+  "xa": "هدف التأهيل القلبي إعادة المريض لأفضل حالة جسدية ونفسية واجتماعية ومهنية."
+ },
+ "10957": {
+  "q": "What is the primary nursing goal for a patient with deep vein thrombosis (DVT)?",
+  "x": "The priority in DVT is preventing the clot from dislodging to cause a life-threatening pulmonary embolism, mainly via anticoagulation.",
+  "xa": "الهدف الأساسي في جلطة الأوردة العميقة (DVT) منع الانصمام الرئوي (PE)."
+ },
+ "10958": {
+  "q": "What is the most common cause of bacterial urinary tract infection (UTI)?",
+  "x": "E. coli from the bowel flora causes the large majority of UTIs.",
+  "xa": "أشهر سبب لالتهاب المسالك البولية بكتيريا E. coli."
+ },
+ "10959": {
+  "q": "What is the appropriate needle gauge for an intramuscular (IM) injection in an adult?",
+  "o": [
+   "21–23 gauge",
+   "25–27 gauge",
+   "18 gauge",
+   "30 gauge"
+  ],
+  "a": 0,
+  "x": "Adult IM injections typically use a 21–23 gauge needle (1–1.5 inch); 25–27 gauge suits subcutaneous/intradermal and 18 gauge is for drawing up or blood.",
+  "xa": "إبرة الحقن العضلي للبالغ عادة مقاس 21–23 gauge."
+ },
+ "10960": {
+  "q": "What is the normal pH range of arterial blood?",
+  "o": [
+   "7.00–7.20",
+   "7.20–7.30",
+   "7.35–7.45",
+   "7.50–7.60"
+  ],
+  "x": "Normal arterial pH is 7.35–7.45; below 7.35 is acidosis and above 7.45 is alkalosis.",
+  "xa": "الرقم الهيدروجيني الطبيعي للدم الشرياني (pH) من 7.35 إلى 7.45."
+ },
+ "10961": {
+  "q": "A patient is suspected of having a stroke. What is the most critical diagnostic test to perform immediately?",
+  "x": "A non-contrast CT scan of the brain is done immediately to rule out hemorrhage before giving thrombolytics; it is faster and more available than MRI.",
+  "xa": "أهم فحص فوري عند الاشتباه بالجلطة الدماغية أشعة مقطعية للدماغ (CT) لاستبعاد النزيف."
+ },
+ "10962": {
+  "q": "A urine sample was sent to assess specific gravity and osmolality. What does this indicate?",
+  "x": "Specific gravity and osmolality measure urine concentration, reflecting hydration status and the kidneys' concentrating ability.",
+  "xa": "الكثافة النوعية والأسمولية للبول تقيس تركيز البول (Urine concentration)."
+ },
+ "10963": {
+  "q": "A 25-year-old client comes to the outpatient unit with complaints of diarrhea, abdominal pain, shortness of breath, and epistaxis. Which action should the nurse take first?",
+  "x": "This symptom cluster can signal avian influenza (H5N1) or a similar emerging infection, so asking about recent travel to Asia or the Middle East first guides isolation and protects others.",
+  "xa": "أعراض مثل الإسهال وضيق النفس والرعاف تستدعي السؤال أولًا عن السفر لآسيا أو الشرق الأوسط (Avian flu)."
+ },
+ "10964": {
+  "q": "A 56-year-old male is newly admitted to the medical unit. Which factor alerts the nurse that this client has a risk for acid-base imbalances?",
+  "x": "The kidneys excrete hydrogen ions and regenerate bicarbonate, so chronic renal insufficiency places the client at risk for metabolic acidosis; the other factors carry little risk.",
+  "xa": "القصور الكلوي المزمن يعرض المريض لخلل الحمض والقاعدة (Metabolic acidosis)."
+ },
+ "10965": {
+  "q": "A group of passengers enters the ED with cough, throat tightness, and extreme periorbital swelling, with a strong odor from their clothes after exposure to a \"gas bomb\" in a bus terminal. What is the priority action?",
+  "x": "Chemical exposure victims must be decontaminated first to stop ongoing exposure and prevent contaminating staff and the ED before treatment.",
+  "xa": "في التعرض لمواد كيميائية الأولوية لإزالة التلوث (Decontamination) قبل العلاج."
+ }
+}

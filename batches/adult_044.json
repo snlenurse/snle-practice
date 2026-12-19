@@ -1,0 +1,369 @@
+{
+ "11061": {
+  "x": "Vision 2030's health transformation puts the patient at the center of care, focusing on access, quality and individual needs rather than on the disease, the provider or the hospital.",
+  "xa": "رؤية 2030 تركز على الرعاية المتمحورة حول المريض (Patient-centered care)."
+ },
+ "11062": {
+  "q": "Mounjaro (tirzepatide) injection is indicated for:",
+  "x": "Mounjaro (tirzepatide) is approved for adults 18 years and older; it is not recommended in pregnancy, and its use is not limited to the elderly.",
+  "xa": "حقنة Mounjaro تُعطى للبالغين فوق 18 سنة."
+ },
+ "11063": {
+  "x": "A blood pressure above 180/120 mmHg is a hypertensive crisis, so a reading over 200 is far beyond Stage 1 or Stage 2 hypertension.",
+  "xa": "ضغط فوق 180/120 يعتبر أزمة ضغط (Hypertensive crisis)."
+ },
+ "11064": {
+  "x": "Projectile, non-bilious vomiting is the classic sign of gastric outlet obstruction, such as pyloric stenosis, because food cannot leave the stomach.",
+  "xa": "الترجيع القوي (Projectile vomiting) علامة انسداد مخرج المعدة (Gastric outlet obstruction)."
+ },
+ "11066": {
+  "x": "Accidents and injuries are the leading cause of illness and death in school-age children; heart disease, cancer and stroke mainly affect adults.",
+  "xa": "طلاب المدارس أكثر عرضة للحوادث والإصابات (Accidents)."
+ },
+ "11067": {
+  "x": "A sentinel event is an unexpected occurrence involving death or serious physical or psychological harm, and it requires immediate investigation.",
+  "xa": "الحدث الجسيم (Sentinel event) حدث غير متوقع يسبب وفاة أو ضرر خطير."
+ },
+ "11068": {
+  "x": "Serous drainage is clear, thin and watery plasma; pus is purulent drainage and bloody drainage is sanguineous.",
+  "xa": "الإفراز المصلي (Serous) شفاف ومائي."
+ },
+ "11069": {
+  "q": "A nurse finds a man lying unconscious in the hospital parking lot. After making sure the scene is safe, what should she do first?",
+  "x": "After confirming scene safety, BLS starts by checking responsiveness (tap and shout) and calling for help; pulse checks last no more than 10 seconds, and compressions or breaths come after.",
+  "xa": "بعد التأكد من أمان المكان، أول خطوة هي فحص استجابة المريض (Responsiveness)."
+ },
+ "11071": {
+  "x": "Use at least two identifiers (such as full name and medical record number or date of birth) on the ID band; the room number or family members are not reliable.",
+  "xa": "تحقق من هوية المريض بسوار التعريف ومعرّفين على الأقل (Two identifiers)."
+ },
+ "11072": {
+  "x": "Hyperemesis gravidarum is defined by persistent vomiting with loss of more than 5% of pre-pregnancy weight, often with dehydration and ketonuria.",
+  "xa": "القيء الشديد في الحمل (Hyperemesis) يسبب فقدان أكثر من 5% من الوزن."
+ },
+ "11073": {
+  "x": "Heavy protein loss in the urine lowers serum albumin and oncotic pressure, so fluid leaks into tissues, causing generalized edema and ascites.",
+  "xa": "فقدان البروتين في المتلازمة الكلوية يسبب وذمة عامة واستسقاء (Edema, ascites)."
+ },
+ "11074": {
+  "x": "B12 is needed for myelin, so severe deficiency causes neurological damage such as peripheral neuropathy, numbness and paresthesia.",
+  "xa": "نقص فيتامين B12 الشديد يسبب اعتلال الأعصاب الطرفية (Peripheral neuropathy)."
+ },
+ "11075": {
+  "q": "A sharps box (shown in the image) is used for:",
+  "o": [
+   "Used needles and other sharps",
+   "General medical waste",
+   "Regular trash",
+   "Recyclables"
+  ],
+  "x": "A sharps container is a puncture-resistant box for used needles, blades and other sharps only; other medical waste goes in biohazard bags.",
+  "xa": "صندوق الأدوات الحادة (Sharps box) للإبر والأدوات الحادة المستعملة فقط."
+ },
+ "11076": {
+  "x": "Put used needles straight into a sharps container without recapping, bending or breaking them, to prevent needlestick injuries.",
+  "xa": "لا تعيد غطاء الإبرة، ارمها مباشرة في صندوق الأدوات الحادة."
+ },
+ "11077": {
+  "x": "Sickle cell care centers on hydration to reduce blood viscosity and sickling, plus effective pain control during crises.",
+  "xa": "أولوية مريض الأنيميا المنجلية: السوائل وتسكين الألم (Hydration, pain)."
+ },
+ "11078": {
+  "x": "Sickled cells block small blood vessels (vaso-occlusion), causing tissue ischemia and severe pain; infection, dehydration and hypoxia are triggers, not the direct cause.",
+  "xa": "ألم الأنيميا المنجلية سببه انسداد الأوعية (Vaso-occlusion)."
+ },
+ "11080": {
+  "x": "In sickle cell crisis, give IV fluids, oxygen and analgesia to reverse sickling and relieve ischemic pain; exercise worsens hypoxia.",
+  "xa": "في أزمة الأنيميا المنجلية: سوائل وأكسجين ومسكنات."
+ },
+ "11081": {
+  "x": "Chlorpromazine, a typical antipsychotic, commonly causes sedation, orthostatic hypotension and extrapyramidal symptoms, along with anticholinergic effects and weight gain.",
+  "xa": "أعراض Chlorpromazine: نعاس، هبوط ضغط، وأعراض خارج هرمية (EPS)."
+ },
+ "11082": {
+  "a": 3,
+  "x": "Carbamazepine side effects can include hair loss (alopecia), sexual dysfunction and weight gain, along with dizziness, hyponatremia and blood dyscrasias.",
+  "xa": "Carbamazepine قد يسبب تساقط الشعر وضعف جنسي وزيادة الوزن."
+ },
+ "11083": {
+  "x": "The sigmoid colon lies in the left lower quadrant, so sigmoid diverticulitis typically causes left iliac fossa pain (sometimes called 'left-sided appendicitis').",
+  "xa": "التهاب الرتوج السيني يسبب ألم في الربع السفلي الأيسر (LLQ)."
+ },
+ "11084": {
+  "x": "Sunken eyes, low urine output and poor skin turgor are classic signs of dehydration; a raised respiratory rate is not a typical sign.",
+  "xa": "زيادة سرعة التنفس ليست علامة نموذجية للجفاف."
+ },
+ "11087": {
+  "x": "Otitis media causes fluid and inflammation in the middle ear, leading to ear pain and conductive hearing loss.",
+  "xa": "التهاب الأذن الوسطى (Otitis media) يسبب ضعف السمع."
+ },
+ "11089": {
+  "x": "Tachypnea, grunting, nasal flaring and retractions in a preterm newborn point to respiratory distress syndrome caused by surfactant deficiency.",
+  "xa": "أعراض ضيق التنفس عند الخديج تدل على RDS بسبب نقص Surfactant."
+ },
+ "11091": {
+  "x": "Redness around the base of the cord with discharge or foul smell indicates omphalitis; a normal stump dries and darkens.",
+  "xa": "احمرار قاعدة السرة مع إفرازات علامة التهاب (Omphalitis)."
+ },
+ "11092": {
+  "x": "Skin turgor is checked by pinching a fold of skin (e.g. over the sternum or forearm) and watching how fast it returns; slow return suggests dehydration.",
+  "xa": "مرونة الجلد (Skin turgor) تُفحص بقرص الجلد."
+ },
+ "11096": {
+  "x": "Asthma narrows the airways, producing high-pitched wheezing, mostly on expiration; crackles suggest fluid and stridor suggests upper airway obstruction.",
+  "xa": "الصفير (Wheezing) هو الصوت المميز للربو."
+ },
+ "11097": {
+  "q": "Which food is the best dietary source of iron?",
+  "x": "Red meat provides heme iron, which is absorbed much better than iron from plants; milk and rice are poor sources.",
+  "xa": "اللحوم الحمراء أفضل مصدر للحديد (Heme iron)."
+ },
+ "11100": {
+  "q": "What is the primary nursing intervention for a patient with a severe allergic reaction (anaphylaxis)?",
+  "o": [
+   "Administer oral antihistamines",
+   "Administer intramuscular epinephrine",
+   "Place a cold pack on the skin",
+   "Administer oral corticosteroids"
+  ],
+  "x": "IM epinephrine (lateral thigh) is first-line for anaphylaxis because it reverses bronchospasm and hypotension; antihistamines and steroids are only adjuncts.",
+  "xa": "العلاج الأول للحساسية الشديدة (Anaphylaxis) هو Epinephrine في العضل."
+ },
+ "11101": {
+  "x": "The commonly taught handwashing technique has 7 steps: palms, backs of hands, between fingers, backs of fingers, thumbs, fingertips and wrists.",
+  "xa": "خطوات غسل اليدين 7 خطوات."
+ },
+ "11103": {
+  "x": "Feces coming out through the urethra means an abnormal connection between the rectum and the urethra (rectourethral fistula).",
+  "xa": "خروج البراز من مجرى البول يدل على ناسور بين المستقيم والإحليل (Rectourethral fistula)."
+ },
+ "11104": {
+  "q": "A patient with multiple sclerosis (MS) has bladder dysfunction with incomplete emptying (urinary retention). Which complication is he at greatest risk of?",
+  "x": "Residual urine that stays in the bladder lets bacteria grow, so retention in MS greatly raises the risk of urinary tract infection.",
+  "xa": "احتباس البول في التصلب المتعدد (MS) يزيد خطر التهاب المسالك (UTI)."
+ },
+ "11106": {
+  "x": "A systematic review of RCTs is at the top of the evidence hierarchy, above single RCTs, cohort and case-control studies.",
+  "xa": "أقوى دليل علمي هو المراجعة المنهجية للتجارب العشوائية (Systematic review of RCTs)."
+ },
+ "11108": {
+  "x": "A study that compares two groups on an outcome is called a comparative design.",
+  "xa": "الدراسة التي تقارن مجموعتين اسمها دراسة مقارنة (Comparative)."
+ },
+ "11109": {
+  "x": "Following the same participants over many years, such as measles patients into adulthood, is a longitudinal design; cross-sectional studies collect data at one time point only.",
+  "xa": "متابعة نفس الأشخاص لسنوات طويلة = دراسة طولية (Longitudinal)."
+ },
+ "11110": {
+  "x": "Among these options, the randomized controlled trial gives the strongest evidence because randomization controls bias; case studies and opinions are the weakest.",
+  "xa": "التجربة العشوائية المضبوطة (RCT) أقوى من دراسة الحالة والرأي."
+ },
+ "11111": {
+  "x": "In intervention studies, a homogeneous sample reduces the effect of extraneous variables, so any change can be credited to the intervention; leaving out a control group or one gender adds bias.",
+  "xa": "العينة المتجانسة (Homogeneous) تقلل تأثير المتغيرات الخارجية في دراسات التدخل."
+ },
+ "11112": {
+  "x": "Subinvolution is treated with uterotonics such as methylergonovine (Methergine) to help the uterus contract, plus antibiotics if infection is present.",
+  "xa": "علاج عدم رجوع الرحم (Subinvolution) هو Methergine."
+ },
+ "11114": {
+  "x": "SVT is a regular, rapid rhythm (usually over 150 bpm) with narrow QRS complexes because it starts above the ventricles.",
+  "xa": "SVT: نبض سريع فوق 150 مع QRS ضيق."
+ },
+ "11115": {
+  "x": "Surfactant production starts around 24 weeks, but lungs are usually mature enough by 34–36 weeks.",
+  "xa": "نضج الـ Surfactant الكامل يكون عند 34–36 أسبوع."
+ },
+ "11116": {
+  "x": "Type II pneumocytes start making surfactant at about 24 weeks' gestation, and the amount keeps rising until term.",
+  "xa": "إنتاج الـ Surfactant يبدأ عند حوالي 24 أسبوع."
+ },
+ "11117": {
+  "x": "Exogenous surfactant is given straight into the trachea through an endotracheal tube so it reaches the alveoli.",
+  "xa": "الـ Surfactant يُعطى عن طريق القصبة الهوائية (Tracheal)."
+ },
+ "11118": {
+  "x": "Surfactant is given endotracheally into the lungs; it does not work by oral, IM or IV routes.",
+  "xa": "الـ Surfactant يُعطى عن طريق أنبوب التنفس (Endotracheal)."
+ },
+ "11119": {
+  "x": "Surfactant is fully adequate by about 35–37 weeks, so of these options 37 weeks (term) is the best answer.",
+  "xa": "اكتمال الـ Surfactant تقريباً عند 37 أسبوع."
+ },
+ "11120": {
+  "x": "Response rate = 120 ÷ 200 × 100 = 60%.",
+  "xa": "نسبة الاستجابة = 120 ÷ 200 × 100 = 60%."
+ },
+ "11121": {
+  "x": "A colleague who may be impaired puts patients at risk, so report it to the manager or supervisor right away rather than ignoring it or handling it alone.",
+  "xa": "إذا شككت أن زميلك تحت تأثير الكحول، بلّغ المدير فوراً."
+ },
+ "11122": {
+  "x": "With any secondary amenorrhea, pregnancy must be ruled out first; after that, tests such as thyroid function or FSH look for other causes of the sweating.",
+  "xa": "أول فحص لانقطاع الدورة الثانوي هو اختبار الحمل (Pregnancy test)."
+ },
+ "11123": {
+  "x": "A high metabolic rate in hyperthyroidism causes weight loss despite increased appetite, with heat intolerance and tachycardia; hypothyroidism causes weight gain.",
+  "xa": "نقص الوزن مع زيادة الشهية علامة فرط نشاط الغدة الدرقية (Hyperthyroidism)."
+ },
+ "11124": {
+  "o": [
+   "Fever only",
+   "Coughing, choking and cyanosis during feeding",
+   "Constipation",
+   "Weight gain"
+  ],
+  "x": "In TEF, milk enters the airway, so the infant coughs, chokes and turns cyanotic during feeds and has excessive frothy saliva.",
+  "xa": "ناسور المريء والقصبة (TEF): كحة واختناق وزرقة أثناء الرضاعة."
+ },
+ "11125": {
+  "o": [
+   "Fatigue, bruising, infections",
+   "Weight gain, hypertension",
+   "Excessive hair growth",
+   "Localized pain only"
+  ],
+  "x": "Leukemia crowds out normal marrow, causing anemia (fatigue), thrombocytopenia (bruising and bleeding) and neutropenia (frequent infections).",
+  "xa": "أعراض اللوكيميا: تعب وكدمات والتهابات متكررة."
+ },
+ "11126": {
+  "x": "Dyspnea with both crackles (fluid in the alveoli) and wheezing ('cardiac asthma') fits pulmonary edema.",
+  "xa": "ضيق نفس مع خشخشة (Crackles) وصفير يدل على وذمة الرئة (Pulmonary edema)."
+ },
+ "11128": {
+  "q": "A patient has syphilis with a rash on the palms and soles. Which stage is this?",
+  "x": "A non-itchy rash on the palms and soles is the hallmark of secondary syphilis; primary syphilis shows a painless chancre.",
+  "xa": "طفح على الكفين والقدمين = الزهري الثانوي (Secondary syphilis)."
+ },
+ "11129": {
+  "x": "Secondary syphilis causes a widespread rash that includes the palms and soles, a few weeks after the chancre heals.",
+  "xa": "طفح الكفين في الزهري يكون في المرحلة الثانوية."
+ },
+ "11130": {
+  "q": "Syphilis treatment:",
+  "o": [
+   "Penicillin",
+   "Ciprofloxacin",
+   "Metronidazole",
+   "Fluconazole"
+  ],
+  "x": "Benzathine penicillin G is the drug of choice for all stages of syphilis.",
+  "xa": "علاج الزهري هو البنسلين (Penicillin)."
+ },
+ "11131": {
+  "x": "In SLE, the immune system makes autoantibodies against the body's own tissues, so it is an autoimmune disease.",
+  "xa": "الذئبة الحمراء (SLE) مرض مناعة ذاتية (Autoimmune)."
+ },
+ "11132": {
+  "x": "High T3 and T4 levels (usually with low TSH) mean hyperthyroidism.",
+  "xa": "ارتفاع T3 و T4 يدل على فرط نشاط الغدة الدرقية."
+ },
+ "11134": {
+  "x": "TEF shows up at first feedings as coughing, choking and cyanosis because milk is aspirated into the trachea.",
+  "xa": "أعراض TEF: كحة واختناق وزرقة مع الرضاعة."
+ },
+ "11135": {
+  "x": "TPN has a high dextrose content, so hyperglycemia is the most common metabolic complication; check blood glucose regularly.",
+  "xa": "أشهر مضاعفات التغذية الوريدية (TPN) ارتفاع السكر (Hyperglycemia)."
+ },
+ "11136": {
+  "x": "TPN is hypertonic, so it must go through a central venous line into a large vein to avoid phlebitis.",
+  "xa": "التغذية الوريدية الكاملة (TPN) تُعطى عن طريق قسطرة مركزية (Central line)."
+ },
+ "11137": {
+  "o": [
+   "Tachycardia",
+   "Decreased breath sounds",
+   "Hypotension",
+   "All"
+  ],
+  "x": "Tension pneumothorax causes absent or decreased breath sounds on the affected side, tachycardia, and hypotension from reduced venous return.",
+  "xa": "الاسترواح الصدري الضاغط: تسارع النبض، نقص أصوات التنفس، وهبوط الضغط."
+ },
+ "11138": {
+  "a": 2,
+  "x": "The whisper test is a simple bedside screen for hearing loss in older adults; audiometry is the formal diagnostic test, and writing is a way to communicate, not to test hearing.",
+  "xa": "فحص السمع البسيط لكبار السن هو اختبار الهمس (Whisper test)."
+ },
+ "11140": {
+  "x": "Chronic hemolysis in thalassemia causes jaundice, and marrow expansion leads to bone deformities (frontal bossing); growth is often delayed.",
+  "xa": "الثلاسيميا تسبب يرقان وتشوهات بالعظام."
+ },
+ "11141": {
+  "x": "BCG is a live attenuated vaccine that protects against tuberculosis, especially its severe forms in children.",
+  "xa": "لقاح السل هو BCG."
+ },
+ "11142": {
+  "x": "The New Ballard Score uses physical and neuromuscular signs to estimate a newborn's gestational age and maturity.",
+  "xa": "مقياس Ballard يحدد عمر الحمل ونضج المولود."
+ },
+ "11143": {
+  "x": "The Brodie-Trendelenburg test checks for incompetent valves in superficial and perforator veins, which cause varicose veins.",
+  "xa": "اختبار Trendelenburg يُستخدم لتشخيص الدوالي (Varicose veins)."
+ },
+ "11144": {
+  "x": "A normal baseline (110–160 bpm), moderate variability, accelerations and no worrying decelerations make a reassuring CTG.",
+  "xa": "تخطيط CTG طبيعي (Reassuring) إذا كان النبض والتغير طبيعيين بدون تباطؤ."
+ },
+ "11145": {
+  "x": "The Cochrane Library is best known for high-quality systematic reviews of healthcare interventions.",
+  "xa": "مكتبة Cochrane مشهورة بالمراجعات المنهجية (Systematic reviews)."
+ },
+ "11146": {
+  "x": "The Coombs test detects antibodies attached to or directed against red blood cells, as in hemolytic disease of the newborn or transfusion reactions.",
+  "xa": "اختبار Coombs يكشف الأجسام المضادة ضد كريات الدم الحمراء."
+ },
+ "11147": {
+  "q": "Which diagnosis is defined as a reduction in the amount of circulating hemoglobin, red blood cells, or both?",
+  "x": "Anemia means low hemoglobin and/or red blood cells; polycythemia is the opposite and leukopenia refers to white cells.",
+  "xa": "فقر الدم (Anemia) هو نقص الهيموجلوبين أو كريات الدم الحمراء."
+ },
+ "11148": {
+  "x": "MMR is a live vaccine given subcutaneously.",
+  "xa": "لقاح MMR يُعطى تحت الجلد (Subcutaneous)."
+ },
+ "11149": {
+  "x": "An NG tube can decompress gastric distension, prevent vomiting and aspiration, and be used for lavage to wash toxins out of the stomach, so all options are correct.",
+  "xa": "أنبوب المعدة (NG tube) يستخدم لتفريغ المعدة ومنع الترجيع وغسيل السموم."
+ },
+ "11152": {
+  "x": "In the Weber test, a tuning fork is placed on the middle of the head to see which ear hears it louder (lateralization), which separates conductive from sensorineural loss.",
+  "xa": "اختبار Weber يحدد جهة ضعف السمع (Lateralization)."
+ },
+ "11153": {
+  "x": "The Weber test uses a tuning fork to assess hearing.",
+  "xa": "اختبار Weber لفحص السمع (Hearing)."
+ },
+ "11154": {
+  "x": "MMR stands for Measles, Mumps and Rubella.",
+  "xa": "MMR = الحصبة والنكاف والحصبة الألمانية."
+ },
+ "11155": {
+  "x": "The agent-host-environment (epidemiologic triad) model explains disease as an interaction of causative factors, so it is a risk-factor or causation model, not a treatment or rehabilitation model.",
+  "xa": "نموذج العامل والمضيف والبيئة يشرح عوامل خطر المرض (Risk factor model)."
+ },
+ "11156": {
+  "x": "A nitrazine test turns blue with alkaline amniotic fluid, confirming rupture of membranes at the bedside; a fern test can also be used, while ultrasound, CT and CBC cannot confirm it.",
+  "xa": "اختبار Nitrazine يؤكد تمزق الأغشية (ROM)."
+ },
+ "11157": {
+  "x": "Urine output (at least 0.5 mL/kg/hr) reflects kidney perfusion and is the most reliable indicator of adequate tissue perfusion.",
+  "xa": "كمية البول أفضل مؤشر على تروية الأنسجة (Tissue perfusion)."
+ },
+ "11158": {
+  "x": "Serum albumin reflects long-term protein status and is a common lab indicator of nutritional status; appetite and weight gain can be misleading, for example with fluid retention.",
+  "xa": "الألبومين (Serum albumin) أفضل مؤشر للحالة الغذائية."
+ },
+ "11159": {
+  "x": "UVB rays in sunlight make the skin produce vitamin D, which makes sunlight the main natural source.",
+  "xa": "أفضل مصدر طبيعي لفيتامين D هو الشمس."
+ },
+ "11160": {
+  "x": "Teaching time management and how to prioritize tasks builds the new nurse's coping skills and confidence, which works better than simply cutting the workload or transferring them.",
+  "xa": "ساعد الممرض الجديد بتعليمه إدارة الوقت وترتيب الأولويات."
+ },
+ "11161": {
+  "x": "A patient with symptomatic anemia needs red cells to restore oxygen-carrying capacity; the other patients are stable and do not need transfusion.",
+  "xa": "الأولوية لنقل الدم للمريض المصاب بفقر دم مع أعراض."
+ }
+}

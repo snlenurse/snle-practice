@@ -1,0 +1,461 @@
+{
+ "10756": {
+  "o": [
+   "Calf",
+   "Foot and toes (rest pain)",
+   "Knee",
+   "Thigh"
+  ],
+  "x": "In peripheral arterial disease, early pain is intermittent claudication in the calf with walking; advanced disease causes rest pain in the foot and toes, often at night, because perfusion is inadequate even at rest.",
+  "xa": "في مرض الشرايين المتقدم يصير الألم في القدم والأصابع وقت الراحة (rest pain)."
+ },
+ "10759": {
+  "x": "Benzodiazepines must be tapered gradually under the prescriber's guidance, because abrupt stopping can cause withdrawal, rebound anxiety and seizures.",
+  "xa": "البنزوديازيبين ما يوقف فجأة؛ يوقف تدريجياً مع الطبيب عشان ما تصير تشنجات."
+ },
+ "10760": {
+  "x": "When a patient reports new abnormal signs, the nurse first assesses objectively by taking vital signs, which guides the next step such as notifying the doctor.",
+  "xa": "أول شي قيّم المريض وخذ العلامات الحيوية (vital signs) قبل ما تتصل بالطبيب."
+ },
+ "10761": {
+  "x": "Fatigue with numbness and tingling of the extremities suggests vitamin B12 deficiency, which causes both megaloblastic anemia and peripheral neuropathy.",
+  "xa": "التعب مع تنميل الأطراف يدل على نقص فيتامين B12."
+ },
+ "10762": {
+  "x": "Assessment comes first: rating the pain with a pain scale establishes its severity and characteristics so the right intervention can be chosen and evaluated later.",
+  "xa": "أول خطوة تقييم الألم بمقياس الألم (pain scale)."
+ },
+ "10763": {
+  "x": "A deteriorating patient cannot wait for an unreachable physician; the nurse activates the rapid response team to get immediate expert help.",
+  "xa": "إذا المريض يتدهور والطبيب ما رد، اطلب فريق الاستجابة السريعة (RRT)."
+ },
+ "10765": {
+  "x": "Pink, frothy sputum with dyspnea is the classic sign of acute pulmonary edema, where fluid and some red cells leak into the alveoli.",
+  "xa": "البلغم الوردي الرغوي مع ضيق النفس علامة وذمة الرئة (pulmonary edema)."
+ },
+ "10766": {
+  "x": "Raising the head of the bed (semi-Fowler) promotes venous drainage and helps lower intraocular pressure; lying flat and heavy fluid intake can raise it.",
+  "xa": "ارفع رأس السرير (semi-Fowler) لتقليل ضغط العين."
+ },
+ "10768": {
+  "x": "A discharged patient who is unhappy should first use the hospital's own channel, such as the patient satisfaction/discharge survey or patient relations, so the facility can review and address the concern.",
+  "xa": "المريض غير الراضي يعبي استبيان الخروج أو يشتكي لعلاقات المرضى في المستشفى أولاً."
+ },
+ "10769": {
+  "x": "Once the acute emotional reaction settles, the long-term goal is for the patient to resume normal daily activities and social life as fully as the condition allows.",
+  "xa": "الهدف بعيد المدى رجوع المريض لنشاطاته الطبيعية وحياته الاجتماعية."
+ },
+ "10770": {
+  "x": "Relapse is common in alcohol dependence; the nurse supports a rehabilitation program, explains its importance and respects the patient's autonomy rather than forcing or ignoring.",
+  "xa": "ادعم المريض ببرنامج تأهيل واحترم رأيه، الانتكاس شائع في الإدمان."
+ },
+ "10771": {
+  "x": "Emptying the bladder before a peritoneal dialysis exchange improves comfort and reduces the risk of bladder injury; fistula checks belong to hemodialysis.",
+  "xa": "في الغسيل البريتوني يفرغ المريض المثانة قبل التبديل."
+ },
+ "10772": {
+  "o": [
+   "Crackles",
+   "Wheezing",
+   "Stridor",
+   "Rhonchi"
+  ],
+  "a": 0,
+  "x": "Dyspnea on exertion is typical of heart failure with fluid in the alveoli, so fine crackles are expected on auscultation; stridor indicates upper airway obstruction.",
+  "xa": "ضيق النفس مع المشي غالباً بسبب سوائل بالرئة فنسمع خشخشة (crackles)."
+ },
+ "10774": {
+  "x": "Clear fluid from the nose after a fall suggests a basilar skull fracture with CSF leak (rhinorrhea); it can be checked for glucose or a halo sign.",
+  "xa": "سائل شفاف من الأنف بعد سقوط يعني كسر الجمجمة وتسرب CSF."
+ },
+ "10775": {
+  "x": "After a fall the nurse first assesses the patient for injury before moving them, then documents the event in an incident (OVR) report; lifting immediately could worsen an injury.",
+  "xa": "بعد السقوط قيّم المريض ثم اكتب تقرير حادثة (OVR)."
+ },
+ "10776": {
+  "x": "Before contrast CT the nurse confirms informed consent and asks about allergies (iodine/contrast) and checks kidney function, because contrast can cause reactions and nephropathy.",
+  "xa": "قبل الأشعة بالصبغة تأكد من الموافقة والحساسية (allergy)."
+ },
+ "10777": {
+  "o": [
+   "Monitor",
+   "100% oxygen via non-rebreather mask",
+   "Start IV",
+   "Take history"
+  ],
+  "x": "Carbon monoxide binds hemoglobin far more tightly than oxygen, so the first action is high-flow 100% oxygen via a non-rebreather mask to speed CO elimination.",
+  "xa": "تسمم أول أكسيد الكربون: أعطِ أكسجين 100% بقناع non-rebreather فوراً."
+ },
+ "10778": {
+  "q": "COVID-19 is NOT transmitted by which of the following?",
+  "o": [
+   "Mosquito bites",
+   "Coughing",
+   "Touching contaminated surfaces",
+   "Respiratory droplets"
+  ],
+  "x": "COVID-19 spreads by respiratory droplets/aerosols from coughing and by contact with contaminated hands or surfaces; it is not transmitted by mosquitoes.",
+  "xa": "الكورونا تنتقل بالرذاذ واللمس، وما تنتقل بالبعوض."
+ },
+ "10779": {
+  "q": "Patient had radical neck dissection with removal of the sternocleidomastoid muscle. What is a possible complication?",
+  "o": [
+   "Shoulder drop and weakness (accessory nerve injury)",
+   "Dehiscence",
+   "Pulmonary embolism",
+   "Infection"
+  ],
+  "x": "Radical neck dissection removes the sternocleidomastoid and often injures the spinal accessory nerve, causing shoulder drop and weakness; shoulder exercises are taught postoperatively.",
+  "xa": "بعد استئصال عضلة الرقبة يصير ضعف وتدلي الكتف بسبب إصابة accessory nerve."
+ },
+ "10780": {
+  "o": [
+   "Stage 1 hypertension",
+   "Stage 2 hypertension",
+   "Hypertensive crisis",
+   "High normal"
+  ],
+  "x": "A systolic pressure above 180 and/or diastolic above 120 mmHg is classified as a hypertensive crisis, needing urgent evaluation for organ damage.",
+  "xa": "الضغط فوق 180/120 يعتبر أزمة ضغط (hypertensive crisis)."
+ },
+ "10781": {
+  "x": "Pneumonia produces crackles from fluid in the alveoli and can cause wheezing from narrowed, secretion-filled airways; asthma alone typically gives wheezing without crackles.",
+  "xa": "الخشخشة مع الصفير تشير غالباً للالتهاب الرئوي (pneumonia)."
+ },
+ "10782": {
+  "o": [
+   "Orthopnea",
+   "Dyspnea",
+   "Apnea",
+   "Tachypnea"
+  ],
+  "x": "Difficulty breathing when lying flat that is relieved by sitting up is called orthopnea, commonly seen in heart failure.",
+  "xa": "ضيق النفس عند الاستلقاء اسمه orthopnea."
+ },
+ "10783": {
+  "x": "Smoking is the main modifiable factor worsening COPD, so referral to a smoking cessation program is the most effective intervention.",
+  "xa": "مريض COPD المدخن نحوله لعيادة الإقلاع عن التدخين."
+ },
+ "10784": {
+  "x": "A fruity (acetone) breath odor results from ketones and is characteristic of diabetic ketoacidosis.",
+  "xa": "رائحة الفواكه في النفس علامة DKA."
+ },
+ "10788": {
+  "x": "A critically ill CCU patient should be assigned to the most experienced, competent critical-care nurse; new or float nurses lack the needed expertise.",
+  "xa": "مريض العناية القلبية يُعطى للممرض الأكثر خبرة."
+ },
+ "10789": {
+  "x": "Following the ABCs, airway (with cervical spine protection) is always the first priority in trauma, before bleeding control and neurological assessment.",
+  "xa": "في الحوادث الأولوية لمجرى الهواء (airway) مع حماية الرقبة."
+ },
+ "10791": {
+  "x": "After a seizure the patient is turned to the side (recovery position) to keep the airway clear and drain secretions, then assessed; restraints are never used.",
+  "xa": "بعد التشنج حط المريض على جنبه وقيّمه، ولا تربطه."
+ },
+ "10792": {
+  "x": "If a patient reports an allergy to an ordered drug, the nurse withholds it and notifies the prescriber; the nurse cannot change the drug independently.",
+  "xa": "إذا المريض عنده حساسية من الدواء لا تعطيه وبلّغ الطبيب."
+ },
+ "10793": {
+  "x": "Any head injury from a motor vehicle accident is assumed to include a cervical spine injury, so the first action is to immobilize the head and neck.",
+  "xa": "إصابة الرأس في حادث: ثبّت الرأس والرقبة أولاً."
+ },
+ "10795": {
+  "x": "Leaning forward (tripod position) helps accessory breathing muscles work; the nurse supports this by letting the patient rest arms on an overbed table, not by laying them flat.",
+  "xa": "المريض اللي يميل للأمام نساعده يسند يديه على طاولة."
+ },
+ "10796": {
+  "o": [
+   "750 ml",
+   "900 ml",
+   "600 ml",
+   "1000 ml"
+  ],
+  "x": "Volume = rate × time = 75 ml/h × 12 h = 900 ml.",
+  "xa": "75 مل × 12 ساعة = 900 مل."
+ },
+ "10798": {
+  "a": 3,
+  "x": "TPN requires monitoring of blood glucose (high dextrose load), electrolytes and liver function, as it can cause hyperglycemia, electrolyte imbalances and hepatic dysfunction.",
+  "xa": "مريض TPN نراقب السكر والأملاح ووظائف الكبد كلها."
+ },
+ "10799": {
+  "x": "Sudden neck stiffness and muscle spasms soon after starting antipsychotics indicate acute dystonia, treated with anticholinergics such as benztropine or diphenhydramine.",
+  "xa": "تشنج الرقبة المفاجئ مع مضادات الذهان اسمه acute dystonia."
+ },
+ "10800": {
+  "x": "With severe thrombocytopenia the main risk is bleeding, so injections and invasive procedures are minimized; aspirin is contraindicated.",
+  "xa": "الصفائح المنخفضة خطر نزيف، قلل الإبر والإجراءات (invasive procedures)."
+ },
+ "10801": {
+  "q": "Patient on continuous IV fluid. What is the priority intervention?",
+  "x": "Elevating the head of the bed eases breathing and helps reduce the effects of fluid overload in a patient receiving continuous IV fluids; the IV and urine output must also be checked frequently, not once per shift.",
+  "xa": "المريض على سوائل مستمرة نرفع رأس السرير ونراقبه باستمرار."
+ },
+ "10802": {
+  "x": "Without a new order the nurse cannot change the sedation; the nurse reassures the anxious family, keeps monitoring the patient and waits for the physician's order.",
+  "xa": "طمّن الأهل وانتظر أمر الطبيب، لا تزيد المهدئ بدون أمر."
+ },
+ "10803": {
+  "a": 1,
+  "x": "Streptokinase is a bacterial protein, so rash, flushing and fever indicate an allergic (hypersensitivity) reaction; the infusion should be stopped and the physician notified.",
+  "xa": "الطفح والحرارة مع streptokinase يعني حساسية (allergic reaction)."
+ },
+ "10808": {
+  "o": [
+   "Hemoglobin",
+   "Bilirubin",
+   "Creatinine",
+   "Glucose"
+  ],
+  "x": "Jaundice is caused by excess bilirubin, so serum bilirubin (total and direct) is the key test.",
+  "xa": "اليرقان نفحص له البيليروبين (bilirubin)."
+ },
+ "10809": {
+  "o": [
+   "Phlebitis",
+   "Infiltration",
+   "Thrombosis",
+   "Infection"
+  ],
+  "x": "Swelling with cool, pale skin at the IV site means fluid has leaked into tissue (infiltration); phlebitis instead causes warmth, redness and tenderness along the vein.",
+  "xa": "تورم وبرودة مكان الكانيولا = infiltration."
+ },
+ "10816": {
+  "x": "Reflecting the patient's feeling and inviting them to say more is therapeutic; ordering, asking 'why' or forcing treatment block communication.",
+  "xa": "الرد العلاجي: اعكس كلام المريض واطلب منه يتكلم أكثر."
+ },
+ "10819": {
+  "x": "A coordinated discharge planning team that starts early reduces discharge delays and improves satisfaction.",
+  "xa": "فريق تخطيط الخروج يقلل التأخير ويرفع رضا المرضى."
+ },
+ "10821": {
+  "x": "Aged cheese is high in tyramine, which with MAOIs can trigger a hypertensive crisis.",
+  "xa": "مع MAOIs تجنب الجبن المعتّق لأنه غني بالتيرامين."
+ },
+ "10822": {
+  "q": "Patient talks about a bus, then a plane, jumping rapidly from topic to topic. What is this?",
+  "o": [
+   "Flight of ideas",
+   "Associative looseness",
+   "Tangentiality",
+   "Circumstantiality"
+  ],
+  "x": "Flight of ideas is rapid speech shifting between topics with some recognizable connection (bus to plane), typical of mania; loose associations have no logical link.",
+  "xa": "التنقل السريع بين مواضيع مترابطة = flight of ideas."
+ },
+ "10823": {
+  "x": "Tingling of the fingers and around the mouth is an early sign of hypocalcemia due to increased neuromuscular excitability.",
+  "xa": "تنميل الأصابع وحول الفم علامة نقص الكالسيوم."
+ },
+ "10825": {
+  "x": "For an eye injury with drainage the nurse uses sterile gloves, avoids touching or pressing on the eye and covers it loosely until examined, to prevent further damage and infection.",
+  "xa": "إصابة العين: لا تضغط ولا تلمس العين، واستخدم قفازات معقمة."
+ },
+ "10826": {
+  "x": "A bed scale allows weighing a patient who cannot get out of bed; Braden and Morse are risk assessment tools, not weighing scales.",
+  "xa": "المريض اللي ما يقدر يقوم نوزنه بميزان السرير (bed scale)."
+ },
+ "10827": {
+  "x": "Sunken eyes and a skin pinch that returns very slowly, with repeated vomiting, indicate severe dehydration needing urgent IV rehydration.",
+  "xa": "عيون غائرة وجلد يرجع ببطء شديد = جفاف شديد."
+ },
+ "10828": {
+  "x": "Repeated visits without a diagnosis cause worry, so 'anxiety related to lack of diagnosis' is the appropriate nursing diagnosis; labeling the patient as malingering is not a nursing judgment.",
+  "xa": "التشخيص التمريضي: قلق بسبب عدم وجود تشخيص (anxiety)."
+ },
+ "10829": {
+  "o": [
+   "Keep patient lying down",
+   "Stop feeding, sit patient upright and request a swallowing assessment",
+   "Give abdominal thrusts immediately",
+   "Continue feeding normally"
+  ],
+  "x": "Coughing while eating suggests dysphagia and aspiration risk, so the nurse stops feeding, positions the patient upright and arranges a swallowing evaluation.",
+  "xa": "الكحة وقت الأكل خطر شفط؛ وقف الأكل وقيّم البلع."
+ },
+ "10833": {
+  "x": "A blood pressure of 230/180 far exceeds 180/120 mmHg and is a hypertensive crisis.",
+  "xa": "230/180 أزمة ضغط (hypertensive crisis)."
+ },
+ "10836": {
+  "x": "Pain on internal rotation of the flexed right hip (obturator sign) suggests an inflamed appendix irritating the obturator muscle.",
+  "xa": "ألم مع تدوير الساق للداخل = obturator sign في الزائدة."
+ },
+ "10837": {
+  "x": "Tachypnea with sudden dyspnea is the most common and earliest sign of pulmonary embolism; cyanosis appears later.",
+  "xa": "أول علامة للجلطة الرئوية سرعة التنفس (tachypnea)."
+ },
+ "10839": {
+  "o": [
+   "WBC count",
+   "Hemoglobin",
+   "Platelets",
+   "Glucose"
+  ],
+  "x": "An elevated white blood cell count (leukocytosis) supports the diagnosis of appendicitis.",
+  "xa": "في الزائدة نفحص كريات الدم البيضاء (WBC)."
+ },
+ "10840": {
+  "x": "An acute asthma episode is treated first with a short-acting beta-2 agonist such as salbutamol for rapid bronchodilation; long-acting agents are for maintenance.",
+  "xa": "نوبة الربو تعالج بموسع قصير المفعول (SABA) مثل salbutamol."
+ },
+ "10841": {
+  "x": "Aphasia requires specialized rehabilitation, so referral to a speech-language therapist is the best intervention.",
+  "xa": "الحبسة الكلامية (aphasia) نحولها لأخصائي النطق."
+ },
+ "10842": {
+  "x": "Cardiac tamponade presents with Beck's triad: hypotension, muffled heart sounds and distended neck veins.",
+  "xa": "اندحاس القلب: ضغط منخفض، أصوات قلب مكتومة، انتفاخ أوردة الرقبة (Beck's triad)."
+ },
+ "10844": {
+  "x": "Cloudy urine suggests bacteria and pus cells, pointing to a urinary tract infection; dehydration gives dark but clear urine.",
+  "xa": "البول العكر يدل على التهاب المسالك (UTI)."
+ },
+ "10845": {
+  "o": [
+   "Chest X-ray",
+   "Sputum culture",
+   "Blood test",
+   "CT scan"
+  ],
+  "x": "A Mantoux test shows exposure only; sputum culture for Mycobacterium tuberculosis confirms active TB.",
+  "xa": "تأكيد السل يكون بزراعة البلغم (sputum culture)."
+ },
+ "10846": {
+  "o": [
+   "Hypoglycemia",
+   "Diabetic ketoacidosis (DKA)",
+   "Hyperglycemia",
+   "Diabetic nephropathy"
+  ],
+  "x": "Fruity breath from acetone is caused by ketone accumulation in diabetic ketoacidosis.",
+  "xa": "رائحة الفواكه عند السكري = DKA."
+ },
+ "10848": {
+  "x": "For dyspnea, airway comes first: ensure the airway is open before taking vitals or giving medications.",
+  "xa": "ضيق النفس: أول شي تأكد إن مجرى الهواء مفتوح."
+ },
+ "10849": {
+  "o": [
+   "Lactated Ringer's",
+   "NS 0.9%",
+   "D5W",
+   "Hypertonic solution (e.g., 3% NaCl)"
+  ],
+  "x": "A hypertonic solution draws fluid from the interstitial space into the vessels, reducing edema; hypotonic fluids such as 0.45% or 0.225% NaCl and D5W would worsen tissue swelling.",
+  "xa": "للوذمة نستخدم محلول عالي التركيز (hypertonic) يسحب السوائل من الأنسجة."
+ },
+ "10850": {
+  "x": "Edema reflects excess fluid, so fluid restriction (often with sodium restriction and diuretics) is appropriate.",
+  "xa": "الوذمة نقلل لها السوائل (fluid restriction)."
+ },
+ "10851": {
+  "x": "Moving an agitated patient to a quiet area reduces stimulation and helps de-escalate; restraints are a last resort.",
+  "xa": "المريض المتهيج نبعده لمكان هادئ."
+ },
+ "10852": {
+  "x": "Fatigue, early fullness and weight loss fit pernicious anemia, where B12 deficiency causes anemia and GI symptoms.",
+  "xa": "التعب والشبع السريع ونقص الوزن ممكن يدل على نقص B12."
+ },
+ "10853": {
+  "a": 1,
+  "x": "An open-ended invitation such as 'Tell me more about your concerns' explores the patient's fear; false reassurance, generalizing and blaming are non-therapeutic.",
+  "xa": "الرد العلاجي سؤال مفتوح: احكي لي أكثر عن قلقك."
+ },
+ "10854": {
+  "x": "Raising the head of the bed uses gravity to keep stomach acid out of the esophagus; lying down after meals worsens reflux.",
+  "xa": "للحموضة ارفع رأس السرير ولا تنام بعد الأكل."
+ },
+ "10855": {
+  "x": "Gonorrhea is often asymptomatic, especially in women, so patients may spread it unknowingly; partners need treatment too.",
+  "xa": "السيلان غالباً بدون أعراض (asymptomatic) خاصة عند النساء."
+ },
+ "10857": {
+  "q": "Patient with high cholesterol. Which foods should the nurse instruct the patient to restrict?",
+  "o": [
+   "Low sodium foods",
+   "Egg yolk and liver",
+   "High phosphorus foods",
+   "Low carbohydrate foods"
+  ],
+  "a": 1,
+  "x": "Egg yolks and organ meats like liver are very high in dietary cholesterol and should be limited in hypercholesterolemia.",
+  "xa": "ارتفاع الكوليسترول: قلل صفار البيض والكبدة."
+ },
+ "10858": {
+  "x": "Hypercalcemia is treated with IV normal saline to promote calcium excretion and calcitonin to lower serum calcium; calcium and vitamin D would worsen it.",
+  "xa": "ارتفاع الكالسيوم نعالجه بسوائل وريدية وcalcitonin."
+ },
+ "10859": {
+  "q": "A pregnant woman with hypertension has +3 protein in urine. This indicates:",
+  "o": [
+   "Mild hypertension",
+   "Moderate hypertension",
+   "Preeclampsia",
+   "Normal finding"
+  ],
+  "x": "Hypertension with significant proteinuria in pregnancy (after 20 weeks) indicates preeclampsia, with +3 protein suggesting severe disease.",
+  "xa": "ضغط مرتفع مع بروتين في البول عند الحامل = تسمم الحمل (preeclampsia)."
+ },
+ "10860": {
+  "x": "Low potassium impairs muscle and cardiac conduction, causing muscle cramps, weakness and arrhythmias (with flat T waves and U waves).",
+  "xa": "نقص البوتاسيوم: تشنج وضعف عضلات واضطراب نبض."
+ },
+ "10861": {
+  "x": "Symptomatic hyponatremia is corrected with a hypertonic saline solution (e.g., 3% NaCl), given slowly to avoid osmotic demyelination.",
+  "xa": "نقص الصوديوم الشديد نعالجه بمحلول hypertonic ببطء."
+ },
+ "10862": {
+  "x": "With abdominal distention and possible bleeding or enlarged organs, deep palpation should be avoided because it can cause pain or injury; inspection and auscultation are safe.",
+  "xa": "لا تسوي جس عميق (deep palpation) للبطن المنتفخ مع نزيف."
+ },
+ "10863": {
+  "o": [
+   "Start IV fluids",
+   "Ensure airway patency",
+   "Give pain meds",
+   "Apply dressing"
+  ],
+  "x": "In multiple trauma the airway is assessed and secured first (ABC), before circulation, pain control or dressings.",
+  "xa": "الإصابات المتعددة: أول شي مجرى الهواء (airway)."
+ },
+ "10865": {
+  "x": "Wiping front to back prevents fecal bacteria (E. coli) from reaching the urethra, the key preventive advice; voiding after intercourse and good fluid intake also help.",
+  "xa": "لمنع التهاب المسالك امسح من الأمام للخلف."
+ },
+ "10868": {
+  "o": [
+   "Brain stem",
+   "Frontal lobe",
+   "Parietal lobe",
+   "Basal ganglia"
+  ],
+  "a": 1,
+  "x": "Voluntary movement is controlled by the primary motor cortex in the frontal lobe; right-sided hemiparesis points to damage in the left frontal lobe because motor pathways cross.",
+  "xa": "ضعف الجهة اليمنى يعني إصابة الفص الأمامي الأيسر (frontal lobe)."
+ },
+ "10869": {
+  "x": "Severe asthma is first treated with an inhaled short-acting beta-2 agonist (albuterol) for rapid bronchodilation, with oxygen and steroids added.",
+  "xa": "الربو الشديد أول علاج موسع شعب (albuterol)."
+ },
+ "10870": {
+  "x": "Rotavirus is the leading viral cause of severe diarrhea, especially in young children.",
+  "xa": "الإسهال الشديد سببه غالباً فيروس الروتا (Rotavirus)."
+ },
+ "10871": {
+  "o": [
+   "Gastritis",
+   "Pancreatitis",
+   "Appendicitis",
+   "Diverticulitis"
+  ],
+  "x": "Severe right lower quadrant pain (McBurney's point) suggests appendicitis; diverticulitis usually causes left lower quadrant pain.",
+  "xa": "ألم شديد أسفل البطن يمين = الزائدة (appendicitis)."
+ },
+ "10872": {
+  "a": 2,
+  "x": "Sitting forward with the head on the knees (tripod/orthopneic position) is typical of COPD, as it helps accessory muscles and diaphragm work; pulmonary edema patients usually sit bolt upright.",
+  "xa": "الجلوس للأمام والرأس على الركب نشوفه في COPD."
+ }
+}
