@@ -1,0 +1,384 @@
+{
+ "18887": {
+  "x": "GCS = eye opening to pain (2) + incomprehensible sounds (2) + abnormal flexion to pain (3) = 7.",
+  "xa": "مجموع GCS هنا = 2 + 2 + 3 = 7."
+ },
+ "18888": {
+  "x": "Holliday-Segar: 100 mL/kg for the first 10 kg (1000) + 50 mL/kg for the next 10 kg (500) + 20 mL/kg for the remaining 5 kg (100) = 1600 mL/day.",
+  "xa": "طفل 25 كجم يحتاج 1600 مل يوميًا حسب Holliday-Segar."
+ },
+ "18890": {
+  "o": [
+   "1200 ml",
+   "1400 ml",
+   "1600 ml",
+   "1800 ml"
+  ],
+  "x": "Using Holliday-Segar: 1000 + 500 + (5 × 20) = 1600 mL over 24 hours; 'Quality improvement' was a broken option.",
+  "xa": "احتياج طفل 25 كجم من السوائل = 1600 مل في 24 ساعة."
+ },
+ "18892": {
+  "x": "Holliday-Segar for 25 kg: 1000 mL (first 10 kg) + 500 mL (next 10 kg) + 100 mL (last 5 kg) = 1600 mL/24 h.",
+  "xa": "حسب Holliday-Segar: 25 كجم = 1600 مل يوميًا."
+ },
+ "18893": {
+  "a": 1,
+  "o": [
+   "1500 mL/day",
+   "1600 mL/day",
+   "1800 mL/day",
+   "2000 mL/day"
+  ],
+  "x": "Daily maintenance for 25 kg = 1000 + 500 + 100 = 1600 mL/day; 2000 mL overestimates the need.",
+  "xa": "الاحتياج اليومي لطفل 25 كجم = 1600 مل."
+ },
+ "18895": {
+  "x": "Dehydration increases blood viscosity and triggers sickling, so the child should drink well before and during activity; activity need not be banned and iron is not indicated.",
+  "xa": "طفل الأنيميا المنجلية (sickle cell) لازم يشرب سوائل كثير قبل وأثناء النشاط."
+ },
+ "18896": {
+  "x": "A 9-month-old should weigh roughly 8–9 kg; 6.2 kg is well below expected, consistent with failure to thrive (inadequate weight gain).",
+  "xa": "وزن أقل بكثير من المتوقع للعمر يدل على فشل النمو (failure to thrive)."
+ },
+ "18897": {
+  "o": [
+   "0–2 months vaccines",
+   "2–4 months vaccines",
+   "6–8 months vaccines",
+   "9-month vaccines (e.g., measles)"
+  ],
+  "x": "At 9 months the Saudi schedule gives the measles-containing vaccine (with meningococcal vaccine); earlier-age vaccines are already completed.",
+  "xa": "في عمر 9 شهور يُعطى لقاح الحصبة (measles)."
+ },
+ "18898": {
+  "x": "Stranger anxiety normally appears around 6–9 months, so crying and clinging when unfamiliar staff enter is an expected developmental behavior.",
+  "xa": "الخوف من الغرباء (stranger anxiety) طبيعي في عمر 6–9 شهور."
+ },
+ "18899": {
+  "x": "Most infants sit without support by 6–8 months, so inability to sit at 9 months suggests gross motor developmental delay.",
+  "xa": "عدم الجلوس بدون سند في 9 شهور يدل على تأخر النمو (developmental delay)."
+ },
+ "18900": {
+  "x": "Children heal faster than adults; a simple wound usually heals in about 6–8 days.",
+  "xa": "جرح الطفل البسيط يلتئم تقريبًا خلال 6–8 أيام."
+ },
+ "18901": {
+  "x": "AGN causes sodium and water retention and can produce sudden hypertension (risk of encephalopathy), so BP is checked often to detect it early.",
+  "xa": "في التهاب الكلى الحاد (AGN) نقيس الضغط كثير لأن ارتفاع الضغط متوقع."
+ },
+ "18902": {
+  "x": "A 9-year-old is plotted on the school-age growth chart (CDC 2–20 years), not infant or adolescent-only charts.",
+  "xa": "طفل 9 سنوات نستخدم له منحنى النمو لسن المدرسة (school-age)."
+ },
+ "18903": {
+  "x": "A 9-year-old is a minor and cannot legally refuse treatment; parents hold decision-making authority, though the child's feelings should still be heard.",
+  "xa": "الطفل القاصر قرار العلاج فيه للوالدين (parents' consent)."
+ },
+ "18905": {
+  "x": "The best action is a family conference that lets the child express fears while parents and team decide together; ignoring the child or stopping treatment is inappropriate.",
+  "xa": "الأفضل ترتيب نقاش يجمع الطفل والوالدين والفريق الصحي."
+ },
+ "18906": {
+  "x": "Children have better circulation and more active cell regeneration, so their wounds generally heal faster than adults'.",
+  "xa": "جروح الأطفال تلتئم أسرع من الكبار."
+ },
+ "18907": {
+  "x": "Blood is given through a blood administration (macrodrip, filtered) set; microdrip sets damage and slow RBCs.",
+  "xa": "نقل الدم يكون عن طريق جهاز macrodrip مع فلتر."
+ },
+ "18908": {
+  "a": 0,
+  "x": "Children's bones heal faster than adults'; a simple arm fracture in a school-age child usually heals in about 4–6 weeks, so 6 weeks is the best choice.",
+  "xa": "كسر يد الطفل يلتئم تقريبًا خلال 6 أسابيع."
+ },
+ "18910": {
+  "o": [
+   "Hyperglycemia",
+   "Hypoglycemia",
+   "Hypercalcemia",
+   "Hypocalcemia"
+  ],
+  "x": "Fetal hyperinsulinemia persists after the maternal glucose supply is cut at birth, so infants of diabetic mothers commonly develop hypoglycemia (hypocalcemia also occurs but less classically).",
+  "xa": "مولود الأم السكرية معرض لهبوط السكر (hypoglycemia)."
+ },
+ "18914": {
+  "a": 2,
+  "o": [
+   "Low birth weight",
+   "Very low birth weight",
+   "Extremely low birth weight",
+   "Small for gestational age"
+  ],
+  "x": "Birth weight under 1000 g is classified as extremely low birth weight (ELBW); VLBW is 1000–1499 g and LBW is under 2500 g.",
+  "xa": "وزن أقل من 1000 جرام = وزن منخفض جدًا جدًا (ELBW)."
+ },
+ "18915": {
+  "x": "Fever, respiratory distress and difficulty swallowing (drooling) are classic for epiglottitis, an airway emergency.",
+  "xa": "حرارة وضيق تنفس وصعوبة بلع = التهاب لسان المزمار (epiglottitis)."
+ },
+ "18916": {
+  "x": "Mild fever after vaccination is a common, expected reaction that settles within a day or two.",
+  "xa": "الحرارة الخفيفة بعد التطعيم طبيعية ومتوقعة."
+ },
+ "18918": {
+  "x": "An HIV-positive infant needs antiretroviral therapy started as early as possible to slow disease progression.",
+  "xa": "الرضيع المصاب بـ HIV يبدأ علاج antiretroviral مبكرًا."
+ },
+ "18919": {
+  "a": 2,
+  "x": "A large (3.8 kg) baby may have birth swelling such as caput succedaneum or cephalhematoma, which resolves on its own without treatment; ice packs are not used on newborns.",
+  "xa": "تورم رأس المولود بعد الولادة (caput/cephalhematoma) يختفي لوحده بدون تدخل."
+ },
+ "18920": {
+  "x": "Birth weight should roughly double by 5–6 months and triple by 12 months; staying at only double (6.2 kg) at 9 months indicates failure to thrive.",
+  "xa": "الوزن المفروض يتضاعف في 6 شهور ويتضاعف 3 مرات في سنة، فهذا فشل نمو (FTT)."
+ },
+ "18921": {
+  "x": "Breast milk jaundice is late-onset, starting about the end of the first week (7–10 days) and lasting weeks.",
+  "xa": "صفار حليب الأم (breast milk jaundice) يبدأ بعد أسبوع تقريبًا."
+ },
+ "18922": {
+  "x": "Rheumatic fever follows group A beta-hemolytic streptococcal throat infection by 2–4 weeks.",
+  "xa": "الحمى الروماتيزمية تأتي بعد التهاب لوز بكتيري (strep)."
+ },
+ "18923": {
+  "x": "A recent group A streptococcal sore throat is the key history, as rheumatic fever is an autoimmune reaction to it.",
+  "xa": "أهم تاريخ مرضي هو التهاب حلق بكتيري (strep) حديث."
+ },
+ "18924": {
+  "x": "Hepatitis A vaccine starts at 18 months in the Saudi schedule; BCG is given at birth.",
+  "xa": "لقاح الكبد A يُعطى في عمر 18 شهر."
+ },
+ "18925": {
+  "x": "The nurse should advocate for the child by involving the team so the decision is ethically and legally sound while the child's fears are addressed.",
+  "xa": "الممرضة تدافع عن الطفل وتشرك الفريق لقرار أخلاقي وقانوني."
+ },
+ "18926": {
+  "x": "Once resuscitation is effective, the next step is continued monitoring and reassessment to detect deterioration early.",
+  "xa": "بعد الإنعاش الناجح نستمر في المراقبة وإعادة التقييم."
+ },
+ "18927": {
+  "x": "Drooling and difficulty swallowing signal impending airway obstruction in epiglottitis, which is the first priority (airway).",
+  "xa": "في epiglottitis أهم علامة هي سيلان اللعاب وصعوبة البلع (خطر انسداد مجرى الهواء)."
+ },
+ "18928": {
+  "x": "The nurse should acknowledge the child's fears and answer honestly at the child's level, while working with the parents; ignoring or deflecting harms trust.",
+  "xa": "نتقبل مشاعر الطفل ونجيبه بصدق وبما يناسب عمره."
+ },
+ "18930": {
+  "a": 1,
+  "x": "Prompt treatment of an existing disease episode to limit its effects is secondary prevention; 'emergency care' is not a level of prevention.",
+  "xa": "علاج نوبة الربو فورًا يعتبر وقاية ثانوية (secondary prevention)."
+ },
+ "18932": {
+  "x": "Clear nasal drainage after head injury may be CSF; testing it for glucose confirms a CSF leak (basal skull fracture). Never pack, suction, or blow the nose.",
+  "xa": "سائل شفاف من الأنف بعد إصابة الرأس نفحصه للجلوكوز لأنه قد يكون CSF."
+ },
+ "18933": {
+  "x": "Retinoscopy objectively measures refractive error by observing light reflex from the retina; tonometry measures eye pressure.",
+  "xa": "قياس عيوب الانكسار بشكل موضوعي يكون بـ retinoscopy."
+ },
+ "18934": {
+  "x": "Hepatitis A vaccine is given at 18 months in the Saudi schedule; Hep B is completed by 6 months.",
+  "xa": "في عمر 18 شهر يُعطى لقاح Hepatitis A."
+ },
+ "18936": {
+  "x": "Sunken eyes plus a skin pinch that goes back slowly (two signs) classify as 'some dehydration' under IMCI; severe requires lethargy or a very slow skin pinch.",
+  "xa": "عينين غائرتين وجلد يرجع ببطء = جفاف متوسط (some dehydration)."
+ },
+ "18937": {
+  "x": "Measles rash typically begins on the face/hairline and spreads downward to trunk and limbs over several days.",
+  "xa": "طفح الحصبة (measles) يبدأ بالوجه وينزل للجسم."
+ },
+ "18938": {
+  "x": "Mild fever and injection-site soreness after DTP are common expected reactions; the nurse reassures parents.",
+  "xa": "حرارة خفيفة وألم مكان إبرة DTP طبيعي ومتوقع."
+ },
+ "18939": {
+  "x": "Low-grade fever and local soreness after DTaP are normal reactions and do not contraindicate future doses.",
+  "xa": "الحرارة والألم بعد DTaP رد فعل طبيعي."
+ },
+ "18940": {
+  "x": "Structured physical activities help a hyperactive child release energy and improve focus; restriction or isolation is counterproductive.",
+  "xa": "طفل ADHD يستفيد من نشاط بدني منظم لتفريغ طاقته."
+ },
+ "18941": {
+  "x": "A consistent, structured routine reduces distraction and helps a child with ADHD manage behavior.",
+  "xa": "روتين يومي منظم مهم لطفل ADHD."
+ },
+ "18942": {
+  "x": "Type 1 DM management centers on glucose monitoring and insulin administration.",
+  "xa": "أهم شيء في السكري النوع الأول مراقبة السكر وإعطاء الإنسولين."
+ },
+ "18943": {
+  "x": "Wilms tumor can cause hypertension from excess renin secretion, so blood pressure monitoring is a priority.",
+  "xa": "ورم ويلمز (Wilms tumor) قد يرفع الضغط، فنراقب الضغط."
+ },
+ "18944": {
+  "x": "Celiac disease requires a gluten-free diet; pasta is made from wheat, while rice, meat and fish are gluten-free.",
+  "xa": "مريض celiac يتجنب الجلوتين مثل المعكرونة (pasta)."
+ },
+ "18945": {
+  "x": "Chickenpox is contagious until all lesions have crusted over.",
+  "xa": "طفل الجديري (chickenpox) يبقى معزول حتى تتقشر كل الحبوب."
+ },
+ "18946": {
+  "x": "Isolation continues until all vesicles are dry and crusted, which ends contagiousness.",
+  "xa": "العزل حتى تجف كل حبوب الجديري وتتقشر."
+ },
+ "18947": {
+  "x": "Diabetes insipidus needs lifelong desmopressin and fluid access, so a medical ID bracelet is important; insulin and fluid restriction are wrong.",
+  "xa": "طفل diabetes insipidus لازم يلبس سوار تعريف طبي."
+ },
+ "18948": {
+  "x": "Untreated iron deficiency in childhood impairs brain development and can cause cognitive and developmental delay.",
+  "xa": "نقص الحديد غير المعالج يسبب تأخر ذهني ونمائي."
+ },
+ "18949": {
+  "x": "Liver and dark green vegetables are rich in iron; milk is low in iron and inhibits absorption.",
+  "xa": "الكبدة والخضار الورقية غنية بالحديد."
+ },
+ "18950": {
+  "x": "High fever in measles is treated symptomatically with antipyretics for comfort and to prevent complications.",
+  "xa": "في الحصبة مع حرارة عالية نعطي خافض حرارة (antipyretic)."
+ },
+ "18953": {
+  "x": "Rest and good fluid intake help recovery and loosen secretions in pneumonia; fluids should never be withheld.",
+  "xa": "طفل الالتهاب الرئوي يحتاج راحة وسوائل كافية."
+ },
+ "18954": {
+  "o": [
+   "24–48 hours",
+   "5–10 days",
+   "14–21 days",
+   "1 month"
+  ],
+  "x": "Varicella lesions usually all crust within about 5–10 days after rash onset, after which the child is no longer contagious.",
+  "xa": "حبوب الجديري تتقشر عادة خلال 5–10 أيام وبعدها ما يكون معدي."
+ },
+ "18955": {
+  "x": "Increased appetite with weight loss and hyperactivity reflects the high metabolic rate of hyperthyroidism.",
+  "xa": "أكل كثير مع نقص وزن وفرط حركة = فرط نشاط الغدة الدرقية (hyperthyroidism)."
+ },
+ "18956": {
+  "a": 0,
+  "o": [
+   "Limit fluids 1–2 hours before bedtime and void before sleep",
+   "Restrict sodium and potassium intake",
+   "Encourage regular exercise",
+   "Provide a warm bath before bedtime"
+  ],
+  "x": "For nocturnal enuresis, limit evening fluids and have the child void before bed; daytime fluids should not be restricted.",
+  "xa": "للتبول الليلي: نقلل السوائل قبل النوم ونخلي الطفل يدخل الحمام قبل ما ينام."
+ },
+ "18957": {
+  "x": "After a fall with head injury, the cervical spine is immobilized first until spinal injury is ruled out.",
+  "xa": "بعد سقوط وضربة رأس نثبت الرقبة (C-spine) أولًا."
+ },
+ "18958": {
+  "a": 0,
+  "x": "The type of dehydration (isotonic, hypotonic, hypertonic) is defined by serum sodium; physical exam estimates severity, not type.",
+  "xa": "نوع الجفاف يحدده مستوى الصوديوم (sodium)."
+ },
+ "18959": {
+  "x": "Children with ADHD do best with a structured routine and simple, one-step instructions in a calm setting.",
+  "xa": "طفل ADHD يحتاج روتين منظم وتعليمات بسيطة خطوة بخطوة."
+ },
+ "18960": {
+  "x": "An upright position lowers the diaphragm and improves lung expansion in a tachycardic, tachypneic child.",
+  "xa": "الوضعية الجالسة (upright) تحسن التنفس."
+ },
+ "18961": {
+  "x": "The abdomen must not be palpated in Wilms tumor because pressure may rupture the encapsulated tumor and spread cancer cells.",
+  "xa": "في Wilms tumor ممنوع جس البطن عشان ما ينفجر الورم."
+ },
+ "18962": {
+  "x": "A valid DNR order must be respected; the nurse provides comfort and supportive care but no CPR.",
+  "xa": "مع أمر DNR نحترم القرار ونقدم رعاية مريحة."
+ },
+ "18963": {
+  "x": "Wilms tumor presents as a firm, non-tender, unilateral flank mass; currant jelly stool is intussusception and an olive mass is pyloric stenosis.",
+  "xa": "Wilms tumor يظهر ككتلة صلبة غير مؤلمة في الخاصرة."
+ },
+ "18964": {
+  "x": "Giving antibiotics as prescribed helps prevent or treat infection; steroids increase infection risk and fluid restriction does not help.",
+  "xa": "إعطاء المضاد الحيوي حسب الوصفة يساعد في منع العدوى."
+ },
+ "18965": {
+  "x": "A face-to-trunk rash with only mild fever fits rubella; measles has high fever with cough, coryza and conjunctivitis.",
+  "xa": "طفح من الوجه للجسم مع حرارة خفيفة = الحصبة الألمانية (rubella)."
+ },
+ "18966": {
+  "x": "Postauricular lymphadenopathy, low fever and a pink face-to-body rash lasting 3 days are classic for rubella (German measles).",
+  "xa": "تضخم غدد خلف الأذن وطفح 3 أيام = الحصبة الألمانية."
+ },
+ "18967": {
+  "x": "Most childhood rash illnesses (e.g., chickenpox until crusting, rubella, measles) require about 5 days or more of exclusion from school.",
+  "xa": "الطفل اللي عنده طفح معدي يُعزل تقريبًا 5 أيام."
+ },
+ "18968": {
+  "x": "A thrill is a palpable vibration from turbulent blood flow and suggests a structural defect such as VSD.",
+  "xa": "الاهتزاز المحسوس (thrill) يدل على عيب خلقي بالقلب مثل VSD."
+ },
+ "18969": {
+  "x": "A white pupil (leukocoria) suggests retinoblastoma or cataract; ophthalmic ultrasound evaluates the mass and its calcification.",
+  "xa": "البقعة البيضاء في العين (leukocoria) تُفحص بالأشعة الصوتية للعين."
+ },
+ "18970": {
+  "x": "Fluid and sodium retention in AGN commonly causes hypertension, so frequent BP checks detect it early.",
+  "xa": "ارتفاع الضغط مضاعفة متوقعة في AGN."
+ },
+ "18971": {
+  "o": [
+   "Increase fluid intake",
+   "Restrict fluids",
+   "High sodium diet",
+   "High potassium diet"
+  ],
+  "x": "AGN causes oliguria and fluid retention, so fluids, sodium and potassium are restricted.",
+  "xa": "في AGN نقيد السوائل (fluid restriction)."
+ },
+ "18972": {
+  "x": "Abdominal (right upper quadrant) pain with an enlarged liver most commonly indicates hepatitis.",
+  "xa": "ألم بطن مع تضخم الكبد يدل غالبًا على التهاب الكبد (hepatitis)."
+ },
+ "18973": {
+  "x": "Asthma narrows the lower airways, producing expiratory wheezing; stridor is an upper-airway sound.",
+  "xa": "الصوت المميز للربو هو الصفير (wheezing)."
+ },
+ "18975": {
+  "x": "Children with asthma should stay active while avoiding triggers and using prescribed pre-exercise medication.",
+  "xa": "طفل الربو يمارس الرياضة مع تجنب المثيرات."
+ },
+ "18976": {
+  "o": [
+   "MMR vaccine",
+   "Congenital rubella",
+   "Poor parenting",
+   "Excessive sugar intake"
+  ],
+  "x": "Congenital rubella infection is a recognized risk factor for autism; the MMR vaccine, parenting and sugar do not cause it.",
+  "xa": "الحصبة الألمانية الخلقية (congenital rubella) من أسباب التوحد، لقاح MMR لا يسبب التوحد."
+ },
+ "18978": {
+  "x": "Serum sodium below 130 mEq/L defines hypotonic dehydration, as electrolyte loss exceeds water loss.",
+  "xa": "صوديوم أقل من 130 = جفاف ناقص التوتر (hypotonic)."
+ },
+ "18979": {
+  "x": "Fever with tender anterior cervical lymphadenopathy and neck swelling suggests streptococcal pharyngitis.",
+  "xa": "حرارة وتضخم غدد الرقبة = التهاب حلق بكتيري (strep)."
+ },
+ "18980": {
+  "a": 1,
+  "x": "Two signs (sunken eyes and poor skin turgor) without lethargy or inability to drink classify as 'some dehydration' under IMCI.",
+  "xa": "عينين غائرتين وجلد بطيء الرجوع = جفاف متوسط (some dehydration)."
+ },
+ "18981": {
+  "x": "Adenovirus can cause gastroenteritis together with a rash; rotavirus, calicivirus and astrovirus cause diarrhea without rash.",
+  "xa": "إسهال مع طفح جلدي يدل على adenovirus."
+ },
+ "18982": {
+  "x": "Hyperthyroidism raises metabolism, so a high-calorie, high-protein diet is needed to prevent weight loss; extra iodine is not advised.",
+  "xa": "طفل فرط الغدة الدرقية يحتاج غذاء عالي السعرات."
+ }
+}

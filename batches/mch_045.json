@@ -1,0 +1,348 @@
+{
+"19069": {
+"x": "Hand hygiene is the single most effective way to stop the fecal-oral spread of gastroenteritis viruses; shoe covers, fluid limits and chest physiotherapy do not prevent transmission.",
+"xa": "غسل اليدين (Hand hygiene) هو أهم طريقة لمنع انتقال عدوى النزلة المعوية."
+},
+"19070": {
+"x": "Hyperthyroidism raises metabolic rate, causing hyperactivity, increased appetite and weight loss; hypothyroidism causes the opposite (lethargy, weight gain).",
+"xa": "فرط نشاط الغدة الدرقية (Hyperthyroidism) يسبب نشاط زائد وشهية عالية مع نقص الوزن."
+},
+"19072": {
+"x": "Acute otitis media causes ear pain, so infants become irritable, cry and rub or turn the head side to side; effusion alone is usually painless.",
+"xa": "الطفل المصاب بالتهاب الأذن الوسطى الحاد (Acute otitis media) يبكي ويحرك رأسه يمين ويسار بسبب الألم."
+},
+"19073": {
+"x": "Excess thyroid hormone speeds metabolism, so the child eats well yet loses weight and is hyperactive, which fits hyperthyroidism.",
+"xa": "نقص الوزن مع شهية جيدة ونشاط زائد علامة على Hyperthyroidism."
+},
+"19074": {
+"x": "Diabetes insipidus causes large losses of dilute urine, so families must track intake/output and watch for dehydration; fluids should never be restricted.",
+"xa": "في مرض Diabetes insipidus نراقب علامات الجفاف ونقيس السوائل الداخلة والخارجة بدقة."
+},
+"19075": {
+"x": "Insulin administration is a psychomotor skill best learned through individual one-to-one teaching with demonstration and return demonstration.",
+"xa": "التعليم الفردي وجهاً لوجه (one-to-one) هو الأفضل لتعليم أخذ الإنسولين."
+},
+"19076": {
+"x": "Seizure control depends on taking antiepileptic drugs regularly without stopping, plus seizure safety measures; isolation and banning all activity are unnecessary.",
+"xa": "أهم تعليم لمريض الصرع: الالتزام بالدواء وإجراءات السلامة أثناء النوبة."
+},
+"19077": {
+"x": "Eczema (atopic dermatitis) presents with dry, itchy, red skin that flares repeatedly; impetigo has honey-colored crusts and ringworm has ring-shaped lesions.",
+"xa": "الإكزيما (Eczema) جلد جاف ومحمر مع حكة وتتكرر نوباتها."
+},
+"19078": {
+"x": "An infusion pump approved for blood delivers a precise rate over a set time; gravity drip by eye is inaccurate and pushing blood by hand is unsafe.",
+"xa": "لنقل الدم بوقت محدد بدقة نستخدم جهاز ضخ (infusion pump) مخصص للدم."
+},
+"19079": {
+"x": "Albuterol is a beta-2 agonist that causes tachycardia, so the heart rate should be checked before giving it.",
+"xa": "دواء Albuterol يسرّع القلب، لذلك نقيس النبض قبل إعطائه."
+},
+"19080": {
+"x": "Tachycardia is a common side effect of albuterol, so checking the heart rate before each dose is the key advice.",
+"xa": "نفحص نبض القلب قبل إعطاء Albuterol لأنه يسبب تسارع القلب."
+},
+"19081": {
+"x": "Milk and tea reduce iron absorption while vitamin C increases it, so iron should be given with vitamin C and away from milk.",
+"xa": "الحديد يُعطى مع فيتامين C ونتجنب الحليب والشاي معه."
+},
+"19082": {
+"x": "Vitamin C enhances absorption and cleaning the teeth prevents staining from liquid iron; dark stools are expected and milk or tea block absorption.",
+"xa": "الحديد السائل يُعطى مع فيتامين C وننظف أسنان الطفل بعده لمنع التصبغ."
+},
+"19083": {
+"x": "Liquid iron can stain the teeth, so the teeth should be brushed after each dose; giving it with milk reduces absorption.",
+"xa": "ننظف أسنان الطفل بعد الحديد لأنه يصبغ الأسنان."
+},
+"19084": {
+"x": "Vitamin C (e.g. orange juice) improves iron absorption, whereas milk and tea decrease it.",
+"xa": "فيتامين C يزيد امتصاص الحديد."
+},
+"19085": {
+"x": "Chemotherapy increases protein breakdown and tissue damage, so a high-protein, high-calorie diet helps healing and maintains weight; 'returning to a job' does not apply to a child.",
+"xa": "الطفل الذي يأخذ العلاج الكيميائي يحتاج غذاء عالي البروتين (High protein).",
+"a": 2
+},
+"19086": {
+"x": "Citrus juice supplies vitamin C, which converts iron to a more absorbable form; milk and tea inhibit absorption.",
+"xa": "عصير الحمضيات (فيتامين C) يحسن امتصاص الحديد."
+},
+"19087": {
+"x": "Constipation (and dark stools) are common expected side effects of oral iron.",
+"xa": "الإمساك (Constipation) عرض جانبي متوقع للحديد."
+},
+"19088": {
+"x": "Over-ventilation blows off too much CO2, lowering PaCO2 and causing respiratory alkalosis.",
+"xa": "زيادة التهوية تطرد CO2 وتسبب Respiratory alkalosis."
+},
+"19089": {
+"x": "In a toilet-trained school-age child, new bedwetting (secondary enuresis) from polyuria is a noticeable change that often makes parents seek evaluation for diabetes.",
+"xa": "التبول اللاإرادي الليلي (Bedwetting) عند طفل مدرسة قد يكون أول علامة يلاحظها الأهل للسكري."
+},
+"19090": {
+"x": "Close household contacts of a child with bacterial (meningococcal) meningitis need prophylactic antibiotics such as rifampin to prevent spread.",
+"xa": "أفراد العائلة المخالطين لطفل مصاب بالتهاب السحايا البكتيري يأخذون مضاد حيوي وقائي.",
+"a": 3,
+"o": [
+"Educate family about disease",
+"Screen family members for symptoms",
+"Restrict all family visits",
+"Administer prophylactic antibiotics to family"
+]
+},
+"19092": {
+"x": "Nighttime choking may signal airway obstruction or a sleep disorder such as obstructive sleep apnea, so the airway must be assessed promptly.",
+"xa": "الاختناق الليلي يحتاج تقييم مجرى الهواء (airway) واحتمال اضطراب النوم."
+},
+"19093": {
+"x": "Elevated BUN (with creatinine) reflects the kidneys' inability to excrete nitrogenous waste, indicating renal dysfunction.",
+"xa": "ارتفاع BUN يدل على ضعف الكلى."
+},
+"19094": {
+"x": "Suspected bacterial meningitis requires immediate droplet isolation to protect others until at least 24 hours of antibiotics.",
+"xa": "عند الشك بالتهاب السحايا نبدأ بعزل الطفل (Droplet isolation) أولاً."
+},
+"19095": {
+"x": "A falling temperature shows that the infection is being controlled by the antimicrobial therapy.",
+"xa": "انخفاض الحرارة يدل على نجاح علاج التهاب السحايا البكتيري."
+},
+"19096": {
+"x": "Letting the child choose a distraction toy gives a sense of control and reduces pain and anxiety; restraint or no preparation increases fear.",
+"xa": "السماح للطفل باختيار لعبة للإلهاء يقلل الألم والخوف أثناء الإجراء."
+},
+"19097": {
+"x": "TB is airborne, so the first step in a crowded home is separating the child to limit exposure, followed by treatment.",
+"xa": "السل (TB) ينتقل بالهواء، لذلك نعزل الطفل أولاً."
+},
+"19098": {
+"x": "The vastus lateralis is the preferred IM site for infants and young children because it is large, well developed and away from major nerves.",
+"xa": "أفضل مكان للإبرة العضلية عند الأطفال هو عضلة الفخذ (Vastus lateralis)."
+},
+"19099": {
+"x": "The fetus of a diabetic mother produces extra insulin; after birth the maternal glucose supply stops, so the newborn is at risk of hypoglycemia.",
+"xa": "مولود الأم السكرية معرض لهبوط السكر (Hypoglycemia)."
+},
+"19100": {
+"x": "Arterial blood gases measure PaO2 and SaO2 directly, so they are the most accurate indicator of improved oxygenation.",
+"xa": "تحليل غازات الدم (ABG) هو أدق مؤشر لتحسن الأكسجين."
+},
+"19101": {
+"x": "Repeated fractures, especially at different healing stages or with inconsistent histories, should raise suspicion of child abuse.",
+"xa": "الكسور المتكررة عند الطفل تثير الشك في الإساءة (Child abuse)."
+},
+"19102": {
+"x": "Suspected appendicitis needs assessment and diagnostic imaging (ultrasound); laxatives and heat are contraindicated because they can cause rupture.",
+"xa": "في الشك بالزائدة نقيّم ونجهز للأشعة الصوتية، ولا نعطي ملين ولا كمادات حارة."
+},
+"19107": {
+"x": "An abdominal X-ray shows dilated bowel loops and air-fluid levels, making it the first-line test for suspected intestinal obstruction.",
+"xa": "الأشعة السينية (X-ray) هي الفحص المناسب لانسداد الأمعاء."
+},
+"19108": {
+"x": "Currant jelly stool suggests intussusception; a barium (contrast) enema confirms the diagnosis and can often reduce it at the same time.",
+"xa": "البراز الشبيه بالجيلي يدل على Intussusception، وحقنة الباريوم (Barium enema) تشخص وتعالج."
+},
+"19109": {
+"x": "Thalassemia causes chronic hemolytic anemia, hepatosplenomegaly from extramedullary hematopoiesis, and bone deformities from marrow expansion.",
+"xa": "الثلاسيميا (Thalassemia) تسبب فقر دم وتضخم الكبد والطحال وتشوهات العظام."
+},
+"19110": {
+"x": "Vitamin D deficiency causes rickets, in which soft bones bend to produce bowed legs.",
+"xa": "تقوس الساقين علامة الكساح بسبب نقص فيتامين D."
+},
+"19112": {
+"x": "Airway comes first in burns because inhalation injury and swelling can rapidly obstruct breathing; fluids and pain control follow.",
+"xa": "أول أولوية في الحروق هي مجرى الهواء (Airway)."
+},
+"19113": {
+"x": "Absent bowel sounds with distension, vomiting and constipation indicate paralytic ileus, where peristalsis has stopped.",
+"xa": "غياب أصوات الأمعاء مع انتفاخ وقيء يدل على Paralytic ileus."
+},
+"19114": {
+"x": "Wheezing and cough threaten the airway, so maintaining a patent airway is the priority (ABCs).",
+"xa": "الأولوية لطفل عنده كحة وصفير هي فتح مجرى الهواء (Airway)."
+},
+"19115": {
+"x": "Thalassemia major causes growth/developmental delay, hepatosplenomegaly and skeletal changes (e.g. frontal bossing) due to bone marrow expansion.",
+"xa": "تأخر النمو وتضخم الكبد والطحال وتغيرات العظام تدل على Thalassemia."
+},
+"19116": {
+"x": "Kwashiorkor (protein deficiency) causes edema with a distended abdomen, reddish depigmented hair, diarrhea and wasting; marasmus lacks edema and hair changes are less typical.",
+"xa": "الشعر الأحمر وانتفاخ البطن علامات Kwashiorkor (نقص البروتين)."
+},
+"19117": {
+"x": "Digital clubbing results from long-standing hypoxia, as in cyanotic heart disease or cystic fibrosis.",
+"xa": "تعجر الأصابع (Clubbing) سببه نقص أكسجين مزمن."
+},
+"19119": {
+"x": "Early type 1 diabetes classically presents with polyuria and polydipsia due to glucose-induced osmotic diuresis; weight loss, not gain, occurs.",
+"xa": "أول أعراض السكري: كثرة التبول والعطش (Polyuria & Polydipsia)."
+},
+"19120": {
+"x": "Frequent swallowing suggests blood is trickling down the back of the throat, meaning the bleeding continues.",
+"xa": "كثرة البلع تدل على استمرار نزيف الأنف."
+},
+"19121": {
+"x": "Fatigue, fluid retention (edema) and shortness of breath are classic signs of heart failure from poor cardiac output and congestion.",
+"xa": "التعب واحتباس السوائل وضيق النفس علامات فشل القلب (Heart failure)."
+},
+"19122": {
+"x": "Koplik spots (white spots on the buccal mucosa) are pathognomonic for measles.",
+"xa": "بقع Koplik علامة مميزة للحصبة (Measles)."
+},
+"19123": {
+"x": "Inflammation of the lung parenchyma on X-ray with fever and cough defines pneumonia; croup and bronchitis affect the airways, not the parenchyma.",
+"xa": "التهاب نسيج الرئة في الأشعة مع حرارة وكحة يعني Pneumonia."
+},
+"19124": {
+"x": "Rotavirus is the leading cause of acute watery diarrhea with fever and dehydration in young children.",
+"xa": "الروتا فيروس (Rotavirus) أشهر سبب للإسهال المائي والجفاف عند الأطفال."
+},
+"19125": {
+"x": "Adenovirus commonly causes combined respiratory (cough) and GI (diarrhea) symptoms with fever that settles in a few days; rotavirus rarely causes cough.",
+"xa": "Adenovirus يسبب حرارة مع كحة وإسهال معاً."
+},
+"19126": {
+"x": "Fever, sore throat and painful swallowing with inflamed tonsils indicate tonsillitis.",
+"xa": "الحرارة وألم الحلق وصعوبة البلع تدل على التهاب اللوزتين (Tonsillitis)."
+},
+"19127": {
+"x": "Very high glucose with illness suggests DKA; ketone production causes a fruity (acetone) breath odor.",
+"xa": "رائحة النفس الفاكهية (Fruity breath) علامة على DKA."
+},
+"19128": {
+"x": "Suspected abuse must be reported and referred to the child protection team; the nurse should not confront parents or send the child home.",
+"xa": "عند الشك بالإساءة نحول الطفل لفريق حماية الطفل (Child protection team)."
+},
+"19129": {
+"x": "Tympanic measurement is quick, comfortable and accurate; oral is unsuitable with vomiting and rectal is avoided with diarrhea.",
+"xa": "مع القيء والإسهال نقيس الحرارة من الأذن (Tympanic)."
+},
+"19131": {
+"x": "Barking cough and inspiratory stridor (croup) indicate upper airway narrowing, so airway patency and work of breathing must be monitored frequently.",
+"xa": "في الخانوق (Croup) نراقب مجرى الهواء وجهد التنفس باستمرار."
+},
+"19132": {
+"x": "Acute otitis media is painful, causing irritability and persistent crying in young children; effusion alone is usually painless.",
+"xa": "البكاء المستمر والتهيج عند الطفل يدل غالباً على Acute otitis media."
+},
+"19133": {
+"x": "ORS volume is weight-based (about 50–100 mL/kg over 4 hours depending on dehydration); among these options 1200 mL is the intended replacement amount.",
+"xa": "كمية محلول الإرواء (ORS) تُحسب حسب وزن الطفل ودرجة الجفاف."
+},
+"19134": {
+"x": "Assessment comes first: the nurse assesses and monitors vital signs before any intervention.",
+"xa": "أول خطوة هي التقييم ومراقبة العلامات الحيوية."
+},
+"19135": {
+"x": "Severe dehydration risks shock, so rapid IV fluid replacement as prescribed is the priority.",
+"xa": "الجفاف الشديد يحتاج تعويض سوائل سريع (IV fluids)."
+},
+"19136": {
+"x": "Severe headache with projectile vomiting is a classic sign of increased intracranial pressure.",
+"xa": "الصداع الشديد مع القيء القذفي علامة ارتفاع الضغط داخل الجمجمة (ICP)."
+},
+"19137": {
+"x": "Urine specific gravity reflects the kidneys' concentrating response and rises as dehydration worsens, giving an objective measure of severity.",
+"xa": "ارتفاع الوزن النوعي للبول (Urine specific gravity) يدل على شدة الجفاف."
+},
+"19138": {
+"x": "Beta thalassemia major causes hepatosplenomegaly from extramedullary hematopoiesis and growth delay from chronic anemia.",
+"xa": "تضخم الطحال والكبد وتأخر النمو يدل على Beta thalassemia major."
+},
+"19139": {
+"x": "Beta thalassemia produces hepatosplenomegaly and bone changes due to marrow expansion.",
+"xa": "Beta thalassemia تسبب تضخم الكبد والطحال ومشاكل في العظام."
+},
+"19140": {
+"x": "Stridor with severe distress means critical upper airway obstruction, so the nurse prepares for airway support/intubation.",
+"xa": "الصرير (Stridor) مع ضيق شديد يعني نجهز للتنبيب (Intubation)."
+},
+"19142": {
+"x": "Group A Streptococcus causes strep pharyngitis with swollen tonsils and sore throat.",
+"xa": "البكتيريا العقدية تسبب التهاب الحلق (Streptococcal pharyngitis)."
+},
+"19143": {
+"x": "Females have a shorter urethra close to the anus, so they are more prone to UTI.",
+"xa": "البنات أكثر عرضة لالتهاب البول (UTI) لأن مجرى البول قصير."
+},
+"19144": {
+"x": "Appendicitis typically begins with vague periumbilical pain that later shifts to the right lower quadrant (McBurney's point).",
+"xa": "ألم حول السرة في البداية علامة مبكرة للزائدة (Appendicitis)."
+},
+"19145": {
+"x": "Fever with a vesicular (fluid-filled) rash is typical of chickenpox; measles and scarlet fever are maculopapular and fifth disease gives a 'slapped cheek' rash.",
+"xa": "الطفح الحويصلي مع الحرارة يدل على جدري الماء (Chickenpox).",
+"o": [
+"Measles",
+"Chickenpox (varicella)",
+"Scarlet fever",
+"Fifth disease"
+]
+},
+"19146": {
+"x": "Vomiting with dehydration in a child most commonly results from gastroenteritis.",
+"xa": "القيء مع الجفاف عند الطفل غالباً سببه النزلة المعوية (Gastroenteritis)."
+},
+"19147": {
+"x": "Rotavirus is the most common cause of vomiting and diarrhea in infants and young children.",
+"xa": "Rotavirus أكثر سبب للقيء والإسهال عند الأطفال."
+},
+"19148": {
+"x": "Axillary measurement is safe here: rectal is avoided with diarrhea, oral with vomiting, and the ear canal should not be used right after irrigation.",
+"xa": "مع القيء والإسهال نقيس الحرارة من الإبط (Axillary) في هذه الخيارات."
+},
+"19149": {
+"x": "Acute watery diarrhea without blood or mucus lasting several days in a child is most often due to rotavirus.",
+"xa": "الإسهال المائي بدون دم أو مخاط غالباً سببه Rotavirus."
+},
+"19150": {
+"x": "Vitiligo causes well-defined, depigmented white patches, often on the face, due to loss of melanocytes.",
+"xa": "البقع البيضاء الواضحة في الوجه تدل على البهاق (Vitiligo)."
+},
+"19151": {
+"x": "Yellow sclera means jaundice, so serum bilirubin should be measured.",
+"xa": "اصفرار العين (Jaundice) يحتاج فحص البيليروبين (Bilirubin)."
+},
+"19153": {
+"x": "Mild fever and a mild transient rash 7–12 days after measles (MMR) vaccine are expected; seizures and respiratory distress are serious reactions.",
+"xa": "بعد لقاح الحصبة متوقع حرارة خفيفة وطفح بسيط.",
+"o": [
+"Severe rash",
+"Mild fever and mild rash",
+"Seizures",
+"Respiratory distress"
+]
+},
+"19154": {
+"x": "BCG normally forms a small papule that ulcerates and heals with a scar over weeks; this local reaction is expected.",
+"xa": "بعد لقاح BCG تظهر قرحة صغيرة مكان الإبرة وتترك ندبة، وهذا طبيعي."
+},
+"19155": {
+"x": "Fever and fatigue after the 9-month (measles) vaccine are mild expected reactions treated with paracetamol during the first 24 hours.",
+"xa": "الحرارة بعد التطعيم تُعالج بالباراسيتامول (Paracetamol)."
+},
+"19156": {
+"x": "A meeting with the child, family and team respects the child's feelings and allows shared, informed decision-making instead of forcing or ignoring the child.",
+"xa": "عند رفض الطفل للكيماوي نعقد اجتماع مع الطفل والأهل والفريق الطبي."
+},
+"19157": {
+"x": "The nurse should first explore the child's fears and concerns to understand the reason for refusal before any further steps.",
+"xa": "أول خطوة عند رفض العلاج هي فهم مخاوف الطفل."
+},
+"19158": {
+"x": "Meeting with the child, mother and team to explain the treatment addresses fears and supports informed decisions; forcing or ignoring is inappropriate.",
+"xa": "نجتمع مع الطفل وأمه والفريق ونشرح له العلاج."
+},
+"19159": {
+"x": "Stringing words together by sound (rhyme) rather than meaning is clang association; echolalia repeats others' words and palilalia repeats one's own.",
+"xa": "تكرار كلمات متشابهة بالقافية يسمى Clang association.",
+"o": [
+"Echolalia",
+"Clang association",
+"Aphasia",
+"Dysarthria"
+]
+}
+}

@@ -1,0 +1,343 @@
+{
+ "19160": {
+  "x": "Echolalia is the repetition of words or phrases spoken by others, commonly seen in autism; mutism is absence of speech and apraxia is a motor-planning disorder.",
+  "xa": "تكرار نفس الكلمة أو العبارة يسمى Echolalia."
+ },
+ "19161": {
+  "x": "Letting the child hold a comfort or distraction item gives a sense of control and lowers anxiety; force or delay increases fear, and the playroom must stay a safe, procedure-free area.",
+  "xa": "إعطاء الطفل لعبة أو شيء يلهيه أثناء سحب الدم يقلل خوفه."
+ },
+ "19162": {
+  "x": "In a life-threatening emergency with no guardian available, implied consent allows the team to proceed with the transfusion to save the child's life.",
+  "xa": "في الطوارئ المهددة للحياة بدون ولي أمر نكمل العلاج بالموافقة الضمنية (implied consent)."
+ },
+ "19163": {
+  "x": "Mechanical ventilation is indicated when the child cannot maintain adequate oxygenation or ventilation, as in severe respiratory failure; the other conditions are mild.",
+  "xa": "التنفس الصناعي يحتاجه الطفل في الفشل التنفسي الشديد (respiratory failure)."
+ },
+ "19164": {
+  "o": [
+   "Provide a calm, private, safe environment and listen without judgment",
+   "Avoid eye contact",
+   "Ignore the child’s emotions",
+   "Confront the abuser immediately"
+  ],
+  "x": "An abused child needs a safe, private and calm setting with a nurse who listens supportively; ignoring feelings or confronting the abuser in front of the child increases fear.",
+  "xa": "الطفل المعنَّف يحتاج مكان آمن وهادئ وخاص ونستمع له بدون حكم."
+ },
+ "19165": {
+  "x": "Sudden severe cyanosis (as in a hypercyanotic spell) is managed first with the knee-chest position, which raises systemic vascular resistance and pushes more blood to the lungs.",
+  "xa": "الزرقة الشديدة المفاجئة عند الطفل: أول إجراء وضعية الركبة للصدر (knee-chest)."
+ },
+ "19166": {
+  "x": "Blunt chest impact causing chest pain with tachycardia suggests myocardial (cardiac) contusion, which may cause dysrhythmias and needs cardiac monitoring.",
+  "xa": "ضربة قوية على الصدر مع ألم وتسارع نبض تدل على كدمة القلب (cardiac contusion)."
+ },
+ "19167": {
+  "x": "A swallowed foreign body can obstruct the airway or GI tract or cause perforation (e.g., button batteries), so the child should be taken to the ER immediately.",
+  "xa": "إذا بلع الطفل جسم غريب يجب أخذه فوراً للطوارئ."
+ },
+ "19168": {
+  "x": "Activated charcoal binds many ingested poisons in the GI tract; ipecac is no longer recommended and milk or laxatives are not standard treatment.",
+  "xa": "علاج التسمم بالبلع غالباً الفحم المنشط (activated charcoal)."
+ },
+ "19170": {
+  "x": "Once the child is stable the transfusion is no longer an emergency, so consent must come from the parents or legal guardian; strangers and the nurse cannot consent.",
+  "xa": "بعد استقرار الطفل ننتظر الأهل للموافقة، الغرباء أو الممرض لا يوقعون."
+ },
+ "19171": {
+  "x": "A tongue displaced backward can block the airway, so the nurse should be ready to secure it with an intubation/airway kit; oral fluids or just monitoring are unsafe.",
+  "xa": "اللسان الراجع للخلف يسد مجرى الهواء، فنجهز أدوات التنبيب (intubation)."
+ },
+ "19172": {
+  "x": "Mild to moderate dehydration from diarrhea is best treated with oral rehydration solution, which replaces water and electrolytes; plain water lacks electrolytes.",
+  "xa": "الإسهال مع جفاف بسيط يعالج بمحلول الإرواء الفموي (ORS)."
+ },
+ "19173": {
+  "x": "Dividing a daily dose into four doses means giving it four times a day (QID), about every 6 hours.",
+  "xa": "تقسيم الجرعة على أربع مرات يعني أربع مرات يومياً (QID)."
+ },
+ "19174": {
+  "x": "Holliday-Segar: 100 mL/kg for the first 10 kg (1000) + 50 mL/kg for the next 10 kg (500) + 20 mL/kg for the remaining 5 kg (100) = 1600 mL/day.",
+  "xa": "طفل 25 كجم يحتاج 1600 مل سوائل يومياً (1000+500+100)."
+ },
+ "19175": {
+  "x": "8 kg × 100 mL/kg/day = 800 mL/day.",
+  "xa": "8 كجم × 100 مل = 800 مل يومياً."
+ },
+ "19176": {
+  "x": "For nocturnal enuresis, limiting fluids in the evening and voiding before bed help; punishment is harmful and increasing fluids worsens wetting.",
+  "xa": "التبول الليلي: نقلل السوائل قبل النوم ولا نعاقب الطفل."
+ },
+ "19177": {
+  "x": "Local redness, swelling and later a small papule or scar at the BCG site is a normal expected reaction and needs no antibiotics or ice.",
+  "xa": "الاحمرار والتورم مكان لقاح BCG طبيعي ومتوقع."
+ },
+ "19178": {
+  "x": "Children with ADHD respond best to short, clear instructions and a consistent routine; long instructions, punishment and isolation are ineffective.",
+  "xa": "طفل فرط الحركة (ADHD) يحتاج تعليمات قصيرة وواضحة وروتين ثابت."
+ },
+ "19180": {
+  "a": 0,
+  "x": "Most children with ADHD are educated in a regular classroom with structure and accommodations (inclusion); special classes are reserved for added disabilities.",
+  "xa": "أغلب أطفال ADHD يدرسون في فصل عادي مع دعم وتنظيم."
+ },
+ "19181": {
+  "x": "DKA is usually triggered by missed or inadequate insulin, so taking insulin exactly as prescribed is the key discharge teaching.",
+  "xa": "أهم تعليم بعد DKA: أخذ الإنسولين بانتظام كما وصفه الطبيب."
+ },
+ "19182": {
+  "x": "About half of children with Down syndrome have congenital heart defects, especially atrioventricular septal defects.",
+  "xa": "أطفال متلازمة داون معرضون لعيوب القلب الخلقية."
+ },
+ "19183": {
+  "x": "PDA is an acyanotic defect with increased pulmonary blood flow, so these children are prone to respiratory infections; tet spells do not occur and vaccines are encouraged.",
+  "xa": "طفل PDA معرض لالتهابات الصدر، فنعلم الأهل الوقاية منها."
+ },
+ "19184": {
+  "x": "Respiratory distress shows as tachypnea with intercostal/subcostal retractions, nasal flaring and grunting.",
+  "xa": "علامات الضيق التنفسي (RDS): تنفس سريع وانسحاب الصدر (retractions)."
+ },
+ "19185": {
+  "x": "Nasal secretions in a child with respiratory distress obstruct the airway, so clearing the airway (e.g., suction) is the priority.",
+  "xa": "الأولوية في الضيق التنفسي مع إفرازات الأنف هي تنظيف مجرى الهواء."
+ },
+ "19186": {
+  "x": "Infants are nose breathers, so nasal congestion worsens distress; clearing the airway with saline and gentle suction is the main intervention.",
+  "xa": "الرضع يتنفسون من الأنف، فتنظيف الأنف ومجرى الهواء هو التدخل الأساسي."
+ },
+ "19187": {
+  "a": 1,
+  "x": "RSV spreads mainly by direct contact with secretions and contaminated surfaces, so Contact precautions are required.",
+  "xa": "فيروس RSV يحتاج عزل تلامسي (Contact)."
+ },
+ "19188": {
+  "x": "TB spreads to household contacts, so the first step is screening the family (e.g., TST/IGRA, chest X-ray) to find other cases.",
+  "xa": "طفل عنده سل: أول خطوة فحص أفراد العائلة للسل."
+ },
+ "19189": {
+  "x": "Choking and cyanosis in TEF are from aspiration of secretions or feeds, so stop feeding and suction immediately to clear the airway.",
+  "xa": "الاختناق والزرقة في TEF: نشفط الإفرازات فوراً (suction)."
+ },
+ "19190": {
+  "x": "Clubbing results from chronic tissue hypoxia from long-standing cyanosis, which causes growth of capillaries and soft tissue at the fingertips.",
+  "xa": "تعجر الأصابع (clubbing) سببه نقص الأكسجين المزمن."
+ },
+ "19191": {
+  "x": "The knee-chest position increases systemic vascular resistance, reduces the right-to-left shunt and improves pulmonary blood flow during a tet spell.",
+  "xa": "نوبة الزرقة في رباعية فالو: وضعية الركبة للصدر (knee-chest)."
+ },
+ "19192": {
+  "x": "Knee-chest positioning (or squatting) is the first response to a TOF cyanotic spell because it raises systemic resistance and sends more blood to the lungs.",
+  "xa": "وضعية الطفل في نوبة فالو: الركبة للصدر (knee-chest)."
+ },
+ "19193": {
+  "o": [
+   "Encourage crying",
+   "Place the child in knee-chest position",
+   "Increase activity",
+   "Restrict oxygen"
+  ],
+  "x": "The priority in a hypercyanotic spell is the knee-chest position, followed by calming the child and giving oxygen; crying and activity worsen the spell.",
+  "xa": "الأولوية في نوبة الزرقة (Tet spell) وضعية الركبة للصدر ثم الأكسجين."
+ },
+ "19194": {
+  "x": "Knee-chest position is the first action in a tet spell; oxygen should be given, not restricted, and activity worsens hypoxia.",
+  "xa": "في نوبة فالو نضع الطفل بوضعية الركبة للصدر."
+ },
+ "19195": {
+  "x": "Crying triggers tet spells; placing the child in knee-chest position increases systemic resistance and pulmonary blood flow, relieving cyanosis.",
+  "xa": "البكاء يسبب نوبة زرقة في فالو، والحل وضعية الركبة للصدر."
+ },
+ "19196": {
+  "x": "The best first action is the knee-chest position; oxygen is given after positioning, and lying supine does not reduce the shunt.",
+  "xa": "أول إجراء في زرقة فالو: الركبة للصدر، ثم الأكسجين."
+ },
+ "19197": {
+  "x": "Knee-chest position is the immediate intervention for cyanosis in TOF because it decreases right-to-left shunting.",
+  "xa": "التدخل الفوري لزرقة فالو: وضعية الركبة للصدر."
+ },
+ "19198": {
+  "x": "Knee-chest position is the first nursing action in a tet spell; oxygen and informing the physician follow.",
+  "xa": "نوبة Tet spell: الركبة للصدر أولاً ثم نبلغ الطبيب ونعطي أكسجين."
+ },
+ "19201": {
+  "x": "TOF features cyanosis, clubbing, dyspnea and squatting; abdominal distension is not a typical feature.",
+  "xa": "انتفاخ البطن ليس من أعراض رباعية فالو."
+ },
+ "19202": {
+  "x": "New or worsening cyanosis signals a hypercyanotic spell, which is an emergency needing immediate care.",
+  "xa": "ظهور الزرقة عند طفل فالو يستدعي الذهاب للطوارئ فوراً."
+ },
+ "19203": {
+  "x": "In a crying-induced tet spell the nurse first places the child knee-chest, then gives oxygen and notifies the physician.",
+  "xa": "أول إجراء في نوبة فالو أثناء البكاء: وضعية الركبة للصدر."
+ },
+ "19204": {
+  "x": "Knee-chest position mimics squatting and is the priority; walking, Trendelenburg and oral fluids do not relieve the spell.",
+  "xa": "الطفل المزرق أثناء اللعب في فالو: نضعه بوضعية الركبة للصدر."
+ },
+ "19205": {
+  "x": "The first intervention for a sudden TOF cyanotic spell is the knee-chest position; oxygen should never be restricted.",
+  "xa": "أول تدخل في نوبة زرقة فالو: الركبة للصدر."
+ },
+ "19206": {
+  "x": "Knee-chest position increases systemic vascular resistance and pulmonary blood flow, making it the priority over lying flat; CPR is only for arrest.",
+  "xa": "في زرقة وضيق نفس فالو: وضعية الركبة للصدر هي الأولوية."
+ },
+ "19208": {
+  "x": "Tinea capitis spreads by direct contact and indirectly via combs, hats and pillows; it mostly affects children and needs oral antifungal (griseofulvin).",
+  "xa": "فطريات فروة الرأس (Tinea capitis) تنتقل بالتلامس المباشر وغير المباشر مثل المشط."
+ },
+ "19210": {
+  "x": "Impaired kidney function reduces potassium excretion, so hyperkalemia is expected.",
+  "xa": "ضعف الكلى في ورم ويلمز يرفع البوتاسيوم (hyperkalemia)."
+ },
+ "19211": {
+  "x": "Palpating the abdomen in Wilms tumor can rupture the encapsulated tumor and spread cancer cells, so a 'do not palpate' sign is the priority.",
+  "xa": "ورم ويلمز: ممنوع جس البطن (do not palpate) لتجنب انتشار الورم."
+ },
+ "19212": {
+  "x": "Wilms tumor often causes hypertension due to increased renin secretion from the affected kidney.",
+  "xa": "ورم ويلمز يسبب ارتفاع ضغط الدم بسبب زيادة الرينين (renin)."
+ },
+ "19214": {
+  "x": "Dry mucous membranes and poor skin turgor are classic signs of fluid volume deficit, so dehydration is the primary diagnosis.",
+  "xa": "جفاف الفم وضعف مرونة الجلد يدل على الجفاف (dehydration)."
+ },
+ "19215": {
+  "x": "Complete airway obstruction from choking requires back blows/chest thrusts in infants or abdominal thrusts in children, with emergency airway backup; coughing is only for partial obstruction.",
+  "xa": "اختناق الطفل بجسم غريب: ضربات الظهر أو ضغطات البطن (Heimlich)."
+ },
+ "19217": {
+  "x": "Following ABCs, establishing a patent airway (with spinal precautions) is the first priority in an unconscious trauma patient before vital signs or GCS.",
+  "xa": "أول أولوية في الطفل المصاب الفاقد للوعي: فتح مجرى الهواء (Airway)."
+ },
+ "19218": {
+  "x": "Long-term penicillin prophylaxis prevents repeated strep infections that cause recurrent rheumatic fever and progressive heart valve damage.",
+  "xa": "البنسلين طويل المدى يمنع تكرار الحمى الروماتيزمية وتلف صمامات القلب."
+ },
+ "19219": {
+  "x": "The nurse should first discuss the child's question with the parents and team to plan an honest, age-appropriate response; ignoring or bluntly telling the child is not appropriate.",
+  "xa": "إذا سأل الطفل عن الموت والأهل رافضين، نتناقش أولاً مع الأهل والفريق الطبي."
+ },
+ "19220": {
+  "x": "AGN causes fluid retention, edema and hypertension, so fluids and sodium are restricted.",
+  "xa": "التهاب كبيبات الكلى الحاد: تقليل السوائل والملح."
+ },
+ "19221": {
+  "x": "AGN reduces glomerular filtration, causing sodium and water retention, so the child must be monitored for hypertension and fluid overload.",
+  "xa": "في AGN نراقب ارتفاع الضغط وزيادة السوائل."
+ },
+ "19222": {
+  "x": "Assessment comes first: checking hemoglobin and hematocrit confirms and grades the anemia before treatment is chosen.",
+  "xa": "أول خطوة في فقر الدم: فحص الهيموجلوبين والهيماتوكريت."
+ },
+ "19223": {
+  "x": "Severe pain in a child with anemia suggests sickle cell vaso-occlusive crisis, where sickled cells block blood flow and cause ischemia.",
+  "xa": "فقر دم مع ألم شديد يدل على أزمة انسداد الأوعية في الأنيميا المنجلية (vaso-occlusive crisis)."
+ },
+ "19225": {
+  "x": "Laxatives increase bowel motility, which can rupture an inflamed appendix and cause peritonitis; they are contraindicated in suspected appendicitis.",
+  "xa": "الملين ممنوع في الزائدة لأنه قد يسبب انفجارها (rupture)."
+ },
+ "19226": {
+  "x": "Laxatives stimulate peristalsis and can perforate an inflamed appendix, leading to peritonitis.",
+  "xa": "إعطاء ملين لطفل عنده زائدة قد يسبب انفجار الزائدة."
+ },
+ "19227": {
+  "x": "Nebulization during an active asthma attack is immediate treatment of an acute problem, which is emergency care.",
+  "xa": "البخار أثناء نوبة الربو يعتبر رعاية طارئة (emergency care)."
+ },
+ "19228": {
+  "x": "The first action in an asthma attack is to give the child's rescue inhaler (short-acting bronchodilator) and keep them sitting upright.",
+  "xa": "نوبة ربو في المدرسة: نعطيه البخاخ الإسعافي أولاً."
+ },
+ "19230": {
+  "x": "Avoiding triggers and allergens is the cornerstone of preventing asthma attacks; fluids should not be limited and medications must be continued.",
+  "xa": "أهم تعليم في الربو: تجنب المثيرات والمواد المسببة للحساسية."
+ },
+ "19231": {
+  "x": "Discharge teaching includes avoiding triggers such as animal dander and dust and continuing medications even when symptoms improve.",
+  "xa": "عند خروج طفل الربو: تجنب الحيوانات والمثيرات والاستمرار على العلاج."
+ },
+ "19232": {
+  "x": "A short-acting bronchodilator given during an acute attack is a rescue (emergency) medication, unlike controller drugs used for maintenance.",
+  "xa": "موسع الشعب أثناء النوبة دواء إسعافي (emergency)."
+ },
+ "19234": {
+  "x": "Albuterol commonly causes tachycardia, so checking the pulse before and after administration is important.",
+  "xa": "الألبوتيرول يسرع القلب، فنقيس النبض قبل إعطائه."
+ },
+ "19235": {
+  "x": "Albuterol is a short-acting beta-2 agonist that relaxes bronchial smooth muscle, relieving bronchospasm; it does not treat inflammation or cure asthma.",
+  "xa": "الألبوتيرول يوسع الشعب الهوائية ويحسن التنفس."
+ },
+ "19236": {
+  "x": "Parents should be taught to identify and avoid triggers such as animal dander, dust and smoke; medications should not be avoided.",
+  "xa": "نعلم أهل طفل الربو تجنب المثيرات مثل الحيوانات."
+ },
+ "19237": {
+  "x": "Overstimulated autistic children calm best in a quiet, predictable, structured environment; loud speech and forced eye contact worsen distress.",
+  "xa": "الطفل التوحدي عند التهيج يحتاج بيئة هادئة ومنظمة."
+ },
+ "19238": {
+  "x": "Head banging is self-injurious behavior, so safety comes first: protect the child from injury (e.g., helmet, padding).",
+  "xa": "طفل توحد يضرب رأسه: الأولوية حمايته من الإصابة."
+ },
+ "19239": {
+  "x": "A falling respiratory rate toward the normal range (about 25/min) shows improvement; 70–90 is tachypnea and 10 is dangerously slow.",
+  "xa": "تحسن التنفس يظهر بعودة المعدل للطبيعي (حوالي 25)."
+ },
+ "19240": {
+  "x": "Burns of the chest and neck can cause airway edema, so airway management is the priority before fluids, pain or dressings.",
+  "xa": "حروق الصدر والرقبة: الأولوية مجرى الهواء (Airway)."
+ },
+ "19241": {
+  "x": "Face and neck burns risk inhalation injury and airway swelling, making ineffective airway clearance the priority diagnosis.",
+  "xa": "حروق الوجه والرقبة: أهم تشخيص مشكلة مجرى الهواء."
+ },
+ "19242": {
+  "x": "When a child refuses treatment that parents want, a meeting of the physician, parents and child respects the child's voice (assent) and supports shared decision-making.",
+  "xa": "إذا رفض الطفل الكيماوي والأهل يريدونه: نرتب اجتماع بين الطبيب والأهل والطفل."
+ },
+ "19243": {
+  "q": "A child with cerebral palsy is being assessed. Which history is most strongly associated with this condition?",
+  "x": "Cerebral palsy results from brain injury in the prenatal, perinatal or early postnatal period, and meningitis in infancy is a recognized postnatal cause.",
+  "xa": "التهاب السحايا في الرضاعة من أسباب الشلل الدماغي (cerebral palsy)."
+ },
+ "19244": {
+  "x": "Chickenpox is contagious until all lesions crust, which is usually about 6 days after the rash appears, so isolation continues for roughly that period.",
+  "xa": "عزل الجدري المائي حوالي 6 أيام بعد ظهور الطفح حتى تتقشر كل الحبوب."
+ },
+ "19245": {
+  "x": "A child with varicella stays in airborne isolation until all lesions are crusted over, usually 5–7 days after rash onset.",
+  "xa": "عزل الجدري المائي حتى تتقشر كل الحبوب (5-7 أيام)."
+ },
+ "19246": {
+  "o": [
+   "Fever completely subsides",
+   "All lesions have crusted over",
+   "Rash disappears completely",
+   "Appetite returns to normal"
+  ],
+  "x": "The child is no longer contagious once all vesicles have crusted; waiting for the rash to fully disappear is unnecessary.",
+  "xa": "عزل الجدري المائي ينتهي عندما تتقشر كل الحبوب."
+ },
+ "19247": {
+  "x": "Failing kidneys cannot excrete urea and creatinine from protein metabolism, causing azotemia; calcium falls and metabolic acidosis develops.",
+  "xa": "الفشل الكلوي المزمن يسبب تراكم الفضلات النيتروجينية (اليوريا والكرياتينين)."
+ },
+ "19248": {
+  "x": "Coarctation narrows the aorta, so blood pressure is higher in the arms and lower in the legs, with weak femoral pulses.",
+  "xa": "تضيق الأبهر: الضغط في اليدين أعلى من الرجلين."
+ },
+ "19250": {
+  "x": "Crying increases oxygen demand and worsens airway obstruction in croup, so keeping the child calm with the parent present is the priority.",
+  "xa": "طفل الخانوق (croup): نحافظ على هدوئه ونقلل البكاء."
+ },
+ "19251": {
+  "x": "Tears when crying show restored hydration; continued diarrhea, refusing fluids and lethargy suggest ongoing dehydration.",
+  "xa": "وجود دموع عند البكاء علامة تحسن الجفاف."
+ }
+}

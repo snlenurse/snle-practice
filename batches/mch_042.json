@@ -1,0 +1,342 @@
+{
+ "18791": {
+  "x": "An adolescent's views matter, so the nurse should check what she understands and bring the teen and parents into a shared decision. Siding with only one party, or ignoring the patient, is wrong.",
+  "xa": "قيّم فهم المراهقة وأشركها هي ووالديها في القرار."
+ },
+ "18792": {
+  "x": "A 15-year-old can learn self-care, and teaching her to inject insulin herself builds independence and better control of her diabetes.",
+  "xa": "المراهق يقدر يتعلم يعطي نفسه الإنسولين، فعلّمه هو."
+ },
+ "18793": {
+  "x": "Restricting food, avoiding meals, low weight, and an intense fear of gaining weight are classic signs of anorexia nervosa. In bulimia, binge eating and purging are typical and weight is often normal.",
+  "xa": "الخوف من زيادة الوزن مع قلة الأكل ونقص الوزن = فقدان الشهية العصبي (Anorexia nervosa)."
+ },
+ "18794": {
+  "x": "Short stature, webbed neck, low hairline, widely spaced nipples and primary amenorrhea point to Turner syndrome, which has a 45,X karyotype. 47,XXY is Klinefelter syndrome.",
+  "xa": "متلازمة تيرنر (Turner) نمطها الكروموسومي 45,X."
+ },
+ "18795": {
+  "x": "Refusing food, fear of weight gain, and a very low BMI (15) define anorexia nervosa.",
+  "xa": "رفض الأكل مع BMI منخفض جداً وخوف من السمنة = Anorexia nervosa."
+ },
+ "18797": {
+  "x": "Young infants usually pick up infections from their environment and the people around them. Breast milk actually protects against infection, and vaccines and genetics are not usual sources.",
+  "xa": "أغلب العدوى عند الرضيع تجي من البيئة المحيطة."
+ },
+ "18799": {
+  "x": "A 2-week-old cannot move enough to fall on its own, and an inconsistent history is a red flag. The nurse should consider neglect or abuse and assess further.",
+  "xa": "تاريخ غير متطابق مع إصابة رضيع = اشتبه بالإهمال أو الإيذاء."
+ },
+ "18800": {
+  "x": "In a Tet spell, the knee-chest position raises systemic vascular resistance and sends more blood through the lungs, which reduces cyanosis. It is the first action.",
+  "xa": "في نوبة Tet ضع الطفل بوضعية الركبة للصدر (knee-chest)."
+ },
+ "18803": {
+  "x": "For moderate dehydration, ORS is given at about 100 mL/kg over 4 hours. For a 2-year-old of about 12 kg, that is about 1200 mL.",
+  "xa": "الجفاف المتوسط: ORS حوالي 100 مل/كجم خلال 4 ساعات ≈ 1200 مل لطفل 12 كجم."
+ },
+ "18805": {
+  "x": "Marasmus needs a high-calorie, high-protein diet, but it must be increased slowly to avoid refeeding syndrome. Restrictive diets or sudden large fatty meals are harmful.",
+  "xa": "سوء التغذية (Marasmus): غذاء عالي السعرات والبروتين يُعطى بالتدريج."
+ },
+ "18806": {
+  "q": "A 12-year-old child is learning to self-administer insulin. What is the safest nursing action?",
+  "x": "Used needles should go straight into a sharps container without recapping, and teaching the child to do this builds safe self-care. Recapping and reusing syringes cause needle-stick injuries and infection.",
+  "xa": "الإبرة المستعملة تنرمي مباشرة في صندوق الأدوات الحادة (sharps container) بدون إرجاع الغطاء."
+ },
+ "18807": {
+  "x": "A change in level of consciousness (irritability, lethargy) is the earliest and most sensitive sign of raised ICP. Changes in vital signs such as bradycardia come late.",
+  "xa": "أول علامة لارتفاع ضغط الدماغ (ICP) هي تغيّر مستوى الوعي."
+ },
+ "18808": {
+  "q": "A 2-year-old child presents to the emergency department with hypothermia (rectal core temperature 35.0°C), bradycardia, and lethargy. What is the primary nursing responsibility?",
+  "x": "A hypothermic child needs controlled rewarming and an evaluation to find the cause, such as sepsis or exposure. Antipyretics, cold sponging and exercise are wrong or dangerous.",
+  "xa": "انخفاض الحرارة: ابدأ التدفئة وابحث عن السبب."
+ },
+ "18809": {
+  "x": "The vastus lateralis is the preferred IM site for infants and toddlers because it is large and well developed. The deltoid is too small and the dorsogluteal site risks sciatic nerve injury.",
+  "xa": "أفضل مكان للإبرة العضلية عند الطفل الصغير هو عضلة الفخذ (vastus lateralis)."
+ },
+ "18810": {
+  "x": "The first action in a hypercyanotic spell is the knee-chest position, which increases systemic resistance and blood flow to the lungs. Oxygen, morphine and fluids may follow.",
+  "xa": "أول إجراء في نوبة Tet: وضعية knee-chest."
+ },
+ "18811": {
+  "x": "An alert child with moderate dehydration who can drink is best treated with ORS in small, frequent sips. IV fluids are kept for severe dehydration or failure of ORS, and antidiarrheals are not used in children.",
+  "xa": "الجفاف المتوسط مع طفل واعي يشرب: محلول الإرواء (ORS) بكميات قليلة ومتكررة."
+ },
+ "18812": {
+  "q": "A 24-month-old boy weighs about 13 kg at a well-child visit (the median for his age is about 12.2 kg). At approximately which percentile does he plot on the growth chart?",
+  "x": "A 2-year-old boy of about 13 kg is a little above the median (12.2 kg = 50th percentile), which puts him at about the 70th percentile.",
+  "xa": "وزن أعلى بشوي من المتوسط (50th) يعني تقريباً المئين 70."
+ },
+ "18813": {
+  "x": "The 90th percentile means the child weighs more than 90% of children the same age, so growth is above average. It is not malnutrition.",
+  "xa": "المئين 90 يعني نمو أعلى من المتوسط."
+ },
+ "18814": {
+  "x": "With modern neonatal intensive care, about 90% of infants with a birth weight near 1000 g survive. Infants born at 24 weeks alone have lower survival, so birth weight is the basis for this answer.",
+  "xa": "نسبة نجاة الخديج اللي وزنه حوالي 1000 جرام تقريباً 90%."
+ },
+ "18815": {
+  "x": "Using the 4-2-1 rule: 4×10 + 2×10 + 1×5 = 40 + 20 + 5 = 65 mL/hour.",
+  "xa": "قاعدة 4-2-1 لطفل 25 كجم = 65 مل/ساعة."
+ },
+ "18816": {
+  "x": "A birth weight under 1000 g is extremely low birth weight. VLBW is under 1500 g and LBW is under 2500 g.",
+  "xa": "وزن أقل من 1000 جرام = وزن منخفض جداً جداً (ELBW)."
+ },
+ "18818": {
+  "x": "A newborn cannot move enough to fall, so a fall story to explain a head injury does not fit the infant's development and should raise suspicion of abuse. Cephalohematoma alone is a common birth injury, so the mismatched history is the key clue.",
+  "xa": "قصة سقوط لرضيع عمره 3 أيام غير منطقية، فاشتبه بالإيذاء."
+ },
+ "18819": {
+  "x": "Fussiness and low-grade fever are common, expected reactions after vaccines and are treated with acetaminophen as prescribed. Antibiotics and emergency care are not needed.",
+  "xa": "الحرارة الخفيفة بعد التطعيم تُعالج بالباراسيتامول حسب الوصفة."
+ },
+ "18822": {
+  "x": "An HIV-positive infant needs antiretroviral therapy started as early as possible to control the virus and protect immune function.",
+  "xa": "الرضيع المصاب بـ HIV يبدأ العلاج المضاد للفيروسات (ART) مباشرة."
+ },
+ "18824": {
+  "x": "Deferoxamine is the specific chelating agent for iron poisoning. EDTA and dimercaprol are used for lead, and penicillamine for copper.",
+  "xa": "علاج التسمم بالحديد هو Deferoxamine."
+ },
+ "18825": {
+  "x": "The FLACC scale rates behavior (face, legs, activity, cry, consolability), so it suits young children who cannot clearly rate pain. Numeric scales need older children, and the GCS measures consciousness.",
+  "xa": "للطفل الصغير اللي ما يقدر يعبّر عن الألم نستخدم مقياس FLACC."
+ },
+ "18826": {
+  "x": "In a life-threatening emergency with no guardian available, treatment can be given under implied (emergency) consent. Delaying the transfusion could cost the child's life.",
+  "xa": "في الطوارئ المهددة للحياة نعطي الدم بموافقة ضمنية (emergency consent)."
+ },
+ "18827": {
+  "a": 0,
+  "q": "A 3-year-old child is crying and screaming in the hospital, and the nurse uses distraction activities. What is the major stressor for hospitalized infants and toddlers?",
+  "x": "Separation anxiety from parents is the main stress of hospitalization for infants and toddlers, from about 6 months to 3 years. It shows as protest, despair, and detachment.",
+  "xa": "أكبر ضغط على الرضيع والطفل الصغير في المستشفى هو قلق الانفصال (separation anxiety)."
+ },
+ "18828": {
+  "x": "Lethargy and no tears with ongoing vomiting point to severe dehydration, which needs IV fluids. ORS is for mild to moderate cases, and juices or antidiarrheals are not appropriate.",
+  "xa": "الجفاف الشديد مع خمول وترجيع = سوائل وريدية (IV)."
+ },
+ "18829": {
+  "x": "In pediatric BLS, the pulse is checked for at least 5 and no more than 10 seconds so compressions are not delayed.",
+  "xa": "فحص النبض في الإنعاش من 5 إلى 10 ثواني."
+ },
+ "18830": {
+  "x": "A barking (seal-like) cough, hoarseness, and inspiratory stridor are classic signs of croup (laryngotracheobronchitis).",
+  "xa": "الكحة النباحية مع صرير شهيقي (stridor) = Croup."
+ },
+ "18831": {
+  "x": "Severe anemia with splenomegaly and bone marrow expansion causing frontal bossing and chipmunk facies is typical of beta-thalassemia major.",
+  "xa": "فقر دم شديد مع تضخم الطحال وتغير شكل الوجه = ثلاسيميا كبرى (Thalassemia major)."
+ },
+ "18832": {
+  "x": "Inducing vomiting after swallowing a corrosive re-exposes the esophagus and mouth to the chemical and causes more burns, so it is contraindicated. Airway care and calling poison control are correct.",
+  "xa": "ممنوع تحريض الترجيع في تسمم المواد الكاوية."
+ },
+ "18833": {
+  "x": "FLACC is a behavioral scale suitable for children who cannot self-report because of age or cognitive impairment. Numeric and visual scales need understanding and self-report.",
+  "xa": "الطفل اللي عنده إعاقة إدراكية نقيّم ألمه بمقياس FLACC."
+ },
+ "18834": {
+  "x": "At 4 months, the second doses of DTaP, IPV and Hib are routinely given, so all of the listed vaccines are appropriate.",
+  "xa": "في عمر 4 شهور يعطى DTaP و IPV و Hib كلها."
+ },
+ "18835": {
+  "x": "The 4-month visit includes DTaP, IPV, Hib, pneumococcal conjugate and rotavirus. MMR and varicella start at 12 months.",
+  "xa": "تطعيمات 4 شهور: DTaP, IPV, Hib, PCV, Rotavirus."
+ },
+ "18836": {
+  "x": "In infants, blood gases are often taken by capillary heel stick from the lateral side of the heel because it is easy and less invasive than an arterial puncture.",
+  "xa": "عند الرضيع غازات الدم غالباً تؤخذ من الكعب (heel stick)."
+ },
+ "18837": {
+  "x": "The two-thumb encircling technique gives deeper and more effective compressions in infants. If two fingers do not reach enough depth, the nurse should switch to it.",
+  "xa": "إذا الضغط بإصبعين غير كافي للرضيع، استخدم تقنية الإبهامين (two-thumb)."
+ },
+ "18838": {
+  "x": "During a seizure, turn the child on the side, protect the head, loosen clothing and time the seizure. Never restrain the child or put anything in the mouth.",
+  "xa": "أثناء التشنج: ضع الطفل على جنبه واحمِ رأسه ولا تحط شي في فمه."
+ },
+ "18839": {
+  "x": "Vomiting makes oral readings unreliable and diarrhea makes the rectal route inappropriate, so the axillary route is the best choice here.",
+  "xa": "مع الترجيع والإسهال نقيس الحرارة من الإبط (axillary)."
+ },
+ "18840": {
+  "x": "Hyperthyroidism raises metabolism, causing heat intolerance and raised temperature, restlessness and insomnia. Hypothyroidism causes cold intolerance and sleepiness.",
+  "xa": "فرط نشاط الغدة الدرقية يسبب حرارة وأرق."
+ },
+ "18841": {
+  "x": "Edema is the main sign of nephrotic syndrome. Heavy protein loss lowers plasma albumin and oncotic pressure, so fluid moves into the tissues.",
+  "xa": "العلامة الرئيسية في المتلازمة الكلوية (Nephrotic) هي الوذمة (edema)."
+ },
+ "18842": {
+  "x": "A firm, non-tender flank mass with painless hematuria in a preschool child suggests Wilms' tumor. The abdomen should not be palpated, to avoid rupturing the tumor.",
+  "xa": "كتلة بطنية غير مؤلمة مع دم في البول عند طفل = ورم ويلمز (Wilms' tumor)، لا تجس البطن."
+ },
+ "18843": {
+  "x": "Drooling, dysphagia, high fever and the tripod position suggest epiglottitis. Keep the child calm and be ready for emergency airway management, and never examine the throat with a tongue blade.",
+  "xa": "التهاب لسان المزمار (Epiglottitis): هدّئ الطفل وجهّز لتأمين مجرى الهواء، ولا تفحص الحلق."
+ },
+ "18844": {
+  "x": "Holliday-Segar: 100 mL/kg for the first 10 kg (1000 mL) + 50 mL/kg for the next 5 kg (250 mL) = 1250 mL/day.",
+  "xa": "طفل 15 كجم: 1000 + 250 = 1250 مل/يوم."
+ },
+ "18848": {
+  "q": "A 5-year-old child is seen in the primary care clinic with headache and malaise for about 2 days, and today he has fluid-filled vesicles (chickenpox). For how long should the child be isolated after the vesicles form?",
+  "x": "Chickenpox is contagious until all lesions crust, which is usually about 5–6 days after the rash appears, so isolation lasts about 6 days.",
+  "xa": "الجديري المائي (Varicella): العزل حتى تتقشر كل الحبوب، تقريباً 6 أيام."
+ },
+ "18849": {
+  "x": "WHO Plan B gives ORS of about 75 mL/kg over the first 4 hours. A 5-month-old (about 7–8 kg) needs about 400–600 mL, so 600 mL is the best choice.",
+  "xa": "الرضيع 4-11 شهر يحتاج 400-600 مل ORS أول 4 ساعات."
+ },
+ "18850": {
+  "x": "In the first 6 months, infants gain about 150–200 g per week, which is about 600–900 g per month, and they double their birth weight by about 5–6 months.",
+  "xa": "الرضيع يزيد تقريباً 600-900 جرام شهرياً في أول 6 شهور."
+ },
+ "18851": {
+  "a": 2,
+  "x": "GCS = eyes to speech (3) + confused verbal (4) + localizes pain (5) = 12.",
+  "xa": "مقياس غلاسكو: 3 + 4 + 5 = 12."
+ },
+ "18853": {
+  "x": "Rubella causes a mild fever with a pink maculopapular rash that starts on the face and spreads to the trunk. Measles causes a high fever and a red blotchy rash, and chickenpox causes vesicles.",
+  "xa": "حرارة خفيفة مع طفح وردي يبدأ بالوجه = الحصبة الألمانية (Rubella)."
+ },
+ "18854": {
+  "x": "Ongoing losses from vomiting and diarrhea must be added to maintenance fluid, so the total should be higher than 1400 mL. 1700 mL is the appropriate choice.",
+  "xa": "نضيف تعويض الفاقد للسوائل اليومية، فالمجموع أكثر من 1400 مل (1700 مل)."
+ },
+ "18855": {
+  "x": "A 5-year-old (about 18 kg) needs about 1400 mL a day for maintenance, plus replacement of losses from vomiting and diarrhea, so about 1500 mL is the closest reasonable total.",
+  "xa": "طفل 5 سنوات مع جفاف يحتاج تقريباً 1500 مل (احتياج + تعويض)."
+ },
+ "18856": {
+  "x": "In acute glomerulonephritis, reduced urine output signals fluid overload, hypertension and kidney decline, so strict intake and output is the priority. Hematuria is expected.",
+  "xa": "في التهاب الكبيبات الحاد (AGN) أهم شي مراقبة كمية البول بدقة."
+ },
+ "18857": {
+  "a": 2,
+  "x": "In nephrotic syndrome, fluid shifts out of the vessels, so blood pressure is usually normal or low, unlike the hypertension of glomerulonephritis. Patients gain weight from edema rather than lose it.",
+  "xa": "في Nephrotic syndrome الضغط يكون طبيعي أو منخفض، والوزن يزيد بسبب الوذمة."
+ },
+ "18858": {
+  "o": [
+   "Until the fever subsides",
+   "Until all the skin lesions have crusted over",
+   "For 21 days after the exposure",
+   "Until 4 days after the rash appears"
+  ],
+  "x": "Measles is spread by the airborne route and is contagious until 4 days after the rash appears, so airborne isolation continues until then. Crusting of lesions applies to chickenpox.",
+  "xa": "الحصبة (Measles): عزل هوائي حتى 4 أيام بعد ظهور الطفح."
+ },
+ "18859": {
+  "x": "MMR is a live vaccine given subcutaneously, usually in the outer upper arm in children.",
+  "xa": "لقاح MMR يعطى تحت الجلد (SC) في أعلى الذراع."
+ },
+ "18861": {
+  "x": "The 3 Cs (cough, coryza, conjunctivitis) with high fever and a red blotchy rash that spreads from the face downward are classic for measles (rubeola).",
+  "xa": "حرارة عالية + كحة + احمرار العين + طفح ينزل من الوجه = الحصبة (Measles)."
+ },
+ "18862": {
+  "x": "Right lower quadrant pain with fever, nausea, vomiting and a raised WBC strongly suggests appendicitis.",
+  "xa": "ألم أسفل البطن يمين مع حرارة وارتفاع كريات الدم البيضاء = التهاب الزائدة (Appendicitis)."
+ },
+ "18863": {
+  "x": "Honey-colored crusts around the mouth and nose are typical of impetigo, a staph or strep skin infection. Tinea is fungal and scabies is caused by mites.",
+  "xa": "قشور عسلية حول الفم والأنف = القوباء (Impetigo)."
+ },
+ "18864": {
+  "x": "Nurses are legally required to report suspected child abuse to the proper authorities. Telling the parents first could put the child at risk.",
+  "xa": "الاشتباه بإيذاء الطفل يجب التبليغ عنه للجهات المختصة."
+ },
+ "18865": {
+  "x": "A favorite toy or comfort object from home gives security and reduces fear when the parents are away. Isolating the child or restricting visits makes fear worse.",
+  "xa": "لعبة الطفل المفضلة من البيت تخفف خوفه في المستشفى."
+ },
+ "18866": {
+  "x": "When a child's life is at risk and no parent is available, emergency (implied) consent allows the transfusion. An adult who is not the guardian cannot give legal consent.",
+  "xa": "حالة طارئة بدون ولي أمر = نعطي الدم بموافقة الطوارئ."
+ },
+ "18867": {
+  "x": "Children with nephrotic syndrome need a low-salt diet to limit edema and normal protein for growth. High protein is not recommended, and low protein harms growth.",
+  "xa": "المتلازمة الكلوية: بروتين طبيعي وملح قليل."
+ },
+ "18868": {
+  "x": "The third dose of DTaP is given at 6 months. BCG is given at birth, and MMR and varicella at 12 months or later.",
+  "xa": "في عمر 6 شهور تعطى الجرعة الثالثة من DTaP."
+ },
+ "18869": {
+  "x": "In the Saudi schedule, hepatitis B is given at birth and at 2, 4 and 6 months, so a dose is due at 6 months. MMR, varicella and HPV come later.",
+  "xa": "لقاح الكبد ب (Hepatitis B) يعطى عند الولادة ثم 2 و4 و6 شهور."
+ },
+ "18870": {
+  "x": "RSV spreads mainly through direct contact with secretions and contaminated surfaces, so contact precautions are used.",
+  "xa": "فيروس RSV يحتاج عزل تلامسي (Contact)."
+ },
+ "18871": {
+  "x": "Tetralogy of Fallot causes right-to-left shunting, so hypercyanotic 'tet' spells are a typical feature. Clubbing develops later and is not the only sign.",
+  "xa": "رباعية فالو (Tetralogy of Fallot) تسبب نوبات زرقة (tet spells)."
+ },
+ "18872": {
+  "o": [
+   "0.5 cm",
+   "1 cm",
+   "1.5 cm",
+   "2.5 cm"
+  ],
+  "x": "In the first 6 months, infants grow about 2.5 cm per month. This slows to about 1.25 cm per month from 6 to 12 months.",
+  "xa": "الرضيع يزيد طوله حوالي 2.5 سم شهرياً في أول 6 شهور."
+ },
+ "18873": {
+  "x": "The knee-chest position increases systemic vascular resistance and blood flow to the lungs, relieving the hypercyanotic spell.",
+  "xa": "نوبة الزرقة في رباعية فالو: وضعية الركبة للصدر (knee-chest)."
+ },
+ "18875": {
+  "x": "School-age children cope better when procedures are shown on a doll or toy first, because it explains what will happen and reduces fear. Forcing the procedure or giving no explanation increases anxiety.",
+  "xa": "اشرح الإجراء للطفل على دمية أو لعبة قبل الإبرة."
+ },
+ "18876": {
+  "x": "Limiting fluids in the evening and having the child void before bed is a simple first step for nocturnal enuresis. Waking the child hourly is disruptive and ignoring the problem does not help.",
+  "xa": "التبول الليلي: قلّل السوائل قبل النوم."
+ },
+ "18877": {
+  "x": "MMR is a live vaccine given subcutaneously, in the outer aspect of the upper arm in children of this age.",
+  "xa": "لقاح MMR تحت الجلد (SC) في الجزء الخارجي من الذراع."
+ },
+ "18878": {
+  "x": "Acute rheumatic fever is an autoimmune reaction after an untreated group A beta-hemolytic streptococcal throat infection.",
+  "xa": "الحمى الروماتيزمية سببها بكتيريا Group A beta-hemolytic Streptococcus."
+ },
+ "18879": {
+  "x": "Acute post-streptococcal glomerulonephritis typically follows a strep throat infection 1–3 weeks earlier, so recent pharyngitis supports the diagnosis.",
+  "xa": "التهاب الكبيبات الحاد يجي بعد التهاب الحلق بأسبوعين تقريباً."
+ },
+ "18880": {
+  "x": "Sunlight lets the skin make vitamin D, which corrects the deficiency. Restricting calcium or keeping the child indoors will not help, and iron does not treat vitamin D deficiency.",
+  "xa": "نقص فيتامين د: عرّض الطفل لأشعة الشمس."
+ },
+ "18881": {
+  "x": "With PDA, extra blood flows to the lungs, which raises the risk of respiratory infections and heart failure, so parents must watch closely for respiratory infections.",
+  "xa": "الطفل اللي عنده PDA معرض لالتهابات الجهاز التنفسي، فراقبه."
+ },
+ "18882": {
+  "x": "A distracted, anxious parent cannot take in much, so the nurse should give brief, essential information and stop when the mother can't focus.",
+  "xa": "الأم القلقة وغير المركزة: أعطها معلومات قليلة ومختصرة."
+ },
+ "18883": {
+  "x": "Nephrotic syndrome is defined by massive proteinuria (3+ to 4+), which makes the urine frothy. Hematuria with casts suggests glomerulonephritis, and pyuria with nitrites suggests UTI.",
+  "xa": "أهم علامة في البول للمتلازمة الكلوية: بروتين عالي جداً وبول رغوي."
+ },
+ "18885": {
+  "x": "As the child's advocate, the nurse should suggest explanations that match the child's developmental level, which are clear, simple and not overwhelming.",
+  "xa": "اشرح للطفل حسب عمره ومستوى نموه."
+ },
+ "18886": {
+  "x": "Low magnesium (0.5 mmol/L, normal about 0.7–1.0) increases the risk of digoxin toxicity, so the nurse should hold the dose and notify the physician.",
+  "xa": "نقص المغنيسيوم يزيد سمية الديجوكسين (Digoxin)، فأوقف الجرعة وبلّغ الطبيب."
+ }
+}

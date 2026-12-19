@@ -1,0 +1,338 @@
+{
+ "18983": {
+  "o": [
+   "Increase iodine-rich foods",
+   "Avoid iodine-rich foods",
+   "Increase calcium intake",
+   "Restrict protein intake"
+  ],
+  "x": "Iodine is used to make thyroid hormone, so a child with hyperthyroidism should avoid iodine-rich foods such as iodized salt and seafood. The child also needs a high-calorie diet to make up for the fast metabolism, so calories and protein should not be cut.",
+  "xa": "في فرط الغدة الدرقية (hyperthyroidism) نتجنب الأطعمة الغنية باليود."
+ },
+ "18984": {
+  "x": "Hyperthyroidism causes nervousness, irritability, and heat intolerance, so a calm, quiet, cool environment helps. Warm rooms, intense sports, and cutting calories make the symptoms worse.",
+  "xa": "الطفل المصاب بفرط الغدة يحتاج بيئة هادئة وباردة."
+ },
+ "18985": {
+  "x": "Antithyroid drugs like PTU and methimazole can cause agranulocytosis, so fever or sore throat must be reported right away. The child needs a cool room, more calories, and rest, not vigorous activity.",
+  "xa": "الحرارة أو التهاب الحلق مع أدوية الغدة قد يدل على نقص كريات الدم البيضاء (agranulocytosis)."
+ },
+ "18986": {
+  "x": "In primary hypothyroidism the gland makes too little T4, so the pituitary responds by raising TSH. The typical result is high TSH with low T4.",
+  "xa": "في قصور الغدة (hypothyroidism): TSH مرتفع و T4 منخفض."
+ },
+ "18987": {
+  "x": "In the Leavell and Clark model, secondary prevention means early diagnosis and prompt treatment of an existing disease, and this includes stopping a communicable disease from spreading. Keeping the sick child home limits spread of a disease that has already started.",
+  "xa": "عزل الطفل المريض لمنع انتشار المرض = وقاية ثانوية (secondary prevention)."
+ },
+ "18988": {
+  "a": 1,
+  "x": "Mild cyanosis limited to the extremities is usually peripheral, often from cold or vasoconstriction, so the nurse should first assess the child, including temperature, and warm the child. Oxygen is for central cyanosis or low SpO2, and calling the physician or starting IV fluids is not the first step.",
+  "xa": "الزرقة الخفيفة في الأطراف غالباً بسبب البرودة، فنقيّم الحرارة أولاً."
+ },
+ "18989": {
+  "x": "Nephritic syndrome, such as post-streptococcal glomerulonephritis, typically shows hematuria, hypertension, and mild edema. Massive proteinuria, generalized edema, and hyperlipidemia point to nephrotic syndrome instead.",
+  "xa": "ارتفاع الضغط والدم في البول من علامات المتلازمة الكلوية الالتهابية (nephritic)."
+ },
+ "18990": {
+  "x": "An antipyretic such as acetaminophen or ibuprofen lowers the hypothalamic set point and is the main treatment for high fever. Ice packs cause shivering, and sponging or fluids only help alongside the medicine.",
+  "xa": "أهم إجراء للحرارة العالية هو إعطاء خافض حرارة (antipyretic)."
+ },
+ "18991": {
+  "x": "Antipyretic medication treats the cause of fever by resetting the hypothalamic set point, so it is the priority. Ice packs cause shivering and vasoconstriction, and tepid sponging or fluids are only supportive.",
+  "xa": "الأولوية في الحرارة المستمرة هي خافض الحرارة (antipyretic)."
+ },
+ "18992": {
+  "x": "Honey-colored crusts around the mouth or nose are the classic sign of impetigo, a staph or strep skin infection. Scabies causes burrows and itching, ringworm causes ring-shaped scaly patches, and eczema causes dry itchy plaques.",
+  "xa": "القشور العسلية حول الفم علامة القوباء (impetigo)."
+ },
+ "18993": {
+  "x": "Teaching parents about prevention (no smoking around the child, no bottle-propping, vaccines) and early signs is what prevents repeat ear infections. Isolation, restricting fluids, or stopping activity has no role.",
+  "xa": "تثقيف الأهل عن الوقاية والأعراض المبكرة يمنع تكرار التهاب الأذن الوسطى."
+ },
+ "18994": {
+  "x": "Completing the immunization schedule, especially pneumococcal and influenza vaccines, lowers the risk of repeat otitis media. Antibiotics or surgery do not deal with the missing protection.",
+  "xa": "إكمال التطعيمات يقلل تكرار التهاب الأذن عند الأطفال."
+ },
+ "18995": {
+  "x": "Educating parents about risk factors, finishing the full antibiotic course, and spotting symptoms early is the key nursing intervention for recurrent otitis media. Restricting fluids, long bed rest, and avoiding vaccines are wrong.",
+  "xa": "تثقيف الأهل هو أهم تدخل في التهاب الأذن المتكرر."
+ },
+ "18996": {
+  "x": "Young children have a short, wide, horizontal Eustachian tube, so secretions from the throat easily reach the middle ear. Breastfeeding and upright feeding actually protect against otitis media.",
+  "xa": "قناة استاكيوس (Eustachian tube) عند الطفل قصيرة وعريضة فتسهل العدوى."
+ },
+ "18997": {
+  "x": "Kwashiorkor is protein deficiency with edema, especially of the hands, feet, and face, and the hair changes to a reddish or depigmented color. Marasmus causes severe wasting without edema.",
+  "xa": "الكواشيوركور (kwashiorkor): نقص بروتين مع وذمة وشعر محمر."
+ },
+ "18998": {
+  "x": "Rotavirus is the most common cause of acute gastroenteritis in young children, giving vomiting, fever, and watery diarrhea. Constipation does not fit, and bacterial or food-poisoning causes are less common in this age group.",
+  "xa": "فيروس الروتا (rotavirus) أشهر سبب للإسهال المائي والقيء عند الأطفال."
+ },
+ "18999": {
+  "x": "RDS is caused by a lack of surfactant, which leads to alveolar collapse and hypoxemia. Oxygen, often given with CPAP, corrects the hypoxemia and stops the condition from getting worse.",
+  "xa": "في متلازمة الضائقة التنفسية (RDS) نعطي الأكسجين."
+ },
+ "19000": {
+  "x": "The common cold is viral, so a negative culture confirms that antibiotics are not needed. Treatment is supportive with acetaminophen for fever and discomfort. Oseltamivir is only for influenza.",
+  "xa": "الزكام فيروسي، فنعطي باراسيتامول (acetaminophen) وليس مضاد حيوي."
+ },
+ "19001": {
+  "x": "Cold symptoms are treated supportively, and normal saline nasal drops loosen secretions and clear the nose safely. Antibiotics do not work on viruses, and cough suppressants are not recommended in young children.",
+  "xa": "في الزكام نستخدم قطرة محلول ملحي (normal saline) للأنف."
+ },
+ "19002": {
+  "x": "Enlarged tonsils with white exudate, fever, and sore throat point to streptococcal (GAS) pharyngitis, which needs antibiotics to prevent rheumatic fever. Viral pharyngitis usually comes with cough and runny nose.",
+  "xa": "التهاب الحلق مع لوزتين متضخمتين وصديد أبيض = التهاب بكتيري عقدي (strep)."
+ },
+ "19003": {
+  "x": "Chickenpox (varicella) spreads through the air and by contact with lesions, so airborne precautions (plus contact) are needed until all lesions have crusted.",
+  "xa": "جدري الماء (varicella) يحتاج عزل هوائي (airborne)."
+ },
+ "19004": {
+  "x": "Valve stenosis in a child is most often caused by rheumatic heart disease, which follows an untreated group A streptococcal throat infection. The mitral valve is the one most often affected.",
+  "xa": "تضيق الصمام عند الطفل غالباً بسبب الحمى الروماتيزمية بعد عدوى عقدية (strep)."
+ },
+ "19005": {
+  "x": "Vitamin A is needed to make rhodopsin in the retina, so a deficiency causes night blindness and xerophthalmia. Vitamins C, D, and E are not the main vitamins for vision.",
+  "xa": "نقص فيتامين A يسبب العشى الليلي ومشاكل النظر."
+ },
+ "19006": {
+  "x": "Vitamin D deficiency in children mostly comes from not getting enough in the diet and from too little sun, since sunlight makes vitamin D in the skin. Too much sun or milk does not cause it.",
+  "xa": "سبب نقص فيتامين D: قلة الغذاء وقلة التعرض للشمس."
+ },
+ "19007": {
+  "x": "Vitamin D deficiency lowers calcium absorption and causes rickets, with soft, deformed bones such as bowed legs. Crackles, wheezing, and cyanosis are respiratory findings.",
+  "xa": "نقص فيتامين D يسبب الكساح (rickets) وتشوهات العظام."
+ },
+ "19008": {
+  "x": "In rickets, cartilage builds up where the ribs meet the costal cartilage, giving bead-like bumps on the chest called the rachitic rosary. The other options are lung sounds and are not related.",
+  "xa": "المسبحة الكساحية (rachitic rosary) علامة الكساح في الصدر."
+ },
+ "19009": {
+  "x": "Fluid replacement must cover both maintenance needs and ongoing losses from each vomit and stool. Using the expected maintenance-plus-losses calculation for this child, about 1500 mL is the appropriate total. The question gives no weight, so the source answer is kept.",
+  "xa": "تعويض السوائل يشمل الاحتياج اليومي مع تعويض كل مرة قيء أو إسهال."
+ },
+ "19011": {
+  "a": 2,
+  "x": "White spots and cloudiness of the lens point to a cataract, and a slit-lamp exam confirms it by showing the lens opacity in detail. A retinoscope measures refractive error, and tonometry measures eye pressure for glaucoma.",
+  "xa": "الماء الأبيض (cataract) يُشخص بفحص المصباح الشقي (slit lamp)."
+ },
+ "19012": {
+  "x": "PALS guidelines for hypovolemic shock allow repeated 20 mL/kg isotonic boluses, up to about 60 mL/kg, with reassessment after each one. Blood is for hemorrhage, ORS is too slow in shock, and D5W is not used for resuscitation.",
+  "xa": "في صدمة الجفاف نكرر جرعة محلول ملحي 20 mL/kg ونعيد التقييم."
+ },
+ "19013": {
+  "x": "If one 20 mL/kg normal saline bolus does not help, the standard step is to repeat the isotonic crystalloid bolus and reassess. Colloids are not first-line, and stopping or restricting fluids would make the shock worse.",
+  "xa": "إذا لم يتحسن الطفل نكرر جرعة المحلول الملحي 20 mL/kg."
+ },
+ "19014": {
+  "x": "Fruity breath comes from acetone, a ketone, and together with very high glucose it points to diabetic ketoacidosis. HHS has little or no ketosis, and DKA causes metabolic acidosis, not alkalosis.",
+  "xa": "رائحة الفم الفاكهية مع سكر عالي = الحماض الكيتوني (DKA)."
+ },
+ "19015": {
+  "x": "Very high blood sugar in a child usually means DKA, where ketones give the breath a fruity smell. Tachycardia and Kussmaul breathing are also seen, so bradycardia does not fit.",
+  "xa": "السكر العالي جداً عند الطفل يصاحبه رائحة فم فاكهية بسبب الكيتونات."
+ },
+ "19016": {
+  "x": "A GCS of 13–15 is mild impairment, 9–12 is moderate, and 3–8 is severe. So a score of 13 means mild impairment.",
+  "xa": "مقياس غلاسكو 13 إلى 15 = إصابة خفيفة (mild)."
+ },
+ "19017": {
+  "a": 1,
+  "x": "Measles is one of the most contagious diseases and spreads through tiny airborne droplet nuclei that stay in the air, so airborne precautions are needed. It is not spread by vectors or the fecal-oral route.",
+  "xa": "الحصبة (measles) تنتقل عن طريق الهواء (airborne)."
+ },
+ "19018": {
+  "x": "A swallowed foreign object can block the airway or bowel, or cause perforation (button batteries are especially dangerous), so the child needs an emergency visit. Waiting or giving food can delay care.",
+  "xa": "بلع جسم غريب يحتاج مراجعة الطوارئ فوراً."
+ },
+ "19019": {
+  "x": "Drooling and tongue swelling after trauma mean the airway is threatened, so the nurse should prepare for intubation to secure it. Giving oral fluids is unsafe, and cold compresses alone are not enough.",
+  "xa": "سيلان اللعاب وتورم اللسان يعني خطر على مجرى الهواء، فنجهز للتنبيب (intubation)."
+ },
+ "19020": {
+  "x": "Isotonic crystalloids like normal saline or Ringer's lactate stay in the intravascular space and quickly restore circulating volume in severe dehydration. Hypotonic fluids can cause hyponatremia and cerebral edema, and hypertonic fluids are not used for this.",
+  "xa": "للجفاف الشديد نبدأ بمحلول متساوي التوتر (isotonic) مثل normal saline."
+ },
+ "19021": {
+  "x": "Severe dehydration needs quick restoration of blood volume with isotonic IV fluids. Oral or NGT rehydration is for mild to moderate dehydration.",
+  "xa": "الجفاف الشديد يُعالج بسوائل وريدية متساوية التوتر (isotonic IV)."
+ },
+ "19022": {
+  "x": "In acute glomerulonephritis, fluid retention can lead to hypertension, heart failure, and encephalopathy. Daily weight with strict intake and output is the best way to track fluid status. Hematuria is expected and does not signal a complication.",
+  "xa": "في التهاب الكلى الحاد نراقب الوزن اليومي والسوائل الداخلة والخارجة."
+ },
+ "19023": {
+  "x": "RSV spreads mainly by direct contact and contaminated surfaces, so contact precautions with gown and gloves are used.",
+  "xa": "فيروس RSV يحتاج عزل تلامسي (contact)."
+ },
+ "19024": {
+  "x": "The most common cause of acute renal failure in children is prerenal, mainly from severe dehydration due to gastroenteritis, which cuts blood flow to the kidneys.",
+  "xa": "أشهر سبب للفشل الكلوي الحاد عند الأطفال هو الجفاف الشديد."
+ },
+ "19025": {
+  "x": "Health information about a child can only be shared with the parents or legal guardian, or with people they authorize. The nurse should keep confidentiality and direct relatives to the parents.",
+  "xa": "نحافظ على السرية ونحيل الأقارب إلى الوالدين أو الولي."
+ },
+ "19026": {
+  "x": "Tears returning when the child cries show that hydration is improving. No tears and dry mucous membranes are signs of dehydration, and more diaper changes from diarrhea would show ongoing losses.",
+  "xa": "رجوع الدموع عند البكاء علامة تحسن الجفاف."
+ },
+ "19027": {
+  "x": "Antihistamines block histamine, which causes itching, so they are the usual first choice for severe pruritus. Antibiotics and antipyretics do not relieve itching.",
+  "xa": "للحكة الشديدة نعطي مضاد الهيستامين (antihistamine)."
+ },
+ "19028": {
+  "x": "Spontaneous eye opening (4), oriented speech (5), and obeying commands (6) add up to the maximum GCS of 15.",
+  "xa": "عيون مفتوحة + كلام سليم + ينفذ الأوامر = 15 في مقياس غلاسكو."
+ },
+ "19030": {
+  "a": 2,
+  "x": "Research shows that the most reliable signs of dehydration in children are prolonged capillary refill, poor skin turgor, and abnormal breathing. Parent-reported decreased urine output is less reliable.",
+  "xa": "قلة البول أقل دقة في تقييم الجفاف من امتلاء الشعيرات (capillary refill) ومرونة الجلد."
+ },
+ "19031": {
+  "x": "Lethargy with severe dehydration means poor perfusion, so a rapid IV bolus of normal saline (20 mL/kg) is the priority. Oral fluids and feeding are unsafe in a lethargic child.",
+  "xa": "الجفاف الشديد مع خمول يحتاج جرعة محلول ملحي وريدي فوراً."
+ },
+ "19032": {
+  "x": "Measles causes high fever with a maculopapular rash that starts on the face and hairline and spreads downward. It often follows cough, coryza, conjunctivitis, and Koplik spots. Rubella spreads the same way but is milder with low-grade fever, and chickenpox causes vesicles that start on the trunk.",
+  "xa": "الحصبة (measles): حرارة وطفح يبدأ من الوجه وينزل للأسفل."
+ },
+ "19033": {
+  "x": "Whether tears are present when crying is a practical, reliable sign of hydration in children. Nail color, hair texture, and ear shape do not reflect fluid status.",
+  "xa": "وجود الدموع أو غيابها عند البكاء مؤشر جيد للجفاف."
+ },
+ "19034": {
+  "a": 0,
+  "x": "In trauma care, airway comes first, managed with cervical spine protection (jaw thrust), because an unresponsive child may not be able to keep the airway open. Vital signs and calling the physician come after the ABCs.",
+  "xa": "في الإصابات نبدأ بفتح مجرى الهواء (airway) مع حماية الرقبة."
+ },
+ "19035": {
+  "x": "In a life-threatening emergency, implied consent allows life-saving treatment such as a blood transfusion to start without waiting for a guardian. A sibling cannot give legal consent.",
+  "xa": "في الطوارئ المهددة للحياة نبدأ العلاج فوراً بالموافقة الضمنية (implied consent)."
+ },
+ "19036": {
+  "a": 0,
+  "x": "Stridor with severe respiratory distress means significant upper airway obstruction and hypoxia, so humidified oxygen is the priority while keeping the child calm and upright. Bronchodilators treat lower-airway wheezing, not stridor.",
+  "xa": "الصرير (stridor) مع ضيق تنفس شديد: الأولوية إعطاء الأكسجين."
+ },
+ "19037": {
+  "x": "A direct blow over the sternum passes force to the heart right behind it, so myocardial contusion is the most likely injury. Children's chest walls are flexible, which makes sternal and rib fractures less common.",
+  "xa": "ضربة على عظم القص قد تسبب كدمة في عضلة القلب (myocardial contusion)."
+ },
+ "19038": {
+  "x": "Young children with ear pain often pull at the ear or roll their head from side to side, which is typical of acute otitis media. Meningitis causes neck stiffness, not ear pain.",
+  "xa": "ألم الأذن مع تحريك الرأس يميناً ويساراً يدل على التهاب الأذن الوسطى."
+ },
+ "19039": {
+  "a": 0,
+  "x": "For a choking child who cannot cough or speak, abdominal thrusts (the Heimlich maneuver) push the object out of the airway. Chest physiotherapy, Valsalva, and oxygen do not clear a blocked airway.",
+  "xa": "للطفل المختنق نعمل مناورة هيمليك (Heimlich maneuver)."
+ },
+ "19040": {
+  "x": "In the WHO classification, 'some dehydration' shows restlessness, sunken eyes, thirst, and reduced skin turgor. Lethargy, shock, and unconsciousness mean severe dehydration.",
+  "xa": "الجفاف المتوسط: عيون غائرة وعطش زائد."
+ },
+ "19041": {
+  "x": "White rice and bananas are low in fiber and binding, so they can make constipation worse. High-fiber vegetables, prunes, pears, and whole grains help relieve it.",
+  "xa": "الرز والموز يزيدان الإمساك، والألياف تخففه."
+ },
+ "19042": {
+  "x": "ORS has the right balance of glucose and electrolytes to replace water and salts. Plain water, juice, and soda lack electrolytes and their high sugar can make diarrhea worse.",
+  "xa": "أفضل علاج للجفاف الخفيف والمتوسط هو محلول الإرواء الفموي (ORS)."
+ },
+ "19043": {
+  "x": "Children with rubella are contagious mainly around the time the rash appears, and standard school-exclusion guidance keeps them home for about 4 days after the rash starts, using droplet precautions.",
+  "xa": "الحصبة الألمانية (rubella) عزل رذاذي (droplet) وإبعاد عن المدرسة حوالي 4 أيام بعد الطفح."
+ },
+ "19044": {
+  "q": "A child is diagnosed with Group A Streptococcus (GAS) throat infection. The nurse anticipates complications if untreated. Which condition is most associated with untreated GAS infection?",
+  "x": "Untreated group A streptococcal pharyngitis can lead to rheumatic fever, an autoimmune reaction that damages the heart valves. Group B strep mainly causes neonatal sepsis and is not linked to rheumatic fever.",
+  "xa": "عدم علاج التهاب الحلق العقدي (GAS) قد يسبب الحمى الروماتيزمية."
+ },
+ "19045": {
+  "x": "Wilms tumor (nephroblastoma) usually shows up as a painless, firm abdominal mass that parents notice, often while bathing the child.",
+  "xa": "أشهر علامة لورم ويلمز (Wilms tumor) كتلة في البطن."
+ },
+ "19046": {
+  "x": "High potassium can cause life-threatening arrhythmias, for example from tumor lysis or kidney damage, so it needs immediate action. Wilms tumor more often causes hypertension than hypotension, and mild anemia is not urgent.",
+  "xa": "ارتفاع البوتاسيوم خطير ويحتاج تدخل فوري."
+ },
+ "19047": {
+  "x": "Palpating the abdomen in Wilms tumor can rupture the encapsulated tumor and spread cancer cells, so it is avoided. A sign saying 'Do not palpate abdomen' is placed on the bed.",
+  "xa": "في ورم ويلمز ممنوع جس البطن (do not palpate)."
+ },
+ "19048": {
+  "x": "The varicella vaccine protects against chickenpox. The MMR vaccine covers measles, mumps, and rubella, not varicella, although combined MMRV vaccines exist.",
+  "xa": "لقاح جدري الماء هو Varicella vaccine."
+ },
+ "19049": {
+  "x": "A child with diabetes insipidus needs lifelong desmopressin and can quickly become severely dehydrated, so a medical ID bracelet is important in emergencies. Insulin is for diabetes mellitus.",
+  "xa": "طفل السكري الكاذب (diabetes insipidus) يلبس سوار تعريف طبي."
+ },
+ "19050": {
+  "x": "Leukemia is a cancer of the white blood cells in which immature, abnormal WBCs crowd the bone marrow. Low RBCs and platelets happen as a secondary effect.",
+  "xa": "سرطان الدم (leukemia) يصيب كريات الدم البيضاء (WBCs)."
+ },
+ "19051": {
+  "x": "Marasmus is severe deficiency of both calories and protein with wasting, so treatment is gradual refeeding with high-calorie, high-protein feeds, watching for refeeding syndrome.",
+  "xa": "الهزال (marasmus) يُعالج بغذاء عالي السعرات والبروتين."
+ },
+ "19052": {
+  "x": "Measles spreads through the air, so the child needs airborne precautions in a negative-pressure room with an N95 mask.",
+  "xa": "الحصبة (measles) تحتاج عزل هوائي (airborne)."
+ },
+ "19053": {
+  "a": 1,
+  "x": "The incubation period of Neisseria meningitidis ranges from 2 to 10 days but is usually 3 to 4 days, so 3 days is the typical answer.",
+  "xa": "فترة حضانة التهاب السحايا البكتيري (meningococcal) عادة 3–4 أيام."
+ },
+ "19055": {
+  "x": "Nephrotic syndrome causes massive proteinuria, low albumin, hyperlipidemia, and generalized edema with weight gain.",
+  "xa": "المتلازمة الكلوية (nephrotic): وذمة وبروتين في البول."
+ },
+ "19056": {
+  "a": 2,
+  "x": "RSV spreads mainly through direct contact with secretions and contaminated hands and surfaces, where it can survive for hours. That is why contact precautions and hand hygiene are the key measures.",
+  "xa": "فيروس RSV ينتقل أساساً بالتلامس (contact)."
+ },
+ "19057": {
+  "x": "RSV is managed with contact precautions (gown and gloves) because it spreads mainly through contact with contaminated hands and surfaces.",
+  "xa": "عزل RSV هو العزل التلامسي (contact)."
+ },
+ "19058": {
+  "x": "Rheumatic fever usually develops 2–4 weeks after untreated group A streptococcal pharyngitis. Strep skin infections lead to glomerulonephritis instead.",
+  "xa": "الحمى الروماتيزمية تأتي بعد التهاب الحلق العقدي (strep pharyngitis)."
+ },
+ "19060": {
+  "x": "Rheumatic fever is prevented by diagnosing strep throat early and treating it with a full course of antibiotics such as penicillin. There is no vaccine for it.",
+  "xa": "نمنع الحمى الروماتيزمية بعلاج التهاب الحلق العقدي بالمضاد الحيوي مبكراً."
+ },
+ "19061": {
+  "x": "Egg yolk and oily fish are among the few natural food sources of vitamin D, so they help treat rickets along with sunlight and supplements.",
+  "xa": "صفار البيض والسمك مصادر جيدة لفيتامين D."
+ },
+ "19062": {
+  "x": "Rotavirus spreads by the fecal-oral route, so contact precautions are needed, especially for children in diapers, with careful handwashing.",
+  "xa": "فيروس الروتا (rotavirus) يحتاج عزل تلامسي (contact)."
+ },
+ "19063": {
+  "x": "Sunlight helps the skin make vitamin D, so regular safe sun exposure, along with vitamin D and calcium, helps treat rickets. Restricting calcium or outdoor time would make it worse.",
+  "xa": "التعرض للشمس يساعد في علاج الكساح (rickets)."
+ },
+ "19064": {
+  "x": "Children with β-thalassemia major need repeated transfusions that lead to iron overload, so they take a lifelong iron chelator such as deferasirox (or deferoxamine). Erythropoietin and B12 are not used for this.",
+  "xa": "مريض الثلاسيميا الكبرى يأخذ دواء طارد للحديد مثل Deferasirox."
+ },
+ "19066": {
+  "x": "Crepitus, a crackling or grating feeling, over the chest wall after a blow means bone fragments are rubbing together, which points to rib or sternal fractures. Contusions do not cause palpable crepitus.",
+  "xa": "الطقطقة (crepitus) بعد ضربة الصدر تدل على كسر الأضلاع."
+ },
+ "19068": {
+  "x": "Persistent vomiting loses stomach hydrochloric acid, which leads to metabolic alkalosis. Diarrhea causes metabolic acidosis instead.",
+  "xa": "القيء المستمر يسبب قلاء استقلابي (metabolic alkalosis)."
+ }
+}

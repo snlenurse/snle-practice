@@ -1,0 +1,439 @@
+{
+ "18590": {
+  "x": "Doubling birth weight only by 9 months (it should double by 5–6 months) with weight at the 5th percentile suggests failure to thrive.",
+  "xa": "تضاعف الوزن متأخر مع percentile منخفض يدل على فشل النمو (Failure to thrive)."
+ },
+ "18597": {
+  "x": "Postural drainage is done before meals (or 1–2 hours after) to clear mucus and avoid vomiting and aspiration.",
+  "xa": "التصريف الوضعي لمريض CF يكون قبل الأكل لتجنب الترجيع."
+ },
+ "18599": {
+  "x": "Rheumatic fever follows group A streptococcal throat infection, so the nurse asks about recent tonsillitis/sore throat.",
+  "xa": "الحمى الروماتيزمية تأتي بعد التهاب اللوز بالبكتيريا العقدية (Strep)."
+ },
+ "18617": {
+  "x": "An infant's eustachian tube is short, straight and wide, letting throat secretions reach the middle ear easily.",
+  "xa": "قناة استاكيوس عند الرضيع قصيرة ومستقيمة وواسعة فتزيد التهابات الأذن."
+ },
+ "18621": {
+  "x": "An infected cord stump shows redness, swelling, warmth and foul-smelling discharge; a bluish-white then black, dry cord is normal healing.",
+  "xa": "علامات التهاب السرة: احمرار وتورم وإفرازات كريهة الرائحة.",
+  "q": "A postpartum woman came to the clinic with her baby. The nurse assessed the umbilical cord. What are the signs of cord infection?",
+  "o": [
+   "Redness, swelling, and foul-smelling discharge",
+   "Bluish white",
+   "Black and dry",
+   "Dry"
+  ]
+ },
+ "18631": {
+  "x": "After gastroenteritis, the mother needs teaching on the infant's nutritional requirements to restore hydration and growth; toilet training is not age-appropriate at 8 months.",
+  "xa": "بعد النزلة المعوية نعلم الأم احتياجات الطفل الغذائية."
+ },
+ "18632": {
+  "x": "In chronic renal failure protein is restricted to reduce nitrogen waste (urea) and slow kidney damage.",
+  "xa": "في الفشل الكلوي المزمن نقلل البروتين (Low protein)."
+ },
+ "18648": {
+  "x": "Clubbing in Tetralogy of Fallot results from chronic tissue hypoxia due to right-to-left shunting.",
+  "xa": "تعجر الأصابع في TOF سببه نقص الأكسجين المزمن."
+ },
+ "18654": {
+  "x": "Childhood disintegrative disorder causes loss of acquired skills such as bladder control, so regaining continence is an early sign of improvement.",
+  "xa": "استعادة التحكم بالمثانة علامة تحسن في اضطراب التفكك الطفولي.",
+  "q": "A child has childhood disintegrative disorder. What is the first sign that indicates improvement in the child's condition?",
+  "o": [
+   "Child no longer steals things",
+   "Child no longer blames others",
+   "Persistent aggressive behavior",
+   "Child no longer loses bladder control"
+  ]
+ },
+ "18658": {
+  "x": "These are signs of a viral cold; care is symptomatic with an antipyretic, as antibiotics don't treat viruses.",
+  "xa": "نزلة البرد فيروسية وعلاجها خافض حرارة (Antipyretic) لا مضاد حيوي."
+ },
+ "18659": {
+  "x": "Chronic constipation presses on the bladder and causes incomplete emptying and urinary stasis, a major risk for recurrent UTI.",
+  "xa": "الإمساك المزمن من أهم أسباب تكرار التهاب المسالك عند الأطفال.",
+  "q": "A child has recurrent UTIs. What is the most common risk factor?",
+  "o": [
+   "Abdominal distention",
+   "Abdominal pain",
+   "Chronic constipation",
+   "Increased fluid intake"
+  ]
+ },
+ "18664": {
+  "x": "Chronic hypoxia from mixing deoxygenated blood causes clubbing in Tetralogy of Fallot.",
+  "xa": "سبب التعجر في TOF هو نقص الأكسجين (Hypoxia)."
+ },
+ "18665": {
+  "x": "In the first visit after SIDS, the priority is supporting grief by letting parents express anger and guilt; teaching and future planning come later.",
+  "xa": "بعد وفاة الطفل بـ SIDS الأولوية إعطاء الوالدين وقت للتعبير عن حزنهم وغضبهم.",
+  "q": "A community nurse is planning a follow-up visit to a family whose firstborn child died from sudden infant death syndrome (SIDS). Which action is most important for the nurse to include in the initial visit?",
+  "o": [
+   "Help the family plan for future children.",
+   "Make a referral for genetic counselling and education.",
+   "Allow time for the parents to express their anger and grief.",
+   "Educate the family on the causes of SIDS."
+  ]
+ },
+ "18668": {
+  "x": "Oral sucrose is a proven non-drug method that reduces pain from heel sticks and repeated blood glucose checks in infants.",
+  "xa": "السكروز بالفم يخفف ألم وخز الكعب المتكرر عند الرضع.",
+  "q": "A child needs frequent blood glucose (RBS) checks. What minimizes the pain?"
+ },
+ "18670": {
+  "x": "Newborn PKU screening uses a heel-stick blood sample on filter paper, usually after 24 hours of feeding.",
+  "xa": "فحص PKU لحديثي الولادة يؤخذ من الكعب (Heel stick)."
+ },
+ "18671": {
+  "x": "Under the Saudi schedule, hepatitis B vaccine is given at birth, then at 2, 4 and 6 months.",
+  "xa": "لقاح الكبد B في السعودية: عند الولادة ثم 2 و4 و6 أشهر.",
+  "a": 0,
+  "o": [
+   "Birth, 2 months, 4 months, 6 months",
+   "Birth, 1 month, 6 months",
+   "2 months, 4 months, 6 months",
+   "1 month, 3 months, 6 months"
+  ]
+ },
+ "18673": {
+  "x": "Spina bifida is usually detected and confirmed prenatally by ultrasound (with raised maternal AFP); MRI is used to define the lesion after birth.",
+  "xa": "السنسنة المشقوقة تُكتشف بالأشعة الصوتية (Ultrasound) أثناء الحمل مع ارتفاع AFP."
+ },
+ "18674": {
+  "x": "Rheumatic fever is prevented by giving a full course of antibiotics for streptococcal throat infection (and prophylaxis after an episode).",
+  "xa": "الوقاية من الحمى الروماتيزمية بإكمال كورس المضاد الحيوي لالتهاب الحلق البكتيري.",
+  "q": "How can rheumatic fever be prevented?",
+  "o": [
+   "Vaccinate pregnant women during pregnancy",
+   "Isolate children with tonsillitis",
+   "Give the 9-month vaccination",
+   "Treat children's streptococcal throat infections with a full course of antibiotics"
+  ]
+ },
+ "18682": {
+  "x": "A high-risk family with special needs (many children, genetic disorders, low education, no family planning) is prioritized for a selective home visit.",
+  "xa": "الأسرة عالية الخطورة تحتاج زيارة منزلية انتقائية (Selective).",
+  "a": 1
+ },
+ "18683": {
+  "x": "Serial head circumference measurement is the simplest, most important way to detect developing hydrocephalus in an infant with spina bifida.",
+  "xa": "قياس محيط الرأس أهم طريقة لاكتشاف الاستسقاء الدماغي (Hydrocephalus)."
+ },
+ "18685": {
+  "x": "The fever, cough, watery eyes and rash spreading from the face down suggest measles, which needs airborne isolation until 4 days after the rash appears.",
+  "xa": "الحصبة (Measles) عزل هوائي حتى 4 أيام بعد ظهور الطفح.",
+  "q": "A toddler is seen in the emergency room with a high temperature for 5 days, watery eyes and a cough for the last 3 days, then a rash that started on the face and spread down the body. The mother does not remember his vaccination schedule. For how long should the child be isolated?",
+  "o": [
+   "Until 4 days after the rash appears",
+   "10 days",
+   "15 days",
+   "3 weeks"
+  ]
+ },
+ "18691": {
+  "x": "Breastfeeding provides antibodies and lowers the infant's risk of asthma, allergies and infections; it does not prevent hemolytic disease.",
+  "xa": "الرضاعة الطبيعية تقلل خطر الربو والحساسية.",
+  "q": "A primipara mother asks the nurse about the importance of breastfeeding for her baby. What should the nurse respond?",
+  "o": [
+   "Lowers risk of asthma and allergies",
+   "Lowers risk of hemolytic disease",
+   "Decreases rate of infant linear growth",
+   "Increases child abstract cognition"
+  ]
+ },
+ "18692": {
+  "x": "RSV prophylaxis for premature infants (palivizumab or nirsevimab) is given intramuscularly, usually in the thigh.",
+  "xa": "وقاية RSV للخدج (Palivizumab) تعطى في العضل IM.",
+  "a": 0,
+  "q": "What is the route of RSV prophylaxis (monoclonal antibody) for a premature baby?"
+ },
+ "18693": {
+  "x": "Maintaining eye contact shows the nurse is actively listening, which rebuilds trust after repeating a question; repeating it again or ignoring the patient worsens communication.",
+  "xa": "التواصل البصري يدل على الإصغاء الفعال للمريض.",
+  "q": "The nurse was taking a history and repeated a question already asked. The patient said, \"Are you listening to me? I answered that before.\" What should the nurse do?"
+ },
+ "18696": {
+  "x": "For an anemic child, foods that are low in iron or hinder absorption, such as chocolate, should be limited, while vitamin C juices improve iron absorption.",
+  "xa": "مع فقر الدم نقلل الشوكولاتة، وعصير البرتقال (Vitamin C) يزيد امتصاص الحديد.",
+  "q": "A child is diagnosed with anemia. Which food should the nurse instruct the parents to limit or avoid?",
+  "o": [
+   "Apple juice",
+   "Orange juice",
+   "Lemon juice",
+   "Chocolate"
+  ]
+ },
+ "18698": {
+  "x": "Children are at high risk of fluid overload, so an infusion pump is used to control the IV rate precisely.",
+  "xa": "مضخة المحاليل (Infusion pump) ضرورية للأطفال لمنع زيادة السوائل."
+ },
+ "18699": {
+  "x": "Sickle cell anemia is hemolytic, not iron-deficient; routine iron can cause overload, especially with transfusions, so this statement needs correction.",
+  "xa": "مريض الأنيميا المنجلية لا يحتاج حديد يومي لأنه قد يسبب تراكم الحديد."
+ },
+ "18701": {
+  "x": "An ASO titer shows a recent streptococcal infection and supports diagnosis of rheumatic fever.",
+  "xa": "تحليل ASO يدعم تشخيص الحمى الروماتيزمية."
+ },
+ "18702": {
+  "x": "Nephrotic syndrome classically shows massive proteinuria, hypoalbuminemia, hyperlipidemia and edema.",
+  "xa": "المتلازمة الكلوية: بروتين كثير بالبول ونقص الألبومين."
+ },
+ "18704": {
+  "x": "Rapid or inappropriate refeeding of a marasmic child overwhelms the atrophied gut and causes diarrhea (and refeeding syndrome).",
+  "xa": "التغذية الخاطئة أو السريعة لطفل Marasmus تسبب إسهال.",
+  "q": "Wrong management of marasmus may lead to:"
+ },
+ "18705": {
+  "x": "The non-stress test is an external monitoring of fetal heart rate with movement and carries no risk; the others are invasive.",
+  "xa": "فحص NST غير جراحي وآمن للأم والجنين."
+ },
+ "18711": {
+  "x": "Scalds from hot liquids are the most common burns in young children.",
+  "xa": "أكثر الحروق شيوعاً عند الأطفال هي حروق السوائل الساخنة (Scald)."
+ },
+ "18713": {
+  "x": "Most children with congenital heart disease show poor weight gain and delayed growth from high energy needs and feeding fatigue; cyanosis and clubbing occur only in cyanotic defects.",
+  "xa": "تأخر النمو شائع في معظم أمراض القلب الخلقية."
+ },
+ "18715": {
+  "x": "A short, wide, horizontal eustachian tube allows secretions to reach the middle ear; breastfeeding and upright feeding are protective.",
+  "xa": "قناة استاكيوس القصيرة الواسعة أهم عامل لالتهاب الأذن الوسطى."
+ },
+ "18717": {
+  "x": "Newborn head circumference is normally about 33–37 cm, so 37 cm falls within the normal infant range.",
+  "xa": "محيط رأس المولود الطبيعي تقريباً 33–37 سم."
+ },
+ "18718": {
+  "x": "Under the Saudi schedule, hepatitis B vaccine is given at birth, 2, 4 and 6 months.",
+  "xa": "لقاح الكبد B: عند الولادة ثم 2 و4 و6 أشهر.",
+  "a": 0,
+  "o": [
+   "0, 2, 4, 6 months",
+   "0, 1, 6 months",
+   "2, 4, 6 months",
+   "Birth, 3 months, 9 months"
+  ]
+ },
+ "18720": {
+  "x": "The nurse gave the situation, background, data and a request, but did not state her own assessment (what she thinks the problem is).",
+  "xa": "الناقصة في SBAR هنا هي Assessment (تقييم الممرضة للمشكلة).",
+  "a": 2,
+  "q": "A patient's condition has changed. The patient had a stroke and now has an increased WBC count and a skin rash; chest X-ray is normal. The nurse asks the doctor to assess the patient and order further tests. What is missing from the SBAR?"
+ },
+ "18724": {
+  "x": "FLACC uses observed behaviors (face, legs, activity, cry, consolability), suiting children who cannot self-report due to cognitive impairment.",
+  "xa": "مقياس FLACC مناسب للطفل ذي الإعاقة الذهنية."
+ },
+ "18726": {
+  "x": "Rickets is caused by vitamin D deficiency; egg yolk and oily fish are good vitamin D sources.",
+  "xa": "الكساح نقص فيتامين D ومصادره صفار البيض والسمك.",
+  "q": "While planning discharge education for the mother of a child with rickets, the nurse includes the need for adequate vitamin D. Which foods should the mother choose for her child?"
+ },
+ "18728": {
+  "x": "Channeling anger into a socially acceptable activity like boxing is sublimation.",
+  "xa": "تحويل الغضب لنشاط مقبول مثل الملاكمة يسمى Sublimation.",
+  "q": "A child who recently lost both parents has been expressing his anger through aggressive boxing. What is the name of this coping mechanism?"
+ },
+ "18732": {
+  "x": "School-age children commonly fear being alone and fear the unknown, including machine sounds and bodily injury, during hospitalization.",
+  "xa": "طفل سن المدرسة يخاف من البقاء وحده وأصوات الأجهزة في المستشفى.",
+  "q": "At what age does a child fear being alone and machine sounds during hospitalization?",
+  "o": [
+   "5 months",
+   "8 months",
+   "9 months",
+   "7 years"
+  ]
+ },
+ "18740": {
+  "x": "An open neural tube defect exposes the CNS to infection (meningitis), so fever is a key complication to watch for.",
+  "xa": "السنسنة المشقوقة تعرض الطفل لعدوى السحايا فنراقب الحرارة.",
+  "a": 1,
+  "q": "An infant with spina bifida is at risk for which complication?",
+  "o": [
+   "Continuous crying",
+   "Fever (infection)",
+   "Bleeding",
+   "Hypoglycemia"
+  ]
+ },
+ "18741": {
+  "x": "Low folic acid in pregnancy is a major cause of neural tube defects such as spina bifida.",
+  "xa": "نقص حمض الفوليك يسبب عيوب الأنبوب العصبي."
+ },
+ "18742": {
+  "x": "Prodromal fever and malaise followed by an itchy vesicular (fluid-filled) rash are typical of chickenpox.",
+  "xa": "الطفح المليء بالسوائل (Vesicles) يدل على جدري الماء.",
+  "q": "A 5-year-old child presents with a mild fever, headache and malaise for 2 days, and now has a fluid-filled (vesicular) rash. What is the most likely diagnosis?"
+ },
+ "18744": {
+  "x": "DTaP is given as a series at 2, 4 and 6 months, so the third dose is essential at 6 months.",
+  "xa": "الجرعة الثالثة من DTaP تعطى في الشهر السادس.",
+  "q": "Which vaccination is typically considered essential for a child during the sixth month of life, according to routine schedules?"
+ },
+ "18746": {
+  "x": "Therapeutic play with toys and medical equipment helps a child express feelings about hospitalization and illness.",
+  "xa": "اللعب العلاجي بالألعاب يساعد الطفل يعبر عن مشاعره في المستشفى.",
+  "q": "The nurse offers ______ and medical equipment to encourage the child to express feelings about the new hospitalization experience and illness."
+ },
+ "18747": {
+  "x": "Rapid or inappropriate refeeding of a marasmic child causes diarrhea because the atrophied intestine cannot handle the load.",
+  "xa": "التغذية الخاطئة لطفل Marasmus تسبب إسهال.",
+  "q": "Wrong management of marasmus may lead to:",
+  "o": [
+   "CNS complication",
+   "Kwashiorkor",
+   "Rickets",
+   "Diarrhea"
+  ]
+ },
+ "18750": {
+  "x": "Acetaminophen often causes no early symptoms, so estimating the amount ingested is key to judging toxicity and treatment.",
+  "xa": "في تسمم الباراسيتامول نسأل أولاً عن الكمية تقريباً.",
+  "q": "A child ingested an unknown amount of acetaminophen tablets found on the floor. Which question is most appropriate for the nurse to ask the mother first?"
+ },
+ "18755": {
+  "x": "Antivirals work best when started as early as possible (e.g., within 48 hours for influenza); waiting lets the virus multiply.",
+  "xa": "المضاد الفيروسي يعطى مبكراً بأسرع وقت.",
+  "a": 0,
+  "q": "A child is diagnosed with a viral infection (e.g., influenza) that requires antiviral treatment. When should the antiviral be given?"
+ },
+ "18756": {
+  "x": "Coarctation of the aorta causes higher BP and bounding pulses in the arms with lower BP and weak pulses in the legs.",
+  "xa": "تضيق الأبهر: ضغط الذراعين أعلى من الرجلين."
+ },
+ "18757": {
+  "x": "Hemoglobin electrophoresis identifies HbS and confirms sickle cell disease; Sickledex only screens and doesn't separate trait from disease.",
+  "xa": "تحليل Hemoglobin electrophoresis يؤكد الأنيميا المنجلية."
+ },
+ "18758": {
+  "x": "With high serum calcium, extra calcium is unwise, so the low vitamin D is corrected with a vitamin D supplement alone.",
+  "xa": "نعطي فيتامين D فقط بدون زيادة الكالسيوم لأنه مرتفع."
+ },
+ "18759": {
+  "x": "Rotavirus is the leading cause of severe dehydrating diarrhea in infants, peaking in winter.",
+  "xa": "الروتا (Rotavirus) أشهر سبب للإسهال الشديد عند الرضع."
+ },
+ "18761": {
+  "x": "A 10-year-old understands numbers, so a numerical rating scale (0–10) is appropriate; faces scales suit ages 3–7 and FLACC suits nonverbal children.",
+  "xa": "طفل 10 سنوات نستخدم له المقياس الرقمي (Numeric scale).",
+  "a": 1
+ },
+ "18762": {
+  "x": "School-age children cope best when the procedure is explained directly to them in age-appropriate words.",
+  "xa": "نشرح للطفل الإجراء بلغة تناسب عمره."
+ },
+ "18763": {
+  "x": "Chronic constipation causes urinary stasis and incomplete bladder emptying, the most common risk factor for recurrent UTI in children.",
+  "xa": "الإمساك المزمن أهم عامل لتكرار التهاب المسالك."
+ },
+ "18764": {
+  "x": "Acute rheumatic fever follows group A streptococcal pharyngitis by 2–4 weeks.",
+  "xa": "الحمى الروماتيزمية تسبقها التهاب البلعوم (Pharyngitis)."
+ },
+ "18765": {
+  "x": "Age-appropriate explanation and giving choices gives the child some control and reduces fear.",
+  "xa": "نشرح بلغة مناسبة ونعطي الطفل خيارات لتقليل خوفه."
+ },
+ "18766": {
+  "x": "Letting the school-age child choose a distraction method gives a sense of control and reduces pain and anxiety.",
+  "xa": "نسأل الطفل كيف يحب يتشتت انتباهه أثناء الإجراء."
+ },
+ "18767": {
+  "x": "Lack of ADH in diabetes insipidus causes polyuria of dilute urine and excessive thirst; fruity breath is DKA.",
+  "xa": "السكري الكاذب (DI) يسبب عطش شديد وتبول كثير."
+ },
+ "18768": {
+  "x": "Severe microcytic anemia needing transfusions, hepatosplenomegaly and 'chipmunk' facial bone overgrowth are classic for beta-thalassemia major.",
+  "xa": "الثلاسيميا الكبرى: فقر دم شديد وتضخم الطحال ووجه السنجاب."
+ },
+ "18769": {
+  "x": "The nurse explains the procedure and addresses the child's fears to build cooperation instead of force.",
+  "xa": "نشرح الإجراء ونتعامل مع مخاوف الطفل."
+ },
+ "18770": {
+  "x": "Laxatives increase bowel motility and can cause an inflamed appendix to rupture, leading to peritonitis.",
+  "xa": "الملين مع التهاب الزائدة قد يسبب انفجارها (Rupture)."
+ },
+ "18771": {
+  "x": "Tenderness at McBurney's point in the right lower quadrant is McBurney's sign of appendicitis.",
+  "xa": "ألم عند الضغط على الربع الأيمن السفلي = McBurney sign."
+ },
+ "18772": {
+  "x": "Pain felt in the RLQ when the LLQ is pressed is Rovsing's sign, suggesting appendicitis.",
+  "xa": "الضغط على اليسار يسبب ألم في اليمين = Rovsing's sign."
+ },
+ "18773": {
+  "x": "The first step is noninvasive assessment, such as a urine specimen, to look for infection before treatment; antibiotics need a diagnosis first.",
+  "xa": "أول خطوة نأخذ عينة بول للفحص قبل أي علاج."
+ },
+ "18774": {
+  "x": "MMR is a live vaccine given subcutaneously, usually in the upper arm.",
+  "xa": "لقاح MMR يعطى تحت الجلد (SC)."
+ },
+ "18775": {
+  "x": "After about 6 months the infant's iron stores run out and breast milk has little iron, so iron-rich foods are needed; cow's milk is also low in iron.",
+  "xa": "حليب الأم قليل الحديد بعد 6 أشهر فيحتاج الطفل أكل غني بالحديد."
+ },
+ "18777": {
+  "x": "Criticism lowering confidence and self-worth affects the esteem level of Maslow's hierarchy.",
+  "xa": "انخفاض الثقة بالنفس يتعلق بمستوى التقدير (Esteem) في هرم ماسلو.",
+  "a": 3
+ },
+ "18778": {
+  "x": "Demonstration with return practice on a model is the most effective way to teach a psychomotor skill like insulin injection.",
+  "xa": "تعليم حقن الإنسولين بالعرض والتطبيق على مجسم."
+ },
+ "18779": {
+  "x": "Prolonged exercise lowers blood glucose, so the child should eat carbohydrate snacks before and during activity to prevent hypoglycemia.",
+  "xa": "مع الرياضة الطويلة يأكل الطفل سناك كربوهيدرات قبل وأثناء اللعب."
+ },
+ "18780": {
+  "x": "A 12-year-old is developmentally able and motivated to learn self-injection, so the nurse should teach her now.",
+  "xa": "طفلة 12 سنة قادرة تتعلم حقن نفسها بالإنسولين الآن."
+ },
+ "18781": {
+  "x": "Teaching with a doll/model lets her practice the skill safely before injecting herself.",
+  "xa": "التعليم على دمية يساعدها تتدرب على الحقن بأمان."
+ },
+ "18782": {
+  "x": "Recently given immune globulin contains antibodies that can neutralize the live MMR vaccine, so vaccination must be postponed.",
+  "xa": "الأجسام المضادة (Immune globulin) تمنع فعالية لقاح MMR فنؤجله."
+ },
+ "18784": {
+  "x": "Before transfusing a minor, the nurse explains the procedure, gets the adolescent's assent and the parents' consent.",
+  "xa": "للمراهق نأخذ موافقته (Assent) وموافقة الأهل (Consent)."
+ },
+ "18785": {
+  "x": "Cognitive behavioral therapy actively involves the adolescent in changing distorted thoughts about food and body image.",
+  "xa": "العلاج المعرفي السلوكي CBT مناسب لفقدان الشهية العصبي."
+ },
+ "18786": {
+  "x": "Adolescents should get education directed at them in age-appropriate language to support understanding and autonomy.",
+  "xa": "نوجه الشرح للمراهق نفسه بلغة تناسب عمره."
+ },
+ "18787": {
+  "x": "Classic appendicitis begins as periumbilical pain that shifts to the RLQ with nausea, anorexia and low-grade fever.",
+  "xa": "ألم يبدأ حول السرة وينتقل للربع الأيمن السفلي = التهاب الزائدة."
+ },
+ "18788": {
+  "x": "Nurses are mandated to report suspected abuse; proof or confirmation from the child is not required before reporting.",
+  "xa": "الممرضة تبلغ عن الاشتباه بالإساءة فوراً ولا تحتاج تأكيد.",
+  "a": 0,
+  "o": [
+   "Report the suspicion immediately to the appropriate authority",
+   "Ask and confirm with the child first",
+   "Ignore if minor injuries",
+   "Call parents first"
+  ]
+ },
+ "18790": {
+  "x": "Heavy menstrual bleeding with fatigue, pica (ice craving), brittle nails, pallor and tachycardia point to iron deficiency anemia.",
+  "xa": "النزيف الشهري الغزير مع اشتهاء الثلج يدل على فقر الدم بنقص الحديد."
+ }
+}
