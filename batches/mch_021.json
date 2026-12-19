@@ -1,0 +1,385 @@
+{
+ "16337": {
+  "a": 1,
+  "x": "Progesterone develops the breast lobules and alveoli (milk-producing glands) during pregnancy, preparing the breast for lactation; prolactin starts and maintains milk production, and oxytocin causes milk let-down.",
+  "xa": "البروجسترون (Progesterone) ينمّي غدد الثدي استعداداً للرضاعة."
+ },
+ "16338": {
+  "x": "A woman with a normal BMI should gain about 11.5–16 kg during pregnancy, so 15 kg is within the recommended range.",
+  "xa": "الوزن الطبيعي المكتسب للحامل ذات BMI طبيعي حوالي 11.5–16 كجم."
+ },
+ "16339": {
+  "x": "A severe headache can signal preeclampsia and must be reported; visual changes are also warning signs, not expected findings.",
+  "xa": "الصداع الشديد علامة خطر (Preeclampsia) ويجب الإبلاغ عنه."
+ },
+ "16340": {
+  "x": "The main danger in the fourth stage is postpartum hemorrhage, so vital signs and fundal firmness are checked every 15 minutes in the first hour.",
+  "xa": "أول ساعة بعد الولادة: قياس العلامات الحيوية وصلابة الرحم كل 15 دقيقة."
+ },
+ "16341": {
+  "x": "First-stage pain comes from cervical dilation and uterine contractions and is felt in the lower abdomen and lower back; perineal pain is typical of the second stage.",
+  "xa": "ألم المرحلة الأولى في البطن وأسفل الظهر."
+ },
+ "16343": {
+  "x": "The fourth stage (first 1–4 hours after placental delivery) carries the highest risk of postpartum hemorrhage, so the nurse watches closely for bleeding.",
+  "xa": "في المرحلة الرابعة نراقب النزيف."
+ },
+ "16344": {
+  "x": "With shoulder dystocia the first step is the McRoberts maneuver, which flattens the sacrum and widens the pelvic outlet; fundal pressure and strong pushing can worsen the impaction.",
+  "xa": "عسر ولادة الكتف (Shoulder dystocia): أول إجراء McRoberts وليس الضغط على قاع الرحم."
+ },
+ "16345": {
+  "x": "In the second stage the nurse coaches the mother on when and how to push effectively with contractions while continuing to monitor mother and fetus.",
+  "xa": "في المرحلة الثانية نعلّم الأم متى وكيف تدفع."
+ },
+ "16346": {
+  "x": "During the third stage the nurse assesses maternal vital signs (along with signs of placental separation and bleeding); cervical dilation and FHR belong to earlier stages.",
+  "xa": "في المرحلة الثالثة نقيس العلامات الحيوية للأم ونراقب النزيف."
+ },
+ "16348": {
+  "x": "An occiput posterior position (occiput against the sacrum) presses on the sacral nerves and causes intense back pain ('back labor').",
+  "xa": "وضع الرأس الخلفي (Occiput posterior) يسبب ألم شديد في الظهر."
+ },
+ "16351": {
+  "x": "Early, frequent breastfeeding supplies glucose and calories to the newborn and helps prevent neonatal hypoglycemia.",
+  "xa": "الرضاعة المبكرة تمنع هبوط السكر (Hypoglycemia) عند المولود."
+ },
+ "16352": {
+  "x": "Early decelerations mirror contractions and are caused by fetal head compression; they are benign. Cord compression causes variable and placental insufficiency causes late decelerations.",
+  "xa": "التباطؤ المبكر (Early deceleration) سببه ضغط رأس الجنين وهو طبيعي."
+ },
+ "16353": {
+  "x": "Early breastfeeding provides colostrum and energy that keep the newborn's blood glucose stable, preventing hypoglycemia.",
+  "xa": "الرضاعة المبكرة تمنع هبوط السكر عند المولود."
+ },
+ "16355": {
+  "x": "Seizures in a pregnant woman with preeclampsia symptoms such as severe headache and blurred vision define eclampsia.",
+  "xa": "التشنج مع أعراض تسمم الحمل = Eclampsia."
+ },
+ "16356": {
+  "x": "During an eclamptic seizure the nurse protects the patient from injury, turns her on her side to keep the airway clear, and gives magnesium sulfate as ordered; restraints and oral drugs are unsafe.",
+  "xa": "في Eclampsia: حماية المريضة، قلبها على جنبها، وإعطاء Magnesium sulfate."
+ },
+ "16357": {
+  "x": "A ruptured ectopic pregnancy causes sharp abdominal pain and shoulder-tip pain from blood irritating the diaphragm; painless bleeding suggests placenta previa.",
+  "xa": "ألم البطن مع ألم الكتف يدل على حمل خارج الرحم (Ectopic)."
+ },
+ "16359": {
+  "x": "Endometritis is a postpartum uterine infection presenting with fever, uterine tenderness, and foul-smelling lochia.",
+  "xa": "التهاب بطانة الرحم: حرارة، ألم الرحم، وإفرازات (Lochia) كريهة الرائحة."
+ },
+ "16360": {
+  "x": "An epidural blocks nerve transmission in a region of the body while the woman stays awake, so it is regional anesthesia.",
+  "xa": "التخدير فوق الجافية (Epidural) تخدير موضعي ناحي (Regional)."
+ },
+ "16361": {
+  "x": "When all products of conception are expelled before 20 weeks, it is a complete abortion; in missed abortion the dead fetus is retained, and in inevitable abortion the cervix dilates but expulsion has not finished.",
+  "xa": "خروج كل محتويات الحمل قبل 20 أسبوع = إجهاض كامل (Complete abortion)."
+ },
+ "16364": {
+  "q": "The nurse begins a morning shift with the following patients: 1) a first-time mother who delivered two days ago and is having difficulty breastfeeding; 2) a 60-year-old man with a history of deep vein thrombosis taking daily heparin; 3) a 76-year-old woman hospitalized three days ago with pneumonia; 4) a 56-year-old man who has used up all his diuretic pills and is coughing up sputum. Which patient should be seen first?",
+  "x": "The man who ran out of diuretics and is coughing up sputum may be developing fluid overload and pulmonary edema, an airway/breathing threat; the other patients are stable.",
+  "xa": "المريض اللي خلص دواء الإدرار ويكح بلغم أولوية لأن عنده خطر تجمع سوائل في الرئة."
+ },
+ "16365": {
+  "x": "After fertilization the zygote reaches the uterus in about 3–4 days, and implantation takes place roughly 7–10 days after fertilization.",
+  "xa": "الانغراس (Implantation) يحدث بعد 7–10 أيام من الإخصاب."
+ },
+ "16366": {
+  "x": "The zygote travels down the tube for 3–4 days, develops into a blastocyst, and implantation in the uterine wall is completed by about day 10 after fertilization.",
+  "xa": "البويضة المخصبة تكتمل انغراسها في الرحم خلال حوالي 10 أيام."
+ },
+ "16367": {
+  "x": "Comparing the Doppler sound with the mother's radial pulse confirms the nurse is hearing the fetal heart and not the maternal pulse.",
+  "xa": "نقارن نبض الجنين بنبض الأم للتأكد أننا نسمع قلب الجنين."
+ },
+ "16372": {
+  "x": "For decelerations, the first action is to reposition the mother to her left side to relieve cord/vena cava compression and improve placental blood flow; oxytocin would worsen it.",
+  "xa": "عند تباطؤ نبض الجنين: أول شيء نقلب الأم على جنبها الأيسر."
+ },
+ "16373": {
+  "x": "The fetus of a diabetic mother makes extra insulin in response to maternal hyperglycemia, so after birth when the glucose supply stops the newborn is at risk of hypoglycemia.",
+  "xa": "مولود الأم السكرية معرض لهبوط السكر (Hypoglycemia) بعد الولادة."
+ },
+ "16375": {
+  "x": "Routine prenatal visits are every 4 weeks until 28 weeks (7th month), then every 2 weeks until 36 weeks, then weekly until delivery.",
+  "xa": "زيارات الحمل: كل 4 أسابيع حتى الشهر السابع، ثم كل أسبوعين، ثم أسبوعياً."
+ },
+ "16377": {
+  "x": "Folic acid taken before conception and in the first trimester mainly prevents neural tube defects such as spina bifida, as the neural tube closes in early pregnancy.",
+  "xa": "حمض الفوليك (Folic acid) يمنع عيوب الأنبوب العصبي (Neural tube defects)."
+ },
+ "16378": {
+  "x": "Folic acid supplementation significantly reduces the risk of neural tube defects like spina bifida and anencephaly.",
+  "xa": "حمض الفوليك يمنع عيوب الأنبوب العصبي."
+ },
+ "16379": {
+  "x": "Adequate folic acid before and in early pregnancy prevents neural tube defects.",
+  "xa": "حمض الفوليك يمنع عيوب الأنبوب العصبي مثل Spina bifida."
+ },
+ "16380": {
+  "x": "The primary reason for folic acid in pregnancy is prevention of neural tube defects, although it also helps prevent folate-deficiency anemia.",
+  "xa": "السبب الأساسي لحمض الفوليك هو منع عيوب الأنبوب العصبي."
+ },
+ "16381": {
+  "x": "Folic acid is given to reduce neural tube defects; it does not prevent gestational diabetes or jaundice.",
+  "xa": "حمض الفوليك يقلل عيوب الأنبوب العصبي."
+ },
+ "16382": {
+  "x": "A normal umbilical cord has three vessels: two arteries and one vein (AVA); a single artery may be linked to congenital anomalies.",
+  "xa": "الحبل السري الطبيعي: شريانين ووريد واحد (AVA)."
+ },
+ "16383": {
+  "x": "Raw or undercooked meat can carry toxoplasmosis and other infections, so it must be avoided in pregnancy; pasteurized milk and cooked eggs are safe.",
+  "xa": "اللحم النيء ممنوع للحامل بسبب Toxoplasmosis."
+ },
+ "16385": {
+  "a": 2,
+  "x": "Following the traditional schedule (monthly to 28 weeks, every 2 weeks to 36 weeks, then weekly), a low-risk pregnancy has about 14 prenatal visits.",
+  "xa": "الحمل الطبيعي حسب الجدول التقليدي حوالي 14 زيارة."
+ },
+ "16386": {
+  "x": "Heavy bleeding or foul-smelling discharge may indicate postpartum hemorrhage or infection and must be reported immediately; mild cramping, engorgement, and fatigue are expected.",
+  "xa": "النزيف الشديد أو الإفرازات الكريهة بعد الولادة يجب الإبلاغ عنها فوراً."
+ },
+ "16387": {
+  "o": [
+   "Her husband",
+   "Her father",
+   "The woman herself",
+   "Her mother"
+  ],
+  "x": "A competent adult postpartum woman has the legal right to consent to her own treatment; her husband or relatives cannot consent for her unless she is incapable.",
+  "xa": "المرأة البالغة الواعية هي اللي توقّع الموافقة على علاجها بنفسها."
+ },
+ "16388": {
+  "x": "Between about 18 and 28 weeks, a low-risk woman is seen every 4 weeks; visits become every 2 weeks after 28 weeks.",
+  "xa": "من 18 إلى 28 أسبوع: زيارة كل 4 أسابيع."
+ },
+ "16390": {
+  "x": "Sadness and loss of interest lasting weeks that interfere with infant care indicate postpartum depression; postpartum blues resolve within about 2 weeks, and psychosis involves hallucinations or delusions.",
+  "xa": "حزن مستمر أكثر من أسبوعين بعد الولادة = اكتئاب ما بعد الولادة (Postpartum depression)."
+ },
+ "16391": {
+  "x": "A fourth-degree tear extends through the perineal muscles and anal sphincter into the rectal mucosa, the most severe category (degree/stage IV).",
+  "xa": "التمزق من الدرجة الرابعة يصل إلى جدار المستقيم."
+ },
+ "16392": {
+  "x": "The placenta provides the fetus with nutrition and oxygen, removes carbon dioxide and wastes, and produces hormones.",
+  "xa": "المشيمة: تغذية، تبادل غازات، وإخراج فضلات للجنين."
+ },
+ "16393": {
+  "x": "Between 20 and 36 weeks, fundal height in centimeters roughly equals gestational age in weeks, so 20 cm ≈ 20 weeks.",
+  "xa": "ارتفاع قاع الرحم بالسنتيمتر = عمر الحمل بالأسابيع (20 سم = 20 أسبوع)."
+ },
+ "16394": {
+  "o": [
+   "16 weeks",
+   "20 weeks",
+   "24 weeks",
+   "18 weeks"
+  ],
+  "x": "Fundal height in centimeters approximates gestational weeks (McDonald's rule), so 20 cm means about 20 weeks.",
+  "xa": "20 سم ارتفاع قاع الرحم = 20 أسبوع حمل."
+ },
+ "16395": {
+  "x": "The fundus reaches the xiphoid process at about 36 weeks, so at 35 weeks it lies at or just below the xiphoid.",
+  "xa": "في الأسبوع 35–36 يكون قاع الرحم عند Xiphoid process."
+ },
+ "16396": {
+  "x": "The fundus reaches the level of the umbilicus at about 20 weeks of gestation.",
+  "xa": "قاع الرحم عند السرة = 20 أسبوع."
+ },
+ "16397": {
+  "a": 1,
+  "x": "The fundus is just above the symphysis at 12 weeks, midway between symphysis and umbilicus at about 16 weeks, and at the umbilicus at 20 weeks.",
+  "xa": "قاع الرحم في منتصف المسافة بين العانة والسرة = 16 أسبوع."
+ },
+ "16399": {
+  "x": "Maternal hyperglycemia makes the fetus produce extra insulin, which acts as a growth hormone and causes macrosomia (large baby).",
+  "xa": "سكر الحمل يسبب كبر حجم الجنين (Macrosomia)."
+ },
+ "16400": {
+  "a": 2,
+  "x": "Gestational diabetes usually develops in the second trimester, when placental hormones increase insulin resistance, which is why screening is done at 24–28 weeks.",
+  "xa": "سكر الحمل يظهر عادة في الثلث الثاني ويُفحص بين 24–28 أسبوع."
+ },
+ "16401": {
+  "x": "GDM is most often diagnosed in the second or third trimester, typically through screening at 24–28 weeks, as insulin resistance rises.",
+  "xa": "سكر الحمل يُشخّص غالباً في الثلث الثاني أو الثالث."
+ },
+ "16402": {
+  "x": "Regular moderate exercise helps control blood glucose in GDM, so saying she should not exercise shows a need for more teaching.",
+  "xa": "الرياضة المعتدلة مفيدة لسكر الحمل، فقول \"ما أتمرن\" خطأ."
+ },
+ "16403": {
+  "x": "Routine GDM screening is done at 24–28 weeks, which falls in the late second trimester.",
+  "xa": "فحص سكر الحمل في الثلث الثاني (24–28 أسبوع)."
+ },
+ "16404": {
+  "x": "Screening for gestational diabetes is recommended at 24–28 weeks, so 28 weeks is the correct choice.",
+  "xa": "فحص سكر الحمل بين 24–28 أسبوع."
+ },
+ "16405": {
+  "x": "The diagnostic 75 g oral glucose tolerance test starts with a fasting blood glucose after an overnight fast; fasting values are also key in daily GDM monitoring.",
+  "xa": "فحص سكر الحمل (OGTT) يبدأ بقياس السكر وهي صايمة (Fasting)."
+ },
+ "16406": {
+  "x": "GDM often causes a macrosomic baby, making delivery more difficult with risks such as shoulder dystocia, birth trauma, and cesarean birth.",
+  "xa": "سكر الحمل يجعل الولادة صعبة بسبب كبر حجم الطفل."
+ },
+ "16407": {
+  "x": "Grade 4 (complete/major) placenta previa covers the cervical os, so vaginal delivery would cause severe hemorrhage; cesarean section is required.",
+  "xa": "المشيمة المنزاحة الدرجة الرابعة تتطلب ولادة قيصرية."
+ },
+ "16408": {
+  "q": "Health teaching for a breastfeeding woman with sore nipples?",
+  "o": [
+   "Ensure correct latch and positioning, and apply expressed breast milk to the nipples",
+   "Apply cold compresses and avoid feeding",
+   "Stop breastfeeding",
+   "Clean the nipples with alcohol"
+  ],
+  "a": 0,
+  "x": "Sore nipples are usually caused by poor latch, so correcting position and latch and applying expressed milk to air-dried nipples promotes healing; alcohol dries and cracks the skin and stopping feeding is unnecessary.",
+  "xa": "تشقق الحلمة: تصحيح وضعية الرضاعة (Latch) ودهن الحلمة بحليب الأم."
+ },
+ "16409": {
+  "o": [
+   "Induce labor immediately",
+   "Schedule cesarean section",
+   "Continue routine weekly prenatal visits until labor",
+   "Discharge home without follow-up"
+  ],
+  "x": "A healthy woman at 37 weeks with normal findings needs no intervention; she continues weekly prenatal visits until spontaneous labor.",
+  "xa": "الحامل السليمة في الأسبوع 37 تكمل زياراتها الأسبوعية حتى تجيها الولادة."
+ },
+ "16412": {
+  "x": "Plasma volume rises (about 40–50%) more than red cell mass in pregnancy, diluting the blood and causing physiologic anemia (hemodilution).",
+  "xa": "زيادة حجم البلازما في الحمل تسبب تخفيف الدم (Hemodilution)."
+ },
+ "16414": {
+  "q": "When do we check blood glucose to test for gestational diabetes?",
+  "a": 0,
+  "x": "The diagnostic 75 g oral glucose tolerance test is done after an overnight fast, starting with a fasting blood glucose level.",
+  "xa": "فحص سكر الحمل يكون وهي صايمة (Fasting) ثم بعد شرب الجلوكوز."
+ },
+ "16415": {
+  "x": "An 18-year-old adolescent with a first pregnancy is at highest risk because of physical immaturity, with higher rates of preeclampsia, preterm birth, low birth weight, and inadequate prenatal care.",
+  "xa": "الحامل المراهقة (أقل من 19 سنة) أعلى خطورة للمضاعفات."
+ },
+ "16416": {
+  "x": "Estrogen stimulates proliferation of the endometrium and growth of the breast ductal system, causing breast enlargement in pregnancy.",
+  "xa": "الإستروجين (Estrogen) ينمّي بطانة الرحم ويكبّر الثدي."
+ },
+ "16418": {
+  "x": "Each vaginal exam can introduce bacteria, especially after membranes rupture, so limiting vaginal exams reduces the risk of intrapartum infection.",
+  "xa": "تقليل الفحص المهبلي يقلل العدوى أثناء الولادة."
+ },
+ "16420": {
+  "x": "Signs of placental separation include the uterus rising and becoming firm and globular, lengthening of the cord, and a sudden gush of blood.",
+  "xa": "علامة انفصال المشيمة: الرحم يرتفع ويصير صلب وكروي مع طول الحبل السري."
+ },
+ "16421": {
+  "x": "True labor begins spontaneously with regular contractions that increase in strength and frequency and cause cervical dilation; induced or augmented contractions are not spontaneous labor.",
+  "xa": "الطلق الحقيقي يبدأ تلقائياً بانقباضات منتظمة تفتح عنق الرحم."
+ },
+ "16423": {
+  "q": "Which vessels make up the normal umbilical cord that carries blood between the placenta and the fetus?",
+  "o": [
+   "Two arteries and one vein",
+   "One artery and two veins",
+   "One artery and one vein",
+   "Three arteries"
+  ],
+  "a": 0,
+  "x": "The normal cord has two arteries carrying deoxygenated blood to the placenta and one vein carrying oxygenated blood to the fetus.",
+  "xa": "الحبل السري: شريانين ووريد واحد، والوريد يوصل الدم المؤكسج للجنين."
+ },
+ "16424": {
+  "x": "Contraction frequency is measured from the beginning of one contraction to the beginning of the next.",
+  "xa": "تكرار الطلق يُقاس من بداية انقباضة إلى بداية التي بعدها."
+ },
+ "16425": {
+  "x": "The zygote takes about 3–4 days to travel through the fallopian tube and enter the uterus.",
+  "xa": "البويضة المخصبة تصل الرحم بعد حوالي 3–4 أيام."
+ },
+ "16427": {
+  "x": "In active first-stage labor, contractions usually occur about 3–5 times every 10 minutes; more than 5 in 10 minutes is tachysystole.",
+  "xa": "في المرحلة الأولى النشطة: 3–5 انقباضات كل 10 دقائق."
+ },
+ "16429": {
+  "a": 3,
+  "x": "Implantation of the blastocyst into the endometrium occurs about 7–10 days after fertilization, so 10 days is the best answer; at 3–5 days the zygote is still reaching the uterus.",
+  "xa": "الانغراس يحدث بعد 7–10 أيام من الإخصاب."
+ },
+ "16430": {
+  "x": "A normal pregnancy following the traditional schedule involves roughly 10–14 visits, so 10–12 is the best option.",
+  "xa": "الحمل الطبيعي يحتاج تقريباً 10–14 زيارة."
+ },
+ "16431": {
+  "x": "The traditional schedule (every 4 weeks to 28 weeks, every 2 weeks to 36 weeks, weekly to 40 weeks) gives about 14 visits.",
+  "xa": "حسب الجدول التقليدي حوالي 14 زيارة حمل."
+ },
+ "16432": {
+  "x": "The traditional schedule gives about 14–15 visits, while WHO and Saudi guidance set at least 8 contacts as the minimum.",
+  "xa": "الجدول التقليدي حوالي 14–15 زيارة، وأقل شيء 8 زيارات حسب WHO."
+ },
+ "16433": {
+  "x": "Routine prenatal care for a normal pregnancy involves about 12–14 visits, so 12 is the closest option.",
+  "xa": "زيارات الحمل الروتينية حوالي 12–14 زيارة."
+ },
+ "16434": {
+  "o": [
+   "4",
+   "9",
+   "14",
+   "16"
+  ],
+  "a": 2,
+  "x": "Following the traditional schedule—monthly to 28 weeks, every 2 weeks to 36 weeks, then weekly—a pregnant woman makes about 14 clinic visits.",
+  "xa": "عدد زيارات الحمل حوالي 14 زيارة."
+ },
+ "16435": {
+  "x": "WHO recommends a minimum of 8 antenatal contacts to reduce perinatal deaths and improve the woman's experience of care.",
+  "xa": "منظمة الصحة العالمية (WHO) توصي بـ 8 زيارات على الأقل."
+ },
+ "16436": {
+  "x": "A 40-week pregnancy is divided into three trimesters of about 13 weeks each.",
+  "xa": "كل ثلث من الحمل حوالي 13 أسبوع."
+ },
+ "16437": {
+  "o": [
+   "12",
+   "10",
+   "13",
+   "16"
+  ],
+  "x": "The first trimester runs from conception through the end of week 13.",
+  "xa": "الثلث الأول من الحمل = 13 أسبوع."
+ },
+ "16438": {
+  "a": 1,
+  "x": "Pregnancy raises daily water needs by roughly 300–400 mL above non-pregnant needs; the larger extra (about 700 mL or more) applies to breastfeeding.",
+  "xa": "الحامل تحتاج تقريباً 300–400 مل سوائل زيادة يومياً."
+ },
+ "16440": {
+  "x": "After the immediate recovery period (every 15 minutes in the first hour, every 30 minutes in the second), postpartum assessments are usually done every 4 hours during the first 24 hours.",
+  "xa": "بعد أول ساعتين، تقييم الأم كل 4 ساعات في أول 24 ساعة."
+ },
+ "16441": {
+  "a": 1,
+  "o": [
+   "Once a week",
+   "Twice a month",
+   "Once a month",
+   "Every two months"
+  ],
+  "x": "From 28 to 36 weeks, prenatal visits are scheduled every 2 weeks (twice a month), then weekly until delivery.",
+  "xa": "من الأسبوع 28 إلى 36: زيارة كل أسبوعين."
+ },
+ "16442": {
+  "x": "Postpartum assessment is every 15 minutes in the first hour and every 30 minutes in the second hour after vaginal birth.",
+  "xa": "الساعة الثانية بعد الولادة: تقييم كل 30 دقيقة."
+ }
+}

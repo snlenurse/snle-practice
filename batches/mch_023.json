@@ -1,0 +1,403 @@
+{
+ "16561": {
+  "x": "Abruption (painful, dark bleeding, rigid uterus) and previa (painless bright red bleeding) differ in cause and management, so the nurse must distinguish them; oxytocin and ambulation are unsafe without a diagnosis.",
+  "xa": "انفصال المشيمة (abruption) مؤلم، والمشيمة المنزاحة (previa) نزيف بدون ألم، ولكل منهما علاج مختلف."
+ },
+ "16563": {
+  "x": "In grade IV (complete) placenta previa the placenta covers the internal os, so vaginal birth is impossible and a cesarean section is required.",
+  "xa": "المشيمة المنزاحة الدرجة الرابعة تحتاج ولادة قيصرية (C-section)."
+ },
+ "16564": {
+  "x": "When the placenta completely covers the internal cervical os it is called complete (total) placenta previa; partial covers part of it and marginal only reaches the edge.",
+  "xa": "إذا غطت المشيمة عنق الرحم بالكامل تسمى complete placenta previa."
+ },
+ "16565": {
+  "x": "Placenta previa classically presents with sudden painless bright red vaginal bleeding in the second or third trimester; painful dark bleeding suggests abruption.",
+  "xa": "المشيمة المنزاحة علامتها نزيف أحمر فاتح بدون ألم."
+ },
+ "16566": {
+  "x": "With placenta previa the woman should rest and avoid vaginal exams and intercourse, because any cervical manipulation can trigger heavy bleeding.",
+  "xa": "في المشيمة المنزاحة: راحة وممنوع الفحص المهبلي."
+ },
+ "16567": {
+  "x": "Painless vaginal bleeding is the hallmark of placenta previa; pain, uterine tenderness and a rigid uterus point to abruption.",
+  "xa": "النزيف بدون ألم يدل على placenta previa."
+ },
+ "16572": {
+  "x": "After an abortion at 8 weeks, hemorrhage is the most dangerous early complication, so bleeding is the priority observation before infection or mood.",
+  "xa": "بعد الإجهاض أهم شيء نراقب النزيف (hemorrhage)."
+ },
+ "16573": {
+  "x": "Rubbing a little expressed breast milk on the nipples and letting it air dry soothes and heals soreness; soap dries and cracks the skin.",
+  "xa": "تشقق الحلمة يعالج بدهنها بقليل من حليب الأم وتركها تجف."
+ },
+ "16574": {
+  "x": "Postpartum bleeding while the uterus is firm and contracted means the source is not atony but trauma, most often perineal, vaginal or cervical lacerations.",
+  "xa": "نزيف بعد الولادة مع رحم متماسك يدل على تمزقات (lacerations).",
+  "a": 2,
+  "q": "Postpartum bleeding with a firm uterus suggests:"
+ },
+ "16575": {
+  "x": "A post-term (postmature) baby has dry, cracked, peeling skin, long nails, little vernix and lanugo, and looks thin from placental aging.",
+  "xa": "الطفل بعد موعده جلده جاف ومتشقق وأظافره طويلة وvernix قليل."
+ },
+ "16576": {
+  "x": "After 42 weeks the aging placenta causes insufficiency and the fetus is at risk of meconium aspiration, oligohydramnios and macrosomia.",
+  "xa": "الحمل بعد 42 أسبوع خطر لشفط العقي (meconium aspiration) وقصور المشيمة وكبر حجم الجنين."
+ },
+ "16577": {
+  "x": "Post-term pregnancies need fetal surveillance with NST, biophysical profile and amniotic fluid assessment to detect placental insufficiency early.",
+  "xa": "الحمل المتأخر يحتاج مراقبة بـ NST و BPP وقياس السائل الأمنيوسي."
+ },
+ "16580": {
+  "x": "Most postpartum hemorrhage is due to uterine atony, so the first nursing action is fundal massage to make the uterus contract; oxytocin and fluids follow.",
+  "xa": "أول إجراء في نزيف ما بعد الولادة هو تدليك الرحم (fundal massage).",
+  "q": "A woman presents with heavy vaginal bleeding 18 hours after delivery. What is the first nursing intervention?"
+ },
+ "16584": {
+  "x": "Excessive postpartum bleeding is measured objectively by pad count: saturating one or more pads within an hour indicates hemorrhage.",
+  "xa": "تشبع فوطة أو أكثر خلال ساعة يدل على نزيف زائد."
+ },
+ "16585": {
+  "x": "Continued bleeding with a firm, well-contracted uterus points to genital tract trauma such as a perineal laceration rather than atony.",
+  "xa": "نزيف مع رحم متماسك سببه غالباً تمزق (laceration)."
+ },
+ "16587": {
+  "x": "Uterine atony causes most postpartum bleeding, so the nurse first massages the fundus, then calls the provider and gives ordered uterotonics.",
+  "xa": "أول خطوة في نزيف ما بعد الولادة تدليك الرحم."
+ },
+ "16588": {
+  "x": "Afterpains are uterine contractions that help the uterus return to its normal size (involution) and limit bleeding, so they are a normal finding.",
+  "xa": "انقباضات الرحم بعد الولادة طبيعية وتساعد على رجوع الرحم (involution)."
+ },
+ "16589": {
+  "x": "Umbilical cord care is to keep the stump clean and dry and let it fall off naturally; covering or immersing it delays healing and invites infection.",
+  "xa": "العناية بالسرة: نظيفة وجافة."
+ },
+ "16591": {
+  "x": "Lochia rubra normally lasts about 3 days; if it persists it suggests subinvolution, retained fragments, infection or hemorrhage.",
+  "xa": "استمرار lochia rubra أكثر من المعتاد يدل على عدوى أو نزيف."
+ },
+ "16592": {
+  "x": "Breast pain from engorgement is relieved best by emptying the breasts frequently through feeding or expressing; stopping breastfeeding worsens it.",
+  "xa": "ألم الثدي من الاحتقان يخف بتفريغ الثدي باستمرار."
+ },
+ "16593": {
+  "x": "In mastitis the mother keeps feeding, starting on the unaffected (right) breast to trigger let-down; antibiotics must be completed fully, not stopped when soreness ends, and the left breast must still be emptied.",
+  "xa": "في التهاب الثدي تبدأ الرضاعة بالثدي السليم، ولازم تكمل المضاد الحيوي كامل.",
+  "a": 1
+ },
+ "16595": {
+  "x": "Lochia rubra that persists beyond the first few days may signal hemorrhage or retained tissue and must be reported; decreasing lochia and afterpains while breastfeeding are normal.",
+  "xa": "استمرار lochia rubra لازم تبلغ عنه فوراً."
+ },
+ "16596": {
+  "x": "Restlessness, clammy skin and thirst are early signs of hypovolemic shock, so the nurse first checks vital signs to assess the situation before acting further.",
+  "xa": "التململ والعرق البارد والعطش علامات صدمة، أول شيء نقيس العلامات الحيوية."
+ },
+ "16598": {
+  "x": "A woman who had postpartum hemorrhage is anemic and often had manual interventions, so she is at higher risk of infection; she should be taught the warning signs of endometritis (fever, foul lochia, uterine tenderness).",
+  "xa": "بعد النزيف تزيد خطورة العدوى، فنعلمها علامات endometritis.",
+  "a": 1
+ },
+ "16600": {
+  "x": "Massive bleeding with a firm fundus means the uterus is contracting well, so the likely cause is a laceration of the birth canal.",
+  "xa": "نزيف شديد مع رحم متماسك سببه تمزق (laceration)."
+ },
+ "16602": {
+  "x": "Key nursing care in preeclampsia is close monitoring of blood pressure and daily weight to detect worsening disease; strict bed rest is no longer routine.",
+  "xa": "في preeclampsia نراقب الضغط والوزن يومياً."
+ },
+ "16603": {
+  "x": "Preeclampsia is defined as new hypertension after 20 weeks with proteinuria (or organ dysfunction); edema alone is not diagnostic.",
+  "xa": "تسمم الحمل = ضغط مرتفع + بروتين في البول (proteinuria)."
+ },
+ "16604": {
+  "x": "Preeclampsia presents with BP of 140/90 or higher, proteinuria and often edema after 20 weeks of gestation.",
+  "xa": "أعراض تسمم الحمل: ضغط ≥140/90 وبروتين في البول وتورم."
+ },
+ "16605": {
+  "x": "Severe headache, visual disturbances and epigastric/upper abdominal pain signal severe preeclampsia or impending eclampsia and must be reported immediately.",
+  "xa": "الصداع الشديد وتشوش الرؤية وألم أعلى البطن علامات خطر في preeclampsia."
+ },
+ "16607": {
+  "x": "Pregnancy-induced hypertension/preeclampsia shows BP of 140/90 or more, proteinuria, edema and sometimes headache.",
+  "xa": "PIH: ضغط مرتفع وبروتين وتورم وصداع."
+ },
+ "16609": {
+  "x": "The most serious progression of hypertension in pregnancy is eclampsia, the onset of seizures in a preeclamptic woman.",
+  "xa": "أخطر مضاعفات ضغط الحمل هو eclampsia (تشنجات)."
+ },
+ "16610": {
+  "x": "Bleeding with pain at 15 weeks could be threatened, inevitable, incomplete or missed abortion; the type is determined by ultrasound and cervical findings.",
+  "xa": "نوع الإجهاض يتحدد حسب نتيجة السونار وحالة عنق الرحم."
+ },
+ "16611": {
+  "x": "High blood pressure first appearing after 20 weeks without proteinuria or other signs is gestational hypertension.",
+  "xa": "ضغط مرتفع بعد 20 أسبوع بدون بروتين = gestational hypertension."
+ },
+ "16612": {
+  "x": "The nurse responds with a supportive, non-judgmental attitude, listening to the woman's concerns before giving information or referral.",
+  "xa": "الممرضة تدعم المريضة وتسمع لها بدون حكم."
+ },
+ "16613": {
+  "x": "Ultrasound is the safe, non-invasive way to assess fetal sex, growth and wellbeing at 32 weeks; amniocentesis is invasive and not used for this.",
+  "xa": "السونار (ultrasound) آمن لمعرفة جنس الجنين وصحته."
+ },
+ "16614": {
+  "x": "At 37 weeks with no complications the pregnancy is term and should be followed with routine monitoring awaiting spontaneous labor; induction is not indicated.",
+  "xa": "في 37 أسبوع والحالة طبيعية نكمل المتابعة لين الولادة الطبيعية."
+ },
+ "16615": {
+  "x": "Vaginal bleeding at 32 weeks needs rest and evaluation to preserve the pregnancy; induction, oxytocin and ambulation could worsen bleeding.",
+  "xa": "نزيف في 32 أسبوع: راحة تامة وتقييم.",
+  "q": "A pregnant woman at 32 weeks presents with mild pain and vaginal bleeding. What is the most appropriate nursing advice?"
+ },
+ "16618": {
+  "x": "On flights pregnant women should walk and stretch about every hour to promote venous return and prevent DVT; the seat belt is worn low under the abdomen for safety, not for circulation.",
+  "xa": "في السفر بالطائرة الحامل تمشي كل ساعة لتمنع الجلطات (DVT).",
+  "a": 3
+ },
+ "16619": {
+  "x": "At 36 weeks the fundus reaches its highest point at the xiphoid process; it is at the umbilicus around 20 weeks.",
+  "xa": "في 36 أسبوع قاع الرحم عند xiphoid process."
+ },
+ "16622": {
+  "x": "Left lateral positioning moves the uterus off the vena cava and aorta, improving venous return, cardiac output and placental/fetal perfusion.",
+  "xa": "وضعية الجنب الأيسر تحسن تروية الرحم والجنين (perfusion)."
+ },
+ "16623": {
+  "x": "A leg cramp is relieved immediately by stretching the calf: extend the knee and dorsiflex the foot.",
+  "xa": "تشنج الساق يخف بشد العضلة (stretch) وثني القدم للأعلى."
+ },
+ "16624": {
+  "x": "Severe anemia (Hb 5 g/dL) reduces oxygen delivery to the uterus and fetus and is linked to preterm labor and low birth weight.",
+  "xa": "فقر الدم الشديد في الحمل يزيد خطر الولادة المبكرة (preterm labor).",
+  "a": 2,
+  "o": [
+   "Hypertension",
+   "Infection",
+   "Preterm labor",
+   "Gestational diabetes"
+  ],
+  "q": "A pregnant mother has hemoglobin of 5 g/dL. She is at risk for:"
+ },
+ "16628": {
+  "x": "After bleeding in early pregnancy the main priority is continued assessment for hemorrhage, as it can quickly cause shock.",
+  "xa": "بعد النزيف في بداية الحمل الأولوية مراقبة النزيف."
+ },
+ "16629": {
+  "x": "Active genital herpes near term can infect the newborn during vaginal birth, so a cesarean is planned and intercourse avoided to prevent transmission.",
+  "xa": "الهربس عند الحامل: ولادة قيصرية لحماية الطفل."
+ },
+ "16630": {
+  "x": "Hypertension with proteinuria after 20 weeks is preeclampsia; gestational hypertension has no proteinuria and eclampsia requires seizures.",
+  "xa": "ضغط مرتفع + بروتين في البول = preeclampsia.",
+  "o": [
+   "Gestational hypertension",
+   "Preeclampsia",
+   "Eclampsia",
+   "HELLP syndrome"
+  ]
+ },
+ "16631": {
+  "x": "Elevated BP in pregnancy with normal labs (no proteinuria or organ involvement) is classified as gestational hypertension.",
+  "xa": "ضغط مرتفع مع تحاليل طبيعية = gestational hypertension.",
+  "o": [
+   "Preeclampsia",
+   "Eclampsia",
+   "Gestational hypertension",
+   "Chronic hypertension"
+  ]
+ },
+ "16634": {
+  "x": "Magnesium sulfate is given in preeclampsia mainly as an anticonvulsant to prevent eclamptic seizures, not to lower BP or reduce edema.",
+  "xa": "المغنيسيوم سلفات يعطى لمنع التشنجات (seizures).",
+  "o": [
+   "To reduce blood pressure",
+   "To prevent seizures",
+   "To reduce edema",
+   "To improve kidney function"
+  ]
+ },
+ "16636": {
+  "x": "Heartburn in pregnancy is reduced by staying upright after meals, eating small frequent meals and avoiding spicy foods.",
+  "xa": "الحموضة في الحمل: لا تستلقي بعد الأكل."
+ },
+ "16638": {
+  "x": "Bleeding with abdominal pain/cramping at 15 weeks suggests an inevitable abortion, especially with cervical dilation; threatened abortion usually has bleeding with minimal pain and a closed os.",
+  "xa": "نزيف مع ألم في الحمل المبكر يدل على inevitable abortion."
+ },
+ "16639": {
+  "x": "New hypertension at 34 weeks is pregnancy-induced hypertension (PIH).",
+  "xa": "ضغط مرتفع في الحمل بعد 20 أسبوع = PIH."
+ },
+ "16640": {
+  "x": "Late pregnancy bleeding with abdominal pain and a tense uterus is typical of placental abruption; previa is painless.",
+  "xa": "نزيف مع ألم في آخر الحمل = انفصال المشيمة (abruption)."
+ },
+ "16642": {
+  "x": "Dizziness while lying supine is supine hypotensive syndrome from uterine compression of the vena cava; turning her on her side relieves it.",
+  "xa": "الدوخة وهي مستلقية على ظهرها: نقلبها على جنبها."
+ },
+ "16643": {
+  "x": "RR under 12 and absent reflexes indicate magnesium toxicity, so the infusion is stopped and calcium gluconate (the antidote) is given.",
+  "xa": "علامات تسمم المغنيسيوم: نوقف المحلول ونعطي calcium gluconate.",
+  "o": [
+   "Continue monitoring closely",
+   "Stop magnesium sulfate and give calcium gluconate",
+   "Notify the physician and increase IV fluids",
+   "Lower the bed and give oxygen"
+  ]
+ },
+ "16645": {
+  "x": "Dizziness and visual disturbances such as double vision may signal severe preeclampsia, so she must come to the emergency department immediately.",
+  "xa": "الدوخة وزغللة النظر عند الحامل: تجي الطوارئ فوراً.",
+  "o": [
+   "Schedule a routine appointment",
+   "Give dietary advice",
+   "Come to the emergency department immediately",
+   "Rest and call back tomorrow"
+  ]
+ },
+ "16648": {
+  "x": "Remaining upright after eating keeps stomach acid from refluxing through the relaxed sphincter; lying down and large meals make heartburn worse.",
+  "xa": "الحموضة: لا تستلقي بعد الأكل وكلي وجبات صغيرة.",
+  "o": [
+   "Avoid lying down after eating",
+   "Drink lots of water with meals",
+   "Lie down after eating",
+   "Eat large meals"
+  ]
+ },
+ "16649": {
+  "x": "Small, spaced meals and staying upright after eating reduce heartburn in pregnancy; coffee, spicy food and large meals worsen it.",
+  "xa": "الحموضة في الحمل: وجبات صغيرة ولا تستلقي بعد الأكل."
+ },
+ "16650": {
+  "x": "With bleeding in pregnancy the nurse first checks vital signs to detect shock; a vaginal exam is avoided until placenta previa is ruled out.",
+  "xa": "أول شيء مع نزيف الحامل نقيس العلامات الحيوية، وممنوع الفحص المهبلي.",
+  "a": 3,
+  "o": [
+   "Vaginal examination",
+   "Admit her",
+   "Give oxytocin",
+   "Check vital signs"
+  ]
+ },
+ "16651": {
+  "x": "Magnesium sulfate is the drug of choice to prevent and treat eclamptic seizures.",
+  "xa": "المغنيسيوم سلفات لعلاج ومنع تشنجات eclampsia."
+ },
+ "16652": {
+  "x": "Vaginal exams in labor should be limited to what is needed to assess progress, because each exam increases infection risk.",
+  "xa": "الفحص المهبلي أثناء الولادة يكون محدود لتقليل العدوى."
+ },
+ "16654": {
+  "x": "Progressive cervical dilation and effacement is the definitive sign of true labor; contractions and pain also occur in false labor.",
+  "xa": "أهم علامة للولادة الحقيقية تغير عنق الرحم (dilation و effacement).",
+  "o": [
+   "Head engagement",
+   "Cervical dilation and effacement",
+   "Contractions",
+   "Pain intensity"
+  ]
+ },
+ "16655": {
+  "x": "Left lateral position relieves aortocaval compression, improving blood flow to the uterus and fetus.",
+  "xa": "وضعية الجنب الأيسر تحسن تروية الرحم والجنين."
+ },
+ "16657": {
+  "x": "Unpasteurized milk can carry Listeria, which can cause miscarriage, stillbirth or neonatal infection, so pregnant women must avoid it.",
+  "xa": "الحامل تتجنب الحليب غير المبستر بسبب Listeria."
+ },
+ "16658": {
+  "x": "Losses before 20 weeks do not count as births, so a woman with three miscarriages has never given birth past 20 weeks and is nullipara (and a multigravida).",
+  "xa": "الإجهاض قبل 20 أسبوع ما ينحسب ولادة، فهي nullipara."
+ },
+ "16659": {
+  "x": "When traveling, pregnant women should walk and change position frequently to prevent venous stasis and DVT; sitting still increases clot risk.",
+  "xa": "الحامل في السفر تمشي كثير عشان تمنع الجلطات.",
+  "a": 3
+ },
+ "16662": {
+  "x": "Progesterone relaxes the lower esophageal sphincter and slows gastric emptying, allowing acid reflux and heartburn in pregnancy.",
+  "xa": "البروجسترون يرخي العضلة العاصرة (LES) فيسبب حموضة."
+ },
+ "16663": {
+  "x": "Active genital herpes at delivery requires a cesarean section to prevent neonatal herpes transmission through the birth canal.",
+  "xa": "هربس نشط وقت الولادة = ولادة قيصرية."
+ },
+ "16665": {
+  "x": "Leg cramps are relieved by extending the knee and dorsiflexing the foot to stretch the calf muscle; increasing calcium intake helps prevent recurrence.",
+  "xa": "تشنج الساق: نمد الركبة ونرفع القدم للأعلى."
+ },
+ "16666": {
+  "x": "With maternal pneumonia the fetal bradycardia is caused by maternal hypoxemia, so giving oxygen by mask directly treats the cause; repositioning is supportive.",
+  "xa": "التهاب رئوي مع بطء نبض الجنين: نعطي أكسجين لأن السبب نقص أكسجين الأم.",
+  "a": 3
+ },
+ "16671": {
+  "x": "Rising prostaglandin levels stimulate uterine contractions and cervical ripening and can trigger premature labor; progesterone maintains pregnancy.",
+  "xa": "زيادة البروستاجلاندين (prostaglandin) تسبب ولادة مبكرة."
+ },
+ "16672": {
+  "x": "Sickle cell disease can be diagnosed prenatally by DNA testing of fetal cells from amniocentesis (or chorionic villus sampling).",
+  "xa": "تشخيص الأنيميا المنجلية قبل الولادة بفحص السائل الأمنيوسي (amniocentesis)."
+ },
+ "16673": {
+  "x": "Abdominal trauma such as a car accident can shear the placenta from the uterine wall, so bleeding afterwards suggests abruptio placentae.",
+  "xa": "نزيف بعد حادث سيارة يدل على انفصال المشيمة (abruptio placentae).",
+  "a": 0
+ },
+ "16675": {
+  "x": "Seizures in a woman with hypertension and proteinuria (preeclampsia) define eclampsia.",
+  "xa": "ضغط مرتفع + بروتين + تشنجات = eclampsia.",
+  "o": [
+   "Preeclampsia",
+   "Gestational hypertension",
+   "Eclampsia",
+   "HELLP syndrome"
+  ]
+ },
+ "16676": {
+  "x": "Starting the feed on the less painful (right) breast triggers the let-down reflex so the engorged left breast then empties more easily; the mother should keep emptying both breasts, and antibiotics are not needed for engorgement.",
+  "xa": "تبدأ الرضاعة بالثدي الأقل ألماً ليبدأ نزول الحليب، وتستمر تفرغ الثديين."
+ },
+ "16677": {
+  "x": "Breast milk lasts only about 4 hours at room temperature and must otherwise be refrigerated or frozen, so this statement needs clarification; the other statements are correct.",
+  "xa": "حليب الأم يبقى بس حوالي 4 ساعات في حرارة الغرفة، بعدها لازم ثلاجة."
+ },
+ "16678": {
+  "x": "Painless vaginal bleeding suggests placenta previa, which can cause sudden massive hemorrhage, so it takes priority in the OB emergency room.",
+  "xa": "النزيف بدون ألم (placenta previa) أولوية في طوارئ النساء."
+ },
+ "16679": {
+  "x": "Prolonged labor exhausts the uterine muscle, which then contracts poorly after birth, increasing the risk of uterine atony and postpartum hemorrhage.",
+  "xa": "الولادة الطويلة تزيد خطر ارتخاء الرحم (uterine atony)."
+ },
+ "16680": {
+  "x": "In early latent labor (3 cm, station -2) non-pharmacologic measures such as walking are preferred; they ease pain and help descent.",
+  "xa": "في بداية الولادة (3 سم) المشي يساعد ويخفف الألم."
+ },
+ "16682": {
+  "x": "Magnesium toxicity is detected early by loss of deep tendon reflexes, so the patellar (knee-jerk) reflex is checked regularly.",
+  "xa": "مع المغنيسيوم نفحص منعكس الركبة (patellar reflex).",
+  "o": [
+   "Patellar reflex",
+   "Biceps reflex",
+   "Triceps reflex",
+   "Achilles reflex"
+  ],
+  "q": "A patient is taking magnesium sulfate for preeclampsia. Which reflex should the nurse check?"
+ },
+ "16683": {
+  "x": "A pudendal block numbs the pudendal nerve, anesthetizing the perineum, vulva and lower vagina for birth or episiotomy repair; it does not relieve uterine contraction pain.",
+  "xa": "pudendal block يخدر منطقة العجان (perineum)."
+ },
+ "16686": {
+  "x": "After a miscarriage the greatest immediate risk is bleeding from retained tissue or poor uterine contraction, so the nurse watches for hemorrhage.",
+  "xa": "بعد الإجهاض نراقب علامات النزيف (hemorrhage).",
+  "q": "A patient who has just had a miscarriage at 8 weeks of gestation is admitted to hospital. In caring for this patient, the nurse should be alert for signs of:"
+ }
+}

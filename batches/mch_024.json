@@ -1,0 +1,428 @@
+{
+ "16687": {
+  "q": "The best dietary advice a nurse can give to a woman diagnosed with mild pregnancy-induced hypertension is to:",
+  "x": "Women with mild PIH need a well-balanced diet with adequate protein and normal salt; strict salt or fluid restriction can reduce blood volume and placental perfusion.",
+  "xa": "مريضة ضغط الحمل الخفيف تحتاج غذاء متوازن (well-balanced diet) بدون تقييد شديد للملح أو السوائل."
+ },
+ "16691": {
+  "x": "The traditional prenatal schedule (monthly to 28 weeks, every 2 weeks to 36 weeks, then weekly) gives about 12–14 visits in a normal pregnancy.",
+  "xa": "عدد زيارات متابعة الحمل التقليدي تقريباً 12–14 زيارة."
+ },
+ "16692": {
+  "q": "Abnormal (exaggerated) reflexes in a client with preeclampsia — is this a sign of eclampsia?",
+  "x": "Hyperreflexia and clonus show CNS irritability in severe preeclampsia and warn of impending eclampsia (seizures), so the answer is yes.",
+  "xa": "زيادة المنعكسات (hyperreflexia) علامة خطر تدل على قرب حدوث تشنجات الإرجاج (eclampsia)."
+ },
+ "16693": {
+  "x": "RhoGAM must be given within 72 hours after birth of an Rh-positive baby or any sensitizing event (abortion, amniocentesis, trauma) to prevent maternal antibody formation.",
+  "xa": "يُعطى RhoGAM خلال 72 ساعة بعد الولادة أو التعرض لدم الجنين."
+ },
+ "16694": {
+  "x": "An Rh-negative mother of an Rh-positive newborn should receive Rho(D) immune globulin within 72 hours of delivery to prevent sensitization.",
+  "xa": "الأم سالبة العامل الريسوسي تأخذ RhoGAM خلال 72 ساعة من الولادة."
+ },
+ "16695": {
+  "x": "RhoGAM is given routinely at 28 weeks to Rh-negative unsensitized mothers and again within 72 hours postpartum if the newborn is Rh-positive.",
+  "xa": "RhoGAM يُعطى في الأسبوع 28 ثم خلال 72 ساعة بعد الولادة إذا كان الطفل Rh موجب."
+ },
+ "16696": {
+  "x": "RhoGAM is for an Rh-negative mother carrying an Rh-positive fetus, to stop her forming anti-D antibodies that could harm future pregnancies.",
+  "xa": "RhoGAM يُعطى للأم Rh سالب وجنينها Rh موجب."
+ },
+ "16698": {
+  "q": "Which electrolyte is present in the highest concentration in Ringer's lactate?",
+  "x": "Ringer's lactate contains about 130 mEq/L sodium, more than chloride (~109), potassium (4) or calcium (3).",
+  "xa": "أعلى إلكتروليت في محلول رينجر لاكتات هو الصوديوم (Sodium)."
+ },
+ "16699": {
+  "q": "Ringer's lactate is classified as which type of IV fluid?",
+  "x": "Ringer's lactate is an isotonic crystalloid with osmolality close to plasma, used for fluid replacement; it is not a colloid.",
+  "xa": "رينجر لاكتات محلول متساوي التوتر (isotonic)."
+ },
+ "16700": {
+  "q": "Ringer's lactate (RL) is a(n):",
+  "x": "RL is an isotonic crystalloid solution that stays in the extracellular space and replaces fluid and electrolytes.",
+  "xa": "رينجر لاكتات (RL) محلول isotonic."
+ },
+ "16701": {
+  "o": [
+   "Excessive (too frequent) uterine contractions",
+   "Maternal fever",
+   "Polyuria",
+   "Hyperglycemia"
+  ],
+  "x": "Each contraction briefly cuts blood flow to the placenta; when contractions are too frequent or prolonged the fetus cannot recover between them and becomes hypoxic.",
+  "xa": "الانقباضات الرحمية الزائدة تقلل وصول الدم والأكسجين للجنين وتسبب نقص الأكسجة (hypoxia)."
+ },
+ "16704": {
+  "q": "Ruptured ectopic pregnancy (fallopian tube): what is the priority concern?",
+  "x": "A ruptured tubal pregnancy causes internal hemorrhage that can quickly lead to hypovolemic shock, so bleeding is the priority over pain or fertility.",
+  "xa": "أهم خطر في الحمل خارج الرحم المنفجر هو النزيف الداخلي والصدمة."
+ },
+ "16705": {
+  "x": "Routine glucose challenge screening for gestational diabetes is done at 24–28 weeks, when placental insulin resistance increases.",
+  "xa": "فحص سكري الحمل يتم بين الأسبوع 24–28."
+ },
+ "16706": {
+  "q": "On the second day after delivery, what is the color/type of lochia?",
+  "o": [
+   "Lochia rubra",
+   "Lochia serosa",
+   "Lochia alba",
+   "No lochia"
+  ],
+  "x": "Lochia rubra (dark red) is seen from day 1 to 3; serosa (pink-brown) follows from about day 4 to 10, and alba (yellow-white) after that.",
+  "xa": "في اليوم الثاني بعد الولادة يكون الإفراز أحمر (lochia rubra) من اليوم 1–3."
+ },
+ "16707": {
+  "x": "The second stage of labor starts at full (10 cm) cervical dilation and ends with delivery of the baby.",
+  "xa": "المرحلة الثانية من الولادة: من الاتساع الكامل حتى خروج الطفل."
+ },
+ "16709": {
+  "x": "For women at risk of preterm labor, intercourse is avoided in the third trimester because prostaglandins in semen and orgasm-induced oxytocin can stimulate contractions.",
+  "xa": "تُمنع العلاقة الزوجية في الثلث الأخير لمن عندها خطر ولادة مبكرة لأنها تحفز الانقباضات."
+ },
+ "16711": {
+  "x": "Signs of placental separation are the uterus rising and becoming globular, lengthening of the cord, and a sudden gush of blood.",
+  "xa": "من علامات انفصال المشيمة ارتفاع قاع الرحم وصار كروي، وطول الحبل السري، وتدفق دم مفاجئ."
+ },
+ "16713": {
+  "q": "A 28-year-old primigravida at 16 weeks has dark brown vaginal discharge and a declining pregnancy test. What is the most likely type of spontaneous abortion?",
+  "o": [
+   "Missed",
+   "Threatened",
+   "Incomplete",
+   "Inevitable"
+  ],
+  "x": "Dark brown discharge with falling hCG and a closed cervix suggests the fetus has died but has been retained, i.e., missed abortion; threatened abortion has a viable fetus.",
+  "xa": "نزول إفرازات بنية مع انخفاض هرمون الحمل يدل على إجهاض فائت (missed abortion)."
+ },
+ "16714": {
+  "q": "During the third stage of labor, which finding indicates that the placenta has separated?",
+  "x": "When the placenta separates, the uterus contracts into a firm globular shape and rises in the abdomen, with cord lengthening and a gush of blood.",
+  "xa": "علامة انفصال المشيمة: الرحم يصير صلب ويرتفع للأعلى."
+ },
+ "16715": {
+  "q": "Pulmonary surfactant production in the fetus is considered mature at:",
+  "x": "Surfactant appears around 24 weeks but is adequate for normal breathing by about 35–36 weeks (L/S ratio ≥ 2:1).",
+  "xa": "نضج مادة السيرفاكتانت (surfactant) في رئة الجنين يكون عند 35–36 أسبوع."
+ },
+ "16716": {
+  "x": "Surfactant levels are usually adequate for lung function by about 34–36 weeks; earlier babies are at risk of respiratory distress syndrome.",
+  "xa": "السيرفاكتانت يكون كافي تقريباً عند الأسبوع 34."
+ },
+ "16718": {
+  "x": "Fetal surfactant production is considered complete/mature at about 35–36 weeks of gestation.",
+  "xa": "اكتمال إنتاج السيرفاكتانت عند 35–36 أسبوع."
+ },
+ "16719": {
+  "x": "Surfactant reaches functional maturity around 34–36 weeks, reducing the risk of respiratory distress syndrome after birth.",
+  "xa": "نضج السيرفاكتانت تقريباً عند الأسبوع 34."
+ },
+ "16720": {
+  "x": "Placental abruption typically presents with sudden severe abdominal pain, a rigid board-like uterus and dark bleeding; painless bright bleeding suggests placenta previa.",
+  "xa": "انفصال المشيمة المبكر (abruption): ألم شديد مع بطن متصلب."
+ },
+ "16721": {
+  "x": "Ectopic pregnancy classically causes one-sided lower abdominal pain with vaginal bleeding after a missed period; rupture can cause shock.",
+  "xa": "أعراض الحمل خارج الرحم: ألم شديد في البطن ونزيف مهبلي."
+ },
+ "16722": {
+  "x": "Cord lengthening and a sudden gush of dark blood shortly after birth are normal signs that the placenta has separated from the uterine wall.",
+  "xa": "طول الحبل السري مع تدفق دم مفاجئ يعني انفصال طبيعي للمشيمة."
+ },
+ "16723": {
+  "q": "Which of the 4 T's (Tone, Trauma, Tissue, Thrombin) is the most common cause of postpartum hemorrhage?",
+  "x": "Uterine atony (Tone) causes about 70–80% of postpartum hemorrhage, far more than trauma, retained tissue or clotting disorders.",
+  "xa": "أشهر سبب لنزيف ما بعد الولادة هو ارتخاء الرحم (uterine atony)."
+ },
+ "16724": {
+  "x": "Of the choices, the active phase of the first stage corresponds to roughly 4/5–7 cm of dilation, between the latent phase and transition (8–10 cm).",
+  "xa": "المرحلة النشطة (active phase) تقريباً من 5 إلى 7 سم."
+ },
+ "16725": {
+  "x": "The first stage of labor has latent, active and transition phases, so the active phase belongs to the first stage.",
+  "xa": "المرحلة النشطة جزء من المرحلة الأولى للولادة."
+ },
+ "16726": {
+  "x": "A float medical-surgical nurse should get a stable, predictable patient such as a woman after normal delivery; oxytocin infusions, preeclampsia and fetal monitoring need experienced L&D nurses, and UAP cannot assess FHR.",
+  "xa": "الممرضة المنقولة من قسم آخر تُعطى المريضة المستقرة مثل الولادة الطبيعية."
+ },
+ "16728": {
+  "x": "The first 1–4 hours after delivery of the placenta is the fourth stage of labor, when hemorrhage risk is highest and close monitoring is needed.",
+  "xa": "الساعة الأولى بعد الولادة تسمى المرحلة الرابعة (fourth stage)."
+ },
+ "16729": {
+  "x": "Between about 18 and 36 weeks, fundal height in centimeters roughly equals weeks of gestation, so 20 cm ≈ 20 weeks.",
+  "xa": "ارتفاع قاع الرحم بالسنتيمتر يساوي تقريباً عدد أسابيع الحمل: 20 سم = 20 أسبوع."
+ },
+ "16732": {
+  "x": "Placenta percreta is the deepest form of abnormal invasion, going through the whole uterine wall into nearby organs such as the bladder; increta stops in the myometrium.",
+  "xa": "المشيمة التي تخترق جدار الرحم وتصل للأعضاء المجاورة تسمى placenta percreta."
+ },
+ "16733": {
+  "x": "Postpartum hemorrhage is the leading cause of maternal death related to childbirth worldwide.",
+  "xa": "أهم سبب لوفاة الأم أثناء الولادة هو نزيف ما بعد الولادة (PPH)."
+ },
+ "16734": {
+  "x": "Threatened abortion (bleeding with closed cervix and viable fetus) is managed conservatively with rest, pelvic rest and monitoring; D&C and oxytocin would end the pregnancy.",
+  "xa": "علاج الإجهاض المنذر (threatened abortion) هو الراحة والمتابعة."
+ },
+ "16738": {
+  "x": "Left lateral positioning takes the uterus off the inferior vena cava and aorta, improving venous return, cardiac output and placental blood flow.",
+  "xa": "النوم على الجنب الأيسر يحسن تدفق الدم للمشيمة."
+ },
+ "16740": {
+  "q": "The nurse is caring for a postpartum mother who has DVT. What is the most appropriate action?",
+  "a": 3,
+  "x": "The main treatment of DVT is prescribed anticoagulation (heparin then warfarin) to stop clot extension and prevent pulmonary embolism; ambulation and massage are avoided initially and elevation is only supportive.",
+  "xa": "علاج جلطة الساق (DVT) الأساسي هو إعطاء مضادات التخثر (anticoagulant) حسب الوصفة."
+ },
+ "16742": {
+  "x": "Too-frequent contractions shorten the rest periods when the placenta refills with oxygenated blood, leading to fetal hypoxia.",
+  "xa": "الانقباضات المتكررة جداً تسبب نقص أكسجين الجنين."
+ },
+ "16743": {
+  "x": "The umbilical cord has two arteries carrying deoxygenated blood to the placenta and one vein carrying oxygenated blood to the fetus (AVA).",
+  "xa": "الحبل السري فيه شريانين ووريد واحد (AVA)."
+ },
+ "16744": {
+  "x": "A baseline within 110–160 bpm with moderate variability is a reassuring (Category I) tracing.",
+  "xa": "نبض جنين 110–160 مع تغيّر متوسط يعتبر مطمئن (reassuring)."
+ },
+ "16745": {
+  "q": "The nurse is performing a prenatal examination on a client in the third trimester, including Leopold maneuvers. What information should the nurse be able to determine after the first maneuver?",
+  "x": "The first Leopold maneuver palpates the fundus to identify which fetal part (head or buttocks) lies there, revealing fetal lie and presentation.",
+  "xa": "مناورة ليوبولد الأولى تحدد وضع الجنين ونوع المجيء (lie and presentation)."
+ },
+ "16746": {
+  "q": "The nurse is caring for a client with complete placenta previa. What is the priority nursing action?",
+  "x": "In placenta previa a vaginal exam can cause massive hemorrhage, so the nurse avoids any vaginal examination and monitors fetal heart rate and bleeding.",
+  "xa": "في المشيمة المنزاحة (placenta previa) يُمنع الفحص المهبلي ونراقب نبض الجنين."
+ },
+ "16747": {
+  "o": [
+   "They are regular and increase gradually",
+   "They are felt mainly in the abdomen (front)",
+   "They start at the back and radiate to the abdomen",
+   "They become more intense during walking"
+  ],
+  "x": "Pre-labor (Braxton Hicks) contractions are irregular, felt mainly in the front of the abdomen and ease with walking; true labor contractions are regular, start in the back and intensify.",
+  "xa": "انقباضات الولادة الكاذبة (Braxton Hicks) تُحس في البطن من الأمام وغير منتظمة."
+ },
+ "16748": {
+  "x": "Bleeding is the most dangerous labor complication, so the woman must know to report any heavy bleeding immediately.",
+  "xa": "أهم شي تركز عليه الممرضة هو النزيف (bleeding)."
+ },
+ "16749": {
+  "x": "Oxytocin is made in the hypothalamus and stored and released by the posterior pituitary.",
+  "xa": "هرمون الأوكسيتوسين يُفرز من الغدة النخامية الخلفية (posterior pituitary)."
+ },
+ "16750": {
+  "q": "The nurse provides instructions to a malnourished pregnant client regarding iron supplementation. Which client statement indicates an understanding of the instructions?",
+  "o": [
+   "Iron supplements will give me diarrhea",
+   "Meat does not provide iron and should be avoided",
+   "The iron is best absorbed if taken on an empty stomach",
+   "On the days that I eat green leafy vegetables or calf liver, I can omit taking the iron supplement"
+  ],
+  "x": "Iron is absorbed best on an empty stomach (ideally with vitamin C); it usually causes constipation, meat is a good iron source, and supplements should not be skipped.",
+  "xa": "الحديد يُمتص أفضل على معدة فاضية (empty stomach)."
+ },
+ "16754": {
+  "q": "The fetal occiput is toward the mother's sacrum (occiput posterior). Which complaint is the mother most likely to have?",
+  "x": "In occiput posterior position the fetal head presses on the sacrum, causing severe back pain (back labor).",
+  "xa": "وضع رأس الجنين الخلفي (occiput posterior) يسبب ألم شديد في الظهر."
+ },
+ "16755": {
+  "q": "A client 3 weeks postpartum reports fatigue and appears pale. Which lab result should the nurse prioritize checking?",
+  "o": [
+   "Blood glucose",
+   "Hemoglobin",
+   "WBC count",
+   "Electrolytes"
+  ],
+  "x": "Fatigue and pallor after birth suggest postpartum anemia from blood loss, so hemoglobin is the priority lab.",
+  "xa": "تعب وشحوب بعد الولادة يدل على فقر الدم (anemia)، فنفحص الهيموجلوبين."
+ },
+ "16756": {
+  "q": "The placenta is 5 cm from the internal cervical os. This is classified as:",
+  "o": [
+   "Complete placenta previa",
+   "Partial placenta previa",
+   "Marginal placenta previa",
+   "Normal placental location (not a previa)"
+  ],
+  "a": 3,
+  "x": "Placenta previa (including low-lying) requires the placental edge to cover or lie within 2 cm of the internal os; an edge 5 cm away is a normal implantation.",
+  "xa": "إذا كانت المشيمة تبعد 5 سم عن عنق الرحم فهي طبيعية، لأن المنزاحة تكون أقل من 2 سم."
+ },
+ "16757": {
+  "a": 0,
+  "x": "The placenta secretes progesterone (plus hCG, estrogen and hPL) to maintain pregnancy; GnRH comes from the hypothalamus and LH/FSH from the anterior pituitary.",
+  "xa": "المشيمة تفرز هرمون البروجسترون (progesterone)."
+ },
+ "16759": {
+  "q": "A pregnant woman is admitted for observation of possible preterm labor. What is the most appropriate initial management?",
+  "x": "Suspected preterm labor is first evaluated with admission, continuous fetal and contraction monitoring before deciding on tocolytics or steroids.",
+  "xa": "في الشك بالولادة المبكرة: ننوّم المريضة ونراقب الجنين باستمرار."
+ },
+ "16763": {
+  "x": "The second stage of labor runs from full cervical dilation (10 cm) to the birth of the baby.",
+  "xa": "المرحلة الثانية: من الاتساع الكامل لين ولادة الطفل."
+ },
+ "16764": {
+  "x": "The third stage of labor is from birth of the baby until delivery of the placenta.",
+  "xa": "المرحلة الثالثة هي خروج المشيمة."
+ },
+ "16765": {
+  "x": "Threatened abortion has vaginal bleeding with a closed cervix and a live fetus; an open cervix with tissue passing is inevitable/incomplete abortion.",
+  "xa": "الإجهاض المنذر: نزيف مع عنق رحم مغلق وجنين حي."
+ },
+ "16766": {
+  "x": "Threatened abortion is managed with rest, avoiding intercourse and monitoring because the pregnancy may still continue.",
+  "xa": "علاج الإجهاض المنذر: راحة ومتابعة."
+ },
+ "16767": {
+  "q": "When is the optimal time to administer systemic analgesics during labor to maximize efficacy and minimize maternal and fetal side effects?",
+  "x": "Systemic opioids are best given once labor is established (moving into the active phase): too early can slow labor, and too late (near birth) causes neonatal respiratory depression.",
+  "xa": "أفضل وقت لمسكنات الولادة عند بداية المرحلة النشطة، لا قبل ولا قرب الولادة."
+ },
+ "16768": {
+  "q": "To prevent and relieve fetal distress related to maternal hypotension, which position should be used?",
+  "o": [
+   "Left lateral position",
+   "Right side",
+   "Semi-Fowler's",
+   "Knee-chest position"
+  ],
+  "x": "Left lateral positioning relieves aortocaval compression, raising maternal blood pressure and placental perfusion.",
+  "xa": "عند هبوط ضغط الأم نخليها على الجنب الأيسر (left lateral)."
+ },
+ "16769": {
+  "x": "Folic acid 400 mcg daily, ideally started before conception and continued in early pregnancy, prevents neural tube defects such as spina bifida.",
+  "xa": "حمض الفوليك (folic acid) يمنع تشوهات الأنبوب العصبي."
+ },
+ "16770": {
+  "q": "A pregnant trauma patient has abdominal pain and vaginal bleeding. What is the most likely diagnosis?",
+  "x": "Abdominal trauma in pregnancy is a classic cause of placental abruption, which presents with pain, a tense uterus and bleeding.",
+  "xa": "الحادث أو الضربة على بطن الحامل تسبب انفصال المشيمة (abruption)."
+ },
+ "16771": {
+  "q": "A woman reports contractions lasting 60–90 seconds with increasing intensity, accompanied by abdominal and lower back pain. Cervical effacement and engagement are noted. What do these findings indicate?",
+  "x": "Regular, intensifying contractions with cervical change (effacement/dilation) define true labor; false labor causes no cervical change.",
+  "xa": "انقباضات قوية ومنتظمة مع تغير في عنق الرحم = ولادة حقيقية (true labor)."
+ },
+ "16772": {
+  "x": "Feeling overwhelmed and negative about the baby can be an early sign of postpartum depression or poor adjustment, needing further assessment; the other statements are normal.",
+  "xa": "عبارة الأم بأنها مرهقة من بكاء الطفل وما عندها وقت تدل على خطر اكتئاب ما بعد الولادة."
+ },
+ "16773": {
+  "x": "Heavy bleeding with a firm, contracted uterus points to a cervical or vaginal laceration rather than atony.",
+  "xa": "نزيف مع رحم صلب ومنقبض يدل على تمزق في المهبل أو عنق الرحم (laceration)."
+ },
+ "16774": {
+  "a": 3,
+  "x": "A distended bladder displaces the uterus and causes overflow incontinence; the first action is to help her void (assist to bathroom), with catheterization only if she cannot void.",
+  "xa": "المثانة الممتلئة بعد الولادة: أول إجراء نساعدها تروح الحمام وتفرغ المثانة."
+ },
+ "16775": {
+  "q": "Two weeks after a vaginal birth, a woman has a fever of 38.8 °C and an elevated WBC count. What is the most likely problem?",
+  "x": "Fever of 38 °C or more after the first 24 hours with raised WBC indicates postpartum infection, which can progress to sepsis.",
+  "xa": "حرارة مرتفعة مع ارتفاع كريات الدم البيضاء بعد الولادة تدل على عدوى (infection)."
+ },
+ "16777": {
+  "q": "Types of abortion — threatened abortion is characterized by:",
+  "x": "Threatened abortion = bleeding with a closed cervix and a viable fetus.",
+  "xa": "الإجهاض المنذر: نزيف وعنق الرحم مغلق والجنين حي."
+ },
+ "16778": {
+  "q": "Ultrasound shows the placenta completely covering the cervix. What is the diagnosis?",
+  "x": "Placenta implanted over the internal cervical os is complete (total) placenta previa.",
+  "xa": "المشيمة اللي تغطي عنق الرحم كاملاً = placenta previa."
+ },
+ "16779": {
+  "o": [
+   "Complete previa",
+   "Normal placental location (not a previa)",
+   "Marginal previa",
+   "Low-lying placenta"
+  ],
+  "a": 1,
+  "x": "A low-lying placenta has its edge within 2 cm of the internal os without reaching it; at 5 cm away the placenta is normally located.",
+  "xa": "المشيمة البعيدة 5 سم عن عنق الرحم طبيعية؛ المنخفضة (low-lying) تكون أقل من 2 سم."
+ },
+ "16781": {
+  "q": "Using the GTPAL system, which classification is correct for a woman who is currently pregnant and has had one term birth, one preterm twin birth and one abortion, with three living children?",
+  "o": [
+   "G4T1P1A1L3",
+   "G3T1P1A1L3",
+   "G4T1P2A1L3",
+   "G4T2P1A1L3"
+  ],
+  "a": 0,
+  "x": "Gravida counts all pregnancies including the current one (4); twins count as one preterm birth (P1); with T1, A1 and three living children the result is G4T1P1A1L3.",
+  "xa": "في GTPAL التوائم تُحسب ولادة واحدة، والحمل الحالي يدخل في G، فالجواب G4T1P1A1L3."
+ },
+ "16782": {
+  "q": "The most common symptom of uterine prolapse is:",
+  "x": "Uterine prolapse typically causes a feeling of something bulging or protruding from the vagina, often with pelvic heaviness.",
+  "xa": "أشهر عرض لهبوط الرحم هو الإحساس بشي نازل أو بارز من المهبل."
+ },
+ "16784": {
+  "q": "Which exercise is recommended for uterine prolapse?",
+  "x": "Kegel exercises strengthen the pelvic floor muscles that support the uterus; crunches, running and lifting raise abdominal pressure and worsen prolapse.",
+  "xa": "تمارين كيجل (Kegel) تقوي عضلات الحوض وتفيد في هبوط الرحم."
+ },
+ "16785": {
+  "q": "A fundal height of 20 cm corresponds to:",
+  "x": "Fundal height in centimeters roughly equals gestational weeks from about 20 weeks onward, so 20 cm ≈ 20 weeks (near the umbilicus).",
+  "xa": "ارتفاع الرحم 20 سم = 20 أسبوع تقريباً (عند السرة)."
+ },
+ "16786": {
+  "q": "The uterus is firm and well contracted but there is severe vaginal bleeding. What is the cause?",
+  "x": "If the uterus is firm, atony is unlikely; continuous bleeding then usually comes from a laceration of the cervix, vagina or perineum.",
+  "xa": "رحم صلب مع نزيف شديد يدل على تمزق (laceration)."
+ },
+ "16789": {
+  "x": "Right after delivery the uterus weighs about 1000 g and shrinks to around 50–100 g by 6 weeks through involution.",
+  "xa": "وزن الرحم بعد الولادة مباشرة تقريباً 1000 جرام."
+ },
+ "16790": {
+  "q": "A vaginal examination is contraindicated in which condition?",
+  "o": [
+   "Placenta previa",
+   "Placental abruption",
+   "Hydatidiform mole",
+   "Ectopic pregnancy"
+  ],
+  "x": "Vaginal examination in placenta previa can disrupt the placenta over the os and cause severe hemorrhage, so it is contraindicated.",
+  "xa": "الفحص المهبلي ممنوع في المشيمة المنزاحة (placenta previa)."
+ },
+ "16791": {
+  "x": "Heat intolerance and sleep disturbance can reflect hyperthyroidism, which mimics menopausal symptoms, so thyroid function tests are checked.",
+  "xa": "عدم تحمل الحرارة واضطراب النوم يحتاج فحص الغدة الدرقية (thyroid function)."
+ },
+ "16793": {
+  "x": "Severe headache and visual disturbances (flashing lights, blurred vision) are warning signs of severe preeclampsia and impending eclampsia.",
+  "xa": "الصداع وزغللة النظر من علامات الخطر في تسمم الحمل (preeclampsia)."
+ },
+ "16795": {
+  "x": "Hemorrhage, especially postpartum hemorrhage, is the leading cause of pregnancy-related death in developing countries.",
+  "xa": "النزيف هو أهم سبب لوفاة الحوامل في الدول النامية."
+ },
+ "16796": {
+  "q": "What are the signs and symptoms of uterine prolapse?",
+  "x": "Uterine prolapse can cause pelvic heaviness, urinary incontinence and low back pain, so all are correct.",
+  "xa": "أعراض هبوط الرحم: ثقل في الحوض، سلس بول، وألم ظهر."
+ },
+ "16798": {
+  "x": "Estrogen stimulates growth of breast ducts and tissue (with progesterone for the alveoli), causing breast enlargement in pregnancy; oxytocin causes milk ejection.",
+  "xa": "تضخم الثدي في الحمل بسبب هرمون الإستروجين (estrogen)."
+ },
+ "16799": {
+  "q": "What is the main cause of psychological trauma during labor?",
+  "x": "Perceiving a loss of control over the labor process is the strongest predictor of a traumatic birth experience, so involving the woman in decisions is key.",
+  "xa": "الإحساس بفقدان السيطرة على الولادة هو أهم سبب للصدمة النفسية."
+ }
+}

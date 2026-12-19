@@ -1,0 +1,390 @@
+{
+ "16443": {
+  "x": "In the first hour after birth (fourth stage), vital signs, fundus and lochia are checked every 15 minutes because postpartum hemorrhage risk is highest then.",
+  "xa": "في أول ساعة بعد الولادة نقيس العلامات الحيوية والرحم والنفاس كل 15 دقيقة."
+ },
+ "16444": {
+  "x": "hCG is produced by the trophoblast/placenta and maintains the corpus luteum; it is the hormone detected by pregnancy tests.",
+  "xa": "هرمون hCG هو هرمون الحمل اللي يكشفه اختبار الحمل."
+ },
+ "16445": {
+  "x": "A hydatidiform mole is gestational trophoblastic disease: abnormal proliferation of trophoblastic (chorionic villi) tissue forming grape-like vesicles, not an infection or fetal defect.",
+  "xa": "الحمل العنقودي (Hydatidiform mole) هو نمو غير طبيعي لأنسجة المشيمة (trophoblast)."
+ },
+ "16446": {
+  "x": "Pregnancy is a hypercoagulable state, raising the risk of deep vein thrombosis that can embolize to the lungs as a pulmonary embolism postpartum.",
+  "xa": "زيادة تخثر الدم في الحمل قد تسبب جلطة رئوية (Pulmonary embolism) بعد الولادة."
+ },
+ "16447": {
+  "x": "Hyperemesis gravidarum is uncommon, affecting only about 0.5–3% of pregnancies, unlike ordinary morning sickness which affects most women.",
+  "xa": "القيء الشديد في الحمل (Hyperemesis gravidarum) يصيب نسبة قليلة تقريباً 2–3%."
+ },
+ "16449": {
+  "a": 0,
+  "x": "The third stage of labor normally lasts up to 30 minutes, so an undelivered placenta at 10 minutes is normal; it is called retained only after about 30 minutes.",
+  "xa": "عدم نزول المشيمة بعد 10 دقائق طبيعي، وتعتبر محتبسة بعد 30 دقيقة."
+ },
+ "16453": {
+  "x": "Right after delivery the uterus weighs about 1000 g (1 kg) and involutes to about 50–60 g by 6 weeks.",
+  "xa": "وزن الرحم بعد الولادة مباشرة حوالي 1000 جرام."
+ },
+ "16454": {
+  "x": "Immediately after delivery the fundus is firm and midline at about the level of the umbilicus, then descends about 1 fingerbreadth per day.",
+  "xa": "بعد الولادة مباشرة يكون قاع الرحم عند مستوى السرة."
+ },
+ "16455": {
+  "x": "A boggy fundus displaced up and to the right suggests uterine atony with a full bladder; the first action is fundal massage and emptying the bladder so the uterus can contract.",
+  "xa": "الرحم الرخو المائل لليمين: نعمل تدليك للرحم ونفرغ المثانة أولاً."
+ },
+ "16456": {
+  "a": 1,
+  "x": "After fertilization in the ampulla, the zygote travels down the tube and reaches the uterine cavity in about 3–4 days, then implants around day 6–7.",
+  "xa": "البويضة المخصبة تصل للرحم بعد حوالي 4 أيام من الإخصاب."
+ },
+ "16458": {
+  "x": "Fertilization normally happens in the ampulla of the fallopian tube, which is also the most common site of ectopic pregnancy.",
+  "xa": "الإخصاب يحدث غالباً في الجزء الواسع من قناة فالوب (Ampulla)."
+ },
+ "16459": {
+  "a": 2,
+  "x": "Implantation occurs about 6–10 days (roughly 1 week) after fertilization; the zygote only reaches the uterus at about day 4.",
+  "xa": "انغراس البويضة في الرحم يكون بعد حوالي أسبوع من الإخصاب."
+ },
+ "16460": {
+  "x": "Placenta previa can cause sudden massive painless hemorrhage threatening mother and fetus, so it has the highest priority over the other more stable conditions.",
+  "xa": "المشيمة المنزاحة (Placenta previa) أخطر حالة لأنها تسبب نزيف شديد مفاجئ."
+ },
+ "16461": {
+  "a": 1,
+  "x": "After the first 1–2 hours of close monitoring (every 15 then 30 minutes), postpartum vital signs are usually taken every 4 hours for the rest of the first 24 hours.",
+  "xa": "في أول 24 ساعة بعد الولادة (بعد الساعات الأولى) نقيس العلامات الحيوية كل 4 ساعات."
+ },
+ "16463": {
+  "q": "Worldwide, what percentage of pregnant women develop severe hyperemesis gravidarum requiring hospital admission?",
+  "x": "Severe hyperemesis gravidarum needing hospitalization affects only a small minority of pregnant women, roughly 2% or so, far fewer than those with ordinary nausea.",
+  "xa": "القيء الشديد اللي يحتاج تنويم يصيب نسبة قليلة من الحوامل (حوالي 2–4%)."
+ },
+ "16464": {
+  "x": "In functional nursing each nurse performs specific tasks (e.g., medications, vital signs) for many patients rather than total care for assigned patients.",
+  "xa": "في التمريض الوظيفي (Functional nursing) كل ممرضة تسوي مهمة معينة لكل المرضى."
+ },
+ "16466": {
+  "o": [
+   "First stage",
+   "Second stage",
+   "Third stage",
+   "Fourth stage"
+  ],
+  "x": "The first stage of labor (onset to full 10 cm dilation) has latent, active and transition phases; the active phase is about 6–10 cm dilation.",
+  "xa": "المرحلة النشطة (Active phase) جزء من المرحلة الأولى للولادة."
+ },
+ "16468": {
+  "x": "Incomplete abortion means part of the products of conception has been expelled while some remain, causing bleeding and cramping with an open cervix.",
+  "xa": "الإجهاض غير الكامل: خروج جزء من الحمل مع نزيف وعنق رحم مفتوح."
+ },
+ "16469": {
+  "x": "In incomplete abortion some products of conception are retained in the uterus and the cervix stays open, with ongoing bleeding.",
+  "xa": "الإجهاض غير الكامل: بقايا حمل داخل الرحم وعنق الرحم مفتوح."
+ },
+ "16471": {
+  "x": "Inevitable abortion has an open (dilated) cervix with bleeding and cramps, so pregnancy loss cannot be prevented; a closed cervix suggests threatened abortion.",
+  "xa": "الإجهاض الحتمي (Inevitable): عنق رحم مفتوح ونزيف، ولا يمكن إيقافه."
+ },
+ "16473": {
+  "x": "After delivery of the placenta, its anti-insulin hormones disappear, so insulin needs drop sharply and doses must be reduced to avoid hypoglycemia.",
+  "xa": "بعد الولادة تقل حاجة الأم السكرية للأنسولين."
+ },
+ "16475": {
+  "o": [
+   "Improving immunity",
+   "Increasing hemoglobin (preventing anemia)",
+   "Enhancing digestion",
+   "Reducing fatigue"
+  ],
+  "x": "Iron supplements are given to build hemoglobin and red cell mass to meet the increased demands of pregnancy and prevent iron-deficiency anemia.",
+  "xa": "الحديد في الحمل يرفع الهيموجلوبين ويمنع فقر الدم."
+ },
+ "16477": {
+  "x": "For shoulder dystocia the first maneuver is McRoberts (sharply flexing the mother's thighs onto her abdomen), often with suprapubic pressure; fundal pressure worsens impaction.",
+  "xa": "في عسر ولادة الكتف (Shoulder dystocia) أول إجراء هو McRoberts maneuver."
+ },
+ "16478": {
+  "x": "Lactated Ringer's is an isotonic crystalloid with electrolytes similar to plasma, used for fluid replacement.",
+  "xa": "محلول Lactated Ringer's محلول متساوي التوتر (Isotonic)."
+ },
+ "16479": {
+  "x": "Lactated Ringer's has an osmolality close to plasma, making it an isotonic crystalloid, not a colloid.",
+  "xa": "محلول الرينجر (LR) متساوي التوتر (Isotonic)."
+ },
+ "16482": {
+  "a": 1,
+  "x": "Red lochia in the first 1–3 days postpartum is lochia rubra; serosa (pink-brown) follows on days 4–10 and alba (yellow-white) after that.",
+  "xa": "النفاس الأحمر في أول 3 أيام اسمه Lochia rubra."
+ },
+ "16483": {
+  "x": "Lochia rubra is the dark red discharge of the first 3 days, made of blood and decidual tissue.",
+  "xa": "النفاس الأحمر هو Lochia rubra."
+ },
+ "16484": {
+  "a": 3,
+  "x": "Small clots are normal in lochia rubra during the first 2–3 days; only large clots or heavy bleeding suggest retained placental fragments or hemorrhage.",
+  "xa": "وجود جلطات صغيرة في النفاس بأول يومين طبيعي، أما الكبيرة فغير طبيعية."
+ },
+ "16488": {
+  "x": "Magnesium sulfate is a CNS depressant given in preeclampsia to prevent eclamptic seizures, not mainly to lower blood pressure.",
+  "xa": "المغنيسيوم سلفات يعطى لمنع التشنجات في تسمم الحمل."
+ },
+ "16489": {
+  "x": "In preeclampsia magnesium sulfate is the drug of choice to prevent convulsions; antihypertensives like labetalol or hydralazine lower BP.",
+  "xa": "المغنيسيوم سلفات يمنع التشنجات (Convulsions) في تسمم الحمل."
+ },
+ "16490": {
+  "x": "Magnesium sulfate stabilizes neuromuscular activity to prevent eclamptic seizures; its antihypertensive effect is minimal.",
+  "xa": "الهدف من المغنيسيوم سلفات منع التشنجات."
+ },
+ "16491": {
+  "x": "Magnesium sulfate is the standard anticonvulsant for preeclampsia/eclampsia to prevent and treat seizures.",
+  "xa": "المغنيسيوم سلفات يعطى لمريضة تسمم الحمل (Eclampsia)."
+ },
+ "16492": {
+  "x": "In pregnancy magnesium sulfate is mainly used to prevent seizures in preeclampsia/eclampsia (and for fetal neuroprotection in preterm birth).",
+  "xa": "المغنيسيوم سلفات في الحمل لمنع التشنجات."
+ },
+ "16493": {
+  "x": "Magnesium sulfate depresses the CNS to prevent seizures; it tends to relax, not stimulate, uterine contractions.",
+  "xa": "المغنيسيوم سلفات يمنع التشنجات عند الحامل."
+ },
+ "16494": {
+  "x": "Magnesium toxicity causes loss of deep tendon reflexes and respiratory depression (RR <12); the antidote is calcium gluconate.",
+  "xa": "تسمم المغنيسيوم يسبب هبوط التنفس، وعلاجه Calcium gluconate."
+ },
+ "16496": {
+  "x": "Postpartum hemorrhage, mostly from uterine atony, is the leading cause of maternal death worldwide.",
+  "xa": "النزيف بعد الولادة هو السبب الأول لوفاة الأمهات."
+ },
+ "16497": {
+  "x": "Placenta previa classically presents with painless, bright red vaginal bleeding in the second or third trimester; pain and rigidity suggest abruption.",
+  "xa": "المشيمة المنزاحة تسبب نزيف أحمر فاتح بدون ألم."
+ },
+ "16498": {
+  "x": "With mastitis the mother should keep breastfeeding (frequent emptying helps clear infection) and complete the prescribed antibiotics; the milk is safe for the baby.",
+  "xa": "في التهاب الثدي (Mastitis) تستمر الرضاعة مع المضاد الحيوي."
+ },
+ "16499": {
+  "x": "Mastitis is managed with continued breastfeeding, antibiotics, warm compresses, rest and fluids; stopping feeding causes stasis and worsens it.",
+  "xa": "علاج التهاب الثدي: استمرار الرضاعة ومضاد حيوي وكمادات دافئة."
+ },
+ "16500": {
+  "x": "Frequent suckling and complete emptying of the affected breast relieves engorgement/mastitis; a supportive bra is needed and antibiotics must be finished, not stopped when soreness ends.",
+  "xa": "تبدأ الرضاعة من الثدي المصاب لتفريغه، وتكمل المضاد الحيوي كامل."
+ },
+ "16502": {
+  "x": "Staphylococcus aureus, often from the infant's mouth entering cracked nipples, is the most common cause of mastitis.",
+  "xa": "أشهر سبب لالتهاب الثدي هو بكتيريا Staphylococcus aureus."
+ },
+ "16503": {
+  "x": "Mastitis is prevented by correct latch and frequent, complete emptying of the breasts to avoid milk stasis and nipple trauma; soap and tight bras increase risk.",
+  "xa": "الوقاية من التهاب الثدي: وضع صحيح للرضاعة وتفريغ الثدي باستمرار."
+ },
+ "16507": {
+  "x": "None of the patient options describes an unstable condition, so ensuring hand hygiene compliance, which protects all patients from infection, is the most important action here.",
+  "xa": "نظافة اليدين أهم إجراء لحماية كل المرضى من العدوى."
+ },
+ "16509": {
+  "x": "Missed abortion is fetal death with the products of conception retained in the uterus, a closed cervix and often no bleeding.",
+  "xa": "الإجهاض المنسي (Missed): موت الجنين وبقاؤه في الرحم بدون خروج."
+ },
+ "16510": {
+  "x": "Group B Streptococcus colonizing the maternal genital tract is the leading bacterial cause of early-onset neonatal sepsis acquired during birth.",
+  "xa": "أشهر بكتيريا تنتقل للمولود أثناء الولادة هي GBS."
+ },
+ "16511": {
+  "x": "Prolonged labor with multiple exams and often prolonged membrane rupture raises the risk of uterine infection (endometritis/chorioamnionitis).",
+  "xa": "الولادة الطويلة تزيد خطر التهاب بطانة الرحم (Endometritis)."
+ },
+ "16512": {
+  "x": "Maternal fever before delivery suggests possible intrauterine infection, so the newborn must be monitored closely for signs of sepsis.",
+  "xa": "إذا الأم عندها حرارة قبل الولادة نراقب المولود لعلامات العدوى."
+ },
+ "16513": {
+  "o": [
+   "Discontinue the oxytocin infusion",
+   "Place her on left side",
+   "Continue monitoring",
+   "Increase IV fluids"
+  ],
+  "x": "More than 5 contractions in 10 minutes is tachysystole; the first action is to stop the oxytocin, then turn her to the left side, give IV fluids and oxygen.",
+  "xa": "إذا الطلق كثير مع الأوكسيتوسين نوقف الأوكسيتوسين أولاً."
+ },
+ "16514": {
+  "x": "Late decelerations reflect uteroplacental insufficiency; interventions are stopping oxytocin, left lateral position, IV fluids and oxygen, while increasing Pitocin or supine position worsens it.",
+  "xa": "في Late deceleration نعطي أكسجين ونقلب الأم على جنبها الأيسر ونوقف Pitocin."
+ },
+ "16516": {
+  "a": 2,
+  "x": "The nurse should calm and support the mother and keep her confidentiality; sex-selection abortion is not an acceptable indication and involving the family against her wishes breaches privacy.",
+  "xa": "الممرضة تهدي الأم وتدعمها، والإجهاض لاختيار جنس الجنين غير مقبول."
+ },
+ "16518": {
+  "x": "RhoGAM given to an Rh-negative mother prevents her from forming anti-D antibodies, protecting future Rh-positive pregnancies from hemolytic disease.",
+  "xa": "RhoGAM يمنع تكوين أجسام مضادة عند الأم لحماية الحمل القادم."
+ },
+ "16519": {
+  "x": "Mastitis is treated with antibiotics while continuing breastfeeding; incision and drainage is only for an abscess.",
+  "xa": "التهاب الثدي: مضاد حيوي مع استمرار الرضاعة."
+ },
+ "16520": {
+  "x": "The mother should continue nursing from both breasts, starting on the affected side, to keep milk flowing and resolve the infection.",
+  "xa": "في التهاب الثدي تستمر الرضاعة من الثديين."
+ },
+ "16521": {
+  "o": [
+   "Firm fundus with continuous bright red bleeding",
+   "Pad saturated within 1 hour",
+   "No bleeding",
+   "Bradycardia"
+  ],
+  "x": "Bleeding from a laceration continues as a steady trickle of bright red blood even though the fundus is firm; a soft fundus points to uterine atony instead.",
+  "xa": "نزيف التمزق: رحم متماسك مع نزيف أحمر فاتح مستمر."
+ },
+ "16524": {
+  "x": "Group B Streptococcus from the birth canal is the most common organism infecting newborns during vaginal delivery.",
+  "xa": "المولود يلتقط بكتيريا GBS من قناة الولادة."
+ },
+ "16528": {
+  "q": "A pregnant woman at 38 weeks with a prior preterm birth asks about intercourse. What should the nurse tell her?",
+  "x": "At 38 weeks she is at term, so intercourse is generally safe unless there are contractions, bleeding, ruptured membranes or placenta previa.",
+  "xa": "في الأسبوع 38 الجماع مسموح إلا إذا فيه طلق أو نزيف أو نزول ماء."
+ },
+ "16529": {
+  "q": "A normal pregnancy lasts 40 weeks. Approximately how many weeks are in each trimester?",
+  "o": [
+   "12",
+   "10",
+   "13",
+   "16"
+  ],
+  "x": "Forty weeks divided into three trimesters gives about 13 weeks each (first trimester ends at about week 13).",
+  "xa": "كل ثلث من الحمل (Trimester) حوالي 13 أسبوع."
+ },
+ "16530": {
+  "a": 0,
+  "x": "The WHO antenatal care model recommends a minimum of 8 contacts during pregnancy to reduce perinatal deaths and improve outcomes.",
+  "xa": "منظمة الصحة العالمية توصي بـ 8 زيارات على الأقل أثناء الحمل."
+ },
+ "16531": {
+  "x": "The 'turtle sign' indicates shoulder dystocia; McRoberts with suprapubic pressure is the first-line action, whereas fundal pressure worsens impaction and clavicle fracture is a last resort.",
+  "xa": "في عسر ولادة الكتف نضغط فوق العانة (Suprapubic pressure) مع McRoberts."
+ },
+ "16532": {
+  "x": "Cow's milk is not suitable for infants under 1 year (low iron, high protein/solute load), so this statement needs correction; the others are correct teaching.",
+  "xa": "حليب البقر ممنوع للرضيع قبل عمر سنة."
+ },
+ "16534": {
+  "o": [
+   "Ask the patient to void (empty the bladder)",
+   "Have the patient lie flat with legs extended",
+   "Massage the fundus vigorously",
+   "Check lochia"
+  ],
+  "x": "Before assessing the fundus the woman should void, because a full bladder displaces the uterus and gives a false reading; she then lies supine with knees flexed.",
+  "xa": "قبل فحص قاع الرحم نطلب من الأم تفرغ المثانة."
+ },
+ "16536": {
+  "x": "On day 3 the fundus should still be palpable about 3 fingerbreadths below the umbilicus; a uterus already below the symphysis is not expected until about 10–14 days.",
+  "xa": "في اليوم الثالث الرحم يكون تحت السرة بثلاث أصابع، مو تحت العانة."
+ },
+ "16539": {
+  "x": "In frank breech the hips are flexed and knees extended so the feet lie near the face and the buttocks/sacrum present; complete breech has knees flexed, footling has a foot presenting.",
+  "xa": "المجيء المقعدي الصريح (Frank breech): الأرجل ممدودة لجهة الوجه والمقعدة تتقدم."
+ },
+ "16540": {
+  "x": "A pad saturated with fresh red lochia on day 2 may indicate hemorrhage, so the nurse first assesses vital signs (with the fundus) for hemodynamic compromise before routine actions.",
+  "xa": "إذا الفوطة مليانة دم أحمر في اليوم الثاني نقيس العلامات الحيوية أولاً."
+ },
+ "16541": {
+  "x": "Tearfulness and mood swings in the first days postpartum while still caring for the baby are typical of postpartum blues, which resolve within about 2 weeks.",
+  "xa": "البكاء وتقلب المزاج بأول أيام الولادة هو Postpartum blues وهو مؤقت."
+ },
+ "16543": {
+  "x": "If the uterus stays boggy and bleeding continues despite massage and bladder emptying, the nurse must notify the provider promptly for uterotonic drugs and further management.",
+  "xa": "إذا استمر النزيف بعد التدليك وتفريغ المثانة نبلغ الطبيب فوراً."
+ },
+ "16545": {
+  "a": 1,
+  "o": [
+   "Threatened abortion",
+   "Inevitable abortion",
+   "Complete abortion",
+   "Missed abortion"
+  ],
+  "x": "Pain and bleeding with a dilated cervix and fetal parts at the os mean inevitable abortion; threatened abortion has a closed cervix.",
+  "xa": "نزيف وألم مع ظهور أجزاء الجنين عند عنق الرحم = إجهاض حتمي (Inevitable)."
+ },
+ "16546": {
+  "x": "Early labor pain from cervical dilation and contractions is felt in the lower back and radiates around to the lower abdomen.",
+  "xa": "ألم بداية الولادة يكون في أسفل الظهر والبطن."
+ },
+ "16547": {
+  "o": [
+   "Wait and observe",
+   "Assess fetal heart rate with CTG (cardiotocography)",
+   "Send home",
+   "Give pain medication"
+  ],
+  "x": "After rupture of membranes the first action is to assess fetal heart rate (CTG) to detect cord compression or prolapse, then check fluid color and maternal status.",
+  "xa": "بعد نزول ماء الرأس نفحص نبض الجنين على CTG أولاً."
+ },
+ "16549": {
+  "x": "With two previous cesareans, vaginal birth (VBAC) carries a risk of uterine rupture, so she must be counseled about this risk and delivered where emergency surgery is available.",
+  "xa": "الولادة الطبيعية بعد قيصريتين فيها خطر تمزق الرحم."
+ },
+ "16550": {
+  "x": "Heavy bleeding after birth reduces circulating volume and cardiac output, so maintaining perfusion is the priority problem over pain.",
+  "xa": "النزيف بعد الولادة يقلل الدورة الدموية، وهذي الأولوية."
+ },
+ "16551": {
+  "x": "Continuous contractions prevent uterine relaxation, reducing placental blood flow and the time for oxygen and waste exchange, which causes fetal hypoxia.",
+  "xa": "الطلق المستمر يقلل وقت تبادل الأكسجين في المشيمة."
+ },
+ "16552": {
+  "x": "Episiotomy requires informed consent; a competent patient's refusal must be respected and the nurse advocates for her.",
+  "xa": "إذا المريضة رفضت شق العجان (Episiotomy) نحترم قرارها."
+ },
+ "16553": {
+  "a": 0,
+  "x": "Abortions before 20 weeks count toward gravidity but not parity, so a woman with 3 abortions now pregnant is G4 P0 — a nullipara (multigravida).",
+  "xa": "الإجهاض قبل 20 أسبوع ما ينحسب ولادة، فهي Nullipara."
+ },
+ "16554": {
+  "x": "Frequent breastfeeding from both breasts is the best treatment for engorgement because it empties the breasts and relieves pressure.",
+  "xa": "في احتقان الثدي تستمر الرضاعة من الثديين."
+ },
+ "16555": {
+  "x": "In eclampsia magnesium sulfate is given to prevent further seizures; BP is lowered with antihypertensives.",
+  "xa": "المغنيسيوم سلفات في Eclampsia لمنع التشنجات."
+ },
+ "16556": {
+  "o": [
+   "Stop breastfeeding immediately",
+   "Continue breastfeeding frequently from both breasts",
+   "Apply cold compresses only",
+   "Reduce fluid intake"
+  ],
+  "x": "With mastitis the nurse encourages continued frequent breastfeeding to empty the breast, plus rest, fluids and antibiotics.",
+  "xa": "في التهاب الثدي نشجع الأم تستمر بالرضاعة بكثرة."
+ },
+ "16557": {
+  "a": 0,
+  "x": "A mother with pneumonia is likely hypoxemic, so fetal bradycardia (<100 bpm) is best treated first by giving oxygen to improve maternal and fetal oxygenation, along with repositioning.",
+  "xa": "أم عندها التهاب رئوي ونبض الجنين بطيء: نعطي أكسجين."
+ },
+ "16559": {
+  "x": "Pica is craving non-food substances, classically clay or dirt (geophagia), also ice and starch, and is linked to iron deficiency.",
+  "xa": "الوحام غير الطبيعي (Pica) مثل أكل الطين، ويرتبط بنقص الحديد."
+ },
+ "16560": {
+  "x": "Painless bright red vaginal bleeding is the hallmark of placenta previa; painful bleeding and a rigid abdomen indicate placental abruption.",
+  "xa": "علامة المشيمة المنزاحة: نزيف أحمر فاتح بدون ألم."
+ }
+}
