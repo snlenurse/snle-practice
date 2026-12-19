@@ -1,0 +1,367 @@
+{
+ "6449": {
+  "x": "Identifying an existing case early and acting to limit its spread is early detection and prompt intervention, which is secondary prevention.",
+  "xa": "اكتشاف الحالة مبكراً ومنع انتشارها = وقاية ثانوية (Secondary)."
+ },
+ "6450": {
+  "x": "Diagnosing malaria, starting treatment promptly and isolating the student is early diagnosis and treatment, i.e., secondary prevention.",
+  "xa": "التشخيص والعلاج المبكر والعزل = وقاية ثانوية."
+ },
+ "6451": {
+  "a": 1,
+  "x": "Reporting measles cases, isolating them and vaccinating contacts to limit spread and complications are early case detection and prompt control, which is secondary prevention; tertiary prevention is rehabilitation after disease damage.",
+  "xa": "الإبلاغ عن الحالات وعزلها = وقاية ثانوية (Secondary)."
+ },
+ "6452": {
+  "x": "Physical therapy after a stroke restores function and prevents further disability, which is tertiary prevention.",
+  "xa": "العلاج الطبيعي بعد الجلطة = وقاية ثالثية (Tertiary)."
+ },
+ "6453": {
+  "x": "Detecting a problem (high blood glucose) and transferring the patient for prompt treatment is secondary prevention.",
+  "xa": "اكتشاف المشكلة وعلاجها بسرعة = وقاية ثانوية."
+ },
+ "6454": {
+  "x": "Isolating a diagnosed case to limit transmission is part of early case management, classified as secondary prevention.",
+  "xa": "عزل المريض المشخّص = وقاية ثانوية."
+ },
+ "6456": {
+  "a": 3,
+  "x": "When a vaccination campaign immunizes a large part of the population, disease incidence falls even among the unvaccinated; this population-level protection is herd immunity. Vaccines give active (not passive) immunity to individuals.",
+  "xa": "انخفاض المرض في المجتمع بسبب التطعيم الواسع = مناعة القطيع (Herd immunity)."
+ },
+ "6457": {
+  "x": "Vitamin A supplementation for children in a measles outbreak lowers complications and deaths; measles vaccine is not given at 2 and 6 months, and keeping children indoors is not an effective measure.",
+  "xa": "في تفشي الحصبة يُعطى فيتامين A لتقليل المضاعفات والوفيات."
+ },
+ "6458": {
+  "x": "Among the options, the BCG vaccination program is the community-wide preventive measure; mandatory isolation of everyone, masks alone or routine X-rays for all are not evidence-based community strategies.",
+  "xa": "برنامج تطعيم BCG هو الإجراء الوقائي المجتمعي ضد السل بين الخيارات."
+ },
+ "6459": {
+  "x": "Screening high-risk groups finds and treats TB cases early, breaking the chain of transmission; BCG for everyone, closing public places or isolating anyone who coughs are not effective strategies.",
+  "xa": "فحص الفئات عالية الخطورة يكشف السل مبكراً ويقلل انتشاره."
+ },
+ "6460": {
+  "x": "TB screening and early detection programs find and treat infectious cases early, directly lowering community incidence; sugar reduction and exercise do not target TB.",
+  "xa": "برامج الفحص والكشف المبكر عن السل تقلل عدد الحالات."
+ },
+ "6461": {
+  "x": "Vaccinating pilgrims before Hajj prevents meningococcal disease before it occurs, which is primary prevention.",
+  "xa": "تطعيم الحجاج ضد السحايا قبل الحج = وقاية أولية (Primary)."
+ },
+ "6462": {
+  "x": "A vaccine given before exposure prevents the disease from occurring, so it is primary prevention.",
+  "xa": "لقاح السحايا قبل الحج = وقاية أولية."
+ },
+ "6463": {
+  "a": 0,
+  "x": "Saudi Ministry of Health requires the quadrivalent meningococcal vaccine (ACYW135) for all pilgrims and Hajj workers; influenza vaccine is recommended but the meningococcal vaccine is the mandatory one.",
+  "xa": "لقاح السحايا الرباعي (ACYW135) إلزامي لكل العاملين في الحج."
+ },
+ "6464": {
+  "o": [
+   "Immunization",
+   "Advanced specialized surgery",
+   "Health education",
+   "Epidemic diseases control"
+  ],
+  "x": "Primary health care covers immunization, health education, nutrition and food supply, and control of endemic/epidemic diseases; advanced specialized surgery belongs to secondary/tertiary hospital care.",
+  "xa": "الجراحات التخصصية ليست من مهام مراكز الرعاية الأولية."
+ },
+ "6465": {
+  "x": "Providing an exercise area promotes health and prevents disease before it occurs, which is primary prevention.",
+  "xa": "تشجيع الرياضة في العمل = وقاية أولية."
+ },
+ "6469": {
+  "x": "NSAIDs raise bleeding risk, so mechanical prophylaxis with sequential compression devices is the safest way to prevent DVT; anticoagulants or aspirin would add to the bleeding risk.",
+  "xa": "مع NSAIDs نستخدم أجهزة الضغط المتقطع (SCDs) للوقاية من الجلطة لتجنب النزيف."
+ },
+ "6470": {
+  "x": "Routine hearing and vision screening detects problems early in people without symptoms, which is secondary prevention.",
+  "xa": "فحوصات السمع والنظر الدورية = وقاية ثانوية (Screening)."
+ },
+ "6471": {
+  "x": "The community nurse first assesses the older adult's health needs and available support; nurses do not prescribe, and admission or referral is not needed without assessment.",
+  "xa": "الأولوية تقييم احتياجات المسن ومصادر الدعم المتاحة له."
+ },
+ "6472": {
+  "x": "Interviewing affected and at-risk people (contact tracing) identifies the source and pattern of an STD outbreak; labs alone or ignoring mild cases miss the source.",
+  "xa": "مقابلة المصابين والمعرضين للخطر (Contact tracing) تحدد مصدر التفشي."
+ },
+ "6473": {
+  "x": "TB is airborne, so improving ventilation and hygiene in crowded places lowers the concentration of infectious droplet nuclei and reduces spread; BCG for all or mass X-rays are less effective.",
+  "xa": "السل ينتقل بالهواء، وتحسين التهوية في الأماكن المزدحمة يقلل انتشاره."
+ },
+ "6475": {
+  "q": "Saudi Arabia has one of the lowest tuberculosis rates (about 2-10 cases per 100,000 population). Which strategy mainly contributed to this?",
+  "x": "Low TB rates come mainly from screening programs that detect and treat cases early, cutting transmission; mass antibiotic prophylaxis or more hospitals are not the main reason.",
+  "xa": "برامج فحص السل والكشف والعلاج المبكر هي سبب انخفاض معدلاته."
+ },
+ "6476": {
+  "q": "A nurse is going to draw a blood sample from a patient who has no known infection. Which type of precautions should she follow?",
+  "x": "Standard precautions apply to every patient and all blood and body fluids, regardless of known infection status.",
+  "xa": "عند سحب الدم من أي مريض نطبق الاحتياطات القياسية (Standard precautions)."
+ },
+ "6477": {
+  "q": "Emergency department visits for asthma among children in a community have increased. A community health nurse analyzed the problem and implemented an asthma education program for families. What is the next step?",
+  "x": "After implementation comes evaluation: measure outcomes such as ED visits and parent feedback before expanding, revising or closing the program.",
+  "xa": "بعد تنفيذ البرنامج تأتي مرحلة التقييم (Evaluation)."
+ },
+ "6481": {
+  "x": "Community health nursing focuses on promoting health and preventing disease in populations, not on acute, intensive or surgical care of individuals.",
+  "xa": "تمريض المجتمع يركز على تعزيز الصحة والوقاية في المجتمع."
+ },
+ "6483": {
+  "x": "When many people share the same symptoms of a preventable disease, organizing a vaccination campaign protects those not yet infected; ignoring it or isolating everyone is inappropriate.",
+  "xa": "عند انتشار مرض في المجتمع ننظم حملة تطعيم لحماية غير المصابين."
+ },
+ "6484": {
+  "q": "A sudden outbreak of meningitis occurs during Hajj. This is classified as:",
+  "x": "A sudden rise of cases above the expected level in a particular place and time is an epidemic; endemic is constant presence, pandemic spans countries/continents.",
+  "xa": "زيادة مفاجئة في الحالات فوق المتوقع = وباء (Epidemic)."
+ },
+ "6485": {
+  "x": "A disease spreading among many people in one area and period, beyond what is expected, is an epidemic.",
+  "xa": "انتشار المرض بين كثير من الناس في الحج = Epidemic."
+ },
+ "6487": {
+  "x": "An increase in meningococcal cases above normal in a specific area and time is an epidemic, not a worldwide pandemic or constant endemic presence.",
+  "xa": "زيادة الحالات في منطقة محددة ووقت محدد = Epidemic."
+ },
+ "6488": {
+  "x": "Vaccinating healthcare workers before exposure prevents influenza from occurring, which is primary prevention.",
+  "xa": "تطعيم العاملين ضد الإنفلونزا = وقاية أولية."
+ },
+ "6490": {
+  "x": "Vaccinating pilgrims prevents infection before it happens, so it is primary prevention.",
+  "xa": "تطعيم الحجاج = وقاية أولية."
+ },
+ "6491": {
+  "x": "A sudden increase in cases over a specific period beyond expected levels is an epidemic.",
+  "xa": "زيادة مفاجئة في فترة محددة = وباء (Epidemic)."
+ },
+ "6492": {
+  "q": "During Hajj season, what is the most common respiratory infection (other than TB)?",
+  "o": [
+   "Pertussis",
+   "Influenza",
+   "Legionnaires' disease",
+   "MERS-CoV"
+  ],
+  "x": "Viral respiratory infections, especially influenza, are the most common respiratory illnesses among pilgrims due to crowding; MERS-CoV is rare among pilgrims.",
+  "xa": "الإنفلونزا (Influenza) هي أشهر عدوى تنفسية في موسم الحج."
+ },
+ "6493": {
+  "x": "Vaccination and health education before disease occurs are primary prevention.",
+  "xa": "التطعيم والتثقيف الصحي قبل حدوث المرض = وقاية أولية."
+ },
+ "6494": {
+  "x": "Increased spread of meningitis among pilgrims above the usual level is an epidemic.",
+  "xa": "زيادة انتشار السحايا بين الحجاج = Epidemic."
+ },
+ "6495": {
+  "x": "Cough with rash suggests measles; vaccinating the non-infected population quickly interrupts transmission and is the priority outbreak control measure.",
+  "xa": "في تفشي الحصبة (سعال وطفح) الأولوية تطعيم غير المصابين."
+ },
+ "6496": {
+  "x": "The incubation period is the time from exposure to the pathogen until the first symptoms appear; the time a person can transmit infection is the communicable period.",
+  "xa": "فترة الحضانة = من التعرض للميكروب حتى ظهور أول الأعراض."
+ },
+ "6497": {
+  "a": 2,
+  "x": "The nurse should teach and encourage the family to improve lighting and secure or remove loose rugs to reduce fall risk; a nursing home is unnecessary and removing items without consent disrespects autonomy.",
+  "xa": "نشجع على تحسين الإضاءة وإزالة السجاد المتحرك للوقاية من السقوط."
+ },
+ "6498": {
+  "x": "Good lighting throughout the home reduces trips and falls; limiting activity or walking increases weakness and fall risk.",
+  "xa": "الإضاءة الجيدة في البيت تقلل خطر السقوط عند كبار السن."
+ },
+ "6499": {
+  "x": "Removing rugs and clutter, improving lighting and installing grab bars make the home safe; bed rest, night walking and restraints increase injury risk.",
+  "xa": "تأمين البيت: إزالة السجاد والفوضى، إضاءة جيدة، ومقابض في الحمام."
+ },
+ "6500": {
+  "x": "For an older man living alone, assessing the home for fall hazards and lighting addresses the most common cause of injury and is the priority.",
+  "xa": "الأولوية تقييم سلامة البيت ومنع السقوط للمسن الذي يعيش وحده."
+ },
+ "6501": {
+  "x": "Household members of a child with active TB are close contacts and must be screened first to detect infection early; treatment is ordered by the physician.",
+  "xa": "أول إجراء فحص جميع أفراد الأسرة المخالطين لمريض السل."
+ },
+ "6502": {
+  "x": "Unexplained multiple bruises with no history of falls in a dependent older adult suggest possible abuse or neglect, which needs further assessment and reporting.",
+  "xa": "كدمات متعددة بدون سقوط = اشتباه إساءة أو إهمال (Abuse/neglect) تحتاج تقييم."
+ },
+ "6503": {
+  "a": 3,
+  "x": "Fall prevention needs combined home changes: grab bars, removal of loose rugs and clutter, and better lighting, applied according to priority.",
+  "xa": "الوقاية من السقوط تشمل كل الإجراءات: مقابض، إزالة السجاد، وتحسين الإضاءة."
+ },
+ "6504": {
+  "x": "Repositioning at least every 2 hours and keeping skin clean and dry relieve pressure and protect the skin; massaging red areas and donut cushions damage tissue.",
+  "xa": "تغيير وضعية المريض كل ساعتين وإبقاء الجلد نظيفاً وجافاً."
+ },
+ "6505": {
+  "x": "Of the options, risk for injury best fits unexplained bruises; the nurse should also assess further for possible abuse or neglect.",
+  "xa": "التشخيص المناسب هنا خطر الإصابة (Risk for injury) مع تقييم احتمال الإساءة."
+ },
+ "6507": {
+  "x": "A sudden rise of cases above the expected level that then disappears is an epidemic (outbreak).",
+  "xa": "ارتفاع مفاجئ ثم اختفاء الحالات = Epidemic."
+ },
+ "6508": {
+  "x": "Encouraging exercise promotes health before disease occurs, which is primary prevention.",
+  "xa": "تشجيع الرياضة = وقاية أولية."
+ },
+ "6510": {
+  "x": "Exercise is a health promotion activity that prevents disease before it starts, so it is primary prevention.",
+  "xa": "الرياضة وقاية أولية (Primary)."
+ },
+ "6511": {
+  "x": "Meningococcal vaccination prevents disease before infection, which is primary prevention.",
+  "xa": "لقاح السحايا = وقاية أولية."
+ },
+ "6512": {
+  "q": "Vaccination before Hajj is classified under which level of prevention?",
+  "x": "Pre-Hajj vaccination prevents disease before it occurs, so it is primary prevention.",
+  "xa": "تطعيمات الحج = وقاية أولية."
+ },
+ "6513": {
+  "x": "Hajj vaccinations prevent disease before exposure, which is primary prevention.",
+  "xa": "تطعيمات الحج وقاية أولية."
+ },
+ "6516": {
+  "o": [
+   "Primary",
+   "Secondary",
+   "Tertiary",
+   "Quaternary"
+  ],
+  "x": "Hajj vaccination prevents disease before it occurs, so it is primary prevention; secondary is screening and early treatment, tertiary is rehabilitation.",
+  "xa": "تطعيمات الحج تمنع المرض قبل حدوثه = وقاية أولية."
+ },
+ "6517": {
+  "x": "Hajj vaccinations protect pilgrims before exposure, which is primary prevention.",
+  "xa": "تطعيمات الحج = Primary prevention."
+ },
+ "6519": {
+  "x": "Health education before Hajj aims to prevent illness from occurring, which is primary prevention.",
+  "xa": "التثقيف الصحي قبل الحج = وقاية أولية."
+ },
+ "6520": {
+  "x": "Vaccinating people prevents disease before it occurs, which is primary prevention.",
+  "xa": "التطعيم = وقاية أولية."
+ },
+ "6521": {
+  "q": "Measles cases decline in children due to high community vaccination, protecting unvaccinated children. What type of immunity is this?",
+  "x": "When enough of the community is immune, transmission falls and unvaccinated people are indirectly protected; this is herd immunity.",
+  "xa": "حماية غير المطعّمين بسبب تطعيم أغلب المجتمع = مناعة القطيع (Herd immunity)."
+ },
+ "6522": {
+  "a": 3,
+  "q": "Community health nurses visiting an area for observation and assessment found families at high risk for lead toxicity and connected them with suitable agencies for testing. What is this intervention called?",
+  "o": [
+   "Health teaching",
+   "Surveillance",
+   "Assessment",
+   "Case finding"
+  ],
+  "x": "Locating at-risk individuals and linking them to testing and services is case finding; surveillance is ongoing collection and analysis of disease data.",
+  "xa": "البحث عن الأشخاص المعرضين للخطر وتحويلهم للفحص = Case finding."
+ },
+ "6524": {
+  "o": [
+   "Influenza",
+   "Community-acquired pneumonia",
+   "Urinary tract infection due to catheter use (UTI)",
+   "Malnutrition"
+  ],
+  "x": "Catheter-associated UTI develops during hospital care, making it a classic hospital-acquired (nosocomial) infection; community-acquired pneumonia starts outside the hospital.",
+  "xa": "التهاب المسالك بسبب القسطرة مثال على عدوى المستشفيات (Nosocomial)."
+ },
+ "6525": {
+  "x": "Among these options, mass BCG vaccination is the community preventive measure; the other choices rely on a single limited action ('only') or isolation.",
+  "xa": "التطعيم الجماعي بـ BCG يقلل حدوث السل في المجتمع."
+ },
+ "6526": {
+  "x": "TB spreads by airborne droplet nuclei, so good ventilation plus early detection and treatment of cases reduce transmission; antibiotics for everyone are inappropriate.",
+  "xa": "التهوية الجيدة والكشف المبكر يقللان انتقال السل."
+ },
+ "6527": {
+  "x": "Community education raises awareness about TB and the importance of BCG vaccination.",
+  "xa": "التثقيف الصحي للمجتمع يزيد الوعي بتطعيم السل."
+ },
+ "6528": {
+  "x": "Because TB is airborne, improving ventilation and air circulation in public places dilutes infectious particles and lowers spread.",
+  "xa": "تحسين التهوية في الأماكن العامة يقلل انتشار السل."
+ },
+ "6529": {
+  "x": "TB spreads through airborne droplet nuclei, so improved ventilation directly reduces the amount of infectious particles in shared air.",
+  "xa": "تحسين أنظمة التهوية يقلل انتقال السل."
+ },
+ "6530": {
+  "x": "COVID-19 spread across many countries and continents worldwide, which defines a pandemic.",
+  "xa": "كوفيد-19 انتشر عالمياً = جائحة (Pandemic)."
+ },
+ "6531": {
+  "x": "TB is transmitted by airborne droplet nuclei that stay suspended in the air, requiring airborne precautions and an N95 respirator.",
+  "xa": "السل ينتقل عن طريق الهواء (Airborne)."
+ },
+ "6532": {
+  "x": "Maternal antibodies passed to the newborn (via placenta and colostrum/breast milk) give ready-made, temporary protection, which is passive immunity.",
+  "xa": "انتقال الأجسام المضادة من الأم للمولود = مناعة سلبية (Passive)."
+ },
+ "6533": {
+  "x": "Immunization prevents disease before it occurs, so it is primary prevention.",
+  "xa": "التطعيم = وقاية أولية."
+ },
+ "6534": {
+  "x": "When many children became immune through natural infection, transmission fell and the community was protected as a whole, which reflects herd immunity.",
+  "xa": "مناعة أغلب المجتمع تقلل العدوى للجميع = مناعة القطيع."
+ },
+ "6535": {
+  "q": "In 2000, after meningococcal disease outbreaks linked to Hajj, Saudi Arabia made the quadrivalent meningococcal vaccine (ACYW135) mandatory. How is this spread of disease classified?",
+  "x": "The Hajj-related meningococcal (W135) outbreaks were a sudden rise in cases above expected levels in a defined time and place, i.e., an epidemic.",
+  "xa": "تفشي السحايا المرتبط بالحج = وباء (Epidemic)."
+ },
+ "6536": {
+  "x": "A rapid rise of Rift Valley Fever cases in one country over a short period is an epidemic.",
+  "xa": "زيادة سريعة في الحالات في بلد واحد = Epidemic."
+ },
+ "6537": {
+  "x": "A measles outbreak during one Hajj season, above the expected level, is an epidemic.",
+  "xa": "تفشي الحصبة في الحج = Epidemic."
+ },
+ "6540": {
+  "x": "Community health nursing focuses on promoting health and preventing disease in whole populations.",
+  "xa": "هدف تمريض المجتمع تعزيز الصحة والوقاية من الأمراض."
+ },
+ "6542": {
+  "x": "Vaccination linked to Hajj prevents disease before it occurs, which is primary prevention.",
+  "xa": "تطعيم الحج = وقاية أولية."
+ },
+ "6543": {
+  "x": "Giving influenza vaccine to Hajj workers before exposure prevents illness, which is primary prevention.",
+  "xa": "تطعيم العاملين بالحج ضد الإنفلونزا = وقاية أولية."
+ },
+ "6544": {
+  "x": "Influenza is caused by the influenza virus, so it is a viral (not bacterial or chronic) infection.",
+  "xa": "الإنفلونزا عدوى فيروسية (Viral)."
+ },
+ "6546": {
+  "x": "Influenza vaccine prevents the disease before exposure, which is primary prevention.",
+  "xa": "لقاح الإنفلونزا = وقاية أولية."
+ },
+ "6547": {
+  "x": "Yes; the meningococcal vaccine protects pilgrims before exposure, so it is primary prevention.",
+  "xa": "نعم، لقاح السحايا للحج وقاية أولية."
+ },
+ "6548": {
+  "x": "A disease constantly present in a particular geographic region is endemic.",
+  "xa": "المرض الموجود باستمرار في منطقة جغرافية محددة = متوطن (Endemic)."
+ },
+ "6549": {
+  "x": "Spread over large areas across several continents with millions of deaths fits a pandemic; an epidemic is limited to one area or community.",
+  "xa": "انتشار المرض في عدة قارات = جائحة (Pandemic)."
+ }
+}

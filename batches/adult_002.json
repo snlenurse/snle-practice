@@ -1,0 +1,353 @@
+{
+ "6355": {
+  "x": "Physical inactivity and diets high in fast food, red/processed meat and low fiber are major modifiable risk factors for colon cancer; the other options are not direct causes.",
+  "xa": "قلة الحركة والأكل السريع من أهم أسباب سرطان القولون (colon cancer)."
+ },
+ "6356": {
+  "x": "Helping healthy children keep a normal weight prevents obesity before it develops, which is primary prevention.",
+  "xa": "منع السمنة قبل حدوثها عند الأطفال هو وقاية أولية (primary prevention)."
+ },
+ "6357": {
+  "x": "Screening to detect existing but undiagnosed hypertension is early detection, which is secondary prevention.",
+  "xa": "الفحص المبكر (screening) لاكتشاف الضغط هو وقاية ثانوية (secondary)."
+ },
+ "6358": {
+  "x": "Domestic violence is rooted in one person exerting power and control over others, so assessing family power dynamics is the key; income or education alone do not identify abuse.",
+  "xa": "العنف الأسري سببه الأساسي السيطرة والقوة (power and control) داخل الأسرة."
+ },
+ "6359": {
+  "x": "Finding a high glucose reading and referring for diagnosis and treatment is early detection, which is secondary prevention.",
+  "xa": "اكتشاف ارتفاع السكر مبكراً وتحويل المريض = وقاية ثانوية (secondary)."
+ },
+ "6360": {
+  "x": "Suspected active TB in a crowded home requires reducing transmission (ventilation, mask, separation) and evaluating household contacts promptly.",
+  "xa": "عند الشك في السل نبدأ بتتبع المخالطين (contact tracing) ونقلل العدوى فوراً."
+ },
+ "6361": {
+  "x": "Carrying out planned nursing actions is the implementation (intervention) phase of the nursing process.",
+  "xa": "تنفيذ الإجراءات التمريضية هو مرحلة التدخل (implementation/intervention)."
+ },
+ "6362": {
+  "x": "The intervention (implementation) phase is when the nurse performs the planned actions; assessment, diagnosis and planning come before it.",
+  "xa": "مرحلة التنفيذ (intervention) هي القيام بالإجراءات التمريضية."
+ },
+ "6363": {
+  "x": "A post-discharge home visit ensures continuity of care, checks recovery and adherence, and detects problems early; it does not replace hospital follow-up.",
+  "xa": "الزيارة المنزلية بعد الخروج هدفها استمرارية الرعاية (continuity of care) ومتابعة التعافي."
+ },
+ "6364": {
+  "x": "The nurse should first identify the barriers (transport, cost, knowledge) to keeping appointments and teach why follow-up matters.",
+  "xa": "نحدد أسباب الغياب (barriers) ونثقف المريض عن أهمية المتابعة."
+ },
+ "6365": {
+  "x": "Agoraphobia is treated with gradual, supported exposure (systematic desensitization); avoidance reinforces the fear and flooding into a crowded mall is overwhelming.",
+  "xa": "علاج رهاب الأماكن العامة (agoraphobia) بالتعرض التدريجي (gradual exposure)."
+ },
+ "6366": {
+  "x": "Falls are the main home hazard for older adults, so the nurse first checks for slippery or broken floors.",
+  "xa": "أول تقييم للسلامة عند كبار السن هو الأرضية (خطر السقوط falls)."
+ },
+ "6367": {
+  "x": "Removing hazards, improving lighting and using non-slip rugs lowers fall risk while respecting his independence.",
+  "xa": "نقلل خطر السقوط بإزالة العوائق والإضاءة الجيدة مع احترام استقلاليته."
+ },
+ "6368": {
+  "x": "Facing the client allows lip-reading and use of gestures; shouting or raising pitch distorts sound since high frequencies are lost first in presbycusis.",
+  "xa": "مع ضعيف السمع: نواجهه ونستخدم الإشارات، ولا نرفع الصوت أو نحدّه."
+ },
+ "6369": {
+  "x": "Determining whether an area is endemic (surveillance/case detection) is the secondary-prevention step for malaria; trees, spraying and prophylactic drugs prevent infection and are primary prevention.",
+  "xa": "تحديد إذا كانت المنطقة موبوءة (endemic) هو وقاية ثانوية للملاريا، والدواء الوقائي وقاية أولية.",
+  "a": 1
+ },
+ "6371": {
+  "x": "As vaccination rates went up, mortality went down; variables moving in opposite directions show an inverse (negative) relationship.",
+  "xa": "ارتفاع التطعيم مع انخفاض الوفيات = علاقة عكسية (inverse/negative).",
+  "q": "A community health team observes that as DTP and measles vaccination rates increased between 1986 and 1999, childhood mortality declined substantially. How is this relationship classified?"
+ },
+ "6374": {
+  "x": "Used needles go directly into a puncture-resistant sharps container without recapping to prevent needlestick injury.",
+  "xa": "الإبرة المستعملة توضع في حاوية الأدوات الحادة (sharps container) بدون تغطيتها."
+ },
+ "6375": {
+  "x": "A selective home visit targets high-risk families who need focused intervention and close monitoring.",
+  "xa": "الأسر عالية الخطورة تحتاج زيارة منزلية انتقائية (selective home visit)."
+ },
+ "6376": {
+  "x": "Assessment comes first: the nurse collects data to find the causes of low vaccination before planning a campaign.",
+  "xa": "أول خطوة هي التقييم وجمع البيانات (assessment) لمعرفة السبب."
+ },
+ "6377": {
+  "x": "HPV vaccination prevents infection and later cervical cancer before disease occurs, which is primary prevention.",
+  "xa": "لقاح HPV وقاية أولية (primary prevention)."
+ },
+ "6378": {
+  "x": "Vaccination is specific protection given to healthy people before disease, which is primary prevention; treatment, rehabilitation and tertiary care come after disease.",
+  "xa": "حملة التطعيم = وقاية أولية (specific protection).",
+  "o": [
+   "Treatment",
+   "Rehabilitation",
+   "Primary prevention (specific protection)",
+   "Tertiary care"
+  ]
+ },
+ "6379": {
+  "x": "Visiting the client at home to check adherence, lifestyle and give teaching is the home-visit role of community nursing.",
+  "xa": "متابعة المريض وتثقيفه في بيته = الزيارة المنزلية (home visit)."
+ },
+ "6380": {
+  "x": "The patient is the primary source of information and has the right to speak for themself, so the nurse confirms the information directly with the patient.",
+  "xa": "نتأكد من المعلومات من المريض نفسه لأنه المصدر الأساسي."
+ },
+ "6381": {
+  "x": "Detecting a new problem (high glucose) early and acting on it is secondary prevention, even though the stroke history itself would need tertiary care.",
+  "xa": "اكتشاف ارتفاع السكر لأول مرة = وقاية ثانوية (secondary)."
+ },
+ "6384": {
+  "x": "Health promotion improves general well-being in healthy people, such as education on diet and exercise; antibiotics, surgery and rehabilitation treat existing disease.",
+  "xa": "التثقيف عن الغذاء والرياضة = تعزيز الصحة (health promotion)."
+ },
+ "6385": {
+  "x": "Dengue spreads by Aedes mosquitoes, so vector control and removing standing-water breeding sites cut transmission; antibiotics do not treat viral illness.",
+  "xa": "حمى الضنك (dengue) تنتقل بالبعوض، ومكافحته وإزالة أماكن تكاثره توقفها."
+ },
+ "6386": {
+  "x": "Education programs address fears and misinformation and, combined with vaccination campaigns, improve acceptance respectfully.",
+  "xa": "مع رفض التطعيم: التثقيف الصحي وحملات التطعيم هي الأفضل."
+ },
+ "6387": {
+  "x": "Endemic means a disease is constantly present at its usual level in a defined area.",
+  "xa": "المرض الموجود دائماً بمستوى ثابت في منطقة = متوطن (endemic)."
+ },
+ "6389": {
+  "x": "A pandemic is an epidemic that spreads across countries and continents affecting large populations.",
+  "xa": "انتشار المرض عالمياً بين القارات = جائحة (pandemic)."
+ },
+ "6390": {
+  "x": "Worldwide spread of a disease is called a pandemic.",
+  "xa": "انتشار المرض عالمياً = pandemic."
+ },
+ "6391": {
+  "x": "Cases far above the expected level within one region or country define an epidemic; a pandemic would cross many countries.",
+  "xa": "انتشار سريع في منطقة واحدة بأعداد كبيرة = وباء (epidemic)."
+ },
+ "6392": {
+  "x": "A sudden rise in cases above the expected level in a community over a short time is an epidemic.",
+  "xa": "زيادة مفاجئة في الحالات بمجتمع معين خلال فترة قصيرة = epidemic."
+ },
+ "6393": {
+  "x": "A sudden, rapid spread limited to one country (Saudi Arabia) is classified as an epidemic, not a pandemic.",
+  "xa": "انتشار مفاجئ داخل دولة واحدة = وباء (epidemic)."
+ },
+ "6394": {
+  "x": "Rapid spread among many people within one country exceeds normal expectations and is an epidemic.",
+  "xa": "انتشار سريع في السعودية فقط = epidemic."
+ },
+ "6396": {
+  "x": "Vaccines given to healthy pilgrims before exposure prevent disease from occurring, which is primary prevention.",
+  "xa": "تطعيم الحجاج قبل الحج = وقاية أولية (primary)."
+ },
+ "6397": {
+  "x": "Post-exposure vaccination is given to people who are not yet ill to prevent disease onset, so it is primary (specific protection) prevention.",
+  "xa": "التطعيم بعد التعرض وقبل ظهور المرض = وقاية أولية (primary)."
+ },
+ "6398": {
+  "x": "Detecting elevated glucose and referring for treatment is early diagnosis and prompt treatment, i.e., secondary prevention.",
+  "xa": "اكتشاف ارتفاع السكر وتحويل المريض = وقاية ثانوية."
+ },
+ "6399": {
+  "x": "The new finding of high glucose and referral is early detection of a new problem, which is secondary prevention.",
+  "xa": "اكتشاف مشكلة جديدة مبكراً وتحويلها = secondary prevention."
+ },
+ "6400": {
+  "x": "Although the stroke itself needs tertiary care, discovering a new high glucose and referring the patient is early detection, i.e., secondary prevention.",
+  "xa": "اكتشاف ارتفاع السكر عند مريض الجلطة وتحويله = وقاية ثانوية."
+ },
+ "6402": {
+  "x": "Obesity occurring at high and increasing levels above what is expected in a population is described as an epidemic.",
+  "xa": "ارتفاع وتزايد السمنة في السعودية = epidemic."
+ },
+ "6403": {
+  "x": "BCG normally causes a small papule that may ulcerate and heal leaving a small scar at the injection site (usually left upper arm).",
+  "xa": "لقاح BCG يترك ندبة صغيرة (scar) مكان الإبرة وهذا طبيعي."
+ },
+ "6404": {
+  "x": "Cardiac rehabilitation after an MI limits disability and prevents complications in established disease, which is tertiary prevention.",
+  "xa": "التأهيل القلبي بعد الجلطة = وقاية ثالثية (tertiary)."
+ },
+ "6405": {
+  "x": "Teaching pilgrims about vaccines to prevent infection before it occurs is primary prevention.",
+  "xa": "تثقيف الحجاج عن التطعيم = وقاية أولية."
+ },
+ "6406": {
+  "x": "Encouraging BCG vaccination protects healthy workers before infection, which is primary prevention.",
+  "xa": "تطعيم العاملين بلقاح BCG = وقاية أولية."
+ },
+ "6407": {
+  "x": "Failing to provide needed, effective services such as Pap smear screening and education is underuse of care.",
+  "xa": "عدم تقديم خدمة مطلوبة مثل مسحة عنق الرحم (Pap smear) = قصور في الاستخدام (underuse)."
+ },
+ "6408": {
+  "x": "Meningococcal vaccine before Hajj prevents meningitis in healthy pilgrims, which is primary prevention.",
+  "xa": "لقاح الحمى الشوكية (meningococcal) قبل الحج = وقاية أولية."
+ },
+ "6409": {
+  "x": "Determining whether an area is endemic (surveillance and case detection) is secondary prevention for malaria; trees, larva-eating fish and spraying prevent mosquito bites and are primary prevention.",
+  "xa": "تحديد إذا كانت المنطقة موبوءة (endemic) = وقاية ثانوية للملاريا.",
+  "q": "A nurse is addressing malaria in Africa. Which action represents secondary prevention?",
+  "o": [
+   "Planting trees",
+   "Introducing fish that eat mosquito larvae",
+   "Determining whether the area is endemic",
+   "Spraying insecticides at night"
+  ],
+  "a": 2
+ },
+ "6410": {
+  "x": "Treating diagnosed chronic illness to reduce complications and improve quality of life is tertiary prevention.",
+  "xa": "تقليل مضاعفات المرض المزمن = وقاية ثالثية (tertiary)."
+ },
+ "6411": {
+  "x": "Obesity and a sedentary lifestyle are the leading modifiable causes of hypertension in Saudi Arabia; genetics, diet or stress alone do not explain it.",
+  "xa": "السمنة وقلة الحركة من أهم أسباب الضغط في السعودية."
+ },
+ "6413": {
+  "x": "Hajj vaccines are given to healthy people to prevent disease, which is primary prevention; 'ventilation' was a broken option.",
+  "xa": "تطعيم الحج = وقاية أولية (primary).",
+  "o": [
+   "Primary",
+   "Secondary",
+   "Tertiary",
+   "Quaternary"
+  ]
+ },
+ "6414": {
+  "x": "COVID-19 spreads mainly through respiratory droplets (and aerosols) from coughing, sneezing and talking.",
+  "xa": "كورونا (COVID-19) ينتقل أساساً بالرذاذ التنفسي (droplets)."
+ },
+ "6415": {
+  "x": "Hajj vaccination prevents disease before exposure, so it is primary prevention.",
+  "xa": "تطعيم الحج = وقاية أولية."
+ },
+ "6416": {
+  "x": "BCG is given to children (at birth in Saudi Arabia) to protect against severe TB forms; it is not routinely given to adults or pregnant women.",
+  "xa": "لقاح السل BCG يُعطى للأطفال (عند الولادة)."
+ },
+ "6417": {
+  "x": "Adolescents with ADHD have short attention spans, so brief clear instructions with family involvement work best; medications should not be stopped.",
+  "xa": "مع ADHD نستخدم تعليمات قصيرة وواضحة ونشرك الأسرة."
+ },
+ "6418": {
+  "x": "Educating about vaccination to prevent disease before it occurs is primary prevention.",
+  "xa": "التثقيف عن تطعيم الحج = وقاية أولية."
+ },
+ "6420": {
+  "x": "Vaccination education for pilgrims targets healthy people to prevent infection, which is primary prevention.",
+  "xa": "تثقيف الحجاج عن التطعيم = وقاية أولية."
+ },
+ "6421": {
+  "x": "Malaria is transmitted by the bite of an infected female Anopheles mosquito (a vector); TB, influenza and measles spread through the air.",
+  "xa": "الملاريا تنتقل عن طريق ناقل (vector) وهو البعوض."
+ },
+ "6423": {
+  "x": "Prevention measures (vaccination, hand hygiene, masks) stop infections before they start and are the best infection control strategy during Hajj.",
+  "xa": "الوقاية (prevention) هي أفضل طريقة لمكافحة العدوى في الحج."
+ },
+ "6424": {
+  "x": "Of the options, vaccination is the preventive measure aimed at TB; screening alone does not prevent infection and fluids or exercise have no role.",
+  "xa": "من الخيارات: التطعيم هو الإجراء الوقائي ضد السل."
+ },
+ "6425": {
+  "x": "The female Anopheles mosquito is the vector of malaria.",
+  "xa": "ناقل الملاريا هو البعوض (Anopheles mosquito)."
+ },
+ "6427": {
+  "x": "BCG vaccination is part of Saudi Arabia's national schedule to protect against TB, especially severe childhood forms; the other options do not affect transmission.",
+  "xa": "لقاح BCG هو الإجراء الفعال ضد السل في السعودية."
+ },
+ "6428": {
+  "x": "Community health nursing focuses on the health of families, groups and populations rather than individual hospital care.",
+  "xa": "تمريض المجتمع يركز على صحة الأسرة والمجتمع (population health)."
+ },
+ "6429": {
+  "x": "Pulmonary TB spreads through airborne droplet nuclei, requiring airborne precautions and an N95 respirator.",
+  "xa": "السل (TB) ينتقل عن طريق الهواء (airborne)."
+ },
+ "6430": {
+  "x": "Measles is airborne and highly contagious, so excluding the child from school and public places during the communicable period (about 4 days before to 4 days after the rash) prevents spread; antibiotics do not prevent viral measles.",
+  "xa": "الحصبة (measles) تنتقل بالهواء (airborne)، ونمنع الطفل من المدرسة خلال فترة العدوى.",
+  "q": "A child is diagnosed with measles (rubeola), which requires airborne precautions. What is the primary method of preventing the spread of this illness to other children in a community setting?"
+ },
+ "6431": {
+  "x": "Receiving a vaccine before exposure is primary prevention.",
+  "xa": "تلقي تطعيم الحج = وقاية أولية."
+ },
+ "6432": {
+  "x": "Rheumatic fever follows group A streptococcal throat infection, so prompt treatment of strep infections prevents it; prophylaxis should be continuous, not only during fever.",
+  "xa": "علاج التهاب الحلق البكتيري (strep) مبكراً يمنع الحمى الروماتيزمية."
+ },
+ "6433": {
+  "x": "Early penicillin treatment of streptococcal sore throat prevents rheumatic fever from developing, which is primary prevention.",
+  "xa": "علاج التهاب الحلق مبكراً بالبنسلين = وقاية أولية من الحمى الروماتيزمية."
+ },
+ "6434": {
+  "x": "Hajj vaccines protect healthy pilgrims before exposure, so they are primary prevention.",
+  "xa": "لقاح الحج = وقاية أولية."
+ },
+ "6435": {
+  "x": "Support groups with other mothers reduce isolation and give social support, and help screen for postpartum depression.",
+  "xa": "الأم التي تشعر بالعزلة نشجعها على مجموعات الدعم (support group)."
+ },
+ "6436": {
+  "x": "Gathering data on water, sanitation and disease prevalence to identify community health problems is community assessment.",
+  "xa": "جمع بيانات عن الماء والصرف والأمراض في المجتمع = تقييم المجتمع (community assessment).",
+  "o": [
+   "Community assessment",
+   "Screening and prevention",
+   "Home visits",
+   "Referral system"
+  ]
+ },
+ "6437": {
+  "x": "High BMI affecting a large and growing share of the Saudi population is described as an obesity epidemic.",
+  "xa": "انتشار السمنة بنسبة كبيرة في السعودية = epidemic."
+ },
+ "6438": {
+  "x": "A disease constantly present at a stable rate in a region, like malaria in parts of Africa, is endemic.",
+  "xa": "الملاريا موجودة دائماً بمعدل ثابت في أفريقيا = endemic."
+ },
+ "6439": {
+  "x": "Early identification and isolation of infectious cases (with prompt treatment) is the most effective way to stop TB spread; ventilation, BCG and education are supportive measures.",
+  "xa": "العزل المبكر (early isolation) لمرضى السل هو الأكثر فعالية لمنع انتشاره.",
+  "a": 1
+ },
+ "6442": {
+  "x": "Isolating infectious TB cases early (administrative control) is the most effective strategy for limiting spread, with ventilation as a supporting environmental control.",
+  "xa": "عزل مريض السل (isolation) هو الإجراء الأهم لمنع العدوى.",
+  "a": 1
+ },
+ "6443": {
+  "x": "Influenza vaccination before Hajj prevents illness in healthy pilgrims, which is primary prevention.",
+  "xa": "لقاح الإنفلونزا للحجاج = وقاية أولية."
+ },
+ "6444": {
+  "x": "BCG vaccination is the preventive measure in the Saudi national schedule to reduce TB, especially in children; antibiotics treat existing disease.",
+  "xa": "لقاح BCG هو الإجراء الوقائي ضد السل في السعودية."
+ },
+ "6445": {
+  "x": "Determining whether an area is endemic (surveillance/case detection) is secondary prevention; trees and larva-eating fish are primary measures and there is no routine malaria vaccine in Saudi Arabia.",
+  "xa": "تحديد إذا كانت المنطقة موبوءة = وقاية ثانوية للملاريا."
+ },
+ "6446": {
+  "x": "Poorly controlled diabetes and midlife hypertension are modifiable vascular risk factors for dementia; age, APOE-e4 and family history cannot be changed.",
+  "xa": "السكر والضغط غير المنضبطين عوامل خطر قابلة للتعديل (modifiable) للزهايمر."
+ },
+ "6447": {
+  "x": "A large, continuing rise in obesity across a country well above prior levels is classified as an epidemic.",
+  "xa": "زيادة كبيرة في السمنة في السعودية = epidemic."
+ },
+ "6448": {
+  "x": "Determining whether the area is endemic (surveillance) is the secondary-prevention activity; trees, larva-eating fish and spraying prevent mosquito exposure and are primary prevention.",
+  "xa": "تحديد إذا كانت المنطقة موبوءة (endemic) = وقاية ثانوية."
+ }
+}

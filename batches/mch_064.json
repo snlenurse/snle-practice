@@ -1,0 +1,404 @@
+{
+ "21129": {
+  "x": "Cleft lip is usually repaired early, at about 3 months (rule of 10s: ~10 weeks, 10 lb, Hb 10), to aid feeding, bonding and appearance; waiting until 12 months is unnecessary and immediate repair is not routine.",
+  "xa": "إصلاح الشفة الأرنبية (cleft lip) يتم عادة عند عمر 3 أشهر تقريباً."
+ },
+ "21130": {
+  "x": "The long-term goal of epispadias repair is to achieve normal urinary continence and sexual function, not just cosmetic appearance.",
+  "xa": "الهدف من عملية epispadias هو تبول طبيعي ووظيفة جنسية طبيعية.",
+  "o": [
+   "Cosmetic appearance only",
+   "Prevent infection",
+   "Improve mobility",
+   "Normal urination and sexual function"
+  ],
+  "a": 3
+ },
+ "21131": {
+  "x": "Hirschsprung disease is treated surgically by removing the aganglionic bowel segment (pull-through, sometimes with a temporary colostomy); diet and laxatives do not fix the missing nerve cells.",
+  "xa": "علاج Hirschsprung هو استئصال الجزء من الأمعاء الخالي من الخلايا العصبية جراحياً."
+ },
+ "21132": {
+  "x": "Pyloric stenosis is corrected by pyloromyotomy, which splits the thickened pyloric muscle; thickened feeds, antiemetics and antibiotics do not relieve the obstruction.",
+  "xa": "علاج تضيق البواب (pyloric stenosis) هو عملية pyloromyotomy."
+ },
+ "21133": {
+  "x": "Infants with cleft lip/palate are fed in an upright position with a special cleft nipple or squeeze bottle to reduce aspiration and air swallowing; withholding feeds or routine tube feeding is not needed.",
+  "xa": "رضاعة طفل الشفة الأرنبية تكون وهو جالس مستقيم مع حلمة أو رضّاعة خاصة.",
+  "o": [
+   "Breastfeeding only",
+   "Upright position using a special cleft nipple or squeeze bottle",
+   "No feeding until surgery",
+   "Tube feeding in all cases"
+  ]
+ },
+ "21135": {
+  "x": "Children lose heat quickly through their large body-surface area, so exposure to the cold operating room, cold fluids and anesthesia is the main cause of postoperative hypothermia.",
+  "xa": "أهم سبب لانخفاض حرارة الطفل بعد العملية هو التعرض للبرد في البيئة (environmental exposure)."
+ },
+ "21136": {
+  "x": "The most serious complication of intussusception is bowel obstruction leading to ischemia, necrosis and perforation; currant-jelly stool and dehydration are signs or effects rather than the gravest risk.",
+  "xa": "أخطر مضاعفة في intussusception هي انسداد الأمعاء وموت أنسجتها (necrosis).",
+  "o": [
+   "Impaired swallowing due to vomiting",
+   "Bowel obstruction or necrosis",
+   "Dehydration",
+   "Bloody stool (currant jelly)"
+  ],
+  "a": 1
+ },
+ "21142": {
+  "x": "Accurate weight on an age-appropriate scale is the key preoperative measurement in children because drug, anesthetic and fluid doses are calculated by weight.",
+  "xa": "أهم قياس قبل العملية للطفل هو الوزن لأن الجرعات تُحسب على الوزن."
+ },
+ "21143": {
+  "x": "After cleft lip repair the infant is kept on the back (or side) so the suture line is not rubbed on the bedding; prone positioning is avoided and suctioning near the suture line can damage it.",
+  "xa": "بعد إصلاح الشفة الأرنبية يُوضع الطفل على ظهره ولا يوضع على بطنه (prone) لحماية الجرح.",
+  "a": 3
+ },
+ "21146": {
+  "x": "Anorectal manometry is the non-invasive test for Hirschsprung disease, showing absence of the rectoanal relaxation reflex; rectal biopsy is the invasive confirmatory test.",
+  "xa": "الفحص غير الجراحي لـ Hirschsprung هو anorectal manometry.",
+  "o": [
+   "Rectal biopsy",
+   "Stool culture",
+   "Anorectal manometry",
+   "CT scan"
+  ],
+  "a": 2
+ },
+ "21147": {
+  "x": "Anorectal manometry measures internal anal sphincter pressure without tissue sampling, making it the non-invasive test; biopsy is invasive and CT/colonoscopy are not diagnostic.",
+  "xa": "anorectal manometry هو الفحص غير الجراحي لـ Hirschsprung."
+ },
+ "21148": {
+  "x": "Hirschsprung disease is caused by congenital absence of ganglion (nerve) cells in a segment of colon, so it cannot relax and peristalsis fails, causing functional obstruction.",
+  "xa": "سبب Hirschsprung هو غياب الخلايا العصبية (ganglion cells) في جزء من القولون."
+ },
+ "21149": {
+  "x": "After combined cleft lip and palate repair, side-lying allows oral secretions to drain and prevents aspiration while avoiding pressure on the lip suture line (prone would rub the lip).",
+  "xa": "بعد عملية الشفة وسقف الحلق يوضع الطفل على جنبه (side-lying) لتصريف الإفرازات."
+ },
+ "21151": {
+  "x": "Before Wilms tumor surgery the nurse monitors vital signs, especially blood pressure (renin-related hypertension), and must never palpate or massage the abdomen because it may rupture the tumor.",
+  "xa": "قبل عملية Wilms tumor نراقب العلامات الحيوية خاصة الضغط، وممنوع جس البطن."
+ },
+ "21154": {
+  "x": "An olive-shaped mass in the right upper abdomen (hypertrophied pylorus) is the classic sign of pyloric stenosis; board-like abdomen, rebound tenderness and Murphy's sign suggest peritonitis or gallbladder disease.",
+  "xa": "العلامة المميزة لتضيق البواب هي كتلة بشكل حبة الزيتون (olive-shaped mass)."
+ },
+ "21156": {
+  "x": "Opioid analgesics depress the respiratory center and are the most common cause of a falling respiratory rate after surgery; anxiety and fever increase the rate.",
+  "xa": "المسكنات الأفيونية (opioids) هي أكثر سبب لبطء التنفس بعد العملية عند الأطفال."
+ },
+ "21158": {
+  "x": "Infection after cleft lip repair is prevented by gently cleaning the suture line (e.g., with sterile water or saline) after each feeding; suctioning or objects in the mouth can traumatize the repair.",
+  "xa": "لمنع الالتهاب بعد إصلاح الشفة الأرنبية ننظف خط الغرز بلطف بعد كل رضعة.",
+  "q": "What should the nurse do after cleft lip repair to prevent infection?",
+  "o": [
+   "Nasopharyngeal suction",
+   "Oral suction",
+   "No suction",
+   "Clean the suture line gently after each feeding"
+  ],
+  "a": 3
+ },
+ "21159": {
+  "x": "Before surgical closure, a myelomeningocele sac is covered with a sterile, non-adherent dressing moistened with normal saline to keep it from drying, cracking and becoming infected; dry dressings stick and can rupture the sac.",
+  "xa": "كيس spina bifida يُغطى بشاش معقم مبلل بمحلول ملحي (saline) قبل العملية.",
+  "q": "What type of dressing is placed over a myelomeningocele (spina bifida) sac before surgical repair?",
+  "o": [
+   "Sterile saline-moistened gauze",
+   "Dry dressing",
+   "Antibiotic ointment only",
+   "Leave it uncovered"
+  ]
+ },
+ "21160": {
+  "x": "The key teaching for parents of an infant with cleft lip/palate is correct feeding: upright position, special nipple, small amounts and frequent burping to prevent aspiration and ensure growth.",
+  "xa": "أهم تعليم لأم طفل الشفة الأرنبية هو وضعية وطريقة الرضاعة الصحيحة.",
+  "a": 2
+ },
+ "21163": {
+  "x": "Cleft palate is usually repaired at about 12-18 months (before 18 months) so the palate is closed before speech develops while allowing for palatal growth; 4-6 months is the timing for lip repair.",
+  "xa": "إصلاح سقف الحلق (cleft palate) يكون عادة بين 12 و18 شهر قبل بداية الكلام.",
+  "a": 2
+ },
+ "21165": {
+  "x": "Cleft lip repair is performed early, around 3-6 months of age, to improve feeding, bonding and appearance; delaying beyond 1 year is unnecessary.",
+  "xa": "أفضل وقت لإصلاح الشفة الأرنبية هو عمر 3-6 أشهر."
+ },
+ "21166": {
+  "x": "Cleft palate repair is done at about 6-12 months, before the child begins to speak, to promote normal speech development; waiting past 2 years worsens speech outcomes.",
+  "xa": "إصلاح سقف الحلق يكون بين 6-12 شهر قبل أن يبدأ الطفل الكلام."
+ },
+ "21167": {
+  "x": "Cleft lip is typically repaired around 3-6 months of age; immediate newborn repair is not routine and delaying to 2 years or adolescence harms feeding and bonding.",
+  "xa": "إصلاح الشفة الأرنبية يتم تقريباً عند عمر 3-6 أشهر."
+ },
+ "21169": {
+  "x": "Cleft palate is usually repaired by about 12 months of age, before speech develops; repair at 3 years is too late for normal speech and newborn repair is not done.",
+  "xa": "سقف الحلق المشقوق يُصلح عند عمر 12 شهر تقريباً."
+ },
+ "21171": {
+  "x": "Elbow restraints after cleft lip repair are removed every 2 hours, one at a time under supervision, to check skin and circulation and allow range of motion.",
+  "xa": "قيود الكوع بعد إصلاح الشفة تُفك وتُفحص كل ساعتين."
+ },
+ "21173": {
+  "x": "Intussusception classically causes 'currant jelly' stools (blood mixed with mucus) along with colicky abdominal pain and a sausage-shaped mass.",
+  "xa": "براز يشبه الجيلي الأحمر (currant jelly stool) علامة مميزة لـ intussusception."
+ },
+ "21174": {
+  "x": "The Barlow test (adduction with posterior pressure to dislocate the hip) together with the Ortolani test is used to screen infants for DDH; Babinski, Romberg and Brudzinski test other systems.",
+  "xa": "فحص Barlow يُستخدم لتقييم خلع الورك الولادي (DDH)."
+ },
+ "21176": {
+  "x": "In TEF, swallowed saliva cannot pass to the stomach, so the newborn has excessive frothy saliva, choking, coughing and cyanosis with feeds; projectile vomiting suggests pyloric stenosis.",
+  "xa": "اللعاب الرغوي الكثير والاختناق من علامات TEF عند الرضيع."
+ },
+ "21177": {
+  "x": "Frequent swallowing and throat clearing is the earliest sign of post-tonsillectomy bleeding because the child swallows trickling blood; hypotension is a late sign.",
+  "xa": "كثرة البلع بعد استئصال اللوزتين أول علامة على النزيف."
+ },
+ "21178": {
+  "x": "Rectal biopsy showing absent ganglion cells is the definitive test that confirms Hirschsprung disease.",
+  "xa": "خزعة المستقيم (rectal biopsy) هي الفحص الذي يؤكد تشخيص Hirschsprung."
+ },
+ "21179": {
+  "x": "After cleft lip repair, feeding resumes with a soft, wide-based (cleft-type) nipple or syringe that avoids pressure and sucking strain on the lip; straws are forbidden and prolonged fasting is unnecessary.",
+  "xa": "بعد إصلاح الشفة الأرنبية نستخدم حلمة واسعة خاصة ونتجنب الشفاط (straw)."
+ },
+ "21180": {
+  "x": "Infants with cleft lip and palate are fed upright with a special nipple or feeder and burped frequently because they swallow much air; flat or rapid feeding increases aspiration.",
+  "xa": "رضاعة طفل الشفة والحلق المشقوق تكون وهو مستقيم بحلمة خاصة مع تجشئة متكررة."
+ },
+ "21181": {
+  "x": "Hirschsprung disease causes chronic constipation (ribbon-like stools), abdominal distention and failure to thrive because stool cannot pass the aganglionic segment.",
+  "xa": "الإمساك وضعف النمو (failure to thrive) من علامات Hirschsprung."
+ },
+ "21182": {
+  "x": "Pyloric stenosis causes projectile, non-bilious vomiting because the obstruction is above the duodenum where bile enters; bilious vomiting suggests a lower obstruction.",
+  "xa": "تضيق البواب يسبب استفراغ قوي (projectile) بدون عصارة صفراء."
+ },
+ "21184": {
+  "x": "After cleft lip repair, a priority is protecting the suture line and preventing infection so the lip heals with minimal scarring.",
+  "xa": "بعد إصلاح الشفة الأرنبية الأولوية حماية الجرح ومنع الالتهاب."
+ },
+ "21185": {
+  "x": "After cleft palate repair, feeding is by cup, spoon side or syringe; straws, pacifiers and regular nipples are avoided because sucking and objects can disrupt the palate suture line.",
+  "xa": "بعد إصلاح سقف الحلق نرضع بالملعقة أو السرنجة، ونمنع الشفاط والسكاتة."
+ },
+ "21186": {
+  "x": "Abdominal ultrasound is the first-line test for intussusception, showing a 'target' or 'doughnut' sign; an air or contrast enema can also reduce it.",
+  "xa": "الأشعة الصوتية (ultrasound) تُستخدم لتشخيص intussusception."
+ },
+ "21187": {
+  "x": "After airway safety, managing pain is a priority after cleft palate repair because pain and crying strain the suture line and interfere with feeding and rest.",
+  "xa": "بعد عملية سقف الحلق التحكم بالألم أولوية لأن البكاء يضغط على الجرح."
+ },
+ "21189": {
+  "x": "Cleft palate disrupts Eustachian tube function and palatal closure, leading to recurrent otitis media, hearing loss and speech problems.",
+  "xa": "التهابات الأذن المتكررة ومشاكل الكلام من مضاعفات cleft palate."
+ },
+ "21190": {
+  "x": "Elbow restraints keep the infant's hands away from the mouth to protect the suture line after cleft repair; oral suction, prone position (for lip) and straws can damage the repair.",
+  "xa": "بعد إصلاح الشفة والحلق نستخدم قيود الكوع (elbow restraints) لحماية الجرح."
+ },
+ "21191": {
+  "x": "Children with intussusception draw their knees to the chest during pain spasms; a knee-chest position of comfort helps relieve the colicky pain.",
+  "xa": "وضعية ضم الركبتين للصدر (knee-chest) تخفف ألم intussusception."
+ },
+ "21192": {
+  "x": "After tonsillectomy, soft, cool, non-irritating foods such as mashed potatoes are best; rough, spicy or acidic foods (chips, hot dogs, raw salad) can irritate the throat and cause bleeding.",
+  "xa": "بعد استئصال اللوزتين نعطي أكل لين مثل البطاطس المهروسة ونتجنب الأكل الخشن.",
+  "q": "A 5-year-old child is postoperative after tonsillectomy. Which food should the nurse advise the parents to give the child after discharge from the hospital?"
+ },
+ "21197": {
+  "x": "Lying on the side (or supine with head raised) protects the lip suture line from rubbing and lets secretions drain to prevent aspiration; prone and flat positions are avoided.",
+  "xa": "بعد إصلاح الشفة الأرنبية يوضع الطفل على جنبه أو على ظهره مع رفع الرأس."
+ },
+ "21198": {
+  "x": "Hypoactive bowel sounds in all quadrants suggest postoperative paralytic ileus, a complication; normal blood gases, vital signs and bilirubin are reassuring.",
+  "xa": "ضعف أصوات الأمعاء في كل الأرباع بعد العملية علامة على مضاعفات مثل paralytic ileus.",
+  "q": "Which finding indicates that a child may be developing a postoperative complication?",
+  "o": [
+   "pH 7.35-7.45, HCO3 22-26 mEq/L",
+   "Hypoactive bowel sounds in all quadrants",
+   "Normal vital signs",
+   "Normal bilirubin level"
+  ],
+  "a": 1
+ },
+ "21199": {
+  "x": "Hirschsprung disease is a congenital absence of ganglion cells in part of the colon, causing functional bowel obstruction; it is not infectious or autoimmune.",
+  "xa": "Hirschsprung هو غياب خلقي للخلايا العصبية في القولون يسبب انسداد."
+ },
+ "21200": {
+  "x": "Pyloromyotomy (Ramstedt procedure) splits the hypertrophied pyloric muscle down to the mucosa and is the definitive treatment for pyloric stenosis.",
+  "xa": "العلاج النهائي لتضيق البواب هو pyloromyotomy."
+ },
+ "21201": {
+  "x": "The Barlow maneuver tests hip instability by adducting the hip and pushing it backward to see if it dislocates; Brudzinski tests meningitis, Romberg balance and Allen hand circulation.",
+  "xa": "فحص Barlow يكشف عدم ثبات الورك في DDH."
+ },
+ "21204": {
+  "x": "Genital surgery such as hypospadias repair is done before about 3 years (ideally 6-18 months) to avoid body-image problems and castration anxiety and to be complete before toilet training.",
+  "xa": "عمليات الأعضاء التناسلية مثل hypospadias تُجرى قبل 3 سنوات لتجنب مشاكل صورة الجسم والقلق النفسي.",
+  "q": "Why is genital surgery (such as hypospadias repair) usually recommended before 3 years of age?",
+  "o": [
+   "Lower infection risk and better healing",
+   "Higher pain tolerance",
+   "Improved cosmetic outcome only",
+   "To avoid body-image problems and castration anxiety"
+  ],
+  "a": 3
+ },
+ "21205": {
+  "x": "Hypospadias is repaired early (ideally 6-18 months, before 3 years) so it is done before toilet training and before the child develops body image and castration anxiety.",
+  "xa": "يُصلح hypospadias قبل 3 سنوات قبل تدريب الحمام ولتجنب القلق النفسي وصورة الجسم.",
+  "o": [
+   "Before the penis and urethra are fully developed",
+   "Before toilet training and to avoid body-image and castration anxiety",
+   "To reduce pain",
+   "To improve fertility"
+  ],
+  "a": 1
+ },
+ "21207": {
+  "x": "Elbow restraints stop the infant from bending the arms to reach the mouth while still allowing arm movement, making them ideal after cleft palate repair; wrist or mummy restraints are more restrictive.",
+  "xa": "بعد إصلاح سقف الحلق نستخدم قيود الكوع (elbow restraints) لمنع لمس الجرح.",
+  "q": "A 6-month-old infant has recently undergone a cleft palate repair. To prevent the infant from touching the surgical site, what type of restraint is most appropriate?"
+ },
+ "21208": {
+  "x": "After cleft lip repair the infant lies on the back (with the head turned or raised) or on the side so the lip suture line does not touch the bed; prone is contraindicated.",
+  "xa": "بعد إصلاح الشفة الأرنبية الطفل يكون على ظهره مع لف الرأس، ولا يوضع على بطنه.",
+  "q": "What is the best position after cleft lip surgery?"
+ },
+ "21209": {
+  "x": "After pyloromyotomy the infant needs adequate analgesia, and small feeds usually restart within hours; some vomiting is common in the first 24-48 hours, and prolonged NPO is unnecessary.",
+  "xa": "بعد عملية تضيق البواب نعطي مسكن مناسب للطفل، والاستفراغ الخفيف شائع أول 24-48 ساعة.",
+  "q": "A 1-month-old infant has had surgery for hypertrophic pyloric stenosis. Which of the following is an appropriate postoperative intervention?",
+  "o": [
+   "Keep the infant NPO for one week",
+   "Administer proper analgesia until the infant's discomfort resolves",
+   "Start full-strength feeding immediately after surgery",
+   "Vomiting is uncommon in the first 24-48 hours"
+  ],
+  "a": 1
+ },
+ "21210": {
+  "x": "For recurrent otitis media with persistent middle-ear effusion, myringotomy with tympanostomy tube insertion drains fluid and ventilates the middle ear; mastoidectomy and tympanoplasty are for other problems.",
+  "xa": "التهاب الأذن الوسطى المتكرر يُعالج بـ myringotomy مع تركيب أنابيب.",
+  "q": "A 4-year-old child is seen in the clinic for ear pain. An otoscopic exam reveals fluid behind the tympanic membrane, but hearing tests are normal. The child has recurrent otitis media. The nurse discusses surgical options with the parents. Which surgical intervention is most appropriate?"
+ },
+ "21211": {
+  "x": "After infective endocarditis, good dental hygiene and regular dental care reduce bacteremia from oral bacteria, the main source of reinfection.",
+  "xa": "بعد التهاب شغاف القلب (endocarditis) العناية بالأسنان تقلل خطر رجوع العدوى.",
+  "q": "A 16-year-old girl with a heart infection (endocarditis) after a nose piercing is treated with IV antibiotics. What discharge advice reduces the risk of reinfection?"
+ },
+ "21212": {
+  "x": "Folic acid taken before conception and in early pregnancy reduces the risk of neural tube defects such as spina bifida and anencephaly.",
+  "xa": "حمض الفوليك (folic acid) قبل وأثناء بداية الحمل يمنع عيوب الأنبوب العصبي.",
+  "q": "Taking folic acid before and during early pregnancy is recommended to prevent which specific congenital disabilities?"
+ },
+ "21214": {
+  "x": "After tonsillectomy, soft, bland foods like mashed potatoes and lukewarm soup are best; hard, acidic or spicy foods irritate the throat and may cause bleeding.",
+  "xa": "بعد استئصال اللوزتين نعطي أكل لين مثل البطاطس المهروسة والشوربة.",
+  "q": "A 5-year-old child is postoperative after a tonsillectomy. What food should the nurse advise the parents to give the child after discharge?"
+ },
+ "21215": {
+  "x": "Children's bones heal faster than adults'; in later childhood (school age) a fracture typically heals in about 6 weeks, versus about 4 weeks in early childhood and 8-12 weeks in adolescence.",
+  "xa": "كسر العظم عند طفل بعمر المدرسة يلتئم تقريباً خلال 6 أسابيع.",
+  "q": "A 9-year-old girl has a fracture in her right fibula. What is the expected bone healing period?",
+  "a": 1
+ },
+ "21216": {
+  "x": "A child with intussusception has episodes of severe colicky pain during which they draw the knees up to the chest, often with currant-jelly stools; painless bright red bleeding suggests Meckel diverticulum.",
+  "xa": "طفل intussusception يضم ركبتيه لصدره من شدة الألم المتقطع.",
+  "q": "A child with intussusception (telescoping of the bowel) would typically exhibit which behavior or physical sign?"
+ },
+ "21218": {
+  "x": "Sodium restriction is the key diet change in heart failure because sodium causes fluid retention and worsens edema and cardiac workload.",
+  "xa": "أهم قيد غذائي لمريض فشل القلب هو تقليل الملح (low sodium).",
+  "q": "A patient with a history of heart failure is prescribed a diet. What is the most important dietary restriction for this patient?"
+ },
+ "21219": {
+  "x": "A sausage-shaped mass in the right upper quadrant with colicky pain and currant-jelly stool is typical of intussusception; pyloric stenosis presents with an olive-shaped mass and projectile vomiting.",
+  "xa": "الكتلة بشكل السجق (sausage-shaped) في أعلى يمين البطن تدل على intussusception.",
+  "q": "An infant has colicky abdominal pain and a sausage-shaped mass in the right upper quadrant. Which of the following is the most likely diagnosis?",
+  "o": [
+   "Hirschsprung disease",
+   "Hypertrophic pyloric stenosis",
+   "Infant colic",
+   "Intussusception"
+  ]
+ },
+ "21220": {
+  "x": "Projectile vomiting with a palpable olive-shaped mass in the upper abdomen is classic for pyloric stenosis.",
+  "xa": "الاستفراغ القوي مع كتلة بشكل الزيتون يدل على pyloric stenosis.",
+  "q": "A child is brought to the emergency department with projectile vomiting and an olive-shaped mass in the upper abdomen. The nurse suspects which condition?"
+ },
+ "21221": {
+  "x": "After tonsillectomy the child is placed side-lying (or prone) so blood and secretions drain from the mouth and are not aspirated.",
+  "xa": "بعد استئصال اللوزتين يوضع الطفل على جنبه لتصريف الإفرازات ومنع الشفط للرئة.",
+  "q": "A 6-year-old child has returned from the operating room after a tonsillectomy. In what position should the nurse place the child?"
+ },
+ "21222": {
+  "x": "The hallmark of pyloric stenosis is a palpable olive-like mass in the right upper abdomen, with projectile non-bilious vomiting.",
+  "xa": "العلامة الأساسية لتضيق البواب هي كتلة تشبه الزيتونة.",
+  "q": "What is the hallmark sign of pyloric stenosis?"
+ },
+ "21223": {
+  "x": "Birth weight doubles by about 5-6 months and triples by 12 months, so a 9-month-old should weigh about 8-9 kg; having only doubled (6.2 kg) suggests underweight and failure to thrive.",
+  "xa": "وزن الطفل يتضاعف عند 5-6 أشهر ويصبح 3 أضعاف عند سنة، فوزن 6.2 كجم عند 9 أشهر يدل على نقص نمو.",
+  "q": "A baby's birth weight was 3.1 kg. At 9 months old, the baby weighs 6.2 kg. The nurse should be concerned about which condition?"
+ },
+ "21224": {
+  "x": "School-age children understand concrete explanations best, so simple language with a drawing of the eye is most effective; detailed diagrams or pamphlets are too complex and talk of 'cuts' can frighten.",
+  "xa": "لطفل بعمر المدرسة نشرح بكلمات بسيطة مع رسم توضيحي.",
+  "q": "A 10-year-old child is scheduled for eye surgery. What is the most effective way for the nurse to explain the procedure to the child?"
+ },
+ "21226": {
+  "x": "Elbow restraints after cleft lip repair are removed every 2 hours (one at a time, with supervision) to check skin and circulation and allow movement.",
+  "xa": "قيود الكوع بعد إصلاح الشفة تُفك كل ساعتين لفحص الجلد والدورة الدموية.",
+  "q": "A child had a cleft lip repaired and is currently in elbow restraints. What should the nurse do?"
+ },
+ "21227": {
+  "x": "Opioid medications depress the brainstem respiratory center and commonly lower the respiratory rate after surgery in children; antibiotics do not.",
+  "xa": "الأدوية الأفيونية (opioids) تقلل معدل التنفس بعد العملية.",
+  "q": "What causes a decrease in the respiratory rate in children post-operatively, leading to alterations in vital signs?"
+ },
+ "21228": {
+  "x": "In pyloric stenosis the hypertrophied pylorus is felt as an olive-like mass in the right upper abdomen (right of midline), and visible gastric peristaltic waves move from left to right.",
+  "xa": "في تضيق البواب نجس كتلة زيتونية في الجهة اليمنى من البطن.",
+  "q": "A 1-month-old infant is admitted to the surgical unit with hypertrophic pyloric stenosis and is scheduled for surgery. Which of the following is the finding on abdominal examination?",
+  "o": [
+   "Palpable olive-like mass on the left side",
+   "Palpable olive-like mass on the right side",
+   "Palpable olive-like mass that moves from left to right",
+   "Palpable olive-like mass that moves from right to left"
+  ]
+ },
+ "21229": {
+  "x": "A young infant (typically 2-8 weeks) with projectile non-bilious vomiting and an olive-like RUQ mass has pyloric stenosis.",
+  "xa": "الرضيع مع استفراغ قوي غير صفراوي وكتلة زيتونية = pyloric stenosis.",
+  "q": "A few-weeks-old infant has projectile, non-bilious vomiting and an olive-like mass in the right upper quadrant. What is the diagnosis?"
+ },
+ "21230": {
+  "x": "Folic acid supplementation before and during early pregnancy lowers the risk of cleft lip/palate as well as neural tube defects; immunizations do not prevent clefts.",
+  "xa": "لتقليل خطر الشفة الأرنبية ننصح الحامل بأخذ حمض الفوليك (folic acid).",
+  "q": "What action helps prevent cleft lip and palate?",
+  "o": [
+   "Give immunizations",
+   "Advise folic acid supplementation before and during pregnancy",
+   "Avoid breastfeeding",
+   "Bed rest during pregnancy"
+  ],
+  "a": 1
+ },
+ "21231": {
+  "x": "Surgery for Hirschsprung disease removes the aganglionic bowel segment and pulls normal bowel down to the anus, relieving the obstruction; a colostomy may be temporary but is not the purpose.",
+  "xa": "هدف عملية Hirschsprung هو استئصال الجزء الخالي من الأعصاب لفك الانسداد.",
+  "q": "A 9-month-old child has Hirschsprung disease and is scheduled for surgery. What is the purpose of the surgical intervention?"
+ }
+}

@@ -1,0 +1,379 @@
+{
+ "6213": {
+  "a": 0,
+  "q": "Community Health Nursing (CHN) is a community-based practice. Which best explains this statement?",
+  "x": "Community-based means care is delivered where people live, work and study (their natural environment), not inside the hospital. Community diagnosis and priority setting are steps of the process, not the meaning of 'community-based'.",
+  "xa": "التمريض المجتمعي يقدَّم في بيئة الناس الطبيعية (البيت، المدرسة، العمل)."
+ },
+ "6214": {
+  "x": "Vaccination prevents a disease before it starts in healthy people, which is primary prevention.",
+  "xa": "التطعيم قبل الحج = وقاية أولية (Primary prevention)."
+ },
+ "6216": {
+  "x": "The first epidemiological step in an outbreak is to confirm/identify the disease (verify the diagnosis); classification, dating and further reporting follow.",
+  "xa": "أول خطوة في التفشي: التأكد من تشخيص المرض."
+ },
+ "6218": {
+  "x": "Follow-up care and teaching in the patient's home after discharge is the role of the community (home health) nurse.",
+  "xa": "الزيارة المنزلية بعد الخروج من مهام ممرض المجتمع (Community nurse)."
+ },
+ "6220": {
+  "x": "The main thrust of public health nursing is prevention and health promotion rather than curative care; home care, free service and teamwork are not its defining feature.",
+  "xa": "أهم ما يميز تمريض الصحة العامة: التركيز على الوقاية لا العلاج."
+ },
+ "6221": {
+  "q": "Why would a hospital use surveillance?",
+  "x": "Infection surveillance collects and analyses data on infections so the hospital can improve quality of care and patient outcomes; it does not eliminate pathogens, and VAP is only one of many targets.",
+  "xa": "الترصد (Surveillance) في المستشفى هدفه تحسين جودة الرعاية والنتائج."
+ },
+ "6224": {
+  "x": "Giving a vaccine to healthy pilgrims before exposure prevents meningitis from occurring, so it is primary prevention.",
+  "xa": "لقاح السحايا قبل الحج = وقاية أولية."
+ },
+ "6228": {
+  "q": "During a home visit to give health instruction, the community nurse enters the family's garage and notices that the car's oil has expired. What should the nurse advise?",
+  "x": "Expired motor oil should not be used, given away or thrown in the trash; it should be returned/changed through the company or a proper service so it is disposed of safely.",
+  "xa": "الزيت المنتهي لا يُستخدم ولا يُرمى؛ يُغيَّر ويُتخلص منه عن طريق الجهة المختصة."
+ },
+ "6229": {
+  "x": "In the pre-entry phase the nurse reviews referral information, contacts the family and schedules the visit; goal setting and assessment happen during the in-home phase.",
+  "xa": "مرحلة ما قبل الزيارة: جمع المعلومات وتحديد موعد الزيارة."
+ },
+ "6233": {
+  "x": "Ebola spreads through direct contact with blood or body fluids of an infected person (or contaminated items); it is not airborne or vector-borne.",
+  "xa": "الإيبولا تنتقل بالتلامس المباشر مع الدم وسوائل الجسم (Direct contact)."
+ },
+ "6235": {
+  "q": "Malaria transmission occurs constantly in large areas of Central and South America, Africa and Asia. This pattern is described as:",
+  "o": [
+   "Epidemic",
+   "Endemic",
+   "Pandemic",
+   "Sporadic"
+  ],
+  "x": "A disease that is constantly present at a usual level in a particular region is endemic, like malaria in tropical areas.",
+  "xa": "المرض الموجود باستمرار في منطقة معينة = متوطن (Endemic)."
+ },
+ "6236": {
+  "q": "A 36-year-old son is the primary caregiver for his 76-year-old father, who has many chronic diseases and needs full-time assistance. He discusses with the community nurse referring his father to an elderly day care center. Which group of elderly people do such services mainly serve?",
+  "x": "Adult day care centers mainly support dependent older adults whose family caregivers are busy (working) and need help with care during the day, giving respite to the caregiver.",
+  "xa": "مراكز الرعاية النهارية للمسنين تخدم من لديهم مقدم رعاية مشغول يحتاج مساعدة."
+ },
+ "6237": {
+  "x": "The nurse should work collaboratively with the parents to plan consistent ways to teach expected behavior; agreeing with punishment, dismissing the problem or criticizing the parents is not therapeutic.",
+  "xa": "الأفضل التعاون مع الوالدين لتعليم الطفل السلوك الصحيح وتوضيح المتوقع منه."
+ },
+ "6240": {
+  "a": 2,
+  "q": "A community health nurse should know the morbidity and mortality rates of the most common diseases at national and international levels. What is the main reason for this?",
+  "x": "Knowing national and international rates lets the nurse compare the prevalence of disease between communities and so identify where local rates are higher and need action.",
+  "xa": "معرفة المعدلات المحلية والدولية تساعد على مقارنة انتشار المرض بين المجتمعات."
+ },
+ "6241": {
+  "o": [
+   "Check stored water every year and change it if expired",
+   "Store 3 gallons of water for each person for 3 days (1 gallon per person per day)",
+   "Animals do not need a plan because they can survive",
+   "Prepare a bag storing food, water and other supplies for 7 days"
+  ],
+  "x": "Disaster preparedness guidance is at least 1 gallon of water per person per day for a minimum of 3 days; stored water should be replaced more often (about every 6 months), and pets need a plan too.",
+  "xa": "خطة الكوارث: غالون ماء لكل شخص يوميًا لمدة 3 أيام على الأقل."
+ },
+ "6246": {
+  "o": [
+   "Restrain the patient",
+   "Blame the patient for the falls",
+   "Arrange the room and provide a night light",
+   "Explain that the falls are caused by cognitive impairment"
+  ],
+  "x": "Making the environment safe (clear clutter, night light) is the appropriate protective intervention among these options; restraints increase injury and blaming is not therapeutic. The nurse should also document unexplained injuries carefully and keep possible elder abuse in mind.",
+  "xa": "لمريض الزهايمر: تأمين الغرفة وإضاءة ليلية لمنع السقوط، مع الانتباه لاحتمال الإساءة."
+ },
+ "6247": {
+  "o": [
+   "Coronary artery disease",
+   "Smoking",
+   "Hemophilia",
+   "Hyperlipidemia"
+  ],
+  "x": "CAD, smoking and hyperlipidemia all raise the risk of myocardial infarction, while hemophilia (a bleeding disorder) is not a risk factor.",
+  "xa": "الهيموفيليا (Hemophilia) ليست من عوامل خطر الجلطة القلبية."
+ },
+ "6251": {
+  "q": "A flu that started in Hong Kong and spread to many other countries is called:",
+  "o": [
+   "Epidemic",
+   "Endemic",
+   "Pandemic",
+   "Sporadic"
+  ],
+  "x": "A disease spreading across many countries or continents is a pandemic, like the 1968 Hong Kong flu.",
+  "xa": "المرض المنتشر في عدة دول وقارات = جائحة (Pandemic)."
+ },
+ "6255": {
+  "x": "Core group formation is the step where potential community leaders are identified and trained so they can lead the community later.",
+  "xa": "تدريب القادة المحتملين يتم في مرحلة تكوين المجموعة الأساسية (Core group formation)."
+ },
+ "6256": {
+  "x": "A national BCG vaccination campaign protects the population (especially children) against TB at a community level; hospital ventilation and isolation of inpatients only act inside hospitals.",
+  "xa": "حملة لقاح BCG الوطنية تقلل انتشار السل في المجتمع."
+ },
+ "6257": {
+  "x": "The side-lying position lets the mother rest while feeding at night and is the most comfortable for night feeds.",
+  "xa": "الرضاعة الليلية: وضعية الاستلقاء على الجنب (Side lying) لراحة الأم."
+ },
+ "6258": {
+  "x": "In the classic model, impairment is loss of a body part or function, while disability is difficulty in carrying out activities (such as walking) because of that loss.",
+  "xa": "الإعاقة (Disability) = صعوبة في أداء الأنشطة."
+ },
+ "6259": {
+  "a": 3,
+  "q": "Pancreatic cancer has a very low survival rate when diagnosed at a late stage (only about 1% survive 2 years). Which statement best describes its mortality rate?",
+  "x": "Because almost everyone who develops the disease dies of it within a short time, the mortality rate is approximately equal to the incidence rate. Mortality cannot exceed incidence for long.",
+  "xa": "في سرطان البنكرياس معدل الوفيات تقريبًا يساوي معدل الإصابة."
+ },
+ "6263": {
+  "x": "The meningococcal (ACWY) vaccine is the mandatory vaccine for Hajj and Umrah pilgrims.",
+  "xa": "اللقاح الأساسي والإلزامي للحج هو لقاح السحايا (Meningococcal)."
+ },
+ "6267": {
+  "x": "A pandemic is an epidemic that spreads across several countries or continents.",
+  "xa": "الانتشار في عدة دول وقارات = جائحة (Pandemic)."
+ },
+ "6272": {
+  "x": "Among these options, BCG vaccination is the specific preventive measure against TB in high-risk populations; hand hygiene does not stop airborne TB, and annual chest X-rays for everyone are not recommended.",
+  "xa": "لقاح BCG من أهم وسائل الوقاية من السل في المجتمعات عالية الخطورة."
+ },
+ "6273": {
+  "x": "In a region with a significant TB burden, mass BCG vaccination (especially of infants) is the main specific prevention strategy listed.",
+  "xa": "الوقاية من السل في المجتمع: التطعيم الجماعي بـ BCG."
+ },
+ "6274": {
+  "x": "A Pap smear screens for early cervical changes in people without symptoms, which is secondary prevention (early detection).",
+  "xa": "فحص الـ Pap smear = وقاية ثانوية (كشف مبكر)."
+ },
+ "6276": {
+  "x": "An epidemic is an occurrence of cases clearly above what is normally expected in a given area and time.",
+  "xa": "الزيادة غير المتوقعة في الحالات بمنطقة = وباء (Epidemic)."
+ },
+ "6278": {
+  "x": "Vaccinating before exposure prevents influenza from occurring, which is primary prevention.",
+  "xa": "لقاح الإنفلونزا قبل الحج = وقاية أولية."
+ },
+ "6279": {
+  "x": "Detecting a high blood pressure early and referring for treatment is screening/early detection, which is secondary prevention.",
+  "xa": "اكتشاف ضغط مرتفع وتحويله = وقاية ثانوية."
+ },
+ "6280": {
+  "x": "Hajj vaccines are given to healthy people to stop disease before it occurs, so they are primary prevention.",
+  "xa": "تطعيمات الحج = وقاية أولية."
+ },
+ "6281": {
+  "x": "TB is constantly present at a stable expected level in Saudi Arabia, so it is classified as endemic.",
+  "xa": "السل في السعودية مرض متوطن (Endemic)."
+ },
+ "6282": {
+  "x": "Immunoglobulin gives ready-made antibodies, which provides immediate but temporary passive immunity.",
+  "xa": "الغلوبيولين المناعي يعطي مناعة سلبية (Passive immunity)."
+ },
+ "6283": {
+  "x": "In the community organization step, the community and nurse formulate plans and set up structures to solve identified problems.",
+  "xa": "وضع الخطط لحل مشاكل المجتمع يتم في مرحلة تنظيم المجتمع (Community organization)."
+ },
+ "6284": {
+  "a": 3,
+  "q": "Which route is NOT used to give epinephrine for anaphylaxis?",
+  "o": [
+   "Intramuscular",
+   "Subcutaneous",
+   "Intravenous",
+   "Oral"
+  ],
+  "x": "Epinephrine is given IM (first choice in anaphylaxis, e.g. the thigh), SC, or IV in resuscitation; it is not given orally because it is destroyed in the GI tract.",
+  "xa": "الأدرينالين (Epinephrine) لا يعطى عن طريق الفم."
+ },
+ "6286": {
+  "x": "The influenza vaccine prevents illness in healthy pilgrims before exposure, which is primary prevention.",
+  "xa": "لقاح الإنفلونزا للحج = وقاية أولية."
+ },
+ "6288": {
+  "x": "Malaria is constantly present in these tropical regions, so the pattern is endemic.",
+  "xa": "الملاريا في أفريقيا وآسيا وأمريكا الجنوبية = متوطنة (Endemic)."
+ },
+ "6291": {
+  "x": "Vaccination prevents meningococcal disease before it starts, so it is primary prevention.",
+  "xa": "لقاح السحايا قبل الحج = وقاية أولية."
+ },
+ "6292": {
+  "x": "Hajj vaccines protect healthy people before exposure, which is primary prevention.",
+  "xa": "لقاح الحج = وقاية أولية."
+ },
+ "6294": {
+  "q": "During a home visit, a client with AIDS tells the community health nurse that he was exposed to measles from his nephew 10 days ago. Which action by the nurse is most appropriate?",
+  "x": "An immunocompromised person exposed to measles should receive immune globulin (passive immunity) as ordered, so the nurse contacts the physician; antibiotics and antivirals do not prevent measles.",
+  "xa": "مريض الإيدز المعرض للحصبة يحتاج غلوبيولين مناعي (Immune globulin) بأمر الطبيب."
+ },
+ "6296": {
+  "a": 0,
+  "x": "Obesity has risen well above previous levels in Saudi Arabia over recent years, so it is described as an epidemic (the 'obesity epidemic').",
+  "xa": "انتشار السمنة المتزايد في السعودية = وباء (Epidemic)."
+ },
+ "6298": {
+  "a": 1,
+  "q": "An unexpected increase in cases in a geographic area is considered:",
+  "x": "Cases exceeding the normal expected level in an area define an epidemic; endemic means the usual constant level.",
+  "xa": "الزيادة غير المتوقعة في الحالات = وباء (Epidemic)."
+ },
+ "6306": {
+  "q": "A disease that spreads across several countries is known as:",
+  "x": "Spread of a disease across several countries or continents is a pandemic.",
+  "xa": "الانتشار في عدة دول = جائحة (Pandemic)."
+ },
+ "6307": {
+  "x": "The epidemiologic triad explains disease as the interaction of agent, host and environment.",
+  "xa": "تفاعل العامل والمضيف والبيئة = المثلث الوبائي (Epidemiologic triad)."
+ },
+ "6309": {
+  "x": "A school program should start with health education about obesity, nutrition and activity, which builds knowledge to change behavior; high-carb diets and more screen time worsen obesity.",
+  "xa": "برنامج السمنة في المدرسة يبدأ بالتثقيف الصحي عن السمنة."
+ },
+ "6314": {
+  "x": "The meningococcal (ACWY) vaccine is the vaccine specifically required for Hajj pilgrims.",
+  "xa": "لقاح السحايا هو المطلوب للحجاج."
+ },
+ "6315": {
+  "q": "What is the best site to obtain a blood sample from a newborn?",
+  "x": "The lateral or medial side of the heel is the preferred site for capillary blood sampling in newborns (heel stick).",
+  "xa": "أفضل موضع لأخذ عينة دم من المولود: الكعب (Heel)."
+ },
+ "6319": {
+  "q": "A community health nurse at a primary health care center in Riyadh is preparing a group of 40 citizens registered to perform Hajj this season. The nurse reviews their immunization records, confirms that none of them has signs of active infection, and administers the quadrivalent meningococcal (ACWY) vaccine at least 10 days before departure. The nurse also teaches them about hand hygiene and wearing masks in crowded areas. Which level of prevention do these nursing actions represent?",
+  "x": "Vaccination and health teaching in healthy people before exposure prevent disease from occurring, which is primary prevention.",
+  "xa": "التطعيم والتثقيف قبل الحج = وقاية أولية."
+ },
+ "6320": {
+  "x": "Supporting the adolescent and family with open discussion, coping strategies and support resources is appropriate; suppression, isolation and stopping school worsen symptoms.",
+  "xa": "الأفضل الحوار مع المراهق وأسرته وتعزيز طرق التكيف والدعم."
+ },
+ "6321": {
+  "x": "Isoniazid causes peripheral neuropathy by depleting vitamin B6, so pyridoxine is given to treat and prevent it; TB drugs should not be stopped.",
+  "xa": "الأيزونيازيد (INH) يسبب اعتلال الأعصاب ويُعطى فيتامين B6 (Pyridoxine)."
+ },
+ "6322": {
+  "x": "Vitamin D is needed for intestinal absorption of calcium; lack of sun exposure leads to deficiency.",
+  "xa": "فيتامين D ضروري لامتصاص الكالسيوم."
+ },
+ "6323": {
+  "x": "The most effective vaccine is the one associated with the steepest fall in mortality over the program period.",
+  "xa": "اللقاح الأكثر فعالية هو الذي سبب أكبر انخفاض في الوفيات."
+ },
+ "6324": {
+  "x": "A suspected TB case should be isolated (airborne precautions) and referred for diagnosis and treatment; antibiotics without confirmation or ignoring it is wrong.",
+  "xa": "الطفل المشتبه بالسل: عزل وتحويل للتشخيص والعلاج."
+ },
+ "6325": {
+  "x": "A disease that spreads widely across several continents causing many deaths is described as a pandemic.",
+  "xa": "انتشار المرض في عدة قارات = جائحة (Pandemic)."
+ },
+ "6327": {
+  "x": "Mass BCG vaccination is the only TB-preventive measure among these options; the others have no role.",
+  "xa": "لمنع السل في المجتمع: التطعيم بـ BCG."
+ },
+ "6328": {
+  "x": "The Mantoux tuberculin skin test is given intradermally (0.1 mL PPD) to raise a small wheal.",
+  "xa": "اختبار السل (Mantoux) يعطى داخل الجلد (Intradermal)."
+ },
+ "6329": {
+  "x": "A child with active TB should first be separated and placed on isolation (airborne precautions) to stop household spread, then contacts are screened.",
+  "xa": "الطفل المصاب بالسل النشط: عزله أولًا لمنع العدوى."
+ },
+ "6330": {
+  "x": "Symptoms of hyperglycemia need prompt medical evaluation to prevent complications such as DKA; documenting or rescheduling can come later.",
+  "xa": "مريض السكري بأعراض ارتفاع السكر يحتاج تقييمًا طبيًا فوريًا."
+ },
+ "6331": {
+  "x": "Vaccination before exposure prevents disease occurrence, which is primary prevention.",
+  "xa": "لقاح السحايا للحجاج = وقاية أولية."
+ },
+ "6332": {
+  "x": "Early screening of high-risk and exposed people allows prompt detection and treatment of cases, which breaks the chain of transmission; BCG for all adults, masks for everyone and mass antibiotics are not recommended.",
+  "xa": "أفضل طريقة لتقليل انتشار السل: الكشف المبكر للفئات المعرضة وعلاجهم."
+ },
+ "6333": {
+  "x": "The tuberculin skin test is read 48–72 hours after injection, by measuring induration.",
+  "xa": "قراءة اختبار السل (PPD) بعد 48–72 ساعة."
+ },
+ "6334": {
+  "x": "Program planning starts with a community needs assessment to identify the problem and its causes before planning interventions.",
+  "xa": "أول خطوة في تخطيط البرنامج: تقييم احتياجات المجتمع."
+ },
+ "6336": {
+  "x": "Research on cultural factors aims to identify what affects health behavior so interventions can be improved.",
+  "xa": "هدف الدراسة معرفة العوامل المؤثرة على السلوك الصحي لتحسين التدخلات."
+ },
+ "6337": {
+  "x": "Assessing the home for hazards (rugs, lighting, rails) is a key fall-prevention intervention; bed rest and limiting activity increase weakness and falls.",
+  "xa": "لمنع السقوط عند المسنين: تقييم المنزل لإزالة المخاطر."
+ },
+ "6338": {
+  "x": "A disease that occurs regularly in certain regions every year is endemic.",
+  "xa": "الملاريا المتكررة سنويًا في مناطق معينة = متوطنة (Endemic)."
+ },
+ "6339": {
+  "x": "Primary health care is the first level of contact of individuals and families with the health system, bringing essential care close to where people live.",
+  "xa": "الرعاية الصحية الأولية هي أول مستوى تواصل مع النظام الصحي."
+ },
+ "6340": {
+  "x": "Malaria is transmitted by the female Anopheles mosquito (a vector); TB, influenza and measles spread by airborne/droplet routes.",
+  "xa": "الملاريا تنتقل عن طريق ناقل وهو بعوضة الأنوفيليس."
+ },
+ "6341": {
+  "x": "Accurate, simple teaching that vaccines prevent serious infections is appropriate; the other statements are false.",
+  "xa": "اللقاحات تحمي الأطفال من الأمراض الخطيرة."
+ },
+ "6342": {
+  "x": "Increasing physical activity, with a healthy diet, is the correct advice for obesity; less sleep, avoiding fluids and skipping meals are harmful.",
+  "xa": "لعلاج السمنة: زيادة النشاط البدني."
+ },
+ "6343": {
+  "x": "Rehabilitation after an illness or injury to restore function and reduce disability is tertiary prevention.",
+  "xa": "التأهيل بعد الكسر = وقاية ثالثية (Tertiary)."
+ },
+ "6344": {
+  "x": "Tertiary prevention is rehabilitation and limiting complications/disability after disease has occurred; screening is secondary and immunization/education are primary.",
+  "xa": "الوقاية الثالثية = التأهيل وتقليل المضاعفات بعد حدوث المرض."
+ },
+ "6345": {
+  "x": "Close contacts of a TB case should be screened (TST or IGRA plus chest X-ray) to detect infection and start appropriate therapy.",
+  "xa": "مخالطو مريض السل يجب فحصهم (TST/IGRA وأشعة صدر)."
+ },
+ "6346": {
+  "x": "In the community organizing process, plans for solving community problems are formulated in the community organization step.",
+  "xa": "وضع الخطط يتم في مرحلة تنظيم المجتمع (Community organization)."
+ },
+ "6348": {
+  "a": 0,
+  "x": "In the national TB program, mass BCG vaccination is the main community-level preventive measure listed; ventilation helps mainly indoors, and 'routine screening only' is incomplete.",
+  "xa": "في برنامج مكافحة السل: التطعيم الجماعي بـ BCG."
+ },
+ "6349": {
+  "x": "Early identification and treatment of active cases removes the source of infection and is the most effective way to stop TB spread.",
+  "xa": "الكشف المبكر وعلاج حالات السل النشط يوقف انتشار المرض."
+ },
+ "6350": {
+  "x": "Giving the meningococcal vaccine before exposure prevents disease, which is primary prevention.",
+  "xa": "لقاح السحايا قبل الحج = وقاية أولية."
+ },
+ "6351": {
+  "x": "Vaccination and health education prevent disease before it occurs (primary); screening is secondary, and rehabilitation and diabetic foot care in existing disease are tertiary.",
+  "xa": "الوقاية الأولية = التطعيم والتثقيف قبل حدوث المرض."
+ },
+ "6353": {
+  "x": "Vaccination for pilgrims aims to prevent disease before it occurs, which is primary prevention.",
+  "xa": "هدف تطعيم الحجاج: وقاية أولية."
+ },
+ "6354": {
+  "x": "The client already has established disease (stroke); controlling BP to prevent recurrence and complications is tertiary prevention.",
+  "xa": "متابعة مريض الجلطة لمنع تكرارها = وقاية ثالثية."
+ }
+}
