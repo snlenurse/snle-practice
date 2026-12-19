@@ -1,0 +1,356 @@
+{
+ "11274": {
+  "x": "Yellow (puncture-resistant) sharps containers are for needles, syringes and other contaminated sharp items; office waste, linen and PPE go in other bins.",
+  "xa": "حاوية الأدوات الحادة الصفراء (sharps container) للإبر والحقن والأدوات الحادة الملوثة."
+ },
+ "11278": {
+  "x": "A trained professional medical interpreter ensures accurate, confidential communication; family members, children or online tools risk errors and privacy breaches.",
+  "xa": "استخدم مترجم طبي محترف (professional interpreter) وليس الأهل أو الأطفال."
+ },
+ "11279": {
+  "x": "Untreated group A beta-hemolytic streptococcal throat infection can trigger rheumatic fever, which may damage the heart valves (rheumatic heart disease).",
+  "xa": "التهاب الحلق بالبكتيريا العقدية (Group A Strep) قد يسبب الحمى الروماتيزمية ومرض القلب الروماتيزمي."
+ },
+ "11280": {
+  "x": "MMR is a live attenuated vaccine given by the subcutaneous route, usually in the upper arm or thigh.",
+  "xa": "لقاح MMR يعطى تحت الجلد (Subcutaneous)."
+ },
+ "11283": {
+  "x": "CN IX and X are tested by checking the gag reflex and watching uvula/soft palate rise, which needs a tongue depressor and a penlight.",
+  "xa": "لفحص العصبين التاسع والعاشر نستخدم خافض اللسان والكشاف (tongue depressor + penlight)."
+ },
+ "11285": {
+  "x": "Homan's sign (calf pain on dorsiflexion of the foot) is a classic, though unreliable, bedside check for DVT; Babinski, Brudzinski and Kernig are neurological signs.",
+  "xa": "علامة هومان (Homan's sign) تستخدم لتقييم جلطة الساق DVT."
+ },
+ "11287": {
+  "x": "Regular flushing with normal saline keeps a peripheral cannula patent and checks its function; heparin locks are no longer routine for peripheral lines.",
+  "xa": "نحافظ على الكانيولا مفتوحة بغسلها بالمحلول الملحي (normal saline flush)."
+ },
+ "11289": {
+  "x": "Childhood obesity is best reduced by healthy balanced school meals combined with regular physical activity programs.",
+  "xa": "للحد من سمنة الأطفال: وجبات متوازنة ونشاط بدني منتظم."
+ },
+ "11290": {
+  "x": "The glossopharyngeal and vagus nerves control swallowing and the gag reflex, so the nurse tests gag reflex and observes swallowing; pupils, hearing and facial symmetry test other nerves.",
+  "xa": "العصب 9 و10 نفحصهما بمنعكس التقيؤ (gag reflex) وملاحظة البلع.",
+  "a": 0
+ },
+ "11291": {
+  "x": "The numeric rating scale (0–10) is the standard, quick self-report pain tool for alert adults; Wong-Baker faces and FLACC are mainly for children.",
+  "xa": "مقياس الألم للبالغين هو المقياس الرقمي (Numeric rating scale 0-10)."
+ },
+ "11293": {
+  "x": "Tracheal deviation after trauma suggests tension pneumothorax, a life-threatening emergency needing immediate needle decompression, so the physician must be notified at once.",
+  "xa": "انحراف القصبة الهوائية بعد حادث يدل على استرواح صدري ضاغط (tension pneumothorax) ويجب إبلاغ الطبيب فوراً."
+ },
+ "11294": {
+  "x": "Asthma is managed with bronchodilators to open the airways and inhaled corticosteroids to control inflammation; antibiotics are only for proven bacterial infection.",
+  "xa": "علاج الربو: موسعات الشعب (bronchodilators) والكورتيزون المستنشق.",
+  "o": [
+   "Bronchodilators and inhaled corticosteroids",
+   "Antihistamine and decongestant",
+   "Antibiotics and bronchodilator",
+   "Expectorant and mucolytic"
+  ]
+ },
+ "11295": {
+  "x": "Trousseau's sign is carpal spasm when a BP cuff is inflated on the arm, reflecting neuromuscular irritability from low calcium.",
+  "xa": "علامة تروسو (Trousseau sign) تدل على نقص الكالسيوم (Hypocalcemia)."
+ },
+ "11298": {
+  "x": "Conflict should never take place in front of the patient; the nurse politely asks the staff to move the discussion to a private area and keep it professional.",
+  "xa": "إذا تجادل موظفان أمام المريض نطلب منهم بهدوء إكمال النقاش خارج الغرفة."
+ },
+ "11299": {
+  "x": "Discussing patients in public breaches confidentiality, so the nurse should promptly and politely remind the workers about privacy.",
+  "xa": "عند مناقشة حالة مريض في مكان عام نذكّرهم بسرية المريض (confidentiality)."
+ },
+ "11300": {
+  "x": "Talking about a patient in a public area violates privacy; the nurse should remind colleagues to keep patient information confidential.",
+  "xa": "نذكّر الزملاء بالحفاظ على سرية معلومات المريض."
+ },
+ "11301": {
+  "x": "RUQ pain, nausea, vomiting and fever after a fatty meal is the classic picture of acute cholecystitis, as fat stimulates gallbladder contraction against a blocked duct.",
+  "xa": "ألم الربع العلوي الأيمن بعد وجبة دهنية مع حرارة يدل على التهاب المرارة الحاد (cholecystitis)."
+ },
+ "11302": {
+  "x": "Epigastric pain occurring about 2 hours after meals (often relieved by food) is typical of peptic, especially duodenal, ulcer disease.",
+  "xa": "ألم المعدة بعد الأكل بساعتين يدل على قرحة (duodenal ulcer).",
+  "q": "Two hours after eating, a patient experiences epigastric pain. What is the most likely diagnosis?"
+ },
+ "11304": {
+  "x": "The best first step is to directly and politely remind the nurses that patient information must not be discussed in public places.",
+  "xa": "نذكّر الممرضات بسرية المريض بدل التجاهل أو إبلاغ الأمن."
+ },
+ "11305": {
+  "x": "The nurse advocates for the patient by facilitating communication so both physicians agree on one clear goal of care.",
+  "xa": "عند اختلاف الأطباء نرتب اجتماعاً بينهم لوضع خطة موحدة."
+ },
+ "11306": {
+  "x": "When orders conflict, the nurse should not choose one or ignore it but follow the chain of command to get a clear, safe order.",
+  "xa": "عند اختلاف الأطباء في الخطة نستخدم التسلسل الإداري (chain of command)."
+ },
+ "11307": {
+  "x": "Obesity in siblings most often reflects shared family lifestyle such as inactivity, screen time and diet rather than rare genetic or endocrine disorders.",
+  "xa": "سمنة الأخوات غالباً بسبب قلة الحركة وكثرة الجلوس أمام الشاشات."
+ },
+ "11308": {
+  "x": "A cohort study follows a group over time, comparing those exposed and unexposed to see who develops the outcome.",
+  "xa": "دراسة الأتراب (Cohort) تتابع مجموعة مع الوقت حسب التعرض."
+ },
+ "11309": {
+  "x": "The cord stump should be kept clean and dry and left open to air so it separates naturally and infection is prevented.",
+  "xa": "العناية بالحبل السري: تنظيف وإبقاؤه جافاً."
+ },
+ "11310": {
+  "x": "The umbilical cord carries oxygenated, nutrient-rich blood to the fetus via the vein and returns waste via the arteries.",
+  "xa": "الحبل السري ينقل الأكسجين والغذاء للجنين ويخرج الفضلات."
+ },
+ "11313": {
+  "x": "A clot from an untreated DVT can break off and travel to the lungs, causing pulmonary embolism.",
+  "xa": "جلطة الساق غير المعالجة قد تسبب جلطة رئوية (Pulmonary embolism)."
+ },
+ "11314": {
+  "x": "Untreated chlamydia can ascend and scar the fallopian tubes, leading to infertility and ectopic pregnancy.",
+  "xa": "الكلاميديا غير المعالجة قد تسبب العقم (Infertility)."
+ },
+ "11315": {
+  "x": "Chlamydia can ascend from the cervix to the uterus and tubes, causing pelvic inflammatory disease.",
+  "xa": "الكلاميديا غير المعالجة قد تسبب التهاب الحوض (PID)."
+ },
+ "11316": {
+  "x": "Wheezes are high-pitched, musical sounds from narrowed airways; crackles are discontinuous, rhonchi low-pitched and stridor is a harsh upper-airway sound.",
+  "xa": "الصوت الموسيقي عالي النبرة هو الصفير (Wheezing)."
+ },
+ "11318": {
+  "x": "Sudden speech difficulty and facial droop are key FAST signs of stroke.",
+  "xa": "صعوبة الكلام وعدم تناسق الوجه علامات جلطة دماغية (Stroke)."
+ },
+ "11319": {
+  "x": "1000 mL/day is about 42 mL/hour, above the 30 mL/hour minimum, so it is within normal limits (oliguria is under 400 mL/day).",
+  "xa": "1000 مل في اليوم كمية بول طبيعية."
+ },
+ "11320": {
+  "x": "Urine output below 30 mL/hour (about 400 mL/day) is oliguria and may signal hypovolemia or renal problems.",
+  "xa": "البول أقل من 30 مل/ساعة يسمى قلة البول (Oliguria)."
+ },
+ "11321": {
+  "x": "Specific gravity reflects how concentrated or dilute urine is, helping judge hydration and kidney concentrating ability, not protein.",
+  "xa": "الكثافة النوعية للبول (specific gravity) تقيس تركيز البول.",
+  "a": 2
+ },
+ "11322": {
+  "x": "Bristol type 1 is separate hard lumps, like nuts, that are hard to pass, indicating severe constipation.",
+  "xa": "النوع الأول في مقياس بريستول: كتل صلبة منفصلة (إمساك شديد)."
+ },
+ "11324": {
+  "x": "Older adults are at high risk of pneumococcal disease, so the pneumococcal vaccine is recommended; BCG and MMR are not routine in the elderly.",
+  "xa": "لقاح كبار السن: لقاح المكورات الرئوية (Pneumococcal)."
+ },
+ "11325": {
+  "x": "Vaccines stimulate immunity to prevent infection or lessen its severity; they do not cure an existing disease.",
+  "xa": "اللقاح يمنع العدوى أو يخفف شدتها ولا يعالجها."
+ },
+ "11326": {
+  "x": "Influenza (yearly) and pneumococcal vaccines are the key routine vaccines for the elderly.",
+  "xa": "لقاحات كبار السن: الإنفلونزا والمكورات الرئوية."
+ },
+ "11327": {
+  "x": "Older adults should receive annual influenza and pneumococcal vaccines; MMR, polio and varicella are not routine for them.",
+  "xa": "كبار السن يأخذون لقاح الإنفلونزا والرئوي."
+ },
+ "11329": {
+  "x": "At age 65 the recommended vaccines include annual influenza and pneumococcal vaccines.",
+  "xa": "عند عمر 65: لقاح الإنفلونزا والمكورات الرئوية."
+ },
+ "11330": {
+  "x": "Varicose veins are dilated superficial veins caused by chronic venous insufficiency with pooling of blood.",
+  "xa": "الدوالي مرتبطة بقصور الأوردة (Venous insufficiency)."
+ },
+ "11331": {
+  "x": "Incompetent venous valves allow blood to flow backward and pool, stretching the veins into varicosities.",
+  "xa": "سبب الدوالي ضعف صمامات الأوردة (valve incompetence)."
+ },
+ "11332": {
+  "x": "Meat is the main source of vitamin B12 and well-absorbed iron, so vegetarians are at risk of B12 and iron deficiency.",
+  "xa": "النباتي معرض لنقص فيتامين B12 والحديد.",
+  "o": [
+   "Vitamin B12 and iron",
+   "Vitamin C",
+   "Vitamin A",
+   "Calcium"
+  ]
+ },
+ "11333": {
+  "x": "The popliteal vein runs in the popliteal fossa behind the knee and continues as the femoral vein.",
+  "xa": "الوريد خلف الركبة هو الوريد المأبضي (Popliteal)."
+ },
+ "11334": {
+  "x": "A long-term community solution targets the cause: providing a safe, clean water source and filtration.",
+  "xa": "الحل طويل المدى: توفير مصدر ماء نظيف وفلترة."
+ },
+ "11335": {
+  "x": "B12 deficiency (pernicious anemia) classically causes a smooth, red, beefy tongue along with fatigue and neurological symptoms.",
+  "xa": "نقص B12 يسبب لساناً أحمر أملس (glossitis)."
+ },
+ "11337": {
+  "x": "Vitamin D enhances calcium absorption, so the two are commonly given together for bone health.",
+  "xa": "فيتامين د يعطى مع الكالسيوم."
+ },
+ "11338": {
+  "x": "Vitamin D comes from sunlight and foods such as fatty fish, egg yolk and fortified milk.",
+  "xa": "مصادر فيتامين د: الأسماك الدهنية وصفار البيض والحليب المدعم والشمس."
+ },
+ "11339": {
+  "x": "Newborns have low vitamin K and sterile guts, so IM vitamin K at birth prevents vitamin K deficiency bleeding.",
+  "xa": "فيتامين K للمولود لمنع النزيف."
+ },
+ "11340": {
+  "x": "The normal adult WBC count is about 4.0–11.0 × 10^9/L; above this is leukocytosis and below is leukopenia.",
+  "xa": "المعدل الطبيعي لكريات الدم البيضاء 4-11 × 10^9/L.",
+  "q": "What is the normal range for adult white blood cell (WBC) count?",
+  "o": [
+   "Below 4.0 x 10^9/L",
+   "4.0–11.0 x 10^9/L",
+   "15.0–20.0 x 10^9/L",
+   "Above 20.0 x 10^9/L"
+  ]
+ },
+ "11341": {
+  "x": "Vitamin A is needed to form rhodopsin in the retina; deficiency causes night blindness and dry eyes.",
+  "xa": "فيتامين A مهم لصحة العين ونقصه يسبب العشى الليلي."
+ },
+ "11342": {
+  "x": "Newborns are born with low vitamin K stores, so the injection helps their blood clot and prevents vitamin K deficiency bleeding; it does not affect growth, meconium or breathing.",
+  "xa": "حقنة فيتامين K تحمي المولود من النزيف لأن مخزونه قليل.",
+  "q": "A nurse prepares to administer a vitamin K injection to a full-term newborn. The mother wants to know why it is important. Which is the best nurse response?",
+  "o": [
+   "It helps the baby's blood clot and prevents bleeding, because newborns have low vitamin K",
+   "It accelerates the growth and development of infants",
+   "It helps maintain a healthy gut and passage of meconium",
+   "It protects the infant from developing severe respiratory distress"
+  ]
+ },
+ "11345": {
+  "x": "The Weber test checks hearing by lateralization of bone-conducted sound, helping distinguish conductive from sensorineural loss.",
+  "xa": "اختبار ويبر (Weber) يفحص السمع عبر التوصيل العظمي."
+ },
+ "11347": {
+  "x": "In the Weber test the vibrating tuning fork is placed at the midline of the forehead or top of the head; the mastoid is used in the Rinne test.",
+  "xa": "في اختبار ويبر نضع الشوكة الرنانة في منتصف الجبهة."
+ },
+ "11348": {
+  "x": "A 512 Hz tuning fork is struck and placed on the midline of the forehead, and the patient says whether sound is equal or louder in one ear.",
+  "xa": "اختبار ويبر: شوكة 512 هرتز على منتصف الجبهة."
+ },
+ "11349": {
+  "x": "Routine adult vaccines include influenza, Tdap/Td, pneumococcal and shingles (zoster); BCG and OPV are childhood vaccines.",
+  "xa": "لقاحات البالغين: الإنفلونزا وTdap والرئوي والحزام الناري."
+ },
+ "11350": {
+  "x": "HIV weakens cell-mediated immunity, so opportunistic infections, especially tuberculosis, are common complications.",
+  "xa": "السل (TB) من أشهر مضاعفات الإيدز (HIV)."
+ },
+ "11352": {
+  "x": "A near miss is an error caught before reaching the patient, or one that caused no harm but could have.",
+  "xa": "الحدث الوشيك (near miss) خطأ لم يسبب ضرراً لكنه كان ممكن يسببه."
+ },
+ "11353": {
+  "x": "Cord prolapse is more likely when the presenting part does not fill the pelvis, as with PROM, breech presentation and polyhydramnios.",
+  "xa": "عوامل خطر تدلي الحبل السري: تمزق الأغشية المبكر، المجيء المقعدي، زيادة السائل الأمنيوسي."
+ },
+ "11354": {
+  "x": "Acute hemolytic reaction starts quickly with fever, chills, chest/back pain, hypotension and dark urine from hemoglobinuria; the transfusion must be stopped at once.",
+  "xa": "تفاعل نقل الدم الانحلالي: حرارة ورجفة وألم صدر وبول داكن وهبوط ضغط بسرعة."
+ },
+ "11355": {
+  "x": "Fluid volume deficit causes tachycardia, hypotension and oliguria together as the body tries to compensate, so all are correct.",
+  "xa": "أعراض نقص السوائل: تسارع النبض وهبوط الضغط وقلة البول.",
+  "a": 3
+ },
+ "11358": {
+  "x": "Prolonged or high-dose mannitol can cause dehydration, electrolyte imbalance and osmotic kidney injury, leading to decreased urine output.",
+  "xa": "الاستخدام الطويل للمانيتول (mannitol) قد يضر الكلى ويقلل البول."
+ },
+ "11360": {
+  "x": "COVID-19 typically presents with fever, cough and shortness of breath, often with fatigue and loss of taste or smell.",
+  "xa": "أعراض كورونا: حرارة وكحة وضيق تنفس."
+ },
+ "11361": {
+  "x": "Cardiac tamponade shows Beck's triad (hypotension, JVD, muffled heart sounds) and pulsus paradoxus, so all options apply.",
+  "xa": "أعراض الانصباب القلبي (tamponade): ثلاثي بيك والنبض المتناقض وخفوت أصوات القلب."
+ },
+ "11363": {
+  "x": "Parkinson's disease is characterized by resting tremor, rigidity and bradykinesia from dopamine loss; seizures are not typical.",
+  "xa": "أعراض باركنسون: رعشة وتيبس وبطء حركة (bradykinesia).",
+  "a": 0
+ },
+ "11364": {
+  "x": "Appendicitis causes right lower quadrant pain (McBurney's point) with nausea and low-grade fever, so all apply.",
+  "xa": "أعراض الزائدة: ألم أسفل البطن الأيمن وغثيان وحرارة.",
+  "a": 3
+ },
+ "11365": {
+  "x": "Secondary syphilis presents with a generalized rash, often on palms and soles; chancre is primary and gummas/neurosyphilis are tertiary.",
+  "xa": "المرحلة الثانية من الزهري: طفح جلدي (rash) يشمل الكفين والقدمين."
+ },
+ "11367": {
+  "x": "The paired Cowper's (bulbourethral) glands lie near the urethra and secrete a clear fluid that lubricates and neutralizes the urethra; seminal vesicles add semen fluid.",
+  "xa": "غدد كوبر (Cowper's) غدتان بجانب الإحليل تفرز سائلاً للترطيب."
+ },
+ "11370": {
+  "x": "Clubbing results from chronic hypoxia, seen in long-term lung and cyanotic heart disease.",
+  "xa": "تعجر الأصابع (clubbing) سببه نقص الأكسجين المزمن (Hypoxia)."
+ },
+ "11371": {
+  "x": "Most peptic ulcers are caused by Helicobacter pylori infection, with NSAID use the other major cause.",
+  "xa": "سبب القرحة الرئيسي بكتيريا H. pylori."
+ },
+ "11372": {
+  "x": "H. pylori is the main cause of peptic ulcer; stress, spicy food and alcohol may aggravate symptoms but are not the primary cause.",
+  "xa": "البكتيريا الحلزونية (H. pylori) أهم سبب للقرحة."
+ },
+ "11373": {
+  "x": "Rheumatic fever is an autoimmune reaction following untreated group A streptococcal throat infection.",
+  "xa": "الحمى الروماتيزمية سببها بكتيريا Group A Strep بعد التهاب الحلق."
+ },
+ "11374": {
+  "x": "Sickling and vaso-occlusive crisis can be triggered by dehydration, infection, stress, hypoxia and cold, so all are correct.",
+  "xa": "أزمة الخلايا المنجلية تثيرها الجفاف والعدوى والتوتر.",
+  "a": 3
+ },
+ "11375": {
+  "x": "A cohort study follows a defined group forward over time to see which exposures lead to outcomes.",
+  "xa": "دراسة Cohort تتابع مجموعة مع الوقت."
+ },
+ "11377": {
+  "x": "A bar chart is best for comparing amounts across categories, such as error counts by type or unit.",
+  "xa": "للمقارنة بين أنواع الأخطاء نستخدم الرسم الأعمدة (Bar chart)."
+ },
+ "11378": {
+  "x": "Pancytopenia lowers all blood cells: anemia causes pallor and low platelets cause petechiae and bruising (ecchymosis).",
+  "xa": "نقص كل خلايا الدم يسبب شحوب ونقاط نزفية وكدمات."
+ },
+ "11379": {
+  "x": "Vomiting in small bowel obstruction is typically green/bilious; fecal-smelling vomit suggests a lower obstruction.",
+  "xa": "القيء في انسداد الأمعاء يكون أخضر (bilious)."
+ },
+ "11380": {
+  "x": "In infants, ultrasound of the hip confirms developmental dysplasia; Ortolani is only a screening sign and X-ray is used after about 4–6 months.",
+  "xa": "يتأكد تشخيص خلع الورك عند الرضع بالأشعة الصوتية (Ultrasound)."
+ },
+ "11381": {
+  "x": "Viewing records of patients you are not caring for without a work-related reason is a privacy breach, even if nothing is shared.",
+  "xa": "فتح ملف مريض ليس تحت رعايتك بدون سبب يعتبر دخولاً غير مصرح."
+ },
+ "11384": {
+  "x": "Psoriasis presents as well-defined red plaques covered with silvery-white scales.",
+  "xa": "الصدفية (psoriasis): بقع حمراء عليها قشور فضية."
+ },
+ "11385": {
+  "x": "Rural nurses provide broad, comprehensive care across all ages and needs, often with limited resources and support.",
+  "xa": "ممرضة الريف تقدم رعاية شاملة بموارد محدودة.",
+  "a": 1
+ }
+}

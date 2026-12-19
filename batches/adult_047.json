@@ -1,0 +1,398 @@
+{
+ "11386": {
+  "x": "Vitamin B12 comes almost only from animal foods, so vegans need a B12 supplement or fortified foods to prevent megaloblastic anemia and nerve damage.",
+  "xa": "النباتي الصرف يحتاج مكمل فيتامين B12 لأنه موجود فقط في الأغذية الحيوانية."
+ },
+ "11387": {
+  "x": "Esophageal atresia leaves the esophagus as a blind pouch, so the newborn drools excessively and coughs, chokes or turns cyanotic with the first feeds; projectile vomiting suggests pyloric stenosis instead.",
+  "xa": "رتق المريء يسبب سيلان لعاب زائد واختناق مع الرضاعة."
+ },
+ "11388": {
+  "x": "Benzodiazepines cause sedation, dizziness and confusion in older adults, which greatly raises the risk of falls and hip fractures.",
+  "xa": "البنزوديازيبينات عند كبار السن تزيد خطر السقوط (fall risk)."
+ },
+ "11390": {
+  "x": "SWOT is a planning tool that reviews internal Strengths and Weaknesses and external Opportunities and Threats.",
+  "xa": "SWOT تعني نقاط القوة والضعف والفرص والتهديدات."
+ },
+ "11391": {
+  "x": "Anovulation means the ovary releases no egg (zero ova) during a cycle, a common cause of infertility.",
+  "xa": "انعدام الإباضة (anovulation) يعني عدم خروج أي بويضة."
+ },
+ "11392": {
+  "x": "Evaporation is heat lost when water on the skin (sweat or amniotic fluid on a newborn) turns into vapor; drying the baby prevents it.",
+  "xa": "التبخر هو فقد الحرارة عند تحول السائل على الجلد إلى بخار."
+ },
+ "11394": {
+  "x": "Hemiparesis is weakness (partial loss of strength) on one side of the body; complete paralysis of one side is hemiplegia.",
+  "xa": "Hemiparesis ضعف في جهة واحدة من الجسم، أما الشلل الكامل فهو hemiplegia."
+ },
+ "11395": {
+  "x": "Oliguria is a low urine output, generally under 400 mL per day (or under 0.5 mL/kg/h); no urine at all is anuria and increased output is polyuria.",
+  "xa": "قلة البول (oliguria) أقل من 400 مل باليوم، وانعدامه anuria.",
+  "q": "What does oliguria mean?",
+  "o": [
+   "Decreased urine output (less than 400 mL/day)",
+   "Increased urine output",
+   "No urine output",
+   "Painful urination"
+  ]
+ },
+ "11396": {
+  "x": "PRN comes from Latin 'pro re nata' and means the drug is given as needed, according to the patient's condition.",
+  "xa": "PRN تعني عند الحاجة."
+ },
+ "11399": {
+  "x": "Saying 'I will stay here with you' is the therapeutic technique of offering self: the nurse gives time and presence without conditions, rather than false reassurance.",
+  "xa": "عبارة \"بجلس معك\" تسمى تقديم الذات (offering self).",
+  "o": [
+   "Offering self",
+   "Accepting",
+   "Reassuring",
+   "Supporting"
+  ]
+ },
+ "11400": {
+  "x": "Impairment is any loss or abnormality of a body structure or function; it can lead to disability (activity limitation) and handicap.",
+  "xa": "الإعاقة الوظيفية (impairment) هي خلل أو فقد في وظيفة أو تركيب الجسم."
+ },
+ "11401": {
+  "x": "PRN means 'as needed'; the medication is given only when the patient requires it, such as for pain.",
+  "xa": "PRN تعني عند الحاجة."
+ },
+ "11402": {
+  "x": "QID (quater in die) means four times a day; BID is twice and TID is three times daily.",
+  "xa": "QID تعني أربع مرات في اليوم."
+ },
+ "11404": {
+  "x": "TPN is hypertonic and must run at a precise constant rate, so it is always given through an infusion pump to avoid hyper- or hypoglycemia.",
+  "xa": "التغذية الوريدية الكاملة (TPN) تعطى دائماً بمضخة تسريب (infusion pump)."
+ },
+ "11405": {
+  "x": "Cranial nerves IX and X are tested by watching the uvula and soft palate rise and checking the gag reflex, which needs a penlight and a tongue depressor.",
+  "xa": "العصب التاسع والعاشر نفحصهم بخافض اللسان والكشاف (gag reflex).",
+  "a": 1
+ },
+ "11406": {
+  "x": "A tourniquet left on more than about one minute causes venous stasis and hemoconcentration, falsely raising values such as potassium, proteins and cell counts.",
+  "xa": "ترك الرباط الضاغط طويلاً يسبب تركيز الدم ونتائج مخبرية غير دقيقة."
+ },
+ "11409": {
+  "x": "In adults, tachycardia is a resting heart rate above 100 beats per minute; below 60 is bradycardia.",
+  "xa": "تسارع القلب عند البالغين أكثر من 100 نبضة بالدقيقة."
+ },
+ "11411": {
+  "x": "Oxytocin from the posterior pituitary stimulates uterine contractions during labor and milk ejection during breastfeeding.",
+  "xa": "هرمون الأوكسيتوسين يحفز انقباضات الرحم."
+ },
+ "11412": {
+  "x": "Low fluid intake means less frequent voiding, so bacteria stay in the bladder and multiply; good hydration is a key UTI prevention measure in young females.",
+  "xa": "قلة شرب السوائل تزيد خطر التهاب المسالك البولية.",
+  "a": 0
+ },
+ "11413": {
+  "x": "Excess cortisol in Cushing's syndrome causes sodium and water retention, leading to hypertension, along with weight gain and hyperglycemia.",
+  "xa": "متلازمة كوشينغ تسبب ارتفاع ضغط الدم."
+ },
+ "11414": {
+  "x": "A hemolytic transfusion reaction presents with fever, chills, low back pain, dyspnea and hypotension; stop the transfusion immediately and keep the IV open with normal saline.",
+  "xa": "علامات تفاعل نقل الدم: حرارة، قشعريرة، ألم أسفل الظهر، ضيق نفس، هبوط ضغط."
+ },
+ "11415": {
+  "x": "A fourth-degree tear extends through the perineal muscles and the anal sphincter into the rectal mucosa; involvement of the sphincter without mucosa is third degree.",
+  "xa": "التمزق من الدرجة الرابعة يصل للعضلة الشرجية وبطانة المستقيم.",
+  "o": [
+   "Perineum, anal sphincter and rectal mucosa",
+   "Perineal only",
+   "Vaginal only",
+   "Rectal only"
+  ]
+ },
+ "11418": {
+  "x": "CSF glucose helps diagnose meningitis: it is low in bacterial meningitis because bacteria consume glucose, and usually normal in viral meningitis.",
+  "xa": "فحص سكر السائل النخاعي يستخدم لتشخيص التهاب السحايا."
+ },
+ "11419": {
+  "x": "A nurse advocate protects the patient's rights by giving information, listening to the patient and supporting them to make their own informed treatment choices.",
+  "xa": "الممرض المدافع (advocate) يساعد المريض يعبر ويختار علاجه بنفسه ويحمي حقوقه.",
+  "a": 1
+ },
+ "11420": {
+  "x": "Hashimoto's thyroiditis is an autoimmune destruction of the thyroid gland and is the most common cause of hypothyroidism.",
+  "xa": "هاشيموتو مرض مناعي يسبب قصور الغدة الدرقية."
+ },
+ "11422": {
+  "x": "Condoms are cheap, sold without prescription and widely available, which makes them an accessible barrier method against STDs.",
+  "xa": "الواقي الذكري متوفر وسهل الحصول عليه بدون وصفة."
+ },
+ "11425": {
+  "x": "Massive proteinuria in nephrotic syndrome makes the urine foamy or frothy, often dark and concentrated.",
+  "xa": "في المتلازمة الكلوية (nephrotic) البول رغوي بسبب البروتين."
+ },
+ "11426": {
+  "x": "At high altitude the oxygen pressure in air is low, so blood oxygen saturation drops and cyanosis can appear.",
+  "xa": "المرتفعات العالية تسبب الزرقة (cyanosis) بسبب نقص الأكسجين."
+ },
+ "11427": {
+  "x": "A DVT clot can break off and travel through the right heart to the lungs, causing pulmonary embolism.",
+  "xa": "أخطر مضاعفة للجلطة الوريدية العميقة (DVT) هي الانصمام الرئوي."
+ },
+ "11430": {
+  "x": "Incivility such as rudeness and bullying among nurses leads to stress, burnout, poor teamwork and higher turnover.",
+  "xa": "التنمر وقلة الاحترام بين الممرضين يسبب الإرهاق والضغط النفسي (burnout)."
+ },
+ "11431": {
+  "x": "Neisseria meningitidis (meningococcus) is a leading cause of bacterial meningitis in children and young adults, along with Streptococcus pneumoniae.",
+  "xa": "النيسيريا السحائية من أشهر مسببات التهاب السحايا البكتيري."
+ },
+ "11433": {
+  "x": "Pulmonary embolism typically causes sudden dyspnea, pleuritic chest pain, tachycardia and tachypnea.",
+  "xa": "أهم علامات الانصمام الرئوي ألم الصدر وضيق النفس المفاجئ."
+ },
+ "11434": {
+  "x": "The original question lost its clinical context; visceral pain is the option most consistent with an internal (organ-related) complication, while the other choices are nonspecific.",
+  "xa": "السؤال ناقص، والإجابة المعتمدة هي الألم الحشوي (visceral pain).",
+  "o": [
+   "Visceral pain",
+   "Constipation",
+   "Bradycardia",
+   "Diarrhea"
+  ]
+ },
+ "11436": {
+  "x": "Tension pneumothorax causes absent or decreased breath sounds on the affected side, tracheal deviation to the opposite side and hypotension from obstructed venous return; it is a needle-decompression emergency.",
+  "xa": "الاسترواح الصدري الضاغط: نقص أصوات التنفس، انحراف القصبة الهوائية، وهبوط الضغط.",
+  "o": [
+   "Tracheal deviation",
+   "Decreased breath sounds",
+   "Hypotension",
+   "All of the above"
+  ]
+ },
+ "11437": {
+  "x": "The major life-threatening complication of DVT is pulmonary embolism, when a clot fragment lodges in the pulmonary artery.",
+  "xa": "المضاعفة الكبرى للـ DVT هي الانصمام الرئوي."
+ },
+ "11438": {
+  "x": "Untreated chlamydia can ascend to the uterus and tubes causing pelvic inflammatory disease, which may lead to infertility and ectopic pregnancy.",
+  "xa": "الكلاميديا غير المعالجة تسبب التهاب الحوض (PID)."
+ },
+ "11439": {
+  "x": "Loss of immunoglobulins in the urine and steroid therapy make nephrotic patients highly prone to infections such as peritonitis and cellulitis.",
+  "xa": "المتلازمة الكلوية تزيد خطر العدوى بسبب فقد المناعة في البول."
+ },
+ "11440": {
+  "x": "High rates of obesity and physical inactivity are major contributors to poorly controlled hypertension among Saudi adults.",
+  "xa": "السمنة وقلة الحركة من أهم أسباب ضغط الدم غير المسيطر عليه في السعودية."
+ },
+ "11442": {
+  "x": "A tourniquet left on too long cuts off arterial flow, causing limb ischemia, tissue damage and possible nerve injury.",
+  "xa": "ترك الرباط الضاغط فترة طويلة يسبب نقص تروية الطرف (limb ischemia).",
+  "o": [
+   "Limb ischemia",
+   "Reduced blood flow",
+   "Nerve compression",
+   "Muscle fatigue"
+  ]
+ },
+ "11443": {
+  "x": "Diabetic neuropathy and poor circulation hide foot injuries, so daily foot inspection is key to preventing ulcers and amputation.",
+  "xa": "فحص القدم يومياً من أهم تدخلات مريض السكري."
+ },
+ "11444": {
+  "x": "Pulmonary embolism is the most serious complication of DVT because it can cause sudden death.",
+  "xa": "أخطر مضاعفة للجلطة الوريدية هي الانصمام الرئوي."
+ },
+ "11445": {
+  "x": "In fecal impaction, liquid stool seeps around the hard mass, so leakage of watery stool (paradoxical diarrhea) is a classic sign.",
+  "xa": "تسرب براز سائل حول الكتلة الصلبة علامة على انحشار البراز."
+ },
+ "11446": {
+  "x": "High blood glucose causes osmotic diuresis, so the infant shows polyuria and increased thirst; tremors suggest hypoglycemia.",
+  "xa": "ارتفاع السكر عند الرضيع: كثرة التبول والعطش."
+ },
+ "11447": {
+  "x": "A systematic review combines the results of many studies and sits at the top of the evidence hierarchy, so it gives the strongest evidence.",
+  "xa": "المراجعة المنهجية (systematic review) أعلى مستوى من الأدلة."
+ },
+ "11449": {
+  "x": "Cachexia is severe wasting of muscle and fat with weakness, seen in cancer, heart failure and other chronic illnesses.",
+  "xa": "الهزال (cachexia) هو ضمور شديد في العضلات."
+ },
+ "11450": {
+  "x": "A clear liquid is transparent at room temperature with no pulp or milk, so filtered apple juice qualifies while milk and pulpy juice do not.",
+  "xa": "السوائل الصافية مثل عصير التفاح المصفى، أما الحليب فلا."
+ },
+ "11452": {
+  "x": "For incentive spirometry the patient seals the lips tightly around the mouthpiece, inhales slowly and deeply, then holds the breath for about 3–5 seconds.",
+  "xa": "عند استخدام جهاز التنفس التحفيزي يضم الشفايف بإحكام على القطعة.",
+  "a": 1
+ },
+ "11453": {
+  "x": "Antipyretics such as paracetamol lower fever by acting on the hypothalamic temperature center.",
+  "xa": "خافض الحرارة (antipyretic) يعطى لتقليل الحمى."
+ },
+ "11454": {
+  "x": "Hebephrenic schizophrenia is the disorganized type, with disorganized speech and behavior and inappropriate or silly affect.",
+  "xa": "الفصام الهيبفريني (hebephrenic) هو النوع غير المنظم (disorganized).",
+  "a": 1
+ },
+ "11455": {
+  "x": "Clozapine can cause agranulocytosis, so the WBC and absolute neutrophil count must be monitored regularly.",
+  "xa": "مع الكلوزابين لازم نراقب كريات الدم البيضاء (WBC)."
+ },
+ "11456": {
+  "x": "An inguinal hernia is a bulge in the groin where abdominal contents push through a weak inguinal canal; it may extend into the scrotum.",
+  "xa": "الفتق الإربي انتفاخ في منطقة الفخذ (groin)."
+ },
+ "11457": {
+  "x": "Scoliosis is a sideways (lateral) curvature of the spine; kyphosis is an exaggerated thoracic hump and lordosis an exaggerated lumbar curve.",
+  "xa": "الانحناء الجانبي للعمود الفقري يسمى scoliosis.",
+  "a": 2
+ },
+ "11458": {
+  "x": "Meconium is the newborn's first stool: thick, sticky, odorless and greenish-black, passed within 24–48 hours.",
+  "xa": "العقي (meconium) لونه أخضر مسود ولزج."
+ },
+ "11459": {
+  "x": "High blood pressure is the most dangerous because it is usually silent and is the leading risk factor for stroke, heart attack and kidney failure.",
+  "xa": "ارتفاع ضغط الدم أخطر لأنه قاتل صامت ويسبب الجلطات.",
+  "a": 1
+ },
+ "11460": {
+  "x": "Normal adult blood pressure is below 120/80 mmHg, so 117/76 is normal; 120–129 systolic is elevated and 130/85 or 140/90 are hypertensive ranges.",
+  "xa": "الضغط الطبيعي أقل من 120/80 مثل 117/76."
+ },
+ "11462": {
+  "x": "Left-sided heart failure backs blood into the lungs, causing dyspnea, orthopnea and crackles; edema and JVD are signs of right-sided failure.",
+  "xa": "فشل القلب الأيسر يسبب ضيق نفس وخرخرة بالرئة، والوذمة وانتفاخ الوريد الوداجي للأيمن.",
+  "q": "What is a sign of left-sided heart failure?",
+  "o": [
+   "Dyspnea and crackles (pulmonary congestion)",
+   "Swelling",
+   "Edema",
+   "Jugular vein distension"
+  ]
+ },
+ "11463": {
+  "x": "Subclinical disease means the test is positive but the person has no signs or symptoms yet.",
+  "xa": "المرحلة تحت السريرية: الفحص إيجابي بدون أعراض."
+ },
+ "11464": {
+  "x": "Tachycardia in adults is a heart rate above 100 bpm; below 60 is bradycardia.",
+  "xa": "تسارع القلب أكثر من 100 نبضة بالدقيقة عند البالغ."
+ },
+ "11465": {
+  "x": "Exam questions on artificial intelligence focus on AI in nursing practice, such as decision support, while the nurse keeps responsibility for judgment and patient safety.",
+  "xa": "أسئلة الذكاء الاصطناعي تكون عن استخدامه في التمريض."
+ },
+ "11467": {
+  "x": "MMR is a live vaccine that protects against measles, mumps and rubella.",
+  "xa": "لقاح MMR ضد الحصبة والنكاف والحصبة الألمانية."
+ },
+ "11470": {
+  "x": "Aspirin irreversibly blocks cyclooxygenase in platelets, decreasing thromboxane and platelet aggregation, so it is used to prevent clots.",
+  "xa": "الأسبرين يقلل تجمع الصفائح الدموية."
+ },
+ "11471": {
+  "x": "Cirrhosis patients need a high-calorie diet with adequate protein and sodium restriction to control ascites; protein is limited only during hepatic encephalopathy.",
+  "xa": "مريض تليف الكبد يحتاج سعرات عالية وبروتين كافي وقليل ملح.",
+  "o": [
+   "High calorie, adequate protein, low sodium",
+   "High protein",
+   "High fat",
+   "Low fat"
+  ]
+ },
+ "11472": {
+  "x": "Randomization balances groups and reduces bias, so an RCT is the best single design for showing cause and effect.",
+  "xa": "التجربة العشوائية (RCT) تقلل التحيز وتثبت السبب والنتيجة."
+ },
+ "11473": {
+  "x": "Skin-to-skin contact keeps the newborn warm, stabilizes breathing and glucose, promotes bonding and helps early breastfeeding.",
+  "xa": "ملامسة الجلد بعد الولادة تحافظ على حرارة الطفل وتقوي الترابط."
+ },
+ "11474": {
+  "x": "Urinary dribbling or stress incontinence in women is improved by pelvic floor (Kegel) exercises that strengthen the muscles around the urethra; cutting fluids concentrates urine and irritates the bladder.",
+  "xa": "تمارين كيجل (Kegel) تقوي عضلات الحوض وتقلل تسرب البول.",
+  "o": [
+   "Reduce fluid intake",
+   "Pelvic floor (Kegel) exercises",
+   "Take antibiotics",
+   "Use catheter"
+  ]
+ },
+ "11475": {
+  "x": "Rachitic rosary, beading at the costochondral junctions, is a classic chest sign of rickets from vitamin D deficiency.",
+  "xa": "علامة rachitic rosary في الصدر تدل على نقص فيتامين د."
+ },
+ "11476": {
+  "x": "Vitamin C in orange juice increases iron absorption, while milk, tea and coffee reduce it.",
+  "xa": "يؤخذ الحديد مع عصير البرتقال لأن فيتامين C يزيد امتصاصه."
+ },
+ "11477": {
+  "x": "When hands are not visibly soiled, alcohol-based hand rub is the preferred method because it is quick and very effective.",
+  "xa": "إذا اليدين مو متسخة واضح نستخدم المعقم الكحولي."
+ },
+ "11478": {
+  "x": "A strong, private password that is never shared protects patient data on computers and maintains confidentiality.",
+  "xa": "استخدام كلمة مرور قوية وعدم مشاركتها يحمي بيانات المريض."
+ },
+ "11479": {
+  "x": "PCR detects HIV RNA within days to weeks, before antibodies form, so it is best for early (acute) infection.",
+  "xa": "فحص PCR أفضل لكشف الإيدز في المرحلة المبكرة."
+ },
+ "11480": {
+  "x": "Reviewing the medical record before documenting ensures accurate, complete information for diagnosis and treatment instead of relying on memory.",
+  "xa": "مراجعة الملف الطبي قبل الكتابة تمنع نسيان المعلومات."
+ },
+ "11481": {
+  "x": "With older adults, speak clearly at a normal pace and verify understanding (teach-back), rather than shouting or speaking only to the family.",
+  "xa": "مع كبار السن نتكلم بوضوح ونتأكد من فهمهم."
+ },
+ "11482": {
+  "x": "Hand hygiene before and after every procedure is the single most effective way to stop infection spreading in hospitals.",
+  "xa": "غسل اليدين قبل وبعد الإجراء أهم طريقة لمنع العدوى."
+ },
+ "11483": {
+  "x": "Hand hygiene is the most effective and cheapest measure to reduce healthcare-associated infections; routine antibiotics and isolation for all are inappropriate.",
+  "xa": "نظافة اليدين أفضل طريقة لتقليل العدوى في المستشفى."
+ },
+ "11484": {
+  "x": "Carbohydrates should provide 45–65% of daily calories; fat 20–35% and protein 10–35%.",
+  "xa": "الكربوهيدرات تشكل 45% إلى 65% من السعرات اليومية."
+ },
+ "11485": {
+  "x": "Rheumatic fever follows an untreated throat infection with Group A beta-hemolytic Streptococcus.",
+  "xa": "الحمى الروماتيزمية سببها البكتيريا العقدية من المجموعة أ (Group A Strep)."
+ },
+ "11486": {
+  "x": "Rheumatic fever is an autoimmune reaction that follows Group A beta-hemolytic streptococcal pharyngitis; it is not viral or fungal.",
+  "xa": "سبب الحمى الروماتيزمية التهاب الحلق بالبكتيريا العقدية (Group A Strep).",
+  "o": [
+   "Group A beta-hemolytic Streptococcus infection",
+   "Viral infection",
+   "Fungal infection",
+   "Bacterial endocarditis"
+  ]
+ },
+ "11487": {
+  "x": "Excess cortisol redistributes fat to the face, producing a round moon face; a butterfly rash suggests lupus.",
+  "xa": "وجه القمر (moon face) علامة متلازمة كوشينغ."
+ },
+ "11488": {
+  "x": "Meconium is greenish-black, thick and tarry.",
+  "xa": "لون العقي أخضر مسود."
+ },
+ "11489": {
+  "x": "Sickled cells block small vessels, causing pain crises, acute chest syndrome and stroke, so all listed are complications; transfusion is a treatment, not a complication.",
+  "xa": "مضاعفات فقر الدم المنجلي: نوبات الألم، متلازمة الصدر الحادة، والجلطة الدماغية.",
+  "a": 3,
+  "o": [
+   "Acute chest syndrome",
+   "Pain crisis",
+   "Stroke",
+   "All of the above"
+  ]
+ }
+}

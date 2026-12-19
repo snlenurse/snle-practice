@@ -1,0 +1,404 @@
+{
+ "11490": {
+  "x": "Pneumothorax is air collecting in the pleural space, which collapses part or all of the lung; pleural effusion is fluid, not air.",
+  "xa": "وجود هواء في الغشاء البلوري (pleural space) يسمى استرواح الصدر Pneumothorax."
+ },
+ "11491": {
+  "x": "SLE can damage the kidneys (lupus nephritis) and cause hypertension, so regular BP checks are important; sunlight worsens the rash, not heals it.",
+  "xa": "الذئبة SLE ممكن تسبب ارتفاع الضغط، لازم المريض يقيس ضغطه بانتظام ويتجنب الشمس.",
+  "o": [
+   "I must check my blood pressure regularly because SLE may cause hypertension",
+   "Sunlight may promote healing of the rash",
+   "Hypertension is not related to SLE",
+   "Cold weather may increase the symptoms"
+  ]
+ },
+ "11492": {
+  "x": "Sublingual means under the tongue, where the drug dissolves and is absorbed directly into the bloodstream.",
+  "xa": "Sublingual يعني تحت اللسان."
+ },
+ "11493": {
+  "x": "A crude rate (e.g., crude death rate) counts all events such as deaths from all causes in the whole population over a period, without adjusting for age or other factors.",
+  "xa": "المعدل الخام crude rate = كل الوفيات من كل الأسباب في المجتمع خلال فترة بدون تعديل للعمر."
+ },
+ "11494": {
+  "x": "ARDS results from damage that increases alveolar-capillary membrane permeability, letting fluid leak into the alveoli and causing non-cardiogenic pulmonary edema and stiff lungs (decreased compliance).",
+  "xa": "في ARDS تزيد نفاذية الغشاء بين الحويصلات والشعيرات فيتسرب السائل للرئة."
+ },
+ "11495": {
+  "x": "A chest X-ray confirms meconium aspiration, showing patchy infiltrates and hyperinflation; blood gases show severity but do not diagnose it.",
+  "xa": "تشخيص استنشاق العقي meconium aspiration يكون بأشعة الصدر X-ray."
+ },
+ "11497": {
+  "x": "Meconium is the thick, sticky, greenish-black stool passed in the first 24–48 hours; transitional stool follows around days 2–4 and is greenish-brown and looser, before normal yellow stool appears.",
+  "xa": "العقي meconium أسود مخضر لزج أول يوم، والبراز الانتقالي transitional أخضر بني وألين في اليوم 2-4.",
+  "a": 2,
+  "q": "What is the difference between transitional stool and meconium?",
+  "o": [
+   "Transitional stool is the first stool, passed within 24 hours of birth",
+   "Meconium is yellow and seedy",
+   "Meconium is thick, sticky and greenish-black; transitional stool is greenish-brown and looser (days 2–4)",
+   "There is no difference between them"
+  ]
+ },
+ "11499": {
+  "x": "Meconium is the newborn's first stool, normally passed within 24 hours of birth; yellow seedy stool is the later normal breastfed stool.",
+  "xa": "العقي meconium ينزل خلال أول 24 ساعة من الولادة.",
+  "o": [
+   "Yellow and seedy",
+   "Appears after one week",
+   "Clay-colored",
+   "Meconium is passed within 24 hours of birth"
+  ]
+ },
+ "11503": {
+  "x": "The initiation phase comes first: the nurse reviews the referral, contacts the family and clarifies the purpose of the visit before going into the home.",
+  "xa": "أول مرحلة في الزيارة المنزلية هي مرحلة البدء: مراجعة الإحالة وتوضيح هدف الزيارة."
+ },
+ "11504": {
+  "x": "Inhaled short-acting beta-2 agonists (e.g., salbutamol) quickly open the airways and are first-line for asthma symptoms; antibiotics, diuretics and anticoagulants do not treat bronchospasm.",
+  "xa": "العلاج الأول للربو موسع الشعب beta-agonist مثل salbutamol."
+ },
+ "11505": {
+  "x": "Atropine is the first-line drug for symptomatic bradycardia because it blocks vagal effects and raises heart rate; dopamine or epinephrine are used if atropine fails.",
+  "xa": "أول علاج لبطء القلب مع أعراض هو Atropine."
+ },
+ "11506": {
+  "x": "Benzathine penicillin G is the drug of choice for all stages of syphilis; doxycycline is only an alternative for penicillin allergy.",
+  "xa": "علاج الزهري syphilis الأول هو Penicillin G."
+ },
+ "11507": {
+  "x": "Fish provides omega-3 fats and fruit provides fiber, both helping lower cholesterol; shrimp and liver are high in cholesterol.",
+  "xa": "مريض الكوليسترول ينصح بالسمك والفواكه ويتجنب الكبدة والروبيان.",
+  "q": "What food is recommended for a patient with a high cholesterol level?"
+ },
+ "11512": {
+  "x": "In the options given, randomized controlled trials provide the strongest evidence because randomization reduces bias; case studies and expert opinion are the weakest.",
+  "xa": "أقوى دليل بين الخيارات هو التجربة العشوائية المضبوطة RCT."
+ },
+ "11515": {
+  "x": "With a suspected spinal injury the first action is to keep the neck still (manual in-line stabilization) to prevent further cord damage before any movement.",
+  "xa": "أول شيء في إصابة العمود الفقري: لا تحرك الرقبة."
+ },
+ "11516": {
+  "x": "Postpartum hemorrhage is the leading cause of maternal death in developing countries, followed by hypertensive disorders and infection.",
+  "xa": "النزيف بعد الولادة PPH هو أول سبب لوفيات الأمهات في الدول النامية."
+ },
+ "11518": {
+  "x": "Patient-centered care respects the patient's values, preferences and right to make decisions about their own care (autonomy).",
+  "xa": "الرعاية المتمحورة حول المريض تحترم استقلالية المريض autonomy."
+ },
+ "11519": {
+  "x": "Group therapy gives patients mutual support, hope and the chance to share experiences with others facing similar problems; it does not replace medical treatment.",
+  "xa": "فائدة العلاج الجماعي: الدعم المتبادل ومشاركة التجارب."
+ },
+ "11520": {
+  "x": "The glossopharyngeal nerve (CN IX) carries taste from the posterior third of the tongue and helps with swallowing and the gag reflex.",
+  "xa": "العصب التاسع glossopharyngeal مسؤول عن التذوق والبلع."
+ },
+ "11521": {
+  "x": "Aspirin affects platelet function and can cause GI bleeding, so a CBC (hemoglobin and platelets) is checked; PT is used to monitor warfarin, not aspirin.",
+  "xa": "مريض الأسبرين نراقب له CBC (الهيموجلوبين والصفائح)، أما PT فهو للوارفارين.",
+  "a": 0
+ },
+ "11522": {
+  "x": "Asthma is chronic airway inflammation that causes bronchospasm, edema and mucus, leading to reversible airflow obstruction.",
+  "xa": "الربو التهاب في الشعب الهوائية يسبب انسداد مجرى الهواء."
+ },
+ "11523": {
+  "x": "Resistance to change by staff and organizations is the main barrier to changing healthcare systems; people tend to hold on to familiar practices.",
+  "xa": "أكبر عائق لتغيير الأنظمة الصحية هو مقاومة التغيير resistance to change.",
+  "q": "What is the main obstacle to changing healthcare systems?",
+  "o": [
+   "Lack of funding",
+   "Resistance to change",
+   "Poor communication",
+   "Inadequate training"
+  ]
+ },
+ "11524": {
+  "x": "Alcohol hand rub kills microorganisms on the hands; it does not remove visible dirt, which needs soap and water.",
+  "xa": "هدف فرك اليدين بالكحول قتل الميكروبات."
+ },
+ "11525": {
+  "x": "Asthma is caused by airway inflammation with bronchoconstriction, leading to reversible airflow obstruction.",
+  "xa": "آلية الربو: التهاب مع انسداد مجرى الهواء."
+ },
+ "11527": {
+  "x": "Nail clubbing is caused mostly by chronic hypoxemia, as in chronic lung disease and cyanotic heart disease.",
+  "xa": "تعجر الأصابع clubbing سببه الأشهر نقص الأكسجين المزمن."
+ },
+ "11528": {
+  "x": "In women in their 40s, secondary dysmenorrhea is most often caused by uterine fibroids (or adenomyosis), which increase uterine bleeding and cramping.",
+  "xa": "آلام الدورة في الأربعينات غالبًا سببها الألياف الرحمية fibroids."
+ },
+ "11529": {
+  "x": "Hemorrhage, especially postpartum hemorrhage, is the most common cause of maternal death worldwide.",
+  "xa": "أشهر سبب لوفاة الأم هو النزيف hemorrhage."
+ },
+ "11530": {
+  "x": "Hyperlipidemia leads to atherosclerotic plaque in the coronary arteries; plaque rupture with clot formation is the most common cause of MI.",
+  "xa": "أشهر سبب للجلطة القلبية MI هو ارتفاع الدهون وتصلب الشرايين."
+ },
+ "11531": {
+  "x": "Pregnancy is the most common cause of secondary amenorrhea, so a pregnancy test is always done first.",
+  "xa": "أشهر سبب لانقطاع الدورة الثانوي هو الحمل، فنعمل اختبار حمل أولًا."
+ },
+ "11533": {
+  "x": "Biological hazards (exposure to blood, body fluids and infectious agents) are the most common hazard healthcare workers face in hospitals.",
+  "xa": "أشهر خطر في المستشفيات هو الخطر البيولوجي (العدوى والدم).",
+  "a": 2
+ },
+ "11535": {
+  "x": "Headache is among the most common side effects of metoclopramide, along with drowsiness and restlessness; it speeds GI motility so it does not cause constipation.",
+  "xa": "من أشهر أعراض metoclopramide الجانبية الصداع والنعاس.",
+  "q": "What is the most common side effect of metoclopramide?"
+ },
+ "11536": {
+  "x": "A newborn with TEF shows excessive frothy saliva, coughing and cyanosis with feeding, and abdominal distension from air entering the stomach.",
+  "xa": "علامات الناسور الرغامي المريئي TEF: لعاب كثير، زرقة مع الرضاعة، وانتفاخ البطن."
+ },
+ "11539": {
+  "x": "Stopping long-term steroids abruptly suppresses the adrenal response and is the most common trigger of Addisonian crisis; steroids must be tapered.",
+  "xa": "أشهر سبب لأزمة أديسون هو إيقاف الكورتيزون فجأة."
+ },
+ "11540": {
+  "x": "Bladder distension or a kinked/blocked catheter is the most common trigger of autonomic dysreflexia in injuries at T6 or above.",
+  "xa": "أشهر سبب لـ autonomic dysreflexia هو امتلاء المثانة أو انسداد القسطرة."
+ },
+ "11541": {
+  "x": "Gastroenteritis spreads mainly by the fecal-oral route, so hand hygiene is the most effective prevention.",
+  "xa": "أفضل طريقة لمنع انتشار النزلة المعوية غسل اليدين."
+ },
+ "11542": {
+  "x": "Hand hygiene is the single most effective way to prevent the spread of infection in healthcare.",
+  "xa": "أهم طريقة لمنع العدوى هي نظافة اليدين hand hygiene."
+ },
+ "11543": {
+  "x": "Hand hygiene before and after every patient contact is the most important action to prevent infection; gloves or masks alone do not replace it.",
+  "xa": "أهم إجراء لمنع العدوى هو غسل اليدين قبل وبعد لمس المريض.",
+  "q": "What is the most important action to prevent infection in patients?",
+  "o": [
+   "Hand hygiene before and after patient contact",
+   "Using gloves only",
+   "Wearing a mask only",
+   "Giving routine antibiotics"
+  ]
+ },
+ "11613": {
+  "x": "Good hydration keeps blood less viscous and reduces red cell sickling, which is the key way to prevent vaso-occlusive crisis.",
+  "xa": "أهم وقاية من أزمة الأنيميا المنجلية شرب سوائل كثيرة."
+ },
+ "11615": {
+  "x": "Before removing an IV, the nurse assesses the cannula site for infiltration, phlebitis or infection, then removes it and applies pressure.",
+  "xa": "قبل إزالة الكانيولا نقيم مكانها أولًا."
+ },
+ "11616": {
+  "x": "During a seizure the priority is safety: protect the head, move objects away and turn to the side; never restrain or put anything in the mouth.",
+  "xa": "أثناء التشنج: نحمي المريض من الإصابة ولا نربطه ولا نحط شيء في فمه."
+ },
+ "11617": {
+  "x": "Rheumatic heart disease, mainly mitral valve damage, is the most serious long-term complication of rheumatic fever.",
+  "xa": "أخطر مضاعفة للحمى الروماتيزمية هي إصابة صمامات القلب وخاصة الصمام الميترالي."
+ },
+ "11618": {
+  "x": "Rising obesity in Saudi Arabia is driven mainly by a sedentary lifestyle combined with a high-calorie diet.",
+  "xa": "سبب زيادة السمنة في السعودية قلة الحركة مع الأكل عالي السعرات."
+ },
+ "11620": {
+  "x": "Activated charcoal is given early (within about 1–4 hours) to reduce acetaminophen absorption, followed by N-acetylcysteine as the antidote; inducing vomiting is not recommended.",
+  "xa": "في تسمم الباراسيتامول نعطي فحم نشط activated charcoal ثم الترياق N-acetylcysteine."
+ },
+ "11621": {
+  "x": "A healthy new stoma is pink to red and moist; pale, dark or black color suggests poor blood supply.",
+  "xa": "الفتحة الجديدة stoma الطبيعية لونها وردي ورطبة."
+ },
+ "11624": {
+  "x": "The minimum normal adult urine output is about 30 mL/hour (0.5 mL/kg/hr); less suggests poor kidney perfusion.",
+  "xa": "أقل كمية بول طبيعية للبالغ 30 مل بالساعة."
+ },
+ "11625": {
+  "x": "Encouraging adequate fluid intake helps the patient produce enough urine for the sample; restricting fluids is not required for routine urinalysis.",
+  "xa": "قبل تحليل البول ننصح المريض يشرب سوائل كافية."
+ },
+ "11626": {
+  "x": "A patient refusing treatment is a safety concern that must be clearly communicated at handoff so the next nurse can follow up.",
+  "xa": "أهم شيء في التسليم: المريض الرافض للعلاج."
+ },
+ "11627": {
+  "x": "Neck stiffness in meningitis is called nuchal rigidity; Kernig and Brudzinski are separate signs of meningeal irritation.",
+  "xa": "تيبس الرقبة في السحايا اسمه nuchal rigidity."
+ },
+ "11628": {
+  "x": "Healthy adults should have their cholesterol (lipid profile) checked about every 5 years.",
+  "xa": "فحص الكوليسترول للبالغ الصحي كل 5 سنوات."
+ },
+ "11629": {
+  "x": "The ventrogluteal site is free of major nerves and vessels and is safe for children of all ages, so it is the alternative to the vastus lateralis; the deltoid is too small and the dorsogluteal risks sciatic nerve injury.",
+  "xa": "البديل للفخذ في حقن الرضع العضلي هو ventrogluteal.",
+  "a": 3
+ },
+ "11630": {
+  "x": "Thoracentesis is usually done posteriorly at the 7th–8th intercostal space, where fluid collects at the lung base, inserting the needle above the rib.",
+  "xa": "مكان بزل الصدر thoracentesis بين الضلع السابع والثامن."
+ },
+ "11631": {
+  "x": "Congenital diaphragmatic hernia is confirmed after birth with a chest X-ray showing bowel loops in the chest; it may also be seen on prenatal ultrasound.",
+  "xa": "تشخيص الفتق الحجابي يكون بأشعة الصدر Chest X-ray.",
+  "o": [
+   "CT scan",
+   "Chest X-ray",
+   "Ultrasound",
+   "MRI"
+  ]
+ },
+ "11633": {
+  "x": "The glomerulus filters blood to form the filtrate that becomes urine.",
+  "xa": "وظيفة الكبيبة glomerulus ترشيح الدم."
+ },
+ "11634": {
+  "x": "In primary nursing one RN has 24-hour responsibility for planning and coordinating a patient's total care from admission to discharge.",
+  "xa": "في التمريض الأولي primary nursing ممرضة واحدة مسؤولة عن رعاية المريض كاملة 24 ساعة.",
+  "q": "What is primary nursing?",
+  "o": [
+   "Coordinating care for many patients by tasks",
+   "One RN is responsible for a patient's total care 24 hours a day",
+   "Supervising other nurses",
+   "Managing the unit"
+  ]
+ },
+ "11636": {
+  "x": "An N95 respirator filters small airborne particles (e.g., TB, measles) and must be fit-tested; surgical masks are for droplets.",
+  "xa": "كمام N95 يحمي من العدوى المنقولة بالهواء airborne."
+ },
+ "11637": {
+  "x": "HIV weakens immunity, so preventing opportunistic infection is the nursing priority.",
+  "xa": "أولوية مريض الإيدز HIV منع العدوى."
+ },
+ "11638": {
+  "x": "Acute anemia reduces oxygen-carrying capacity and blood volume, so restoring fluid volume and giving oxygen are the priorities.",
+  "xa": "أولوية الأنيميا الحادة السوائل والأكسجين."
+ },
+ "11639": {
+  "x": "Cardiac edema is due to fluid and sodium retention, so restricting fluids and sodium (with diuretics and daily weights) is the priority intervention.",
+  "xa": "أولوية الوذمة القلبية تقليل السوائل والملح.",
+  "q": "What is the priority intervention for a patient with edema related to a heart condition?",
+  "o": [
+   "Restrict fluids and sodium",
+   "Increase activity",
+   "Elevate legs",
+   "Monitor weight"
+  ]
+ },
+ "11640": {
+  "x": "Adrenal crisis causes severe hypotension and shock, so rapid IV fluids and IV hydrocortisone are the priority.",
+  "xa": "علاج أزمة الغدة الكظرية: سوائل وريدية سريعة وكورتيزون."
+ },
+ "11641": {
+  "x": "The woman's safety comes first, so arranging safe transport to a shelter is the priority; documentation and referrals follow.",
+  "xa": "أولوية ضحية العنف الأسري سلامتها، نرتب نقلها لمكان آمن."
+ },
+ "11642": {
+  "x": "Early assisted ambulation after hip replacement prevents DVT, pneumonia and stiffness, while hip precautions prevent dislocation.",
+  "xa": "بعد تغيير مفصل الورك أهم شيء المشي المبكر بمساعدة."
+ },
+ "11643": {
+  "x": "Encouraging walking promotes circulation and collateral blood flow in the legs; elevating the legs can reduce arterial flow and cold compresses cause vasoconstriction.",
+  "xa": "لضعف تروية الساقين نشجع المريض على المشي لتحسين الدورة الدموية.",
+  "a": 2
+ },
+ "11644": {
+  "x": "Long-term penicillin prophylaxis (e.g., monthly benzathine penicillin) prevents repeated strep infections and recurrent rheumatic fever.",
+  "xa": "للوقاية من رجوع الحمى الروماتيزمية نعطي بنسلين وقائي."
+ },
+ "11645": {
+  "x": "The Mantoux (PPD) test is given intradermally on the inner forearm at a 10–15 degree angle to form a small wheal.",
+  "xa": "اختبار مانتو يعطى داخل الجلد intradermal في باطن الساعد بزاوية 10-15 درجة.",
+  "q": "What is the proper site and angle for administering a Mantoux test?",
+  "o": [
+   "Inner forearm, intradermal at 10–15 degrees",
+   "Deltoid, subcutaneous at 45 degrees",
+   "Thigh, intramuscular at 90 degrees",
+   "Abdomen, subcutaneous at 90 degrees"
+  ]
+ },
+ "11646": {
+  "x": "Nursing interventions are actions that carry out the care plan in the implementation phase of the nursing process.",
+  "xa": "التدخلات التمريضية هدفها تنفيذ خطة العلاج."
+ },
+ "11648": {
+  "x": "Urine specific gravity compares urine density with water and reflects how concentrated the urine is.",
+  "xa": "الوزن النوعي للبول يقيس تركيز البول."
+ },
+ "11649": {
+  "x": "Sunscreen protects the skin from ultraviolet radiation, reducing sunburn and skin cancer risk.",
+  "xa": "الواقي الشمسي يحمي الجلد من الأشعة فوق البنفسجية UV."
+ },
+ "11651": {
+  "x": "Yellow puncture-resistant containers are for sharps such as needles and blades.",
+  "xa": "الحاوية الصفراء للأدوات الحادة sharps."
+ },
+ "11652": {
+  "x": "Urine osmolality measures urine concentration and shows the kidney's ability to concentrate or dilute urine.",
+  "xa": "تحليل osmolality البول يقيس تركيز البول وقدرة الكلى."
+ },
+ "11653": {
+  "x": "Newborns lack vitamin K, so an IM dose at birth prevents vitamin K deficiency bleeding.",
+  "xa": "فيتامين K للمولود يمنع النزيف."
+ },
+ "11654": {
+  "x": "WHO recommends rubbing alcohol hand rub for about 20–30 seconds until hands are dry.",
+  "xa": "مدة فرك اليدين بالكحول 20-30 ثانية."
+ },
+ "11657": {
+  "x": "MMR is a live vaccine given subcutaneously, usually in the upper arm (deltoid area) or thigh.",
+  "xa": "لقاح MMR يعطى تحت الجلد SC في الذراع."
+ },
+ "11658": {
+  "x": "Beta-thalassemia major is treated with regular blood transfusions plus iron chelation to remove the iron overload transfusions cause.",
+  "xa": "علاج الثلاسيميا الكبرى نقل دم منتظم مع طارد الحديد."
+ },
+ "11659": {
+  "x": "The Cochrane Library offers high-quality systematic reviews, making it the strongest evidence source listed; Medline and PubMed are search databases.",
+  "xa": "أقوى مصدر للأدلة Cochrane لأنه مراجعات منهجية.",
+  "q": "What is the strongest source of evidence?"
+ },
+ "11660": {
+  "x": "Of the options, RCTs give the strongest evidence because randomization minimizes bias; case studies and expert opinion are lowest.",
+  "xa": "أقوى دليل بين الخيارات RCT."
+ },
+ "11661": {
+  "x": "The umbilical cord has one vein carrying oxygenated blood to the fetus and two arteries returning blood to the placenta.",
+  "xa": "الحبل السري فيه وريد واحد وشريانين."
+ },
+ "11662": {
+  "x": "The anti-streptolysin O (ASO) titer shows a recent strep infection, which supports the diagnosis of rheumatic fever.",
+  "xa": "تحليل الحمى الروماتيزمية ASO titer.",
+  "o": [
+   "Anti-streptolysin O (ASO) titer",
+   "Rheumatoid factor",
+   "Urine culture",
+   "Blood culture"
+  ]
+ },
+ "11668": {
+  "x": "Interdisciplinary care means professionals from different disciplines working together and sharing decisions on the patient's care.",
+  "xa": "التعاون بين التخصصات المختلفة في رعاية المريض يسمى interdisciplinary.",
+  "q": "What is the type of care interaction?"
+ },
+ "11670": {
+  "x": "Anovulation means the ovary does not release an egg during a menstrual cycle; it is a common cause of infertility and irregular periods.",
+  "xa": "Anovulation يعني عدم حدوث التبويض.",
+  "q": "What is anovulation?",
+  "o": [
+   "Absence of ovulation during a menstrual cycle",
+   "Painful menstruation",
+   "Absence of menstruation for 3 months",
+   "Heavy menstrual bleeding"
+  ]
+ },
+ "11671": {
+  "x": "The varicella vaccine protects against chickenpox; MMR covers measles, mumps and rubella.",
+  "xa": "لقاح جدري الماء هو Varicella vaccine."
+ }
+}
