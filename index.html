@@ -135,7 +135,7 @@ const SEC = [
   { en: 'Maternal-Child Nursing', ar: '(تمريض الأم والطفل)', e: '🤱', c: '#BE185D', soft: '#FCE7F3', w: 30 },
   { en: 'Management & Leadership', ar: '(الإدارة والقيادة)', e: '🧭', c: '#15803D', soft: '#DCFCE7', w: 10 }
 ];
-const PER = 40;                       // أسئلة كل اختبار
+const PER = 20;                       // أسئلة كل اختبار
 const EMAIL_DOMAIN = 'users.snle-practice.com'; // داخلي فقط، ما ينرسل له أي إيميل
 const app = document.getElementById('app');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -300,11 +300,11 @@ function studyPlan() {
 
 /* ---------- cloud save ---------- */
 function toast(t) { const el = document.getElementById('sync'); el.textContent = t; el.classList.add('show'); clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove('show'), 1800); }
-function saveUser() {
+function saveUser(quiet) {
   clearTimeout(saveT);
   saveT = setTimeout(async () => {
     const { error } = await db.from('progress').update({ done: U.done, saved: U.saved, days: U.days, prefs: U.prefs || {}, updated_at: new Date().toISOString() }).eq('user_id', uid);
-    toast(error ? '⚠️ ما انحفظ التقدم، تأكد من الإنترنت' : '✓ انحفظ تقدمك');
+    if (error) toast('⚠️ ما انحفظ التقدم، تأكد من الإنترنت'); else if (!quiet) toast('✓ انحفظ تقدمك');
   }, 600);
 }
 async function loadUser(user) {
@@ -319,6 +319,13 @@ async function loadUser(user) {
     data = r.data;
   }
   U = data; U.done = U.done || {}; U.saved = U.saved || []; U.days = U.days || []; U.prefs = U.prefs || {};
+  if (U.prefs.per !== 20) {   // تحويل التقدم القديم: كل اختبار 40 سؤال صار اختبارين 20 سؤال
+    const nd = {}, had = Object.keys(U.done).length;
+    for (const sc in U.done) { nd[sc] = {}; for (const t in U.done[sc]) { nd[sc][2 * t] = U.done[sc][t]; nd[sc][2 * t + 1] = U.done[sc][t]; } }
+    U.done = nd; U.prefs.per = 20; delete U.prefs.inprog;
+    if (U.prefs.today) U.prefs.today.n *= 2;
+    if (had) setTimeout(() => saveUser(true), 0);
+  }
   if (U.prefs.theme && U.prefs.theme !== getTheme()) setTheme(U.prefs.theme === 'white' ? 'light' : U.prefs.theme);
 }
 
@@ -418,6 +425,7 @@ function homeView() {
   ${planLine}
   <button class="ghost" id="gar">Customize & study plan › <span class="ar" style="font-size:12px">(خصّص)</span></button></div></section>
   <div class="ayah ar">﴿وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ ۝ وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ﴾<small>[النجم: 39-40]</small></div>
+  ${(() => { const ip = pr.inprog, k = ip ? Object.keys(ip.ans || {}).length : 0; if (!k || !SEC[ip.s] || ip.t >= TESTS[ip.s]) return ''; const S = SEC[ip.s]; return `<button class="btn" id="resume" style="background:${S.c}">▶ Continue ${S.e} ${S.en} · Test ${ip.t + 1} (${k}/${PER}) <span class="ar">(${f ? 'كمّلي' : 'كمّل'} من حيث ${f ? 'وقفتي' : 'وقفت'})</span></button>`; })()}
   <h2>Sections</h2>
   <div class="grid2">${SEC.map((s, i) => `<button class="sec" data-s="${i}" style="background:${s.c}"><span class="e">${s.e}</span><b>${s.en}</b><span class="ar" style="font-size:12px;text-align:left">${s.ar}</span><span class="m">${s.w}% · ${testsDone(i)} / ${TESTS[i]} tests</span></button>`).join('')}</div>
   <button class="row" id="day" style="background:#ffe4e6"><span class="e">📅</span><span style="flex:1"><b>Daily Compilations</b><span class="ar" style="color:#881337">(التجميعات اليومية حسب التاريخ، تتحدث كل أسبوع)</span></span>›</button>
@@ -440,7 +448,8 @@ function homeView() {
   document.getElementById('day').onclick = () => go('daily');
   document.getElementById('sim').onclick = () => go('simintro');
   document.getElementById('end').onclick = () => go('endless');
-  document.getElementById('rep').onclick = () => startQuiz({ kind: 'repeated', qs: prefer(Q.filter(q => q.r), 40), title: '⭐ Most Repeated' });
+  const rs = document.getElementById('resume'); if (rs) rs.onclick = () => { const ip = pr.inprog; startQuiz({ kind: 'test', s: ip.s, t: ip.t, qs: SECQ[ip.s].slice(ip.t * PER, ip.t * PER + PER), title: `${SEC[ip.s].en} · Test ${ip.t + 1}` }); };
+  document.getElementById('rep').onclick = () => startQuiz({ kind: 'repeated', qs: prefer(Q.filter(q => q.r), PER), title: '⭐ Most Repeated' });
   document.getElementById('sav').onclick = () => go('saved');
 }
 
@@ -516,11 +525,11 @@ function dgroupView() {
   const back = { name: 'dgroup', g: g.key }, all = g.days.flatMap(x => x.qs);
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Daily Compilations</button></div>
   <div class="hero" style="background:#be123c"><span style="font-size:13px;font-weight:700">📅 ${all.length.toLocaleString('en')} questions</span><b>${g.label}</b><span class="ar" style="font-size:13px;text-align:left">(${g.ar})</span></div>
-  <button class="btn" id="rnd" style="background:#be123c">Random 40 from ${g.key.includes('W') ? 'this week' : 'this month'} <span class="ar">(40 سؤال عشوائي)</span></button>
+  <button class="btn" id="rnd" style="background:#be123c">Random 20 from ${g.key.includes('W') ? 'this week' : 'this month'} <span class="ar">(20 سؤال عشوائي)</span></button>
   <div class="list">${g.days.map((x, i) => `<div class="drow"><b>${fmtD(x.d, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })} <span class="sub">· ${x.qs.length} questions</span></b>
     <div class="chips">${Array.from({ length: Math.ceil(x.qs.length / PER) }, (_, k) => `<button data-d="${i}" data-k="${k}" style="border-color:#be123c;color:#be123c">Part ${k + 1}</button>`).join('')}</div></div>`).join('')}</div>`;
   document.getElementById('bk').onclick = () => go('daily');
-  document.getElementById('rnd').onclick = () => startQuiz({ kind: 'daily', back, qs: prefer(all, 40), title: g.label });
+  document.getElementById('rnd').onclick = () => startQuiz({ kind: 'daily', back, qs: prefer(all, PER), title: g.label });
   app.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { const x = g.days[+b.dataset.d], k = +b.dataset.k; startQuiz({ kind: 'daily', back, qs: x.qs.slice(k * PER, k * PER + PER), title: `${fmtD(x.d, { day: 'numeric', month: 'short' })} · Part ${k + 1}` }); });
 }
 
@@ -546,10 +555,11 @@ function sectionView() {
   let next = 0; while (String(next) in done) next++;
   const sides = ['flex-start', 'center', 'flex-end', 'center'];
   let rows = '';
+  const ip = P().inprog, ipN = ip && ip.s === s ? Object.keys(ip.ans || {}).length : 0;
   for (let i = 0; i < total; i++) {
-    const t = i + 1, isDone = String(i) in done, now = i === next;
+    const t = i + 1, isDone = String(i) in done, now = i === next, half = ipN && ip.t === i;
     const bg = isDone ? S.c : now ? S.soft : 'var(--card)', fg = isDone ? '#fff' : now ? S.c : 'var(--mut)', edge = isDone || now ? S.c : 'var(--line)';
-    rows += `<div class="step" style="justify-content:${sides[i % 4]}"${now ? ' id="now"' : ''}><div><button data-t="${i}" aria-label="Test ${t}${isDone ? ', done ' + done[i] + '%' : ''}" style="background:${bg};color:${fg};border-color:${edge}">${isDone ? '✓' : now ? '▶' : t}</button><small>Test ${t}${isDone ? ' · ' + done[i] + '%' : ''}</small></div></div>`;
+    rows += `<div class="step" style="justify-content:${sides[i % 4]}"${now ? ' id="now"' : ''}><div><button data-t="${i}" aria-label="Test ${t}${isDone ? ', done ' + done[i] + '%' : ''}" style="background:${bg};color:${fg};border-color:${edge}">${isDone ? '✓' : now ? '▶' : t}</button><small>Test ${t}${isDone ? ' · ' + done[i] + '%' : ''}${half ? ' · ⏸ ' + ipN + '/' + PER : ''}</small></div></div>`;
     if (i === 0 && dn >= 1) rows += `<div class="cheer ar">${(done[0] ?? 0) >= 70 ? cheers[0] : `ولا يهمك يا ${n}، كل محاولة تعلّمك شي جديد 🌱`}</div>`;
     else if (t % 10 === 0 && t < total) rows += ayahHTML(s * 7 + t / 10 + dayNum());
     else if (t % 5 === 0 && t < total) rows += `<div class="cheer ar">${(t / 5) % 4 === 1 ? phrases()[(s + t + dayNum()) % phrases().length] : cheers[(t / 5) % cheers.length]}</div>`;
@@ -570,10 +580,16 @@ function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { co
 function startQuiz(c) {
   if (!c.qs.length) return;
   quiz = Object.assign({ i: 0, ans: {}, sim: false }, c);
+  const ip = P().inprog;
+  if (c.kind === 'test' && ip && ip.s === c.s && ip.t === c.t) { quiz.ans = Object.assign({}, ip.ans); quiz.i = Math.min(ip.i || 0, c.qs.length - 1); }
   if (quiz.mins) quiz.end = Date.now() + quiz.mins * 60000;
   go('quiz');
 }
 
+function keepProg() {   // حفظ تلقائي داخل الاختبار
+  const z = quiz; if (z.kind !== 'test') return;
+  P().inprog = { s: z.s, t: z.t, i: z.i, ans: z.ans }; saveUser(true);
+}
 function quizView() {
   const z = quiz, q = z.qs[z.i], S = SEC[q.s], picked = z.ans[z.i], shown = picked !== undefined && !z.sim;
   const saved = U.saved.includes(q.id), right = Object.keys(z.ans).filter(k => z.ans[k] === z.qs[k].a).length;
@@ -594,11 +610,11 @@ function quizView() {
   <div class="nav"><button class="ghost" id="pv" ${z.i && !(z.full && z.i === 100) ? '' : 'disabled'}>‹ Back</button><button class="btn" id="nx" style="background:${S.c}">${last ? (z.kind === 'endless' && !z.n ? 'More questions ›' : 'Finish ✓') : 'Next ›'}</button></div>`;
   document.getElementById('bk').onclick = () => { if (z.sim && !confirm('Leave the simulation? Your answers will be lost. (تبي تطلع؟ إجاباتك بتروح)')) return; go(z.back ? z.back.name : z.kind === 'test' ? 'section' : 'home', z.back || (z.kind === 'test' ? { s: z.s } : {})); };
   document.getElementById('sv').onclick = () => { U.saved = U.saved.includes(q.id) ? U.saved.filter(x => x !== q.id) : U.saved.concat(q.id); saveUser(); render(); };
-  app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { if (!z.sim && z.ans[z.i] !== undefined) return; z.ans[z.i] = +b.dataset.k; render(); });
+  app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { if (!z.sim && z.ans[z.i] !== undefined) return; z.ans[z.i] = +b.dataset.k; keepProg(); render(); });
   document.getElementById('trb').onclick = () => { z.tr = z.tr || {}; z.tr[z.i] = !z.tr[z.i]; render(); };
-  document.getElementById('pv').onclick = () => { z.i--; render(); };
+  document.getElementById('pv').onclick = () => { z.i--; keepProg(); render(); };
   document.getElementById('nx').onclick = () => {
-    if (!last) { z.i++; render(); scrollTo(0, 0); return; }
+    if (!last) { z.i++; keepProg(); render(); scrollTo(0, 0); return; }
     if (z.full && z.part === 1) { toBreak(); return; }
     if (z.kind === 'endless' && !z.n) { z.qs = z.qs.concat(prefer(z.pool, 20)); z.i++; render(); return; }
     finish();
@@ -620,7 +636,7 @@ function finish() {
   if (quiz.kind === 'endless') { const k = quiz.qs.filter((q, i) => quiz.ans[i] !== undefined); const a = {}; let j = 0; quiz.qs.forEach((q, i) => { if (quiz.ans[i] !== undefined) a[j++] = quiz.ans[i]; }); if (k.length) { quiz.qs = k; quiz.ans = a; } }
   const z = quiz, right = z.qs.filter((q, k) => z.ans[k] === q.a).length, pct = Math.round(right / z.qs.length * 100);
   U.days = Array.from(new Set(U.days.concat(today())));
-  if (z.kind === 'test') { const pr = P(); pr.today = pr.today && pr.today.d === today() ? { d: today(), n: pr.today.n + 1 } : { d: today(), n: 1 }; U.done[z.s] = U.done[z.s] || {}; U.done[z.s][z.t] = Math.max(pct, U.done[z.s][z.t] || 0); }
+  if (z.kind === 'test') { const pr = P(); pr.today = pr.today && pr.today.d === today() ? { d: today(), n: pr.today.n + 1 } : { d: today(), n: 1 }; U.done[z.s] = U.done[z.s] || {}; U.done[z.s][z.t] = Math.max(pct, U.done[z.s][z.t] || 0); delete pr.inprog; }
   saveUser(); z.right = right; z.pct = pct; go('result');
 }
 function resultView() {
