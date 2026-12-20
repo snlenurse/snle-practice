@@ -836,7 +836,7 @@ const standalone = () => matchMedia('(display-mode: standalone)').matches || nav
 const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent);
 function installHTML() {
   if (standalone() || P().noinst || (!instEvt && !isIOS())) return '';
-  return `<div class="tog" id="inst" style="background:#ccfbf1;border-color:#5eead4"><span style="flex:1"><b style="font-size:15px">📲 Add to home screen</b><br><span class="ar" style="font-size:12px">${instEvt ? '(ثبّت الموقع كتطبيق على جوالك)' : '(اضغط زر المشاركة ⬆️ تحت، بعدها "إضافة إلى الشاشة الرئيسية")'}</span></span>${instEvt ? '<button class="ghost" id="instb">Install</button>' : ''}<button class="link" id="instx" aria-label="Hide">✕</button></div>`;
+  return `<div class="tog" id="inst" style="background:#ccfbf1;border-color:#5eead4;color:#134e4a"><span style="flex:1"><b style="font-size:15px">📲 Add to home screen</b><br><span class="ar" style="font-size:12px">${instEvt ? '(ثبّت الموقع كتطبيق على جوالك)' : '(اضغط زر المشاركة ⬆️ تحت، بعدها "إضافة إلى الشاشة الرئيسية")'}</span></span>${instEvt ? '<button class="ghost" id="instb" style="color:#134e4a;border-color:#134e4a;background:#fff">Install</button>' : ''}<button class="link" id="instx" aria-label="Hide" style="color:#134e4a">✕</button></div>`;
 }
 function bindInstall() {
   const b = document.getElementById('instb'); if (b) b.onclick = async () => { instEvt.prompt(); await instEvt.userChoice; instEvt = null; render(); };
