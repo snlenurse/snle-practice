@@ -6,6 +6,11 @@
 <title>SNLE Practice · تجميعات اختبار الهيئة</title>
 <meta name="description" content="موقع مجاني لتجميعات اختبار الهيئة السعودية للتخصصات الصحية (تمريض) - SNLE Practice">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🩺</text></svg>">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#0f766e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SNLE">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -120,6 +125,12 @@ h2{margin:4px 0 0;font-size:18px;font-weight:800}
 .dev svg{width:18px;height:18px;fill:currentColor}
 .num{width:90px;min-height:44px;border-radius:99px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font-weight:800;text-align:center}
 .src a,.src div{border:2px solid var(--line);border-radius:14px;padding:10px 14px;color:var(--ink);text-decoration:none;display:flex;gap:10px;align-items:center;font-weight:700;font-size:14px}
+.srch{width:100%;min-height:52px;border-radius:16px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:0 14px;font-size:16px}
+.hit mark{background:#fde68a;color:inherit;border-radius:4px;padding:0 2px}
+.hit .ok{color:#15803d;font-weight:800}
+.sugg{width:100%;min-height:140px;border-radius:16px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:12px 14px;font-size:16px;resize:vertical}
+.tog{display:flex;align-items:center;gap:10px;justify-content:space-between;border:2px solid var(--line);border-radius:16px;padding:10px 14px;background:var(--card)}
+.tog input{width:22px;height:22px}
 </style>
 </head>
 <body>
@@ -348,6 +359,8 @@ function render() {
   if (v === 'home') return homeView();
   if (v === 'section') return sectionView();
   if (v === 'rep') return repView();
+  if (v === 'search') return searchView();
+  if (v === 'sugg') return suggView();
   if (v === 'quiz') return quizView();
   if (v === 'result') return resultView();
   if (v === 'simintro') return simIntro();
@@ -427,6 +440,8 @@ function homeView() {
   <button class="ghost" id="gar">Customize & study plan › <span class="ar" style="font-size:12px">(خصّص)</span></button></div></section>
   <div class="ayah ar">﴿وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ ۝ وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ﴾<small>[النجم: 39-40]</small></div>
   ${(() => { const ip = pr.inprog, k = ip ? Object.keys(ip.ans || {}).length : 0; if (!k) return ''; const R = ip.s === 'r'; if (R ? ip.t >= REPT : !SEC[ip.s] || ip.t >= TESTS[ip.s]) return ''; const S = R ? { c: '#a16207', e: '⭐', en: 'Most Repeated' } : SEC[ip.s]; return `<button class="btn" id="resume" style="background:${S.c}">▶ Continue ${S.e} ${S.en} · Test ${ip.t + 1} (${k}/${PER}) <span class="ar">(${f ? 'كمّلي' : 'كمّل'} من حيث ${f ? 'وقفتي' : 'وقفت'})</span></button>`; })()}
+  <button class="row" id="srch" style="background:#f3f4f6"><span class="e">🔍</span><span style="flex:1"><b>Search questions</b><span class="ar" style="color:#374151">(دوّر على أي سؤال أو موضوع وشوف إجابته)</span></span>›</button>
+  ${installHTML()}
   <h2>Sections</h2>
   <div class="grid2">${SEC.map((s, i) => `<button class="sec" data-s="${i}" style="background:${s.c}"><span class="e">${s.e}</span><b>${s.en}</b><span class="ar" style="font-size:12px;text-align:left">${s.ar}</span><span class="m">${s.w}% · ${testsDone(i)} / ${TESTS[i]} tests</span></button>`).join('')}</div>
   <button class="row" id="day" style="background:#ffe4e6"><span class="e">📅</span><span style="flex:1"><b>Daily Compilations</b><span class="ar" style="color:#881337">(التجميعات اليومية حسب التاريخ، تتحدث كل أسبوع)</span></span>›</button>
@@ -435,6 +450,7 @@ function homeView() {
   ${IMGQ.length ? `<button class="row" id="img" style="background:#e0f2fe"><span class="e">🖼️</span><span style="flex:1"><b>Exam Images · ${IMGQ.length}</b><span class="ar" style="color:#0c4a6e">(أهم الصور اللي تتكرر في الاختبار، مع أسئلتها والشرح)</span></span>›</button>` : ''}
   <button class="row" id="rep" style="background:#fef9c3"><span class="e">⭐</span><span style="flex:1"><b>Most Repeated</b><span class="ar" style="color:#713f12">(الأسئلة اللي تتكرر كثير في الاختبار)</span><span class="sub" style="font-size:12px;font-weight:700">${Object.keys(U.done.r || {}).length} / ${REPT} tests</span></span>›</button>
   <button class="row" id="sav" style="background:#dcfce7"><span class="e">🔖</span><span style="flex:1"><b>Saved Questions · ${U.saved.length}</b><span class="ar" style="color:#14532d">(الأسئلة اللي حفظتها من كل الأقسام)</span></span>›</button>
+  <button class="row" id="sug" style="background:#fae8ff"><span class="e">💬</span><span style="flex:1"><b>Suggestions</b><span class="ar" style="color:#701a75">(عندك فكرة أو ملاحظة للموقع؟ اكتبها هنا)</span></span>›</button>
   <div class="motive" style="font-size:18px">I will pass my exams ✨</div>
   <h2>Sources <span class="ar sub">(المصادر)</span></h2>
   <div class="src">${SOURCES.map(x => x.u ? `<a href="${esc(x.u)}" target="_blank" rel="noopener"><span>📚</span><span style="flex:1">${esc(x.n)}<br><span class="ar sub" style="font-weight:400">${esc(x.d)}</span></span>↗</a>` : `<div><span>📚</span><span style="flex:1">${esc(x.n)}<br><span class="ar sub" style="font-weight:400">${esc(x.d)}</span></span></div>`).join('')}</div>
@@ -451,6 +467,9 @@ function homeView() {
   document.getElementById('end').onclick = () => go('endless');
   const rs = document.getElementById('resume'); if (rs) rs.onclick = () => { const ip = pr.inprog; if (ip.s === 'r') return startRep(ip.t); startQuiz({ kind: 'test', s: ip.s, t: ip.t, qs: SECQ[ip.s].slice(ip.t * PER, ip.t * PER + PER), title: `${SEC[ip.s].en} · Test ${ip.t + 1}` }); };
   document.getElementById('rep').onclick = () => go('rep');
+  document.getElementById('srch').onclick = () => go('search');
+  document.getElementById('sug').onclick = () => go('sugg');
+  bindInstall();
   document.getElementById('sav').onclick = () => go('saved');
 }
 
@@ -559,7 +578,9 @@ function repView() {
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
   <div class="hero" style="background:#a16207"><span style="font-size:13px;font-weight:700">⭐ ${REPQ.length.toLocaleString('en')} questions · ${PER} per test</span><b>Most Repeated</b><span class="ar" style="font-size:13px;text-align:left">(الأسئلة اللي تتكرر كثير في الاختبار)</span></div>
   <div class="bar"><i style="width:${pct}%;background:#a16207"></i></div><b style="font-size:14px;text-align:center">${dn} of ${REPT} tests · ${pct}%</b>
+  ${timedHTML()}
   <div class="chips">${btns}</div>`;
+  bindTimed();
   document.getElementById('bk').onclick = () => go('home');
   app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => startRep(+b.dataset.t));
 }
@@ -588,7 +609,9 @@ function sectionView() {
   <div class="plant">${plantSVG(lvl)}<b style="font-size:18px">${names[lvl]}${lvl === 4 ? ' · Section complete!' : ''}</b><span class="ar" style="font-size:13px">(نبتتك تكبر مع كل اختبار ${f ? 'تخلّصينه' : 'تخلّصه'}، وتزهر لما ${f ? 'تختمين' : 'تختم'} القسم)</span>
   <div class="bar"><i style="width:${pct}%"></i></div><b style="font-size:14px">${dn} of ${total} tests · ${pct}%</b></div>
   ${dn ? `<button class="ghost" id="jump" style="min-height:48px">Go to my next test ▶ <span class="ar">(روح لاختباري الجاي)</span></button>` : ''}
+  ${timedHTML()}
   <h2>Your path</h2><div class="path">${rows}</div>`;
+  bindTimed();
   document.getElementById('bk').onclick = () => go('home');
   const j = document.getElementById('jump'); if (j) j.onclick = () => document.getElementById('now')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { const t = +b.dataset.t; startQuiz({ kind: 'test', s, t, qs: SECQ[s].slice(t * PER, t * PER + PER), title: `${S.en} · Test ${t + 1}` }); });
@@ -601,6 +624,7 @@ function startQuiz(c) {
   quiz = Object.assign({ i: 0, ans: {}, sim: false }, c);
   const ip = P().inprog;
   if ((c.kind === 'test' || c.kind === 'rep') && ip && ip.s === c.s && ip.t === c.t) { quiz.ans = Object.assign({}, ip.ans); quiz.i = Math.min(ip.i || 0, c.qs.length - 1); }
+  if ((c.kind === 'test' || c.kind === 'rep') && P().timed) quiz.mins = Math.max(1, c.qs.length - Object.keys(quiz.ans).length);
   if (quiz.mins) quiz.end = Date.now() + quiz.mins * 60000;
   go('quiz');
 }
@@ -624,7 +648,7 @@ function quizView() {
   ${(z.tr || {})[z.i] ? `<div class="ar tr">(${q.qa ? esc(q.qa) : 'الترجمة العربية لهذا السؤال قيد الإضافة'})</div>` : ''}
   <button class="trb ar" id="trb" aria-pressed="${!!(z.tr || {})[z.i]}">${(z.tr || {})[z.i] ? 'إخفاء الترجمة' : '🌐 ترجم السؤال'}</button>
   <div class="opts">${opts}</div>
-  ${shown ? `<div class="why"><b>${picked === q.a ? '✓ Correct! <span class="ar">(إجابة صحيحة)</span>' : `✗ The answer is ${'ABCD'[q.a]} <span class="ar">(هذي الإجابة الصحيحة)</span>`}</b>${q.x ? `<span>${esc(q.x)}</span>` : ''}${q.xa ? `<span class="ar" style="font-size:14px">${esc(q.xa)}</span>` : (q.x ? '' : '<span class="ar" style="font-size:14px;text-align:left">(الشرح قيد الإضافة)</span>')}</div>` : ''}
+  ${shown ? `<div class="why"><b>${picked === q.a ? '✓ Correct! <span class="ar">(إجابة صحيحة)</span>' : `✗ The answer is ${'ABCD'[q.a]} <span class="ar">(هذي الإجابة الصحيحة)</span>`}</b>${q.x ? `<span>${esc(q.x)}</span>` : ''}${q.xa ? `<span class="ar" style="font-size:14px">${esc(q.xa)}</span>` : (q.x ? '' : '<span class="ar" style="font-size:14px;text-align:left">(الشرح قيد الإضافة)</span>')}${q.t ? `<span style="font-size:13px;opacity:.85;margin-top:4px">📖 Topic: <b style="display:inline">${esc(q.t)}</b> <span class="ar">(${'ابحث عنه في كتابك للمزيد'})</span></span>` : ''}</div>` : ''}
   ${shown && (z.i + 1) % 10 === 0 ? ((z.i + 1) % 20 === 0 ? ayahHTML(z.i + dayNum()) : motiveHTML(z.i + dayNum())) : ''}
   <div class="nav"><button class="ghost" id="pv" ${z.i && !(z.full && z.i === 100) ? '' : 'disabled'}>‹ Back</button><button class="btn" id="nx" style="background:${S.c}">${last ? (z.kind === 'endless' && !z.n ? 'More questions ›' : 'Finish ✓') : 'Next ›'}</button></div>`;
   document.getElementById('bk').onclick = () => { if (z.sim && !confirm('Leave the simulation? Your answers will be lost. (تبي تطلع؟ إجاباتك بتروح)')) return; go(z.back ? z.back.name : z.kind === 'test' ? 'section' : 'home', z.back || (z.kind === 'test' ? { s: z.s } : {})); };
@@ -744,6 +768,81 @@ function imagesView() {
   document.getElementById('rnd').onclick = () => startQuiz({ kind: 'images', back, qs: shuffle(IMGQ), title: '🖼️ Exam Images' });
   app.querySelectorAll('[data-q]').forEach(b => b.onclick = () => startQuiz({ kind: 'images', back, qs: IMGQ.slice(+b.dataset.q).concat(IMGQ.slice(0, +b.dataset.q)), title: '🖼️ Exam Images' }));
 }
+
+/* ---------- timed mode ---------- */
+function timedHTML() {
+  return `<label class="tog"><span><b style="font-size:15px">⏱️ Timed mode</b><br><span class="ar sub" style="font-size:12px">(دقيقة لكل سؤال، مثل الاختبار الحقيقي)</span></span><input type="checkbox" id="timed" ${P().timed ? 'checked' : ''}></label>`;
+}
+function bindTimed() { const t = document.getElementById('timed'); if (t) t.onchange = () => { P().timed = t.checked; saveUser(true); toast(t.checked ? '⏱️ الوقت مفعّل' : 'الوقت مقفّل'); }; }
+
+/* ---------- search ---------- */
+const norm = t => String(t || '').toLowerCase().replace(/[\u064B-\u0652]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي');
+function findQs(text) {
+  const words = norm(text).split(/\s+/).filter(w => w.length > 1); if (!words.length) return [];
+  const out = [];
+  for (const q of Q) {
+    const hay = q._h || (q._h = norm([q.q, q.o.join(' '), q.qa, q.t, q.x, q.xa].join(' ')));
+    if (words.every(w => hay.includes(w))) { out.push(q); if (out.length >= 200) break; }
+  }
+  return out;
+}
+function mark(t, words) {
+  let h = esc(t); words.forEach(w => { if (/^[a-z0-9]+$/.test(w)) h = h.replace(new RegExp('(' + w + ')', 'gi'), '<mark>$1</mark>'); });
+  return h;
+}
+function searchView() {
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:#374151"><span style="font-size:30px">🔍</span><b>Search questions</b><span class="ar" style="font-size:13px;text-align:left">(اكتب كلمة من السؤال أو اسم موضوع أو دواء)</span></div>
+  <input class="srch" id="sq" type="search" placeholder="e.g. digoxin, preeclampsia, airway…" value="${esc(view.q || '')}" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Search">
+  <div id="sres"></div>`;
+  document.getElementById('bk').onclick = () => go('home');
+  const inp = document.getElementById('sq'); let t;
+  const run = () => {
+    view.q = inp.value; const box = document.getElementById('sres'), words = norm(inp.value).split(/\s+/).filter(w => w.length > 1);
+    if (!words.length) { box.innerHTML = '<p class="sub ar" style="text-align:center">اكتب كلمتين على الأقل حروف عشان يبدأ البحث</p>'; return; }
+    const r = findQs(inp.value);
+    if (!r.length) { box.innerHTML = '<p class="ar" style="text-align:center">ما لقينا أسئلة فيها هالكلمة. جرّب كلمة ثانية أو اكتبها بالإنجليزي 🙏</p>'; return; }
+    box.innerHTML = `<p style="font-weight:800;margin:6px 0">${r.length >= 200 ? '200+' : r.length} result${r.length > 1 ? 's' : ''}</p>
+    <button class="btn" id="sp" style="background:#374151;margin-bottom:10px">Practice these ${Math.min(r.length, PER)} <span class="ar">(حلّها كاختبار)</span></button>
+    <div class="list">${r.slice(0, 50).map(q => `<div class="item hit"><span>${SEC[q.s].e}</span><p>${mark(q.q, words)}<br><span class="ok">✓ ${'ABCD'[q.a]}. ${mark(q.o[q.a], words)}</span>${q.x ? `<br><span class="sub" style="font-weight:500">${esc(q.x)}</span>` : ''}<br><span class="sub" style="font-size:12px">${esc(SEC[q.s].en)} · ${esc(q.t || '')}${q.r ? ' · ⭐' : ''}</span></p></div>`).join('')}</div>
+    ${r.length > 50 ? '<p class="sub ar" style="text-align:center">يطلع لك أول 50 نتيجة، اكتب كلمة أدق عشان تضيّق البحث</p>' : ''}`;
+    document.getElementById('sp').onclick = () => startQuiz({ kind: 'search', back: { name: 'search', q: view.q }, qs: shuffle(r).slice(0, PER), title: '🔍 ' + inp.value.slice(0, 24) });
+  };
+  inp.oninput = () => { clearTimeout(t); t = setTimeout(run, 250); };
+  run(); if (!view.q) inp.focus();
+}
+
+/* ---------- suggestions ---------- */
+function suggView() {
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:#a21caf"><span style="font-size:30px">💬</span><b>Suggestions</b><span class="ar" style="font-size:13px;text-align:left">(رأيك يهمنا! اكتب فكرتك أو أي خطأ لاحظته)</span></div>
+  <textarea class="sugg ar" id="st" maxlength="1000" dir="auto" placeholder="اكتب اقتراحك هنا…"></textarea>
+  <button class="btn" id="ss" style="background:#a21caf">Send <span class="ar">(أرسل)</span></button>`;
+  document.getElementById('bk').onclick = () => go('home');
+  document.getElementById('ss').onclick = async () => {
+    const b = document.getElementById('ss'), v = document.getElementById('st').value.trim();
+    if (v.length < 2) return toast('اكتب اقتراحك أول ✍️');
+    b.disabled = true;
+    const { error } = await db.from('suggestions').insert({ username: U.username, body: v });
+    if (error) { b.disabled = false; return toast('⚠️ ما انرسل، تأكد من الإنترنت'); }
+    app.querySelector('.sugg').outerHTML = '<div class="cheer ar">وصلنا اقتراحك، شكرًا لك! 💜</div>'; b.remove();
+  };
+}
+
+/* ---------- add to home screen ---------- */
+let instEvt = null;
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); instEvt = e; if (view && view.name === 'home') render(); });
+const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent);
+function installHTML() {
+  if (standalone() || P().noinst || (!instEvt && !isIOS())) return '';
+  return `<div class="tog" id="inst" style="background:#ccfbf1;border-color:#5eead4"><span style="flex:1"><b style="font-size:15px">📲 Add to home screen</b><br><span class="ar" style="font-size:12px">${instEvt ? '(ثبّت الموقع كتطبيق على جوالك)' : '(اضغط زر المشاركة ⬆️ تحت، بعدها "إضافة إلى الشاشة الرئيسية")'}</span></span>${instEvt ? '<button class="ghost" id="instb">Install</button>' : ''}<button class="link" id="instx" aria-label="Hide">✕</button></div>`;
+}
+function bindInstall() {
+  const b = document.getElementById('instb'); if (b) b.onclick = async () => { instEvt.prompt(); await instEvt.userChoice; instEvt = null; render(); };
+  const x = document.getElementById('instx'); if (x) x.onclick = () => { P().noinst = true; saveUser(true); render(); };
+}
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 
 function savedView() {
   const qs = U.saved.map(id => byId.get(id)).filter(Boolean);
