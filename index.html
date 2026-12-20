@@ -166,7 +166,7 @@ const DEV_X = 'https://x.com/mmmmmmmmmmmsl';
 const devHTML = () => `<a class="dev" href="${DEV_X}" target="_blank" rel="noopener"><span class="ar">المطوّر</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>@mmmmmmmmmmmsl</span></a>`;
 
 let IMGQ = [];
-let Q = [], byId = new Map(), SECQ = [[], [], [], []], TESTS = [0, 0, 0, 0];
+let Q = [], byId = new Map(), SECQ = [[], [], [], []], TESTS = [0, 0, 0, 0], REPQ = [], REPT = 0;
 let U = null, uid = null, view = { name: 'auth', mode: 'signup' }, quiz = null, timerId = null, saveT = null;
 
 const dayKey = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
@@ -347,6 +347,7 @@ function render() {
   if (v === 'auth') return authView();
   if (v === 'home') return homeView();
   if (v === 'section') return sectionView();
+  if (v === 'rep') return repView();
   if (v === 'quiz') return quizView();
   if (v === 'result') return resultView();
   if (v === 'simintro') return simIntro();
@@ -425,14 +426,14 @@ function homeView() {
   ${planLine}
   <button class="ghost" id="gar">Customize & study plan › <span class="ar" style="font-size:12px">(خصّص)</span></button></div></section>
   <div class="ayah ar">﴿وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ ۝ وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ﴾<small>[النجم: 39-40]</small></div>
-  ${(() => { const ip = pr.inprog, k = ip ? Object.keys(ip.ans || {}).length : 0; if (!k || !SEC[ip.s] || ip.t >= TESTS[ip.s]) return ''; const S = SEC[ip.s]; return `<button class="btn" id="resume" style="background:${S.c}">▶ Continue ${S.e} ${S.en} · Test ${ip.t + 1} (${k}/${PER}) <span class="ar">(${f ? 'كمّلي' : 'كمّل'} من حيث ${f ? 'وقفتي' : 'وقفت'})</span></button>`; })()}
+  ${(() => { const ip = pr.inprog, k = ip ? Object.keys(ip.ans || {}).length : 0; if (!k) return ''; const R = ip.s === 'r'; if (R ? ip.t >= REPT : !SEC[ip.s] || ip.t >= TESTS[ip.s]) return ''; const S = R ? { c: '#a16207', e: '⭐', en: 'Most Repeated' } : SEC[ip.s]; return `<button class="btn" id="resume" style="background:${S.c}">▶ Continue ${S.e} ${S.en} · Test ${ip.t + 1} (${k}/${PER}) <span class="ar">(${f ? 'كمّلي' : 'كمّل'} من حيث ${f ? 'وقفتي' : 'وقفت'})</span></button>`; })()}
   <h2>Sections</h2>
   <div class="grid2">${SEC.map((s, i) => `<button class="sec" data-s="${i}" style="background:${s.c}"><span class="e">${s.e}</span><b>${s.en}</b><span class="ar" style="font-size:12px;text-align:left">${s.ar}</span><span class="m">${s.w}% · ${testsDone(i)} / ${TESTS[i]} tests</span></button>`).join('')}</div>
   <button class="row" id="day" style="background:#ffe4e6"><span class="e">📅</span><span style="flex:1"><b>Daily Compilations</b><span class="ar" style="color:#881337">(التجميعات اليومية حسب التاريخ، تتحدث كل أسبوع)</span></span>›</button>
   <button class="row" id="sim" style="background:#ede9fe"><span class="e">⏱️</span><span style="flex:1"><b>SNLE Simulation</b><span class="ar" style="color:#4c1d95">(محاكاة الاختبار: 200 سؤال، جزئين × 120 دقيقة)</span></span>›</button>
   <button class="row" id="end" style="background:#cffafe"><span class="e">♾️</span><span style="flex:1"><b>Endless Practice</b><span class="ar" style="color:#164e63">(أسئلة مستمرة، أنت تختار الأقسام)</span></span>›</button>
   ${IMGQ.length ? `<button class="row" id="img" style="background:#e0f2fe"><span class="e">🖼️</span><span style="flex:1"><b>Exam Images · ${IMGQ.length}</b><span class="ar" style="color:#0c4a6e">(أهم الصور اللي تتكرر في الاختبار، مع أسئلتها والشرح)</span></span>›</button>` : ''}
-  <button class="row" id="rep" style="background:#fef9c3"><span class="e">⭐</span><span style="flex:1"><b>Most Repeated</b><span class="ar" style="color:#713f12">(الأسئلة اللي تتكرر كثير في الاختبار)</span></span>›</button>
+  <button class="row" id="rep" style="background:#fef9c3"><span class="e">⭐</span><span style="flex:1"><b>Most Repeated</b><span class="ar" style="color:#713f12">(الأسئلة اللي تتكرر كثير في الاختبار)</span><span class="sub" style="font-size:12px;font-weight:700">${Object.keys(U.done.r || {}).length} / ${REPT} tests</span></span>›</button>
   <button class="row" id="sav" style="background:#dcfce7"><span class="e">🔖</span><span style="flex:1"><b>Saved Questions · ${U.saved.length}</b><span class="ar" style="color:#14532d">(الأسئلة اللي حفظتها من كل الأقسام)</span></span>›</button>
   <div class="motive" style="font-size:18px">I will pass my exams ✨</div>
   <h2>Sources <span class="ar sub">(المصادر)</span></h2>
@@ -448,8 +449,8 @@ function homeView() {
   document.getElementById('day').onclick = () => go('daily');
   document.getElementById('sim').onclick = () => go('simintro');
   document.getElementById('end').onclick = () => go('endless');
-  const rs = document.getElementById('resume'); if (rs) rs.onclick = () => { const ip = pr.inprog; startQuiz({ kind: 'test', s: ip.s, t: ip.t, qs: SECQ[ip.s].slice(ip.t * PER, ip.t * PER + PER), title: `${SEC[ip.s].en} · Test ${ip.t + 1}` }); };
-  document.getElementById('rep').onclick = () => startQuiz({ kind: 'repeated', qs: prefer(Q.filter(q => q.r), PER), title: '⭐ Most Repeated' });
+  const rs = document.getElementById('resume'); if (rs) rs.onclick = () => { const ip = pr.inprog; if (ip.s === 'r') return startRep(ip.t); startQuiz({ kind: 'test', s: ip.s, t: ip.t, qs: SECQ[ip.s].slice(ip.t * PER, ip.t * PER + PER), title: `${SEC[ip.s].en} · Test ${ip.t + 1}` }); };
+  document.getElementById('rep').onclick = () => go('rep');
   document.getElementById('sav').onclick = () => go('saved');
 }
 
@@ -545,6 +546,24 @@ function plantSVG(lvl) {
   <path d="M62 166 L158 166 L146 216 L74 216 Z" fill="#C2410C"/><rect x="56" y="156" width="108" height="16" rx="6" fill="#9A3412"/></svg>`;
 }
 
+const startRep = t => startQuiz({ kind: 'rep', s: 'r', t, back: { name: 'rep' }, qs: REPQ.slice(t * PER, t * PER + PER), title: `⭐ Most Repeated · Test ${t + 1}` });
+function repView() {
+  const done = U.done.r || {}, dn = Object.keys(done).length, pct = REPT ? Math.round(dn / REPT * 100) : 0;
+  const ip = P().inprog, ipN = ip && ip.s === 'r' ? Object.keys(ip.ans || {}).length : 0;
+  let next = 0; while (String(next) in done) next++;
+  let btns = '';
+  for (let i = 0; i < REPT; i++) {
+    const isDone = String(i) in done, now = i === next, half = ipN && ip.t === i;
+    btns += `<button data-t="${i}" style="border-color:#a16207;${isDone ? 'background:#a16207;color:#fff' : now ? 'background:#fef9c3;color:#713f12' : 'color:#713f12'}">${isDone ? '✓ ' : now ? '▶ ' : ''}Test ${i + 1}${isDone ? ' · ' + done[i] + '%' : ''}${half ? ' · ⏸ ' + ipN + '/' + PER : ''}</button>`;
+  }
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:#a16207"><span style="font-size:13px;font-weight:700">⭐ ${REPQ.length.toLocaleString('en')} questions · ${PER} per test</span><b>Most Repeated</b><span class="ar" style="font-size:13px;text-align:left">(الأسئلة اللي تتكرر كثير في الاختبار)</span></div>
+  <div class="bar"><i style="width:${pct}%;background:#a16207"></i></div><b style="font-size:14px;text-align:center">${dn} of ${REPT} tests · ${pct}%</b>
+  <div class="chips">${btns}</div>`;
+  document.getElementById('bk').onclick = () => go('home');
+  app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => startRep(+b.dataset.t));
+}
+
 function sectionView() {
   const s = view.s, S = SEC[s], f = F(), n = esc(nm()), total = TESTS[s];
   const done = U.done[s] || {}, dn = Object.keys(done).length;
@@ -581,13 +600,13 @@ function startQuiz(c) {
   if (!c.qs.length) return;
   quiz = Object.assign({ i: 0, ans: {}, sim: false }, c);
   const ip = P().inprog;
-  if (c.kind === 'test' && ip && ip.s === c.s && ip.t === c.t) { quiz.ans = Object.assign({}, ip.ans); quiz.i = Math.min(ip.i || 0, c.qs.length - 1); }
+  if ((c.kind === 'test' || c.kind === 'rep') && ip && ip.s === c.s && ip.t === c.t) { quiz.ans = Object.assign({}, ip.ans); quiz.i = Math.min(ip.i || 0, c.qs.length - 1); }
   if (quiz.mins) quiz.end = Date.now() + quiz.mins * 60000;
   go('quiz');
 }
 
 function keepProg() {   // حفظ تلقائي داخل الاختبار
-  const z = quiz; if (z.kind !== 'test') return;
+  const z = quiz; if (z.kind !== 'test' && z.kind !== 'rep') return;
   P().inprog = { s: z.s, t: z.t, i: z.i, ans: z.ans }; saveUser(true);
 }
 function quizView() {
@@ -598,7 +617,7 @@ function quizView() {
   app.innerHTML = `<div class="qtop"><button class="link" id="bk">‹ ${esc(z.title)}</button>${z.end ? `<span class="timer" id="tm"></span>` : ''}<button class="save" id="sv" aria-pressed="${saved}" aria-label="${saved ? 'Remove from saved questions' : 'Save this question'}">🔖</button></div>
   <div><div style="display:flex;justify-content:space-between;font-size:13px;font-weight:800"><span style="color:${S.c}">Question ${z.i + 1} of ${z.qs.length}</span>${z.sim ? '' : `<span class="sub">${right} ✓ · ${Object.keys(z.ans).length - right} ✗</span>`}</div>
   <div class="prog" style="background:${S.soft}"><i style="width:${(z.i + 1) / z.qs.length * 100}%;background:${S.c}"></i></div></div>
-  <div class="tags">${q.r ? '<span class="tag rep">⭐ Repeated question</span>' : ''}<span class="tag">${esc(q.t)}</span>${q.src ? `<span class="tag" style="background:#e0e7ff;color:#3730a3">📚 ${esc(q.src)}</span>` : ''}${q.d ? `<span class="tag">📅 ${fmtD(q.d)}</span>` : ''}</div>
+  <div class="tags">${z.kind !== 'test' && S ? `<span class="tag" style="background:${S.soft};color:${S.c}">${S.e} ${S.en.replace(' Nursing', '')}</span>` : ''}${q.r ? '<span class="tag rep">⭐ Repeated question</span>' : ''}<span class="tag">${esc(q.t)}</span>${q.src ? `<span class="tag" style="background:#e0e7ff;color:#3730a3">📚 ${esc(q.src)}</span>` : ''}${q.d ? `<span class="tag">📅 ${fmtD(q.d)}</span>` : ''}</div>
   ${saved ? '<div class="ar" style="font-size:13px;color:#166534;background:#dcfce7;padding:8px 12px;border-radius:12px;text-align:left">🔖 انحفظ في قسم المحفوظات</div>' : ''}
   ${q.img ? `<a href="${esc(q.img)}" target="_blank" rel="noopener" aria-label="Open image full size"><img class="qimg" src="${esc(q.img)}" alt="Question image"></a>` : ''}
   <div class="qtext">${esc(q.q)}</div>
@@ -637,6 +656,7 @@ function finish() {
   const z = quiz, right = z.qs.filter((q, k) => z.ans[k] === q.a).length, pct = Math.round(right / z.qs.length * 100);
   U.days = Array.from(new Set(U.days.concat(today())));
   if (z.kind === 'test') { const pr = P(); pr.today = pr.today && pr.today.d === today() ? { d: today(), n: pr.today.n + 1 } : { d: today(), n: 1 }; U.done[z.s] = U.done[z.s] || {}; U.done[z.s][z.t] = Math.max(pct, U.done[z.s][z.t] || 0); delete pr.inprog; }
+  if (z.kind === 'rep') { U.done.r = U.done.r || {}; U.done.r[z.t] = Math.max(pct, U.done.r[z.t] || 0); delete P().inprog; }
   saveUser(); z.right = right; z.pct = pct; go('result');
 }
 function resultView() {
@@ -646,6 +666,7 @@ function resultView() {
   <div class="big">${z.pct}%</div><p style="text-align:center;margin:0;font-weight:700">${z.right} of ${z.qs.length} correct</p>
   <div class="cheer ar">${msg}</div>
   ${z.kind === 'test' ? `<div style="display:flex;flex-direction:column;gap:8px;margin:12px 0">${z.t + 1 < TESTS[z.s] ? `<button class="btn" id="nxt" style="background:${SEC[z.s].c}">Next test ▶ Test ${z.t + 2} <span class="ar">(الاختبار اللي بعده)</span></button>` : z.s + 1 < SEC.length ? `<button class="btn" id="nxs" style="background:${SEC[z.s + 1].c}">Next section ▶ ${SEC[z.s + 1].e} ${SEC[z.s + 1].en} <span class="ar">(القسم اللي بعده)</span></button>` : ''}<button class="btn" id="lst" style="background:var(--bg);color:var(--ink);border:2px solid var(--line)">☰ Back to tests list <span class="ar">(الرجوع للقائمة)</span></button></div>` : ''}
+  ${z.kind === 'rep' && z.t + 1 < REPT ? `<button class="btn" id="nxr" style="background:#a16207;margin:12px 0">Next test ▶ Test ${z.t + 2} <span class="ar">(الاختبار اللي بعده)</span></button>` : ''}
   ${good ? ayahHTML(dayNum() + z.pct) : motiveHTML(dayNum() + z.pct)}
   ${z.sim ? `<p class="sub" style="text-align:center">The real SNLE gives a scaled score from 200 to 800 (pass is 500). This simulation shows a simple percentage.</p>` : ''}
   ${z.full ? `<p class="sub" style="text-align:center">By section: ${SEC.map((S, i) => { const k = z.qs.map((q, j) => [q, j]).filter(([q]) => q.s === i); const r = k.filter(([q, j]) => z.ans[j] === q.a).length; return S.e + ' ' + Math.round(r / Math.max(1, k.length) * 100) + '%'; }).join(' · ')}</p>` : ''}
@@ -653,6 +674,7 @@ function resultView() {
   document.getElementById('bk').onclick = () => go(z.back ? z.back.name : z.kind === 'test' ? 'section' : 'home', z.back || (z.kind === 'test' ? { s: z.s } : {}));
   const runTest = (s, t) => startQuiz({ kind: 'test', s, t, qs: SECQ[s].slice(t * PER, t * PER + PER), title: `${SEC[s].en} · Test ${t + 1}` });
   const nx = document.getElementById('nxt'); if (nx) nx.onclick = () => runTest(z.s, z.t + 1);
+  const nr = document.getElementById('nxr'); if (nr) nr.onclick = () => startRep(z.t + 1);
   const ns = document.getElementById('nxs'); if (ns) ns.onclick = () => runTest(z.s + 1, 0);
   const ls = document.getElementById('lst'); if (ls) ls.onclick = () => go('section', { s: z.s });
 }
@@ -740,6 +762,7 @@ function savedView() {
     IMGQ = (im && im.qs) || []; IMGQ.forEach(q => byId.set(q.id, q));
     Q = d; Q.forEach(q => { byId.set(q.id, q); SECQ[q.s].push(q); });
     TESTS = SECQ.map(a => Math.ceil(a.length / PER));
+    REPQ = Q.filter(q => q.r).sort((a, b) => a.id - b.id); REPT = Math.ceil(REPQ.length / PER);
   } catch (e) { app.innerHTML = '<p class="ar">ما قدرنا نحمّل الأسئلة. حدّث الصفحة.</p>'; return; }
   try {
     const { data } = await db.auth.getSession();
