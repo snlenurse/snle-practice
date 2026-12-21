@@ -11,7 +11,7 @@
 5948	D
 5954	F6	A	0	Which scenario demonstrates the principle of autonomy?	-	Autonomy is the patient choosing a treatment after being informed.	المريض يقرر بعد التثقيف = استقلالية.	أي موقف يوضح مبدأ الاستقلالية؟
 5962	D
-5969	L2	C	0	A nurse notices more pressure injuries on the ward and reports it so corrective action can be taken. What does this represent?	-	Identifying a trend of harm and acting to prevent it is risk management.	رصد زيادة القرح والإبلاغ = إدارة المخاطر.	ممرضة لاحظت زيادة قرح الضغط وبلغت المديرة للتصحيح. وش هذا؟
+5969	L2	C	0	A nurse notices more pressure injuries on the ward and reports it so corrective action can be taken. What does this represent?	Advocacy;;Case management;;Risk management;;Delegation	Identifying a trend of harm and acting to prevent it is risk management.	رصد زيادة القرح والإبلاغ = إدارة المخاطر.	ممرضة لاحظت زيادة قرح الضغط وبلغت المديرة للتصحيح. وش هذا؟
 5980	F6	A	0	A nurse's intervention causes harm to a patient. Which ethical principle was violated?	Nonmaleficence;;Beneficence;;Autonomy;;Justice	Nonmaleficence is the duty to avoid causing harm.	إيذاء المريض = مخالفة عدم الإيذاء.	ممرضة سوت تدخل سبب ضرر للمريض. أي مبدأ انتهك؟
 5982	D
 5987	D

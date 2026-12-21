@@ -1,0 +1,40 @@
+6098	F6	C	0	A patient signed consent and then refused the procedure. Which ethical principle applies?	-	A competent patient may withdraw consent at any time; respecting this is autonomy.	الانسحاب من الموافقة = استقلالية.	مريض وقع الموافقة وبعدين رفض الإجراء. أي مبدأ أخلاقي ينطبق؟
+6100	D
+6104	F6	C	0	Who should sign the informed consent form?	The nurse;;The surgeon only;;The competent adult patient;;The pharmacist	The competent patient signs the consent; the surgeon explains the procedure and the nurse may witness.	المريض الواعي هو اللي يوقع.	مين لازم يوقع الموافقة المستنيرة؟
+6106	F6	C	0	Which action shows accountability?	-	Accountability is taking responsibility for one's own actions and their outcomes.	المساءلة: تحمل مسؤولية تصرفاتك.	أي تصرف يوضح المساءلة؟
+6107	F6	C	0	Which action shows responsibility?	-	Responsibility is carrying out one's duties reliably and ethically.	المسؤولية: أداء الواجبات بأمانة.	أي تصرف يوضح المسؤولية؟
+6108	D
+6109	D
+6115	D
+6120	F6	C	1	During an inguinal hernia repair, the surgeon finds a ventral hernia that also needs repair. The consent covered only the inguinal hernia. What should the nurse do?	-	A procedure not covered by consent cannot be added unless it is an emergency, so it is documented for later surgery with new consent.	إجراء إضافي غير طارئ: نوثق ويتأجل بموافقة جديدة.	أثناء عملية فتق إربي، الجراح لقى فتق ثاني بالبطن يحتاج إصلاح، والموافقة كانت للأول بس. وش تسوي الممرضة؟
+6128	L1	A	0	What does hospital policy say about delegation?	-	Tasks are delegated only within the delegatee's scope of practice and competence.	التفويض ضمن نطاق الممارسة.	وش تقول سياسة المستشفى عن التفويض؟
+6134	D
+6135	D
+6137	F6	A	0	What is the professional guideline for nurse behavior?	-	The code of ethics sets the professional values and standards of conduct for nurses.	ميثاق الأخلاقيات.	وش الدليل المهني لسلوك الممرضة؟
+6138	D
+6139	A3	C	1	When caring for a victim of sexual assault, which initial step should the nurse focus on?	Documentation system;;Collecting specimens;;Assessing the client's emotional state and safety;;Calling the police	After physical safety, the survivor's emotional state is assessed first to build trust and support before evidence collection.	ضحية اعتداء: نقيّم الحالة النفسية أول.	عند رعاية ضحية اعتداء جنسي وجمع الأدلة، وش أول خطوة؟
+6147	L1	A	0	Which are the four key characteristics of an effective healthcare team?	-	Effective teams depend on communication, coordination, collaboration, and accountability.	الفريق الفعال: تواصل، تنسيق، تعاون، مساءلة.	وش الصفات الأربع الأساسية لفريق صحي فعال؟
+6172	D
+6181	D
+6183	F7	C	0	A patient falls and is injured. What should the nurse do to reduce liability?	Just tell the next nurse;;Write an incident report only;;Document what happened objectively, inform the physician, and follow up the patient;;Do nothing	Accurate documentation, prompt reporting, and follow-up care show the standard of care was met.	بعد السقوط: نوثق ونبلغ ونتابع.	مريض طاح وانصاب. وش تسوي الممرضة عشان تقلل المسؤولية القانونية؟
+6185	D
+6188	F7	D	0	A nurse finds a patient on the floor during the night shift. What is the first priority?	Help the patient up immediately;;File an incident report first;;Ask another nurse to handle it;;Assess the patient for injury before moving him	The patient is checked for injuries (head, hip, spine) before being moved, then helped up safely.	المريض طايح: نقيّم الإصابات قبل ما نحركه.	ممرضة لقت مريض طايح على الأرض بالليل. وش أول أولوية؟
+6190	A4	A	0	A postoperative patient has a nasogastric tube. What is the nurse's first safety action?	-	Confirming the tube's placement makes sure it is in the stomach before it is used.	أول شي: نتأكد من مكان الأنبوب.	مريض بعد العملية عنده أنبوب أنفي معدي. وش أول إجراء أمان؟
+6201	F1	D	0	Documentation in nursing practice is:	An optional activity when time permits;;A barrier to patient safety;;Only required for high-risk patients;;An essential part of every nurse's job	Documentation is a legal and professional duty that supports safe, continuous care for every patient.	التوثيق جزء أساسي من عمل كل ممرضة.	التوثيق في التمريض هو:
+6206	D
+6207	D
+6209	F7	A	0	A patient falls in the hospital. Where does the nurse document the event?	-	Falls are reported on an incident report, and the assessment and care are also recorded in the patient's chart.	السقوط: تقرير حادثة.	مريض طاح بالمستشفى. وين توثق الممرضة الحادثة؟
+6219	L1	B	1	A manager discusses the unit's goals. Which statement is a goal?	-	A goal is a broad aim such as eliminating delayed medication administration; "reduce response time to two minutes" is a specific objective.	الهدف: عام مثل إلغاء تأخير الأدوية.	المديرة تناقش أهداف القسم. أي عبارة تعتبر هدف؟
+6222	A0	C	0	A community nurse plans prenatal teaching for pregnant adolescents. Which strategy is most effective?	-	Adolescents learn well from peers, so group classes for pregnant teens together are most effective.	المراهقات الحوامل: جلسات جماعية مع بعض.	ممرضة مجتمع تخطط لتثقيف حوامل مراهقات. أي طريقة أفضل؟
+6223	A0	C	0	A nurse plans a community program for people recovering from a disease to support rehabilitation and limit disability. Which level of prevention is this?	Primary;;Secondary;;Tertiary;;Primordial	Tertiary prevention focuses on rehabilitation and reducing disability after disease.	التأهيل بعد المرض = وقاية ثالثية.	ممرضة تخطط برنامج للمتعافين من مرض لتقييم التأهيل والإعاقة. أي مستوى وقاية؟
+6226	A0	B	0	An influenza outbreak that began in Hong Kong spread worldwide and killed millions. What is this?	Epidemic;;Pandemic;;Endemic;;Sporadic	A disease spreading across many countries or continents is a pandemic.	انتشار عالمي = جائحة.	إنفلونزا بدأت بهونغ كونغ وقتلت ملايين حول العالم. وش تعتبر؟
+6227	D
+6230	A0	D	0	What is the term for deaths from a disease as a proportion of people who have that disease?	-	Case fatality rate is the percentage of people with a disease who die from it.	نسبة الوفيات بين المصابين = Case fatality rate.	وش المصطلح لنسبة الوفيات من مرض بين المصابين فيه؟
+6231	F1	C	0	During Hajj, a nurse cares for a patient who does not speak Arabic. What is the most appropriate action?	-	A trained hospital interpreter gives accurate, confidential communication; family and apps may make errors.	مريض ما يتكلم عربي: مترجم المستشفى.	في الحج ممرضة ترعى مريض ما يتكلم عربي. وش التصرف الأنسب؟
+6232	X
+6234	A4	D	0	Which measure helps prevent atelectasis in a postoperative client?	-	An incentive spirometer encourages deep breaths that keep the alveoli open.	منع انخماص الرئة: جهاز التنفس التحفيزي.	أي إجراء يمنع انخماص الرئة بعد العملية؟
+6238	F2	D	0	Which needle gauge is used for an intradermal TB skin test on the forearm?	-	A very fine 26-27 gauge needle is used for intradermal injections.	الحقن داخل الجلد: إبرة 26.	أي مقاس إبرة يُستخدم لاختبار السل داخل الجلد بالساعد؟
+6239	A0	C	1	An infection control nurse surveys staff flu precautions and runs awareness sessions for doctors and nurses. What is the goal of this practice?	Infection control management only;;Research and survey;;Primary prevention;;Tertiary prevention	Education to prevent infection before it happens is primary prevention.	التوعية لمنع العدوى = وقاية أولية.	ممرضة مكافحة عدوى تراقب احتياطات الطاقم ضد الإنفلونزا وتسوي حملات توعية. وش هدف هذه الممارسة؟
+6242	A0	B	1	A community nurse is teaching secondary school girls. Which topic is most appropriate?	Importance of annual examinations;;Personal hygiene;;Ovarian cancer;;Menopause	Personal and menstrual hygiene fits this age group's needs and supports lifelong health habits.	طالبات الثانوي: النظافة الشخصية.	ممرضة مجتمع تثقف طالبات ثانوي. أي موضوع أنسب؟
+6243	X
+6244	A0	C	0	During a home visit, a family member complains that a diabetic patient will not move. What should the nurse do?	-	Asking the patient to express feelings helps find the cause, such as pain, fear, or depression, before planning activity.	نسأله عن مشاعره والسبب.	بزيارة منزلية لمريض سكري، واحد من الأهل يشتكي إنه ما يتحرك. وش تسوي الممرضة؟
