@@ -1,0 +1,40 @@
+6926	X
+6932	X
+6937	A2	B	0	A 55-year-old has sudden severe left lower quadrant pain, fever, nausea, and alternating constipation and diarrhea. Inflammation of small pouches in the colon is suspected. What is this?	-	Diverticulitis is inflammation of diverticula, small pouches in the colon wall, typically causing LLQ pain and fever.	التهاب الرتوج: ألم أسفل البطن يسار مع حرارة.	مريض عمره 55 عنده ألم مفاجئ أسفل البطن يسار وحرارة وغثيان وإمساك وإسهال بالتناوب. وش الحالة؟
+6951	D
+6978	A1	C	0	What finding is expected in neurogenic shock?	-	Loss of sympathetic tone causes bradycardia with hypotension and warm, dry skin.	الصدمة العصبية: بطء نبض مع هبوط ضغط.	وش العلامة المتوقعة بالصدمة العصبية؟
+6980	A4	B	1	After an exploratory laparoscopy that found only distension, a patient reports pain identical to her pre-operative pain. What is the priority?	-	Unchanged severe pain means the cause was not found or a complication exists, so the surgeon is informed.	نفس الألم بعد العملية: نبلغ الجراح.	مريضة سوت منظار للبطن ولقوا انتفاخ بس، وبعد العملية الألم نفسه مثل قبل. وش الأولوية؟
+6986	A1	C	0	How should a nurse assess intracranial pressure with an ICP monitor?	-	ICP is monitored continuously so sudden rises can be treated at once.	مراقبة ضغط الدماغ: مستمرة.	كيف تقيّم الممرضة الضغط داخل الجمجمة بجهاز المراقبة؟
+6996	D
+6997	F5	B	0	A client has a GCS score of 6. What level of consciousness is expected?	-	A GCS of 8 or less indicates coma; a score of 6 means the patient is unresponsive.	غلاسكو 6 = غيبوبة.	مريض غلاسكو عنده 6. وش مستوى الوعي المتوقع؟
+7002	A1	A	0	A ventilated patient weighs 70 kg. Which tidal volume is within the recommended 6-8 mL/kg range?	420 mL;;350 mL;;700 mL;;900 mL	6 mL/kg x 70 kg = 420 mL, within the lung-protective range of 420-560 mL.	6 × 70 = 420 مل.	مريض على جهاز تنفس وزنه 70 كجم. أي حجم نفس ضمن المدى 6-8 مل/كجم؟
+7006	A1	B	0	A physician increases both the tidal volume and respiratory rate on a ventilator. What is the expected effect on ABG?	-	More ventilation blows off more CO2, raising the pH (respiratory alkalosis).	زيادة التهوية: قلوية تنفسية.	الطبيب زود حجم النفس ومعدل التنفس بالجهاز. وش التأثير المتوقع على الغازات؟
+7008	A2	B	0	A COPD patient comes to the ER with tachypnea, difficulty breathing, and tachycardia. What has most likely occurred?	-	Worsening dyspnea, rapid breathing, and tachycardia in COPD suggest acute respiratory failure.	COPD مع ضيق شديد: فشل تنفسي.	مريض COPD جا الطوارئ بتنفس سريع وصعوبة تنفس وتسرع نبض. وش المضاعفة الأرجح؟
+7010	D
+7012	D
+7014	A1	A	0	The monitor shows VT in a patient who is pulseless and unresponsive. What is the first action?	-	Pulseless VT is cardiac arrest: start CPR and defibrillate as soon as possible.	تسرع بطيني بدون نبض: إنعاش وصدمة.	الشاشة تُظهر تسرع بطيني والمريض بدون نبض وما يستجيب. وش أول إجراء؟
+7015	A1	C	0	A patient with chronic respiratory disease has a normal pH but high PaCO2 and high HCO3. How is this interpreted?	-	A normal pH with high CO2 and raised bicarbonate means the kidneys have fully compensated a respiratory acidosis.	pH طبيعي مع CO2 عالي = حماض تنفسي معاوض كليًا.	مريض تنفسي مزمن عنده pH طبيعي لكن فيه علامات حماض تنفسي. كيف نفسرها؟
+7018	D
+7019	A2	A	0	A patient with cystic fibrosis has respiratory distress and thick secretions. What is the first priority?	-	Airway clearance and ventilation come first (ABCs); antibiotics and fluids follow.	التليف الكيسي: تنظيف مجرى الهواء أول.	مريض تليف كيسي عنده ضيق تنفس وإفرازات ثقيلة. وش أول أولوية؟
+7026	L1	B	0	A nurse supervises an assistant caring for two ventilated patients. What is the nurse's priority?	-	The RN remains accountable and must supervise directly to keep high-risk ventilated patients safe.	الإشراف المباشر وسلامة المريض.	ممرضة تشرف على مساعدة ترعى مريضين على أجهزة تنفس. وش أولويتها؟
+7027	A1	B	0	A patient in triage has severe chest pain and severe bleeding from the leg. What is the priority?	-	Uncontrolled hemorrhage is immediately life-threatening, so it is controlled first.	النزيف الشديد أول.	مريض بالفرز عنده ألم صدر شديد ونزيف شديد بالرجل. وش الأولوية؟
+7029	A1	D	0	Which patient in the emergency department should be seen first?	Patient with a minor laceration;;Patient with stable vital signs;;Patient with chronic back pain;;Patient with chest pain	Chest pain may mean a heart attack, which is time-critical.	ألم الصدر أول.	أي مريض بالطوارئ ينشاف أول؟
+7031	D
+7037	D
+7038	D
+7043	A1	C	0	A nurse sees a person collapse in the parking lot. After making sure the area is safe, what should she do first?	Start CPR immediately;;Call for nearby help;;Check the person's responsiveness;;Give rescue breaths	BLS starts with checking responsiveness, then calling for help and checking breathing and pulse before CPR.	أول شي: نتأكد من الاستجابة.	ممرضة شافت شخص طاح بالمواقف. بعد ما تتأكد من أمان المكان وش أول شي؟
+7054	A4	B	0	A patient with a swollen, painful ankle after a sports injury must wait about 3 hours in triage. What is the best nursing action while he waits?	-	Ice reduces swelling and pain; walking on the ankle may worsen the injury.	كاحل متورم: كمادات ثلج.	مريض جا بكاحل متورم يوجعه بعد رياضة، وبينتظر 3 ساعات. وش أفضل إجراء أثناء الانتظار؟
+7059	D
+7071	A1	B	0	After a fall from 10 meters, a patient has clear fluid leaking from the nose. What does this indicate?	-	Clear nasal fluid (CSF rhinorrhea) after head trauma indicates a basal skull fracture.	سائل شفاف من الأنف = كسر بقاع الجمجمة.	مريض طاح من 10 متر ويطلع سائل شفاف من أنفه. وش يدل؟
+7073	A1	A	0	Which ABG values indicate metabolic acidosis?	-	Metabolic acidosis is a pH below 7.35 with bicarbonate below 22 mEq/L.	pH أقل من 7.35 وHCO3 أقل من 22.	أي نتيجة غازات تدل على حماض استقلابي؟
+7075	D
+7082	D
+7108	D
+7109	D
+7130	A2	B	0	A seizing patient has generalized stiffening with arched back and an epileptic cry. Which phase is this?	-	The tonic phase is sustained muscle contraction with rigidity, often with a cry as air is forced out.	التيبس = المرحلة التوترية.	مريض جاته نوبة صرع، جسمه متيبس والظهر مقوس وصرخ. أي مرحلة؟
+7139	A1	B	0	A patient is in ventricular tachycardia. What is the priority action?	-	The nurse checks for a pulse: pulseless VT needs defibrillation; unstable VT with a pulse needs cardioversion.	تسرع بطيني: نفحص النبض ونجهز الصدمة.	مريض عنده تسرع بطيني. وش الإجراء الأولوي؟
+7148	A1	C	0	A ventilated patient has pH 7.30 and PaCO2 55 mmHg. What is the interpretation?	-	Low pH with high CO2 indicates respiratory acidosis, often from inadequate ventilation.	pH منخفض + CO2 عالي = حماض تنفسي.	مريض على جهاز تنفس، pH 7.30 وCO2 55. وش التفسير؟
+7158	X
+7171	D
+7177	D
+7181	D

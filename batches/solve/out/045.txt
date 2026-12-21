@@ -6,7 +6,7 @@
 6869	A4	B	0	Using the rule of nines, what percentage is the entire right arm (front and back)?	-	Each whole arm is 9% of total body surface area in an adult.	الذراع كاملة = 9%.	حسب قاعدة التسعات، كم نسبة الذراع اليمين كاملة؟
 6872	D
 6874	D
-6877	A4	A	0	A patient comes to the ER with burns on the face, neck, and hand. What is the first action?	-	Burns of the face and neck can cause rapid airway swelling, so the airway is checked first.	حروق الوجه والرقبة: مجرى الهواء أول.	مريض جا الطوارئ بحروق بالوجه والرقبة واليد. وش أول إجراء؟
+6877	A4	A	0	A patient comes to the ER with burns on the face, neck, and hand. What is the first action?	Check the airway;;Tell the patient to take a deep breath;;Give oxygen;;Cool the burns with water	Burns of the face and neck can cause rapid airway swelling, so the airway is checked first.	حروق الوجه والرقبة: مجرى الهواء أول.	مريض جا الطوارئ بحروق بالوجه والرقبة واليد. وش أول إجراء؟
 6878	D
 6879	A1	A	0	What is the first subjective data the triage nurse should obtain?	Chief complaint;;Level of pain;;Family history;;Insurance information	The chief complaint, in the patient's words, guides the rest of the triage assessment.	الفرز: الشكوى الرئيسية أول.	وش أول معلومة ذاتية تاخذها ممرضة الفرز؟
 6880	D
