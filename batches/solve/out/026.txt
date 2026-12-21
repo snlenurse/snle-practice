@@ -1,0 +1,40 @@
+3708	D
+3709	D
+3715	M1	C	0	A nurse teaches about medication use in pregnancy. Which statement shows the woman did not understand?	-	Many herbal products are not proven safe in pregnancy and can harm the fetus, so they also need the doctor's approval.	الأعشاب بالحمل مو آمنة دائمًا.	ممرضة تثقف عن الأدوية بالحمل. أي عبارة تدل إن الحامل ما فهمت؟
+3716	M3	B	0	A 12-year-old newly diagnosed with type 1 diabetes is afraid to give her own insulin injections. What is the best nursing action?	-	Teaching the correct technique step by step builds her skill and confidence, which reduces fear.	خايفة من الإبرة: نعلمها الطريقة الصحيحة.	بنت عمرها 12 تشخصت بسكري نوع 1 وخايفة تعطي نفسها الإنسولين. وش أفضل تصرف؟
+3717	A2	B	0	A patient on isoniazid (INH) for TB is taught about side effects. Which supplement should be taken with it?	-	INH depletes vitamin B6 (pyridoxine), which can cause peripheral neuropathy, so B6 is given.	الأيزونيازيد: فيتامين B6.	مريض ياخذ أيزونيازيد للسل. أي مكمل لازم ياخذه معه؟
+3718	D
+3722	F4	B	0	Why is prazosin recommended at bedtime?	-	Prazosin often causes orthostatic hypotension, especially with the first dose, so bedtime dosing reduces falls.	البرازوسين بالليل: يسبب هبوط ضغط انتصابي.	ليش ينصح ياخذ البرازوسين وقت النوم؟
+3724	A2	C	0	A patient with nephrotic syndrome has marked leg edema. Which medication is expected to reduce the edema?	-	Furosemide, a loop diuretic, removes excess fluid. NSAIDs and aspirin can harm the kidneys.	الوذمة: فوروسيمايد.	مريض متلازمة كلوية عنده وذمة واضحة بالرجلين. أي دواء متوقع لتقليلها؟
+3725	D
+3726	M3	B	0	A child is diagnosed with rheumatic fever. Which antibiotic is the primary treatment?	-	Penicillin clears the group A strep and is then continued long term to prevent recurrence.	الحمى الروماتيزمية: بنسلين.	طفل تشخص بالحمى الروماتيزمية. أي مضاد حيوي هو العلاج الأساسي؟
+3728	F4	B	1	A nurse is preparing to give morphine, atropine, and adrenaline. What is the priority nursing consideration?	-	All three drugs strongly affect heart rate, blood pressure, or breathing, so baseline and ongoing vital signs are essential.	مورفين وأتروبين وأدرينالين: العلامات الحيوية.	ممرضة تجهز مورفين وأتروبين وأدرينالين. وش أهم اعتبار تمريضي؟
+3744	F4	A	1	A patient is taking antibiotics. Which should the nurse teach the patient to avoid?	Milk and grapefruit juice with doses;;Red meat;;High-fiber foods;;All of these	Dairy binds some antibiotics (tetracyclines, quinolones) and grapefruit changes the metabolism of others, so they are not taken together.	المضاد الحيوي: نتجنب الحليب والجريب فروت مع الجرعة.	مريض ياخذ مضاد حيوي. وش يتجنب حسب تعليمات الممرضة؟
+3745	M2	B	0	Which medication is used as prophylaxis to prevent gonococcal eye infection in a newborn?	Ceftriaxone IV;;Erythromycin or tetracycline eye ointment;;Amoxicillin;;Gentamicin drops	An antibiotic eye ointment (erythromycin, or tetracycline) is applied soon after birth to prevent ophthalmia neonatorum.	وقاية عيون المولود: مرهم إريثرومايسين أو تتراسيكلين.	أي دواء يُعطى للمولود للوقاية من التهاب العين السيلاني؟
+3752	F4	B	1	A diabetic client starts baclofen. Which effect should the nurse monitor for?	-	Baclofen can raise blood glucose, so diabetic patients may need more insulin.	الباكلوفين قد يرفع السكر ويزيد حاجة الإنسولين.	مريض سكري بدأ باكلوفين. وش تراقب الممرضة؟
+3755	F4	C	0	A dose looks unusually high, but the nurse verifies with the physician that the order is correct. What should she do?	-	Once the dose has been checked and confirmed by the prescriber, the nurse gives it and monitors the patient.	بعد التأكد من الطبيب: نعطيه.	الجرعة باينة عالية، لكن الممرضة تأكدت من الطبيب إنها صحيحة. وش تسوي؟
+3763	F7	B	0	A nurse sees a colleague make a medication error with no harm. What should she do first?	-	All medication errors are reported so the cause can be reviewed, even when no harm occurred.	الخطأ الدوائي يُبلغ دائمًا.	ممرضة شافت زميلتها تغلط بدواء بدون ضرر. وش أول تصرف؟
+3764	D
+3779	D
+3782	D
+3790	D
+3791	F7	B	0	On the next shift, a nurse finds an ampule of a look-alike medication behind the patient. What is her responsibility?	Give a double dose of the correct medication;;Inform the responsible nurse and check the patient;;Ignore it;;Throw it away	A possible wrong-drug error must be raised with the nurse responsible so the patient can be assessed and the error reported.	لقت أمبولة دواء مشابه: تبلغ الممرضة المسؤولة.	ممرضة بالشفت الجاي لقت أمبولة دواء اسمه مشابه خلف المريض. وش مسؤوليتها؟
+3795	F4	B	0	A physician has written an excessively high dose. What is the correct action?	-	The nurse clarifies with the prescriber and uses the chain of command if the concern is not resolved.	جرعة عالية: نتأكد من الطبيب وسلسلة القيادة.	الممرضة شافت الطبيب كاتب جرعة عالية جدًا. وش التصرف الصحيح؟
+3796	F6	B	0	A colleague documents a 10% higher medication dose in the EMR and says the system is inaccurate. What is the best action?	-	Recording false data is falsification of records and must be reported.	تزوير السجل: نبلغ عنه.	ممرضة شافت زميلتها توثق جرعة أعلى 10% وتقول النظام غلط. وش أفضل تصرف؟
+3797	D
+3809	D
+3810	F4	A	0	A 25 kg child is ordered 12 mg/kg/day. Stock is 125 mg/5 mL. How much is given?	4 mL TID;;3 mL BID;;2 mL QID;;4 mL PRN	12 x 25 = 300 mg/day; 300 / 25 mg per mL = 12 mL/day, given as 4 mL three times a day.	300 ملغ = 12 مل باليوم = 4 مل 3 مرات.	طفل وزنه 25 كجم عليه دواء 12 ملغ/كجم/يوم، والتركيز 125 ملغ/5 مل. كم يُعطى؟
+3811	D
+3819	D
+3824	D
+3826	D
+3827	F4	B	0	A patient tells the MOH 937 line she lost her medication. Which type can be bought over the counter?	Antipsychotic;;NSAIDs;;Hormonal contraceptive;;Antibiotic	Some NSAIDs, like ibuprofen, are available without a prescription. Antipsychotics and antibiotics need one.	بدون وصفة: مسكنات NSAIDs.	مريضة اتصلت على 937 تقول ضيعت دوائها. أي نوع تقدر تشتريه بدون وصفة؟
+3828	F4	C	1	A patient on a cholesterol medication (statin) calls about extreme leg pain. What should the nurse say?	The medicine is working;;Book a routine doctor appointment;;Come to the ER as soon as possible;;Just stop the medication	Severe muscle pain on a statin may mean rhabdomyolysis, which can damage the kidneys, so urgent evaluation is needed.	ألم عضلات شديد مع الستاتين: يجي الطوارئ.	مريض اتصل يسأل إن دواء الكوليسترول سبب له ألم شديد بالرجل. وش تقول له الممرضة؟
+3830	D
+3831	D
+3848	F4	D	0	A patient develops a skin rash and dyspnea after an IV antibiotic. What should the nurse do first?	Continue the medication and monitor;;Reduce the dose;;Give an antihistamine;;Stop the infusion immediately	Rash with dyspnea suggests anaphylaxis, so the drug is stopped at once, then the airway is supported and the physician called.	حساسية مع ضيق نفس: نوقف المضاد فورًا.	مريض صار عنده طفح وضيق نفس بعد مضاد حيوي وريدي. وش أول شي؟
+3873	A3	C	0	A patient on antidepressants asks how long before the medication works. What is the proper response?	4 days;;1 week;;2-4 weeks;;6 months	Most antidepressants take about 2-4 weeks to show their full effect, so the patient should keep taking them.	مضادات الاكتئاب تحتاج 2-4 أسابيع.	مريض اكتئاب على دواء يسأل كم ياخذ وقت عشان يشتغل. وش الرد؟
+3902	A2	B	0	A patient has weight loss, vomiting, and abdominal pain, and the H. pylori test is negative. Which medication class is most likely first?	-	Proton pump inhibitors reduce stomach acid and heal ulcers or gastritis not caused by H. pylori.	مثبطات مضخة البروتون.	مريض عنده نقص وزن وترجيع وألم بطن، وفحص الجرثومة سلبي. أي فئة دواء متوقعة؟
+3904	F7	D	0	A patient is at high risk for falls due to medication side effects. What is the most likely complication?	Infection;;Fever;;Hypertension;;Injury such as fractures	Falls commonly cause injuries such as hip fractures and head trauma.	السقوط: إصابات وكسور.	مريض معرض للسقوط بسبب أعراض الأدوية. وش المضاعفة الأرجح؟
+3916	D
+3928	F4	B	0	A patient is prescribed quinidine. Which serious side effect should teaching focus on?	-	Quinidine prolongs the QT interval and can cause dangerous arrhythmias like torsades de pointes.	الكينيدين: اضطراب نظم خطير.	مريض انوصف له كينيدين. على أي عرض جانبي خطير يركز التثقيف؟

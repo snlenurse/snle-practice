@@ -1,0 +1,39 @@
+3937	F4	B	0	A patient is prescribed a medication that is contraindicated with a scheduled vaccine. What should the nurse do?	-	The nurse holds the medication and notifies the provider so the timing of the drug or vaccine can be adjusted safely.	تعارض الدواء مع اللقاح: نوقفه ونبلغ الطبيب.	مريض موصوف له دواء يتعارض مع لقاح. وش تسوي الممرضة؟
+3952	D
+3955	F4	B	0	A patient is prescribed morphine, and the order reads 0.2 g. What should the nurse do first?	-	0.2 g is 200 mg, far above a usual morphine dose, so the nurse clarifies the order with the physician before giving anything.	0.2 جرام = 200 ملغ مورفين: نتأكد من الطبيب.	مريض موصوف له مورفين والأمر مكتوب 0.2 جرام. وش أول شي تسويه الممرضة؟
+3956	F4	B	0	When should a patient take oral corticosteroids?	-	Taking steroids early in the morning matches the body's natural cortisol rhythm and reduces adrenal suppression and insomnia.	الكورتيزون: الصبح بدري.	متى ياخذ المريض الكورتيزون بالفم؟
+3981	L1	A	0	A patient comes back for the second dose of a vaccine. What concept of care does this show?	Continuity of care;;Personal model;;Administrative model;;Team model	Follow-up doses linked to earlier care show continuity of care across visits.	الجرعة الثانية = استمرارية الرعاية.	مريض رجع ياخذ الجرعة الثانية من اللقاح. وش نوع الرعاية هذا؟
+3983	D
+3987	D
+3994	F4	D	0	A patient needs 1 g of an antibiotic, and only 250 mg tablets are available. How many tablets?	1;;2;;3;;4	1 g = 1000 mg; 1000 / 250 = 4 tablets.	1000 ÷ 250 = 4 حبات.	مريض يحتاج 1 جرام مضاد حيوي، والمتوفر حبوب 250 ملغ. كم حبة؟
+4016	A2	C	1	A patient has an acute gout attack. Which medication is most appropriate?	-	Colchicine (or an NSAID) treats the inflammation of an acute attack. Allopurinol prevents future attacks and is not started during a flare.	نوبة النقرس الحادة: كولشيسين.	مريض عنده نوبة نقرس حادة. أي دواء أنسب؟
+4035	F4	B	0	A patient on digoxin has a heart rate of 54. What is the priority action?	-	Digoxin is held when the adult apical pulse is below 60, and the physician is notified.	النبض أقل من 60: نوقف الديجوكسين ونبلغ.	مريض على ديجوكسين ونبضه 54. وش الإجراء الأولوي؟
+4040	D
+4057	D
+4081	F4	C	0	A patient says he will take nitroglycerin every 3 minutes instead of every 5 because AI recommended it. What is the nurse's best response?	-	Medication must be taken as prescribed; AI tools are not a safe source for dose changes, and closer doses can cause severe hypotension.	نلتزم بالوصفة، مو بنصيحة الذكاء الاصطناعي.	مريض يقول بياخذ النيتروجلسرين كل 3 دقائق بدل 5 لأن الذكاء الاصطناعي نصحه. وش أفضل رد؟
+4082	A4	C	0	Why is a beta blocker such as metoprolol given 24 hours before CABG?	-	Beta blockers given before heart surgery lower the risk of post-operative atrial fibrillation and other arrhythmias.	البيتا بلوكر قبل CABG: يمنع الرجفان.	ليش يُعطى بيتا بلوكر مثل الميتوبرولول قبل عملية تحويل المسار بـ24 ساعة؟
+4088	D
+4096	A3	C	0	A patient on long-term benzodiazepines wants to stop them immediately. What is the most appropriate response?	-	Stopping suddenly can cause dangerous withdrawal including seizures, so the dose must be tapered gradually under supervision.	البنزوديازيبين: نوقفه بالتدريج.	مريض ياخذ بنزوديازيبين من زمان ويبي يوقفه فجأة. وش الرد الأنسب؟
+4108	F4	C	0	When should a patient take prazosin for hypertension?	-	Prazosin often causes dizziness on standing, so taking it at bedtime lowers the risk of falls.	البرازوسين: وقت النوم.	متى ياخذ المريض البرازوسين للضغط؟
+4120	F4	B	1	A patient swallowed a large dose of a medication a short time ago. What is the appropriate intervention?	-	Activated charcoal binds many drugs in the gut when given soon after ingestion, if the airway is protected. Naloxone is only for opioids.	جرعة زايدة حديثة: فحم نشط.	مريض بلع جرعة كبيرة من دواء من وقت قصير. وش التدخل المناسب؟
+4137	F2	D	0	A patient received a scheduled pain medication and complains of pain a few minutes later. What should the nurse do?	Give another dose immediately;;Tell him to wait for the next dose;;Change to a different medication;;Reassess the pain after 15-30 minutes when the drug takes effect	The drug needs time to work; the nurse reassesses at its onset time and contacts the physician if pain stays uncontrolled.	نعيد تقييم الألم بعد 15-30 دقيقة.	مريض أخذ مسكن، وبعد دقائق اشتكى من ألم. وش تسوي الممرضة؟
+4140	D
+4142	D
+4168	A4	B	0	A patient with a leg cast has severe, throbbing pain unrelieved by medication. What is the priority?	-	Unrelieved pain may signal compartment syndrome, so the nurse checks circulation, movement, and sensation right away, then notifies the physician.	ألم شديد تحت الجبس: فحص الدورة والحس والحركة.	مريض عنده جبس بالرجل يشكو من ألم شديد نابض ما يخف بالمسكن. ما الأولوية؟
+4187	A2	B	0	A patient with asthma needs controller medication. Besides bronchodilators, which drug class is used?	-	Inhaled corticosteroids reduce airway inflammation and are the main long-term asthma controller.	الربو: الكورتيزون.	مريض ربو يحتاج دواء تحكم. غير موسعات الشعب، أي فئة تُستخدم؟
+4200	F4	A	1	A patient with chronic cancer pain shows increasing tolerance to morphine. What will the physician most likely do?	-	Tolerance means the same dose works less, so the opioid dose is increased gradually (or rotated); adjuncts like acetaminophen are added, not used alone.	تحمل المورفين: نزيد الجرعة بالتدريج.	مريض ألم مزمن صار عنده تحمل للمورفين. وش غالبًا يسوي الطبيب؟
+4202	D
+4209	A1	B	1	A heart failure patient with bradycardia has orders for digoxin and atropine. Which should be given first?	-	Atropine raises the heart rate. Digoxin slows the heart further, so it is held until the rate is safe.	بطء القلب: أتروبين أول ونوقف الديجوكسين.	مريض فشل قلب عنده بطء نبض، عليه ديجوكسين وأتروبين. أيهم أول؟
+4212	A1	B	1	A heart failure patient has digoxin and atropine ordered, and the heart rate is 54. What should the nurse do first?	-	With a rate of 54, digoxin is held and atropine is given to treat the bradycardia.	النبض 54: أتروبين، والديجوكسين نوقفه.	مريض فشل قلب عليه ديجوكسين وأتروبين ونبضه 54. وش أول شي؟
+4236	D
+4249	D
+4281	D
+4285	D
+4302	F4	B	0	A physician writes an unusual dose, and when questioned, insists. What should the nurse do?	-	If the concern is not resolved, the nurse withholds the drug and goes up the chain of command to the supervisor.	الطبيب أصر: نبلغ المشرفة قبل الإعطاء.	الطبيب كتب جرعة غريبة ولما سألته أصر عليها. وش تسوي الممرضة؟
+4305	L1	B	0	A physician yells at a nurse in the hallway for questioning a medication order. What is the most professional response?	-	Calm, assertive communication addresses the behavior and moves the discussion to a private, respectful setting.	نرد بهدوء وحزم ونتكلم بخصوصية.	طبيب صرخ على ممرضة بالممر لأنها سألت عن أمر دواء. وش أفضل رد مهني؟
+4322	D
+4326	A3	B	0	A psychiatric patient is prescribed a benzodiazepine. Which substance must be avoided?	Caffeine;;Alcohol;;Vitamin supplements;;Over-the-counter pain relievers	Alcohol plus benzodiazepines causes dangerous CNS and respiratory depression.	البنزوديازيبين: ممنوع الكحول.	مريض نفسي انوصف له بنزوديازيبين. أي مادة لازم يتجنبها؟
+4337	D
+4344	F4	A	0	A woman took an analgesic 4-5 times a day and now has ringing in her ears. Which drug is most likely?	Aspirin (salicylate);;Diclofenac;;Naproxen;;Paracetamol	Tinnitus is a classic early sign of salicylate (aspirin) toxicity.	طنين = أسبرين.	امرأة أخذت مسكن 4-5 مرات باليوم وصار عندها طنين بالأذن. أي دواء الأرجح؟
+4353	F7	D	0	After surgery, the nurse discovers the patient has not received any of the ordered antibiotics. What should she do?	-	The physician must decide how to restart the antibiotic after missed doses, and the error is reported.	مضاد فايت: نبلغ الطبيب ياخذ أمر جديد.	بعد العملية الممرضة اكتشفت إن المريض ما أخذ ولا جرعة مضاد. وش تسوي؟
+4358	D
