@@ -28,7 +28,7 @@
 7901	A2	C	0	Which is a classic sign of primary adrenal insufficiency (Addison's disease)?	Hypernatremia;;Hypertension;;Hyperpigmentation of the skin;;Weight gain	High ACTH in Addison's disease stimulates melanocytes, darkening the skin.	أديسون: اسمرار الجلد.	وش العلامة الكلاسيكية لقصور الغدة الكظرية الأولي (أديسون)؟
 7904	D
 7905	D
-7907	F6	B	0	A home health nurse checks an elderly patient's home for hazards. Which ethical principle is this?	-	Preventing harm by removing hazards is nonmaleficence.	منع الضرر = عدم الإيذاء.	ممرضة رعاية منزلية تفحص بيت مريض مسن من أي مخاطر. أي مبدأ أخلاقي؟
+7907	F6	B	0	A home health nurse checks an elderly patient's home for hazards. Which ethical principle is this?	Beneficence;;Nonmaleficence;;Privacy;;Justice	Preventing harm by removing hazards is nonmaleficence.	منع الضرر = عدم الإيذاء.	ممرضة رعاية منزلية تفحص بيت مريض مسن من أي مخاطر. أي مبدأ أخلاقي؟
 7909	X
 7911	X
 7912	F2	B	0	Which IV fluid is hypertonic?	33% NaCl;;5% NaCl;;Ringer's lactate;;Ringer's solution	Saline solutions above 0.9% (such as 3% or 5% NaCl) are hypertonic. Ringer's solutions are isotonic.	5% ملح = عالي التوتر.	أي محلول وريدي يعتبر عالي التوتر؟

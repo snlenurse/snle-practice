@@ -1,0 +1,40 @@
+7921	A2	A	0	A patient in the ER is diagnosed with bacterial meningitis. How should the nurse manage him?	Keep him in a private isolation room with droplet precautions;;Use an N95 at all times;;Only limit visitors;;No precautions are needed	Bacterial meningitis needs droplet precautions in a private room until 24 hours of effective antibiotics.	السحايا: غرفة عزل رذاذي.	مريض بالطوارئ تشخص بالتهاب السحايا. كيف تتعامل الممرضة معه؟
+7922	X
+7923	A4	C	0	Which statement by a patient with appendicitis suggests the appendix has ruptured?	I feel like vomiting;;The pain is in my upper abdomen;;My pain suddenly went away;;The pain moved to my right side	Sudden relief of severe pain can mean the appendix has burst, releasing pressure; peritonitis follows.	اختفاء الألم فجأة = انفجار الزائدة.	أي عبارة من مريض الزائدة تدل إنها انفجرت؟
+7926	F4	B	0	A patient receiving streptokinase suddenly develops fever and shortness of breath. What should the nurse suspect?	Expected side effect;;Allergic reaction;;Normal response;;Bleeding	Streptokinase comes from bacteria and commonly triggers allergic reactions with fever, rash, or bronchospasm.	الستربتوكيناز: تفاعل تحسسي.	مريض ياخذ ستربتوكيناز وفجأة صار عنده حرارة وضيق نفس. وش تتوقع الممرضة؟
+7927	A2	B	0	After an upper GI endoscopy, what symptom does the patient commonly report?	Fever;;Sore throat;;Abdominal pain;;Diarrhea	The scope passing through the throat often causes a temporary sore throat. Fever or severe pain may signal perforation.	بعد منظار المعدة: التهاب حلق.	بعد منظار الجهاز الهضمي العلوي، وش العرض الشائع اللي يشكي منه المريض؟
+7928	F2	B	0	A patient's IV site is red, swollen, and painful. What should the nurse do?	Slow the rate;;Stop the infusion and inform the doctor;;Apply a cold compress and continue;;Flush the line	These are signs of phlebitis, so the infusion is stopped, the cannula removed, and the doctor informed.	احمرار وتورم بمكان المحلول: نوقفه ونبلغ.	مريض على محلول ومكان الكانيولا أحمر ومتورم ويوجع. وش تسوي الممرضة؟
+7929	D
+7930	A2	C	0	Which statement by a patient with SLE shows a need for more education?	-	Hypertension and kidney involvement are common in SLE, so the patient must watch for them.	الذئبة: ارتفاع الضغط شائع.	أي عبارة من مريض الذئبة الحمراء تدل إنه يحتاج تثقيف أكثر؟
+7933	F2	B	0	Which symptom is most likely in fluid volume deficit?	Tachypnea;;Tachycardia;;Nausea;;Bradycardia	The heart speeds up to keep BP up when circulating volume is low.	نقص السوائل: تسرع النبض.	وش العرض الأرجح عند نقص حجم السوائل؟
+7938	A2	A	0	A patient with angina is being discharged. Which instruction takes priority?	-	Knowing which symptoms need emergency care (chest pain not relieved by nitroglycerin) can save his life.	الذبحة: يعرف الأعراض اللي تحتاج تبليغ فوري.	مريض ذبحة صدرية طالع من المستشفى. أي تعليمات أولوية؟
+7939	F2	D	0	A CCU nurse cares for an MI patient with chest pain. Which activity is part of planning?	-	Planning sets the expected outcomes and goals for the nursing diagnosis.	التخطيط: تحديد النتائج المتوقعة.	ممرضة العناية القلبية ترعى مريض جلطة عنده ألم صدر. أي نشاط يعتبر تخطيط؟
+7941	D
+7944	A0	B	0	Saudi Arabia notices rising osteoporosis with low public awareness and commitment. What should be done?	-	Educational programs raise awareness and motivate prevention through diet, exercise, and screening.	ضعف الوعي: برامج تثقيف.	السعودية لاحظت انتشار هشاشة العظام مع ضعف وعي الناس. وش نسوي؟
+7947	F4	B	0	The order is 0.9% NS at 75 mL/hr. How much is infused in 12 hours?	-	75 mL x 12 hours = 900 mL.	75 × 12 = 900 مل.	طلب محلول ملحي 75 مل/ساعة. كم ينعطى خلال 12 ساعة؟
+7952	A1	C	0	A rescue breath meets resistance in an unconscious patient. What should the nurse do next?	-	The first step is to reposition the airway (head tilt-chin lift) and try again; obstruction is treated if breaths still fail.	النفس ما دخل: نعيد وضع الرأس ونحاول.	ممرضة حاولت تعطي نفس إنقاذ لمريض فاقد الوعي والهواء ما دخل. وش الخطوة التالية؟
+7954	A4	B	0	How can the nurse increase the comfort of a patient with appendicitis?	-	Flexing the right knee relaxes the abdominal and psoas muscles, easing pain.	الزائدة: ثني الركبة اليمين.	كيف تخفف الممرضة ألم مريض الزائدة؟
+7956	X
+7958	D
+7961	D
+7965	L1	B	0	What is a characteristic of an outstanding hospital vision statement?	-	A good vision is clear and easily understood by everyone, inspiring and future-focused.	الرؤية الجيدة: واضحة وسهلة الفهم.	وش صفة الرؤية الممتازة للمستشفى؟
+7969	D
+7970	A2	B	0	What is the primary sign of acute renal failure?	Hypertension;;Oliguria;;Facial edema;;Polyuria	A sudden drop in urine output (oliguria) is the main early sign.	الفشل الكلوي الحاد: قلة البول.	وش العلامة الأساسية للفشل الكلوي الحاد؟
+7971	D
+7973	D
+7974	D
+7975	M0	B	0	When is the best time for breast self-examination?	During menstruation;;Right after menstruation ends;;Before sleeping;;Any time	A few days after the period ends the breasts are least swollen and tender, making changes easier to detect.	الفحص الذاتي للثدي: بعد الدورة مباشرة.	متى أفضل وقت للفحص الذاتي للثدي؟
+7976	F2	B	0	When should discharge planning begin?	-	Discharge planning starts on admission so needs are identified early.	تخطيط الخروج يبدأ من الدخول.	متى يبدأ التخطيط للخروج؟
+7977	D
+7980	A2	C	0	What is the first step when teaching metered-dose inhaler technique?	Breathe out gently;;Place the mouthpiece between the lips;;Shake the inhaler;;Wait and repeat	The inhaler is shaken first to mix the medicine, then the patient breathes out and inhales with the puff.	البخاخ: نرجه أول.	وش أول خطوة بتعليم استخدام البخاخ؟
+7984	D
+7987	D
+7988	L1	A	0	Which statement describes decision making?	-	Decision making is choosing among alternatives.	اتخاذ القرار: اختيار بين البدائل.	أي عبارة توصف اتخاذ القرار؟
+7991	D
+7994	D
+7997	D
+7998	A2	C	1	A patient comes to the ER with blood in the stool. Among these, which is the most likely cause?	GERD;;Gastroenteritis;;Inflammatory bowel disease;;Peptic ulcer	Bloody diarrhea is typical of inflammatory bowel disease, especially ulcerative colitis.	دم بالبراز: التهاب الأمعاء.	مريض جا الطوارئ عنده دم بالبراز. من الخيارات، وش السبب الأرجح؟
+7999	L0	A	0	A hospital records daily COVID-19 cases, critical cases, and recoveries. Where should these data be displayed?	Dashboard;;Nursing notes;;Nursing reports;;Patient charts	A dashboard shows key data in real time for monitoring and decision making.	الأرقام اليومية: لوحة مؤشرات.	مستشفى يسجل يوميًا حالات كورونا والحرجة والمتعافين. وين تنعرض البيانات؟
+8000	X
+8002	X
+8004	A2	B	0	A patient with meningitis has just had a seizure. Which assessment has priority right after?	-	Airway and breathing come first after a seizure, as respiratory drive may be depressed.	بعد التشنج: التنفس أول.	مريضة التهاب سحايا جاتها نوبة تشنج. وش أولوية التقييم بعدها؟
