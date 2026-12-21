@@ -1,0 +1,40 @@
+6859	A2	A	0	An ECG shows ST elevation. Which test helps confirm myocardial infarction?	Troponin level;;Cardiac catheterization;;Echocardiogram;;Chest X-ray	Rising troponin confirms heart muscle damage; catheterization treats the blocked artery.	تأكيد الجلطة: التروبونين.	تخطيط القلب فيه ارتفاع ST. أي تحليل يأكد تشخيص الجلطة؟
+6860	A1	A	0	An ECG shows normal P waves, normal QRS complexes, and a regular rhythm. What is it?	-	Normal P waves before each normal QRS at a regular rate indicate sinus rhythm.	موجات طبيعية ونظم منتظم = نظم جيبي.	تخطيط قلب فيه موجات P وQRS طبيعية ونظم منتظم. وش هو؟
+6862	D
+6863	A1	B	0	The ECG shows ventricular tachycardia and the patient is unstable or pulseless. What is the nursing priority?	-	Pulseless or unstable VT needs immediate electrical therapy, so the nurse prepares the defibrillator.	تسرع بطيني غير مستقر: نجهز جهاز الصدمات.	تخطيط القلب يُظهر تسرع بطيني والمريض غير مستقر. وش أولوية الممرضة؟
+6867	D
+6869	A4	B	0	Using the rule of nines, what percentage is the entire right arm (front and back)?	-	Each whole arm is 9% of total body surface area in an adult.	الذراع كاملة = 9%.	حسب قاعدة التسعات، كم نسبة الذراع اليمين كاملة؟
+6872	D
+6874	D
+6877	A4	A	0	A patient comes to the ER with burns on the face, neck, and hand. What is the first action?	-	Burns of the face and neck can cause rapid airway swelling, so the airway is checked first.	حروق الوجه والرقبة: مجرى الهواء أول.	مريض جا الطوارئ بحروق بالوجه والرقبة واليد. وش أول إجراء؟
+6878	D
+6879	A1	A	0	What is the first subjective data the triage nurse should obtain?	Chief complaint;;Level of pain;;Family history;;Insurance information	The chief complaint, in the patient's words, guides the rest of the triage assessment.	الفرز: الشكوى الرئيسية أول.	وش أول معلومة ذاتية تاخذها ممرضة الفرز؟
+6880	D
+6881	A2	B	0	Which ABG result is expected in a patient with DKA?	-	Ketones are acids, so DKA causes metabolic acidosis, with Kussmaul breathing as compensation.	الحماض الكيتوني = حماض استقلابي.	وش نتيجة غازات الدم المتوقعة عند مريض حماض كيتوني؟
+6882	D
+6883	A4	C	0	A burn involves the epidermis and dermis and reaches the underlying tissue. Which degree is this?	-	A burn through all skin layers into subcutaneous tissue is a third-degree (full-thickness) burn.	كل طبقات الجلد = الدرجة الثالثة.	حرق وصل للبشرة والأدمة والأنسجة اللي تحتها. أي درجة؟
+6884	A4	C	0	A patient has burns on the chest and face. What is the priority?	-	Facial burns risk airway edema, so airway clearance comes before fluids and pain relief.	حروق الوجه: مجرى الهواء أولوية.	مريض عنده حروق بالصدر والوجه. وش الأولوية؟
+6885	D
+6886	D
+6887	A4	B	0	A patient with severe burns is prescribed an IM injection. What should the nurse do?	-	Edema and poor circulation make IM absorption unreliable in severe burns, so IV drugs are used instead.	الحروق الشديدة: نتجنب العضل ونعطي بالوريد.	مريض حروق شديدة موصوف له إبرة عضل. وش تسوي الممرضة؟
+6888	D
+6890	X
+6891	A4	A	0	A 62 kg patient has second-degree burns on the back of the left arm and the back of both legs. Using Parkland, what is the total IV fluid for 24 hours?	5580 mL;;6580 mL;;6680 mL;;7680 mL	Back of arm 4.5% + back of each leg 9% x 2 = 22.5%. 4 mL x 62 x 22.5 = 5580 mL.	4 × 62 × 22.5 = 5580 مل.	مريض وزنه 62 عنده حروق درجة ثانية بخلف الذراع اليسرى وخلف الرجلين. كم السوائل بباركلاند؟
+6893	X
+6894	X
+6896	D
+6898	X
+6899	A1	A	0	What is the priority intervention in a hypertensive crisis?	-	IV antihypertensives given as ordered lower BP carefully to prevent organ damage.	أزمة الضغط: خافض ضغط حسب الأمر.	وش أولوية التدخل في أزمة ارتفاع الضغط؟
+6901	A2	B	0	Which electrolyte imbalance causes muscle weakness and flattened T waves?	-	Hypokalemia causes muscle weakness, flat T waves, and U waves.	ضعف عضلات وT مسطحة = نقص البوتاسيوم.	أي اختلال بالأملاح يسبب ضعف عضلات وموجة T مسطحة؟
+6903	L1	C	0	Which patient can be transferred from the emergency unit to an inpatient ward?	-	A stable patient awaiting next-day surgery is suitable for the ward; the others need critical care.	المريض المستقر لعملية بكرة: ينتقل للقسم.	أي مريض يقدر ينتقل من الطوارئ للقسم الداخلي؟
+6906	A1	C	0	Which type of shock is caused by a severe allergic reaction?	-	Anaphylactic shock is massive vasodilation and capillary leak from a severe allergic reaction.	حساسية شديدة = صدمة تأقية.	أي نوع صدمة يسببه تفاعل تحسسي شديد؟
+6907	A1	B	0	Why would a physician choose pressure-controlled ventilation over CPAP?	-	PCV delivers set breaths while limiting peak airway pressure, protecting the lungs; CPAP needs spontaneous breathing.	التهوية بالضغط: للتحكم بضغط المجرى الأقصى.	ليش يختار الطبيب التهوية المتحكم بالضغط بدل CPAP؟
+6908	D
+6910	A2	B	0	A client has atrial fibrillation. What should the nurse monitor for?	-	Blood pools in the quivering atria and forms clots that can travel to the brain, causing stroke.	الرجفان الأذيني: خطر الجلطة الدماغية.	مريض عنده رجفان أذيني. وش تراقب الممرضة؟
+6916	F5	C	0	Which anthropometric measurements are included in nutritional assessment?	-	Anthropometry measures body size, such as height, weight/BMI, wrist circumference, and skinfold thickness.	القياسات الجسمية: الطول والوزن وسماكة الجلد.	وش القياسات الجسمية (الأنثروبومترية) المشمولة؟
+6919	A1	A	0	An ECG strip shows ventricular tachycardia. Which interpretation is correct?	-	A rapid, regular rhythm with wide QRS complexes from the ventricles is ventricular tachycardia.	QRS عريض وسريع = تسرع بطيني.	تخطيط قلب يُظهر تسرع بطيني. أي تفسير صحيح؟
+6920	F5	D	0	Which finding gives the highest Glasgow Coma Scale score?	Eye opening to pain with no verbal response;;Confused, obeys commands;;Localizes pain with abnormal extension;;Spontaneous eye opening, oriented, obeys commands	Spontaneous eyes (4), oriented (5), and obeys commands (6) give the maximum score of 15.	أعلى درجة: عيون تلقائية وواعي ويطيع = 15.	أي نتيجة تعطي أعلى درجة بمقياس غلاسكو؟
+6921	A4	A	0	A burn patient is prescribed IM analgesics, and the nurse recommends IV instead. What is the rationale?	-	Tissue edema and poor perfusion in burns make IM absorption unpredictable.	الوذمة تضعف امتصاص العضل.	مريض حروق موصوف له مسكن بالعضل، والممرضة اقترحت الوريد. ليش؟
+6923	X
+6924	X
+6925	D
