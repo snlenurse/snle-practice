@@ -573,14 +573,16 @@ function dailyQs(d) {   // نفس الأسئلة لكل الناس في نفس �
   return secs.map((s, i) => pool[s][(h >>> (i * 3)) % pool[s].length]).filter(Boolean);
 }
 const dcState = () => P().dc || {};
+const TESTER = '22f517f0-9ea8-4dca-86df-e4fb116d4a62';   // حساب المطوّر للتجربة: 3 محاولات باليوم
+const maxTries = () => uid === TESTER ? 3 : 1;
 function gameCardHTML() {
   const pr = P();
   if (!pr.lvl) return `<button class="row" id="gcard" data-m="lvl" style="background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff"><span class="e">🏥</span><span style="flex:1"><b>Test yourself ⚡ 10 questions</b><span class="ar" style="color:#ccfbf1">(اختبر مستواك بلعبة سريعة: مرضى في المستشفى، وأنت الممرض المسؤول 👩‍⚕️)</span></span>›</button>`;
-  const dc = dcState(), done = dc.d === gday(), st = dc.n && (dc.d === gday() || dc.d === gday(-1)) ? dc.n : 0;
+  const dc = dcState(), tries = dc.d === gday() ? dc.k || 1 : 0, done = tries >= maxTries(), st = dc.n && (dc.d === gday() || dc.d === gday(-1)) ? dc.n : 0;
   if (done) { const left = Math.max(1, 24 - +new Date().toLocaleString('en-US', { timeZone: 'Asia/Riyadh', hour: 'numeric', hourCycle: 'h23' }));
     const hrs = left === 1 ? 'ساعة' : left === 2 ? 'ساعتين' : left <= 10 ? left + ' ساعات' : left + ' ساعة';
     return `<button class="row" id="gdone" style="background:#334155;color:#e2e8f0;opacity:.92"><span class="e" style="filter:grayscale(.4)">✅</span><span style="flex:1"><b>Daily Challenge done · ${dc.sc}/${dc.of} ${st > 1 ? '🔥' + st : ''}</b><span class="ar" style="color:#cbd5e1">(${F() ? 'خلّصتي' : 'خلّصت'} تحدي اليوم 👏 المرضى الجدد يوصلون بعد ${hrs} تقريبًا · ${F() ? 'اضغطي وشوفي' : 'اضغط وشوف'} ترتيبك)</span></span><span style="font-size:13px;font-weight:800">🏆</span></button>`; }
-  return `<button class="row" id="gcard" data-m="daily" style="background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff"><span class="e">🚑</span><span style="flex:1"><b>Daily Challenge · 3 patients ${st ? '🔥' + st : ''}</b><span class="ar" style="color:#ccfbf1">(تحدي اليوم: 3 حالات جديدة كل يوم، ${st ? 'لا تقطع الستريك!' : 'ابدأ الستريك'})</span></span>›</button>`;
+  return `<button class="row" id="gcard" data-m="daily" style="background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff"><span class="e">🚑</span><span style="flex:1"><b>Daily Challenge · 3 patients ${st ? '🔥' + st : ''}</b><span class="ar" style="color:#ccfbf1">(تحدي اليوم: 3 حالات جديدة كل يوم، ${st ? 'لا تقطع الستريك!' : 'ابدأ الستريك'}${tries ? ` · 🧪 محاولة ${tries + 1} من ${maxTries()} للتجربة` : ''})</span></span>›</button>`;
 }
 function startGame(m) {
   if (!P().mute) sfx('beep');   // أول ضغطة تفتح الصوت في الجوال
@@ -678,7 +680,7 @@ function finishGame() {
     pr.lvl = { d: gday(), sc, of: z.qs.length, per };
   } else {
     const dc = dcState(), y = gday(-1);
-    pr.dc = { d: gday(), sc, of: z.qs.length, n: dc.d === y ? (dc.n || 0) + 1 : dc.d === gday() ? dc.n || 1 : 1 };
+    pr.dc = { d: gday(), k: dc.d === gday() ? (dc.k || 1) + 1 : 1, sc, of: z.qs.length, n: dc.d === y ? (dc.n || 0) + 1 : dc.d === gday() ? dc.n || 1 : 1 };
     const lb = pr.lb || { mode: 'name' }; z.ms = Math.max(3000, Math.min(3600000, Date.now() - z.t0));
     z.sent = db.from('daily_scores').insert({ d: gday(), score: sc, of: z.qs.length, ms: z.ms, hidden: lb.mode === 'hide', alias: lb.mode === 'custom' && lb.alias ? lb.alias.slice(0, 20) : null }).then(() => {}, () => {});
   }
