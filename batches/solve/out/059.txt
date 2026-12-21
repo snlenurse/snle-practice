@@ -1,0 +1,40 @@
+8340	D
+8342	A0	A	0	What is the main disadvantage of home care visits?	-	Home visits take a lot of staff time for travel and one-to-one care.	عيب الزيارات المنزلية: تاخذ وقت.	وش العيب الرئيسي للزيارات المنزلية؟
+8343	D
+8344	D
+8347	A0	B	0	By which route is the DTP vaccine given?	-	DTP/DTaP is an inactivated vaccine given intramuscularly, in the thigh for infants.	DTP: بالعضل.	بأي طريقة يُعطى لقاح الثلاثي البكتيري DTP؟
+8350	F0	A	0	How is a chromosomal analysis of 46, XY interpreted?	-	46 chromosomes with XY sex chromosomes is a normal male karyotype.	46 XY = ذكر طبيعي.	كيف تفسر الممرضة تحليل كروموسومات 46 XY؟
+8351	A0	A	0	What is the reservoir for hepatitis C virus in humans?	-	Hepatitis C lives and spreads mainly through infected blood.	التهاب الكبد C: الدم.	وش المستودع لفيروس التهاب الكبد C؟
+8353	D
+8354	D
+8356	D
+8360	X
+8361	D
+8362	X
+8363	D
+8364	A2	A	0	A woman has severe pain and tenderness in the left iliac fossa. What would the CT most likely show?	Sigmoid diverticulitis;;Appendicitis;;Gallstones;;Kidney stone	Left lower quadrant pain in adults is most often diverticulitis of the sigmoid colon.	ألم الحفرة الحرقفية اليسرى: التهاب رتوج السيني.	امرأة عندها ألم شديد بالحفرة الحرقفية اليسرى. وش المتوقع بالأشعة المقطعية؟
+8368	X
+8373	X
+8374	D
+8377	X
+8391	L0	B	0	An intern asks the preceptor for permission to access a patient's electronic record. What is this process?	-	Authorization is granting a user permission to access specific information; authentication verifies identity.	إعطاء صلاحية الدخول = Authorization.	متدرب طلب إذن من مشرفته يدخل على ملف مريض إلكتروني. وش هذه العملية؟
+8392	F2	A	0	Isotonic IV solutions such as normal saline mainly contain which electrolyte?	-	Normal saline is sodium chloride, the main extracellular electrolyte.	المحلول الملحي: صوديوم.	المحاليل متساوية التوتر مثل المحلول الملحي فيها أساسًا أي أملاح؟
+8393	D
+8394	D
+8395	A2	A	0	A patient with low hemoglobin is diagnosed with:	-	Anemia is a reduced hemoglobin or red cell count.	هيموجلوبين منخفض = أنيميا.	مريض عنده هيموجلوبين منخفض. وش تشخيصه؟
+8396	A2	A	0	A hypertensive patient has a pulsating abdominal mass with pain. What is suspected?	-	A painful pulsating abdominal mass suggests an expanding abdominal aortic aneurysm.	كتلة نابضة بالبطن = تمدد الأبهر.	مريض ضغط عنده نبض بالبطن وألم. وش المشتبه؟
+8397	F6	A	0	A nurse speaks up for a patient's rights. What is this role?	-	Protecting and promoting the patient's rights and wishes is advocacy.	الدفاع عن حقوق المريض = المناصرة.	ممرضة تدافع عن حقوق المريض. وش اسم هذا الدور؟
+8398	F1	A	0	A patient asks detailed questions about treatment options. What is the nurse's best response?	-	The nurse explains within her scope to help the patient understand, and refers questions she cannot answer.	نعيد الشرح ونساعده يفهم.	مريض يسأل أسئلة مفصلة عن خيارات العلاج. وش أفضل رد؟
+8399	X
+8400	D
+8401	D
+8402	D
+8404	F6	C	1	What are the legal boundaries that define what nurses may do across all specialties called?	-	The scope of practice, set by law and regulation, defines the actions a nurse is legally permitted to perform.	الحدود القانونية = نطاق الممارسة.	وش اسم الحدود القانونية اللي تحدد وش تسوي الممرضة بكل التخصصات؟
+8406	D
+8407	M0	A	0	Which advice helps prevent postmenopausal osteoporosis?	-	Weight-bearing exercise stimulates bone formation; calcium and vitamin D also help.	الوقاية من الهشاشة: رياضة حمل الوزن.	أي نصيحة تساعد بالوقاية من هشاشة العظام بعد سن اليأس؟
+8408	X
+8409	A4	B	1	A post-stroke patient has weakness in both hands and difficulty with ADLs. What is the long-term goal?	-	The long-term goal is to perform activities of daily living as independently as possible, with adaptive aids if needed.	الهدف البعيد: يسوي أنشطته اليومية.	مريض بعد جلطة عنده ضعف باليدين وصعوبة بالأنشطة اليومية. وش الهدف طويل المدى؟
+8410	X
+8411	A4	A	0	A patient with laryngeal cancer fears losing her ability to speak. What is the best nursing response?	-	Explaining alternative communication methods (writing, electrolarynx, esophageal speech) reduces fear and supports coping.	سرطان الحنجرة: نشرح بدائل التواصل.	مريضة سرطان حنجرة خايفة تفقد قدرتها على الكلام. وش أفضل رد؟
+8412	A2	C	0	A patient has urinary retention. Which test helps tell obstruction from renal failure?	-	Ultrasound shows a distended bladder or hydronephrosis from obstruction versus small kidneys in chronic failure.	الأشعة الصوتية تفرق بين الانسداد والفشل.	مريض عنده احتباس بولي. أي فحص يفرق بين الفشل الكلوي والانسداد؟
+8414	D
