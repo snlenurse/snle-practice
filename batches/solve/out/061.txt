@@ -1,0 +1,40 @@
+8678	X
+8682	F1	C	0	A new nurse without a system account wants to access a patient file. What should you do?	Open your account for her;;Give her your password;;Tell her she will get her own account and must not use others';;Allow temporary access	Sharing logins breaks confidentiality and accountability; each user must have her own account.	ما نعطي حسابنا لأحد.	ممرضة جديدة ما عندها حساب وتبي تفتح ملف مريض. وش تسوي؟
+8689	M1	D	0	Which pattern is seen on a normal CTG tracing?	-	A normal CTG has a baseline of 110-160 bpm with moderate variability and no late or variable decelerations.	التخطيط الطبيعي: خط أساس طبيعي مع تغيرية.	وش النمط الطبيعي بتخطيط نبض الجنين CTG؟
+8700	A0	C	0	During a home safety check, which finding is NOT safe?	-	Smoke detectors with low batteries may fail to warn of a fire.	بطارية كاشف الدخان ضعيفة = خطر.	ممرضة تفحص أمان بيت المريض. أي شي مو آمن؟
+8703	D
+8721	L1	B	0	A nurse rates another nurse highly in all areas because of one good trait. What is this called?	-	The halo effect is letting one positive trait raise the whole evaluation.	صفة حلوة تأثر على كل التقييم = هالة.	ممرضة قيمت زميلتها تقييم عالي بكل شي بسبب صفة وحدة حلوة. وش اسمه؟
+8727	X
+8731	L3	C	0	A nurse finds strong evidence in a journal and wants to use it in practice. What should she do first?	-	Evidence is critically appraised for quality and relevance before changing practice.	الدليل الجديد: نقيمه بشكل نقدي أول.	ممرضة لقت دليل قوي بمجلة وتبي تطبقه. وش أول شي؟
+8736	F6	D	1	A nurse from another department calls asking for a patient's details. What should you do?	-	Patient information is confidential and shared only with those directly involved in care or with the patient's consent.	المعلومات سرية: ما نعطيها لغير المعنيين.	ممرضة من قسم ثاني اتصلت تسأل عن بيانات مريض. وش تسوي؟
+8739	X
+8743	F2	B	0	A nurse has failed twice to insert an IV for a stable patient needing fluids. What is the next action?	-	After two failed attempts, a more experienced colleague is asked to try, limiting trauma to the patient.	فشلت مرتين: نطلب زميلة أكثر خبرة.	ممرضة حاولت مرتين تركب كانيولا لمريض مستقر وفشلت. وش الخطوة الجاية؟
+8754	D
+8762	A2	B	0	A 42-year-old woman has fatigue, weight gain, constipation, brain fog, a goiter, high TSH, and low T4. What is the condition?	-	These are signs of hypothyroidism, most commonly caused by Hashimoto's thyroiditis.	قصور الغدة مع تضخم = هاشيموتو.	امرأة عمرها 42 عندها تعب وزيادة وزن وإمساك وتضخم بالغدة وTSH مرتفع وT4 منخفض. وش الحالة؟
+8763	A2	B	0	A client has pain, redness, and swelling around the nail fold of the index finger after a minor cut. What is this?	-	Paronychia is an infection of the skin around the nail.	التهاب حول الظفر = Paronychia.	مريض عنده ألم واحمرار وتورم حول ظفر السبابة بعد جرح بسيط. وش هذا؟
+8765	A2	B	0	A client has crackles, jugular vein distention, and edema. What do these indicate?	-	Crackles, JVD, and edema are classic signs of fluid volume overload, as in heart failure.	كراكلز وانتفاخ الأوردة ووذمة = زيادة السوائل.	مريض عنده خرخرة وانتفاخ أوردة الرقبة ووذمة. وش يدل؟
+8766	M3	A	0	Which classic signs are expected in nephrotic syndrome?	-	Massive protein loss causes proteinuria and edema, often starting around the eyes.	المتلازمة الكلوية: وذمة حول العين وبروتين بالبول.	وش العلامات الكلاسيكية المتوقعة بالمتلازمة الكلوية؟
+8767	A4	B	0	A client has right lower quadrant pain, nausea, vomiting, loss of appetite, and distention. What are these signs of?	-	RLQ pain with nausea and anorexia is classic for appendicitis.	ألم أسفل البطن يمين مع غثيان = الزائدة.	مريض عنده ألم أسفل البطن يمين وغثيان وترجيع وفقدان شهية. وش هذي علامات؟
+8769	D
+8772	D
+8776	X
+8782	D
+8785	A2	B	0	A nurse hears wheezing in a patient with shortness of breath. Which condition is most likely?	-	Wheezing comes from narrowed airways, the hallmark of asthma.	الصفير = الربو.	ممرضة سمعت صفير بصدر مريض عنده ضيق نفس. وش الحالة الأرجح؟
+8786	D
+8787	D
+8789	F4	B	0	Before giving an IV infusion, what is the priority?	-	Double-checking the order and the rate calculation prevents medication and fluid errors.	قبل المحلول: نتأكد من الأمر والحساب.	قبل تشغيل محلول وريدي، وش الأولوية؟
+8790	D
+8793	A2	B	0	A client with advanced COPD develops right-sided heart failure. What is this complication called?	-	Cor pulmonale is right heart failure caused by lung disease and pulmonary hypertension.	فشل القلب الأيمن من الرئة = Cor pulmonale.	مريض COPD متقدم صار عنده فشل بالجهة اليمنى للقلب. وش اسم هذه المضاعفة؟
+8794	D
+8795	D
+8797	X
+8799	D
+8801	D
+8803	A3	B	0	A patient newly diagnosed with cancer says her long-term goal is to "live normally." What is the most therapeutic focus?	-	Helping her accept her health status and adapt daily life supports realistic, lasting coping.	تقبل الوضع والتكيف مع الحياة.	مريضة تشخصت جديد بالسرطان وتقول هدفها "أعيش طبيعي". وش أفضل تركيز علاجي؟
+8811	A0	B	0	Which vaccine protects against a sexually transmitted infection?	-	The HPV vaccine prevents human papillomavirus infection, which causes cervical cancer and genital warts.	لقاح HPV يحمي من عدوى منقولة جنسيًا.	أي لقاح يحمي من مرض منقول جنسيًا؟
+8813	M0	B	0	A woman leaks urine when coughing or sneezing. What type of incontinence is this?	-	Leakage with increased abdominal pressure (cough, sneeze) is stress incontinence.	تسريب مع الكحة = سلس إجهادي.	امرأة يتسرب منها بول لما تكح أو تعطس. وش نوع السلس؟
+8814	F2	A	0	Which finding is most expected in severe dehydration?	-	Sunken eyes, along with dry mucous membranes and slow capillary refill, signal severe dehydration.	الجفاف الشديد: عيون غايرة.	أي علامة متوقعة أكثر بالجفاف الشديد؟
+8819	A2	B	0	A chest X-ray shows cavitary lesions in the lungs. Which condition is most consistent?	-	Cavitation, often in the upper lobes, is typical of pulmonary tuberculosis.	تجاويف بالرئة = السل.	أشعة صدر فيها تجاويف بالرئة. وش الحالة الأنسب؟
+8822	D
+8835	D
+8842	X

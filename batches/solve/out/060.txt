@@ -1,0 +1,40 @@
+8415	D
+8416	D
+8417	D
+8418	A2	A	1	A patient suddenly sees many dark spots (floaters) in front of the eye. What does this suggest?	-	A sudden shower of floaters, often with flashes or a curtain over vision, is a warning sign of retinal detachment.	بقع سودا مفاجئة = انفصال الشبكية.	مريض فجأة صار يشوف بقع سودا قدام عينه. وش يدل؟
+8419	D
+8420	A3	A	0	A patient fears losing her job because of her illness. What is the most therapeutic response?	-	Acknowledging her feelings and exploring solutions together is empathic and helpful; false reassurance is not.	نعترف بمشاعرها ونفكر بحلول.	مريضة خايفة تخسر شغلها بسبب مرضها. وش أفضل رد علاجي؟
+8421	D
+8422	X
+8424	A0	A	0	A 40-year-old woman should have which screening test regularly (every 1-2 years)?	Mammogram;;Breast biopsy;;Self-check only;;Chest X-ray	Screening mammography detects breast cancer early in women aged 40 and over.	امرأة 40 سنة: الماموجرام.	امرأة عمرها 40 وش الفحص الدوري اللي تسويه كل سنة أو سنتين؟
+8425	X
+8426	X
+8429	D
+8436	D
+8437	D
+8438	A2	D	0	A 28-year-old has sudden vision loss in one eye with pain on eye movement (optic neuritis). Which condition is most associated with it?	Diabetic retinopathy;;Hypertensive retinopathy;;Glaucoma;;Multiple sclerosis	Optic neuritis is often the first sign of multiple sclerosis in young adults.	التهاب العصب البصري: التصلب المتعدد.	شاب عمره 28 فقد النظر بعين وحدة فجأة مع ألم بحركة العين (التهاب العصب البصري). أي مرض مرتبط فيه؟
+8454	D
+8459	D
+8461	D
+8463	D
+8464	D
+8478	D
+8485	D
+8487	A2	B	0	A 68-year-old woman with thrombocytopenia from acute leukemia is admitted. Which room assignment is best?	-	Leukemia weakens immunity, so a private room protects her from infections carried by others.	اللوكيميا: غرفة خاصة لحمايتها من العدوى.	امرأة عمرها 68 عندها نقص صفائح بسبب لوكيميا. أي غرفة تنحط فيها؟
+8496	X
+8534	D
+8546	D
+8581	F2	C	0	How can the nurse prevent pressure ulcers in a comatose patient?	-	Repositioning at least every 2 hours relieves pressure on the skin. Massaging bony areas causes damage.	غيبوبة: تغيير الوضعية بانتظام.	كيف تمنع الممرضة قرح الضغط عند مريض بغيبوبة؟
+8588	M0	A	0	A couple visits a fertility clinic. Which test is usually ordered first?	-	Semen analysis is simple, non-invasive, and checks male factors early in the evaluation.	العقم: تحليل السائل المنوي أول.	زوجين راجعوا عيادة الخصوبة. وش أول تحليل يطلبه الطبيب عادة؟
+8599	D
+8604	M1	D	0	The doctor will perform Leopold maneuvers. What should the nurse do?	-	The nurse provides privacy, prepares what is needed, and positions the woman supine with knees slightly flexed.	كل المذكور.	الطبيب بيسوي مناورات ليوبولد. وش تسوي الممرضة؟
+8611	D
+8612	F6	D	0	Which religious group refuses blood transfusion?	-	Jehovah's Witnesses generally refuse whole blood transfusions on religious grounds.	شهود يهوه يرفضون نقل الدم.	أي فئة دينية ترفض نقل الدم؟
+8613	A2	B	0	A woman with recurrent UTIs is told to wipe from front to back. What is the rationale?	-	Wiping front to back keeps bowel bacteria away from the urethra, preventing infection.	المسح من الأمام للخلف يمنع الالتهاب.	امرأة تكرر عندها التهاب المسالك وتعلمت تمسح من الأمام للخلف. ليش؟
+8618	D
+8621	D
+8623	D
+8635	X
+8648	A3	B	0	A hypomanic patient refuses to sit and eat. What is the best intervention?	-	Finger foods and high-calorie snacks can be eaten on the move, meeting nutrition needs during hyperactivity.	الهوس: أكل يتاكل باليد وهو يتحرك.	مريض بنوبة هوس خفيف رافض ياكل. وش أفضل تدخل؟
+8653	X
+8668	X

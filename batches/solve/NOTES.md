@@ -7,3 +7,6 @@
   - TOPIC codes are in check.py (F*=Fundamentals s0, A*=Adult s1, M*=Maternal-Child s2, L*=Management s3)
   - WARN=1 shows "⚠️ هذه الإجابة الأقرب للصحة لاختلاف المصادر" on the site (field w)
 - `python3 batches/solve/check.py NNN` validates a batch; `python3 batches/solve/merge.py` appends solved questions to the END of questions.json (never re-sort: tests are positional).
+
+## PROGRESS
+- Batches 000-061 solved, merged and pushed (session of 2026-12-21). Continue from 062. After each batch: check.py, merge.py, commit, push.
