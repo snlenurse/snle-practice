@@ -1,0 +1,40 @@
+8057	D
+8058	D
+8059	A2	C	0	Before a chest X-ray for a woman with chest pain, which question should be asked first?	-	Radiation can harm a fetus, so possible pregnancy is checked before X-rays.	قبل الأشعة: نسأل عن الحمل.	قبل أشعة الصدر لامرأة عندها ألم صدر، وش أول سؤال لازم ينسأل؟
+8062	D
+8064	D
+8065	D
+8066	X
+8067	A2	B	0	A patient has hypothyroidism caused by autoimmune destruction of the thyroid gland. What is the condition?	-	Hashimoto thyroiditis is autoimmune destruction of the thyroid and the most common cause of hypothyroidism.	قصور الغدة المناعي = هاشيموتو.	مريض عنده قصور بالغدة الدرقية بسبب تدمير مناعي للغدة. وش الحالة؟
+8069	A2	B	0	A patient received 3 units of blood and folate supplements. What is the likely diagnosis?	-	Blood transfusion with folate replacement is used to treat anemia.	نقل دم وفوليك = أنيميا.	مريض أخذ 3 أكياس دم وحمض الفوليك. وش التشخيص الأرجح؟
+8070	D
+8073	A2	B	0	A patient with cancer asks about sun exposure. What should the nurse teach?	-	Many cancer treatments make the skin sensitive to sunlight, so direct sun is avoided and protective clothing used.	مريض السرطان: يتجنب الشمس المباشرة.	مريض سرطان يسأل عن التعرض للشمس. وش تعلمه الممرضة؟
+8074	D
+8079	D
+8081	D
+8082	M3	A	0	A patient with thalassemia receives frequent transfusions. Which supplement should be avoided?	-	Repeated transfusions already cause iron overload, so iron supplements are avoided.	الثلاسيميا: ممنوع الحديد.	مريض ثلاسيميا ياخذ نقل دم متكرر. أي مكمل لازم يتجنبه؟
+8083	A4	B	0	After sclerotherapy for varicose veins, what helps the treatment work better?	-	Compression stockings keep the treated veins closed so they scar and fade.	بعد علاج الدوالي: جوارب ضاغطة.	مريض أخذ علاج تصليب للدوالي. وش يساعد العلاج يشتغل أحسن؟
+8084	F0	C	0	A patient's serum sodium is 138 mEq/L. How is this described?	-	Normal sodium (135-145) means the serum is isotonic.	صوديوم 138 = طبيعي (متساوي التوتر).	صوديوم المريض 138. كيف يوصف؟
+8088	D
+8089	A0	C	1	A smoker with high stress lives far from his family. What is the health priority?	-	Smoking is the most harmful modifiable risk to his physical health, so cessation is the priority, with stress management support.	الأولوية: الإقلاع عن التدخين.	مدخن عنده ضغوط ويعيش بعيد عن أهله. وش الأولوية الصحية؟
+8092	F2	A	0	When should a urine specimen be analyzed for accurate results?	-	Urine is tested within 1 hour or refrigerated, because bacteria multiply and cells break down at room temperature.	عينة البول: خلال ساعة أو بالثلاجة.	متى لازم تنفحص عينة البول عشان النتيجة تكون دقيقة؟
+8094	D
+8096	X
+8099	F4	B	1	After certain intramuscular injections (such as Z-track drugs), what should the nurse avoid?	-	Massaging can force irritating or staining medication into subcutaneous tissue, so it is avoided.	بعد إبرة Z-track: ما ندلك المكان.	بعد إعطاء إبرة عضل (خاصة Z-track)، وش لازم تتجنب الممرضة؟
+8100	A0	B	0	After mosquito bites, a patient has flu-like symptoms and asks if he needs to see a provider. What should the nurse's answer be based on?	-	West Nile virus ranges from mild flu-like illness to fatal encephalitis, so evaluation is wise.	فيروس غرب النيل: من أعراض بسيطة لالتهاب دماغ.	مريض انقرص من البعوض وعنده أعراض زي الإنفلونزا ويسأل يحتاج يشوف طبيب. على وش تبني الممرضة ردها؟
+8102	X
+8105	F1	B	0	Which interview question fits the BATHE method?	-	BATHE asks about Background, Affect, Trouble, Handling, and Empathy; "How are you handling it?" is the H.	BATHE: كيف تتعامل مع الموضوع؟	أي سؤال مقابلة يناسب طريقة BATHE؟
+8106	D
+8107	D
+8111	X
+8112	D
+8113	D
+8115	F5	A	0	Which tool is used to test cranial nerves IX and X?	-	A tongue depressor is used to check the gag reflex and the rise of the soft palate.	العصب 9 و10: خافض اللسان.	أي أداة تُستخدم لفحص العصب القحفي التاسع والعاشر؟
+8117	X
+8118	D
+8119	F1	C	0	A doctor asks to use the nurse's computer session to view patient records. What should the nurse do?	-	Each user logs in with their own credentials to protect confidentiality and keep an accurate audit trail.	كل واحد يدخل بحسابه.	طبيب يبي يشوف ملفات المرضى من جهاز الممرضة. وش تسوي؟
+8120	D
+8122	F6	A	0	A nurse tells a homeless patient with mental illness that he needs a shower because he smells and looks horrible. What does this show?	-	Commenting harshly on his appearance is judgmental and disrespectful.	تعليق جارح = حكم على المريض.	ممرضة قالت لمريض مشرد عنده مرض نفسي إنه لازم يتسبح لأن ريحته وشكله سيئ. وش يوصف تصرفها؟
+8125	A3	C	0	During the working phase, a patient crying about his problems suddenly becomes silent. What should the nurse do?	-	Staying silently with the patient shows acceptance and gives him time to gather his thoughts.	المريض سكت: نبقى معه بصمت.	أثناء مرحلة العمل، المريض كان يبكي ويحكي مشاكله وفجأة سكت. وش تسوي الممرضة؟
+8126	X
+8128	D

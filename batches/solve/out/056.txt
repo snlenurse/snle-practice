@@ -1,0 +1,40 @@
+8129	D
+8131	A2	B	0	What is a collection of fluid in the pleural cavity called?	-	Pleural effusion is fluid in the pleural space; air is pneumothorax, blood is hemothorax, and pus is empyema.	سائل بالغشاء الجنبي = انصباب جنبي.	وش اسم تجمع السوائل بالتجويف الجنبي؟
+8135	M0	C	0	A girl complains of premenstrual syndrome symptoms. What should the nurse advise first?	Report to the doctor at every visit;;Start medication right away;;Keep a diary of symptoms when they occur;;Ignore the symptoms	A symptom diary shows the pattern and timing related to the cycle, confirming PMS and guiding treatment.	متلازمة ما قبل الدورة: تسجيل الأعراض.	بنت تشكو من أعراض ما قبل الدورة. وش تنصحها الممرضة أول؟
+8138	D
+8148	X
+8150	A3	A	0	A person has an IQ of 45. What level of intellectual disability is this?	Moderate;;Severe;;Mild;;Profound	An IQ of 35-49 indicates moderate intellectual disability.	ذكاء 45 = إعاقة متوسطة.	شخص معدل ذكائه 45. أي مستوى إعاقة ذهنية؟
+8151	D
+8153	D
+8154	D
+8155	A2	B	0	Which classic symptom is expected in nephrotic syndrome?	-	Heavy protein loss lowers albumin, causing generalized edema, often starting around the eyes.	المتلازمة الكلوية: وذمة عامة.	أي عرض كلاسيكي متوقع بالمتلازمة الكلوية؟
+8156	D
+8160	D
+8161	A0	C	0	How is measles transmitted?	-	Measles spreads through the air and can stay in a room for up to 2 hours.	الحصبة: عن طريق الهواء.	كيف تنتقل الحصبة؟
+8162	D
+8164	F2	C	0	What is the most common route of hospital-acquired infection?	Environment;;Bloodstream;;Person-to-person contact (especially hands);;Food	Most hospital infections spread by contact, mainly on the hands of healthcare workers.	عدوى المستشفى: من شخص لشخص (اليدين).	وش أشهر طريقة لانتقال عدوى المستشفيات؟
+8167	D
+8168	F6	C	0	A patient verbally refuses the DNR order written for him. What is the best nursing action?	-	The conflict is reported to the multidisciplinary team so the patient's wishes can be reviewed and respected.	المريض رافض عدم الإنعاش: نبلغ الفريق.	المريض رافض أمر عدم الإنعاش المكتوب له. وش أفضل تصرف؟
+8169	A2	A	0	At the start of the shift, which patient should the nurse see first?	-	A slow heart rate of 54 in hypothyroidism may signal worsening toward myxedema; the other findings are acceptable.	قصور الغدة مع نبض 54: أولوية.	بداية الشفت، أي مريض تشوفه الممرضة أول؟
+8171	A3	A	0	A client with a vocal tic disorder has palilalia. What does palilalia mean?	Repeating one's own sounds or words;;Repeating what others say;;Using words out of context;;Inventing new words	Palilalia is repeating one's own words or phrases; repeating others is echolalia.	تكرار كلامه هو = Palilalia.	مريض عنده اضطراب لزمات صوتية موثق إنه عنده Palilalia. وش معناها؟
+8174	D
+8175	X
+8176	A2	B	0	Which condition shares obstructive airway features with COPD?	Air hunger;;Asthma;;Pneumonia;;Pulmonary embolism	Asthma, like COPD, is an obstructive airway disease, though asthma is usually reversible.	الربو مرض انسدادي مثل COPD.	أي حالة تشترك مع COPD في خصائص انسداد مجرى الهواء؟
+8177	D
+8178	X
+8179	D
+8180	A4	D	0	A patient just out of the recovery room complains of pain. What is the first action?	-	The nurse assesses the pain (location, severity, character) before giving or changing analgesia.	ألم بعد العملية: نقيّم أول.	مريض طلع من الإفاقة ويشكو ألم. وش أول إجراء؟
+8183	D
+8184	D
+8185	D
+8186	F1	C	0	A patient is upset that the respiratory therapist did not come, and the nurse says, "He was probably busy." What type of response is this?	-	Explaining away the patient's concern defends the staff member and blocks communication.	"كان مشغول" = رد دفاعي.	مريض زعلان لأن أخصائي التنفس ما جا، والممرضة قالت "أكيد كان مشغول". وش نوع الرد؟
+8188	D
+8189	A2	A	0	Which exercise is best for a patient with osteoporosis?	Walking;;Bowling;;Swimming only;;Bed rest	Weight-bearing exercise like walking strengthens bones and improves balance.	الهشاشة: المشي.	وش أفضل رياضة لمريض هشاشة العظام؟
+8190	D
+8191	F4	C	1	A patient receiving an IV potassium infusion has a burning sensation at the site. What should the nurse do first?	-	Potassium irritates veins; slowing the rate (or further diluting) and informing the doctor reduces pain and phlebitis.	حرقان مع البوتاسيوم: نبطئ ونبلغ الطبيب.	مريض على تسريب بوتاسيوم ويحس حرقان بالمكان. وش أول شي؟
+8192	A2	B	0	Which discharge instruction is important for a patient with a pacemaker?	Report heavy lifting only;;Report a pulse below the set pacemaker rate;;Avoid all exercise;;Use microwave ovens with caution only	A pulse below the set rate may mean pacemaker failure, so the patient checks the pulse daily and reports it.	منظم القلب: نبلغ إذا النبض أقل من المضبوط.	مريض عنده منظم ضربات قلب. وش أهم تعليمات خروج؟
+8193	D
+8195	A2	D	1	What are complications of pernicious anemia?	-	B12 deficiency causes neuropathy and glossitis; low platelets can also cause bleeding problems.	الأنيميا الخبيثة: كل المذكور.	وش مضاعفات الأنيميا الخبيثة؟
+8196	D
+8197	D
+8200	M3	B	0	Rickets is caused by a deficiency of which vitamin?	-	Lack of vitamin D impairs calcium absorption, causing soft, deformed bones in children.	الكساح: نقص فيتامين د.	الكساح سببه نقص أي فيتامين؟
