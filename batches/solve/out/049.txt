@@ -1,0 +1,40 @@
+7503	A1	A	0	A patient on mechanical ventilation is being transferred to another unit. Which ventilator is used?	Portable ventilator;;ICU ventilator;;Home ventilator;;No ventilator, room air only	A portable transport ventilator keeps ventilation going safely during the move.	النقل: جهاز تنفس محمول.	مريض على جهاز تنفس بينتقل لقسم ثاني. أي جهاز يستخدم؟
+7504	D
+7505	D
+7507	D
+7508	D
+7511	A2	A	0	Which acid-base disturbance is expected in Cushing's syndrome (excess corticosteroids)?	-	Excess cortisol causes sodium retention and potassium and hydrogen loss, leading to metabolic alkalosis.	كوشينغ: قلوية استقلابية.	أي اختلال حمضي قاعدي متوقع بمتلازمة كوشينغ؟
+7515	D
+7516	D
+7517	D
+7521	D
+7522	D
+7534	F2	A	1	A man has a high fever, tachycardia, and tachypnea. Which nursing intervention helps manage the fever?	-	Keeping the patient in light, dry clothing helps heat loss and comfort; heavy covering traps heat.	الحرارة: ملابس خفيفة وناشفة.	رجل عمره 33 عنده حرارة عالية وتسرع نبض وتنفس. أي تدخل مناسب للحرارة؟
+7537	D
+7538	D
+7542	D
+7543	X
+7556	D
+7559	X
+7561	A2	B	0	A patient's ECG shows ST elevation (acute MI). Which complication should the nurse watch most closely?	-	Ventricular dysrhythmias like VF are the most common early cause of death after an MI.	بعد الجلطة: اضطراب النظم البطيني.	تخطيط القلب فيه ارتفاع ST (جلطة حادة). أي مضاعفة تراقبها الممرضة أكثر؟
+7565	A4	B	0	After thyroidectomy, a patient reports neck swelling and a choking sensation. What should the nurse do first?	-	Swelling with choking suggests a hematoma compressing the airway, an emergency needing rapid response and possible airway intervention.	تورم واختناق بعد الغدة: نطلب فريق الاستجابة السريعة.	مريض بعد استئصال الغدة الدرقية يشكو من تورم بالرقبة وإحساس اختناق. وش أول شي؟
+7566	D
+7576	L2	B	0	A doctor orders a stress test for every chest pain patient, regardless of ECG or enzyme results. How is this best described?	-	Ordering tests without clinical need is overuse of resources.	طلب فحص للجميع بدون داعي = إفراط.	طبيب يطلب اختبار جهد لكل مريض ألم صدر بغض النظر عن النتائج. وش يوصف هذا؟
+7590	X
+7593	X
+7594	M0	A	0	A patient with syphilis has a painless sore (chancre). Which stage is this?	Primary;;Secondary;;Latent;;Tertiary	A painless chancre at the infection site is the hallmark of primary syphilis.	قرحة بدون ألم = المرحلة الأولى.	مريض زهري عنده قرحة ما تألم. أي مرحلة؟
+7595	X
+7601	X
+7603	X
+7605	D
+7608	X
+7615	A4	B	0	What is a common complication after CABG?	Infection only;;Arrhythmia (especially atrial fibrillation);;Constipation;;Headache	Atrial fibrillation occurs in many patients after heart surgery and is the most common complication.	بعد CABG: اضطراب النظم (الرجفان).	وش المضاعفة الشائعة بعد عملية تحويل المسار؟
+7622	A1	B	0	What is the characteristic ECG finding in atrial flutter?	-	Atrial flutter shows sawtooth flutter (F) waves at an atrial rate of about 250-350 bpm.	الرفرفة الأذينية: موجات منشارية.	وش علامة الرفرفة الأذينية بالتخطيط؟
+7628	A1	B	0	What is the most important nursing intervention for a patient with a head injury?	Give eye drops as ordered;;Maintain airway patency;;Control ICP only;;Encourage oral fluids	The airway always comes first; hypoxia worsens brain injury.	إصابة الرأس: مجرى الهواء أول.	وش أهم تدخل تمريضي لمريض إصابة رأس؟
+7629	A1	B	1	What is the most important nursing intervention for a patient with ARDS?	Give iron supplements;;Give oxygen;;Encourage oral fluids;;Bed rest only	Severe hypoxemia is the main problem in ARDS, so oxygen is the priority, often requiring mechanical ventilation.	ARDS: الأكسجين أولوية.	وش أهم تدخل تمريضي لمريض متلازمة الضائقة التنفسية الحادة؟
+7630	A4	B	1	What is the most important intervention in the acute phase for a patient with major burns?	Promote skin integrity;;Give IV fluids;;Manage pain;;Encourage ambulation	After the airway, fluid resuscitation prevents burn shock from massive fluid loss.	الحروق الحادة: سوائل وريدية.	وش أهم تدخل بالمرحلة الحادة لمريض حروق كبيرة؟
+7633	D
+7634	D
+7637	X
+7641	D
+7642	A1	D	0	What should the nurse do to keep the patient safe during intubation?	-	The nurse monitors oxygen saturation, assists with airway management, and has emergency equipment ready.	كلها صحيحة أثناء التنبيب.	وش تسوي الممرضة عشان تحافظ على سلامة المريض أثناء التنبيب؟

@@ -1,0 +1,40 @@
+7395	D
+7396	X
+7397	D
+7405	D
+7407	D
+7408	D
+7423	A1	A	0	The ECG shows premature ventricular contractions. What is the nursing implication?	-	Occasional PVCs are monitored, and causes such as low potassium, low magnesium, or hypoxia are looked for.	الانقباضات المبكرة: نراقب ونبحث عن السبب.	تخطيط القلب يُظهر انقباضات بطينية مبكرة. وش المطلوب من الممرضة؟
+7426	D
+7428	D
+7430	F6	B	0	An unconscious patient needs emergency treatment, and no one is available to consent. What is the first action?	-	In a life-threatening emergency, implied consent allows immediate treatment.	الطوارئ: موافقة ضمنية ونعالج فورًا.	مريض فاقد الوعي يحتاج علاج طارئ وما فيه أحد يوقع. وش أول إجراء؟
+7433	D
+7438	D
+7440	X
+7441	X
+7442	X
+7443	A4	B	0	How does the nurse explain an elective hernia repair to the patient?	-	Hernia repair is usually a simple procedure that pushes the bowel back and strengthens the abdominal wall.	عملية الفتق: بسيطة ترجع الأمعاء مكانها.	كيف تشرح الممرضة عملية الفتق للمريض؟
+7445	D
+7446	D
+7448	D
+7449	D
+7451	D
+7455	X
+7456	D
+7457	D
+7466	X
+7467	X
+7468	X
+7470	X
+7471	X
+7476	A1	A	0	Which injury after trauma is most life-threatening?	-	A diaphragm tear lets abdominal organs enter the chest and compress the lungs, threatening breathing.	تمزق الحجاب الحاجز الأخطر.	أي إصابة بعد الحوادث أخطر على الحياة؟
+7477	X
+7483	A1	B	0	A nurse has failed twice to place a peripheral IV in a deteriorating trauma patient. What should she do next?	-	Intraosseous access gives fast, reliable vascular access in emergencies when IV access fails.	فشل الكانيولا مرتين بحالة طارئة: إبرة داخل العظم.	ممرضة حاولت تركب كانيولا مرتين وفشلت لمريض حادث حالته تسوء. وش الخطوة الجاية؟
+7490	A4	B	0	A partial-thickness burn corresponds to which degree?	First-degree;;Second-degree;;Third-degree;;Fourth-degree	Partial-thickness burns involve the epidermis and part of the dermis: second-degree.	سماكة جزئية = الدرجة الثانية.	حرق بسماكة جزئية يعادل أي درجة؟
+7492	A1	A	0	ABG shows pH 7.33, HCO3 30, PaCO2 50. What is the interpretation?	Partially compensated respiratory acidosis;;Compensated metabolic alkalosis;;Uncompensated respiratory acidosis;;Metabolic alkalosis	High CO2 causes the acidosis; bicarbonate is rising to compensate, but the pH is still low, so compensation is partial.	CO2 عالي وHCO3 عالي وpH منخفض = معاوض جزئيًا.	غازات الدم: pH 7.33 وHCO3 30 وCO2 50. وش التفسير؟
+7493	D
+7494	A2	A	0	A COPD patient is being discharged. Which instruction should the nurse give?	-	Avoiding smoke, dust, and other irritants at home prevents exacerbations.	COPD: نتجنب المهيجات بالبيت.	مريض COPD بيطلع من المستشفى. وش تعليمات الخروج؟
+7495	X
+7498	D
+7499	D
+7500	D
