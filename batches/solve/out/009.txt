@@ -1,0 +1,40 @@
+1057	D
+1060	X
+1068	D
+1083	D
+1100	D
+1125	X
+1139	F7	B	0	A patient is admitted with severe dizziness and lightheadedness from orthostatic hypotension. What is the nurse's priority action?	-	Safety comes first: sitting or lying the patient down and raising the rails prevents a fall before further assessment.	دوخة شديدة: نجلّسه أو نمدده ونرفع الحواجز.	مريض دخل يشكو من دوخة شديدة ودوار (هبوط ضغط انتصابي). ما الإجراء ذو الأولوية؟
+1154	D
+1155	X
+1164	D
+1197	D
+1203	A2	C	0	Which diet is most appropriate during recovery after liver transplantation?	-	After transplant the patient needs high protein for healing and adequate carbohydrates for energy. Protein restriction is for liver failure with encephalopathy, not after transplant.	بعد زراعة الكبد: بروتين وكربوهيدرات عالية للشفاء.	مريض بعد زراعة الكبد. ما النظام الغذائي الأنسب أثناء التعافي؟
+1216	F2	D	0	Why is nasogastric tube feeding started gradually?	-	Starting slowly lets the gut adapt to the formula and prevents diarrhea and cramping.	نبدأ التغذية بالتدريج لمنع الإسهال.	مريض يتلقى تغذية عبر الأنبوب الأنفي المعدي. لماذا نبدأ التغذية بالتدريج؟
+1223	A2	C	0	A patient is scheduled for upper GI endoscopy. Which position is most appropriate?	-	Upper endoscopy is done in the left lateral position, which helps secretions drain from the mouth and reduces aspiration.	منظار المعدة: على الجنب الأيسر.	مريض مجدول لمنظار المعدة. ما الوضعية الأنسب؟
+1239	X
+1243	D
+1251	D
+1252	D
+1253	D
+1254	A2	A	0	A patient has constipation and difficulty passing stool. Which nursing diagnosis applies?	-	The diagnosis names the problem and its cause: constipation related to decreased bowel motility.	إمساك بسبب ضعف حركة الأمعاء.	مريض يعاني من إمساك وصعوبة في الإخراج. أي تشخيص تمريضي ينطبق؟
+1260	A2	B	1	A patient has pitting edema of the legs. Which dietary intervention is recommended?	-	Restricting fluids (and sodium) reduces fluid build-up in the tissues. A high-sodium diet makes edema worse.	الوذمة: تقليل السوائل والملح.	مريض لديه وذمة في الساقين تترك حفرة عند الضغط. أي تدخل غذائي يُنصح به؟
+1264	X
+1268	A2	A	0	A patient is receiving TPN. What should the nurse monitor closely?	Blood glucose levels;;Bowel sounds only;;Hearing;;Visual acuity	TPN contains high concentrations of dextrose, so hyperglycemia is the most common complication and glucose is checked regularly.	التغذية الوريدية: نراقب السكر.	مريض يتلقى تغذية وريدية كاملة (TPN). ماذا يجب أن تراقب الممرضة؟
+1270	D
+1272	D
+1274	A4	A	1	After a fall, a patient has dizziness and headache, and one leg looks shorter than the other. This is highly suggestive of:	-	A shortened, often externally rotated leg after a fall is the classic sign of a hip (femoral neck) fracture.	رجل أقصر بعد السقوط = كسر عنق الفخذ.	مريض يشكو من دوخة وصداع بعد سقوط، والفحص يُظهر أن إحدى رجليه أقصر من الأخرى. هذا يدل بقوة على:
+1275	A3	B	0	A withdrawn, distressed patient hears voices telling him to kill himself. What is the most appropriate nursing diagnosis?	-	Command hallucinations to kill himself put him at high risk of self-directed violence, which is the safety priority.	أصوات تأمره بقتل نفسه = خطر إيذاء النفس.	مريض يسمع أصواتًا تأمره بقتل نفسه، ويبدو منعزلًا ومضطربًا. ما التشخيص التمريضي الأنسب؟
+1277	D
+1279	X
+1280	X
+1284	X
+1287	X
+1308	D
+1310	D
+1313	D
+1315	D
+1316	A2	A	0	How can the nurse best position a hospitalized COPD patient to improve gas exchange?	-	Sitting up and leaning slightly forward on a table lets the diaphragm move freely and uses accessory muscles, improving ventilation.	COPD: جلوس مع انحناء للأمام.	مريض COPD منوّم في المستشفى. كيف تضعه الممرضة لتحسين تبادل الغازات؟
+1319	D
+1320	D
+1322	A3	C	0	A patient with COVID-19 in isolation keeps asking, "How long until I die?" What is the best response?	Don't worry, you won't die;;Ignore the comment;;Ask the patient to talk about his feelings;;Leave the room	Inviting the patient to express his fears is therapeutic. False reassurance and ignoring him block communication.	نشجعه يعبّر عن مشاعره.	مريض كوفيد في العزل يكرر "كم باقي لين أموت؟". ما أفضل رد من الممرضة؟

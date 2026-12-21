@@ -1,0 +1,40 @@
+907	D
+908	M2	A	1	An HIV-positive mother's newborn is already infected with HIV through vertical transmission. What is the feeding recommendation?	-	When the infant is already HIV-positive, breast milk no longer adds infection risk and protects against other infections, so exclusive breastfeeding is encouraged. Mixed feeding is avoided.	إذا الرضيع مصاب أصلًا بالإيدز: رضاعة طبيعية حصرية.	ممرضة تنصح أمًا مصابة بالإيدز، ومولودها أُصيب بالعدوى من الأم. بخصوص الرضاعة، ما التوصية؟
+909	D
+911	D
+913	F1	B	0	A nurse is unsure whether to print records or use the electronic screen at the bedside. What is the most appropriate practice?	-	Documenting electronically at the point of care is accurate and timely, as long as the screen is kept private. Printing records increases confidentiality risks.	نوثق إلكترونيًا مع حماية الخصوصية.	ممرضة توثق إلكترونيًا في نظام المستشفى، وغير متأكدة هل تطبع السجل أو تعتمد على الشاشة عند سرير المريض. ما الممارسة الأنسب؟
+917	D
+919	D
+920	D
+921	D
+922	D
+926	A1	B	0	A nurse plans care for a patient with raised ICP after head injury. Which intervention helps prevent further rise in ICP?	Encourage frequent ambulation;;Give cough suppressants and prevent sneezing;;Provide a high-fiber diet;;Keep the head of the bed flat at 0 degrees	Coughing, sneezing and straining sharply raise intrathoracic pressure and ICP, so they are prevented. The head is raised 30 degrees, not flat.	نمنع الكحة والعطس لأنها ترفع ضغط الجمجمة.	ممرضة تخطط لرعاية مريض لديه ارتفاع في الضغط داخل الجمجمة بعد إصابة دماغية. أي تدخل له الأولوية لمنع زيادة الضغط؟
+927	M4	C	0	What is the feeding plan for an infant with tracheoesophageal fistula before surgery?	-	Feeding would enter the lungs through the fistula, so the infant is kept NPO with a tube to drain secretions until repair.	الناسور الرغامي المريئي: صيام وأنبوب لشفط الإفرازات.	ممرضة تخطط لرعاية رضيع مصاب بالناسور الرغامي المريئي (TEF) قبل العملية. ما خطة التغذية المناسبة؟
+928	D
+930	A2	C	0	Which position promotes comfort and prevents aspiration during a chemotherapy infusion?	-	Semi-Fowler's keeps the head up, which reduces aspiration if nausea and vomiting occur.	أثناء الكيماوي: نصف جلوس لمنع الشفط.	ممرضة تضع مريضًا يتلقى علاجًا كيميائيًا بالوريد في وضعية مريحة تمنع مضاعفات مثل الشفط. ما الوضعية الأنسب؟
+931	A2	B	0	What is the correct position after a liver biopsy?	-	Lying on the right side presses the liver against the chest wall and reduces bleeding from the biopsy site.	بعد خزعة الكبد: على الجنب الأيمن لمنع النزيف.	ممرضة تجهز مريضًا لخزعة الكبد. ما الوضعية الصحيحة بعد الإجراء؟
+933	D
+935	F7	C	0	A nurse prepares the room of a patient returning from recovery to reduce fall risk. What should be in place?	-	Non-slip surfaces in the bathroom prevent falls. Dim light, clutter and loose rugs increase fall risk.	أرضية غير زلقة في الحمام تمنع السقوط.	ممرضة تجهز غرفة مريض راجع من الإفاقة بعد عملية لتقليل خطر السقوط. ماذا يجب أن يكون متوفرًا؟
+936	D
+938	F2	C	0	Which position helps an enema flow best into the sigmoid colon?	-	The left lateral (Sims') position follows the anatomy of the rectum and sigmoid colon so solution flows in by gravity.	الحقنة الشرجية: على الجنب الأيسر.	ممرضة تجهز لإعطاء حقنة شرجية لمريض بالغ. ما الوضعية التي تسهّل دخول المحلول للقولون السيني؟
+939	D
+951	F2	C	0	A nurse prepares wound care for a patient with MRSA. Which precaution should be taken?	-	MRSA spreads by contact, so hand hygiene before and after care is essential along with gloves and gown. Droplet precautions and N95 are not needed.	MRSA: غسل اليدين قبل وبعد الرعاية.	ممرضة تجهز للعناية بجرح مريض مصاب بـ MRSA. أي احتياطات تُتخذ؟
+958	F4	B	0	What is the main action of aspirin used for cardiovascular prevention?	-	Aspirin blocks thromboxane production, so platelets stick together less and fewer platelet plugs form.	الأسبرين يقلل تجمع الصفائح.	ممرضة تراجع آلية عمل الأسبرين الموصوف للوقاية القلبية. ما عمله الأساسي؟
+960	M4	A	1	A child with tracheoesophageal fistula becomes cyanotic. What is the priority?	-	In TEF, cyanosis usually comes from secretions pooling and entering the airway, so suctioning to clear the airway comes first, then oxygen.	طفل TEF أزرق: نشفط الإفرازات أول.	ممرضة ترعى طفلًا مصابًا بالناسور الرغامي المريئي وأصبح أزرق اللون. ما الأولوية؟
+961	D
+968	F2	B	0	A wound becomes covered with hard, dark tissue (eschar). What is the next step?	-	Eschar is dead tissue that blocks healing and hides the wound depth, so it usually needs debridement (except stable heel eschar).	النسيج الأسود الميت يحتاج تنظيف (Debridement).	ممرضة تتابع جرحًا أصبح مغطى بنسيج صلب داكن. ما الخطوة التالية؟
+972	D
+977	D
+1001	F2	D	0	A nurse removes droplet-precaution PPE (gloves, eyewear, gown, face mask). What is the correct order?	-	The most contaminated items come off first: gloves, then eyewear, then gown, and the mask last, followed by hand hygiene.	خلع الواقيات: قفازات ← نظارة ← روب ← كمام.	ممرضة في القسم الباطني تخلع معدات احتياطات الرذاذ (قفازات، نظارة، روب، كمام). ما الترتيب الصحيح للخلع؟
+1002	L2	B	0	Pressure ulcer rates rise despite air mattresses. What should the nurse manager do?	-	When outcomes are poor, practice is updated using current evidence, such as better support surfaces, rather than continuing what fails.	النتائج سيئة = نغيّر حسب أحدث الأدلة.	مديرة تمريض قلقة من زيادة قرح الفراش رغم استخدام فرشات الهواء. ماذا تفعل؟
+1003	X
+1007	D
+1021	F1	B	0	A patient becomes anxious during assessment. What is the best nursing action?	-	Pausing to reassure and explain lowers anxiety and lets the assessment continue with the patient's cooperation.	المريض قلق: نوقف ونطمّنه.	أصبح المريض قلقًا أثناء التقييم. ما أفضل إجراء؟
+1024	A3	D	0	A patient is preoccupied with her nose's appearance, but no physical abnormality is found. What is the likely diagnosis?	-	Preoccupation with an imagined or minor flaw in appearance is body dysmorphic disorder.	انشغال بعيب غير موجود في الشكل = Body dysmorphic.	مريضة تشتكي من شكل أنفها، لكن الفحص لا يُظهر أي عيب. ما التشخيص المحتمل؟
+1029	A2	A	0	A patient complains of nocturia. Which nursing assessment is appropriate?	-	A fluid intake and voiding diary shows how much and when the patient drinks, revealing causes such as evening fluids.	التبول الليلي: نسجل السوائل والتبول.	مريض يشكو من التبول الليلي. ما التقييم التمريضي المناسب؟
+1032	D
+1034	A4	B	0	A patient develops a spinal headache after spinal anesthesia. Which intervention is most appropriate?	-	Hydration helps replace cerebrospinal fluid, and the patient lies flat. Sitting up and walking make the headache worse.	صداع بعد التخدير النصفي: سوائل كثيرة والاستلقاء.	مريض أصيب بصداع بعد التخدير الشوكي. ما التدخل الأنسب؟
+1041	D
+1045	D
+1046	D
+1049	A2	B	0	A patient with SLE has chest pain, and inflammation around the heart is suspected. What is the most likely condition?	-	Inflammation of the sac around the heart is pericarditis, a common cardiac problem in lupus.	التهاب الغشاء المحيط بالقلب = Pericarditis.	مريضة مصابة بالذئبة الحمراء (SLE) تشكو من ألم صدر، ويشتبه الطبيب بالتهاب حول القلب. ما الحالة الأرجح؟

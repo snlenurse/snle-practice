@@ -1,0 +1,40 @@
+646	D
+650	F2	A	0	A surgical nurse preparing a wound dressing sneezes over the dressing trolley without a face mask. What is the most appropriate action?	-	Sneezing sprays droplets over the whole field, so it is contaminated and a new sterile field must be set up.	العطس على الحقل المعقم = نجهز حقل جديد.	ممرضة في قسم الجراحة تجهز لتغيير ضماد، وأثناء التحضير عطست على عربة الضماد بدون كمام. ما الإجراء الأنسب؟
+651	X
+652	F2	B	0	How is a stage 2 pressure injury described?	Full-thickness loss with visible fat;;Partial-thickness loss: shallow open ulcer with red-pink wound bed or intact blister, no slough;;Non-blanchable erythema of intact skin;;Purple discoloration or blood-filled blister	Stage 2 is partial-thickness skin loss, seen as a shallow pink ulcer or a serum-filled blister. Visible fat is stage 3 and purple intact skin is deep tissue injury.	المرحلة الثانية: فقدان جزئي للجلد أو فقاعة.	كيف توصف قرحة الضغط من المرحلة الثانية؟
+658	F7	B	0	A bedridden patient needs a safe transfer. Which device should be used?	-	A mechanical hoist lift safely moves patients who cannot bear weight and protects staff. Walkers and crutches need the patient to stand.	المريض طريح الفراش ننقله بالرافعة (Hoist).	مريض طريح الفراش يحتاج نقلًا آمنًا. أي جهاز يُستخدم؟
+661	D
+667	X
+680	D
+705	M3	B	0	A child with multi-resistant sepsis develops explosive diarrhea and is being tested for C. difficile. Which precaution is most appropriate?	Combined airborne and droplet;;Contact;;Droplet;;Airborne	C. difficile spreads through spores on hands and surfaces, so contact precautions with soap-and-water hand washing are required.	C. difficile = احتياطات تلامس + غسل اليد بالماء والصابون.	طفل لديه تسمم دم بجرثومة مقاومة، وظهر عنده إسهال شديد ويتم فحصه للكلوستريديوم ديفيسيل. أي احتياطات هي الأنسب؟
+739	F6	C	0	A colleague documents a physical assessment that was never performed. What should the nurse do?	-	False documentation is a serious legal and ethical breach and must be reported through the chain of command.	التوثيق الكاذب نبلّغ عنه المشرف.	زميلة وثّقت فحصًا جسديًا لم تقم به. ماذا تفعل الممرضة؟
+742	X
+755	D
+758	D
+776	X
+787	M2	B	1	A mother with active tuberculosis asks if she can breastfeed her newborn. What does the nurse advise?	-	TB is not spread through breast milk. Once she is on treatment and no longer infectious, she can breastfeed while wearing a mask, and the baby gets preventive treatment.	أم عندها سل: ترضع إذا تأخذ العلاج وتلبس كمام.	أم مصابة بالسل النشط تسأل هل تقدر ترضع مولودها. بماذا تنصحها الممرضة؟
+791	X
+803	D
+821	D
+822	D
+828	F7	C	0	A nurse finds a patient with hypotension, tachycardia, tachypnea and low oxygen saturation. What is the priority action?	-	Several abnormal vital signs mean the patient is deteriorating, so close monitoring and immediate escalation to the physician are needed.	كل العلامات الحيوية سيئة = نبلّغ الطبيب فورًا ونراقب.	دخلت الممرضة غرفة المريض ووجدت كل علاماته الحيوية غير طبيعية (ضغط منخفض، نبض سريع، تنفس سريع، تشبع أكسجين منخفض). ما الإجراء ذو الأولوية؟
+836	X
+837	F6	C	0	A nurse forgot to document an intervention. What should she do?	Leave it undocumented;;Document it now as if done at the earlier time;;Write it as a late entry with the current time and reason;;Skip it if the patient is fine	A late entry is labeled as late, dated with the actual time it is written, and explains why. Back-dating is falsifying the record.	نوثقه كتوثيق متأخر مع الوقت الحالي والسبب.	ممرضة نسيت توثيق تدخل قامت به. ماذا تفعل؟
+838	A2	B	0	A nurse hears high-pitched, tinkling "clanging" bowel sounds. This is most consistent with:	-	High-pitched tinkling sounds above a blockage are typical of mechanical intestinal obstruction. Paralytic ileus has absent sounds.	أصوات أمعاء عالية ورنانة = انسداد معوي.	سمعت الممرضة أصوات أمعاء غير طبيعية عالية ورنانة. هذه العلامة تتوافق أكثر مع:
+840	D
+847	A4	C	0	While walking a patient after CABG, the patient suddenly complains of chest pain. What is the priority action?	-	The nurse stops the activity and has the patient sit or lie down to reduce cardiac workload, then assesses and notifies the physician.	ألم صدر أثناء المشي: نوقف ونخليه يجلس أول.	ممرضة تمشّي مريضًا بعد عملية تحويل الشرايين التاجية (CABG)، فاشتكى فجأة من ألم في الصدر. ما الإجراء ذو الأولوية؟
+849	D
+852	D
+853	D
+859	X
+860	D
+862	D
+867	D
+869	A4	A	0	After a leg amputation, a client is distressed about how others will see him. What is the most appropriate nursing diagnosis?	-	Worry about how he looks to others reflects disturbed body image after losing a limb.	قلق من نظرة الناس = اضطراب صورة الجسد.	مريض بعد بتر الساق قلق من نظرة الآخرين له. ما التشخيص التمريضي الأنسب؟
+872	F2	B	0	What precautions are required for a client with MRSA?	-	MRSA spreads by direct and indirect contact, so contact precautions with gloves and gown are needed.	MRSA = احتياطات تلامس (قفازات وروب).	ما الاحتياطات المطلوبة لمريض MRSA؟
+877	X
+880	D
+892	D
+898	D
+900	X
+902	F2	B	0	A nurse is changing a dressing that has blood drainage. Which PPE is essential?	-	Changing a wound dressing with blood needs gloves; sterile gloves protect both the wound and the nurse. An N95 is for airborne diseases.	تغيير ضماد فيه دم: قفازات معقمة.	ممرضة تغيّر ضمادًا فيه نزف دموي. أي معدات وقاية ضرورية؟
