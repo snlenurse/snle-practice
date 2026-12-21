@@ -1,0 +1,40 @@
+2402	A2	B	1	What is the most important teaching for a patient with hepatitis?	High-fiber diet;;Avoid alcohol;;Balanced diet;;High-fat diet	Alcohol is toxic to the liver and worsens liver damage, so complete avoidance is the key instruction.	التهاب الكبد: تجنب الكحول.	ما أهم تثقيف لمريض التهاب الكبد؟
+2403	A2	B	1	What is the most important nursing intervention for a patient with irritable bowel syndrome (IBS)?	Avoid fluids before bedtime;;Dietary modifications (identify and avoid trigger foods);;Regular exercise;;Bed rest	Managing IBS centers on diet: finding trigger foods, adjusting fiber, and eating regular meals. Stress reduction also helps.	القولون العصبي: تعديل الأكل وتجنب المهيجات.	ما أهم تدخل تمريضي لمريض القولون العصبي؟
+2404	D
+2411	D
+2412	A1	B	0	Which value represents the partial pressure of oxygen in arterial blood?	FiO2;;PaO2;;SaO2;;HCO3	PaO2 is the pressure of oxygen dissolved in arterial blood (normal 80-100 mmHg). FiO2 is inspired oxygen, and SaO2 is saturation.	الضغط الجزئي للأكسجين = PaO2.	أي قيمة تمثل الضغط الجزئي للأكسجين في الدم الشرياني؟
+2419	D
+2421	A2	B	0	What is a primary purpose of cardiac catheterization?	-	Cardiac catheterization measures pressures and oxygen levels in the heart chambers and shows the coronary arteries.	القسطرة القلبية: قياس الضغوط داخل حجرات القلب.	ما الهدف الأساسي من القسطرة القلبية؟
+2427	D
+2430	A4	B	1	Which position is used during hemorrhoidectomy?	Supine;;Prone jackknife;;Trendelenburg;;Fowler's	The prone jackknife position raises the hips and gives the surgeon the best view of the anal area. Lithotomy is also used.	البواسير: وضعية السكين (منبطح مع رفع الحوض).	ما الوضعية أثناء عملية استئصال البواسير؟
+2431	A4	C	1	What is a main purpose of a nasogastric tube?	Breathing;;Medication;;Drainage (gastric decompression);;Measuring blood pressure	An NGT is used to decompress and drain the stomach, and also for feeding and medications. Drainage is a core use after surgery or in obstruction.	أنبوب المعدة: للتصريف وتفريغ المعدة.	ما الغرض الأساسي من الأنبوب الأنفي المعدي؟
+2433	A3	A	0	What is the recommended diet for a patient taking lithium?	-	Lithium levels depend on sodium. Keeping salt and fluid intake consistent prevents toxicity; low salt raises lithium levels.	الليثيوم: ملح ثابت بدون تغيير.	وش النظام الغذائي الموصى به لمريض يستخدم الليثيوم؟
+2434	D
+2435	A2	C	0	What is the recommended position after cardiac catheterization?	-	The patient lies flat with the leg straight for several hours to prevent bleeding from the femoral puncture site.	بعد القسطرة: مستلقي على الظهر والرجل مستقيمة.	ما الوضعية الموصى بها بعد القسطرة القلبية؟
+2437	D
+2439	D
+2441	D
+2442	F2	C	0	What is the route of administration for the PPD (tuberculin) test?	-	The PPD is injected intradermally to form a small bleb, then read at 48-72 hours.	اختبار السل: داخل الجلد.	ما طريقة إعطاء اختبار السل PPD؟
+2449	D
+2451	D
+2453	D
+2457	F2	B	0	What precautions are necessary when caring for a patient with hepatitis A?	-	Hepatitis A spreads by the fecal-oral route, so gloves for direct care (contact precautions if incontinent) are enough. A mask is not needed.	التهاب الكبد A: قفاز للرعاية المباشرة.	ما الاحتياطات اللازمة عند رعاية مريض التهاب الكبد A؟
+2458	M3	D	0	Which precautions are needed for rubella?	Contact precautions;;Airborne precautions;;Standard precautions only;;Droplet precautions	Rubella spreads through respiratory droplets, so droplet precautions are used. Pregnant staff should avoid contact.	الحصبة الألمانية: احتياطات رذاذية.	وش الاحتياطات المطلوبة للحصبة الألمانية؟
+2463	M2	D	0	What symptoms occur when an infant with esophageal atresia is fed?	Excessive salivation only;;Normal feeding tolerance;;Rapid weight gain;;Coughing, choking, and cyanosis	The blind esophageal pouch fills, and milk spills into the airway, causing the classic coughing, choking, and cyanosis.	رتق المريء: كحة واختناق وزرقة مع الرضاعة.	وش الأعراض اللي تظهر لما نرضّع طفل عنده رتق المريء؟
+2464	F3	B	0	At what time should sun exposure be avoided to prevent skin cancer?	8 am to 2 pm;;10 am to 4 pm;;2 pm to 8 pm;;6 pm to 9 pm	UV rays are strongest from 10 am to 4 pm, so this is the time to avoid the sun or use protection.	تجنب الشمس من 10 الصبح إلى 4 العصر.	متى نتجنب التعرض للشمس للوقاية من سرطان الجلد؟
+2468	D
+2478	D
+2482	F2	D	0	Which description matches serous wound drainage?	Thick and yellow;;Blood-tinged;;Green and foul-smelling;;Clear and watery	Serous drainage is clear, thin, watery plasma. Thick yellow is purulent and blood-tinged is serosanguineous.	الإفراز المصلي: شفاف ومائي.	أي وصف يطابق إفرازات الجرح المصلية؟
+2483	D
+2486	F2	B	0	When caring for a patient with MRSA, when should PPE be worn?	-	Contact precautions require gown and gloves for all contact with the patient and the environment, not only wound care.	MRSA: رداء وقفاز لكل تعامل مع المريض.	عند رعاية مريض MRSA، متى نلبس معدات الوقاية؟
+2517	D
+2525	F2	D	0	Which behavior shows correct use of universal precautions to prevent HIV transmission?	A pregnant worker refuses to care for a client with AIDS;;An aide wears gloves to feed a helpless client;;A lab tech recaps a used needle with two hands;;An assistant puts on a mask and eyewear before helping suction a tracheostomy	Suctioning can spray secretions, so mask and eye protection are needed. Needles are never recapped, and feeding does not require gloves.	الشفط: كمام ونظارة لأنه يرش إفرازات.	أي تصرف يدل على تطبيق صحيح للاحتياطات العامة لمنع انتقال الإيدز؟
+2526	F0	A	0	Which blood component carries oxygen to body tissues?	Red blood cells;;White blood cells;;Platelets;;Plasma proteins	Red blood cells contain hemoglobin, which binds oxygen and carries it to the tissues.	كريات الدم الحمراء تنقل الأكسجين.	أي مكوّن في الدم مسؤول عن نقل الأكسجين للأنسجة؟
+2527	F2	B	0	Which IV catheter insertion site shows that a new nurse needs correction?	-	Sites over or next to joints bend with movement, causing the cannula to kink, dislodge, or irritate the vein.	ما نركب الكانيولا جنب المفصل.	أي مكان لتركيب الكانيولا يدل إن الممرضة الجديدة تحتاج تصحيح؟
+2533	D
+2539	M2	D	0	Which feeding method is recommended for an infant with cleft lip and palate before surgery?	Regular bottle feeding;;Nasogastric tube feeding;;Intravenous nutrition;;Specialized bottle with a soft squeezable nipple	Special cleft feeders let the caregiver control milk flow because the baby cannot create suction.	الشفة الأرنبية: رضّاعة خاصة قابلة للضغط.	أي طريقة تغذية موصى بها للرضيع المصاب بالشفة الأرنبية والحنك المشقوق قبل العملية؟
+2541	D
+2546	D
+2552	F2	D	0	Which intervention best reduces pain during a dressing change?	-	Giving an analgesic 30-45 minutes before lets it reach peak effect during the procedure.	مسكن قبل تغيير الضماد بـ30-45 دقيقة.	أي تدخل يقلل الألم أكثر أثناء تغيير الضماد؟
+2557	D
+2567	F5	B	0	Which measurement shows oxygen saturation?	-	SpO2 is oxygen saturation measured by pulse oximetry. PaO2 is a blood gas pressure.	تشبع الأكسجين = SpO2.	أي قياس يُظهر تشبع الأكسجين؟
