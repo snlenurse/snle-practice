@@ -36,5 +36,5 @@
 6760	A1	B	1	ABG shows low pH, high PaCO2, and normal HCO3. Which signs and symptoms are expected?	Bradycardia only;;Headache, drowsiness, and vomiting;;Shallow rapid breathing and numbness;;Kussmaul respirations	Acute respiratory acidosis raises CO2, which dilates brain vessels, causing headache, confusion, drowsiness, and nausea.	حماض تنفسي: صداع ونعاس وترجيع.	غازات الدم: pH منخفض وCO2 مرتفع وHCO3 طبيعي. وش الأعراض المتوقعة؟
 6762	X
 6764	X
-6766	A3	C	1	Which side effect is characteristic of valproate (Depakote)?	-	Valproate commonly causes hair thinning or loss, along with GI upset, weight gain, and tremor.	الديباكين: تساقط الشعر.	وش العرض الجانبي المميز للديباكين؟
+6766	A3	C	1	Which side effect is characteristic of valproate (Depakote)?	Nausea only;;Hypertension;;Hair loss;;Hypoglycemia	Valproate commonly causes hair thinning or loss, along with GI upset, weight gain, and tremor.	الديباكين: تساقط الشعر.	وش العرض الجانبي المميز للديباكين؟
 6768	X

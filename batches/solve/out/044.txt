@@ -1,0 +1,40 @@
+6769	F7	B	0	After a code blue, a patient's death is announced. A family member begins to show a decreased level of consciousness. What is the nurse's priority?	-	The relative may faint and fall, so the nurse first keeps her safe (sits or lays her down), then assesses her.	قريب المريض بيغمى عليه: سلامته أول.	بعد إنذار الإنعاش أعلن الطبيب وفاة المريض، وواحد من أهله بدأ يفقد وعيه. وش أولوية الممرضة؟
+6770	A1	C	0	Which is an early sign of increased intracranial pressure?	Tachypnea;;Intermittent tachycardia;;Restlessness;;Hypotension	Changes in consciousness such as restlessness and confusion are the earliest signs of rising ICP.	أول علامة لارتفاع ضغط الدماغ: تململ وتغير الوعي.	وش من علامات ارتفاع الضغط داخل الجمجمة المبكرة؟
+6772	D
+6779	D
+6780	X
+6787	A1	B	0	What is your first concern at the scene where a person has been seriously burned?	-	The rescuer must make sure the scene is safe before approaching, to avoid becoming another victim.	مكان الحادث: نتأكد من أمان المكان أول.	وش أول اهتمام في مكان شخص انحرق بشكل خطير؟
+6794	D
+6797	X
+6798	A1	C	0	A long-term ventilated patient has pH 7.16, PaCO2 10.66 kPa (high), HCO3 24 (normal), PaO2 6.13 kPa. What is the condition?	-	Low pH with high CO2 and normal bicarbonate is uncompensated respiratory acidosis.	pH منخفض + CO2 عالي = حماض تنفسي.	مريض على جهاز تنفس من زمان: pH 7.16 وCO2 مرتفع وHCO3 طبيعي. وش الحالة؟
+6802	D
+6803	M2	A	0	Where is lanugo hair usually found on a newborn?	Shoulders, back, and forehead;;Palms;;Soles of the feet;;Scalp only	Lanugo is fine, soft hair over the shoulders, back, and forehead, more common in preterm babies.	الزغب: على الكتفين والظهر والجبين.	وين يتواجد الزغب (Lanugo) عند المولود؟
+6804	X
+6806	D
+6807	X
+6812	X
+6813	D
+6815	A4	A	0	A 25-year-old has sudden right lower abdominal pain. Which order should the nurse question?	-	Heat can speed inflammation and rupture of a possibly inflamed appendix, so a heating pad is questioned.	اشتباه زائدة: ممنوع الكمادات الحارة.	مريض عمره 25 جاه ألم مفاجئ أسفل البطن يمين. أي أمر طبي تسأل عنه الممرضة؟
+6816	A1	C	1	A man ventilated after a fall from 10 meters has a GCS of 6. Which response is expected?	-	A GCS of 6 in an intubated patient usually means eyes closed and an abnormal motor response to pain, such as flexion or withdrawal.	غلاسكو 6: يستجيب للألم بس.	رجل طاح من 10 متر وعلى جهاز تنفس، وغلاسكو عنده 6. وش الاستجابة المتوقعة؟
+6817	A2	B	0	A 45-year-old with crushing chest pain has ST elevation in leads V3-V4. Where is the MI?	-	Leads V3-V4 look at the anterior wall of the left ventricle, so this is an anterior MI.	ST مرتفع بـV3-V4 = جلطة أمامية.	رجل عمره 45 عنده ألم صدر ساحق وارتفاع ST بـV3-V4. وين مكان الجلطة؟
+6819	A1	D	0	A man has SVT at 170 bpm with BP 95/62 and an S3, and verapamil has not slowed the rate. What should the nurse expect next?	-	A tachycardia not responding to drugs with signs of instability is treated with synchronized cardioversion.	تسرع ما استجاب للدواء وغير مستقر: صدمة متزامنة.	رجل عنده تسرع قلب 170 وضغط 95/62، وأخذ فيراباميل وما نزل النبض. وش الخطوة الجاية؟
+6821	A1	B	0	A ventilated client's low tidal volume alarm persists after checking connections, and SpO2 keeps dropping. What is the most appropriate initial action?	-	When the ventilator problem cannot be fixed and oxygen is falling, the nurse disconnects and bags the patient manually.	إنذار مستمر والتشبع ينزل: تنفس يدوي بالأمبو.	مريض على جهاز تنفس وإنذار حجم النفس المنخفض مستمر رغم فحص التوصيلات، والتشبع ينزل. وش أول إجراء؟
+6822	D
+6823	D
+6824	A0	A	0	A nurse teaches fire safety for elderly people at home. What should she suggest?	-	Smoke detectors give early warning and greatly reduce deaths from home fires.	السلامة من الحرائق: كاشف دخان.	ممرضة تعطي محاضرة عن السلامة من الحرائق لكبار السن بالبيت. وش تقترح؟
+6825	A1	B	0	An ECG shows regular P waves each followed by a QRS, rate 80, with constant PR intervals. What is the rhythm?	-	A regular rhythm at 60-100 bpm with a P before every QRS and a normal PR interval is normal sinus rhythm.	نظم منتظم 80 مع P قبل كل QRS = طبيعي.	تخطيط قلب: موجات P منتظمة بعدها QRS، والنبض 80 وPR ثابت. وش النظم؟
+6826	A1	B	0	An ECG shows a rapid, regular rhythm with wide QRS complexes and no P waves. What is it?	-	Wide QRS tachycardia without P waves arises in the ventricles: ventricular tachycardia.	QRS عريض وسريع بدون P = تسرع بطيني.	تخطيط قلب سريع ومنتظم بـQRS عريض وبدون موجات P. وش هو؟
+6827	A1	B	0	ABG shows pH 7.20, PaCO2 35 mmHg, HCO3 20 mEq/L. What is the interpretation?	Respiratory alkalosis;;Metabolic acidosis;;Respiratory acidosis;;Metabolic alkalosis	Low pH with low bicarbonate and normal CO2 is metabolic acidosis.	pH منخفض + HCO3 منخفض = حماض استقلابي.	غازات الدم: pH 7.20 وCO2 35 وHCO3 20. وش التفسير؟
+6828	D
+6832	F2	A	0	A patient with an unknown infection is admitted to the ER. Which measure best reduces transmission?	-	Hand hygiene is the single most important measure to prevent spreading microorganisms.	أهم إجراء: نظافة اليدين.	مريض دخل الطوارئ بعدوى غير معروفة. أي إجراء أهم لتقليل انتقالها؟
+6834	A2	B	0	A patient is scheduled for MRI. Which is a contraindication?	Allergy to shellfish;;Having a pacemaker;;Mild anxiety;;Having diabetes	The strong magnetic field can disrupt or move a pacemaker, so most pacemakers contraindicate MRI.	الرنين المغناطيسي: ممنوع مع منظم القلب.	مريض موعده رنين مغناطيسي. أي حالة تمنع الفحص؟
+6835	A4	B	0	A patient admitted 12 hours ago with deep partial-thickness burns. Which finding is expected?	-	Plasma leaks out of capillaries in the first 24-48 hours, concentrating the blood and raising the hematocrit.	الحروق بالبداية: ارتفاع الهيماتوكريت.	مريض دخل وحدة الحروق قبل 12 ساعة بحروق عميقة جزئية. وش المتوقع نشوفه؟
+6838	A2	B	0	Peaked T waves on an ECG are associated with:	-	Tall, peaked T waves are an early ECG sign of hyperkalemia.	موجة T مدببة = ارتفاع البوتاسيوم.	موجات T مدببة بتخطيط القلب مرتبطة بأي حالة؟
+6839	D
+6841	A2	B	0	A patient with myasthenia gravis suddenly develops severe weakness and difficulty breathing. Which condition is suspected?	-	A sudden worsening of myasthenia with respiratory weakness, often from undertreatment or infection, is a myasthenic crisis.	الوهن العضلي + ضيق نفس مفاجئ = نوبة الوهن العضلي.	مريض وهن عضلي صار عنده ضعف شديد مفاجئ وصعوبة تنفس. وش الحالة المشتبه فيها؟
+6842	D
+6843	D
+6849	A1	A	0	What is an AED?	-	An automated external defibrillator analyzes the heart rhythm and delivers a shock if it detects VF or pulseless VT.	AED: جهاز صدمات خارجي آلي.	وش هو جهاز AED؟
+6850	X
+6851	X
+6856	A1	A	0	Before taking a radial arterial blood sample for ABG, what must the nurse do?	-	Allen's test checks that the ulnar artery can supply the hand if the radial artery is damaged.	قبل غازات الدم: اختبار ألن.	قبل سحب عينة غازات من الشريان الكعبري، وش لازم تسوي الممرضة؟
