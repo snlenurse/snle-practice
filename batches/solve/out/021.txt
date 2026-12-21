@@ -1,0 +1,40 @@
+3030	F2	D	0	A nurse teaches wheelchair safety to a 65-year-old after a stroke. Which statement shows teaching was effective?	I will use the brakes only when storing the chair;;I will push the wheelchair into the elevator front first;;I will remove the footrests while moving;;I will back into the elevator, pulling the big wheels in first	Backing into an elevator stops the small front casters from catching in the gap. Brakes are locked whenever the chair is stopped.	المصعد: بالظهر والعجلات الكبيرة أول.	ممرضة تعلم مريض عمره 65 بعد جلطة عن أمان الكرسي المتحرك. أي عبارة تدل إن التعليم نجح؟
+3031	A2	B	0	A diabetic patient has a foot ulcer, and the nurse changes the dressing every 12 hours. Which assessment is most important?	Neuropathic pain;;Wound healing and signs of infection;;Blood glucose only;;Skin color of the other foot	Diabetic ulcers heal slowly and infect easily, so each dressing change is a chance to assess healing and infection.	قرحة القدم السكرية: نقيّم الالتئام والعدوى.	مريض سكري عنده قرحة بالقدم والممرضة تغير الضماد كل 12 ساعة. أي تقييم أهم؟
+3034	D
+3035	F2	C	1	A nurse teaches a family about pressure ulcer care. Which statement shows they need more teaching?	We will bathe him with warm water;;We will change his position regularly;;We will massage the red area;;If we see redness, we will reposition him and check if it fades	Massaging reddened areas damages fragile capillaries and deeper tissue. Repositioning (at least every 2 hours) is correct.	ما ندلك المنطقة الحمراء.	ممرضة تعلم أهل مريض عن العناية بقرحة الضغط. أي عبارة تدل إنهم يحتاجون تعليم أكثر؟
+3047	X
+3048	F2	A	1	A registered nurse teaches a new nurse nasal suctioning. After hand hygiene and explaining, what is the first step?	Check the nares with a penlight for patency;;Connect the tubing to the suction machine and start;;Insert the catheter immediately;;Apply suction while inserting the catheter	Checking which nostril is open lets the catheter pass easily and avoids trauma.	الشفط الأنفي: نتأكد من فتحة الأنف أول.	ممرضة مسجلة تعلم ممرضة جديدة الشفط الأنفي. بعد غسل اليدين والشرح، وش أول خطوة؟
+3049	L1	A	0	A new nurse wants to understand channels of communication, span of control, and lines of authority. What provides this information?	-	The organizational structure (chart) shows the chain of command, span of control, and how communication flows.	الهيكل التنظيمي يوضح خطوط السلطة والتواصل.	ممرضة جديدة تبي تفهم قنوات التواصل ونطاق الإشراف وخطوط السلطة. وش اللي يوضح هذا؟
+3050	X
+3052	A2	B	0	Teaching for a patient with diabetes should include:	-	Rotating injection sites prevents lipodystrophy, and regular glucose checks guide treatment. Insulin is never skipped or doubled on one's own.	السكري: تغيير أماكن الإبر ومراقبة السكر.	تثقيف مريض السكري لازم يشمل:
+3074	M1	D	0	A postpartum woman is taught about breastfeeding. Which statement shows a need for more education?	-	Breastfeeding is not reliable contraception unless strict conditions are met, so she still needs a birth control plan.	الرضاعة ما تمنع الحمل بشكل مضمون.	ممرضة تثقف امرأة بعد الولادة عن الرضاعة. أي عبارة تدل إنها تحتاج تثقيف أكثر؟
+3075	A2	C	0	A patient's HIV test is positive. Which statement shows he needs more teaching?	This doesn't mean I have AIDS;;Antivirals will lower my chance of developing AIDS;;A positive test means I have developed immunity to the disease;;A positive test means I can pass the virus to others	A positive test means HIV infection, not immunity. He can transmit the virus to others.	إيجابي = مصاب، مو مناعة.	مريض نتيجة فحص الإيدز عنده إيجابية. أي عبارة تدل إنه يحتاج تثقيف أكثر؟
+3077	A0	C	0	Which is an example of secondary prevention?	Teaching smoking cessation;;HIV education for high school students;;Screening mammography for early detection;;Rehabilitation after a stroke	Secondary prevention finds disease early through screening. Education is primary; rehabilitation is tertiary.	الوقاية الثانوية: الكشف المبكر.	أي مثال على الوقاية من المستوى الثاني؟
+3078	X
+3096	M4	B	0	Which statement by parents shows a need for more teaching after cleft palate repair?	-	The repair can bleed and the infant may have secretions; parents should know when and how to clear the airway safely. Spoon or cup feeding and upright position are correct.	بعد إصلاح الحنك: "ما نحتاج شفط" خطأ.	أي عبارة من الأهل تدل إنهم يحتاجون تعليم أكثر بعد إصلاح الحنك المشقوق؟
+3101	X
+3108	D
+3118	D
+3121	X
+3122	F2	C	0	A patient's urine output is less than 400 mL in 24 hours. What is this called?	Dysuria;;Polyuria;;Oliguria;;Nocturia	Oliguria is a urine output below about 400 mL per day. Anuria is under 100 mL.	أقل من 400 مل باليوم = قلة بول.	مريض كمية بوله أقل من 400 مل في 24 ساعة. وش اسمها؟
+3123	D
+3126	D
+3130	D
+3131	D
+3133	D
+3142	A1	A	0	A soldier exposed to chemical weapons shows signs of nerve gas poisoning. Which medication should the nurse prepare?	Atropine and pralidoxime;;Adrenaline;;Sodium nitrite;;Sodium thiosulfate	Nerve agents block cholinesterase. Atropine blocks the excess acetylcholine, and pralidoxime reactivates the enzyme. Nitrite and thiosulfate are for cyanide.	غاز الأعصاب: أتروبين وبراليدوكسيم.	جندي تعرض لسلاح كيميائي وظهرت عليه أعراض غاز الأعصاب. أي دواء تجهزه الممرضة؟
+3143	F4	B	1	Which values should the nurse check before giving IV furosemide?	BP, BUN, liver enzymes;;BP, BUN, potassium;;Heart rate only;;Blood glucose only	Furosemide can cause hypotension, dehydration, and low potassium, so BP, kidney function, and potassium are checked first.	قبل الفوروسيمايد: ضغط وBUN وبوتاسيوم.	وش التحاليل اللي تتأكد منها الممرضة قبل إعطاء فوروسيمايد بالوريد؟
+3145	D
+3148	F7	C	0	A 72-year-old man who uses a walker takes a diuretic and must go to the bathroom several times at night. Which action best promotes safety?	-	A bedside commode cuts the walking distance at night, lowering fall risk. The diuretic is not held without an order.	التبول الليلي: كرسي حمام جنب السرير.	رجل عمره 72 يمشي بالمشاية وياخذ مدر ويقوم للحمام كذا مرة بالليل. وش الإجراء الأنسب لسلامته؟
+3152	D
+3153	D
+3155	D
+3156	X
+3167	F4	B	0	A patient with angina is ordered nitroglycerin tablets (Nitrostat). By which route are they given?	Intradermal;;Sublingual;;Intramuscular;;Swallowed orally	Nitrostat tablets dissolve under the tongue, entering the blood quickly through the mucosa for fast chest pain relief.	النيتروجلسرين: تحت اللسان.	مريض ذبحة صدرية انطلب له نيتروجلسرين أقراص. بأي طريقة يُعطى؟
+3174	D
+3175	F4	C	0	The doctor orders ofloxacin by the otic route. Where will the medication be given?	Nose;;Eye;;Ear;;Skin	Otic means relating to the ear, so these are ear drops.	Otic = الأذن.	الطبيب طلب أوفلوكساسين بطريقة Otic. وين يُعطى الدواء؟
+3180	X
+3181	M3	B	0	A patient with nephrotic syndrome has protein in the urine. Which medication is the main treatment?	Antibiotics;;Corticosteroids (prednisone);;A diuretic alone;;An antihypertensive alone	Corticosteroids reduce the immune damage to the glomeruli and stop the protein leak in most cases.	المتلازمة الكلوية: الكورتيزون.	مريض متلازمة كلوية وعنده بروتين بالبول. أي دواء هو العلاج الأساسي؟
+3182	D
+3183	F4	C	0	The doctor ordered 600 mL to infuse over 5 hours with a drop factor of 15 gtts/mL. What is the rate?	-	(600 mL x 15) / 300 min = 30 gtts/min.	600×15 ÷ 300 = 30 نقطة/دقيقة.	الطبيب طلب 600 مل خلال 5 ساعات ومعامل التنقيط 15. كم معدل التنقيط؟
+3189	F6	B	1	A patient refuses to take a medication. What is the nurse's best response?	-	Asking the patient to share his reasons opens communication and respects his right to refuse; signing a refusal form comes after understanding why.	رفض الدواء: نسأله عن السبب بلطف.	المريض رافض ياخذ الدواء. وش أفضل رد من الممرضة؟
