@@ -1,0 +1,40 @@
+466	A2	C	0	A patient has dysuria and urinary frequency. What is the correct nursing diagnosis?	Impaired physical mobility;;Fatigue;;Acute pain related to possible urinary tract infection;;Risk for fluid overload	Painful, frequent urination is typical of a urinary tract infection, so pain related to infection fits best.	حرقة وكثرة التبول = ألم بسبب التهاب مسالك.	مريض يشكو من حرقة في البول وكثرة التبول. ما التشخيص التمريضي الصحيح؟
+467	A2	A	0	A patient comes to the ER with nausea, vomiting and muscle weakness. Which imbalance is most likely?	-	Vomiting loses potassium, and low potassium causes muscle weakness and GI upset.	قيء + ضعف عضلات = نقص البوتاسيوم.	مريض جاء للطوارئ يشكو من غثيان وقيء وضعف في العضلات. ما السبب المتوقع لهذه الأعراض؟
+469	A4	D	1	What is the priority nursing diagnosis immediately after a below-knee amputation?	-	In the early postoperative period hemorrhage from the stump is the most life-threatening risk, so a tourniquet is kept at the bedside. Infection becomes a concern later.	بعد البتر مباشرة: الأولوية خطر النزيف.	مريض بعد بتر تحت الركبة. ما التشخيص التمريضي ذو الأولوية؟
+471	D
+472	D
+474	D
+475	X
+477	D
+479	D
+482	F2	B	0	What is the best initial care for a stage III pressure ulcer?	-	Moist wound healing plus relieving pressure on the area promotes granulation. Transparent film is for stage I–II, and dry gauze or open air dries the wound.	قرحة المرحلة الثالثة: ضماد رطب + تخفيف الضغط.	ما أفضل تدخل أولي لقرحة فراش من المرحلة الثالثة؟
+483	A2	B	0	Which precaution is used for streptococcal (bacterial) meningitis?	-	Bacterial meningitis spreads by respiratory droplets, so droplet precautions are used for the first 24 hours of antibiotics.	التهاب السحايا البكتيري = Droplet.	ما نوع الاحتياطات لالتهاب السحايا البكتيري (العقدي)؟
+484	D
+486	F2	C	0	A home care nurse notes granulation tissue in the wound bed. Which phase of wound healing is this?	-	Granulation tissue and new blood vessels form during the proliferation phase.	النسيج الحبيبي = مرحلة التكاثر (Proliferation).	ممرضة رعاية منزلية لاحظت نسيجًا حبيبيًا في قاع الجرح. أي مرحلة من مراحل التئام الجرح هذه؟
+488	D
+489	M3	B	0	When reviewing an 11-month-old's immunization record, which diseases should the infant already be protected against?	-	By 11 months, infants have received DTaP (diphtheria, tetanus, pertussis) and polio. MMR and varicella start at 12 months.	قبل السنة: الدفتيريا والكزاز والسعال الديكي وشلل الأطفال.	الممرضة تراجع جدول تطعيمات رضيع عمره 11 شهرًا. ضد أي أمراض تتوقع أنه تطعّم؟
+490	F2	B	0	A patient has had no bowel movement for several days and fecal impaction is suspected. Which intervention confirms it?	-	A digital rectal examination feels the hard stool mass directly and confirms impaction.	تأكيد انحشار البراز = الفحص بالإصبع.	ممرضة ترعى مريضًا لم يتبرز منذ عدة أيام ويُشتبه بانحشار البراز. أي إجراء يؤكد ذلك؟
+491	A2	B	0	A right-handed 39-year-old woman had a left-sided mastectomy. Her IV infiltrated, and a new nurse prepares to insert a new catheter. Which choice of site shows the new nurse needs correction?	-	Sites over or next to a joint are avoided because movement dislodges the catheter and causes infiltration. The right arm must be used after a left mastectomy, and distal sites are chosen first.	نتجنب الكانيولا جنب المفصل.	ممرضة تشرف على ممرضة جديدة. مريضة عمرها 39 سنة تستخدم يدها اليمنى، أُجريت لها عملية في الجهة اليسرى (استئصال ثدي)، وتسرب المحلول الوريدي من مكانه. تستعد الممرضة الجديدة لتركيب كانيولا جديدة. أي اختيار للمكان يدل على أنها تحتاج تصحيح؟
+492	X
+493	X
+494	D
+496	X
+498	L1	C	0	A senior evening-shift nurse is promoted to supervisor. What most likely led to the decision?	Number of staff on the shift;;Financial promotion;;His leadership skills;;Years of seniority only	Promotion to a supervisory role is based mainly on leadership ability, not staffing numbers or pay.	الترقية لمشرف تعتمد على مهارات القيادة.	ممرض أقدم في المناوبة المسائية تمت ترقيته لمشرف. ما السبب الأهم الذي ساعد في القرار؟
+500	X
+502	A0	C	0	Vaccination produces which type of immunity?	Natural immunity;;Passive immunity;;Active immunity;;Innate immunity	A vaccine stimulates the body to make its own antibodies, which is artificially acquired active immunity.	التطعيم = مناعة نشطة (Active).	التطعيم يُعتبر أي نوع من المناعة؟
+504	A2	B	0	Which dietary consideration fits a patient with kidney disease?	-	Failing kidneys cannot excrete potassium, so a low-potassium diet (with limited sodium and protein) is advised.	مرضى الكلى: بوتاسيوم قليل.	ما الاعتبارات الغذائية لمريض الكلى؟
+505	D
+506	X
+507	A4	B	0	What is the purpose of inserting a therapeutic NG tube in a hospitalized patient?	Stimulate appetite;;Decompress the stomach;;Provide hydration;;Collect gastric juice	A therapeutic NG tube is mainly used to decompress the stomach by removing gas and fluid.	أنبوب المعدة العلاجي لتفريغ المعدة.	ما الهدف من إدخال أنبوب أنفي معدي علاجي للمريض؟
+509	D
+511	D
+512	F2	A	0	What is the correct adult CPR technique according to the American Heart Association?	-	Adult CPR is 30 compressions to 2 breaths, at 100–120 per minute and 5–6 cm deep.	إنعاش البالغ: 30:2، 100-120 بالدقيقة، عمق 5-6 سم.	ما الطريقة الصحيحة لإنعاش البالغين حسب جمعية القلب الأمريكية؟
+514	X
+515	F2	C	0	What is the first stage of wound healing?	-	Healing starts with the inflammatory phase (hemostasis and inflammation), then proliferation and maturation.	أول مرحلة في التئام الجرح = الالتهاب.	ما المرحلة الأولى في التئام الجرح؟
+516	F2	B	0	What is removed first when taking off PPE?	-	Gloves are the most contaminated item, so they come off first, then goggles, gown and mask.	خلع الواقيات: القفازات أول.	ما الخطوة الأولى عند خلع معدات الوقاية الشخصية (PPE)؟
+517	M1	A	0	In the REEDA perineal assessment after birth, what does "A" mean?	-	REEDA stands for Redness, Edema, Ecchymosis, Discharge and Approximation; "A" checks whether the wound edges are closed together.	حرف A = التحام حواف الجرح (Approximation).	ما معنى حرف A في اختصار REEDA المستخدم لتقييم العجان بعد الولادة؟
+520	X
+521	D
+522	A1	D	0	What is the priority nursing diagnosis for a tracheostomy patient with thick secretions?	Impaired skin integrity;;Risk for fluid imbalance;;Risk for infection;;Ineffective airway clearance	Thick secretions can block the tracheostomy tube, so keeping the airway clear is the priority over infection or skin care.	إفرازات كثيفة = خطر انسداد مجرى الهواء.	ما التشخيص التمريضي ذو الأولوية لمريض فتحة قصبة هوائية لديه إفرازات كثيفة؟
+523	D
+528	D

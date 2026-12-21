@@ -1,0 +1,40 @@
+531	D
+533	A2	A	0	Which precaution is used for bacterial meningitis?	Droplet;;Contact;;Airborne;;Standard only	Meningococcal and other bacterial meningitis spread by large respiratory droplets, so droplet precautions are used until 24 hours of effective antibiotics.	التهاب السحايا البكتيري = Droplet.	ما الاحتياطات المستخدمة لالتهاب السحايا؟
+537	A2	D	0	A patient is admitted with acute influenza. Which type of isolation is most appropriate?	-	Influenza spreads by respiratory droplets, so respiratory (droplet) isolation is needed.	الإنفلونزا تنتقل بالرذاذ = عزل تنفسي.	مريض دخل المستشفى بالإنفلونزا الحادة. ما نوع العزل الأنسب؟
+538	A1	C	1	When is total parenteral nutrition (TPN) indicated for a burn patient?	Immediately after injury;;During the fluid resuscitation phase;;After the acute phase, if enteral feeding is not possible;;Before fluid therapy	Fluid resuscitation comes first. Nutrition is started after stabilization, preferably enteral; TPN is used when the gut cannot meet needs.	الحروق: السوائل أول، والتغذية الوريدية بعد استقرار الحالة.	متى تُستخدم التغذية الوريدية الكاملة (TPN) لمريض الحروق؟
+539	D
+540	D
+543	D
+544	D
+550	D
+551	M1	A	0	Which risk can alpha-fetoprotein (AFP) screening detect?	Neural tube defects;;Placental insufficiency;;Hydrops fetalis;;Intrauterine growth restriction	High maternal serum AFP suggests an open neural tube defect such as spina bifida; low levels can suggest Down syndrome.	ارتفاع AFP = عيوب الأنبوب العصبي.	أي خطر يمكن اكتشافه بفحص ألفا فيتو بروتين (AFP)؟
+554	F2	B	0	Which patient is at highest risk for aspiration?	-	An unconscious patient cannot protect the airway, and tube feeding adds fluid that can reflux into the lungs.	المريض غير الواعي مع أنبوب تغذية = أعلى خطر شفط.	أي مريض هو الأعلى خطرًا للشفط (Aspiration)؟
+560	D
+562	F2	C	0	While flushing an NG tube, the nurse feels resistance. What should she do first?	-	The simplest cause, a kink in the tube, is checked first before more invasive steps or replacing the tube.	مقاومة أثناء الغسيل: نتأكد ما فيه ثني بالأنبوب.	أثناء غسيل الأنبوب الأنفي المعدي شعرت الممرضة بمقاومة. ماذا تفعل أولًا؟
+565	A3	B	0	A woman has not talked or eaten voluntarily since her son died in an accident. According to Maslow, what does she need first?	Love and belonging;;Physiological needs;;Spiritual support;;Family support	Maslow's lowest level, physiological needs such as food and fluids, must be met first before emotional needs.	ماسلو: الاحتياجات الجسدية (الأكل والشرب) أول.	امرأة جاءت للطوارئ مع زوجها الذي ذكر أنها لا تتكلم ولا تأكل من نفسها منذ وفاة ابنها في حادث. حسب ماسلو، ماذا تحتاج؟
+566	M4	A	0	A 3-year-old has just returned from tonsillectomy. Which finding needs the most immediate follow-up?	-	Frequent swallowing is an early sign of bleeding from the tonsil bed. Sore throat and a heart rate of 112 are expected for age and surgery.	بلع متكرر بعد اللوزتين = علامة نزيف.	طفل عمره 3 سنوات رجع للقسم بعد استئصال اللوزتين. أي علامة تحتاج متابعة فورية؟
+569	D
+571	A2	C	0	A patient with liver disease receives a lactulose enema. What type of enema is this?	Feeding;;Cleansing;;Medicated;;Oil retention	Lactulose is a drug given to lower ammonia, so this is a medicated enema.	حقنة اللاكتولوز = حقنة دوائية.	مريض كبد يأخذ حقنة شرجية لاكتولوز. ما نوع هذه الحقنة؟
+575	D
+576	D
+577	A2	A	0	A man is prepared for an endoscopy of the large bowel and distal small bowel (colonoscopy). Which position is most appropriate?	-	Colonoscopy is done with the patient in the left lateral Sims' position, which follows the natural curve of the colon.	منظار القولون: على الجنب الأيسر (Sims).	رجل يتجهز لمنظار يرى فيه الطبيب الأمعاء الغليظة والجزء الأخير من الأمعاء الدقيقة بأنبوب مرن. ما الوضعية الأنسب؟
+578	A4	C	0	A man 3 days after hip arthroplasty on opioids has no bowel movement, abdominal distension and hypoactive bowel sounds. What is the best intervention?	-	Opioids and immobility cause constipation; increasing fluids softens stool. More opioids would worsen it.	إمساك بسبب المسكنات: نزيد السوائل.	رجل بعد 3 أيام من تبديل مفصل الورك، لم يتبرز، وبطنه منتفخ، وأصوات الأمعاء ضعيفة، ويأخذ مسكنات أفيونية. ما أفضل تدخل؟
+585	X
+586	F7	D	0	A patient who could walk independently received morphine, became dizzy and fell while transferring from bed to chair. What should the nurse do first?	-	After a fall, the nurse first assesses the patient for injury before moving him, then checks vital signs and reports.	بعد السقوط: نقيّم الإصابات أول.	مريض كان يمشي لوحده، أخذ مورفين، ثم أصابه دوار وسقط وهو ينتقل من السرير للكرسي. ماذا تفعل الممرضة أولًا؟
+587	A4	C	0	After hip replacement surgery, which leg position is most appropriate?	-	The leg is kept in abduction (often with a pillow between the legs) to prevent dislocation. Adduction and internal rotation are avoided.	بعد تبديل الورك: الرجل مبعدة (Abduction).	مريض بعد عملية تبديل مفصل الورك. ما الوضعية الأنسب للرجل؟
+588	D
+589	A1	A	0	A patient being weaned from the ventilator needs exactly 40% oxygen. Which device is appropriate?	-	A Venturi mask delivers a precise oxygen concentration, which is ideal when an exact FiO2 is required.	نسبة أكسجين دقيقة = قناع فنتوري.	مريض يُفطم من جهاز التنفس ويحتاج أكسجين 40%. أي جهاز مناسب؟
+591	D
+592	X
+594	A1	A	0	A patient has a large femoral sheath after cardiac catheterization. What is the priority nursing action?	-	Keeping the leg straight prevents bleeding and hematoma at the femoral site.	بعد القسطرة: الرجل مستقيمة لمنع النزيف.	مريض بعد قسطرة قلبية ولديه أنبوب (Sheath) كبير في الفخذ. ما الإجراء التمريضي ذو الأولوية؟
+595	A2	A	0	A pale patient with anemia needs which lab value assessed first?	-	Hemoglobin is the main measure of anemia and shows how much oxygen the blood can carry.	فقر الدم: نشوف الهيموجلوبين أول.	مريض شاحب مصاب بفقر الدم. أي تحليل يُقيَّم أولًا؟
+597	D
+598	F0	A	0	An 80-year-old bedridden man with a diaper and NG feeding needs long-term care; his wife is 70. Which developmental stage are both in?	Late adulthood (aging);;Middle age;;Young adulthood;;Adolescence	People aged 65 and over are in late adulthood (older adulthood).	65 سنة وفوق = مرحلة الشيخوخة.	رجل عمره 80 سنة متزوج من امرأة عمرها 70 سنة. هو غير قادر على الأنشطة اليومية وطريح الفراش بحفاض وأنبوب تغذية ويحتاج رعاية طويلة. ما المرحلة العمرية لكليهما؟
+602	A3	A	0	A 17-year-old says his family always criticizes him. In Maslow's hierarchy, this relates to:	-	Constant criticism affects how a person values himself, which is the self-esteem level.	الانتقاد المستمر يأثر على تقدير الذات.	شاب عمره 17 سنة يقول إن عائلته تنتقده دائمًا. حسب ماسلو، هذا يتعلق بـ:
+609	A2	C	0	A 32-year-old has a chronic productive cough, poor appetite, 3 kg weight loss and crackles. Morning sputum is sent to the lab. Which precaution is needed?	Droplet;;Contact;;Airborne;;Standard only	These signs suggest TB, so airborne precautions with a negative-pressure room and N95 are used until TB is ruled out.	اشتباه سل = احتياطات هوائية.	رجل عمره 32 سنة يشكو من كحة مزمنة مع بلغم وفقدان شهية ونقص 3 كيلو خلال 3 أسابيع، ويوجد خشخشة في الرئتين. أُرسلت عينة بلغم الصباح. أي احتياطات تُطبق؟
+611	A2	A	0	A 35-year-old is admitted with confirmed meningococcal infection. Which precaution should the nurse implement?	Droplet precautions;;Contact precautions;;Airborne precautions;;Standard precautions only	Meningococcus spreads by respiratory droplets, so droplet precautions are used.	المكورات السحائية = Droplet.	مريض عمره 35 سنة في القسم الباطني مُشخّص بعدوى المكورات السحائية. أي احتياطات تُطبّق؟
+623	D
+626	D
+636	D
+640	A2	C	1	A 60-year-old woman with chronic lung disease and CO2 retention is on 3 L/min by nasal prongs. What is the risk if excessive oxygen is given?	-	In chronic CO2 retainers, too much oxygen worsens CO2 retention (hypercapnia), which can lead to drowsiness and respiratory depression.	مريض يحبس CO2: الأكسجين الزايد يرفع ثاني أكسيد الكربون.	امرأة عمرها 60 سنة لديها مرض رئوي مزمن مع احتباس ثاني أكسيد الكربون، وتأخذ أكسجين 3 لتر بالقنية الأنفية. ما الخطر إذا أُعطيت أكسجين زائد؟
+644	D
