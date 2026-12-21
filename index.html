@@ -479,7 +479,7 @@ function homeView() {
   <button class="ghost" id="gar">Customize & study plan › <span class="ar" style="font-size:12px">(خصّص)</span></button></div></section>
   <div class="ayah ar">﴿وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ ۝ وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ﴾<small>[النجم: 39-40]</small></div>
   ${(() => { const ip = pr.inprog, k = ip ? Object.keys(ip.ans || {}).length : 0; if (!k) return ''; const R = ip.s === 'r'; if (R ? ip.t >= REPT : !SEC[ip.s] || ip.t >= TESTS[ip.s]) return ''; const S = R ? { c: '#a16207', e: '⭐', en: 'Most Repeated' } : SEC[ip.s]; return `<button class="btn" id="resume" style="background:${S.c}">▶ Continue ${S.e} ${S.en} · Test ${ip.t + 1} (${k}/${PER}) <span class="ar">(${f ? 'كمّلي' : 'كمّل'} من حيث ${f ? 'وقفتي' : 'وقفت'})</span></button>`; })()}
-  <button class="row" id="about" style="background:#0f766e;color:#fff"><span class="e">ℹ️</span><span style="flex:1"><b>About the SNLE</b><span class="ar" style="color:#ccfbf1">(عن اختبار الهيئة: شكله، درجاته، التسجيل فيه، وكيف تستفيد من الموقع)</span></span>›</button>
+  <button class="row" id="about" style="background:#0f766e;color:#fff"><span style="flex:none;width:58px;height:58px;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;padding:4px"><img src="img/scfhs.jpg" alt="SCFHS logo" style="width:100%;height:auto"></span><span style="flex:1"><b>About the SNLE</b><span class="ar" style="color:#ccfbf1">(عن اختبار الهيئة: شكله، درجاته، التسجيل فيه، وكيف تستفيد من الموقع)</span></span>›</button>
   ${gameCardHTML()}
   <button class="row" id="srch" style="background:#f3f4f6"><span class="e">🔍</span><span style="flex:1"><b>Search questions</b><span class="ar" style="color:#374151">(دوّر على أي سؤال أو موضوع وشوف إجابته)</span></span>›</button>
   ${installHTML()}
@@ -687,6 +687,7 @@ function aboutView() {
   const go2 = (id, e, en, ar, bg) => `<button class="row" data-go="${id}" style="background:${bg}"><span class="e">${e}</span><span style="flex:1"><b>${en}</b><span class="ar">${ar}</span></span>›</button>`;
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
   <div class="hero" style="background:#0f766e"><span style="font-size:30px">ℹ️</span><b>About the SNLE</b><span class="ar" style="font-size:13px;text-align:left">(الزبدة عن اختبار الهيئة لتخصص التمريض)</span></div>
+  <div style="background:#fff;border:2px solid var(--line);border-radius:20px;padding:14px;display:flex;flex-direction:column;align-items:center;gap:6px"><img src="img/scfhs.jpg" alt="Saudi Commission for Health Specialties logo" style="width:min(240px,70%);height:auto"><span class="ar" style="font-size:12px;color:#4b5563">هذا الموقع اجتهاد شخصي، وغير تابع لهيئة التخصصات الصحية</span></div>
 
   <h2>What is it? <span class="ar sub">(وش هو الاختبار؟)</span></h2>
   <div class="list">
