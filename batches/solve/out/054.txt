@@ -1,0 +1,40 @@
+8005	A0	A	0	Which is a non-modifiable risk factor?	-	Genetic makeup cannot be changed; smoking, diet, and activity can.	غير قابل للتعديل: الوراثة.	أي عامل خطر غير قابل للتعديل؟
+8006	D
+8007	A2	B	1	A woman has had well-defined, scaly, reddish plaques for 15 years (psoriasis). Which intervention is appropriate?	-	Controlled sunlight (UV) exposure slows skin cell turnover and improves psoriasis plaques; topical treatments are also used.	الصدفية: تعرض للشمس 20 دقيقة يوميًا.	امرأة عندها بقع حمراء محددة ومتقشرة من 15 سنة (صدفية). أي تدخل مناسب؟
+8008	A2	C	1	A woman with SLE has joint pain, dull back (lumbar) pain, and a butterfly rash. What is the first nursing intervention?	-	Lumbar pain may signal lupus kidney involvement, so the back pain is assessed and urine output monitored.	الذئبة مع ألم أسفل الظهر: نراقب الكلى والبول.	امرأة ذئبة حمراء عندها ألم مفاصل وألم بأسفل الظهر وطفح الفراشة. وش أول تدخل؟
+8009	X
+8010	A2	C	0	A patient with gout is advised to increase fluid intake. What is the benefit?	-	More fluids help the kidneys excrete uric acid and prevent kidney stones.	النقرس: السوائل تساعد إخراج حمض اليوريك.	مريض نقرس انصح يزيد السوائل. وش الفايدة؟
+8011	D
+8013	D
+8014	D
+8015	D
+8016	A0	A	0	A chart shows mortality falling after a vaccine program in children. Which vaccine is most associated with reduced child deaths?	Measles;;Polio;;Smallpox;;Hepatitis A	Measles vaccination has prevented millions of child deaths worldwide.	لقاح الحصبة قلل وفيات الأطفال.	رسم بياني يوضح نزول الوفيات بعد لقاح معين للأطفال. أي لقاح؟
+8017	A2	A	0	A client has uric acid kidney stones. Which food should be avoided?	-	Organ meats like liver are very high in purines, which raise uric acid.	حصوات اليوريك: نتجنب الكبدة.	مريض عنده حصوات بسبب ارتفاع حمض اليوريك. أي أكل يتجنبه؟
+8018	A2	C	0	A client has hypocalcemia, hyperphosphatemia, muscle cramps, and a positive Trousseau's sign. What does this suggest?	-	Low parathyroid hormone causes low calcium and high phosphate, leading to tetany.	نقص الكالسيوم وارتفاع الفوسفات = قصور الجارات.	مريض عنده نقص كالسيوم وارتفاع فوسفات وتقلصات وعلامة تروسو إيجابية. وش التشخيص؟
+8020	A2	D	1	Which is a characteristic early sign of systemic lupus erythematosus?	-	A rash on the face (butterfly rash) and sun-exposed skin is the classic sign; fever and malaise are also common.	الذئبة: طفح بالوجه.	أي علامة مميزة مبكرة للذئبة الحمراء؟
+8021	F2	A	0	A discharge planner prepares to move a patient from acute care to home care. What ensures continuity of care?	-	Referral to home care services links the patient with ongoing care after discharge.	استمرارية الرعاية: تحويل للجهة المناسبة.	مخطط الخروج يجهز نقل مريض من المستشفى للرعاية المنزلية. وش يضمن استمرارية الرعاية؟
+8022	A3	C	0	A woman with cancer says she will give money to the poor if she is cured. Which grief stage is this?	-	Promising something in exchange for recovery is bargaining.	الوعد مقابل الشفاء = المساومة.	مريضة سرطان تقول بتتصدق إذا شفيت. أي مرحلة حزن؟
+8023	D
+8025	D
+8026	D
+8027	D
+8028	F1	B	0	A nurse calls the provider to obtain admission prescriptions by phone. What should she do?	-	Telephone orders are read back to the prescriber to confirm accuracy before the call ends.	الأوامر الهاتفية: نعيد قراءتها.	ممرضة اتصلت بالطبيب تاخذ أوامر دخول مريض بالهاتف. وش تسوي؟
+8029	A2	C	1	A patient with liver cirrhosis has an ammonia level at the upper limit of normal. Which plan is most likely?	-	Rising ammonia risks encephalopathy, so protein intake is limited to reduce ammonia production.	الأمونيا مرتفعة: تقليل البروتين.	مريض تليف كبد والأمونيا عند الحد الأعلى. وش الخطة الأرجح؟
+8031	D
+8033	X
+8034	F2	C	0	Thirty minutes into an IV infusion, the site is cold, painful, and numb. What should the nurse do?	-	Coolness and pain suggest infiltration, so the cannula is removed and a new site chosen.	مكان بارد ومؤلم: نشيل الكانيولا.	بعد 30 دقيقة من المحلول، مكان الكانيولا بارد والمريض يشكو خدر وألم. وش تسوي؟
+8035	D
+8036	X
+8038	A2	C	0	A patient has pancreatitis with signs of biliary disease. What should the nurse teach?	-	Alcohol is a major trigger of pancreatitis and must be avoided.	البنكرياس: تجنب الكحول.	مريض عنده التهاب بنكرياس مع علامات مرض صفراوي. وش تعلمه الممرضة؟
+8039	D
+8042	A2	D	1	A client's BP is 149/89 mmHg. How is it classified (ACC/AHA 2017)?	-	A systolic of 140 or higher is stage 2 hypertension under ACC/AHA 2017; older JNC 7 called it stage 1.	149 انقباضي = المرحلة الثانية (2017).	ضغط مريض 149/89. كيف يصنف؟
+8043	D
+8045	M3	C	0	By which route is MMR given to a 5-year-old?	-	MMR is a live vaccine given subcutaneously, usually in the outer upper arm.	MMR: تحت الجلد بالذراع.	بأي طريقة يُعطى لقاح MMR لطفل عمره 5 سنوات؟
+8046	A3	C	0	A nurse leads group therapy for patients with cluster A (odd, eccentric) personality disorders. What is the first intervention?	-	These patients are suspicious and detached, so building trust and a therapeutic relationship comes first.	اضطراب الشخصية A: بناء علاقة علاجية.	ممرضة تقود جلسة جماعية لاضطرابات الشخصية من الفئة A. وش أول تدخل؟
+8047	A2	A	0	A nurse teaches a patient with BP 170/95. Which food should be avoided?	Canned food;;Protein;;Vegetables and fruits;;Low-fat dairy	Canned foods are high in sodium, which raises blood pressure.	الضغط: نتجنب المعلبات (ملح).	ممرضة تثقف مريض ضغطه 170/95. أي أكل يتجنبه؟
+8048	D
+8049	X
+8050	A2	C	0	How long will a patient with hypothyroidism need thyroid hormone replacement?	-	Hypothyroidism usually needs lifelong replacement; the dose is adjusted by lab results.	قصور الغدة: علاج مدى الحياة.	مريض قصور الغدة الدرقية. كم مدة علاج الهرمون؟
+8051	D
+8052	D
+8054	A1	C	0	A patient's CVP is 24 mmHg. What does this indicate?	-	Normal CVP is about 2-8 mmHg; a high value suggests fluid overload or right heart failure.	CVP عالي = زيادة سوائل.	مريض الضغط الوريدي المركزي عنده 24. وش يدل؟
