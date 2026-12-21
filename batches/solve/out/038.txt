@@ -1,0 +1,40 @@
+5781	X
+5782	D
+5784	X
+5787	X
+5795	D
+5797	A4	B	1	After brain tumor removal, which assessment best shows that the nerves are not affected?	-	Checking sensation (and movement) in all four limbs shows whether the nerve pathways are intact.	بعد ورم الدماغ: نقيّم الإحساس بالأطراف الأربعة.	مريض بعد عملية إزالة ورم بالدماغ. أي تقييم يوضح إن الأعصاب ما تأثرت؟
+5798	D
+5799	X
+5800	D
+5805	F1	A	0	A nurse documented that a patient who refused her low-sodium lunch is "uncooperative." What does this documentation show?	-	"Uncooperative" is the nurse's subjective judgment; documentation should state facts, such as what the patient said and did.	"غير متعاون" = حكم شخصي، مو حقيقة.	ممرضة وثقت إن المريضة "غير متعاونة" لأنها رفضت الغداء قليل الملح. وش يدل هذا التوثيق؟
+5806	X
+5813	D
+5814	D
+5817	D
+5819	D
+5821	F6	B	0	A patient asks the nurse to check his temperature, but she ignores him and gives no care. What is this?	Malpractice;;Negligence;;Slander;;Assault	Failing to provide care that a reasonable nurse would give is negligence.	تجاهل المريض = إهمال.	مريض طلب من الممرضة تقيس حرارته وهي تجاهلته وما قدمت له رعاية. وش هذا؟
+5826	F6	C	0	A nurse drops a medication ampule, informs the charge nurse, and completes an incident report. What does this show?	-	Owning and reporting one's own mistake is professional accountability.	تبلغ عن خطأها = المساءلة المهنية.	ممرضة طيحت أمبولة، بلغت المسؤولة وكتبت تقرير حادثة. وش يوصف تصرفها؟
+5827	F6	D	0	Which situation shows the nurse supporting a client's autonomy?	The nurse calls for a pain prescription before a client with a hip fracture is transferred;;A client reports staff smoking on facility grounds;;A competent client asks the nurse not to tell the family a terminal diagnosis;;A competent client wishes to have a DNR order, and the nurse supports the decision	Respecting a competent client's own choice about resuscitation is autonomy.	احترام قرار المريض بعدم الإنعاش = استقلالية.	أي موقف يوضح إن الممرضة تدعم استقلالية المريض؟
+5832	A4	C	0	What is the nurse's role regarding informed consent in the preoperative phase?	-	The surgeon explains the procedure and obtains consent; the nurse verifies that the patient understands and witnesses the signature.	الممرضة تتأكد إن المريض فاهم الموافقة.	وش دور الممرضة بالموافقة المستنيرة قبل العملية؟
+5833	D
+5835	X
+5837	A0	A	1	Which precaution protects the family of a patient with hepatitis A at home?	Wash dishes well and do not share eating utensils;;Never share the house;;Provide new informed consent;;Keep the patient in a private room	Hepatitis A spreads by the fecal-oral route, so hand washing after the toilet and not sharing utensils or food protect others.	التهاب الكبد A: ما نشارك الصحون ونغسل اليدين.	وش الاحتياط اللي يحمي أهل مريض التهاب الكبد A بالبيت؟
+5839	F6	B	0	A 32-year-old woman needs an urgent cesarean section. Who gives informed consent?	-	A competent adult patient gives her own consent, even if family members are present.	البالغة الواعية توقع بنفسها.	امرأة عمرها 32 تحتاج قيصرية عاجلة. مين يعطي الموافقة؟
+5840	D
+5844	D
+5847	X
+5849	A1	D	0	A sedated ICU patient is in a deep sleep and does not respond to a light stimulus. What is the Ramsay sedation score?	2;;3;;4;;6	Ramsay 6 means asleep with no response to a light glabellar tap or loud noise.	ما يستجيب أبدًا = رامزي 6.	مريض بالعناية على مهدئ، نايم نوم عميق وما يستجيب لمنبه خفيف. كم درجة رامزي؟
+5850	L1	C	0	A patient is readmitted because of conflicting instructions from different physicians. What should the head nurse do?	-	A care coordinator brings the plans together into one consistent plan and improves continuity.	تعارض التعليمات: منسق رعاية.	مريض رجع المستشفى بسبب تعليمات متعارضة من أطباء مختلفين. وش تسوي رئيسة التمريض؟
+5851	F6	A	0	A terminally ill patient's family signed a DNR, but the nurse disagrees. What is she experiencing?	-	Moral distress happens when a nurse knows the ethical action but feels unable to act on it because of others' decisions.	ضيق أخلاقي.	مريض بمرحلة نهائية على جهاز التنفس، أهله وقعوا عدم إنعاش والممرضة غير موافقة. وش تعيشه؟
+5854	X
+5855	X
+5857	D
+5858	X
+5859	X
+5860	D
+5862	F2	A	1	Before a contrast imaging study, what is the priority assessment?	-	Allergy to iodine or contrast can cause anaphylaxis, so it is checked first; kidney function is also reviewed.	قبل الصبغة: الحساسية.	قبل فحص بالصبغة، وش أولوية التقييم؟
+5871	D
+5879	X
+5880	F6	B	0	Before a contrast CT, the nurse explains the risks to prevent harm. Which ethical principle is shown?	Autonomy;;Non-maleficence;;Beneficence;;Justice	Acting to prevent harm is non-maleficence.	منع الضرر = عدم الإيذاء.	قبل أشعة مقطعية بالصبغة، الممرضة شرحت المخاطر لمنع الضرر. أي مبدأ أخلاقي؟
+5882	F6	C	0	A cancer patient needs a blood transfusion, but the informed consent form is missing. What should the nurse do?	-	A transfusion requires signed consent, so it is delayed until consent is obtained (and the physician informed).	ما فيه موافقة: نأجل النقل.	مريض سرطان يحتاج نقل دم والموافقة المستنيرة مو موجودة. وش تسوي الممرضة؟
