@@ -1,0 +1,40 @@
+5495	A2	A	0	A patient with COPD comes to the clinic. What is the priority breathing assessment?	-	Respiratory rate and work of breathing show how well the patient is ventilating and whether distress is present.	COPD: معدل وجهد التنفس.	مريض COPD جا العيادة. وش أولوية تقييم التنفس؟
+5499	F5	C	0	A patient has a history of seizures. Which equipment should the nurse avoid for vital signs?	-	A glass thermometer in the mouth can break during a seizure and injure the patient.	مريض صرع: لا نستخدم ميزان زجاج بالفم.	مريض عنده تاريخ تشنجات. أي أداة تتجنبها الممرضة لقياس العلامات الحيوية؟
+5501	A2	B	0	An abdominal aortic aneurysm is suspected. Which finding supports this?	Weak femoral pulses;;A pulsating abdominal mass;;Severe hypertension;;Hyperactive bowel sounds	A pulsating mass near the umbilicus (often with a bruit) is the classic sign of an abdominal aortic aneurysm.	تمدد الأبهر البطني: كتلة نابضة بالبطن.	يُشتبه إن المريض عنده تمدد بالشريان الأبهر البطني. أي علامة تدعم هذا؟
+5514	F5	A	0	A patient's BP is 137/74 mmHg. What is the pulse pressure?	63 mmHg;;74 mmHg;;137 mmHg;;211 mmHg	Pulse pressure = 137 - 74 = 63 mmHg.	ضغط النبض = 137 - 74 = 63.	ضغط المريض 137/74. كم ضغط النبض؟
+5530	X
+5532	A4	C	0	After thyroidectomy, which finding is most important to monitor?	-	Bleeding into the neck can quickly compress the airway, so the dressing and the back of the neck are checked often.	بعد الغدة الدرقية: النزيف.	بعد استئصال الغدة الدرقية، وش أهم شي نراقبه؟
+5534	A4	C	0	After a cast is applied, what is the nurse's priority assessment?	-	Checking pulses, capillary refill, and color detects circulation problems or compartment syndrome early.	بعد الجبس: النبض والتروية.	بعد تركيب الجبس، وش أولوية التقييم؟
+5539	A4	D	0	After surgery, which finding most suggests deep vein thrombosis?	-	DVT usually shows as one-sided calf swelling, tenderness, and warmth. Homan's sign is unreliable.	الجلطة: تورم وألم بساق وحدة.	بعد العملية، أي علامة تدل أكثر على جلطة وريدية عميقة؟
+5541	X
+5552	D
+5565	M1	C	0	What is the best position for nighttime breastfeeding?	-	Side-lying lets the mother rest while feeding at night. She stays alert to avoid falling asleep with the baby in an unsafe position.	رضاعة الليل: على الجنب.	وش أفضل وضعية للرضاعة بالليل؟
+5568	D
+5573	D
+5574	D
+5577	A2	A	0	A patient has crackles, wheezing, fever, and a dull sound on percussion. What is the diagnosis?	Pneumonia;;Tuberculosis;;Cor pulmonale;;Asthma	Dullness over the lung means consolidation, which with fever and crackles points to pneumonia.	خرخرة وحرارة وصوت أصم = التهاب رئوي.	مريض عنده خرخرة وصفير وحرارة وصوت أصم بالقرع. وش التشخيص؟
+5584	X
+5587	F5	A	0	During a hearing assessment, the nurse stands behind the patient and speaks softly. Which test is this?	-	In the whisper test the nurse whispers words from behind so the patient cannot lip-read.	الهمس من الخلف = اختبار الهمس.	أثناء فحص السمع، الممرضة توقف ورا المريض وتهمس. وش الاختبار؟
+5588	A1	B	0	What is the best practice for the nurse during intubation?	-	Continuous pulse oximetry detects hypoxemia during the attempt so the team can stop and ventilate if needed.	أثناء التنبيب: نراقب التشبع.	وش أفضل شي تسويه الممرضة أثناء تركيب أنبوب التنفس؟
+5591	A1	D	0	During surgery under general anesthesia, the carotid pulse cannot be felt. How many compressions per minute should be given?	50;;60;;80;;100-120	High-quality CPR uses 100-120 compressions per minute.	الضغطات: 100-120 بالدقيقة.	أثناء عملية بتخدير عام، ما فيه نبض سباتي. كم ضغطة بالدقيقة؟
+5596	D
+5597	D
+5598	D
+5599	D
+5602	F2	A	0	What is the most accurate way to confirm nasogastric tube placement?	X-ray;;Measuring pH;;Auscultating over the stomach;;Asking the patient to speak	An X-ray is the gold standard for confirming placement; pH testing is used at the bedside, and auscultation is unreliable.	تأكيد الأنبوب: الأشعة هي الأدق.	وش أدق طريقة للتأكد من مكان الأنبوب الأنفي المعدي؟
+5608	X
+5609	X
+5617	X
+5618	X
+5619	M2	D	1	What is the most important nursing action during neonatal phototherapy?	Check temperature;;Monitor feeding;;Change position;;Protect the eyes with eye shields	The lights can damage the retina, so eye shields are essential; temperature, hydration, and turning are also monitored.	العلاج الضوئي: حماية العيون.	وش أهم إجراء تمريضي أثناء العلاج الضوئي للمولود؟
+5620	D
+5621	A4	A	0	A nurse helps a patient walk after spinal anesthesia. What should she assess first?	-	Motor and sensory function must return to the legs before walking to prevent falls.	بعد التخدير النصفي: قوة الرجلين أول.	ممرضة بتساعد مريض يمشي بعد تخدير نصفي. وش أول شي تقيّمه؟
+5624	D
+5626	X
+5627	F5	B	0	A patient has nausea, vomiting, and a sore throat. What is the best method to measure temperature?	Oral;;Axillary;;Rectal;;Tympanic	An oral reading is unreliable and uncomfortable with vomiting and sore throat, so the axillary route is used.	ترجيع والتهاب حلق: تحت الإبط.	مريض عنده غثيان وترجيع والتهاب حلق. وش أفضل طريقة لقياس الحرارة؟
+5628	D
+5629	X
+5632	X
+5633	D
+5635	D
+5636	X

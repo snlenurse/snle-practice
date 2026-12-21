@@ -1,0 +1,40 @@
+5637	D
+5638	D
+5639	X
+5642	D
+5643	A4	A	1	A post-anesthesia patient has BP 88/58, T 39 °C, HR 70, RR 18. Which finding is most important to report?	-	Hypotension threatens organ perfusion and may signal bleeding or sepsis, so it is reported first; the fever is also reported.	ضغط منخفض بعد التخدير: نبلغ عنه أول.	مريض بعد التخدير ضغطه 88/58 وحرارته 39 ونبضه 70. أي علامة أهم نبلغ عنها؟
+5647	A2	C	0	What is the priority assessment in acute renal failure?	Blood pressure;;Hemoglobin;;Urine output;;Weight only	Hourly urine output shows kidney function and guides fluid management.	الفشل الكلوي: كمية البول.	وش أولوية التقييم في الفشل الكلوي الحاد؟
+5653	D
+5654	D
+5655	F0	A	0	What is the cardiac output of a client with a stroke volume of 80 mL and a pulse of 70?	5.6 L/min;;8 L/min;;50 L/min;;0.56 L/min	Cardiac output = stroke volume x heart rate = 80 mL x 70 = 5,600 mL = 5.6 L/min.	80 × 70 = 5.6 لتر/دقيقة.	مريض حجم الضربة عنده 80 مل ونبضه 70. كم النتاج القلبي؟
+5658	D
+5660	D
+5661	A2	D	0	After shift change, which patient should the nurse assess first?	-	Shortness of breath that continues after a bronchodilator signals worsening asthma and possible respiratory failure.	ربو مع ضيق نفس بعد البخاخ: أول مريض.	بعد استلام الشفت، أي مريض تقيّمه الممرضة أول؟
+5671	A2	C	0	After a thoracentesis removed 1800 mL of fluid, which finding should be reported to the physician?	-	Removing a large volume can cause fluid shifts and hypotension; BP 100/48 with HR 102 suggests hypovolemia or bleeding.	بعد سحب كمية كبيرة: هبوط ضغط وتسرع نبض نبلغ عنه.	بعد بزل الجنب وسحب 1800 مل، أي علامة لازم نبلغ عنها الطبيب؟
+5672	D
+5673	X
+5677	D
+5678	D
+5679	M1	C	0	A woman 33 weeks pregnant has sudden, painless vaginal bleeding with a soft abdomen. What is the most likely diagnosis?	Threatened abortion;;Abruptio placentae;;Placenta previa;;Preterm labor	Painless bright red bleeding with a soft uterus in the third trimester is typical of placenta previa. Abruption is painful with a hard abdomen.	نزيف بدون ألم وبطن طري = المشيمة المنزاحة.	حامل 33 أسبوع جاها نزيف مفاجئ بدون ألم والبطن طري. وش التشخيص الأرجح؟
+5696	D
+5699	D
+5701	D
+5702	D
+5705	X
+5707	D
+5708	F2	D	0	What does the Malnutrition Universal Screening Tool (MUST) assess?	Blood pressure;;Heart rate;;Temperature;;BMI, unplanned weight loss, and acute illness effect	MUST scores BMI, recent unplanned weight loss, and the effect of acute disease on food intake.	MUST: مؤشر الكتلة ونقص الوزن.	وش اللي يقيّمه مقياس MUST لسوء التغذية؟
+5709	D
+5717	D
+5719	D
+5726	F5	A	0	When assessing vital signs, which finding is most concerning?	-	The only abnormal finding is the raised temperature, which may signal infection.	الحرارة المرتفعة هي غير الطبيعي.	أثناء قياس العلامات الحيوية، أي نتيجة تقلق أكثر؟
+5727	D
+5729	D
+5732	D
+5733	D
+5738	D
+5739	A2	B	0	Which finding is common in orthostatic hypotension?	-	Blood pressure drops when standing, causing dizziness or lightheadedness.	هبوط الضغط الانتصابي: دوخة عند الوقوف.	أي علامة شائعة في هبوط الضغط الانتصابي؟
+5747	X
+5757	D
+5758	D
+5775	D
+5778	D
