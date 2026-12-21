@@ -1,0 +1,40 @@
+3273	D
+3274	D
+3275	F4	B	0	A 67 kg client has an order for an antibiotic at 30 mg/kg/hr by continuous infusion. What total dose will he receive in 24 hours?	-	30 mg x 67 kg = 2,010 mg/hr; 2,010 x 24 = 48,240 mg per day.	30 × 67 × 24 = 48,240 ملغ.	مريض وزنه 67 كجم عليه مضاد حيوي 30 ملغ/كجم/ساعة بالتسريب المستمر. كم الجرعة الكلية في 24 ساعة؟
+3276	D
+3277	X
+3278	F7	C	1	A nurse sees a colleague make a medication error that caused no harm. What should she do?	Ignore it;;Discuss it privately and keep it secret;;Report it to the supervisor;;Tell the patient herself	All errors, even without harm, are reported so the cause can be fixed. She can encourage the colleague to report it too.	أي خطأ دوائي يُبلغ حتى بدون ضرر.	ممرضة شافت زميلتها تغلط بدواء بدون ضرر للمريض. وش تسوي؟
+3279	A2	C	0	A 35-year-old woman has burning, urgency, and frequency. Urinalysis shows turbid dark urine with positive leukocyte esterase and nitrites. Which type of medication is most likely?	-	Positive nitrites and leukocytes point to a bacterial urinary tract infection, which is treated with antibiotics.	نتريت إيجابي = التهاب بكتيري، مضاد حيوي.	امرأة عمرها 35 عندها حرقان وإلحاح وتكرار بالتبول، والتحليل فيه كريات بيضاء ونتريت إيجابي. أي نوع دواء متوقع؟
+3280	F7	B	0	A nurse realizes she gave the wrong medication. What should she do first?	-	The patient's safety comes first, so she assesses and monitors the patient, then notifies the physician and completes an incident report.	بعد الخطأ: نقيّم المريض أول.	ممرضة انتبهت إنها غلطت بالدواء. وش أول شي تسويه؟
+3282	D
+3283	D
+3284	D
+3287	F7	C	1	A nurse finds that a patient missed 3 antibiotic doses. What is the most appropriate first action?	Document the missed doses;;Give all the missed doses at once;;Call the physician for orders on the antibiotic;;File an incident report and do nothing else	The physician decides how to continue the antibiotic safely; the nurse also files an incident report.	جرعات فايتة: نتصل بالطبيب ياخذ قرار.	ممرضة اكتشفت إن المريض فاتته 3 جرعات مضاد حيوي. ما أنسب أول إجراء؟
+3288	D
+3290	A1	C	0	A patient in the ER received morphine for severe pain, and his respiratory rate drops to 5. What should the nurse do first?	-	Opioid respiratory depression means the morphine is stopped right away; the nurse supports breathing and prepares naloxone while notifying the physician.	تنفس 5 مع المورفين: نوقفه فورًا.	مريض في الطوارئ أخذ مورفين لألم شديد ونزل تنفسه لـ5. وش أول شي؟
+3291	A2	A	0	A patient in the ER has DKA and says he has not taken his insulin. What is the priority intervention?	-	DKA is caused by lack of insulin, so IV fluids and insulin as prescribed are the core treatment.	الحماض الكيتوني: إنسولين حسب الوصفة.	مريض في الطوارئ عنده حماض كيتوني ويقول ما أخذ الإنسولين. ما التدخل الأولوي؟
+3293	M1	C	0	A patient is receiving magnesium sulfate. Which sign suggests risk of toxicity?	-	Loss or reduction of deep tendon reflexes is an early sign of magnesium toxicity, before respiratory depression.	نقص المنعكسات = بداية تسمم المغنيسيوم.	مريضة على مغنيسيوم. أي علامة تدل على خطر التسمم؟
+3299	D
+3302	D
+3303	X
+3308	D
+3309	D
+3313	M1	A	0	Which antiplatelet medication is commonly used during pregnancy to prevent clotting problems?	-	Low-dose aspirin is a safe antiplatelet in pregnancy. Warfarin is teratogenic, and the newer oral anticoagulants are avoided.	الحمل: أسبرين بجرعة منخفضة.	حامل قلقانة من الجلطات وتسأل عن دواء للوقاية. وش أشهر دواء مضاد للصفائح يُستخدم؟
+3316	A3	D	0	A 30-year-old man with depression is prescribed a selective serotonin reuptake inhibitor. Which side effect is most important to discuss?	-	Sexual dysfunction is a common SSRI side effect and a frequent reason patients stop the drug, so it is discussed early.	مضادات الاكتئاب SSRI: ضعف جنسي.	رجل عمره 30 عنده اكتئاب وانوصف له دواء يمنع إعادة امتصاص السيروتونين. أي عرض جانبي أهم تنبهه عليه؟
+3317	D
+3321	F6	D	0	An end-stage cancer patient refuses chemotherapy, saying, "It's useless now." What is the nurse's best action?	-	A competent patient has the right to refuse treatment, so the nurse respects his decision and informs the team.	رفض العلاج: نحترم قراره.	مريض سرطان بمرحلة متقدمة رافض جرعة الكيماوي ويقول "ما له فايدة الحين". وش أفضل تصرف؟
+3322	A2	A	1	An older client with suspected left-leg DVT is started on IV heparin. Which is least likely to be in the care plan at first?	-	Classic teaching keeps the patient on bed rest with the leg elevated at first to avoid dislodging the clot; warm soaks, analgesics, and stockings are used.	الجلطة الوريدية: راحة بالبداية بدل المشي.	مريض مسن يُشتبه عنده جلطة بالرجل اليسرى وبدأ هيبارين وريدي. أي إجراء أقل احتمال يكون في الخطة بالبداية؟
+3324	M3	C	0	Before giving furosemide to a 2-year-old, the nurse checks the ID band and also:	-	A 2-year-old cannot reliably state his name, so the parent is asked as the second identifier.	طفل سنتين: نسأل الأهل عن اسمه.	قبل إعطاء فوروسيمايد لطفل عمره سنتين، الممرضة تتحقق من السوار وكمان:
+3331	D
+3333	M2	A	0	When is the first dose of hepatitis B vaccine given?	At birth;;At 2 months;;At 6 months;;At 1 year	The first hepatitis B dose is given at birth, ideally within 24 hours.	لقاح الكبد B: عند الولادة.	متى تُعطى أول جرعة من لقاح التهاب الكبد B؟
+3334	X
+3335	D
+3337	F7	B	0	A hospital wants to reduce medication errors. What should it implement?	-	Barcode scanning matches the patient, drug, and dose at the bedside and greatly lowers administration errors.	تقليل أخطاء الأدوية: نظام الباركود.	مستشفى يبي يقلل أخطاء الأدوية. وش يطبق؟
+3339	D
+3340	D
+3345	F4	A	0	The order is 0.125 mg, and the tablets available are 0.25 mg. What should the nurse give?	-	0.125 / 0.25 = 0.5, so half a tablet (if scored) is given.	0.125 ÷ 0.25 = نص حبة.	الطلب 0.125 ملغ والمتوفر حبوب 0.25 ملغ. كم تعطي الممرضة؟
+3347	F4	A	0	A nurse is giving iron dextran IM and wants to avoid staining the subcutaneous tissue. Which technique is best?	-	The Z-track method seals the medication in the muscle so it cannot leak into the skin.	الحديد بالعضل: طريقة Z-track.	ممرضة بتعطي حديد بالعضل وتبي تمنع تصبغ الجلد. أي طريقة أفضل؟
+3348	F4	B	0	What is the usual route for nitroglycerin tablets during an angina attack?	-	Nitroglycerin tablets are placed under the tongue, where they absorb quickly into the blood.	النيتروجلسرين: تحت اللسان.	وش الطريقة المعتادة لإعطاء أقراص النيتروجلسرين وقت الذبحة؟
+3349	D
+3350	F2	C	0	A nurse enters with a medication, but the patient is on the phone. What should she do?	Leave the medication at the bedside;;Skip the dose;;Come back shortly;;Give it while he is talking	Medications are not left at the bedside. Returning shortly lets her give it safely with the patient's attention, within the allowed time.	المريض على الجوال: نرجع بعد شوي.	ممرضة دخلت بالدواء والمريض يتكلم بالجوال. وش تسوي؟
+3351	F6	A	0	A nurse gave the wrong drug to a cardiac patient before surgery. This is considered:	-	Failing to meet the standard of care (the medication rights) is negligence.	دواء غلط = إهمال.	ممرضة أعطت مريض قلب دواء غلط قبل العملية. هذا يعتبر:
