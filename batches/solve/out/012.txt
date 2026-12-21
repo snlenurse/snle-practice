@@ -1,0 +1,40 @@
+1814	D
+1815	D
+1816	D
+1817	A4	B	0	A 40-year-old man has a chest tube after cardiac surgery. When the nurse removes the dressing, the tube falls out of the chest. What is the most appropriate initial intervention?	Reinsert the chest tube and notify the surgeon;;Apply an occlusive dressing to the insertion site;;Place the open end of the tube in 20 cm of water;;Give O2 at 10 L/min via non-rebreather mask	Covering the site right away with a sterile occlusive dressing stops air from entering the pleural space and causing a pneumothorax. Nurses never reinsert the tube.	طاح أنبوب الصدر: نغطي المكان بضماد محكم.	رجل عمره 40 عنده أنبوب صدري بعد عملية قلب، ولما شالت الممرضة الضماد طاح الأنبوب من الصدر. ما أول تدخل مناسب؟
+1820	D
+1823	F2	B	0	When should hand hygiene be performed for a patient with MRSA?	-	Hands are cleaned before and after every patient contact, even when gloves are worn, to stop spread of the organism.	MRSA: نظافة اليدين قبل وبعد لمس المريض.	متى نسوي نظافة اليدين لمريض MRSA؟
+1824	D
+1825	F2	A	0	How high above the rectum should the enema container be held during administration?	30-45 cm (12-18 inches);;60-75 cm;;90 cm;;150 cm	At 30-45 cm the fluid flows slowly and gently. Holding it higher makes the flow too fast, causing cramping and possible injury.	كيس الحقنة الشرجية: 30-45 سم فوق المستقيم.	كم ارتفاع كيس الحقنة الشرجية فوق المستقيم أثناء الإعطاء؟
+1826	A4	A	0	A 35-year-old post-appendectomy patient has abdominal distention and absent bowel sounds. Which intervention is most appropriate?	Encourage ambulation;;Provide a liquid diet as tolerated;;Give an enema;;Check the surgical site for infection	Distention with absent bowel sounds suggests paralytic ileus. Walking stimulates bowel motility; feeding is held until bowel sounds return.	غياب أصوات الأمعاء بعد العملية: نشجعه يمشي.	مريض عمره 35 بعد استئصال الزائدة عنده انتفاخ بالبطن وأصوات الأمعاء غائبة. ما التدخل الأنسب؟
+1829	F2	B	0	Which foods should be included in a high-residue (high-fiber) diet?	White rice;;Oatmeal and figs;;Mashed potatoes;;White bread	High-residue foods are whole grains, fruits, and vegetables that add bulk to stool. Oatmeal and figs are high in fiber.	غذاء عالي الألياف: شوفان وتين.	أي أطعمة تدخل في نظام غذائي عالي الألياف؟
+1835	F2	A	0	Which statement shows correct understanding of sterile technique to prevent infection?	If you doubt the sterility of an item, do not use it;;Put on gloves after opening the sterile items with bare hands;;Ask the patient to open the sterile items;;Ignore minor contamination	The rule of sterile technique is: when in doubt, consider it contaminated and replace it.	إذا شكّيت في التعقيم: لا تستخدمه.	أي عبارة تدل على فهم صحيح للتقنية المعقمة لمنع العدوى؟
+1836	D
+1844	D
+1849	F2	D	0	How is the tuberculin (Mantoux) skin test given?	Intramuscular;;Subcutaneous;;Intravenous;;Intradermal	The PPD is injected intradermally on the inner forearm to raise a small bleb, then read in 48-72 hours.	اختبار السل: داخل الجلد.	كيف يُعطى اختبار السل الجلدي (مانتو)؟
+1850	A1	C	0	What tidal volume is usually set on a mechanical ventilator?	-	Lung-protective ventilation uses about 6-8 mL/kg of ideal body weight to avoid overstretching the lungs.	حجم النفس: 6-8 مل/كجم.	كم حجم النفس (Tidal volume) المعتاد في إعداد جهاز التنفس؟
+1851	D
+1853	D
+1860	A1	B	0	The ECG shows pulseless ventricular tachycardia. What is the priority?	-	Pulseless VT is cardiac arrest and a shockable rhythm, so CPR and immediate defibrillation are needed.	تسرع بطيني بدون نبض: إنعاش وصدمة.	تخطيط القلب يُظهر تسرع بطيني بدون نبض. ما الأولوية؟
+1876	M3	D	1	Which position helps an infant with congenital heart disease breathe more easily?	Flat position;;Prone position;;Trendelenburg position;;Semi-upright (high Fowler's) position	Raising the head and chest lowers pressure on the diaphragm and eases breathing in heart failure. A cyanotic spell is the exception: knee-chest.	مرض قلب خلقي: رفع الرأس لتسهيل التنفس.	أي وضعية تساعد الرضيع المصاب بمرض قلب خلقي على التنفس بسهولة؟
+1877	D
+1879	F2	A	0	In which phase of the nursing process is the nursing diagnosis formulated?	-	After assessment data are collected, they are analyzed and the nursing diagnosis is written in the diagnosis phase.	صياغة التشخيص: مرحلة التشخيص.	في أي مرحلة من العملية التمريضية تتم صياغة التشخيص التمريضي؟
+1882	D
+1883	F2	B	0	What is the correct sequence for removing personal protective equipment (PPE)?	Gloves, mask, gown, goggles;;Gloves, goggles/face shield, gown, mask;;Mask, gloves, gown, goggles;;Gown, gloves, mask, goggles	Gloves are the most contaminated and come off first; the mask comes off last, after leaving the patient's area.	خلع المعدات: قفاز، نظارة، رداء، كمام.	ما الترتيب الصحيح لخلع معدات الوقاية الشخصية؟
+1884	F2	B	0	Which item is essential for infection control in airborne diseases?	Surgical mask;;N95 respirator;;Keeping a distance;;Contact precautions	Airborne particles are tiny and stay in the air, so an N95 respirator is needed. A surgical mask does not filter them.	الأمراض الهوائية: N95.	ما الأداة الأساسية لمكافحة العدوى في الأمراض المنقولة بالهواء؟
+1886	M2	A	0	An intrauterine breech position can lead to which condition in the newborn?	Developmental hip dysplasia;;Macrosomia;;Preterm labor;;Polyhydramnios	Breech position is a major risk factor for developmental dysplasia of the hip, so these babies get hip screening.	المجيء المقعدي: خلل تنسج الورك.	وضعية المقعدة داخل الرحم ممكن تسبب أي حالة عند المولود؟
+1887	X
+1890	D
+1895	M3	C	1	During a hypercyanotic spell, the nurse places an infant with cyanotic heart disease in the knee-chest position. What is the main purpose?	To improve venous return to the heart;;To increase oxygen demand;;To increase systemic vascular resistance and reduce right-to-left shunting;;To make lung expansion easier	Knee-chest raises systemic vascular resistance, so more blood goes through the lungs instead of shunting to the body unoxygenated.	وضعية الركبة-الصدر ترفع المقاومة وتقلل التحويلة.	أثناء نوبة زرقة، الممرضة تضع الرضيع بوضعية الركبة-الصدر. ما الهدف الأساسي؟
+1896	A0	A	1	What is the usual duration of treatment for latent tuberculosis?	3 months;;6 months;;1 month;;2 weeks	Current CDC-preferred latent TB regimens are short: 3 months (isoniazid + rifapentine weekly) or 4 months of rifampin. Older isoniazid-only regimens last 6-9 months.	السل الكامن: 3 أشهر (أنظمة حديثة).	كم مدة علاج السل الكامن عادة؟
+1897	F2	B	0	What precautions are necessary when caring for a patient with hepatitis A?	-	Hepatitis A spreads by the fecal-oral route, so standard precautions with gloves for direct care (plus contact precautions if incontinent) are used. A mask is not needed.	التهاب الكبد A: قفاز للرعاية المباشرة.	ما الاحتياطات اللازمة عند رعاية مريض التهاب الكبد A؟
+1899	A4	C	0	Log rolling is used for:	-	Log rolling turns the patient as one unit, keeping the spine straight to prevent spinal cord injury.	اللف الجذعي: لحماية العمود الفقري.	اللف الجذعي (Log rolling) يُستخدم لماذا؟
+1903	D
+1905	D
+1907	D
+1908	X
+1910	D
+1915	M2	B	1	A newborn has meconium aspiration. What is the first action?	-	Clearing the airway of meconium comes first so the baby can breathe. Current NRP no longer suctions every non-vigorous baby, but compilation keys choose suction.	شفط العقي: تنظيف مجرى الهواء أولًا.	مولود استنشق العقي. ما أول إجراء؟
+1918	X
+1920	X
+1921	D
