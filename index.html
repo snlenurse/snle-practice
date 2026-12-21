@@ -131,6 +131,40 @@ h2{margin:4px 0 0;font-size:18px;font-weight:800}
 .sugg{width:100%;min-height:140px;border-radius:16px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:12px 14px;font-size:16px;resize:vertical}
 .tog{display:flex;align-items:center;gap:10px;justify-content:space-between;border:2px solid var(--line);border-radius:16px;padding:10px 14px;background:var(--card)}
 .tog input{width:22px;height:22px}
+
+/* ---------- hospital game ---------- */
+.ward{border-radius:24px;padding:14px;color:#fff;background:radial-gradient(circle at 80% 0,#14b8a6 0,transparent 55%),linear-gradient(160deg,#0f766e,#134e4a 60%,#0b3b38);display:flex;flex-direction:column;gap:12px;overflow:hidden;position:relative}
+.ward .hud{display:flex;justify-content:space-between;align-items:center;font-weight:800}
+.ward .hearts{font-size:22px;letter-spacing:2px}
+.ward .hearts .lost{filter:grayscale(1);opacity:.35}
+.ward .mute{background:rgba(255,255,255,.18);border:0;color:#fff;border-radius:12px;min-width:44px;min-height:40px;font-size:18px}
+.scene{display:flex;align-items:flex-end;gap:12px}
+.bed{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px}
+.bed .pt{font-size:54px;line-height:1;animation:bob 2.4s ease-in-out infinite}
+.bed .frame{width:100%;height:16px;border-radius:8px;background:#e2e8f0;box-shadow:inset 0 -4px 0 #94a3b8}
+.bed small{font-size:12px;opacity:.85}
+.mon{flex:1.25;background:#020617;border:3px solid #334155;border-radius:14px;padding:6px 8px;display:flex;flex-direction:column;gap:2px;transition:border-color .3s}
+.mon svg{width:100%;height:46px}
+.mon polyline{fill:none;stroke:#22c55e;stroke-width:2.4;stroke-dasharray:420;stroke-dashoffset:420;animation:ecg 1.6s linear infinite}
+.mon .hr{display:flex;justify-content:space-between;font-size:13px;font-weight:800;color:#22c55e}
+.mon.bad{border-color:#ef4444}.mon.bad polyline{stroke:#ef4444;animation-duration:.6s}.mon.bad .hr{color:#ef4444}
+.mon.good{border-color:#22c55e}
+.gbar{height:8px;border-radius:99px;background:rgba(255,255,255,.2);overflow:hidden}.gbar i{display:block;height:100%;background:#fde047;border-radius:99px;transition:width .4s}
+.gq{background:var(--bg);color:var(--ink);border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:10px;animation:pop .35s ease}
+.gq .case{font-size:12px;font-weight:800;color:#0f766e}
+.gq .stem{font-size:17px;font-weight:700;line-height:1.45}
+.gopt{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;padding:12px 14px;text-align:left;font-weight:700;font-size:15px;min-height:50px}
+.gopt.ok{background:#dcfce7;border-color:#16a34a;color:#14532d}.gopt.no{background:#fee2e2;border-color:#dc2626;color:#7f1d1d}
+.gx{border-radius:14px;padding:10px 12px;font-size:14px;background:var(--card)}
+.shake{animation:shake .4s}
+.gres{border-radius:24px;padding:20px;color:#fff;background:linear-gradient(150deg,#0f766e,#1d4ed8);display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center}
+.gres .big{font-size:44px;font-weight:900;line-height:1}
+.gres .srow{display:flex;justify-content:space-between;width:100%;background:rgba(255,255,255,.14);border-radius:12px;padding:8px 12px;font-weight:800}
+@keyframes ecg{to{stroke-dashoffset:0}}
+@keyframes bob{50%{transform:translateY(-4px)}}
+@keyframes pop{from{transform:scale(.96);opacity:0}}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+@media (prefers-reduced-motion:reduce){.bed .pt,.mon polyline,.gq,.shake{animation:none}.mon polyline{stroke-dashoffset:0}}
 </style>
 </head>
 <body>
@@ -359,6 +393,9 @@ function render() {
   if (v === 'home') return homeView();
   if (v === 'section') return sectionView();
   if (v === 'sections') return sectionsView();
+  if (v === 'game') return gameView();
+  if (v === 'dintro') return dailyIntro();
+  if (v === 'gameres') return gameResView();
   if (v === 'about') return aboutView();
   if (v === 'rep') return repView();
   if (v === 'search') return searchView();
@@ -443,6 +480,7 @@ function homeView() {
   <div class="ayah ar">﴿وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ ۝ وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ﴾<small>[النجم: 39-40]</small></div>
   ${(() => { const ip = pr.inprog, k = ip ? Object.keys(ip.ans || {}).length : 0; if (!k) return ''; const R = ip.s === 'r'; if (R ? ip.t >= REPT : !SEC[ip.s] || ip.t >= TESTS[ip.s]) return ''; const S = R ? { c: '#a16207', e: '⭐', en: 'Most Repeated' } : SEC[ip.s]; return `<button class="btn" id="resume" style="background:${S.c}">▶ Continue ${S.e} ${S.en} · Test ${ip.t + 1} (${k}/${PER}) <span class="ar">(${f ? 'كمّلي' : 'كمّل'} من حيث ${f ? 'وقفتي' : 'وقفت'})</span></button>`; })()}
   <button class="row" id="about" style="background:#0f766e;color:#fff"><span class="e">ℹ️</span><span style="flex:1"><b>About the SNLE</b><span class="ar" style="color:#ccfbf1">(عن اختبار الهيئة: شكله، درجاته، التسجيل فيه، وكيف تستفيد من الموقع)</span></span>›</button>
+  ${gameCardHTML()}
   <button class="row" id="srch" style="background:#f3f4f6"><span class="e">🔍</span><span style="flex:1"><b>Search questions</b><span class="ar" style="color:#374151">(دوّر على أي سؤال أو موضوع وشوف إجابته)</span></span>›</button>
   ${installHTML()}
   <button class="row" id="secs" style="background:linear-gradient(135deg,#1D4ED8,#C2410C 45%,#BE185D 75%,#15803D);color:#fff;align-items:flex-start"><span class="e">📚</span><span style="flex:1;display:flex;flex-direction:column;gap:6px"><b>Exam Sections <span style="font-size:13px;font-weight:700;opacity:.9">· 4 sections</span></b><span class="ar" style="color:#fff">(مراجعة شاملة لأقسام الاختبار الأربعة، ابدأ بأي قسم تبيه)</span>
@@ -450,7 +488,6 @@ function homeView() {
   <span class="ar" style="font-size:12px;color:#fff">🔥 Adult هو الأكثر أسئلة في الاختبار</span></span>›</button>
   <button class="row" id="day" style="background:#ffe4e6"><span class="e">📅</span><span style="flex:1"><b>Daily Compilations</b><span class="ar" style="color:#881337">(التجميعات اليومية حسب التاريخ، تتحدث كل أسبوع)</span></span>›</button>
   <button class="row" id="sim" style="background:#ede9fe"><span class="e">⏱️</span><span style="flex:1"><b>SNLE Simulation</b><span class="ar" style="color:#4c1d95">(محاكاة الاختبار: 200 سؤال، أو تجربة سريعة 20 سؤال تختبر فيها نفسك)</span></span>›</button>
-  <button class="row" id="end" style="background:#cffafe"><span class="e">♾️</span><span style="flex:1"><b>Endless Practice</b><span class="ar" style="color:#164e63">(أسئلة مستمرة، أنت تختار الأقسام)</span></span>›</button>
   ${IMGQ.length ? `<button class="row" id="img" style="background:#e0f2fe"><span class="e">🖼️</span><span style="flex:1"><b>Exam Images · ${IMGQ.length}</b><span class="ar" style="color:#0c4a6e">(أهم الصور اللي تتكرر في الاختبار، مع أسئلتها والشرح)</span></span>›</button>` : ''}
   <button class="row" id="rep" style="background:#fef9c3"><span class="e">⭐</span><span style="flex:1"><b>Most Repeated</b><span class="ar" style="color:#713f12">(الأسئلة اللي تتكرر كثير في الاختبار)</span><span class="sub" style="font-size:12px;font-weight:700">${Object.keys(U.done.r || {}).length} / ${REPT} tests</span></span>›</button>
   <button class="row" id="sav" style="background:#dcfce7"><span class="e">🔖</span><span style="flex:1"><b>Saved Questions · ${U.saved.length}</b><span class="ar" style="color:#14532d">(الأسئلة اللي حفظتها من كل الأقسام)</span></span>›</button>
@@ -469,13 +506,170 @@ function homeView() {
   document.getElementById('gar').onclick = () => go('garden');
   document.getElementById('day').onclick = () => go('daily');
   document.getElementById('sim').onclick = () => go('simintro');
-  document.getElementById('end').onclick = () => go('endless');
+  const gc = document.getElementById('gcard'); if (gc) gc.onclick = () => gc.dataset.m === 'daily' ? go('dintro') : startGame('lvl');
   const rs = document.getElementById('resume'); if (rs) rs.onclick = () => { const ip = pr.inprog; if (ip.s === 'r') return startRep(ip.t); startQuiz({ kind: 'test', s: ip.s, t: ip.t, qs: SECQ[ip.s].slice(ip.t * PER, ip.t * PER + PER), title: `${SEC[ip.s].en} · Test ${ip.t + 1}` }); };
   document.getElementById('rep').onclick = () => go('rep');
   document.getElementById('srch').onclick = () => go('search');
   document.getElementById('sug').onclick = () => go('sugg');
   bindInstall();
   document.getElementById('sav').onclick = () => go('saved');
+}
+
+/* ---------- hospital game: level test (10) then daily challenge (3) ---------- */
+let game = null, actx = null;
+const LVL_MIX = [2, 4, 3, 1];   // نفس نسب الاختبار
+const BEDS = ['Bed 1', 'Bed 4', 'Room 7', 'ER · Bay 2', 'ICU · Bed 3', 'Ward B · Bed 9', 'Room 12', 'Bed 6', 'L&D · Room 2', 'Bed 11'];
+let SCEN = null;
+function scenPool() {
+  if (SCEN) return SCEN;
+  const kw = /\b(patient|client|nurse|child|mother|woman|man|infant|newborn|toddler|baby)\b/i;
+  SCEN = [[], [], [], []];
+  Q.forEach(q => { if (q.x && q.o && q.o.length >= 3 && q.q.length >= 90 && q.q.length <= 420 && kw.test(q.q)) SCEN[q.s].push(q); });
+  SCEN.forEach(a => a.sort((x, y) => x.id - y.id));
+  return SCEN;
+}
+function hashStr(t) { let h = 2166136261; for (const c of t) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+function dailyQs(d) {   // نفس الأسئلة لكل الناس في نفس اليوم
+  const pool = scenPool(), h = hashStr('snle' + d), secs = [[1, 2, 0], [2, 1, 3], [1, 0, 2], [0, 1, 2], [1, 3, 2], [2, 0, 1], [1, 2, 3]][h % 7];
+  return secs.map((s, i) => pool[s][(h >>> (i * 3)) % pool[s].length]).filter(Boolean);
+}
+const dcState = () => P().dc || {};
+function gameCardHTML() {
+  const pr = P();
+  if (!pr.lvl) return `<button class="row" id="gcard" data-m="lvl" style="background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff"><span class="e">🏥</span><span style="flex:1"><b>Test yourself ⚡ 10 questions</b><span class="ar" style="color:#ccfbf1">(اختبر مستواك بلعبة سريعة: مرضى في المستشفى، وأنت الممرض المسؤول 👩‍⚕️)</span></span>›</button>`;
+  const dc = dcState(), done = dc.d === today(), st = dc.n && (dc.d === today() || dc.d === dayKey(new Date(Date.now() - 864e5))) ? dc.n : 0;
+  if (done) { const left = Math.max(1, Math.ceil((new Date(today() + 'T00:00').getTime() + 864e5 - Date.now()) / 36e5));
+    return `<div class="row" style="background:#ccfbf1;color:#134e4a"><span class="e">✅</span><span style="flex:1"><b>Daily Challenge done · ${dc.sc}/${dc.of} ${st > 1 ? '🔥' + st : ''}</b><span class="ar">(خلصت تحدي اليوم! المرضى الجدد يوصلون بعد ${left} ساعة تقريبًا)</span></span></div>`; }
+  return `<button class="row" id="gcard" data-m="daily" style="background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff"><span class="e">🚑</span><span style="flex:1"><b>Daily Challenge · 3 patients ${st ? '🔥' + st : ''}</b><span class="ar" style="color:#ccfbf1">(تحدي اليوم: 3 حالات جديدة كل يوم، ${st ? 'لا تقطع الستريك!' : 'ابدأ الستريك'})</span></span>›</button>`;
+}
+function startGame(m) {
+  let qs;
+  if (m === 'lvl') { const pool = scenPool(); qs = LVL_MIX.flatMap((n, s) => shuffle(pool[s]).slice(0, n)); qs = shuffle(qs); }
+  else qs = dailyQs(today());
+  if (!qs.length) return;
+  game = { m, qs, i: 0, hearts: 3, res: [], picked: null, ar: false, mood: 1, t0: Date.now() };
+  go('game');
+}
+function sfx(kind) {
+  if (P().mute) return;
+  try {
+    actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+    const notes = { ok: [[880, 0, .09], [1320, .09, .14]], no: [[220, 0, .18], [160, .16, .22]], win: [[523, 0, .12], [659, .12, .12], [784, .24, .12], [1047, .36, .3]], beep: [[1000, 0, .05]] }[kind];
+    notes.forEach(([f, t, d]) => { const o = actx.createOscillator(), g = actx.createGain(); o.type = kind === 'no' ? 'sawtooth' : 'sine'; o.frequency.value = f; g.gain.setValueAtTime(.0001, actx.currentTime + t); g.gain.exponentialRampToValueAtTime(.18, actx.currentTime + t + .01); g.gain.exponentialRampToValueAtTime(.0001, actx.currentTime + t + d); o.connect(g).connect(actx.destination); o.start(actx.currentTime + t); o.stop(actx.currentTime + t + d + .02); });
+  } catch (e) {}
+}
+const PT = ['🤢', '😷', '🤒', '🙂', '😄'];
+function gameView() {
+  const z = game; if (!z) return go('home');
+  const q = z.qs[z.i], S = SEC[q.s], f = F(), ans = z.picked !== null, ok = ans && z.picked === q.a;
+  const monCls = ans ? (ok ? 'good' : 'bad') : '', hr = ans ? (ok ? 78 : 134) : 96, spo = ans ? (ok ? 99 : 88) : 95;
+  const total = z.qs.length, L = 'ABCDEF';
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ ${z.m === 'lvl' ? 'Test yourself' : 'Daily Challenge'}</button><span class="sub">${z.i + 1} / ${total}</span></div>
+  <section class="ward" aria-label="Hospital ward">
+    <div class="hud"><span class="hearts" aria-label="${z.hearts} hearts left">${[0, 1, 2].map(k => `<span class="${k < z.hearts ? '' : 'lost'}">❤️</span>`).join('')}</span><span>🏥 ${BEDS[z.i % BEDS.length]}</span><button class="mute" id="mute" aria-label="${P().mute ? 'Sound off' : 'Sound on'}">${P().mute ? '🔇' : '🔊'}</button></div>
+    <div class="gbar"><i style="width:${(z.i + (ans ? 1 : 0)) / total * 100}%"></i></div>
+    <div class="scene"><div class="bed"><span class="pt" id="pt">${PT[Math.max(0, Math.min(4, z.mood + (ans ? (ok ? 1 : -1) : 0)))]}</span><div class="frame"></div><small>${S.e} ${S.en.replace('Nursing ', '').replace(' Nursing', '')}</small></div>
+    <div class="mon ${monCls}" id="mon"><div class="hr"><span>HR ${hr}</span><span>SpO₂ ${spo}%</span></div><svg viewBox="0 0 200 46" aria-hidden="true"><polyline points="0,26 30,26 38,26 44,10 50,40 56,26 90,26 98,26 104,6 110,42 116,26 150,26 158,26 164,12 170,38 176,26 200,26"/></svg></div></div>
+  </section>
+  <div class="gq${ans && !ok ? ' shake' : ''}">
+    <span class="case">🩺 ${z.m === 'lvl' ? 'Case' : 'Today\'s case'} ${z.i + 1} · ${S.en}</span>
+    <div class="stem">${esc(q.q)}</div>
+    ${q.qa ? `<button class="link" id="tr" style="align-self:flex-start;font-size:13px">${z.ar ? 'Hide Arabic' : 'عربي'}</button>${z.ar ? `<div class="ar sub" style="text-align:right">(${esc(q.qa)})</div>` : ''}` : ''}
+    ${q.o.map((o, k) => `<button class="gopt${ans ? (k === q.a ? ' ok' : k === z.picked ? ' no' : '') : ''}" data-k="${k}" ${ans ? 'disabled' : ''}><b>${L[k]}.</b> ${esc(o)}${ans && k === q.a ? ' ✓' : ans && k === z.picked ? ' ✗' : ''}</button>`).join('')}
+    ${ans ? `<div class="gx"><b>${ok ? '✅ ' + (f ? 'أحسنتِ! المريض تحسّن' : 'أحسنت! المريض تحسّن') : '🚨 ' + 'المريض تعب شوي، الإجابة الصح ' + L[q.a]}</b><br>${esc(q.x)}${q.xa ? `<br><span class="ar sub" style="display:block;text-align:right">(${esc(q.xa)})</span>` : ''}</div>
+    <button class="btn" id="nx" style="background:#0f766e">${z.hearts === 0 ? '🚨 Code Blue · See result' : z.i + 1 < total ? 'Next patient ›' : 'See my result 🏁'}</button>` : ''}
+  </div>`;
+  document.getElementById('bk').onclick = () => { if (z.res.length && !confirm('Leave the game? (تبي تطلع من اللعبة؟)')) return; game = null; go('home'); };
+  document.getElementById('mute').onclick = () => { P().mute = !P().mute; saveUser(true); gameView(); };
+  const tr = document.getElementById('tr'); if (tr) tr.onclick = () => { z.ar = !z.ar; gameView(); };
+  app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+    z.picked = +b.dataset.k; const good = z.picked === q.a;
+    z.res.push({ s: q.s, ok: good });
+    if (good) sfx('ok'); else { sfx('no'); z.hearts--; }
+    gameView(); document.getElementById('nx')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+  const nx = document.getElementById('nx'); if (nx) nx.onclick = () => {
+    z.mood = Math.max(0, Math.min(4, z.mood + (z.picked === q.a ? 1 : -1)));
+    if (z.hearts === 0 || z.i + 1 >= total) return finishGame();
+    z.i++; z.picked = null; z.ar = false; sfx('beep'); gameView(); scrollTo(0, 0);
+  };
+}
+function finishGame() {
+  const z = game, sc = z.res.filter(r => r.ok).length, pr = P();
+  if (z.m === 'lvl') {
+    const per = SEC.map((_, s) => { const r = z.res.filter(x => x.s === s); return r.length ? Math.round(r.filter(x => x.ok).length / r.length * 100) : null; });
+    pr.lvl = { d: today(), sc, of: z.qs.length, per };
+  } else {
+    const dc = dcState(), y = dayKey(new Date(Date.now() - 864e5));
+    pr.dc = { d: today(), sc, of: z.qs.length, n: dc.d === y ? (dc.n || 0) + 1 : dc.d === today() ? dc.n || 1 : 1 };
+    const lb = pr.lb || { mode: 'name' }; z.ms = Math.max(3000, Math.min(3600000, Date.now() - z.t0));
+    z.sent = db.from('daily_scores').insert({ d: today(), score: sc, of: z.qs.length, ms: z.ms, hidden: lb.mode === 'hide', alias: lb.mode === 'custom' && lb.alias ? lb.alias.slice(0, 20) : null }).then(() => {}, () => {});
+  }
+  saveUser(); sfx('win');
+  view = { name: 'gameres' }; render(); scrollTo(0, 0);
+}
+function gameResView() {
+  const z = game; if (!z) return go('home');
+  const sc = z.res.filter(r => r.ok).length, of = z.qs.length, pct = Math.round(sc / of * 100), f = F(), lvl = z.m === 'lvl';
+  const rank = pct >= 80 ? ['🏅', 'Charge Nurse', 'رئيس تمريض'] : pct >= 60 ? ['👩‍⚕️', 'Staff Nurse', 'ممرض متمكن'] : pct >= 40 ? ['🩺', 'Intern Nurse', 'ممرض امتياز'] : ['📚', 'Nursing Student', 'طالب تمريض'];
+  const per = SEC.map((_, s) => { const r = z.res.filter(x => x.s === s); return r.length ? r.filter(x => x.ok).length / r.length : null; });
+  const stars = v => v === null ? '<span class="ar" style="opacity:.8">ما وصلت له</span>' : '⭐'.repeat(v >= .99 ? 3 : v >= .5 ? 2 : v > 0 ? 1 : 0) + '☆'.repeat(3 - (v >= .99 ? 3 : v >= .5 ? 2 : v > 0 ? 1 : 0));
+  const weak = per.map((v, s) => ({ v, s })).filter(x => x.v !== null).sort((a, b) => a.v - b.v || SEC[b.s].w - SEC[a.s].w)[0];
+  const st = dcState().n || 1, died = z.hearts === 0;
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="gres">
+    <span style="font-size:13px;font-weight:800;opacity:.9">${lvl ? '🏥 SNLE Practice · Level test' : '🚑 Daily Challenge · ' + fmtD(today())}</span>
+    ${died ? `<span class="ar" style="font-weight:800">🚨 Code Blue! خلصت القلوب، بس ولا يهمك</span>` : ''}
+    <span style="font-size:52px">${lvl ? rank[0] : sc === of ? '🏆' : '💪'}</span>
+    <span class="big">${sc} / ${of}</span>
+    ${lvl ? `<b style="font-size:20px">${rank[1]} <span class="ar" style="font-size:14px">(${rank[2]})</span></b>` : `<b>${st > 1 ? '🔥 ' + st + ' days in a row' : '🔥 Streak started'} <span class="ar" style="font-size:13px">(${st > 1 ? st + ' أيام ورا بعض' : 'بدأ الستريك'})</span></b>`}
+    ${lvl ? SEC.map((S, s) => `<div class="srow"><span>${S.e} ${S.en.replace('Nursing ', '').replace(' Nursing', '').replace(' & Leadership', '')}</span><span>${stars(per[s])}</span></div>`).join('') : ''}
+  </div>
+  ${lvl && weak ? `<div class="item"><span>🎯</span><p class="ar" style="text-align:right">${f ? 'ركّزي' : 'ركّز'} على <b>${SEC[weak.s].en}</b>، ${f ? 'ابدئي' : 'ابدأ'} منه في أقسام الاختبار.</p></div>
+  <button class="btn" id="weak" style="background:${SEC[weak.s].c}">Start ${SEC[weak.s].e} ${SEC[weak.s].en} ›</button>` : ''}
+  ${!lvl ? `<h2>🏆 Today's top 10 <span class="ar sub">(أوائل اليوم)</span></h2><div class="list" id="board"><p class="note">Loading… <span class="ar">(جاري التحميل)</span></p></div>` : ''}
+  ${!lvl ? `<p class="ar" style="text-align:center;font-weight:700">مرضى جدد يوصلون بكرة 🚑 ${f ? 'لا تنسين' : 'لا تنسى'} ترجع!</p>` : ''}
+  <button class="ghost" id="share" style="min-height:50px">📤 Share my result <span class="ar">(${f ? 'شاركي' : 'شارك'} نتيجتك)</span></button>
+  ${lvl ? `<button class="ghost" id="again" style="min-height:50px">🔄 Try again <span class="ar">(أسئلة جديدة)</span></button>` : ''}
+  <button class="btn" id="home2">Go to home <span class="ar">(الرئيسية)</span></button>`;
+  const url = location.origin + location.pathname;
+  const txt = lvl ? `جربت اختبار المستوى في موقع تجميعات SNLE وطلعت ${rank[1]} ${rank[0]} (${sc}/${of})، جرب وشوف مستواك 👇\n${url}` : `خلصت تحدي اليوم في موقع تجميعات SNLE: ${sc}/${of} 🔥${st}\n${url}`;
+  document.getElementById('share').onclick = async () => { try { if (navigator.share) await navigator.share({ text: txt }); else { await navigator.clipboard.writeText(txt); toast('✓ انسخ، الصقه وين ما تبي'); } } catch (e) {} };
+  document.getElementById('bk').onclick = document.getElementById('home2').onclick = () => { game = null; go('home'); };
+  const a = document.getElementById('again'); if (a) a.onclick = () => startGame('lvl');
+  const w = document.getElementById('weak'); if (w) w.onclick = () => { game = null; go('section', { s: weak.s }); };
+  if (!lvl) loadBoard();
+}
+async function loadBoard() {
+  const el = document.getElementById('board'); if (!el) return;
+  try {
+    if (game && game.sent) await game.sent;
+    const { data, error } = await db.rpc('daily_board', { day: today() });
+    if (error) throw error;
+    const t = ms => { const sec = Math.round(ms / 1000); return sec >= 60 ? Math.floor(sec / 60) + 'm ' + (sec % 60) + 's' : sec + 's'; };
+    const md = r => r === 1 ? '🥇' : r === 2 ? '🥈' : r === 3 ? '🥉' : '#' + r;
+    el.innerHTML = (data || []).length ? data.map(r => `<div class="item" style="${r.me ? 'border-color:#0f766e;background:#ccfbf1;color:#134e4a' : ''};align-items:center"><span style="min-width:34px;font-weight:800;text-align:center">${md(r.rank)}</span><p style="display:flex;justify-content:space-between;gap:8px"><span>${esc(r.name)}${r.me ? ' <span class="ar">(أنت)</span>' : ''}</span><span>${r.score}/${r.of} · ⏱ ${t(r.ms)}</span></p></div>`).join('') + `<p class="note">${data[0].players} played today <span class="ar">(لعبوا اليوم) · الترتيب بالأكثر صح ثم الأسرع</span></p>` : '<p class="note ar">أنت أول واحد اليوم! 🎉</p>';
+  } catch (e) { el.innerHTML = '<p class="note ar">ما قدرنا نجيب الترتيب الحين.</p>'; }
+}
+function dailyIntro() {
+  const pr = P(), lb = pr.lb || { mode: 'name' }, f = F(), nmv = esc(nm());
+  const opt = (m, e, en, ar) => `<button class="gopt" data-lb="${m}" aria-pressed="${lb.mode === m}" style="${lb.mode === m ? 'border-color:#0f766e;background:#ccfbf1;color:#134e4a' : ''}">${e} <b>${en}</b> <span class="ar sub">${ar}</span></button>`;
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:linear-gradient(135deg,#0f766e,#14b8a6)"><span style="font-size:30px">🚑</span><b>Daily Challenge</b><span class="ar" style="font-size:13px;text-align:left">(3 حالات جديدة اليوم، نفسها لكل الناس. الأكثر صح والأسرع يطلع في أوائل اليوم 🏆)</span></div>
+  <h2>Your name on the board <span class="ar sub">(اسمك في لوحة الأوائل)</span></h2>
+  <div class="list">
+    ${opt('name', '👤', 'Show my name', `(${nmv})`)}
+    ${opt('custom', '✏️', 'Use a nickname', '(اسم ثاني تختاره)')}
+    ${lb.mode === 'custom' ? `<input id="alias" maxlength="20" value="${esc(lb.alias || '')}" placeholder="Nickname (اسمك المستعار)" style="min-height:48px;border-radius:14px;border:2px solid var(--line);padding:0 14px;font-size:16px;background:var(--bg);color:var(--ink)">` : ''}
+    ${opt('hide', '🕶️', 'Hide my name', '(يطلع Anonymous nurse)')}
+  </div>
+  <p class="note ar">لوحة الأوائل تطلع بس بعد ما ${f ? 'تخلصين' : 'تخلص'} التحدي. ولك محاولة وحدة في اليوم.</p>
+  <button class="btn" id="go" style="background:#0f766e">Start · ⏱ the clock starts <span class="ar">(ابدأ)</span></button>`;
+  document.getElementById('bk').onclick = () => go('home');
+  const al = document.getElementById('alias');
+  const keep = () => { if (al) lb.alias = al.value.trim(); pr.lb = lb; };
+  app.querySelectorAll('[data-lb]').forEach(b => b.onclick = () => { keep(); lb.mode = b.dataset.lb; pr.lb = lb; dailyIntro(); });
+  document.getElementById('go').onclick = () => { keep(); if (lb.mode === 'custom' && !lb.alias) { al.focus(); return; } saveUser(true); startGame('daily'); };
 }
 
 function sectionsView() {
