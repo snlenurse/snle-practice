@@ -1,0 +1,40 @@
+7774	D
+7776	F2	A	0	The doctor orders a sputum culture. How should it be collected?	First morning specimen from a deep cough, before eating;;Collect 30 mL of saliva;;Spit secretions from the throat;;Collect at night and leave it until morning	An early morning deep-cough sample contains secretions from the lungs, not saliva, and is sent promptly.	عينة البلغم: الصبح من كحة عميقة.	الطبيب طلب مزرعة بلغم. كيف تنجمع؟
+7778	D
+7780	D
+7781	D
+7782	A2	A	0	A patient with a UTI has frequent urination. What is the best advice?	-	Drinking 2-3 liters of water a day flushes bacteria out of the urinary tract.	التهاب البول: يشرب 2-3 لتر ماء.	مريض التهاب بولي ويتبول كثير. وش أفضل نصيحة؟
+7783	A2	B	0	A dialysis patient's AV fistula is not working (no thrill or bruit). What is the first action?	Auscultate the fistula again later;;Notify the physician;;Monitor vital signs only;;Start dialysis through the fistula anyway	A clotted fistula needs urgent treatment to save it, so the physician is notified right away.	الناسور ما يشتغل: نبلغ الطبيب.	مريض غسيل كلى جا جلسته والناسور الشرياني الوريدي ما يشتغل. وش أول إجراء؟
+7785	A2	A	1	What is an appropriate nursing action for a patient with Addison's disease?	Provide a calm environment;;Strict bed rest;;Keep all daily activities unchanged;;Restrict salt intake	Stress can trigger an adrenal crisis, so a calm, low-stress environment is important.	أديسون: بيئة هادئة لتجنب التوتر.	وش التصرف المناسب لمريض أديسون؟
+7787	X
+7788	X
+7789	A2	A	0	What advice helps prevent recurrent urinary tract infections?	Drink 2-3 liters of water daily;;Wipe from back to front;;Hold urine as long as possible;;Wear tight synthetic underwear	High fluid intake flushes bacteria; wiping front to back and voiding often also help.	تكرار الالتهاب البولي: شرب ماء كثير.	وش النصيحة لمنع تكرار التهاب المسالك البولية؟
+7790	F2	B	0	Which is NOT a sign of early fluid volume deficit?	-	In dehydration the pulse rises to compensate; it does not fall.	نقص السوائل: النبض يزيد مو ينقص.	أي علامة مو من علامات نقص السوائل المبكرة؟
+7791	D
+7793	D
+7794	D
+7801	D
+7802	F5	C	0	Which breath sound is high-pitched?	-	Wheezes are high-pitched musical sounds from narrowed airways. Rhonchi are low-pitched.	الصفير: صوت حاد.	أي صوت تنفس حاد (عالي النبرة)؟
+7807	F5	B	0	What is used to test the corneal reflex?	Sterile gloves;;A wisp of sterile cotton;;A cotton-tipped stick;;A tongue depressor	A wisp of cotton lightly touched to the cornea should make the patient blink.	منعكس القرنية: خصلة قطن.	وش نستخدم لفحص منعكس القرنية؟
+7808	D
+7809	A2	D	0	A 57-year-old woman has pain in the bones of her toes and foot with knee swelling. What is most likely?	-	Gout typically affects the big toe and foot joints first, with painful swelling from urate crystals.	ألم أصابع القدم وتورم = النقرس.	امرأة عمرها 57 تشكو ألم بعظام أصابع القدم وتورم بالركب. وش الأرجح؟
+7810	A0	D	0	Which are modifiable risk factors for coronary artery disease?	-	Smoking and high cholesterol can be changed through lifestyle and treatment; age, gender, and family history cannot.	قابلة للتعديل: التدخين والكوليسترول.	أي عوامل خطر لمرض الشريان التاجي قابلة للتعديل؟
+7811	D
+7816	D
+7817	A3	B	0	An agitated man with schizophrenia tried to kill his wife. Which behavior indicates active schizophrenia?	Blunted affect;;Hallucinations;;Poor speech;;Social withdrawal	Hallucinations are a positive symptom of active psychosis and may command violence.	الهلاوس = فصام نشط.	رجل مصاب بالفصام حاول يقتل زوجته. أي سلوك يدل على فصام نشط؟
+7820	A2	B	0	Which is a classic sign of adrenal insufficiency?	Hypertension;;Hyponatremia;;Hypernatremia;;Weight gain	Lack of aldosterone causes sodium loss (hyponatremia), with hyperkalemia and low BP.	قصور الكظر: نقص الصوديوم.	وش من العلامات الكلاسيكية لقصور الغدة الكظرية؟
+7824	D
+7825	A2	B	1	What health teaching helps prevent or reduce sinusitis?	Increase carbohydrate intake;;Increase fluid intake;;Never travel by airplane;;Avoid all exercise	Good hydration thins mucus so the sinuses drain; humidified air and treating allergies also help.	التهاب الجيوب: سوائل كثيرة.	وش التثقيف الصحي اللي يقلل التهاب الجيوب الأنفية؟
+7826	D
+7827	X
+7828	D
+7830	A2	C	0	Multiple myeloma is a neoplastic proliferation of which cells?	-	Multiple myeloma is a cancer of plasma cells in the bone marrow.	الورم النقوي المتعدد: خلايا البلازما.	الورم النقوي المتعدد هو تكاثر سرطاني لأي خلايا؟
+7833	F6	C	0	A physician not involved in a patient's care reviews the patient's record. What should the nurse do?	Do nothing, it is normal;;Call the patient to explain;;Inform the nurse supervisor;;Ask the physician to sign the chart	Accessing records without a care role breaches confidentiality, so it is reported to the nurse supervisor.	دخول غير مبرر للملف: نبلغ المشرفة.	طبيب جا القسم واطلع على ملف مريض، والممرضة لقته مو مسؤول عنه. وش تسوي؟
+7834	F2	D	1	The physician orders D5W at 100 mL/hr. What type of solution is this in the bag?	-	D5W is isotonic in the bag; once the dextrose is metabolized, it acts as a hypotonic solution in the body.	D5W متساوي التوتر بالكيس.	الطبيب طلب محلول D5W بسرعة 100 مل/ساعة. وش نوعه؟
+7838	A0	A	0	Radon exposure mainly causes which cancer?	-	Radon is a radioactive gas that, when inhaled, is a leading cause of lung cancer after smoking.	الرادون: سرطان الرئة.	التعرض لغاز الرادون يسبب أي سرطان؟
+7839	D
+7840	D
+7841	L1	B	0	Staff are not aware of a new MOH health education program and lack the skills to run it. What should the authority do?	Assign a patient advocate;;Conduct a gap analysis;;Conduct a SWOT analysis;;Cancel the program	A gap analysis compares current knowledge and skills with what is needed, guiding training.	الفرق بين الواقع والمطلوب = تحليل الفجوة.	وزارة الصحة تطور برنامج تثقيف والموظفين ما يعرفون عنه وما عندهم مهارات. وش تسوي الجهة؟
+7842	X
+7843	D
+7844	F2	B	0	What is the most important action to prevent a transfusion reaction?	-	Correct labeling and patient identification prevent giving incompatible blood, the main cause of serious reactions.	منع تفاعل الدم: التحقق من المريض والملصق.	وش أهم إجراء لمنع تفاعل نقل الدم؟

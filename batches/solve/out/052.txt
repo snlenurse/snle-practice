@@ -1,0 +1,40 @@
+7847	D
+7850	D
+7851	D
+7852	D
+7859	A2	A	0	Why might an acid-ash diet (one that acidifies the urine) be recommended?	To prevent certain kidney stones and urinary infections;;To prevent urinary retention;;To increase urine output;;To lower blood pressure	Acidic urine helps prevent calcium phosphate stones and slows bacterial growth.	البول الحمضي: يمنع بعض حصوات الكلى.	ليش ينصح بغذاء يزيد حموضة البول؟
+7862	X
+7863	A0	B	1	A healthy immigrant from Southeast Asia has a 6 mm Mantoux reaction at 72 hours, no symptoms, and a clear chest X-ray. What should be suspected?	-	For a healthy person, a 6 mm induration is below the positive cutoff; in people from countries using BCG, small reactions often reflect past BCG vaccination.	6 ملم بدون أعراض: غالبًا تطعيم BCG سابق.	مهاجر من جنوب شرق آسيا، سليم وبدون أعراض، نتيجة المانتو 6 ملم والأشعة سليمة. وش نشتبه؟
+7865	D
+7866	F4	D	0	A patient with conjunctivitis is prescribed prednisolone eye drops. Which advice is most important?	-	Drops go into the lower conjunctival sac, not onto the cornea; pressing the inner corner afterward limits absorption.	قطرة العين: في الكيس الملتحمي السفلي.	مريضة التهاب ملتحمة انوصف لها قطرة بريدنيزولون. وش أهم نصيحة؟
+7868	A0	A	0	A 40-year-old woman has chlamydia with no signs or symptoms. Which stage is this?	Subclinical stage;;Clinical stage;;Susceptibility stage;;Recovery stage	Infection present without symptoms is the subclinical stage.	عدوى بدون أعراض = مرحلة تحت سريرية.	امرأة عمرها 40 مصابة بالكلاميديا وما عندها أعراض. أي مرحلة؟
+7870	F2	B	0	A patient cannot sleep because of hospital noise despite reassurance. What does the nurse recommend first?	-	A small warm milk drink at bedtime is a simple non-drug sleep aid; large meals and exercise close to bedtime disturb sleep.	النوم: كوب حليب دافي قبل النوم.	مريض يقول ما يقدر ينام بالمستشفى بسبب الإزعاج. وش تقترح الممرضة؟
+7871	D
+7873	A2	A	0	A nurse gathers medicine, social service, clergy, and nutrition to care for a terminally ill patient. Which type of care is this?	-	An interdisciplinary team focused on comfort and quality of life for terminal illness provides palliative care.	مرض نهائي + فريق متعدد = رعاية تلطيفية.	ممرضة جمعت فريق من الطب والخدمة الاجتماعية ورجل الدين والتغذية لمريض بمرحلة نهائية. وش نوع الرعاية؟
+7876	D
+7878	D
+7879	D
+7880	X
+7881	X
+7883	D
+7884	F0	B	0	A patient has cognitive impairment. Which part of the brain is affected?	Cerebellum;;Cerebrum;;Medulla;;Pons	The cerebrum (cerebral cortex) controls thinking, memory, and judgment.	الإدراك: المخ (Cerebrum).	مريض عنده ضعف إدراكي. أي جزء من الدماغ متأثر؟
+7885	D
+7886	F5	B	0	A patient is 183 cm tall and weighs 63.5 kg (BMI 19). How is the weight classified?	-	A BMI of 18.5-24.9 is normal.	مؤشر 19 = طبيعي.	مريض طوله 183 ووزنه 63.5 (مؤشر الكتلة 19). كيف يصنف وزنه؟
+7890	A2	C	0	A COPD patient has frequent dyspnea. Which exercise best helps control breathing?	Lower side rib breathing;;Segmental breathing;;Pursed-lip breathing;;Rapid shallow breathing	Pursed-lip breathing keeps airways open longer, improves CO2 removal, and slows breathing.	COPD: التنفس بالشفاه المزمومة.	مريض COPD عنده ضيق نفس متكرر. أي تمرين يساعده يتحكم بتنفسه؟
+7891	D
+7892	A2	C	1	A patient's blood pressure is 135/73 mmHg. How is it classified (ACC/AHA 2017)?	-	A systolic of 130-139 is stage 1 hypertension under ACC/AHA 2017; older JNC 7 called it prehypertension.	135 انقباضي = المرحلة الأولى (حسب 2017).	ضغط المريض 135/73. كيف يصنف؟
+7897	A2	B	0	A barrel chest is found in which condition?	Lung abscess;;Emphysema;;Cor pulmonale;;Pneumonia	Trapped air in emphysema enlarges the chest's front-to-back diameter, giving a barrel shape.	الصدر البرميلي = انتفاخ الرئة.	الصدر البرميلي يظهر في أي حالة؟
+7899	D
+7901	A2	C	0	Which is a classic sign of primary adrenal insufficiency (Addison's disease)?	Hypernatremia;;Hypertension;;Hyperpigmentation of the skin;;Weight gain	High ACTH in Addison's disease stimulates melanocytes, darkening the skin.	أديسون: اسمرار الجلد.	وش العلامة الكلاسيكية لقصور الغدة الكظرية الأولي (أديسون)؟
+7904	D
+7905	D
+7907	F6	B	0	A home health nurse checks an elderly patient's home for hazards. Which ethical principle is this?	-	Preventing harm by removing hazards is nonmaleficence.	منع الضرر = عدم الإيذاء.	ممرضة رعاية منزلية تفحص بيت مريض مسن من أي مخاطر. أي مبدأ أخلاقي؟
+7909	X
+7911	X
+7912	F2	B	0	Which IV fluid is hypertonic?	33% NaCl;;5% NaCl;;Ringer's lactate;;Ringer's solution	Saline solutions above 0.9% (such as 3% or 5% NaCl) are hypertonic. Ringer's solutions are isotonic.	5% ملح = عالي التوتر.	أي محلول وريدي يعتبر عالي التوتر؟
+7913	X
+7914	D
+7915	X
+7916	A3	B	0	A nurse finds a patient crying, and he does not answer when asked why. What should she do?	Leave the room for privacy;;Sit with him quietly;;Tell him not to cry;;Call his family	Silent presence shows support and lets the patient talk when ready.	المريض يبكي: نجلس معه بصمت.	ممرضة دخلت لقت المريض يبكي، وسألته ليش وما رد. وش تسوي؟
+7917	X
+7918	D
