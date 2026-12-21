@@ -413,6 +413,7 @@ function render() {
   if (v === 'sections') return sectionsView();
   if (v === 'game') return gameView();
   if (v === 'dintro') return dailyIntro();
+  if (v === 'dboard') return dboardView();
   if (v === 'gameres') return gameResView();
   if (v === 'about') return aboutView();
   if (v === 'rep') return repView();
@@ -499,17 +500,17 @@ function homeView() {
   ${(() => { const ip = pr.inprog, k = ip ? Object.keys(ip.ans || {}).length : 0; if (!k) return ''; const R = ip.s === 'r'; if (R ? ip.t >= REPT : !SEC[ip.s] || ip.t >= TESTS[ip.s]) return ''; const S = R ? { c: '#a16207', e: '⭐', en: 'Most Repeated' } : SEC[ip.s]; return `<button class="btn" id="resume" style="background:${S.c}">▶ Continue ${S.e} ${S.en} · Test ${ip.t + 1} (${k}/${PER}) <span class="ar">(${f ? 'كمّلي' : 'كمّل'} من حيث ${f ? 'وقفتي' : 'وقفت'})</span></button>`; })()}
   <button class="row" id="about" style="background:#0f766e;color:#fff"><span style="flex:none;width:58px;height:58px;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;padding:4px"><img src="img/scfhs.jpg" alt="SCFHS logo" style="width:100%;height:auto"></span><span style="flex:1"><b>About the SNLE</b><span class="ar" style="color:#ccfbf1">(عن اختبار الهيئة: شكله، درجاته، التسجيل فيه، وكيف تستفيد من الموقع)</span></span>›</button>
   ${gameCardHTML()}
-  <button class="row" id="srch" style="background:#f3f4f6"><span class="e">🔍</span><span style="flex:1"><b>Search questions</b><span class="ar" style="color:#374151">(دوّر على أي سؤال أو موضوع وشوف إجابته)</span></span>›</button>
-  ${installHTML()}
   <button class="row" id="secs" style="background:linear-gradient(135deg,#1D4ED8,#C2410C 45%,#BE185D 75%,#15803D);color:#fff;align-items:flex-start"><span class="e">📚</span><span style="flex:1;display:flex;flex-direction:column;gap:6px"><b>Exam Sections <span style="font-size:13px;font-weight:700;opacity:.9">· 4 sections</span></b><span class="ar" style="color:#fff">(مراجعة شاملة لأقسام الاختبار الأربعة، ابدأ بأي قسم تبيه)</span>
   <span style="display:flex;flex-wrap:wrap;gap:6px">${SEC.map((S, i) => `<span style="background:rgba(255,255,255,.22);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">${S.e} ${S.en.replace('Nursing ', '').replace(' Nursing', '').replace(' & Leadership', '')} ${S.w}%${i === 1 ? ' 🔥' : ''}</span>`).join('')}</span>
   <span class="ar" style="font-size:12px;color:#fff">🔥 Adult هو الأكثر أسئلة في الاختبار</span></span>›</button>
+  <button class="row" id="rep" style="background:#fef9c3"><span class="e">⭐</span><span style="flex:1"><b>Most Repeated</b><span class="ar" style="color:#713f12">(الأسئلة اللي تتكرر كثير في الاختبار)</span><span class="sub" style="font-size:12px;font-weight:700">${Object.keys(U.done.r || {}).length} / ${REPT} tests</span></span>›</button>
   <button class="row" id="day" style="background:#ffe4e6"><span class="e">📅</span><span style="flex:1"><b>Daily Compilations</b><span class="ar" style="color:#881337">(التجميعات اليومية حسب التاريخ، تتحدث كل أسبوع)</span></span>›</button>
   <button class="row" id="sim" style="background:#ede9fe"><span class="e">⏱️</span><span style="flex:1"><b>SNLE Simulation</b><span class="ar" style="color:#4c1d95">(محاكاة الاختبار: 200 سؤال، أو تجربة سريعة 20 سؤال تختبر فيها نفسك)</span></span>›</button>
   ${IMGQ.length ? `<button class="row" id="img" style="background:#e0f2fe"><span class="e">🖼️</span><span style="flex:1"><b>Exam Images · ${IMGQ.length}</b><span class="ar" style="color:#0c4a6e">(أهم الصور اللي تتكرر في الاختبار، مع أسئلتها والشرح)</span></span>›</button>` : ''}
-  <button class="row" id="rep" style="background:#fef9c3"><span class="e">⭐</span><span style="flex:1"><b>Most Repeated</b><span class="ar" style="color:#713f12">(الأسئلة اللي تتكرر كثير في الاختبار)</span><span class="sub" style="font-size:12px;font-weight:700">${Object.keys(U.done.r || {}).length} / ${REPT} tests</span></span>›</button>
   <button class="row" id="sav" style="background:#dcfce7"><span class="e">🔖</span><span style="flex:1"><b>Saved Questions · ${U.saved.length}</b><span class="ar" style="color:#14532d">(الأسئلة اللي حفظتها من كل الأقسام)</span></span>›</button>
   <button class="row" id="sug" style="background:#fae8ff"><span class="e">💬</span><span style="flex:1"><b>Suggestions</b><span class="ar" style="color:#701a75">(عندك فكرة أو ملاحظة للموقع؟ اكتبها هنا)</span></span>›</button>
+  <button class="row" id="srch" style="background:#f3f4f6"><span class="e">🔍</span><span style="flex:1"><b>Search questions</b><span class="ar" style="color:#374151">(دوّر على أي سؤال أو موضوع وشوف إجابته)</span></span>›</button>
+  ${installHTML()}
   <div class="motive" style="font-size:18px">I will pass my exams ✨</div>
   <h2>Sources <span class="ar sub">(المصادر)</span></h2>
   <div class="src">${SOURCES.map(x => x.u ? `<a href="${esc(x.u)}" target="_blank" rel="noopener"><span>📚</span><span style="flex:1">${esc(x.n)}<br><span class="ar sub" style="font-weight:400">${esc(x.d)}</span></span>↗</a>` : `<div><span>📚</span><span style="flex:1">${esc(x.n)}<br><span class="ar sub" style="font-weight:400">${esc(x.d)}</span></span></div>`).join('')}</div>
@@ -524,6 +525,7 @@ function homeView() {
   document.getElementById('gar').onclick = () => go('garden');
   document.getElementById('day').onclick = () => go('daily');
   document.getElementById('sim').onclick = () => go('simintro');
+  const gd = document.getElementById('gdone'); if (gd) gd.onclick = () => go('dboard');
   const gc = document.getElementById('gcard'); if (gc) gc.onclick = () => gc.dataset.m === 'daily' ? go('dintro') : startGame('lvl');
   const rs = document.getElementById('resume'); if (rs) rs.onclick = () => { const ip = pr.inprog; if (ip.s === 'r') return startRep(ip.t); startQuiz({ kind: 'test', s: ip.s, t: ip.t, qs: SECQ[ip.s].slice(ip.t * PER, ip.t * PER + PER), title: `${SEC[ip.s].en} · Test ${ip.t + 1}` }); };
   document.getElementById('rep').onclick = () => go('rep');
@@ -558,7 +560,8 @@ function gameCardHTML() {
   if (!pr.lvl) return `<button class="row" id="gcard" data-m="lvl" style="background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff"><span class="e">🏥</span><span style="flex:1"><b>Test yourself ⚡ 10 questions</b><span class="ar" style="color:#ccfbf1">(اختبر مستواك بلعبة سريعة: مرضى في المستشفى، وأنت الممرض المسؤول 👩‍⚕️)</span></span>›</button>`;
   const dc = dcState(), done = dc.d === gday(), st = dc.n && (dc.d === gday() || dc.d === gday(-1)) ? dc.n : 0;
   if (done) { const left = Math.max(1, 24 - +new Date().toLocaleString('en-US', { timeZone: 'Asia/Riyadh', hour: 'numeric', hourCycle: 'h23' }));
-    return `<div class="row" style="background:#ccfbf1;color:#134e4a"><span class="e">✅</span><span style="flex:1"><b>Daily Challenge done · ${dc.sc}/${dc.of} ${st > 1 ? '🔥' + st : ''}</b><span class="ar">(خلصت تحدي اليوم! المرضى الجدد يوصلون بعد ${left} ساعة تقريبًا)</span></span></div>`; }
+    const hrs = left === 1 ? 'ساعة' : left === 2 ? 'ساعتين' : left <= 10 ? left + ' ساعات' : left + ' ساعة';
+    return `<button class="row" id="gdone" style="background:#334155;color:#e2e8f0;opacity:.92"><span class="e" style="filter:grayscale(.4)">✅</span><span style="flex:1"><b>Daily Challenge done · ${dc.sc}/${dc.of} ${st > 1 ? '🔥' + st : ''}</b><span class="ar" style="color:#cbd5e1">(${F() ? 'خلّصتي' : 'خلّصت'} تحدي اليوم 👏 المرضى الجدد يوصلون بعد ${hrs} تقريبًا · ${F() ? 'اضغطي وشوفي' : 'اضغط وشوف'} ترتيبك)</span></span><span style="font-size:13px;font-weight:800">🏆</span></button>`; }
   return `<button class="row" id="gcard" data-m="daily" style="background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff"><span class="e">🚑</span><span style="flex:1"><b>Daily Challenge · 3 patients ${st ? '🔥' + st : ''}</b><span class="ar" style="color:#ccfbf1">(تحدي اليوم: 3 حالات جديدة كل يوم، ${st ? 'لا تقطع الستريك!' : 'ابدأ الستريك'})</span></span>›</button>`;
 }
 function startGame(m) {
@@ -677,6 +680,15 @@ async function loadBoard() {
     el.innerHTML = (data || []).length ? data.map(r => `<div class="item" style="${r.me ? 'border-color:#0f766e;background:#ccfbf1;color:#134e4a' : ''};align-items:center"><span style="min-width:34px;font-weight:800;text-align:center">${md(r.rank)}</span><p style="display:flex;justify-content:space-between;gap:8px"><span>${esc(r.name)}${r.me ? ' <span class="ar">(أنت)</span>' : ''}</span><span>${r.score}/${r.of} · ⏱ ${t(r.ms)}</span></p></div>`).join('') + `<p class="note">${data[0].players} played today <span class="ar">(لعبوا اليوم) · الترتيب بالأكثر صح ثم الأسرع</span></p>` : '<p class="note ar">أنت أول واحد اليوم! 🎉</p>';
   } catch (e) { el.innerHTML = '<p class="note ar">ما قدرنا نجيب الترتيب الحين.</p>'; }
 }
+function dboardView() {
+  const dc = dcState(), st = dc.n || 1;
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="gres"><span style="font-size:13px;font-weight:800;opacity:.9">🚑 Daily Challenge · ${fmtD(gday())}</span><span class="big">${dc.sc} / ${dc.of}</span><b>🔥 ${st} <span class="ar" style="font-size:13px">(${st === 1 ? 'يوم' : st === 2 ? 'يومين ورا بعض' : st + ' أيام ورا بعض'})</span></b></div>
+  <h2>🏆 Today's top 10 <span class="ar sub">(أوائل اليوم)</span></h2><div class="list" id="board"><p class="note">Loading… <span class="ar">(جاري التحميل)</span></p></div>
+  <p class="ar" style="text-align:center;font-weight:700">التحدي الجاي يفتح الساعة 12 بالليل 🚑</p>`;
+  document.getElementById('bk').onclick = () => go('home');
+  game = null; loadBoard();
+}
 function dailyIntro() {
   const pr = P(), lb = pr.lb || { mode: 'name' }, f = F(), nmv = esc(nm());
   const opt = (m, e, en, ar) => `<button class="gopt" data-lb="${m}" aria-pressed="${lb.mode === m}" style="${lb.mode === m ? 'border-color:#0f766e;background:#ccfbf1;color:#134e4a' : ''}">${e} <b>${en}</b> <span class="ar sub">${ar}</span></button>`;
@@ -690,7 +702,8 @@ function dailyIntro() {
     ${opt('hide', '🕶️', 'Hide my name', '(يطلع Anonymous nurse)')}
   </div>
   <p class="note ar">لوحة الأوائل تطلع بس بعد ما ${f ? 'تخلصين' : 'تخلص'} التحدي. ولك محاولة وحدة في اليوم.</p>
-  <button class="btn" id="go" style="background:#0f766e">Start · ⏱ the clock starts <span class="ar">(ابدأ)</span></button>`;
+  <button class="btn" id="go" style="background:#0f766e">Start · ⏱ the clock starts <span class="ar">(ابدأ)</span></button>
+  <p class="note ar">🔊 ${F() ? 'شغّلي' : 'شغّل'} الصوت لتجربة أحلى</p>`;
   document.getElementById('bk').onclick = () => go('home');
   const al = document.getElementById('alias');
   const keep = () => { if (al) lb.alias = al.value.trim(); pr.lb = lb; };
