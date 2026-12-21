@@ -514,8 +514,8 @@ function homeView() {
   <div class="motive" style="font-size:18px">I will pass my exams ✨</div>
   <h2>Sources <span class="ar sub">(المصادر)</span></h2>
   <div class="src">${SOURCES.map(x => x.u ? `<a href="${esc(x.u)}" target="_blank" rel="noopener"><span>📚</span><span style="flex:1">${esc(x.n)}<br><span class="ar sub" style="font-weight:400">${esc(x.d)}</span></span>↗</a>` : `<div><span>📚</span><span style="flex:1">${esc(x.n)}<br><span class="ar sub" style="font-weight:400">${esc(x.d)}</span></span></div>`).join('')}</div>
-  <p class="note ar">الشرح مكتوب بصياغة خاصة للموقع، وما هو منقول من الكتب.</p>
-  <p class="note">${Q.length.toLocaleString('en')} questions · ${withX.toLocaleString('en')} with explanations <span class="ar">(الباقي ينضاف يوم بعد يوم)</span></p>
+  <p class="note ar">✍️ الشرح مكتوب باجتهاد شخصي وبصياغة خاصة بالموقع، مو منقول من الكتب. ولو لقيت ملاحظة على أي سؤال، اكتبها في الاقتراحات 🤍</p>
+  <p class="note ar">📚 أسئلة الموقع الحين: <b>${Q.length.toLocaleString('en')}</b> سؤال · وتتحدث كل نهاية أسبوع 🔄</p>
   ${devHTML()}`;
   bindTheme();
   const ib = document.getElementById('img'); if (ib) ib.onclick = () => go('images');
