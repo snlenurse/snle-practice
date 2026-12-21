@@ -1,0 +1,237 @@
+#11303 [Adult ]
+Two nurses are having a disagreement about patient care in front of others. What is the most appropriate action?
+  A) Report them to the supervisor immediately
+  B) Document the incident in writing
+  C) Ignore the situation B. Confidentiality B. Talk with them privately about concerns
+#11311 [Adult ]
+Unconscious patient with leg movements; how to assess pain?
+  A) Numerical scale
+  B) FLACC
+  C) Categories
+  D) Visual analog scale
+  ~site 18724: Which pain assessment tool is most appropriate for a child with cognitive impairment? => FLACC scale
+#11312 [Adult ]
+Unstageable injuries become stageable after
+  A) Turning the patient
+  B) Debridement to remove slough/eschar
+  C) Applying moisture
+  D) Waiting 24 hours Correct: B
+#11317 [Adult ]
+Upon gathering the data, which of the following can describe the most number of reasons for leave of absence?
+  A) Median
+  B) Mode
+  C) Frequency
+  D) Deviance
+#11323 [Adult ]
+Vaccination at 6 months
+  A) BCG
+  B) MMR
+  C) DTaP
+  D) Polio
+  ~site 10139: At 6 months of age, which vaccine is usually administered according to the schedule? => DTaP
+#11328 [Adult ]
+Vaccines given at one year of age include
+  A) BCG
+  B) MMR and pneumococcal
+  C) Polio only
+  D) Hepatitis B
+  ~site 18924: A child aged 18 months is scheduled for immunization. Which vaccine is given at this age? => Hepatitis A
+#11336 [Adult ]
+Vitamin D deficiency symptom
+  A) Muscle weakness
+  B) Hyperactivity
+  C) Seizures
+  D) Skin rash
+#11343 [Adult ]
+Vitamins questions - various scenarios about vitamin deficiency and supplementation 113. Tourniquet left for too long causes
+  A) Bleeding
+  B) Nerve damage, tissue damage
+  C) Infection
+  D) Nothing
+#11344 [Adult ]
+Vomiting & diarrhea: which type of fluids to give?
+  A) Hypotonic
+  B) Hypertonic
+  C) Isotonic
+  ~site 16699: Ringer's lactate is classified as which type of IV fluid? => Isotonic
+#11346 [Adult ]
+Weber test is for which cranial nerve?
+  A) Cranial nerve II
+  B) Cranial nerve VIII
+  C) Cranial nerve V
+  D) Cranial nerve X
+  ~site 11176: The hypoglossal nerve (cranial nerve XII) is responsible for: => Tongue movement
+#11351 [Adult ]
+What are common symptoms of Cushing’s syndrome?
+  A) Moon face and buffalo hump
+  B) Weight loss
+  C) Hypotension
+  D) Bradycardia A. Moon face and buffalo hump
+  ~site 8103: As a nurse, which clinical manifestations would you expect in a patient with Cushing’s syndrome? => Hypertension, moon face, buffalo hump
+#11356 [Adult ]
+What are the characteristic symptoms of an aortic aneurysm?
+  A) Chest pain and shortness of breath
+  B) Leg pain and swelling
+  C) Headache and dizziness
+#11357 [Adult ]
+What are the early signs of esophageal atresia in newborns?
+  A) Excessive crying and irritability
+  B) Poor weight gain
+  C) Frequent vomiting
+#11359 [Adult ]
+What are the main causes of accidents in adolescents?
+  A) Physical disabilities
+  B) Chronic diseases
+  C) Medication side effects
+  ~site 8780: A nurse is assessing causes of accidents in adolescents. What is the most common cause? => Risk-taking behavior
+#11362 [Adult ] K=A
+What are the signs and symptoms of cystic fibrosis?
+  A) Increase calcium intake and weight-bearing exercise.
+  B) Dry cough.
+  C) Productive cough.
+  ~site 12185: What are the signs and symptoms of cystic fibrosis? => All of the above.
+#11366 [Adult ]
+What are the two glands inside the urethra responsible for moisturizing?
+  A) Bartholin glands
+  B) Skene glands
+  C) Prostate glands
+  ~site 11367: What are the two glands located near the urethra that are responsible for lubrication? => Cowper’s glands
+#11368 [Adult ]
+What are the two main vaccines recommended for elderly patients?
+  A) MMR and varicella
+  B) Hepatitis A and B
+  C) Tetanus and diphtheria A. Iron deficiency A. Flu vaccine and pneumonia vaccine
+#11369 [Adult ]
+What blood test is used for sickle cell anemia?
+  A) Sickle disk
+  B) C-reactive protein
+  C) Hemoglobin
+#11376 [Adult ]
+What characterizes a stage 4 perineal tear?
+  A) Involves skin and subcutaneous tissue only
+  B) Involves perineal muscles
+  C) Involves anal sphincter only
+  ~site 10397: Fourth -degree perineal tear involves: => Rectal mucosa
+#11383 [Adult ]
+What describes nephrotic syndrome urine?
+  A) Clear and dilute
+  B) Bright yellow
+  C) Red colored B. Dark and frothy
+#11389 [Adult ]
+What document is needed when parents want early discharge against medical advice?
+  A) Informed consent
+  B) Medical waiver
+  C) Hospital release form
+  ~site 19455: A mother wants to discharge her child against medical advice after only 2 days instead of the planned 3 days.  => Discharge Against Medical Advice (DAMA) form
+#11393 [Adult ]
+What does folic acid prevent?
+  A) Anemia
+  B) Heart defects
+  C) Cleft palate
+  ~site 16379: Folic acid in pregnancy prevents which congenital defect? => Neural tube defects
+#11397 [Adult ]
+What does the glycosylated hemoglobin (HbA1C) test measure?
+  A) Blood glucose today
+  B) Average blood glucose over the past 3 months
+  C) Kidney function
+  D) Liver enzymes
+#11398 [Adult ]
+What does the mechanism of action result in for Inhaled corticosteroids for asthmatic patient??
+  A) Reduced inflammatory response and fewer exacerbations, reduced oedema and mucus. production, Increase responsiveness to β-agonist.
+  B) Increase broncho dilatation inside lung.
+  C) Alpha agonist, Corticosteroid
+  D) Beta agonist, Corticosteroid
+#11403 [Adult ]
+What does “afford care” refer to when assessing a patient’s access to healthcare?
+  A) Reducing the cost of treatment
+  B) The patient’s ability to pay for and obtain healthcare services
+  C) Improving the quality of care provided
+  D) Eliminating waiting time for appointments
+#11407 [Adult ]
+What happens when using a small blood pressure cuff?
+  A) Low blood pressure reading
+  B) Accurate reading
+  C) No effect on reading
+#11408 [Adult ]
+What health education should be provided to a patient with high cholesterol?
+  A) Increase smoking and alcohol consumption
+  B) Avoid all physical activities
+  C) Eat more fried foods B. Low saturated fat, high fiber diet B. Dietary modification and regular exercise
+#11410 [Adult ]
+What helps prevent UTI?
+  A) Orange juice
+  B) Apple juice
+  C) Grape juice A. Cranberry juice
+  ~site 2562: Which juice is commonly recommended for prevention of urinary tract infections (UTIs)? => Cranberry juice
+#11417 [Adult ] K=C
+What is COPD complication?
+  A) Cardiac tamponade
+  B) Pneumothorax
+  C) Cor pulmonale
+#11421 [Adult ]
+What is Sign of Cushing syndrome? Hypertension Hypotension Hypercalcaemia Hypermagnesemia 173- What is signs indication of left side heart failure ?
+  A) Breathing Sound (Crackles, Wheezes)
+  B) Swelling
+  C) Edema
+  D) Jugular vein distension
+  ~site 11462: What is a sign of left-sided heart failure? => Dyspnea and crackles (pulmonary congestion)
+#11423 [Adult ]
+What is a characteristic physical finding in Cushing syndrome?
+  A) Weight loss
+  B) Hyperpigmentation
+  C) Muscle hypertrophy A. Hyperpigmentation A. Moon face
+  ~site 8319: Which finding is characteristic of Cushing syndrome? => Moon face
+#11424 [Adult ]
+What is a characteristic sign of Addison disease?
+  A) Pale skin
+  B) Moon face
+  C) Buffalo hump
+  ~site 8513: A classic sign of Addison disease is: => Hyperpigmentation
+#11428 [Adult ]
+What is a common complication of hepatomegaly in thalassemia patients?
+  A) Liver failure
+  B) Kidney stones
+  C) Pulmonary embolism
+  D) Stroke
+  ~site 11427: What is a common complication of deep vein thrombosis (DVT)? => Pulmonary embolism
+#11429 [Adult ]
+What is a common long-term complication of rheumatic fever?
+  A) Cyanosis
+  B) Convulsions
+  C) Heart damage
+  D) Aortic Valve Stenosis
+#11432 [Adult ]
+What is a common reaction at the BCG vaccine site?
+  A) Scar formation
+  B) Severe swelling
+  C) Immediate rash
+  D) No reaction A. Scar formation
+#11435 [Adult ]
+What is a goal of health transformation with IT services?
+  A) Increase quality and decision-making
+  B) Reduce costs only
+  C) Increase documentation
+  D) Replace healthcare workers
+#11441 [Adult ]
+What is a poster presentation?
+  A) Abstract with tables
+  B) Infographics summarizing the study
+  C) Full manuscript
+  D) Oral presentation 29. What best indicates that the patient is experiencing severe abdominal pain? A. Pain score 6/10 B. Face grimacing C. Pain score 9/10 D. Guarding behavior
+#11448 [Adult ]
+What is bone healing for 13 years? 8 weeks
+  A) 6
+  B) 3 weeks
+  C) 6 weeks
+  D) 5 weeks
+  ~site 19856: How long does bone healing typically take in a 9-year-old child? => 6–8 weeks
+#11451 [Adult ]
+What is contraindicated in HELLP syndrome?
+  A) Magnesium sulfate
+  B) Corticosteroids
+  C) Antihypertensives
+#11461 [Adult ]
+What is scoliosis?
+  A) Forward spinal curvature
+  B) Backward spinal curvature
+  C) Spinal compression

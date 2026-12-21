@@ -1,0 +1,252 @@
+#18749 [Matern]
+175 When assessing a 10-year-old child, which approach is most appropriate?
+  A) Assess lung sounds first
+  B) Examine genitalia last
+  C) Use play equipment and assess slowly
+  D) Observe behavior throughout assessment
+#18751 [Matern]
+214 A gynecology patient has a large uterine fibroid and no children. What should the nurse consider?
+  A) Address family planning issues
+  B) Prepare the patient for surgery
+  C) Pain management
+  D) Bleeding control
+#18752 [Matern]
+219 A mother asks about caring for a child with chickenpox. What is the priority instruction?
+  A) Isolate the child until lesions crust
+  B) Use calamine lotion
+  C) Give aspirin for fever
+  D) Bathe daily
+#18753 [Matern]
+220 A hospitalized infant is at risk for pressure ulcers. What is the most important preventive measure?
+  A) Turn every two hours
+  B) Use special mattress
+  C) Keep skin dry
+  D) Massage bony prominences
+  ~site 19369: A hospitalized infant will be admitted for one month. What is the best nursing intervention to prevent pressur => Turn the infant every 2 hours
+#18754 [Matern]
+7 years old child scheduled for operation . The child weight 50 kg . What is the fluid replacement should the child need during 24 hours ?
+  A) 1900 ml
+  B) 2100 ml
+  C) 3000 ml
+  D) 2600 ml
+#18760 [Matern]
+A 10-month-old infant presents with increased intracranial pressure. Which of the following is expected?
+  A) Bulging
+  B) Decreased blood pressure
+  C) Rapid, shallow breathing
+  D) Increased body temperature
+  ~site 18400: A 10-month-old infant is admitted with hydrocephalus. Which of the following indicates increased intracranial  => Bulging fontanelle
+#18776 [Matern]
+A 12-year-old boy brought to ER in respiratory arrest due to drowning. Resuscitated successfully. Major acid-base complication likely to occur
+  A) Respiratory / Metabolic Acidosis
+  B) Alkalosis
+  C) Hypothermia
+  D) Sepsis
+#18783 [Matern]
+A 13-year-old child is admitted to the hospital. After completing the nursing assessment, the child’s mother becomes silent and attempts to withdraw from the interaction. How should the nurse interpret this behavior?
+  A) Barrier to communication
+  B) Response to open questions
+  C) Normal reaction
+  D) Defensive behavior
+#18789 [Matern]
+A 15-year-old girl admitted with diarrhea, repeatedly vomiting, weak and lethargic. Oriented to time. Temperature measurement is needed. Which is most appropriate?
+  A) Oral
+  B) Rectal
+  C) Axillary
+  D) Tympanic
+  ~site 5372: A child with vomiting and diarrhea needs temperature assessment. Which method is most appropriate? => Axillary
+#18796 [Matern]
+A 2-month-old baby presents to ER with sepsis. Where did the infection most likely originate?
+  A) Maternal urogenital canal
+  B) Gastrointestinal canal
+  C) Cross-contamination from environment
+  D) Respiratory tract
+#18798 [Matern]
+A 2-month-old infant with Tetralogy of Fallot (ToF) presents with cyanosis and difficulty breathing. What is the most likely clinical sign observed?
+  A) Bradycardia
+  B) Hypoxia
+  C) Hypertension
+  D) Hyperthermia
+#18801 [Matern]
+A 2-year-old child in ICU, mother not staying. What to bring to comfort?
+  A) Favorite toy
+  B) New book
+  C) Food
+  D) Phone A. Favorite toy
+#18802 [Matern]
+A 2-year-old child is admitted with a vesicular rash containing fluid-filled blisters that started on the face and trunk. What is the likely diagnosis?
+  A) Rubeola (Measles)
+  B) Rubella (German Measles)
+  C) Varicella (Chickenpox).
+  D) Roseola Infantum. Adult Health & Critical Care
+  ~site 18853: A 5-year-old child has a mild fever and a pink maculopapular rash on the face and chest. Which disease is most => Rubella (German measles)
+#18804 [Matern]
+A 2-year-old child is diagnosed with Tetralogy of Fallot (TOF). The nurse notes cyanosis, especially during crying episodes. What is the most likely complication associated with this condition?
+  A) Peripheral hypoxia
+  B) Delayed growth and development
+  C) Hypertension
+  D) Hyperglycemia
+#18820 [Matern]
+A 3-month-old infant is delivered vaginally and is positive for HIV. Which of the following is the correct nursing intervention or education for the mother?
+  A) Start the infant on prophylactic antiviral therapy and stop breastfeeding (if safe alternative feeding is available).
+  B) Continue breastfeeding since the virus is not transmitted through breast milk.
+  C) Isolate the infant from the mother immediately after birth.
+  D) The infant does not require medication until the age of 6 months.
+#18821 [Matern]
+A 3-month-old infant with HIV and mother positive for HIV. Correct intervention?
+  A) Document routine HIV education
+  B) Start antiviral therapy
+  C) Continue breastfeeding with HIV+ mother
+  D) Encourage exclusive breastfeeding with HIV+ mother
+  ~site 18822: A 3-month-old infant, born via vaginal delivery, tests positive for HIV and is brought to the pediatric clinic => Start antiviral therapy
+#18823 [Matern]
+A 3-month-old with HIV — what is most important?
+  A) Isolation
+  B) Antiretroviral therapy
+  C) Vaccination
+  D) Nutrition
+#18845 [Matern]
+A 4-year-old child with Sickle Cell Anemia (SCA) frequently experiences painful crises. The father asks the nurse for the best way to reduce the occurrence of these crises, based on the latest evidence. The nurse advises the father to
+  A) Encourage the child to eat chocolate regularly.
+  B) Schedule regular blood transfusions.
+  C) Ensure the child maintains adequate hydration (drinks plenty of fluids).
+  D) Encourage high-protein snacks.
+#18846 [Matern]
+A 4-year-old girl was playing outside, she came to her mom crying and holding her right upper arm, she went to the hospital with swelling over the upper arm, pain and itching (insect/bee sting). The appropriate management is
+  A) Maintain patent airway
+  B) Administer s/c Epinephrine (if anaphylaxis) / remove stinger / cold compress
+  C) Prepare for intubation
+  D) Give antipyretic
+#18847 [Matern]
+A 5 years old child brought to emergency room with fractured right forearm he had several bruises on his body but showed no signs of pain while palpating them. seemed scared and did not answer any questions asked Which of the following should the nurse do to gain the child's body trust?
+  A) Arrange meal
+  B) Comfort measures
+  C) Show the playing area
+  D) Therapeutic communication
+  ~site 18440: A 5-year-old child was brought to the Emergency Room with a fractured forearm. He had several bruises on his b => Greet him and show gentleness
+#18852 [Matern] K=B
+A 5-year-old child develops a fluid-filled rash and is diagnosed with chickenpox. How many days should he be isolated after crust formation?
+  A) 2 days
+  B) 6 days
+  C) 10 days
+  ~site 19244: A child with chickenpox develops a rash. For how many days should isolation usually continue? => 6 days
+#18860 [Matern]
+A 5-year-old child presents to the ER with a fractured forearm and multiple bruises. The child seems scared and does not answer questions. Why should the nurse discuss this case with the nurse manager?
+  A) Continuity of care
+  B) Rule out child abuse
+  C) Psychological support
+  D) Fracture management
+#18874 [Matern]
+A 6-month-old infant – which vaccine will be administered? (Example: DTaP, OPV, Hib, Hep B – follow national immunization schedule) 11. A nurse is caring for a patient with a Stage 1 pressure ulcer. Which description fits Stage 1?
+  A) Non-blanchable redness of intact skin
+  B) Partial-thickness skin loss
+  C) Full-thickness tissue loss with bone exposed
+  D) Full-thickness skin loss with slough
+  ~site 1175: A patient is diagnosed with a stage IV pressure ulcer. The wound shows exposed bone and tissue. Which statemen => Full-thickness tissue loss with exposed bone or te
+#18884 [Matern]
+A 7-year-old child is newly diagnosed with a chronic hematologic condition after presenting with recurrent pain crises, fatigue, and pallor. The mother is surprised because the child was not diagnosed earlier. The nurse explains that symptoms may become more apparent as the child grows older. Which of the following conditions is most consistent with this presentation?
+  A) Iron deficiency anemia
+  B) Sickle cell disease
+  C) Thalassemia minor
+  D) Acute leukemia
+#18889 [Matern]
+A 7-year-old child weighing 25 kg requires daily fluid maintenance. What is the appropriate daily fluid requirement in ml/day?
+  A) 1200 ml/day
+  B) 1400 ml/day
+  C) 1800 ml/day
+  ~site 18893: A 7-year-old child weighs 25 kg. What is the total daily fluid requirement? => 1600 mL/day
+#18891 [Matern]
+A 7-year-old child weighs 25 kg. Calculate total IV fluid for 24 hours.
+  A) 1250 mL
+  B) 1000 mL
+  C) 1500 mL
+  D) 2000 mL
+  ~site 20510: A 2-year-old child weighing 25 kg is scheduled for surgery. What is the maintenance fluid requirement (per day => 1600 mL
+#18894 [Matern]
+A 7-year-old child with anemia is very active. The mother asks how to reduce complications. What advice should the nurse give?
+  A) Restrict activity completely
+  B) Increase hydration
+  C) Avoid iron-rich foods
+  D) Limit sleep
+#18904 [Matern]
+A 9-year-old child presents with wrist pain and tenderness after a fall. Which bone is most likely fractured?
+  A) Clavicle
+  B) Forearm
+  C) Finger
+  D) Scapula
+  ~site 21018: Most common fracture in 10-year-old child with wrist pain? => Forearm
+#18909 [Matern]
+A Child came to the pediatric emergency room with pneumonia.. which of the following the appropriate nursing action?
+  A) postural drainage
+  B) encourage coughing
+  C) encourage exercise 1496. A 43 year old woman accompanied by her son to the primary health clinic and she speaks different language of the nurse. The nurse in the clinic in the clinic does not speak the same language of the patient. In this
+#18911 [Matern]
+A baby came to doctor for checkup and the nurse noticed oozing, bad smell from the umbilical cord. What should she do?
+  A) Clean it and apply diaper
+  B) Instruct to go to emergency
+  C) Prescribe antibiotics
+  D) Ignore
+#18912 [Matern]
+A baby has acute otitis media. Which sign is most relevant?
+  A) Rolling side to side, consolable cry
+  B) High fever
+  C) Vomiting
+  D) Rash
+#18913 [Matern]
+A baby has vomiting and diarrhea. After management, how can the nurse determine the intervention was effective? :‫تلقرام‬ ‫قناتنا‬
+  A) The infant produces tears when crying
+  B) Increased heart rate
+  C) Dry mucous membranes
+  D) Decreased diaper use
+#18929 [Matern]
+A child at late stage of cancer asked a nurse, “Am I going to die?” The family instructed not to say anything to the child. What should the nurse do?
+  A) Agree with the child
+  B) Tell him the doctor can answer
+  C) Discuss with the team and family about this issue
+  D) Ignore
+#18931 [Matern]
+A child born with low developing nasal bones and a flat nose with the face. What is the expected caused diagnosis?
+  A) Iron deficiency anemia
+  B) Sickle cell anemia
+  C) Aplastic anemia
+  D) Thalassemia (The user did not provide a definitive answer for this one, and the description of nasal bone
+  ~site 10428: Which condition is most commonly associated with hepatosplenomegaly? => Thalassemia
+#18935 [Matern]
+A child comes to ER with fever, nausea, vomiting, and severe right abdominal pain. Which condition is most likely?
+  A) Appendicitis
+  B) Peritonitis
+  C) Gastroenteritis
+  D) Constipation
+#18951 [Matern]
+A child diagnosed with measles is instructed to stay home to prevent transmission to others. This intervention represents which level of prevention?
+  A) Primary
+  B) Secondary
+  C) Tertiary
+  D) Rehabilitation
+  ~site 6454: A student diagnosed with meningitis is isolated to prevent spread of infection to others. This action is an ex => Secondary prevention
+#18952 [Matern]
+A child diagnosed with nephrotic syndrome. Questions focused mainly on management. The most appropriate treatment is
+  A) Antibiotics
+  B) Corticosteroids
+  C) Diuretics only
+  D) Fluid restriction only
+  ~site 8242: Treatment of nephrotic syndrome is: => Corticosteroids
+#18974 [Matern]
+A child has an eye problem with white discharge. The doctor wants to check for vision problems. What examination method should be used?
+  A) Ultrasound for eye
+  B) Electroencephalogram
+  C) Visually Evoked Potentials
+  D) CT scan
+#19010 [Matern]
+A child has wheezes, crackles, and productive cough. What is the diagnosis?
+  A) Asthma
+  B) Pneumothorax
+  C) Pneumonia
+  D) COPD
+  ~site 9165: A patient has night sweats and chronic cough. What is the diagnosis? => Tuberculosis
+#19029 [Matern]
+A child is assessed and found to have a heart rate less than 100 beats per minute. What action should the nurse take?
+  A) Start CPR
+  B) Give oxygen
+  C) Monitor closely
+  D) Depends on age and condition

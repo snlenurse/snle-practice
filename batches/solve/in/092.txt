@@ -1,0 +1,233 @@
+#13841 [Adult ]
+After tonsillectomy, which food should the patient eat first?
+  A) Mashed potatoes
+  B) Toast
+  C) Ice cream
+  D) Soup
+  ~site 13608: A patient is 6 hours post-tonsillectomy. Which food is most appropriate? => Mashed potatoes
+#13848 [Adult ]
+An 18-year-old with a fracture and a previous fracture history—what should the nurse do?
+  A) Refer to forensic/abuse assessment
+  B) Ask the client about past injuries only
+  C) Document and discharge
+  D) Give pain medication and reassess later
+#13863 [Adult ]
+Before TOF repair surgery, what should the nurse do?
+  A) Give oral feeding
+  B) Prepare for NPO
+  C) Administer IV antibiotics only
+  D) Nothing
+#13876 [Adult ]
+Consent and Right to Refuse Treatment A nurse is transporting a patient to the operating room when the patient suddenly states, "I've changed my mind; I do not want the surgery anymore." What is the immediate priority action for the nurse?
+  A) Continue transporting the patient but inform the surgeon upon arrival.
+  B) Gently persuade the patient that the surgery is necessary.
+  C) Document the refusal and immediately return the patient to the room, notifying the physician and charge nurse.
+  D) Ask the patient to sign a legal release form before returning to the room.
+#13880 [Adult ]
+Diagnosis if surgeon aspirates both tonsils
+  A) Bilateral tonsillar abscess
+  B) Laryngitis
+  C) Tonsillectomy
+  D) Pharyngitis
+#13882 [Adult ]
+During a surgical procedure, the circulating nurse counts the sponges and discovers a discrepancy in the count. The surgeon wants to close the incision, insisting nothing is left inside. What is the most appropriate action for the nurse to take?
+  A) Have the scrub nurse recount with the circulating nurse
+  B) Stop the surgeon and insist on not closing the incision
+  C) Document the discrepancy and proceed
+  D) Ignore the count and trust the surgeon
+  ~site 13888: During surgery, the scrub nurse informs the surgeon that one gauze sponge is missing from the count. The surge => Insist on repeating the sponge count and obtaining
+#13896 [Adult ]
+Even small amounts of hypoxia in a patient following brain surgery can cause
+  A) Decreased blood pressure
+  B) Improved neurological function
+  C) Reduced cerebral edema
+#13899 [Adult ]
+First day post-thyroidectomy, patient drowsy with mild distress. Initial goal
+  A) Monitor thyroid storm
+  B) Assess bilateral vocal fold mobility
+  C) Monitor neck swelling
+  D) Monitor vocal cord paralysis
+  ~site 13313: A 29-year-old man is in the Surgical Ward on his first postoperative thyroidectomy day. He appears drowsy but  => Monitor for swelling on the neck
+#13907 [Adult ] K=C
+Health education to patient after prostatic surgery?
+  A) Restrict fluid intake to 1000 ml
+  B) Avoid carry heavy things for 6 weeks
+  C) Headache
+#13908 [Adult ]
+Homans sign is used to assess for
+  A) Fracture
+  B) Muscle strain
+  C) Nerve damage
+#13913 [Adult ]
+How to confirm a chest tube drainage system is functioning properly?
+  A) No bubbling ever
+  B) Gentle bubbling in the water-seal chamber
+  C) Constant bubbling in suction chamber
+  D) The tube is clamped
+  ~site 13512: A nurse assesses a patient with chest tube drainage system. Which finding indicates proper functioning? => Gentle continuous bubbling in the suction-control 
+#13915 [Adult ]
+Mastectomy - IV Insertion After a mastectomy, the nurse is preparing to insert an IV. Which site should be avoided? 43
+  A) Soft elastic skin
+  B) Near a joint
+  C) Distal to the surgical site D. On the affected arm
+#13918 [Adult ]
+Nurse assessing Chvostek/Trousseau signs after thyroidectomy. What is the problem?
+  A) Hypercalcemia
+  B) Hypernatremia
+  C) Hyponatremia B. MMR B. Bulging fontanelle B. Hypocalcemia
+#13919 [Adult ]
+Nurse assessing patient found difference in leg length. What is the diagnosis?
+  A) Hip fracture
+  B) Muscle strain
+  C) Ligament tear
+#13920 [Adult ]
+Nurse completing pre-op checklist for patient wearing a ring. Most appropriate action
+  A) Give ring to security
+  B) Lock ring with patient's valuables according to hospital policy
+  C) Call family
+  D) Respect choice and leave ring
+  ~site 13316: A nurse is completing the preoperative checklist for a patient who is wearing a ring. What is the most appropr => Lock ring with patient's valuables
+#13923 [Adult ]
+Nurse provides care 5 days post-gastrectomy, TPN prescribed. Explanation of client's need for TPN
+  A) TPN is used for clients at risk for aspiration
+  B) TPN is for clients who are unable to receive nutrients by mouth for an extended period of time (bowel rest / nutritional support)
+  C) TPN is usual method after major surgery
+  D) Temporary solution for first 24 hours
+#13926 [Adult ] K=A
+Otitis media surgery is?
+  A) Cyst
+  B) Tympanoplasty
+  C) Sitting
+#13934 [Adult ]
+Patient have been diagnosed with hyperthyroidism what is the initial treatment ?
+  A) Methimazole
+  B) total Thyroidectomy
+  C) Partially Thyroidectomy
+  ~site 13618: A patient is newly diagnosed with hyperthyroidism. What is the initial treatment? => Methimazole therapy
+#13935 [Adult ] K=A
+Patient have sore throat, lesions in mouth that didn't cure , disphagia , loss of weight. What's the expected diagnosis? 1390. Definition of advocate nurse: defined as protecting by expressing and defending the cause of another. Representing the client's needs and wishes to other healthcare professionals. Helping clients exercise their rights 1391. Patient admitted to hospital with hip fracture. The patient was submitted to surgery with external fixation. The patient complained from pain 3 from 10 level and numbness in limbs. What is the most appropriate nursing intervention for patient?
+  A) Risk for infection related to low immunity B.Risk for infective psychosocial support
+  B) Give patient local anesethia
+  C) Allow his family stay beside him
+#13936 [Adult ]
+Patient on NSAIDs scheduled for bariatric surgery. What instruction should be given?
+  A) Stop NSAIDs at least 1 week before surgery
+  B) Give anticoagulants
+  C) Increase NSAID dose
+#13938 [Adult ]
+Patient post thyroidectomy suddenly develops respiratory distress. First action
+  A) Assess airway and prepare tracheostomy
+  B) Give oxygen
+  C) Notify surgeon only
+  D) Reposition supine
+#13940 [Adult ]
+Patient requiring surgery soon, what is the priority?
+  A) Check vital signs
+  B) Obtain consent
+  C) Start IV line
+  ~site 9831: A patient with thalassemia will receive a blood transfusion. What should the nurse do first? => Obtain consent
+#13943 [Adult ]
+Patient signed consent but tells nurse that surgeon did not explain risks. What should you do?
+  A) Proceed with surgery
+  B) Get new consent
+  C) Cancel surgery A. Palpation A. Take vital signs A. Contact surgeon
+  ~site 13676: A patient signed a surgical consent but tells the nurse that the doctor did not explain the risks. What should => Inform the surgeon
+#13947 [Adult ]
+Patient with CAD awaiting surgery, not in hospital. Nurse should give
+  A) Analgesic only
+  B) Anticoagulant
+  C) Nothing
+  D) Diuretic
+#13948 [Adult ]
+Patient with CAD needs surgery but hospital unavailable. What to give while waiting for transfer?
+  A) Analgesics
+  B) Anticoagulant / thrombolytic
+  C) Oxygen only
+  D) Fluids
+#13949 [Adult ]
+Patient with chest tube: correct placement?
+  A) Level with patient
+  B) Below patient level
+  C) Above patient
+  D) At head level
+#13951 [Adult ]
+Patient with large liver tumour. The doctor decides to him cryosurgery. What does this type of surgery mean?
+  A) A-Freez/ cold therapy
+  B) B-Heat therapy
+  C) C-hepatomegaly 1857. Cryosurgery was performed on a patient with cancer tumors this surgery. A. 1-Freezes the tumors or abnormal or diseased tissue using cold liquid nitrogen organ gas
+#13953 [Adult ]
+Patient with newly inserted chest tube. What indicates effective drainage?
+  A) Gentle bubbling in suction chamber
+  B) Continuous bubbling
+  C) No fluctuation at all
+  D) Drainage > 200 mL/hr
+  ~site 14075: Which finding requires immediate intervention in a client with chest tube drainage? => Constant bubbling in water seal chamber
+#13959 [Adult ]
+Post limb amputation pain
+  A) Phantom
+  B) Radiating
+  C) Shooting 958. A co-worker informs that the nurse about experiencing increased level of stress associated with daily responsibilities to help cope with professional stress, the nurse should encourage the co-worker to;
+#13960 [Adult ]
+Post-Hip Replacement Goal A nurse is evaluating a patient 5 days after a right total hip replacement. Which of the following goals is appropriate for the patient at this stage?
+  A) Maintain hip abduction without dislocation.
+  B) Rest with legs elevated while sitting.
+  C) Tie shoes and put on undergarments without assistive devices.
+  D) Perform scissors-like leg exercise daily.
+  ~site 13963: Post-op hip replacement day 5: which goal is appropriate? => Maintain hip abduction
+#13961 [Adult ]
+Post-cataract surgery patient is educated on care. What complication is the nurse most concerned about?
+  A) Anxiety
+  B) Self-care deficit
+  C) Infection
+  D) Pain
+#13962 [Adult ] K=B
+Post-hemorrhoidectomy care includes
+  A) Avoid stool softeners
+  B) Sitz baths 2–3 times daily
+  C) High-residue diet
+#13964 [Adult ]
+Post-op patient refuses to remove nail polish. What should you do?
+  A) Force removal
+  B) Explain the reason for removal
+  C) Ignore
+  D) Ask another nurse to remove
+  ~site 13669: A patient scheduled for surgery has long nails with nail polish. What should the nurse do? => Ask patient to remove nail polish and trim nails
+#13970 [Adult ]
+Postoperative patient reports feeling cold. What is the most likely cause?
+  A) Environmental temperature
+  B) Infection
+  C) Anemia
+  D) Hypoglycemia
+#13974 [Adult ]
+Preoperative priority for any patient?
+  A) Lab tests
+  B) Identity verification
+  C) IV insertion
+  D) Medication reconciliation
+#13980 [Adult ]
+Question Jenna is a nurse from the medical-surgical unit of a tertiary hospital. She was asked to float on the orthopedic in which she has no prior experience working on. Which client should be assigned to her?
+  A) A client with a cast for a fractured femur and who has numbness and discoloration of the toes.
+  B) A client with balanced skeletal traction and needs assistance with morning care.
+  C) A client who had an above-the-knee amputation yesterday and currently has a temperature of 101.4ºF.
+  D) A client who had a total hip replacement two days ago and needs blood glucose monitoring.
+#13994 [Adult ]
+Question: After tonsillectomy, which foods are recommended?
+  A) Milkshakes
+  B) Grape and gelatin
+  C) Hot soup
+  D) Citrus juice
+#13995 [Adult ] K=A
+Scenario... A patient has subjected to surgical removal of a brain tumor. Which one of the following is the best indicator of improvement? airway, crucial after brain surgery.)
+  A) Twice a week with warm water
+  B) He hears and understands whatever the nurse says
+  C) Has a normal respiratory and 95% SpO2 58.Cushing syndrome signs: A. Moon face and red cheeks ✓ (Also excessive hair growth as mentioned in another variant of the question.)
+#13996 [Adult ] K=A
+Scenario... A patient has subjected to surgical removal of brain tumor Which one of the following is the best indicator of improvement?
+  A) Normal
+  B) He hears and understand whatever the nurse says
+  C) Has a normal respiratory and 95 % SPO2
+#13998 [Adult ]
+Surgical Nursing A patient is going to surgery. What is the most important pre-operative blood investigation for the nurse to check?
+  A) Hb
+  B) CBC C. Prothrombin time (PT/INR)
+  C) Blood glucose

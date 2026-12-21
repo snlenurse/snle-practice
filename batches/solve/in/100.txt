@@ -1,0 +1,251 @@
+#14853 [Matern] K=A DIS
+A pregnant women with varicose vein. What is the Nursing intervention?
+  A) Administer RhoGam within 72 hours
+  B) Elevation leg on pillow
+  C) Wear flat shoes ( not wearing heels )
+  D) Appropriate position while sitting with support back 581- A gravid 8 para 8 women has just delivered a 4.5Kg infant a pregnancy. Which of the following is a possible complication?
+#14854 [Matern]
+A primigravid client who is at 14 weeks gestation has been diagnosed with hyperemesis gravidarum. The nurse explains to the client that the condition is related to high levels of ?
+  A) Testosterone
+  B) Estrogen
+  C) Aldosterone
+  D) Progesteron
+#14855 [Matern]
+A primigravida attend the antenatal clinic for her routine visit the nurse performed an abdominal palpitation and found the fundus to be midway between the symphysis pubis and the umbilicus what are the weeks of gestation according to this findings ?
+  A) 8 Weeks
+  B) 16 weeks
+  C) 24 weeks
+  D) 28 weeks
+  ~site 14908: Fundal height is midway between the symphysis pubis and the umbilicus. How many weeks? => 16 weeks
+#14857 [Matern]
+A primigravida patient attends an antenatal clinic. The nurse performs an abdominal palpation and finds the fundus midway between the symphysis pubis and the umbilicus. What is the gestational age?
+  A) 8 weeks
+  B) 16 weeks
+  C) 24 weeks
+  D) 28 weeks
+  ~site 14908: Fundal height is midway between the symphysis pubis and the umbilicus. How many weeks? => 16 weeks
+#14858 [Matern]
+A primipara patient in the active phase of stage one of labor has strong contractions but fails to progress. What is the most appropriate nursing action?
+  A) Administer an oxytocin drip immediately.
+  B) Perform a vaginal examination to assess cervical dilation and effacement.
+  C) Immediately perform an amniotomy.
+  D) Encourage the patient to push forcefully with each contraction.
+#14859 [Matern]
+A primiparous mother who has mastitis is asking the nurse Feeding Which of the following would be the proper nursing responthe organism of mastitis?
+  A) It will not affect the newborn
+  B) It will be deactivated by salivation
+  C) It will not be expressed in breast milk
+  D) It will be killed by immunoglobulins in breast milk
+#14860 [Matern]
+A study on labor management recommends limiting vaginal examinations during labor. The primary reason for this recommendation is to
+  A) Reduce patient discomfort.
+  B) Prevent cervical lacerations.
+  C) Decrease the risk of infection.
+  D) Avoid causing premature rupture of membranes.
+#14862 [Matern] K=A DIS
+A woman at 36 weeks’ gestation presents with severe abdominal pain and no visible vaginal bleeding. Which condition is most likely?
+  A) Ectopic pregnancy
+  B) Placenta previa
+  C) Abruptio placentae
+  D) Hyperemesis gravidarum
+  ~site 15773: A pregnant woman involved in a motor vehicle accident develops mild vaginal bleeding. Which complication shoul => Abruptio placentae
+#14863 [Matern] K=C DIS
+A woman has a firm uterus but continues bleeding postpartum. What is the cause?
+  A) Uterine atony
+  B) Retained placenta
+  C) Perineal laceration
+  D) Infection
+  ~site 15464: A postpartum woman has heavy bleeding with a firm, contracted uterus. What is the cause? => Perineal laceration
+#14865 [Matern] K=D DIS
+A woman is 25 weeks pregnant with a blood pressure of 190/80 mmHg and negative proteinuria. What is the most likely diagnosis?
+  A) Preeclampsia
+  B) Eclampsia
+  C) Chronic Hypertension
+  D) Gestational Hypertension
+  ~site 15858: A pregnant woman presents with BP 200/80 mmHg and otherwise normal findings. What is the most likely diagnosis => Chronic hypertension
+#14867 [Matern]
+A woman was rushed to the emergency room because if vaginal bleeding mild cramps, tenderness over the uterus, and closed cervix. After the assessment, it was suspected that the patient may be lead to inevitable abortion. What is the possible management of this patient?
+  A) bed rest
+  B) surgical management
+  C) induction of oxytocin
+  D) dilatation and curettage
+  ~site 14606: A pregnant woman is diagnosed with inevitable abortion. What is the possible management of this patient? => Dilatation and curettage
+#14871 [Matern]
+A23-year-old gravid 1 ,para 0 mother is presented to the Antenatal clinic. The health educator educates group of mothers in the waiting area. Which information regarding fetal circulation the educator should stress on?
+  A) One umbilical artery and one umbilical vein
+  B) One umbilical artery and two umbilical veins
+  C) Two umbilical arteries and one umbilical vein
+  D) Two umbilical arteries and two umbilical veins
+  ~site 14702: A nurse is describing the process of fetal circulation to a client during a prenatal visit. The nurse accurate => Two umbilical arteries and one umbilical vein
+#14872 [Matern] K=B DIS
+According to the traditional antenatal care schedule, how many visits are typically recommended during pregnancy?
+  A) 6–8 visits
+  B) 8–10 visits
+  C) 10–12 visits
+  D) 12–14 visits
+  ~site 16430: How many prenatal visits are typically recommended during a normal pregnancy? => 10–12 visits
+#14874 [Matern] K=C DIS
+After delivery estrogen and progesterone drop down there is increase in which hormone ?
+  A) FSH
+  B) LH
+  C) prolactin
+  ~site 16812: What hormonal change after delivery? => Prolactin
+#14875 [Matern]
+After massaging the fundus, you notice the uterus is deviated to the right side. What should you do next?
+  A) Encourage breastfeeding
+  B) Massage the uterus again
+  C) Empty the bladder
+  D) Administer oxytocin
+#14879 [Matern] K=B DIS
+At 16 weeks of gestation, the fundus is located
+  A) At the symphysis pubis
+  B) Halfway between symphysis pubis and umbilicus
+  C) At the umbilicus
+  D) Above the umbilicus
+  ~site 16931: Where is the uterus normally located two days after delivery? => 1–2 cm below the umbilicus
+#14880 [Matern] K=D DIS
+At 2–8 weeks of pregnancy, the embryo is called
+  A) Zygote
+  B) Morula
+  C) Blastocyst
+  D) Embryo
+#14881 [Matern]
+At what gestational age is the uterine fundus typically located at the level of the umbilicus?
+  A) 12 weeks
+  B) 16 weeks
+  C) 20 weeks
+  D) 24 weeks
+  ~site 16241: At which gestational age is the uterus located midway between the symphysis pubis and the umbilicus? => 16 weeks
+#14882 [Matern]
+Based on current evidence-based practice, which of the following interventions for women in labor is considered potentially harmful or unnecessary?
+  A) Amniotomy
+  B) Vaginal examination
+  C) Epidural anesthesia
+  D) Routine enema administration
+#14885 [Matern]
+Breastfeeding mother with HIV should
+  A) Continue breastfeeding
+  B) Stop breastfeeding
+  C) Give only water
+  D) Delay breastfeeding 74. Vaccine at 18 months: A. Hepatitis A B. MMR
+#14886 [Matern]
+Breastfeeding with Left Breast Swelling A woman has swelling in the left breast. What should the nurse advise?
+  A) Stop breastfeeding completely
+  B) Express milk manually
+  C) Breastfeed only from the right breast
+  D) Use formula until swelling subsides
+  ~site 15103: A breastfeeding mother has mastitis in the right breast. What should the nurse advise? => Continue breastfeeding from both breasts if tolera
+#14887 [Matern]
+CPP cerebral prefusion pressure = MAP ( main arterial pressure – ICP ( intracranial pressure ) MAP ( main arterial pressure )= Systolic blood pressure +( 2 x diastolic blood pressure ) /3 Soooooooooooo MAP =180+ ( 2 x 65) / 3= 103 CPP =103- 25= 78 mmHg ‫بخير‬ ‫الدنيا‬‫مازالت‬ ‫و‬ .....‫للناس‬ ‫الناس‬‫ف‬ ‫روحك‬ ‫ولتهدء‬ ‫لبك‬‫ق‬ ‫ليطمئن‬‫ف‬ 206 1334. A pregnant client with organ dysfunction presents with visual changes, 3+ deep tendon reflexes and a severe headache. At a subsequent follow-up visit the client reports that the symptoms have resolved. What is the most likely reason for the improvement?
+  A) Sleeping in a lateral position
+  B) Consumption of 8 ounces of water per day
+  C) Exposure to bright lighting
+  D) Ambulation every 30 minutes
+#14888 [Matern]
+Complete placenta previa. Best nursing action
+  A) Prepare for vaginal delivery
+  B) Prepare for C-section
+  C) Encourage ambulation
+  D) Administer oxytocin
+  ~site 15613: A pregnant woman at 34 weeks arrives at the emergency department with severe vaginal bleeding due to grade 4 ( => Prepare for immediate cesarean section
+#14889 [Matern] K=A
+Current research has shown no benefit for certain routine interventions that were previously used during labor. Based on current evidence-based practice, which of the following interventions for women in labor are considered harmful? during delivery Enema A.
+  A) Alerting
+  B) Amniotomy
+  C) Vaginal examination D. Filling the portogram
+#14890 [Matern]
+During A Vaginal Delivery of Woman 38 Years Old the Nurse Should Consider the Risk of Which of The Following
+  A) Acute bleeding and coma
+  B) Low potassium
+  C) Brain Injury
+  D) Fetal heart rate
+#14892 [Matern] K=B DIS
+During the third stage of labor, which sign indicates placental separation?
+  A) Fundus becomes difficult to palpate
+  B) Fundal rise in the abdomen
+  C) Maternal hypotension
+  D) Absence of contractions
+  ~site 16711: Signs of placental separation in the third stage of labor include: => Fundal rise in the abdomen
+#14893 [Matern]
+Enlargement of breast during pregnancy ( placental hormone)....?
+  A) HCG
+  B) estrogen
+  C) progesterone 1431. What is the food should be limited during pregnancy ?? A. Raw meat B. Cocked meat C. Cooked fish
+  D) Well wash vegetables
+#14894 [Matern]
+Every how many minutes to check fetal pulse with second stage of labor Every ?
+  A) 5min
+  B) 10min
+  C) 15min
+  D) 20min
+#14896 [Matern]
+HIV-positive mother, infant feeding recommendation
+  A) Continue breastfeeding
+  B) Stop breastfeeding
+  C) Only water
+  D) Breastfeed with gloves 231. Vaccine at 18 months: A. Hepatitis A B. MMR C. Varicella D. Influenza 232. Postpartum discharge teaching: A. Lochia rubra can last 4 weeks
+#14902 [Matern]
+Hyperemesis gravidarum is a common occurrence for pregnant women. Which of the following is a home remedy that can relieve nausea and vomiting?
+  A) Drinking milk.
+  B) Eating spicy foods.
+  C) Consuming ginger.
+  D) Lying down immediately after eating.
+  ~site 14672: Hyperemesis gravidarum is a common occurrence for pregnant women, and there are home remedies that have been p => Ginger
+#14904 [Matern]
+Immediately after delivery of the placenta the mother starts bleeding profusely from ?the birth canal. Which of the following is the nurse's immediate action
+  A) Administers oxygen by face mask
+  B) Monitors vital signs continuously
+  C) Increase the rate of intravenous infusion
+  D) Rubs the fundus to stimulate contraction 350. postpartum psychological phases sequences?. A. Taking in , taking hold ,letting go B. Taking in , taking hold , letting hold
+#14905 [Matern]
+In a pregnant patient with diabetes at 30 weeks gestation, what is the likely condition of the baby at birth?
+  A) Hypoglycemia
+  B) Hyperglycemia
+  C) Normal glucose levels
+  D) Respiratory distress
+#14906 [Matern]
+In an education session with pregnant mothers, the midwife explains the purpose of amniotic fluid sac or the water bag. After the completion, the midwife is revising the concepts by asking questions. Which of the following statement made by the mothers is most appropriate regarding the fluid bag.
+  A) It provides the baby with immunity against diseases
+  B) It provides important nutrition and fluid to the baby
+  C) It protects and maintains baby's temperature
+  D) It protects the baby from harmful chemicals in mother's blood
+#14912 [Matern]
+Multiparous mother is attending at the outpatient clinic 2 weeks after er delivery for follow up. While the nurse is assessing the mother, she would not palpate the fundus. Which of the following is the most appropriate nursing action?
+  A) Document normal finding
+  B) Massage the fundus to be firm
+  C) Assess lochia amount and color
+  D) Admit the mother to the hospital
+#14914 [Matern] K=B
+Oxytocin is produced by
+  A) Supine
+  B) Side-lying
+  C) High Fowler
+  ~site 15311: A nurse is teaching about oxytocin. Which statement is correct? => Synthesized in hypothalamus and released by poster
+#14915 [Matern] K=C
+Patient with high cortisol. What should the nurse instruct for Food restriction?
+  A) White bread, chicken
+  B) Egg hold,liver
+  C) Fruits and vegitables
+#14917 [Matern] K=D DIS
+Postpartum Client called to midwife after 10 days of discharge. She told her that lochia become before 3 days brown. What is the most appropriate action?
+  A) Informe her to return hospital to reassesment
+  B) Reassure the mother and tell her thats normal and lochia changes in color from day to day ✓
+  C) Ask her about if she breastfeed her baby 662- What the important considerations that the nurse must checked after the placenta is delivered? A. Checked if the cord is long enough for baby
+  D) Avoid Cold temperature
+#14918 [Matern] K=A DIS
+Postpartum mother breastfeeding weight 46 kg height 164 cm daily intake 1800 kcal what is the Nursing diagnosis?
+  A) To rapidly detect the introduction and early cases of a pandemic disease
+  B) Altered parent-infant relationship
+  C) Ineffective breastfeeding
+#14920 [Matern]
+Postpartum patient discharge teaching
+  A) Lochia rubra can persist for 4 weeks
+  B) Come to ER if lochia rubra persists
+  C) Lochia serosa indicates complication
+  D) No need to monitor lochia 76. Position after appendectomy: A. Supine B. Semi-Fowler’s C. High Fowler’s D. Trendelenburg 77. Research with open-ended questions: A. Quantitative
+#14922 [Matern]
+Postpartum patient with lochia rubra. Teaching
+  A) Normal to last 4 weeks
+  B) Return to ER if persists
+  C) Serosa indicates complication
+  D) No monitoring needed

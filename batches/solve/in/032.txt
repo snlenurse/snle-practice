@@ -1,0 +1,233 @@
+#4914 [Nursin]
+What is the classification of naloxone?
+  A) Antidote for opioids
+  B) Antibiotic
+  C) Antihypertensive
+  D) Anticoagulant A. Antidote for opioids
+  ~site 4909: What is the antidote for opioids? => Naloxone
+#4915 [Nursin]
+What is the correct dosage for morphine administration?
+  A) 1 mg/kg
+  B) 3 mg/kg
+  C) 4 mg/kg B. 0.2 mg/kg
+  ~site 4144: A patient weighs 70 kg and is prescribed morphine 0.1 mg/kg. What is the correct dose? => 7 mg
+#4926 [Nursin]
+What is the most appropriate comfort measure for a patient following rectal surgery?
+  A) Ice packs
+  B) Heating pad
+  C) Prone positioning A. Decrease the insulin dosage A. Conduction and radiation A. Sitz bath
+#4927 [Nursin]
+What is the most common cause of CVP line infection?
+  A) Increase withdrawing of blood
+  B) Increase Administering heparin
+  C) Increase Administering antibiotics
+#4928 [Nursin]
+What is the most effective treatment for cerebral edema?
+  A) Corticosteroids
+  B) Antiepileptic drugs
+  C) Antibiotics
+#4929 [Nursin] K=A
+What is the most important nursing intervention for a patient with bronchitis?
+  A) Administer antitubercular medications.
+  B) Administer bronchodilators.
+  C) Administer antibiotics.
+#4930 [Nursin] K=A
+What is the most important nursing intervention for a patient with psoriasis?
+  A) Administer antiviral medications.
+  B) Administer topical medications.
+  C) Provide emotional support.
+#4931 [Nursin] K=A
+What is the most important nursing intervention for a patient with ulcerative colitis?
+  A) Avoid NSAIDs.
+  B) Administer anti-inflammatory medications.
+  C) Administer antidiarrheal medications.
+  ~site 12333: What is the most important nursing intervention for a patient with ulcerative colitis? => Monitor for fluid and electrolyte imbalance.
+#4936 [Nursin]
+What is the primary use of naloxone in nursing care?
+  A) To reverse benzodiazepine overdose
+  B) To treat opioid overdose and reverse respiratory depression
+  C) To manage hypertensive crisis
+  D) To counteract anticoagulant effects B. To treat opioid overdose and reverse respiratory depression
+#4939 [Nursin]
+What is the safest method to prevent medication errors in hospitals?
+  A) Verbal confirmation
+  B) Barcode scanning system
+  C) Nurse memory
+  D) Double guessing
+#4940 [Nursin] K=B
+What is the side effect of baclofen if given for diabetic patient?
+  A) Blurred vision.
+  B) Increase of insulin demand
+  C) Fever
+#4947 [Nursin]
+What medication is used to prevent seizures?
+  A) Phenytoin
+  B) Carbamazepine
+  C) Valproic acid
+  ~site 4021: A patient presents with tonic-clonic seizures. What is the first-line medication? => Diazepam
+#4952 [Nursin] K=A
+What should you do if I.V line infiltration happen?
+  A) Administrate antibiotics as prescribed
+  B) Cold compress
+  C) Slow fluid 532- An older adult client with renal failure comes to the emergency department with a report of nausea and vomiting. The client's heart rate is 45 beats/min. The nurse is most concerned about which medication that
+  ~site 5143: An older adult with renal failure reports nausea and vomiting. The client's heart rate is 45 beats/min. The nu => Digoxin
+#4953 [Nursin]
+What should you do if a patient develops overload symptoms during treatment?
+  A) Stop immediately
+  B) Increase the dose
+  C) Switch medication
+#4956 [Nursin] K=A DIS
+What test should be done before giving antiviral medications to HIV patients?
+  A) Keep diaper below umbilical cord
+  B) Complete blood count
+  C) Liver function tests
+  D) Kidney function tests A. Report the incident A. Cochrane review A. Viral load and CD4 count
+  ~site 4955: What test should be done before giving antiviral medication to an HIV patient? => CD4 count and viral load
+#4962 [Nursin]
+When administering multiple medications through an NGT, the nurse should flush with water
+  A) Only at the end of all medications
+  B) Between each medication and after the final medication
+  C) Only if the tube is clogged
+  D) By mixing all medications together with water
+#4966 [Nursin]
+When starting TPN gradually, the nurse should
+  A) Start full dose immediately
+  B) Titrate gradually
+  C) Give only half dose once
+  D) Give continuously without checking labs
+#4968 [Nursin]
+When teaching parents how to administer insulin, which method is most effective?
+  A) Watch a video
+  B) Practice on themselves
+  C) Practice on an animal
+#4970 [Nursin]
+Which adverse effect is the nurse MOST likely to observe in a patient taking furosemide?
+  A) Hyperkalemia
+  B) Bradycardia
+  C) Hypokalemia
+  D) Hypercalcemia
+  ~site 4443: Common side effect of furosemide includes: => Hypokalemia and muscle cramps
+#4971 [Nursin]
+Which adverse effect should the nurse MOST closely monitor in a patient taking captopril?
+  A) Hyperglycemia
+  B) Bradycardia
+  C) Postural (orthostatic) hypotension
+  D) Constipation
+#4978 [Nursin]
+Which drug is given to prevent seizures in preeclampsia?
+  A) Labetalol
+  B) Magnesium sulfate
+  C) Hydralazine
+  D) Nifedipine 195.6
+  ~site 16488: Magnesium sulfate in preeclampsia is given to prevent: => Seizures
+#4980 [Nursin]
+Which drug prevents recurrence of rheumatic fever?
+  A) Penicillin
+  B) Corticosteroids
+  C) Salicylate
+#4982 [Nursin]
+Which drug reverses the effect of morphine sulfate?
+  A) Naloxone
+  B) Diazepam
+  C) Flumazenil
+  D) Atropine
+#4985 [Nursin] K=A
+Which food may interfere with antibiotic absorption?
+  A) Milk
+  B) Bread
+  C) Vegetables
+#4987 [Nursin]
+Which food/beverage should generally be avoided when administering certain antibiotics (e.g., tetracyclines, fluoroquinolones) due to potential decreased absorption?
+  A) Grapefruit juice
+  B) Milk/Dairy products
+  C) Bananas
+  D) Water
+#4990 [Nursin]
+Which instruction is correct for a patient taking an SSRI (Selective Serotonin Reuptake Inhibitor) medication?
+  A) Avoid tyramine-rich foods (aged cheese, cured meats).
+  B) Avoid grapefruit juice.
+  C) Take the medication with food to prevent Gl upset.
+  D) Immediately report feelings of joy or elation. Management, Ethics, and Community
+#5018 [Nursin]
+Which medication is considered first-line treatment for active tuberculosis?
+  A) Amoxicillin
+  B) Ciprofloxacin
+  C) Azithromycin B. Isoniazid
+#5031 [Nursin]
+Which medication should typically be administered first in emergency settings?
+  A) STAT / emergency medications (e.g. Furosemide STAT or emergency drugs)
+  B) Vancomycin TID
+  C) Cefazolin BID
+  D) Paracetamol PRN
+#5033 [Nursin]
+Which method helps prevent medication administration errors most effectively?
+  A) Verbal confirmation only
+  B) Handwritten medication lists
+  C) Barcode scanning system
+  D) Double documentation
+#5035 [Nursin]
+Which of the following Methicillin-resistant Staphylococcus (MRSA) medication?
+  A) Vancomycin
+  B) Gentamycin
+  C) Ampicillin
+  D) Streptomycin
+#5036 [Nursin] K=C
+Which of the following is a common side effect of carbamazepine (a bipolar medication) in women?
+  A) Breast pain
+  B) Sexual dysfunction
+  C) Hair loss
+  ~site 12984: A woman taking carbamazepine for bipolar disorder asks about possible side effects. Which side effect is commo => Hair loss
+#5041 [Nursin]
+Which of the following medication types is given rectally?
+  A) Tablet
+  B) Capsule
+  C) Injection
+  D) Suppository
+#5042 [Nursin]
+Which of the following medications can be taken without prescription?
+  A) Insulin
+  B) Antibiotics
+  C) Paracetamol
+  D) Warfarin
+#5045 [Nursin]
+Which over-the-counter (OTC) medication is generally safe for a patient unless contraindicated by a specific condition?
+  A) NSAIDs (Non-Steroidal Anti-Inflammatory Drugs)
+  B) Opioid analgesics
+  C) Benzodiazepines
+  D) Muscle relaxants
+#5047 [Nursin]
+Which process describes how a drug is absorbed, distributed, metabolized, and excreted?
+  A) Pharmacodynamics
+  B) Pharmacokinetics
+  C) Pharmacology
+  D) Toxicology
+#5048 [Nursin]
+Which side effect is commonly associated with progestin-only pills (mini pills)?
+  A) Hypertension
+  B) Weight loss
+  C) Spotting
+  D) Amenorrhea
+#5061 [Nursin]
+Woman came for labor induction - what medication will she receive?
+  A) Prostaglandin
+  B) Epidural
+  C) Antibiotics A. Non-prescription drugs A. Sickle test A. Oxytocin
+#5062 [Nursin]
+Woman in ER with severe chest pain diagnosed with myocardial infarction. Doctor ordered 800 mg aspirin. What is the primary purpose?
+  A) Break down thrombus
+  B) Decrease formation of platelet plugs
+  C) Inhibit prothrombin conversion
+  D) Interfere with vitamin K
+  ~site 3260: A 49-year-old woman with severe chest pain diagnosed with MI. The doctor ordered 800 mg aspirin. What is the p => Decreases formation of platelet plugs
+#5066 [Nursin]
+a needle and sheath through the skin into the pelvis of the kidney A nephroscope is inserted through the sheath to break and remove kidney stones too large to remove with other methods. Post procedure, a temporary percutaneous nephrostomy tube may be placed to prevent obstruction by stone fragments and to promote healing of injured tissue, maintaining tube patency is critical. ‫باحسان‬ ‫اال‬ ٌ‫حسن‬ُ‫م‬ ‫ُجزى‬‫ي‬ ‫أوليس‬ 214 1478. Physician order three times the normal dose - when the nurse call him, he insists on giving the ordered medication - what does the nurse do?
+  A) Call pharmacy
+  B) Call another doctor
+  C) Withhold medication and inform charge nurse
+  D) Withhold medication and inform medical office
+#5086 [Nursin]
+client with type 1 diabetes mellitus is admitted in which medication if found by the nurse in the should be clarified with the physician?
+  A) Humalog (lispro) sliding scale before meals
+  B) Glargine (Lantus) 10 units subcutaneously
+  C) Metformin (Glucophage) 500 mg per oral
+  D) Dextrose 50% ampule intravenous push for 50 mg/dL

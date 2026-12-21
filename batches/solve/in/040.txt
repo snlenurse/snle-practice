@@ -1,0 +1,238 @@
+#6098 [Nursin]
+Patient signed consent and then refused procedure — which ethical principle applies?
+  A) Beneficence
+  B) Nonmaleficence
+  C) Autonomy
+  D) Fidelity
+  ~site 6028: A physician sends a patient to surgery without signed consent. Which ethical principle is violated? => Autonomy
+#6100 [Nursin]
+Preoperative knee surgery, nurse sterilizes wrong site. Action described as
+  A) Negligence
+  B) Malpractice
+  C) Assault
+  D) Battery
+  ~site 5894: A doctor performed an improper act. What is it classified as? => Malpractice
+#6104 [Nursin]
+Regarding informed consent, who should sign?
+  A) The nurse
+  B) The surgeon
+  C) The patient’s friend
+  D) The pharmacist
+#6106 [Nursin]
+Scenario: accountability
+  A) Delegate
+  B) Ignore
+  C) Take responsibility for actions
+  D) Blame others
+#6107 [Nursin]
+Scenario: responsibility
+  A) Assign tasks
+  B) Ignore
+  C) Complete duties ethically
+  D) Delegate improperly
+#6108 [Nursin]
+Several questions address informed consent. Which ethical principle applies?
+  A) Beneficence
+  B) Nonmaleficence
+  C) Justice
+  D) Autonomy
+  ~site 6145: Which ethical principle means “do no harm”? => Nonmaleficence
+#6109 [Nursin]
+Surgeon asks nurse to witness informed consent, but patient is confused and doesn't understand. Nurse should
+  A) Not sign the form as witness and notify physician/supervisor
+  B) Sign making a note patient didn't understand
+  C) Sign anyway
+  D) Forge signature
+  ~site 5830: A surgeon asks a nurse to witness an elderly patient's informed consent for surgery. During the explanation it => Not sign the form as a witness and notify the nurs
+#6115 [Nursin]
+The informed consent should taken from which person?
+  A) Parents
+  B) Patient
+  C) Husband
+  D) Patient and Husband
+#6120 [Nursin]
+The nurse witnessed a signed informed consent for an inguinal hernia repair surgery During the procedure, the surgeon discovers a secondary ventral hernia that also requires repair. Which action should the nurse perform?
+  A) Add the secondary hernia to the consent form that the client signed before the procedure
+  B) Call the client's medical power of attorney to provide consent for the additional procedure
+  C) Document that an additional hernia was found and that it will require surgery at a later time
+  D) Witness an additional consent after both procedures are complete and the client is awake
+#6128 [Nursin]
+What hospital policy relates to delegation?
+  A) Delegate tasks within scope of practice
+  B) Delegate all assessments
+  C) Never delegate
+  D) Delegate only to physicians A. Delegate tasks within scope of practice
+#6134 [Nursin]
+What is the first ethical principle that enables nurses in decision-making?
+  A) Beneficence
+  B) Non-maleficence
+  C) Justice
+  ~site 6133: What is the first ethical principle that empowers nurses in their decision- making process? => Autonomy
+#6135 [Nursin]
+What is the first ethical principle that nurses should consider when developing a nursing care plan (NCP)?
+  A) Beneficence
+  B) Non-maleficence
+  C) Justice
+  ~site 6062: Informed consent is based on which ethical principle? => Autonomy
+#6137 [Nursin]
+What is the professional guideline for nurse behavior?
+  A) Code of ethics
+  B) Nursing conduct
+  C) State policy
+  D) Professional protocol
+#6138 [Nursin]
+What must be known on legal points of delegation when delegating to a new nurse?
+  A) Evaluation of performance
+  B) Actual time
+  C) Institution definition of the job description / scope of practice
+  D) Number of times
+  ~site 21310: What must be known about the legal aspects of delegation when delegating to a new nurse? => Institution definition of the job description
+#6139 [Nursin] K=A
+When providing care for and collecting evidence from a victim of sexual assault, which initial step should the nurse focus on?
+  A) Patient documentation system
+  B) Collecting specimens
+  C) Assessing the client's emotional state.
+#6147 [Nursin]
+Which of the following are the 4 key characteristics of an effective healthcare team?
+  A) Communication, coordination, collaboration, accountability
+  B) Planning, diagnosis, treatment, evaluation
+  C) Leadership, control, discipline, rules
+  D) Assessment, planning, implementation, evaluation
+  ~site 1653: Arrange the steps of the nursing process in the correct order. => Assessment - Diagnosis - Planning - Implementation
+#6172 [Nursin]
+years old female needs urgent surgery. The informed consent should taken from which person?
+  A) Patient
+  B) Physician
+  C) Nurse
+  D) Legal guardian
+  ~site 5842: A 15-year-old female needs urgent surgery. From whom should informed consent be obtained? => The legal guardian
+#6181 [Nursin]
+A patient fell in bathroom and his left leg was fractured, in order to {293} ِ ‫ض‬‫أ‬‫ر‬َ ‫أ‬ ‫يِاْل‬‫ِِف‬ُ‫ث‬ُ‫ك‬‫أ‬‫َم‬‫ي‬َ‫ِِف‬َ‫اس‬َّ‫ِالن‬ُ‫ع‬َ‫ف‬‫أ‬‫ن‬َ‫ي‬ِ‫ا‬َ‫م‬ِ‫ا‬َّ‫م‬َ‫أ‬َ‫و‬ communicate information about the patient to next shift.Which of the following documentation should be used by the nurse at the end of the shift?
+  A) Assignment record
+  B) Shift report
+  C) Incident report
+  ~site 6208: A patient fell in the bathroom and fractured his leg. Which documentation should the nurse use at the end of t => Shift report
+#6183 [Nursin] K=C
+Patient fall and has injury ... what should nurse do to decrease liability to fall?
+  A) Just inform the coming nurse
+  B) Write incident report
+  C) Document what happened ... inform...and follow up patient
+#6185 [Nursin] K=A DIS
+A nurse receives a call that a patient with streptococcal meningitis will be admitted. What type of isolation precaution should the nurse prepare for this patient?
+  A) Deferasirox.
+  B) Contact precautions.
+  C) Airborne precautions.
+  D) Standard precautions. Nursing Procedures & Patient Safety
+  ~site 221: Nurse receives a telephone call from the admission office of the hospital and is told that a patient with stre => Droplet precautions
+#6188 [Nursin]
+A nurse finds a patient who has fallen on the floor during the night shift. What is the first priority action?
+  A) Help the patient up immediately
+  B) File an incident report first
+  C) Ask another nurse to handle it
+#6190 [Nursin]
+A nurse is caring for a postoperative patient with a nasogastric tube (NGT). What is the first action the nurse must take to ensure patient safety?
+  A) Confirm proper placement of the tube
+  B) Start feeding immediately
+  C) Secure the tube with tape
+  D) Irrigate the tube with normal saline
+#6201 [Nursin]
+Documentation in nursing practice is
+  A) An optional activity when time permits
+  B) A hindrance to patient safety and self-care
+  C) Only required for high-risk patients C. Attach CTG to monitor fetal heart rate C. An integral part of every nurse job
+#6206 [Nursin]
+Question: Nurse one asks nurse two to observe a patient, and the patient falls. Who is responsible?
+  A) Nurse one
+  B) Nurse two
+  C) Both nurses
+  D) Hospital only
+#6207 [Nursin]
+Root Cause Analysis Tool for Patient Falls A nurse manager notices an increase in patient falls. Which tool is most appropriate to systematically identify and analyze the multiple underlying causes and contributing factors?
+  A) Flowchart.
+  B) PCRA (Patient Care Risk Assessment).
+  C) Delphi chart.
+  D) Cause and Effect Chart (Fishbone/Ishikawa diagram).
+  ~site 22206: The head nurse noticed an increase in patient falls on the unit. Which tool should she use to analyze the root => Cause and effect chart
+#6209 [Nursin]
+patient fall down in hospital where is the nurse documentation?
+  A) incident report
+  B) care plan
+  C) kadex
+#6219 [Adult ] K=A DIS
+Question He discusses the goal of the department. Which of the following statements is a goal?
+  A) Proactive and caring with one another
+  B) Eliminate the incidence of delayed administration of medications.
+  C) Establish rapport with patients.
+  D) Reduce response time to two minutes.
+#6222 [Adult ]
+(59) A community Nursing nurse is planning to conduct prenatal teaching and community assembly for pregnant adolescents. Which teaching strategy would be most effective?
+  A) Offering open sessions for pregnant adolescents and anyone else who wants to attend.
+  B) Designing posters that girls can view individually in community Nursing centre.
+  C) Preparing group class sessions for teaching pregnant adolescents together ✓
+  D) Conducting one to one teaching sessions for both mothers and daughters
+#6223 [Adult ] K=C DIS
+(9) Nurse plan community program to those who experienced a disease And assess the recovery or rehabilitation or disability Which level of prevention?
+  A) Primary
+  B) Secondary
+  C) Tertiary (10) What is an example of secondary level of prevention ? A-How to be smoking cessation . B-Given education on HIV to high school students (11) A gravida 3 para 2 presents to the Maternity
+#6226 [Adult ] K=C
+Influenza in HONG Kong and killed millions of people consider as?
+  A) Epidemic
+  B) Pandemic
+  C) Endemic 1124- One question ask about Malaria transmission occurs in large areas of Central and South America, Africa, Asia? A. Epidemic Endemic B. C. Pandemic 1125- Malaria Asia Africa Europe and USA consider as?
+  ~site 6557: Malaria transmission occurs in large areas of Central and South America, Africa, Asia and has killed five mill => Endemic
+#6227 [Adult ] K=A DIS
+Obesity spread in Saudi Arabia is.
+  A) Bleeding
+  B) Pandemic
+  C) Endemic
+  D) Outbreak
+  ~site 6567: Obesity increasing in Saudi Arabia is considered: => Epidemic
+#6230 [Adult ] K=D DIS
+Death rate of disease in proportion to those at high risk
+  A) Mortality rate
+  B) Morbidity rate
+  C) Incidence rate
+  D) Case fatality rate
+#6231 [Adult ] K=C DIS
+During hajj nurse is caring for non-Arabic speaker What is most appropriate action?
+  A) Use google translation.
+  B) Ask family members to interpret.
+  C) Call hospital Interpreter services.
+#6232 [Adult ] K=A
+Patient came to ER with complaints of dark spots in eye. He diagnosed with retina detachment. What should the nurse ask to patient that cause case?
+  A) Blurred vision
+  B) Do you have facial surgery?
+  C) Are you smoker ?
+#6234 [Adult ] K=D DIS
+Which of the following measures can reduce or prevent the incidence of atelectasis in a post-operative client?
+  A) Chest physiotherapy
+  B) Mechanical ventilation
+  C) Reducing oxygen requirements
+  D) Use of an incentive spirometer
+#6238 [Adult ]
+A community health nurse screens a group of high-risk adults for tuberculosis Which gauge needle should the nurse use for an intradermal injection on the volar surface of the forearm?
+  A) 16 gauge needle
+  B) 20 gauge needle
+  C) 22 gauge needle
+  D) 26 gauge needle
+#6239 [Adult ] K=C
+An infection control nurse is responsible to conduct the surveillance on how the hospital staff take precautionary measures against flu, based on her findings, she is responsible to conduct the awareness razing for the doctors and nurses in the in-patient areas. Which of the following is the goal of the nursing practice here?
+  A) Infection control management
+  B) Research and survey
+  C) Primary prevention
+#6242 [Adult ] K=C DIS
+Community health nurse is providing Education for secondery schoole girls. Which of the following is the best topic to discuss?
+  A) Annualy examination importance
+  B) Personal Hygiene
+  C) Ovarian cancer
+#6243 [Adult ] K=B
+Community health nurse is providing public health survillance. What is the method of problem solution should use to solve several reasons?
+  A) Tree
+  B) Brain storming
+  C) Delphi
+#6244 [Adult ] K=C
+Community health nurse visit diabetic patient. One of family member complaining for her that patient unmoved. what should the nurse do?
+  A) Forced the patient to move
+  B) Walk with the patient and take round
+  C) Ask patient express feeling and the cause

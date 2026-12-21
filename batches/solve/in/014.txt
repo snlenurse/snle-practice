@@ -1,0 +1,257 @@
+#2036 [Nursin]
+Position for a cancer patient (not specified post-procedure)
+  A) Supine
+  B) Fowler’s
+  C) Trendelenburg
+  D) Prone
+#2037 [Nursin]
+Position for colonoscopy
+  A) Right lateral
+  B) Supine
+  C) Left Sim’s
+  D) Prone
+  ~site 20948: Child post-cleft lip surgery. Position? => Supine
+#2038 [Nursin]
+Position for enema administration
+  A) Supine
+  B) Side-lying
+  C) Prone
+  D) Sitting
+  ~site 1422: A patient with epilepsy should avoid which position? => Supine
+#2039 [Nursin]
+Position for nasogastric tube insertion
+  A) Right side
+  B) Low Fowler's
+  C) High Fowler's
+  D) Supine
+  ~site 160: Nurse is preparing to insert a nasogastric tube into a client. The nurse places the client in which position f => High Fowler's
+#2040 [Nursin]
+Position of flatulent??
+  A) Flat
+  B) Side lying
+  C) Knee chest
+#2042 [Nursin]
+Position post tonsillectomy ?
+  A) side lying/lateral/prone
+  B) Dorsal recumbent
+  C) High fowlers
+#2046 [Nursin]
+Post-Cholecystectomy Diet A patient is recovering immediately after an uncomplicated Cholecystectomy (gallbladder removal). Which meal tray would the nurse anticipate ordering first to advance the patient's diet?
+  A) Low-fat cheese and crackers.
+  B) Full-fat milk and toast.
+  C) Clear liquids, such as broth and gelatin.
+  D) Baked chicken and mashed potatoes.
+#2047 [Nursin]
+Post-Surgical Dehiscence A child who recently underwent an appendectomy has a wound dehiscence (surgical incision opens) where an organ/tissue (viscus) is protruding. The nurse should first
+  A) Gently attempt to push the protruding tissue back into the wound.
+  B) Check the wound and apply a sterile, dry dressing.
+  C) Cover the protruding viscera with sterile, saline-soaked dressings.
+  D) Immediately prepare the child for transport to the operating room.
+#2048 [Nursin]
+Post-craniotomy patient, frontal lobe, soft diet. Improvement indicator
+  A) Absence of swelling/discharge
+  B) Alert and follows commands
+  C) Stable vitals and O2 94%
+  D) Ability to swallow
+#2050 [Nursin]
+Post-op patient has order to discontinue Foley catheter at 11:30 AM. Nurse removes catheter. At 1:00 PM, patient complains of feeling need to urinate and voids 30 cc. Nurse should assess patient for
+  A) Urinary retention / post-void residual (voiding only 30 cc shortly after catheter removal indicates acute urinary retention and overflow)
+  B) UTI
+  C) Cystitis
+  D) Hematuria
+#2055 [Nursin]
+Post-operative positioning for appendectomy (uncomplicated)
+  A) Semi-Fowler's position
+  B) Right lateral
+  C) Left lateral
+  D) Prone
+  ~site 2452: What position is preferred for a patient with tracheoesophageal fistula? => Semi-Fowler’s
+#2057 [Nursin]
+Post-tonsillectomy patient, stable. Priority nursing care
+  A) Place prone position
+  B) Side-lying position
+  C) Monitor bleeding
+  D) Encourage fluids
+#2061 [Nursin]
+Postoperative 2 days: How to prevent fall?
+  A) Keep side rails up at night
+  B) Close bedside table
+  C) Put anti-slip mat in bathroom
+  D) Lock bed wheels
+#2064 [Nursin]
+Preoperative assessment for vein ligation and stripping (varicose veins). Nurse explains post-op plan of care includes
+  A) Apply cold packs
+  B) Wearing elasticized stockings
+  C) Ambulating with axillary crutches
+  D) Participating in physical therapy
+  ~site 2717: A nurse is completing a preoperative assessment for a patient scheduled for vein ligation and stripping. Which => Wearing elasticized stockings
+#2065 [Nursin]
+Pressure Injury Staging (Image-based Question) The nurse observes a localized area of intact skin over the sacrum that is non-blanchable, painful, and firm to the touch. The area is red and discolored. The nurse should document this finding as which stage of pressure injury?
+  A) Stage 1
+  B) Stage 2
+  C) Deep Tissue Pressure Injury (DTPI)
+  D) Unstageable
+  ~site 819: A nurse assesses a localized area of intact skin over a patient's sacrum that exhibits persistent, non-blancha => Stage 1 pressure injury
+#2066 [Nursin]
+Pressure Ulcer stage 4 —-> ( exposed pone , tendon muscle escharor slough )
+  A) Risk determining by Alpha fetoprotein —-> Neural tube defects
+  B) Read BP HIGH —-> Small cuff , to loosely
+  C) Read BP LOW —-> Large cuff , to loosely
+  D) Voiding several time at night —-> Nocturia
+  E) Pain in urine —-> Dysuria
+#2067 [Nursin]
+Pressure injury stage 4 includes
+  A) Redness only
+  B) Partial skin loss
+  C) Full-thickness with muscle/bone exposed
+  D) Blister only
+  ~site 1073: A patient has a Stage IV pressure ulcer. Which finding is expected? => Full-thickness skin loss with exposed muscle, tend
+#2068 [Nursin]
+Pressure ulcer exposing bone
+  A) Stage 1
+  B) Stage 2
+  C) Stage 3
+  D) Stage 4
+  ~site 1118: A patient has pressure ulcer with exposed bone. What stage is this? => Stage 4
+#2070 [Nursin]
+Pressure ulcer involving loss of epidermis only is classified as
+  A) Stage 1
+  B) Stage 2
+  C) Stage 3
+  D) Stage 4
+  ~site 1523: A pressure ulcer that presents with partial-thickness skin loss and a shallow open ulcer is classified as: => Stage 2
+#2074 [Nursin]
+Pressure ulcer with full skin loss and visible bone is classified as
+  A) Stage 1
+  B) Stage 2
+  C) Stage 3
+  D) Stage 4
+  ~site 1527: A pressure ulcer with visible bone is classified as: => Stage IV
+#2086 [Nursin]
+Pulmonary edema with frothy secretions. What is the first step?
+  A) Administer oxygen
+  B) Suction
+  C) Position upright
+  D) Give diuretics
+#2088 [Nursin]
+During a CPR of an admitted patient in cardiac arrest, a family member tasks the unit nurse to be at the bedside and say final words to their loved one. The nurse explains to the family member that the scene is very disturbing and the medical team is doing its job. the family member still insists in witnessing the resuscitation efforts What would be the most appropriate action by the unit nurse?
+  A) Allow family member to be at bedside
+  B) Wait and ask permission from team leader
+  C) Call security to escort family member out
+  D) Refuse because there is not enough space in the room
+  ~site 12226: During a resuscitation, a family member insists on witnessing the resuscitation efforts. What would be the mos => Allow the family member to stay, with a staff memb
+#2095 [Nursin]
+Pregnant patient admission to triage with abdominal pain on assessment the FHR found 70 p/m. what is the first action for the nurse?
+  A) Call the doctor
+  B) Report the finding
+  C) Put the patient in left lateral position
+#2129 [Nursin]
+Question The high-pressure alarm on a patient’s ventilator goes off. When you enter the room to assess the patient, who has ARDS, the oxygen saturation monitor reads 87% and the patient is struggling to sit up. Which action should you take next?
+  A) Reassure the patient that the ventilator will do the work of breathing for him.
+  B) Manually ventilate the patient while assessing possible reasons for the high- pressure alarm.
+  C) Increase the fraction of inspired oxygen on the ventilator to 100% in preparation for endotracheal suctioning.
+  D) Insert an oral airway to prevent the patient from biting on the endotracheal tube.
+#2133 [Nursin]
+Question When assessing a 22-year-old patient who required emergency surgery and multiple transfusion 3 days ago, you find that the patient looks anxious and has labored respirations at the rate of 38 breaths/min. The oxygen saturation is 90% with the oxygen delivery at 6 L/min via nasal cannula. Which action is most appropriate?
+  A) Increase the flow rate on the oxygen to 10 L/min and reassess the patient after about 10 minutes.
+  B) Assist the patient in using the incentive spirometer and splint his chest with a pillow while he coughs.
+  C) Administer the ordered morphine sulfate to the patient to decrease his anxiety and reduce the hyperventilation.
+  D) Switch the patient to a nonrebreather mask at 95% to 100% oxygen and call the physician to discuss the patient's status.
+#2136 [Nursin] K=C
+Question You are supervising a student nurse who is performing tracheostomy care for a patient. For which action by the student should you intervene?
+  A) Suctioning the tracheostomy tube before performing tracheostomy care
+  B) Removing old dressings and cleaning off excess secretions
+  C) Removing the inner cannula and cleaning using universal precautions
+  D) Replacing the inner cannula and cleaning the stoma site .
+  E) Changing the soiled tracheostomy ties and securing the tube in place .
+#2137 [Nursin] K=B
+Question You are supervising an RN who was pulled from the medical-surgical floor to the emergency department. The nurse is providing care for a patient admitted with anterior epistaxis (nosebleed). Which of these directions would you clearly prove to the RN? Select all that apply.
+  A) Position the patient supine and turned on his side .
+  B) Apply direct lateral pressure to the nose for 5 minutes.
+  C) Maintain universal body substances precautions .
+  D) Apply ice or cool compresses to the nose .
+  E) Instruct the patient not to blow the nose for several hours.
+#2141 [Nursin]
+R = Rest of the body — Right heart → systemic congestion. Heart condition → Right ventricle fails to pump blood to lungs → blood backs up into systemic circulation. Treatment
+  A) Treat underlying cause (often LHF)
+  B) Diuretics, fluid restriction
+  C) Oxygen
+  D) Position with legs elevated (unless pulmonary edema)
+  E) Peripheral edema (ankles, legs) • JVD (jugular vein distention) • Ascites, hepatomegaly (enlarged liver) • Weight gain • Fatigue, weakness • Anorexia, nausea (GI
+#2144 [Nursin]
+RSV is commonly managed with contact precautions in healthcare settings. Q298. A patient with measles (rubella) is on airborne precautions. Which technique is essential for non-immune persons entering the room? (Ghaith 2, p. 48)
+  A) Gloves
+  B) Gowns
+  C) Masks
+  D) Face shields Suggested
+  ~site 410: A patient with measles (rubeola) is on airborne precautions. Which precaution should non-immune persons enteri => N95 respirator mask
+#2146 [Nursin]
+Recommended chest compression rate during CPR
+  A) 60 per minute
+  B) 80 per minute
+  C) 100–120 per minute
+  D) 140 per minute
+  ~site 14142: What is the normal range for adult heart rate? => 60–100 beats per minute
+#2148 [Nursin]
+Relative stopped post-partum patient from bathing for 40 days, fed saturated fat and reduced fluids. Prioritized patient's understanding about
+  A) Maintaining personal hygiene and balanced nutrition is most important / safe
+  B) Breast feed not affected
+  C) Maintaining personal hygiene
+  D) Rest and relaxation
+#2149 [Nursin]
+Respiratory Nursing :‫تلقرام‬ ‫قناتنا‬ A patient with COPD has an oxygen saturation level of 84%. What is the most appropriate initial nursing intervention? A. Administer oxygen via nasal cannula at 2 L/min
+  A) Immediately apply a non-rebreather mask
+  B) Encourage the patient to breathe deeply
+  C) Prepare the patient for intubation
+  ~site 1314: A patient with COPD has oxygen saturation of 84%. What is the priority nursing intervention? => Administer 2 L oxygen via nasal cannula
+#2150 [Nursin]
+Reverse isolation Reverse (protective) isolation is primarily used for which client?
+  A) Patient with open tuberculosis
+  B) Client with neutropenia
+  C) Client with chickenpox
+  D) Client with wound infection
+#2151 [Nursin]
+Rheumatic Fever - Prevention What should be given monthly to prevent the recurrence of rheumatic fever? 53
+  A) Aspirin B. Benzathine penicillin G
+  B) Amoxicillin
+  C) Acetaminophen
+  ~site 4946: What medication is used to prevent recurrence of rheumatic fever? => Prophylactic penicillin
+#2152 [Nursin]
+Rotavirus infection requires which precaution?
+  A) Airborne
+  B) Droplet
+  C) Contact
+  D) Standard only 1.14 Epidural anesthesia is administered in: A. Intravenous B. Subcutaneous C. Epidural space in spine D. Intramuscular 1.15
+  ~site 2614: Which precaution is required for rotavirus infection? => Contact
+#2153 [Nursin]
+Rotavirus isolation precaution
+  A) Airborne
+  B) Droplet
+  C) Contact precautions
+  D) Standard
+  ~site 159: Measles requires which type of isolation precaution? => Airborne
+#2155 [Nursin]
+SBAR: When a nurse reports patient information, under which letter does the nurse’s observation of patient status fall?
+  A) Situation
+  B) Background
+  C) Assessment
+  D) Recommendation
+#2156 [Nursin]
+Sartafaid sample (probably “Sputum or Stool sample” – infection control concept) When collecting a stool sample for ova and parasites, what is the correct nursing action?
+  A) Refrigerate the sample immediately
+  B) Send the specimen to the lab immediately while warm
+  C) Add preservative to the sample
+  D) Mix with sterile saline Rationale (NCLEX): Ova and parasites can die if the stool cools; therefore, it must be delivered fresh and warm to maintain specimen integrity.
+#2157 [Nursin]
+Scenario ending with “What nursing process did we use” - answer depends on action described
+  A) Assessment (if collecting data)
+  B) Planning (if setting goals)
+  C) Implementation (if performing action)
+  D) Evaluation (if judging outcomes)
+#2160 [Nursin]
+Screening test every 5 years for older adults to reduce mortality
+  A) Cholesterol level
+  B) Dental exam
+  C) Vision test
+  D) Digital rectal exam
+  ~site 760: A geriatric nurse is discussing routine screenings for older adults. Which screening is recommended every 5 ye => Cholesterol.

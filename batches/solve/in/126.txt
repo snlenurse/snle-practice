@@ -1,0 +1,242 @@
+#19054 [Matern]
+A child is diagnosed with nephrotic syndrome. What clinical signs must the nurse look for?
+  A) Hypertension and hyperkalemia
+  B) High fever and joint pain C. Periorbital edema and ascites
+  C) Increased appetite and weight loss
+#19059 [Matern]
+A child is diagnosed with rheumatic fever. What history would the nurse expect to find?
+  A) History of pharyngitis
+  B) History of otitis media
+  C) History of pneumonia
+  D) History of meningitis
+  ~site 19058: A child is diagnosed with rheumatic fever. The nurse suspects a history of: => Recent pharyngitis
+#19065 [Matern]
+A child is hit hard in the chest by a ball during a game. The nurse should immediately assess for signs of a severe injury related to blunt chest trauma, which can cause
+  A) Pulmonary Tension (Pneumothorax)
+  B) Esophageal Rupture
+  C) Appendicitis
+  D) Commotio Cordis or Pulmonary Contusion.
+#19067 [Matern]
+A child is hospitalized because of persistent vomiting. The child should be monitored closely for which problem?
+  A) Metabolic acidosis
+  B) Respiratory acidosis
+  C) Respiratory alkalosis B. Metabolic alkalosis
+  ~site 19068: A child is hospitalized because of persistent vomiting. The nurse should monitor the child closely for which p => Metabolic alkalosis
+#19071 [Matern]
+A child is in pain. What is the appropriate tool to assess the pain?
+  A) Numeric Scale
+  B) FLACC
+  C) Faces Pain Scale
+  D) VAS
+  ~site 20551: A 7-year-old child post-appendectomy is in pain. Which pain scale is most appropriate? => Faces scale
+#19091 [Matern] K=A
+A child is suspected of having meningitis. Which diagnostic test, if positive, confirms the infection? A. Complete blood count
+  A) Lumbar puncture/CSF analysis
+  B) CT scan
+  C) MRI
+  ~site 7681: Which test confirms meningitis? => Lumbar puncture (CSF analysis)
+#19103 [Matern]
+A child presents to the clinic with epistaxis (nosebleed). What is the nurse’s priority action?
+  A) Pinch nose, lean forward
+  B) Lean back
+  C) Pack nose
+  D) Apply ice only
+#19104 [Matern] K=C
+A child presents to the ophthalmology clinic with night blindness, dry eyes, and Bitot spots. Which nutritional deficiency is most likely?
+  A) Vitamin C
+  B) Vitamin D
+  C) Vitamin A
+  ~site 9407: A patient presents with night blindness and vision problems. Which deficiency is most likely? => Vitamin A
+#19105 [Matern]
+A child presents with a fever of 40°C. What is the most appropriate advice to give the mother to help reduce the fever?
+  A) Give the child an antibiotic
+  B) Dress the child in light clothing
+  C) Keep the child fully covered with blankets
+  D) Avoid giving any fluids
+#19111 [Matern]
+A child presents with bruises and cyanosis; the father insists the child is fine. What should the nurse do?
+  A) Call security
+  B) Quickly review lab results to protect the baby
+  C) Ignore the father’s comment
+  D) Ask the father to sign consent
+#19118 [Matern] K=B
+A child presents with dry, cracked lips and anorexia. What is the first action?
+  A) Assess skin turgor and dehydration
+  B) Assess oxygen saturation and child behavior
+  C) Review the last 24-hour intake and output
+#19130 [Matern]
+A child presents with growth retardation, splenomegaly, hepatomegaly, and skeletal abnormalities. Which condition is most likely?
+  A) Sickle cell disease
+  B) Iron deficiency anemia
+  C) Hemophilia B. 40-50% B. Droplet precautions B. Thalassemia
+  ~site 18831: A 3-year-old child presents with severe anemia, growth retardation, splenomegaly, frontal bossing, prominent c => Thalassemia major
+#19141 [Matern]
+A child presents with suspected appendicitis. The nurse observes that flexing the right hip and internally rotating the thigh causes abdominal pain. This finding is known as
+  A) McBurney sign
+  B) Rovsing sign
+  C) Psoas sign
+  ~site 12139: While examining a patient with suspected appendicitis, the nurse flexes the patient's right hip and knee and t => Obturator sign
+#19152 [Matern]
+A child presents with yellow sputum and abnormal breath sounds. Which sound would most likely be heard?
+  A) Wheezing
+  B) Stridor
+  C) Fine crackles
+  ~site 8055: A patient has productive cough with yellow sputum and abnormal breath sounds. Which sound is expected? => Rhonchi
+#19169 [Matern]
+A child vomited 10 times; weight is 8 kg. What is the estimated fluid replacement?
+  A) 800 mL
+  B) 700 mL
+  C) 600 mL
+  D) 500 mL
+  ~site 19175: A child weighs 8 kg. What is the daily fluid requirement (100 mL/kg/day)? => 800 mL
+#19179 [Matern]
+A child with ADHD is very hyperactive and moves excessively. What should the nurse advise the parent?
+  A) Enroll the child in a private school
+  B) Enroll the child in a normal school
+  C) Allow the child to participate in activities that require more movement
+  D) Restrict the child from physical activities
+#19199 [Matern]
+A child with Tetralogy of Fallot presents with clubbing of the fingers. What does this indicate?
+  A) Infection
+  B) Hypoxia
+  C) Nutritional deficiency
+  ~site 18664: Clubbing of fingernails in Tetralogy of Fallot is due to: => Hypoxia
+#19200 [Matern]
+A child with Tetralogy of Fallot presents with nail clubbing. What is the underlying cause?
+  A) Anemia
+  B) Dehydration
+  C) Hypoxia
+  D) Infection
+  ~site 20074: The parent of a child with Tetralogy of Fallot asks why the child has clubbing fingers. What is the correct ex => Hypoxia
+#19207 [Matern] K=A
+A child with Thalassemia receiving multiple blood transfusions, what is the possible complication?
+  A) Thrombocytopenia
+  B) Hypoxia
+  C) (Not relevant options)
+#19209 [Matern]
+A child with Vitamin D deficiency is most likely to develop
+  A) Scurvy
+  B) Anemia
+  C) Pellagra
+#19213 [Matern]
+A child with Wilms tumor, what is expected to see?
+  A) Tachycardia
+  B) Hypertension
+  C) Heart murmur
+  D) Bradycardia
+#19216 [Matern]
+A child with a head injury arrives unconscious to the emergency department. What is the first action?
+  A) Assess pupillary reaction
+  B) Immobilize the cervical spine
+  C) Administer oxygen
+  D) Start IV fluids
+#19224 [Matern] K=B
+A child with appendicitis has a temperature of 38.5°C. What analgesic is most appropriate?
+  A) Morphine
+  B) Paracetamol
+  C) Ibuprofen
+  ~site 4185: A patient with appendicitis reports pain rated 8/10. Which medication is most appropriate? => Morphine
+#19229 [Matern]
+A child with asthma has been absent from school for 9 days. The school nurse visits him at home and refers him to a nearby asthma nurse. What is the nurse’s role?
+  A) Case finder
+  B) Care provider
+  C) Referral agent
+  D) Counselor
+#19233 [Matern] K=A
+A child with asthma is having an acute attack. What is the first nursing intervention?
+  A) Elevate the affected leg.
+  B) Administer oxygen.
+  C) Place the child in a high Fowler's position.
+  ~site 20311: A child with asthma is having an acute attack. What is the first nursing intervention? => Administer a bronchodilator.
+#19249 [Matern]
+A child with constipation needs nursing advice. What is recommended?
+  A) High-fiber diet and ambulation
+  B) Limit fluids
+  C) High protein diet
+  D) Bed rest
+  ~site 660: A breastfeeding mother reports constipation. What diet is most appropriate? => High-fiber diet
+#19259 [Matern]
+A child with diabetes mellitus type 1, what should the mother monitor for?
+  A) Dizziness
+  B) Signs of placenta previa
+  C) Painless vaginal bleeding A. Normal breath sounds A. Hypertension A. Vomiting
+#19261 [Matern]
+A child with diarrhea needs dietary management. What is the appropriate recommendation?
+  A) Clear fluids
+  B) Blend diet
+  C) High-fat diet
+  D) Low-carb diet
+  ~site 508: What is the appropriate diet for a patient with high cholesterol? => Low fat, high fiber diet
+#19270 [Matern]
+A child with hypothyroidism. What should the mother monitor?
+  A) Weight loss
+  B) Delayed growth
+  C) Diarrhea
+  D) Hyperactivity
+#19284 [Matern]
+A child with nephrotic syndrome presents with changes in urine appearance. Which urine characteristic is most commonly associated with nephrotic syndrome?
+  A) Bright red urine
+  B) Cloudy urine
+  C) Dark frothy urine
+  D) Tea-colored urine
+  ~site 11425: What is a characteristic urine finding in nephrotic syndrome? => Dark, frothy urine
+#19285 [Matern]
+A child with nephrotic syndrome will most likely have
+  A) Weight loss
+  B) Hypotension
+  C) Dehydration
+#19292 [Matern]
+A child with rheumatic arthritis and carditis comes for a monthly check-up. Which assessment is essential?
+  A) Echocardiography (ECHO)
+  B) Urine analysis
+  C) Blood sugar
+  D) Pulmonary function test
+#19300 [Matern]
+A child with sickle cell anemia presents to the clinic. What advice should the mother follow?
+  A) Restrict fluids
+  B) Restrict sodium
+  C) Restrict protein
+  D) Restrict fiber
+#19319 [Matern]
+A child with thalassemia – which drug may cause complications?
+  A) Folic acid
+  B) Vitamin C
+  C) Iron supplement
+  D) Calcium
+  ~site 4949: What medication should be given to a patient with thalassemia? => Folic acid
+#19332 [Matern]
+A child with yellow sputum and abnormal breath sounds is noted to have coarse, low-pitched sounds. Which breath sound is this?
+  A) Wheezing
+  B) Crackles
+  C) Rhonchi
+  D) Stridor
+  ~site 8055: A patient has productive cough with yellow sputum and abnormal breath sounds. Which sound is expected? => Rhonchi
+#19349 [Matern]
+A couple is concerned about having another child after the first was born with a genetic disorder. What is the most appropriate action for the nurse?
+  A) Remind them of the challenges and suffering their first child is facing.
+  B) Allow the genetic specialist to make the decision for them.
+  C) Refer the couple to a genetic counseling clinic.
+  D) Provide pamphlets on family planning methods.
+#19352 [Matern]
+A diabetic child is planning to participate in sports activities. What dietary advice should the nurse provide?
+  A) Decrease all food intake before exercise
+  B) Avoid eating before exercise
+  C) Only drink water before exercise
+#19353 [Matern]
+A diabetic mother who didn’t attend clinic appointments delivered a baby weighing 4500g. What else does the nurse expect?
+  A) Hypoglycemia
+  B) Hyperglycemia
+  C) Hyperactivity
+  D) Hypothermia
+#19365 [Matern] K=A
+A healthy baby came to clinic with jaundice. What is the first action for the nurse?
+  A) “How do you view your nursing care?”
+  B) Assess the billirubin level by test
+  C) Assess hemoglobin for mother
+#19379 [Matern]
+A mother asks how to give iron supplements to her child for better absorption. Which instruction should the nurse provide?
+  A) Give with milk
+  B) Give with citrus juice
+  C) Give with antacids
+  D) Give only before bedtime
+  ~site 19086: A child is receiving iron supplements. What is the best instruction for the mother to improve absorption? => Give with citrus juice

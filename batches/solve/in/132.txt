@@ -1,0 +1,202 @@
+#20147 [Matern] K=A
+What is the most important nursing intervention for a child with acute glomerulonephritis (AGN)? :‫التليجرام‬ ‫قناة‬
+  A) Do not palpate abdomen.
+  B) Fluid restriction.
+  C) Bed rest.
+#20148 [Matern] K=A
+What is the most important nursing intervention for a child with acute kidney injury (AKI)?
+  A) Monitor for signs of metastasis.
+  B) Provide renal replacement therapy.
+  C) Identify and treat underlying cause.
+#20149 [Matern] K=A
+What is the most important nursing intervention for a child with appendicitis?
+  A) Provide nutritional support.
+  B) Prepare for surgery.
+  C) NPO.
+#20150 [Matern] K=A
+What is the most important nursing intervention for a child with attention-deficit/hyperactivity disorder (ADHD)?
+  A) Promote a gradual separation.
+  B) Promote self-control.
+  C) Support parents.
+#20151 [Matern] K=A
+What is the most important nursing intervention for a child with autism spectrum disorder (ASD)?
+  A) Set clear boundaries.
+  B) Promote social interaction.
+  C) Support families.
+#20152 [Matern] K=A
+What is the most important nursing intervention for a child with biliary atresia?
+  A) Monitor for edema.
+  B) Provide nutritional support.
+  C) Monitor for jaundice.
+#20153 [Matern] K=A
+What is the most important nursing intervention for a child with brain tumors?
+  A) Prevent complications.
+  B) Manage symptoms.
+  C) Provide emotional support.
+#20154 [Matern] K=A
+What is the most important nursing intervention for a child with bullying?
+  A) Promote developmental milestones.
+  B) Teach coping skills.
+  C) Intervene to stop bullying.
+#20155 [Matern] K=A
+What is the most important nursing intervention for a child with celiac disease?
+  A) Monitor for abdominal pain and diarrhea.
+  B) Provide education about the diet.
+  C) Monitor growth and development.
+#20156 [Matern] K=A
+What is the most important nursing intervention for a child with cerebral palsy?
+  A) Maintain airway patency.
+  B) Promote self-care.
+  C) Support families.
+#20158 [Matern] K=A
+What is the most important nursing intervention for a child with child abuse injuries?
+  A) Promote adequate nutrition.
+  B) Report to authorities.
+  C) Provide emotional support.
+#20159 [Matern] K=A
+What is the most important nursing intervention for a child with chronic illness? :‫التليجرام‬ ‫قناة‬
+  A) Promote developmental milestones.
+  B) Provide education about the condition.
+  C) Support families.
+#20160 [Matern] K=A
+What is the most important nursing intervention for a child with chronic kidney disease (CKD)?
+  A) Manage pain.
+  B) Provide nutritional support.
+  C) Prepare for renal replacement therapy.
+#20161 [Matern] K=A
+What is the most important nursing intervention for a child with cirrhosis?
+  A) Administer antibiotics.
+  B) Provide nutritional support.
+  C) Manage symptoms.
+#20162 [Matern] K=A
+What is the most important nursing intervention for a child with conduct disorder?
+  A) Provide emotional support.
+  B) Promote positive behaviors.
+  C) Support families.
+#20163 [Matern] K=A
+What is the most important nursing intervention for a child with developmental delay?
+  A) Promote mobility.
+  B) Provide early intervention.
+  C) Support families.
+#20164 [Matern] K=A
+What is the most important nursing intervention for a child with domestic violence exposure?
+  A) Promote self-management.
+  B) Provide emotional support.
+  C) Refer to appropriate resources.
+#20165 [Matern] K=A
+What is the most important nursing intervention for a child with eating disorders?
+  A) Ensure safety.
+  B) Provide emotional support.
+  C) Address body image issues.
+#20166 [Matern] K=A
+What is the most important nursing intervention for a child with encephalitis? :‫التليجرام‬ ‫قناة‬
+  A) Maintain airway patency.
+  B) Administer antiviral medications.
+  C) Monitor neurological status.
+#20167 [Matern] K=A
+What is the most important nursing intervention for a child with gastroesophageal reflux (GER)?
+  A) Monitor for bloody diarrhea.
+  B) Feed small, frequent meals.
+  C) Administer antireflux medications.
+#20168 [Matern] K=A
+What is the most important nursing intervention for a child with genetic disorders?
+  A) Prevent complications.
+  B) Provide emotional support.
+  C) Refer to appropriate resources.
+#20169 [Matern] K=A
+What is the most important nursing intervention for a child with grief and loss?
+  A) Provide genetic counseling.
+  B) Encourage expression of feelings.
+  C) Facilitate healthy coping.
+#20170 [Matern] K=A
+What is the most important nursing intervention for a child with hepatitis?
+  A) Administer antibiotics.
+  B) Monitor liver function.
+  C) Prevent spread of infection.
+#20171 [Matern] K=A
+What is the most important nursing intervention for a child with hydrocephalus?
+  A) Maintain airway patency.
+  B) Prepare for surgery.
+  C) Provide emotional support.
+  ~site 11191: The most important nursing action for a client with myasthenia gravis is to: => Maintain airway patency
+#20172 [Matern] K=A
+What is the most important nursing intervention for a child with major depressive disorder?
+  A) Provide a safe and supportive environment.
+  B) Administer antidepressants.
+  C) Encourage participation in activities.
+#20173 [Matern] K=A
+What is the most important nursing intervention for a child with meningitis?
+  A) Identify the poison.
+  B) Administer antibiotics.
+  C) Monitor neurological status.
+#20174 [Matern] K=A
+What is the most important nursing intervention for a child with neuroblastoma?
+  A) Monitor for vision changes.
+  B) Prepare for treatment.
+  C) Provide emotional support.
+#20175 [Matern] K=A
+What is the most important nursing intervention for a child with oppositional defiant disorder (ODD)?
+  A) Maintain a safe environment.
+  B) Promote positive behaviors.
+  C) Support parents.
+#20176 [Matern] K=A DIS
+What is the most important nursing intervention for a child with osteosarcoma?
+  A) Prevent infection.
+  B) Prepare for treatment.
+  C) Provide emotional support.
+#20177 [Matern] K=A
+What is the most important nursing intervention for a child with poisoning?
+  A) Ensure safety.
+  B) Administer antidote.
+  C) Provide supportive care.
+#20178 [Matern] K=A DIS
+What is the most important nursing intervention for a child with retinoblastoma?
+  A) Monitor neurological status.
+  B) Prepare for treatment.
+  C) Provide emotional support.
+#20179 [Matern] K=A
+What is the most important nursing intervention for a child with seizures?
+  A) Monitor neurological status.
+  B) Protect from injury.
+  C) Administer anticonvulsants.
+#20180 [Matern] K=A
+What is the most important nursing intervention for a child with separation anxiety disorder?
+  A) Encourage gradual exposure to feared situations.
+  B) Provide reassurance.
+  C) Support parents.
+#20181 [Matern] K=A
+What is the most important nursing intervention for a child with shaken baby syndrome?
+  A) Maintain airway patency.
+  B) Provide supportive care.
+  C) Report to authorities.
+#20182 [Matern] K=A
+What is the most important nursing intervention for a child with short bowel syndrome?
+  A) Rest.
+  B) Monitor fluid and electrolyte balance.
+  C) Prevent infection.
+#20183 [Matern] K=A
+What is the most important nursing intervention for a child with spina bifida?
+  A) Maintain airway patency.
+  B) Promote mobility.
+  C) Support families.
+#20184 [Matern] K=A
+What is the most important nursing intervention for a child with sudden infant death syndrome (SIDS)?
+  A) Monitor for vomiting.
+  B) Provide education about safe sleep practices.
+  C) Refer to grief counseling.
+#20185 [Matern] K=A
+What is the most important nursing intervention for a child with ulcerative colitis? :‫التليجرام‬ ‫قناة‬
+  A) Monitor for complications.
+  B) Administer anti-inflammatory medications.
+  C) Provide emotional support.
+  ~site 12333: What is the most important nursing intervention for a patient with ulcerative colitis? => Monitor for fluid and electrolyte imbalance.
+#20186 [Matern] K=A
+What is the most important nursing intervention for a child with urinary tract infection (UTI)?
+  A) Monitor blood pressure.
+  B) Encourage fluid intake.
+  C) Provide education about hygiene.
+#20187 [Matern] K=A
+What is the most important nursing intervention for a child with vesicoureteral reflux (VUR)?
+  A) Monitor fluid and electrolyte balance.
+  B) Monitor for UTIs.
+  C) Provide education about the condition.

@@ -1,0 +1,246 @@
+#3708 [Nursin]
+A nurse is caring for a client who received morphine and now has a respiratory rate of 11 breaths per minute. What is the priority?
+  A) Assess respiratory rate and effort closely
+  B) Increase the morphine dose
+  C) Ignore if sleeping
+  D) Give naloxone immediately
+  ~site 4030: A patient received two doses of morphine and now has a respiratory rate of 11/min. What is the priority nursin => Hold the next dose and assess respiratory status
+#3709 [Nursin]
+A nurse is caring for a patient admitted with acute appendicitis who reports a pain score of 8-10 on the numeric scale despite initial interventions. Which medication should the nurse anticipate administering for effective pain management?
+  A) Codeine
+  B) Morphine
+  C) Ibuprofen
+  D) Paracetamol
+  ~site 4185: A patient with appendicitis reports pain rated 8/10. Which medication is most appropriate? => Morphine
+#3715 [Nursin]
+A nurse is doing education about medication during pregnancy. Which statement shows not understanding of the concept?
+  A) Read always the instructions
+  B) Ask your doctor before taking medicines
+  C) It is ok to use any herbal remedies
+  D) Take only prescribed medications
+#3716 [Nursin]
+A nurse is educating a 12-year-old girl newly diagnosed with type 1 diabetes who expresses fear about administering her own insulin injections. What is the best nursing action?
+  A) Recommend parental administration only
+  B) Teach her the proper technique for insulin injection
+  C) Suggest switching to oral hypoglycemics
+  D) Reassure her that injections are painless
+#3717 [Nursin]
+A nurse is educating a patient prescribed isoniazid (INH) for tuberculosis treatment about potential side effects and preventive measures. What supplement should the nurse advise the patient to take with the medication?
+  A) Vitamin B12
+  B) Vitamin B6
+  C) Vitamin C
+  D) Vitamin D
+#3718 [Nursin]
+A nurse is evaluating a 69-year-old patient with hypertension, ST elevation on ECG, diabetes, and who is taking anticoagulant medications. Which factor is most likely to contribute to bleeding risk?
+  A) Age
+  B) Hypertension
+  C) Diabetes
+  D) ST elevation
+#3722 [Nursin]
+A nurse is instructing a patient prescribed prazosin for hypertension on the best time to take the medication. Why is it recommended to take prazosin at bedtime?
+  A) It increases energy levels during the day
+  B) It causes orthostatic hypotension
+  C) It interferes with meals
+  D) It promotes better absorption in the morning
+#3724 [Nursin]
+A nurse is managing a patient with nephrotic syndrome who presents with significant edema in the lower extremities. Which medication should the nurse anticipate administering to reduce the edema?
+  A) Acetaminophen
+  B) Ibuprofen
+  C) Furosemide
+  D) Aspirin
+#3725 [Nursin]
+A nurse is monitoring a client receiving furosemide for heart failure. Which electrolyte imbalance is the priority for the nurse to monitor?
+  A) Hyperkalemia
+  B) Hypokalemia
+  C) Hypernatremia
+  D) Hypocalcemia
+  ~site 3965: A patient is receiving furosemide (Lasix). Which electrolyte imbalance should the nurse monitor for? => Hypokalemia
+#3726 [Nursin]
+A nurse is planning care for a pediatric patient diagnosed with rheumatic fever. Which medication should the nurse anticipate as the primary treatment?
+  A) Amoxicillin
+  B) Penicillin
+  C) Ceftriaxone
+  D) Azithromycin
+#3728 [Nursin]
+A nurse is preparing a patient for morphine, atropine, and adrenaline administration. Which is a priority nursing consideration?
+  A) Allergies
+  B) Vital signs
+  C) Lab values
+  D) Positioning
+#3744 [Nursin]
+A nurse is providing education to a patient taking antibiotics. The nurse should instruct the patient to avoid consuming which of the following?
+  A) Milk and grapefruit
+  B) Red meat
+  C) High-fiber foods
+  D) All of the above
+#3745 [Nursin]
+A nurse is providing prophylactic treatment for a neonate to prevent gonococcal eye infection. Which medication is appropriate for this purpose?
+  A) Ceftriaxone IV
+  B) Tetracycline ointment
+  C) Amoxicillin
+  D) Gentamicin drops
+#3752 [Nursin]
+A nurse is teaching about baclofen for a diabetic client. What side effect should be monitored?
+  A) Decreased insulin demand
+  B) Increased insulin demand
+  C) Hypoglycemia
+  D) Weight loss
+#3755 [Nursin]
+A nurse notices a medication dose appears unusually high but verifies that the physician's order is correct. What should the nurse do?
+  A) Hold the medication
+  B) Contact pharmacy immediately
+  C) Administer the medication as prescribed
+  D) Report the physician
+#3763 [Nursin]
+A nurse observes a colleague making a medication error that did not result in patient harm. What is the first action the nurse should take?
+  A) Ignore
+  B) Report to supervisor immediately
+  C) Discuss privately with nurse
+  D) Document in chart
+#3764 [Nursin]
+A nurse observes a colleague recording medications in the EMR before administering them to the patient. What is the appropriate action?
+  A) Ignore it as common practice
+  B) Report the unsafe practice
+  C) Remind the colleague about proper documentation timing
+  D) Document the observation
+#3779 [Nursin]
+A nurse realizes after leaving her shift that she forgot to document a medication administration. What is the most appropriate action?
+  A) Ask the next nurse to document it
+  B) Document it as a late entry with the correct information
+  C) Ignore the omission
+  D) Document it the next day without notation
+  ~site 8898: A nurse remembers the next day that she forgot to document an event. What should she do? => Enter a late entry with the correct date, time, an
+#3782 [Nursin] K=B
+A nurse received a patient one day post-operative. She expected to give an antibiotic but didn't find any antibiotic for the patient written in the medication record. After reviewing the doctor's order, she found an antibiotic in the order. And the another nurse did not give it, and the patient missed 3 doses. What is the appropriate measure the nurse should do to prevent harm from the nurse's malpractice?
+  A) Ask dr. to make another prescription
+  B) Complain incident report (An incident report documents deviations from standard care, allowing for investigation and prevention of future errors.)
+  C) Write the rationale in the patient's record 98.An elderly patient is admitted to the hospital with urinary incontinence, dry skin, and cracks on their lips and is restrained in bed due to pulling out the feeding tube. What is the most important action for the nurse to
+#3790 [Nursin]
+A nurse receives the serum digoxin level result of 2.6 ng/mL (normal 0.8–2 ng/mL). Which nursing action is most important?
+  A) Notify the physician
+  B) Check previous vital signs
+  C) Withhold next dose
+  D) Administer scheduled dose
+  ~site 4890: A male patient's digoxin level is 2.6 ng/mL (normal 0.8-2 ng/mL). Which nursing action is most important? => Withhold the next dose
+#3791 [Nursin]
+A nurse receiving a patient on the next shift finds an ampule of a medication with a similar name behind the patient. What is the nurse’s responsibility?
+  A) Give double dose of the correct medication
+  B) Inform the responsible nurse
+  C) Ignore it
+#3795 [Nursin]
+A nurse sees a physician wrote an excessively high dose. What is the correct action?
+  A) Give as written
+  B) Clarify with the physician and follow chain of command if needed
+  C) Give half dose
+  D) Ignore
+#3796 [Nursin]
+A nurse sees her colleague document a medication dose in the EMR with a 10% increase. When questioned, the colleague states the system records inaccurately. What is the best action?
+  A) Accept the explanation
+  B) Report the falsification of records
+  C) Suggest fixing the system
+  D) Document the conversation
+#3797 [Nursin]
+A nurse teaches a 13-year-old patient how to give insulin. This nursing action is described as
+  A) Inspiring
+  B) Empowering
+  C) Enabling
+  D) Encouraging
+  ~site 3150: A nurse is teaching a 13-year-old patient how to give an insulin injection. What is the best description of th => Empower
+#3809 [Nursin]
+A patient 4 years old needs to receive a doctor-prescribed medication at a dosage of 12 mg/kg/day. The medication is available in a concentration of 125 mg/5 ml. The patient’s body weight is 25 kg. How many ml per day should be given to the patient? : ‫مستعدين‬ ‫كم‬ّ‫ل‬‫وخ‬ ‫التليجرام‬ ‫على‬ ‫قناتنا‬ ‫تابعوا‬ 9/9/2025 English MCQs with Answers 1. A pregnant woman is admitted with cord prolapse. What is the most appropriate nursing position for the patient?
+  A) Semi-Fowler's position
+  B) Prone position
+  C) Knee-chest position or Trendelenburg position
+  D) Lithotomy position
+  ~site 3459: A 4-year-old child needs to receive a prescribed medication at a dosage of 150 mg/day. The available concentra => 6 mL per day
+#3810 [Nursin]
+A patient 4 years old needs to receive a doctor-prescribed medication at a dosage of 12mg/ kg/day. The medication is available in a concentration of 125mg/5ml. The patient's body weight is 25kg. How many ml per day should be given to the patient?
+  A) 4 ml TID
+  B) 3 ml BID
+  C) 2 ml QID
+  D) 4 ml PRN
+  ~site 3459: A 4-year-old child needs to receive a prescribed medication at a dosage of 150 mg/day. The available concentra => 6 mL per day
+#3811 [Nursin]
+A patient 4 years old needs to receive a doctor-prescribed medication at a dosage of 150 mg for one week. The medication is available in a concentration of 125mg/5ml. How many ml should be given?
+  A) 6 ml
+  B) 3 ml
+  C) 5 ml
+  D) 4 ml
+  ~site 3464: A 4-year-old patient was prescribed a medication with a dosage of 150 mg per day for one week. The medication  => 3 mL
+#3819 [Nursin] K=A
+A patient arrives in the emergency department with severe agitation and insomnia. Which medication should the nurse prepare to administer?
+  A) Lorazepam
+  B) Clozapine
+  C) Haloperidol
+  ~site 12901: A psychiatric ER patient presents with severe agitation and insomnia. Which medication is priority? => Lorazepam
+#3824 [Nursin]
+A patient at risk for deep vein thrombosis (DVT) is admitted. Which nursing intervention is most appropriate?
+  A) Encourage prolonged bed rest
+  B) Apply compression stockings
+  C) Administer high-dose heparin orally
+  D) Limit fluid intake
+  ~site 9604: A patient with DVT is admitted. Which intervention is most appropriate? => Compression stockings
+#3826 [Nursin]
+A patient brings a prescription to the nurse containing several medications. Which medication should the nurse clarify or ask more information about before administration?
+  A) Furosemide (Lasix) 40 mg
+  B) Ampicillin 500 mg
+  C) A narcotic analgesic (pain medication)
+  D) Iron supplement
+  ~site 3406: Which medication should the nurse be most concerned about and seek clarification further assessment for, due t => A Narcotic/Opioid Analgesic
+#3827 [Nursin] K=B
+A patient called the Ministry of Health at 937 to report that she lost her medication. She asked whether she can obtain it over the counter. What type of medication is allowed to be taken in that manner?
+  A) Antipsychotic
+  B) NSAIDs
+  C) Contraceptive
+#3828 [Nursin]
+A patient called the hospital and asked about cholesterol medication if it causes extreme leg pain. What should the nurse say?
+  A) Medicine is working
+  B) Book for doctor appointment
+  C) Come as soon as possible to ER
+  D) Stop the medication
+#3830 [Nursin]
+A patient came out of surgery and was given strong analgesic during the operation. The doctor prescribed pain medication every 4 hours. The patient is complaining of pain. What should you do?
+  A) Give half dose
+  B) Ignore patient
+  C) Allow for 4 hrs then give PRN dose
+  ~site 13969: Postoperative patient given strong analgesia in OR, doctor prescribed PRN every 4 hours. Patient complains of  => Inform doctor
+#3831 [Nursin]
+A patient comes for medication review prescribed by doctor. Which medication requires verification with the physician?
+  A) Lasix STAT
+  B) Codeine PRN
+  C) Routine maintenance medication
+  D) Vitamin supplement
+#3848 [Nursin]
+A patient develops skin rash and dyspnea after IV antibiotic. What should you do?
+  A) Continue medication and monitor
+  B) Reduce medication dose
+  C) Give antihistamine
+#3873 [Nursin]
+A patient has depression and on antidepressants medication .while the nurse caring him he asked ( how long the medication takes to reach the effectiveness )The proper nurse response is?
+  A) 4 days
+  B) 4 days
+  C) 18 days
+  D) a month
+#3902 [Nursin]
+A patient is admitted with symptoms including extreme weight loss, vomiting, and abdominal pain. Lab tests are negative for H. Pylori infection. Which class of medication is the patient most likely to be prescribed initially?
+  A) Calcium Channel Blockers.
+  B) Proton Pump Inhibitors (PPIs).
+  C) Antipsychotics.
+  D) Beta Blockers. Maternal & Child Health (MCH)
+#3904 [Nursin]
+A patient is at high risk for falls due to medication side effects. The most likely complication is
+  A) Infection
+  B) Fever
+  C) Hypertension
+#3916 [Nursin] K=A
+A patient is on warfarin. What should the nurse instruct the patient to avoid?
+  A) Apical pulse.
+  B) Citrus fruits.
+  C) Dairy products.
+  ~site 5079: A patient is on warfarin. What should the nurse instruct the patient to avoid? => Green leafy vegetables
+#3928 [Nursin]
+A patient is prescribed Quinidine, an antiarrhythmic drug. The nurse should prioritize patient teaching regarding which significant potential side effect?
+  A) Increased blood glucose levels.
+  B) Serious cardiac dysrhythmias (e.g., prolonged QT interval).
+  C) Urinary retention.
+  D) Increased intracranial pressure (ICP). 79. The nurse enters a patient's room to administer a scheduled oral medication at 10:00 PM، only to find the patient fast asleep. The

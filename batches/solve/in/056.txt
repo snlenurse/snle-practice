@@ -1,0 +1,246 @@
+#8129 [Adult ]
+Family says they received incorrect discharge info from the previous nurse. What should the current nurse do?
+  A) Report to supervisor
+  B) Check documentation of discharge instructions
+  C) File a formal complaint
+#8131 [Adult ] K=A DIS
+Fluid in pleural cavity?
+  A) Pneumothorax
+  B) Pleural effusion
+  C) Hemothorax
+  D) Empyema
+  ~site 10219: Collection of air in the pleural space is known as: => Pneumothorax
+#8135 [Adult ]
+Girl complains of PMS symptoms. What should the nurse advise?
+  A) Report to doctor at every visit
+  B) Take medication
+  C) Record symptoms when they occur
+#8138 [Adult ] K=A DIS
+Hepatitis B vaccine is given at what age?
+  A) Birth
+  B) 1 year
+  C) 5 years
+  D) 10 years
+  ~site 10603: MMR vaccine is given at: => 12 months
+#8148 [Adult ] K=A DIS
+How to check peripheral eye?
+  A) Hand washing before and after patient contact
+  B) Eye acuity
+  C) Oculomotor
+  D) None of the above
+#8150 [Adult ] K=B DIS
+IQ 45 what level of mental retardation?
+  A) moderate mental retardation B-severe mental retardation.
+  B) Restrict activity
+  C) mild mental retardation.
+#8151 [Adult ]
+IV infusion: 900 ml in 6 hours with drop factor 20. Calculate drops/min.
+  A) 20
+  B) 30
+  C) 40
+  D) 50
+  ~site 4436: Child 4 years old, weight 16kg, taking paracetamol tablets 200mg. Doctor ordered 250mg IV every 8 hours. Calcu => Calculate based on drop factor provided
+#8153 [Adult ] K=C DIS
+In a dark-skinned patient, cyanosis is best assessed by examining the
+  A) Arms
+  B) Legs
+  C) Lips and oral mucosa
+  D) Abdomen
+  ~site 11775: Where is cyanosis best observed in dark-skinned patients? => Lips and mucous membranes
+#8154 [Adult ]
+In hyperthyroidism, which hormones are increased?
+  A) TSH
+  B) T3 and T4
+  C) Parathyroid hormone
+  ~site 10575: Laboratory findings in hyperthyroidism include: => Increased T3 and T4, decreased TSH
+#8155 [Adult ]
+In nephrotic syndrome, which classic symptom is expected?
+  A) Hematuria
+  B) Generalized edema
+  C) Hypertension only
+  D) Abdominal rigidity
+  ~site 9262: A patient is diagnosed with nephrotic syndrome. Which symptom is expected? => Abdominal pain
+#8156 [Adult ]
+In newborns, increased right atrial pressure after birth causes closure of what?
+  A) Ductus arteriosus
+  B) Foramen ovale
+  C) Umbilical vein
+  D) Pulmonary vein
+  ~site 16952: Which fetal structure closes after birth due to increased left atrial pressure? => Foramen ovale
+#8160 [Adult ]
+Meaning of “at bed time”?
+  A) AM
+  B) BID
+  C) HS
+  D) PRN
+  ~site 3323: Bedtime medication is ordered as: => HS
+#8161 [Adult ] K=C DIS
+Measles is transmitted through which route?
+  A) Contact
+  B) Droplet only
+  C) Airborne
+  D) Blood
+#8162 [Adult ] K=B
+Meningitis 2 signs of meningitis : (170) Patient with meningitis after treatment with effect MCV, how to now is effect from this sign?
+  A) CBC
+  B) Negative Brzezinski sign
+  C) Relive headache (171) Patient came to ER and diagnosed with meningitis. How should the nurse handle with patient? B. Use mask N95 all times C. Limit the visitors
+#8164 [Adult ] K=C
+Most common cause of hospital-acquired infection
+  A) Environment
+  B) Bloodstream
+  C) Person-to-person
+#8167 [Adult ]
+Nancy, a primipara who is due to deliver next week, calls and tells the nurse she has been having contractions every four minutes for an hour. Before asking any further questions, the nurse confirms that Nancy knows how to correctly time contractions, which is
+  A) from the end of one contraction to the beginning of the next.
+  B) from the beginning of one contraction to the end of the next.
+  C) from the end of one contraction to the end of the next.
+  D) from the beginning of one contraction to the beginning of the next
+  ~site 16424: How is the frequency of uterine contractions calculated? => From beginning of one contraction to beginning of 
+#8168 [Adult ]
+Nurse hears about patient’s DNR, but patient verbally refuses it. Best nurse action
+  A) Tear the paper
+  B) Ignore patient’s wish
+  C) Report to multidisciplinary team
+  D) Document only
+#8169 [Adult ]
+Nurse starting morning shift finds hypothyroidism patient with HR 54. Which is priority?
+  A) Patient with hypothyroidism HR 54
+  B) Patient with hyperthyroidism HR 95
+  C) Patient with Cushing’s syndrome
+  D) COPD patient with SpO₂ 95%
+#8171 [Adult ]
+Palilalia : a language is order characterized by the involuntary repetition of syllables words or phrases. ‫بيعيد‬ ‫المريض‬ )‫مرات‬ ‫عدة‬ ‫كالمه‬ ‫من‬ ‫كلمة‬ ‫اخر‬ ‫او‬ ‫مقطع‬ ‫اخر‬ 1350. The nurse caring for a client with a vocal tic disorder document that he has palilalia what is the definition of palilalia?
+  A) Repeating ones own sound or words
+  B) Repeating what others says
+  C) Repeating certain words or phrases out of context 1351. Thoughts blocking: cessation of thoughts in the middle of sentence unable continue train of thought often new thoughts come up unrelated to the topic )‫يتوقف‬ ‫فجاءة‬ ‫معك‬ ‫الكالم‬ ‫اثناء‬ ‫مريض‬ (
+#8174 [Adult ]
+Patient asked a question, and the nurse changed the subject. What is this an example of?
+  A) Clarifying
+  B) Therapeutic communication
+  C) Changing the subject
+  D) Exploring
+#8175 [Adult ]
+Patient came to ER diagnosed with COPD. Which of the following diagnosis consider same COPD in characteristics? A. Air hunger B. Asthma C. Pneumonia
+  A) Misuse
+  B) Overuse
+  C) Lowuse
+#8176 [Adult ] K=A
+Patient came to ER diagnosedwith COPD . Which of the following diagnosis consider same COPD in characteristics ?
+  A) Air hunger
+  B) Asthma
+  C) Pneumonia
+#8177 [Adult ]
+Patient has cystic fibrosis the nurse want to perform posture drainage . when is the best time for posture drainage ?
+  A) Before meal
+  B) After meal
+  C) Before sleep
+  D) After half and hour of a meal
+  ~site 7784: Patient has cystic fibrosis and the nurse wants to perform postural drainage. When is the best time for postur => Before meals
+#8178 [Adult ]
+Patient has low platelet low hemoglobin low WBCs
+  A) Prevent bleed
+  B) Check vital
+  C) Reverse isolation 952. A child has diarrhea 7 times and he is irritable and loss his skin turgor what is the degree of dehydration? A. Mild B. moderate C. sever
+  D) extensive
+  ~site 19679: An 11-month-old infant has diarrhea, sunken eyes, and poor skin turgor. What is the degree of dehydration? => Moderate
+#8179 [Adult ]
+Patient is on patient-controlled analgesia (PCA). What requires immediate attention?
+  A) Nausea
+  B) Respiratory rate 8
+  C) Drowsiness
+  D) Heart rate 90
+#8180 [Adult ]
+Patient just out of recovery room complaining of pain. First action
+  A) Increase dose
+  B) Document pain not severe
+  C) Give PRN analgesic
+  D) Assess pain
+#8183 [Adult ] K=B DIS
+Patient starting TPN. Should start gradually to prevent
+  A) Hypoglycemia
+  B) Hyperglycemia
+  C) Electrolyte depletion
+  D) Fluid overload
+  ~site 23: Why is Total Parenteral Nutrition (TPN) usually started gradually? => To prevent hyperglycemia
+#8184 [Adult ]
+Patient take a full course of treatment Levofloxacin for pneumonia what confirmed that treatment was effective ?
+  A) decrease haemoglobin level
+  B) decrease wbc count
+  C) low platelets count
+  D) high hematocrite
+#8185 [Adult ] K=B
+Patient take anticoagulant daily. What is the common risk factor should the nurse concern?
+  A) Infection
+  B) Bleeding
+  C) Pain
+#8186 [Adult ]
+Patient upset because respiratory therapist didn’t come; nurse says “He was probably busy.” What type of response is this?
+  A) Empathy
+  B) Giving advice
+  C) Defending
+  D) Clarifying
+#8188 [Adult ]
+Patient with DKA: first intervention
+  A) Start IV fluids
+  B) Give oral glucose
+  C) High-protein diet
+  D) Administer insulin
+  ~site 4691: Patient with DKA – first nursing intervention? => Start IV fluids (0.9% normal saline)
+#8189 [Adult ]
+Patient with Osteoporosis what the best exercise he should practice
+  A) Walking
+  B) Bowling 956. Patient feeling hand numbness which medication should receive A. Vitamin C B. Vitamin K
+  C) B12
+  D) Folic acid
+  ~site 4658: Patient feeling hand numbness which medication should receive? => B12
+#8190 [Adult ] K=C
+Patient with SLE. Which statement indicates need for further education?
+  A) Exposure to sun will harm my skin
+  B) Hypertension must be anticipated
+  C) Hypertension is not common with SLE
+#8191 [Adult ]
+Patient with ongoing potassium infusion he has burning sensation ant the site of infusion what should the nurse do first
+  A) Stop infusion
+  B) Document as normal finding
+  C) Slow rate and call the doctor
+  D) Inform the doctor
+#8192 [Adult ] K=B
+Patient with pacemaker. What is the dischrage instructions should the nurse give?
+  A) Report doctor if doing heavy activity or carry more than 20 kg
+  B) Inform doctor if the ring out reading of normal rate
+  C) Do light exercise
+#8193 [Adult ]
+Patient with right sided hemi paresis . What is the brain part is affected?
+  A) Brain stem
+  B) Frontal lope
+  C) Partial lobe
+  D) Brain ganglia
+  ~site 10868: Patient with right sided hemiparesis . What is the brain part is affected? => Frontal lobe
+#8195 [Adult ] K=D DIS
+Pernicious anemia complications?
+  A) Bleeding problems
+  B) Neuropathy
+  C) Glossitis
+  D) All of the above
+#8196 [Adult ]
+Pernicious anemia requires supplementation of
+  A) Vitamin B12
+  B) Vitamin C
+  C) Folic acid
+  D) Vitamin D
+  ~site 10885: Pernicious anemia occurs primarily due to deficiency of which vitamin? => Vitamin B12
+#8197 [Adult ]
+Positive Homan’s sign indicates
+  A) Pain in the calf during dorsiflexion
+  B) Numbness in the foot
+  C) Tingling in the toes
+  D) Swelling in the thigh
+  ~site 986: A nurse performs the Homan sign assessment. Which finding is considered positive? => Pain in the calf during dorsiflexion of the foot
+#8200 [Adult ]
+Rickets is caused by deficiency of
+  A) Vitamin C
+  B) Vitamin D
+  C) Vitamin A
+  D) Vitamin K
+  ~site 11341: Vitamin for eye health: => Vitamin A

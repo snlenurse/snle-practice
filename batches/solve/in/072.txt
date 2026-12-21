@@ -1,0 +1,240 @@
+#10758 [Adult ] K=B
+Patient came to hospital with his wife. The wife asked the nurse to appky saudi culture during giving medical and nursing care. What should the nurse know about this culture?
+  A) Saudi use folk tradition
+  B) Family has strong tight
+  C) Most common is Nuclear family
+#10764 [Adult ]
+Patient developed complications during blood transfusion including fever and dyspnea. What is the first intervention?
+  A) Give antihistamine
+  B) Slow transfusion rate
+  C) Give corticosteroids
+#10767 [Adult ]
+Patient diagnosed with nephrotic syndrome. See lab result Hgb 12. 5 g/dl What is the most common complication for nephrotic syndrome?
+  A) UTI
+  B) Peritonitis
+  C) Bladder infection
+  D) Hypertension encephalopathy
+#10773 [Adult ]
+Patient experiences shortness of breath when lying flat and uses three pillows for comfort. This is called
+  A) Dyspnea
+  B) Orthopnea
+  C) Tachypnea
+  D) Bradypnea
+  ~site 9044: A patient experiences shortness of breath when lying flat and sleeps on three pillows. This condition is calle => Orthopnea
+#10785 [Adult ]
+Patient has pain, what is the most appropriate to assess pain ?
+  A) Facial expression
+  B) Restless
+  C) Patient tell I have pain 7/10
+#10786 [Adult ]
+Patient has projectile vomiting, weight loss, and olive-like mass. What is the diagnosis?
+  A) Intussusception
+  B) Gastroenteritis
+  C) Appendicitis
+  ~site 17796: A newborn presents with projectile vomiting, weight loss, and an olive-like mass in the epigastrium. What is t => Pyloric stenosis
+#10787 [Adult ]
+Patient health perception: Which type of question encourages elaboration?
+  A) Analytical
+  B) Focused/closed
+  C) Yes/no
+  ~site 10698: To assess a patient's health perception, which type of question should the nurse use? => Open-ended
+#10790 [Adult ]
+Patient in ER with vomiting and diarrhea ×3. What is the appropriate IV fluid?
+  A) 9% Normal saline
+  B) Dextrose 5%
+  C) Half normal saline
+  D) Albumin
+  ~site 9181: A patient has severe edema. Which IV fluid should be avoided unless specifically prescribed? => Normal saline
+#10794 [Adult ]
+Patient is prescribed benzodiazepines. Which should be avoided?
+  A) Alcohol
+  B) Water
+  C) Soft diet
+  D) Vitamin supplements
+  ~site 12694: A patient is prescribed Benzodiazepines. Which substance should the nurse instruct the patient to avoid? => Alcohol
+#10797 [Adult ]
+Patient not following doctor’s plan
+  A) Confront patient
+  B) Be assertive & caring
+  C) Ignore
+  D) Report only
+#10804 [Adult ] K=B
+Patient post, the goal for him to be mobile at 9 but he mobilized at 12, what should the nurse do?
+  A) delay discharge process
+  B) discharge and write goal met
+  C) collaboration with therapist to review goal and plan.
+#10805 [Adult ]
+Patient post-D&C: sexual intercourse advice
+  A) Resume immediately
+  B) Wait 1 week
+  C) Avoid 2 weeks
+  D) Only once
+#10806 [Adult ]
+Patient post-IV infusion found infusion completed early. Correct action
+  A) Check vitals and notify physician
+  B) Recheck infusion pump only
+  C) Ignore
+  D) Restart infusion
+#10807 [Adult ]
+Patient presents with classic appendicitis symptoms (RLQ pain, nausea, fever). What is the expected diagnosis?
+  A) Gastroenteritis
+  B) Appendicitis
+  C) Constipation
+  D) UTI
+#10810 [Adult ]
+Patient receiving IV fluids develops swelling and pink discoloration of the hand. What is this condition?
+  A) Infiltration
+  B) Thrombosis
+  C) Embolism
+  ~site 9452: A patient receiving IV fluids develops swelling and pink discoloration at the site. What is this? => Phlebitis
+#10811 [Adult ]
+Patient receiving blood transfusion develops breathing difficulty and headache. What are these symptoms of?
+  A) Allergic reaction
+  B) Hemolytic reaction
+  C) Febrile reaction
+  ~site 8542: A client receiving a blood transfusion develops dyspnea, crackles, and hypertension after 30 minutes. This is  => Transfusion-associated circulatory overload
+#10812 [Adult ]
+Patient receiving blood transfusion develops fever and dyspnea. Nurse should
+  A) Continue transfusion
+  B) Stop transfusion and notify doctor
+  C) Give antihistamine only
+  D) Remove IV
+  ~site 9461: A patient receiving blood transfusion develops fever after 15 minutes. What is the next step? => Stop transfusion and call the doctor
+#10815 [Adult ]
+Patient refuses doctor’s plan. Nurse should
+  A) Ignore
+  B) Force
+  C) Be assertive and caring
+  D) Report only
+  ~site 9474: A patient refuses to follow a doctor's instructions. What is the best nurse response? => Be assertive and caring
+#10817 [Adult ]
+Patient reports coldness and swelling at IV site. This indicates
+  A) Phlebitis
+  B) Infiltration
+  C) Extravasation
+  D) Infection
+  ~site 11224: The nurse observes pink skin, edema, and tenderness at the IV site. This indicates: => Phlebitis
+#10818 [Adult ] K=C
+Patient said to the nurse i felt sick when my wife wanted to get divorced, What should the nurse reply?
+  A) Why are you sad,
+  B) It’s okay anyone can divorce,
+  C) How did you feel when you got divorced
+#10820 [Adult ]
+Patient sometimes uses wheelchair with assistance. What is the highest risk?
+  A) Pressure sores
+  B) Falls
+  C) Pain
+  D) Fatigue
+#10824 [Adult ]
+Patient toothbrush & bathing should be written in
+  A) Daily care activity / ADLs flow sheet
+  B) Medication chart
+  C) Progress notes
+  D) Care plan
+#10830 [Adult ]
+Patient will start TPN and should be started gradually to prevent which of the following?
+  A) Hypoglycemia
+  B) Hyponatremia
+  C) Hyperkalemia
+  ~site 8212: TPN should be started gradually to prevent: => Hyperglycemia
+#10831 [Adult ]
+Patient will start TPN and should stopping gradually to avoid which ?
+  A) hyperinsulinemia
+  B) hypoinsulinemia
+  C) hypoglycaemia
+  D) hyperglycaemia
+  ~site 6165: A patient will start total parenteral nutrition (TPN). It should be started gradually to avoid which complicat => Hyperglycemia
+#10832 [Adult ]
+Patient with Addisonian crisis. Best nursing action
+  A) Provide warmth
+  B) Administer diuretics
+  C) Restrict fluids
+  D) Provide oxygen
+#10834 [Adult ] K=A
+Patient with COPD came to ER. The patient was very exhausted. He was complaining shortness of breathing and cough. What is the most appropriate PaO2 percentage should be given for him?
+  A) Airway clearance
+  B) 80 or high
+  C) 70 mmhg 22
+#10835 [Adult ]
+Patient with Stoma . Which color of stool should the nurse find in first time?
+  A) Bright red 
+  B) Dry dark red
+  C) Moist Dark red
+  D) Purple
+#10838 [Adult ]
+Patient with appendicitis experiencing abdominal pain. Which analgesic is safest?
+  A) Morphine
+  B) Ibuprofen
+  C) Codeine
+  D) Paracetamol
+  ~site 4185: A patient with appendicitis reports pain rated 8/10. Which medication is most appropriate? => Morphine
+#10843 [Adult ]
+Patient with cirrhosis presents with confusion, tremor, and flapping hands. Which lab to check?
+  A) Ammonia level
+  B) Bilirubin
+  C) Albumin
+  D) AST
+#10847 [Adult ]
+Patient with drooling, masked face, shuffling gait. Most likely diagnosis
+  A) Parkinson’s disease
+  B) Substance abuse
+  C) Traumatic brain injury
+  D) Transient ischemic attack
+  ~site 8012: A 72-year-old patient presents with a blank, mask-like facial expression, drooling, a high-pitched monotone vo => Parkinson’s disease
+#10856 [Adult ]
+Patient with hearing loss in left ear, where to place tuning fork for Weber test?
+  A) Left ear
+  B) Right ear
+  C) Behind ear C. Middle of forehead
+#10864 [Adult ]
+Patient with ongoing potassium infusion has burning sensation at site of infusion. What should nurse do FIRST?
+  A) Stop the infusion (potassium is a vesicant/irritant, stop immediately if pain/burning occurs to prevent infiltration/extravasation)
+  B) Document
+  C) Slow rate and call doctor
+  D) Inform doctor
+#10866 [Adult ]
+Patient with rheumatic fever - what should we suspect?
+  A) Heart disease
+  B) Joint infection
+  C) Kidney disease
+#10867 [Adult ]
+Patient with right side hemiplegia, how to prevent pressure sores?
+  A) Apply moist cream to the back
+  B) Keep patient in same position
+  C) Use heating pad
+#10874 [Adult ]
+Patient with terminal cancer wants focus on daily activity, not disease. Appropriate nursing action
+  A) Focus on daily activity
+  B) Discuss disease
+  C) Provide education only
+  D) Ignore patient
+#10875 [Adult ]
+Patient with thalassemia, stable after transfusion: next nursing action?
+  A) Nothing
+  B) Report vitals, signs of reaction
+  C) Give meds
+  D) Discharge
+#10891 [Adult ]
+Physiological jaundice in newborns typically presents around
+  A) 4 days of life
+  B) 7 days of life
+  C) 10 weeks of life
+  D) 3 months of life
+#10895 [Adult ]
+Positive Brudzinski sign indicates
+  A) Stroke
+  B) Meningitis
+  C) Encephalopathy
+  D) Epilepsy
+#10902 [Adult ]
+Pressure ulcers most commonly develop over
+  A) Forearms
+  B) Bony prominences such as sacrum, heels, and ischial tuberosities
+  C) Abdomen
+  D) Neck Correct: B
+#10910 [Adult ]
+Priority action when a patient decides to leave AMA
+  A) Obtain implied consent
+  B) Document refusal and inform physician
+  C) Ask family to persuade patient
+  D) Discharge without documentation :‫تلقرام‬ ‫قناتنا‬

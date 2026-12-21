@@ -1,0 +1,245 @@
+#8340 [Adult ]
+Which of the following is the first intervention that his friend makes? 1 let him cry 2 Hold him and lie down on his back. 3 share a hot drink. 4 drinks a cold beer
+  A) Restrain patient once if need.
+  B) Call the doctor if patient be aggressive to restrain.
+  C) Do not follow the order and call supervisor.
+  D) Isolate the patient and not restrain.
+  ~site 9907: The doctor writes a new PRN restraint order for an aggressive patient. Which nurse response shows correct unde => Do not follow the order and call supervisor.
+#8342 [Adult ]
+Which of the following is the main disadvantages of home care visit
+  A) Time consuming for healthcare team
+  B) Inexpensive than hospital care
+  C) Easy access to equipment or consultation
+  D) Nurses have more control on mother's distraction
+#8343 [Adult ]
+Which of the following is the study of interactions are relationship between living organism and their environment ?
+  A) Ecology.
+  B) Pathology
+  C) Microbiology
+  D) Parasitology
+  ~site 7957: The relationship between organisms and their environment is called: => Ecology
+#8344 [Adult ]
+Which of the following patient education is the most important in case of eye infection?
+  A) Cover eye for protection
+  B) Apply warm pads
+  C) Wash face two times a day
+  D) Take more fluids and eat balanced diet
+#8347 [Adult ]
+Which of the following routes is used to administered Diphtheria, Tetanus and pertussis DTP vaccine?
+  A) Oral
+  B) Intramuscular
+  C) Subcutaneous
+  D) Intradermal
+  ~site 11148: The MMR vaccine is administered by which route? => Subcutaneous
+#8350 [Adult ]
+Which of the following would be the proper interpretation by the nurse for a chromosomal analysis showing 46, XY?
+  A) Normal male
+  B) Abnormal male
+  C) Normal female
+  D) Abnormal female
+#8351 [Adult ]
+Which one of the following is the reservoir for the pathogens causing Hepatitis C?
+  A) Blood
+  B) Bowel
+  C) Bladder
+  D) Bronchioles
+#8353 [Adult ] K=B DIS
+Which vaccinations are recommended for elderly patients?
+  A) MMR and Varicella
+  B) Pneumococcal and Influenza
+  C) HPV and Meningococcal
+  D) Rotavirus and Hepatitis A
+  ~site 12099: Which vaccinations are given at 9 months? => MMR and Varicella
+#8354 [Adult ] K=C DIS
+Which vaccine is routinely administered at 12 months of age?
+  A) DTaP
+  B) Hepatitis B
+  C) MMR
+  D) IPV
+  ~site 19547: A nurse is reviewing the immunization schedule for a child. Which vaccine is routinely administered at 12 mont => MMR vaccine
+#8356 [Adult ] K=A DIS
+Which vaccines are routinely recommended for older adults?
+  A) Influenza and pneumococcal vaccines
+  B) Influenza and diphtheria vaccines only
+  C) Rotavirus and MMR vaccines
+  D) Varicella and BCG vaccines
+  ~site 12094: Which two vaccines are routinely recommended for older adults? => Influenza and pneumococcal vaccines
+#8360 [Adult ] K=B
+Why do we give the patient plasma?
+  A) Immunity
+  B) stability
+  C) Fighting Virus
+#8361 [Adult ] K=A DIS
+Why is Vitamin K administered to newborns?
+  A) Prevent hemorrhagic disease of the newborn
+  B) Improve vision
+  C) Prevent jaundice
+  D) Boost immunity
+  ~site 5059: Why is Vitamin K given to newborns and what is the dose? => Prevent bleeding/hemorrhagic disease; 0.5-1 mg IM
+#8362 [Adult ] K=A
+Why is the patient educated to drink cranberry juice after having a stone removed?
+  A) Recumbent
+  B) Increase urine output
+  C) Inhibit urinary retention
+#8363 [Adult ] K=B
+Woman went to gynecological clinic for routine examination then she diagnosed for positive Chlamydia. What is this considered?
+  A) Clinical
+  B) Sub clinical
+  C) Suspect
+#8364 [Adult ] K=A
+Woman with severe pain in left iliac fossa and tenderness. They request for her CT. What should the nurse expect on CT??
+  A) Sigmoid diverticulosis
+  B) Sanitary diverticulosis
+  C) Diverticolum
+#8368 [Adult ] K=B
+abd return to base line within 15-20 second. The nurse's immediate action would be to
+  A) Increase rate and continue
+  B) Slow rate and put the pt left lateral to assess fatal heart rate
+  C) Slow rate, give oxygen and inform the doctor about the fatal heartrate irregularities and hypercontractlity
+#8373 [Adult ] K=C DIS
+one-week short-term goal for a total hip replacement patient A sits up by himself three times a day B. state pain control
+  A) Put a sticker and report
+  B) Put in the broken machines area
+  C) Discuss with family regarding DNR and patient needs
+#8374 [Adult ]
+tachypnea. What is an appropriate nursing intervention for the patient’s fever?
+  A) provide dry clothing
+  B) keep limbs close to the body
+  C) cover the patient’s scalp with a cap
+  D) measure the patient’s fluid intake and output
+#8377 [Adult ] K=B
+year-old with recurrent UTIs. Risk factor?
+  A) Age
+  B) Constipation
+  C) Antibiotic
+#8391 [Adult ]
+142 An intern wants to access a patient’s electronic medical record and asks permission from the preceptor. This process refers to
+  A) Authentication
+  B) Authorization
+  C) Confidentiality
+  D) Access control
+#8392 [Adult ]
+146 Isotonic IV solutions primarily contain which electrolyte?
+  A) Sodium
+  B) Potassium
+  C) Calcium
+  D) Magnesium
+  ~site 9840: A patient with vomiting is most likely deficient in which electrolyte? => Potassium
+#8393 [Adult ]
+148 A nurse begins collecting baseline data after a patient presents with a complaint. Which data is collected first?
+  A) Objective data
+  B) Subjective data
+  C) Patient history
+  D) Chief complaint
+#8394 [Adult ]
+152 A patient is taking iron and calcium supplements but iron levels remain low. What advice should the nurse give?
+  A) Separate iron and calcium intake by two hours
+  B) Start iron injections
+  C) Take both together
+  D) Increase calcium dose
+#8395 [Adult ]
+153 A patient with low hemoglobin is diagnosed with
+  A) Anemia
+  B) Polycythemia
+  C) Thrombocytopenia
+  D) Leukopenia
+#8396 [Adult ]
+155 A patient with hypertension presents with abdominal pulsation and pain. What condition is suspected?
+  A) Aneurysm
+  B) Appendicitis
+  C) Diverticulitis
+  D) Hernia
+#8397 [Adult ]
+156 A nurse advocates for a patient’s rights. This role is known as
+  A) Patient advocacy
+  B) Caregiver
+  C) Educator
+  D) Manager
+#8398 [Adult ]
+161 A patient asks detailed questions about treatment options. What is the nurse’s best response?
+  A) Re-explain and assist patient understanding
+  B) Refer directly to the physician
+  C) Schedule another appointment
+  D) Provide written materials only
+#8399 [Adult ]
+162 A question asks about SOWT. Which concept best applies?
+  A) Realistic
+  B) Objective
+  C) Specific
+  D) Measurable
+#8400 [Adult ]
+163 Yes/no questions are considered which type of question?
+  A) Closed
+  B) Open
+  C) Direct
+  D) Indirect
+#8401 [Adult ]
+169 Which clinical sign indicates deep vein thrombosis?
+  A) Homan’s sign
+  B) Cullen’s sign
+  C) Grey Turner’s sign
+  D) Kernig’s sign
+  ~site 11285: To assess for DVT, the nurse performs: => Homan’s sign
+#8402 [Adult ]
+170 Which diagnostic test confirms sickle cell anemia?
+  A) Hemoglobin electrophoresis
+  B) Complete blood count
+  C) Bone marrow biopsy
+  D) Genetic testing
+  ~site 7989: Which test confirms sickle cell anemia? => Hemoglobin electrophoresis
+#8404 [Adult ]
+176 Legal guidelines that nurses must follow across all specialties are known as
+  A) Nursing standards
+  B) Ethical codes
+  C) Scope of practice
+  D) Professional regulations
+#8406 [Adult ]
+189 A patient suspects she has premenstrual syndrome. What is the nurse’s best response?
+  A) Encourage her to discuss symptoms with her physician
+  B) Suggest over-the-counter treatment
+  C) Recommend lifestyle changes
+  D) Advise tracking symptoms
+#8407 [Adult ]
+190 Which advice helps prevent postmenopausal osteoporosis?
+  A) Weight-bearing exercise
+  B) Use railings
+  C) Avoid icy surfaces
+  D) Sleep on a low bed
+#8408 [Adult ]
+192 A patient with severe mental decline requires family education. What should the nurse emphasize?
+  A) Understanding the patient’s limitations
+  B) Medication adherence
+  C) Safety measures
+  D) Communication techniques
+#8409 [Adult ]
+193 A post-stroke patient has bilateral hand weakness and difficulty with ADLs. What is the long-term goal?
+  A) Partial restoration of hand function
+  B) Ability to perform ADLs
+  C) Full recovery
+  D) Independence in mobility
+#8410 [Adult ]
+196 A patient reports symptoms despite normal test results. Which disorder is suspected?
+  A) Somatization disorder
+  B) Hypochondriasis
+  C) Conversion disorder
+  D) Factitious disorder
+  ~site 13654: A patient repeatedly seeks cosmetic surgeries despite normal appearance. Which disorder is most likely? => Body dysmorphic disorder
+#8411 [Adult ]
+198 A patient with laryngeal cancer fears losing her ability to speak. What is the best nursing response?
+  A) Explain alternative communication methods
+  B) Reassure that speech will return
+  C) Avoid the topic
+  D) Refer to support group later
+#8412 [Adult ]
+199 A patient has urinary retention. Which test helps differentiate renal failure from obstruction?
+  A) BUN and creatinine
+  B) Abdominal X-ray
+  C) Ultrasound
+  D) Urinalysis
+#8414 [Adult ]
+201 Two siblings have BMI over 35. What is the most likely cause?
+  A) Sedentary lifestyle and prolonged screen time
+  B) Genetic factors
+  C) Dietary habits
+  D) Hormonal imbalance
+  ~site 11307: Two sisters both have BMI >35. What is the most likely cause? => Sedentary lifestyle and prolonged screen time

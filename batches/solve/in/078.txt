@@ -1,0 +1,228 @@
+#11605 [Adult ] K=A
+What is the most important nursing intervention for a patient with rheumatoid arthritis (RA)?
+  A) Manage pain.
+  B) Promote joint mobility.
+  C) Administer anti-inflammatory medications.
+#11606 [Adult ] K=A
+What is the most important nursing intervention for a patient with sexually transmitted infections (STIs)?
+  A) Monitor for bleeding.
+  B) Administer antibiotics.
+  C) Provide emotional support.
+#11607 [Adult ] K=A
+What is the most important nursing intervention for a patient with sinusitis?
+  A) Voice rest.
+  B) Apply warm compresses.
+  C) Increase fluid intake.
+#11608 [Adult ] K=A
+What is the most important nursing intervention for a patient with systemic lupus erythematosus (SLE)?
+  A) Manage pain.
+  B) Protect skin from sun exposure.
+  C) Administer corticosteroids.
+  ~site 9822: A patient with systemic lupus erythematosus (SLE) should be monitored closely for: => Hypertension
+#11609 [Adult ] K=A
+What is the most important nursing intervention for a patient with thrombocytopenia?
+  A) Manage pain.
+  B) Administer platelet transfusions.
+  C) Monitor for signs of bleeding.
+#11610 [Adult ] K=A
+What is the most important nursing intervention for a patient with thyroid disorders (hyperthyroidism/hypothyroidism)?
+  A) Monitor blood glucose levels.
+  B) Administer medications as ordered.
+  C) Provide education about the condition.
+#11612 [Adult ] K=A
+What is the most important nursing intervention for a patient with urinary incontinence?
+  A) Dehydration.
+  B) Bladder training.
+  C) Scheduled voiding.
+  ~site 20292: What is the most important nursing intervention for a patient with urinary incontinence? => Kegel exercises.
+#11614 [Adult ]
+What is the most important sign of appendicitis?
+  A) Fever
+  B) Nausea
+  C) Loss of appetite
+#11619 [Adult ]
+What is the name of the standard growth chart used in pediatrics?
+  A) Denver
+  B) Baller
+  C) Tanner
+  D) WHO
+#11622 [Adult ]
+What is the normal color of a stoma?
+  A) Pink to red
+  B) White
+  C) Purple
+  D) Black
+#11632 [Adult ]
+What is the primary function of aspirin (ASA) in myocardial infarction?
+  A) Reduce heart rate
+  B) Prevent platelet aggregation
+  C) Decrease cholesterol
+  D) Improve contractility
+#11635 [Adult ]
+What is the primary purpose of a sharps container in healthcare settings?
+  A) Store medications safely
+  B) Store sterile instruments
+  C) Collect laboratory specimens B. Allow the child to choose items for distraction during the procedure B. Continue routine monitoring and reassuring B. Dispose of used needles and sharp instruments
+  ~site 9881: A picture shows a sharps container. What is its purpose? => Dispose of needles and other sharp objects safely
+#11647 [Adult ]
+What is the purpose of a sharps container?
+  A) Store medications
+  B) Dispose of needles safely
+  C) Hold specimens
+  D) Clean instruments
+  ~site 9881: A picture shows a sharps container. What is its purpose? => Dispose of needles and other sharp objects safely
+#11650 [Adult ] K=B
+What is the purpose of taking history from the patient during examination?
+  A) Put in the patient file
+  B) Improve detection of diagnosis
+  C) Put the goal of management
+#11655 [Adult ]
+What is the role of Vitamin K in stopping bleeding?
+  A) Converting prothrombin to thrombin
+  B) Increasing platelet production
+  C) Dilating blood vessels
+  D) Reducing clotting factors
+#11656 [Adult ]
+What is the role of Vitamin K in stopping bleeding? A. Converting prothrombin to thrombin
+  A) Increasing platelet production
+  B) Dilating blood vessels
+  C) Reducing clotting factors
+#11663 [Adult ] K=A
+What is the transmission method of HAb virus?
+  A) Keep patient in same isolation room
+  B) Blood
+  C) Sexual transmission
+#11664 [Adult ]
+What is the treatment for B-thalassemia?
+  A) Deferoxamine
+  B) Iron supplements
+  C) Blood transfusion A. Inspection-Auscultation-Percussion-Palpation A. Deferasirox
+  ~site 7894: What is the order of abdominal examination? => Inspection, Auscultation, Percussion, Palpation
+#11665 [Adult ] K=B
+What is the treatment for cystic fibrosis?
+  A) Bronchodilators.
+  B) Pancreatic enzyme replacement.
+  C) Antibiotics.
+  ~site 12331: What is the treatment for cystic fibrosis? => All of the above
+#11666 [Adult ]
+What is the treatment for hyperthyroidism?
+  A) Thyroid hormone supplements
+  B) Calcium supplements
+  C) Beta blockers only
+  ~site 14137: What is the initial treatment for hyperthyroidism? => Methimazole.
+#11667 [Adult ] K=B
+What is the type of Polio vaccine ?
+  A) live vaccine
+  B) killed
+  C) mature
+#11669 [Adult ]
+What is the type of the evaluation?
+  A) Supervisor evaluation
+  B) Subordinate evaluation
+  C) Peer evaluation
+  D) Team evaluation
+  ~site 22026: Staff evaluation to manager is called: => Subordinate evaluation (upward evaluation)
+#11673 [Adult ]
+What is used to diagnose meconium aspiration syndrome?
+  A) CT scan
+  B) Chest X-ray
+  C) Sputum culture
+  D) Blood test
+  ~site 10482: How to confirm meconium aspiration? => Chest X-ray
+#11685 [Adult ]
+What should be checked after the procedure?
+  A) Blood pressure
+  B) Heart rate
+  C) Temperature
+  ~site 11686: What should be checked before giving methergine? => Blood pressure
+#11687 [Adult ] K=C
+What should be done Breast exam ?
+  A) Biannually
+  B) Annually
+  C) Monthly
+  ~site 10152: An older woman hasn't done breast self-examination (BSE) for 7 years. How often should she do it? => Monthly
+#11689 [Adult ]
+What should patient do before urine collection?
+  A) Restrict fluids
+  B) Take antibiotics
+  C) Fast overnight
+#11692 [Adult ]
+What should you do if a patient develops allergic symptoms during treatment?
+  A) Reduce the dose
+  B) Continue treatment
+  C) Increase monitoring
+#11696 [Adult ]
+What test is used to diagnose sickle cell anemia?
+  A) Complete blood count
+  B) Blood glucose test
+  C) Liver function test
+#11703 [Adult ] K=C
+What type of exercise is recommended for individuals with left side weakness hemiparesis?
+  A) Passive
+  B) Active
+  C) 5 days
+#11707 [Adult ] K=A DIS
+What type of study would you use to examine the relationship between patient satisfaction and culture?
+  A) 1mg IM
+  B) Case-control study
+  C) Randomized controlled trial
+  D) Cross-sectional study A. Cord pulsation disappears A. Correlation study
+  ~site 9915: A study follows a group of participants over time to assess outcomes. What type of study is this? => Cohort study
+#11708 [Adult ]
+What umbilical cord care education should be given to mothers?
+  A) Cover with diaper
+  B) Apply antibiotic ointment
+  C) Wrap tightly
+#11713 [Adult ]
+What's the Function of patient classification system?
+  A) Administration of Nursing care according to pt requirements need
+  B) Grouping Patient according to length of care needed 790.What is the Isonized side affect? A. Hyperuricemia B. blured vision
+  C) Prephral neuritis 514. A nurse in the postnatal ward is assigned for a multiparous patient has just delivered a healthy new-born. When should the nurse plan to take the patient vital
+#11716 [Adult ]
+When a nurse identifies her strengths and weaknesses, this is an example of
+  A) Self-awareness
+  B) Self-understanding
+  C) Self-concept
+  D) Self-doubt Complication Signs & Symptoms Electrolyte overload Varies depending on the specific electrolyte imbalance Hematoma Ecchymosis, swelling, leakage at the site, hard and painful lump
+  ~site 22047: The head nurse encourages staff to reflect on their own strengths and weaknesses. This promotes: => Self-awareness
+#11717 [Adult ]
+When a nurse identifies her strengths and weaknesses, this is an example of: A. Self-awareness
+  A) Self-understanding
+  B) Self-concept
+  C) Self-doubt
+  ~site 22047: The head nurse encourages staff to reflect on their own strengths and weaknesses. This promotes: => Self-awareness
+#11718 [Adult ]
+When a nurse provides information to a family so they can make healthcare decisions, this represents
+  A) Enabling
+  B) Advocating
+  C) Counseling
+#11719 [Adult ]
+When a nursing theorist identifies a specific idea or action and then makes conclusions about general ideas, he/she is using which of the following methods?
+  A) Inductive reasoning
+  B) Nursing process
+  C) Deductive reasoning
+  D) General systems theory
+#11727 [Adult ]
+When can you get Human Papilloma Virus (HPV) vaccine at any age ?
+  A) Take a test before taking vaccine
+  B) Age 9-26
+  C) You are too young anyway doesn’t matter
+  D) give the pt information about the vaccine and adminster after that
+#11733 [Adult ]
+When does a nurse act as a patient advocate?
+  A) Giving medication
+  B) Writing instructions for patient
+  C) Speaking up for patient’s rights
+  D) Following orders only
+#11737 [Adult ]
+When does physiological jaundice typically appear?
+  A) 1 day after birth
+  B) 1 week after birth
+  C) 2 weeks after birth
+  ~site 2505: When should a thyroid screening sample be collected in newborns? => 2–4 days after birth (within the first week)
+#11739 [Adult ]
+When inserting IV, which area should the nurse avoid?
+  A) Veins near bones
+  B) Dorsal hand veins
+  C) Cephalic vein
+  D) Forearm veins

@@ -1,0 +1,248 @@
+#6926 [Adult ]
+>suspect MI > switch to MONA + 12-lead ECG.
+  A) Chest pain with exertion/ stress, relieved by rest or nitroglycerin
+  B) No troponin elevation (normal labs) below 0.04 ng/mL troponin is a protein found in heart muscle that is released into the bloodstream when the heart muscle is damaged.
+  C) Pain lasts <15 minutes MI Myocardial Infarction Heart condition
+  D) Complete obstruction of coronary artery → myocardial tissue death (ischemia → necrosis). Management
+#6932 [Adult ]
+A 3-year-old with increased ICP — most expected sign?
+  A) Bulging fontanelle
+  B) Vomiting
+  C) Headache
+  D) Fever
+#6937 [Adult ]
+A 55-year-old client presents to the emergency department with sudden severe pain in the left lower quadrant, fever, nausea, and alternating constipation and diarrhea. The nurse suspects inflammation of small pouches in the colon. This condition is known as
+  A) Ulcerative colitis
+  B) Diverticulitis
+  C) Appendicitis
+  D) Crohn’s disease
+#6951 [Adult ]
+A Muslim female undergoing emergency cesarean asks nurse to wear headscarf. Most appropriate action
+  A) Ask patient to remove scarf
+  B) Tell patient okay to wear scarf
+  C) Ask patient to wear surgical cap
+  D) Refuse
+  ~site 6950: A Muslim female is having an emergency cesarean section. She asks to wear a head scarf during surgery. What is => Ask the patient to wear a surgical cap
+#6978 [Adult ]
+A doctor assesses a patient for neurogenic shock. What are expected findings?
+  A) Increased heart rate
+  B) Increased blood pressure
+  C) Decreased heart rate
+  D) Hypertension Plus 3 medication calculation questions and calculating expected delivery date
+#6980 [Adult ] K=B
+A female patient was admitted to the Emergency Department with severe, unexplained abdominal pain. A laparoscopy was performed, but the findings only showed abdominal distension. Postoperatively, the patient reports that her pain is identical in intensity and location to the pain she had before the surgery. What is the priority nursing action? Options
+  A) Administer the prescribed PRN analgesic and reassess the patient’s pain level in one hour.
+  B) Notify the surgeon
+  C) Reassure the patient that this pain and distension are normal
+#6986 [Adult ]
+A newly assigned ICU nurse is caring for a patient with an intracranial pressure (ICP) monitor. How should ICP be assessed?
+  A) Check every 24 hours
+  B) Turn off for 10 minutes then restart
+  C) Continuous monitoring
+  D) Every 12 hours
+#6996 [Adult ]
+A nurse is analyzing an ECG strip and observes the following: regular rhythm, rate 75 bpm, PR interval 0.18 seconds, QRS duration 0.08 seconds. What is the correct interpretation?
+  A) Sinus bradycardia
+  B) First-degree AV block
+  C) Sinus tachycardia
+  ~site 7329: An ECG shows a regular rhythm at 75 bpm, a P wave before each QRS, a PR interval of 0.16 seconds, and a QRS du => Normal sinus rhythm
+#6997 [Adult ]
+A nurse is assessing a client with GCS score of 6. What level of consciousness is expected?
+  A) Alert
+  B) Comatose / unresponsive
+  C) Mildly confused
+  D) Fully conscious
+#7002 [Adult ]
+A nurse is calculating tidal volume for a patient on mechanical ventilation. The patient weighs 70 kg. What is the appropriate tidal volume range?
+  A) 420 mL
+  B) 350 mL
+  C) 700 mL
+  ~site 7290: A ventilated patient weighs 70 kg. The physician orders a tidal volume of 8 mL/kg. What tidal volume should be => 560 mL
+#7006 [Adult ]
+A nurse is caring for a patient on mechanical ventilation. The physician increases both the tidal volume and respiratory rate. What is the expected effect on the patient’s arterial blood gas?
+  A) Decreased pH (acidosis)
+  B) Increased pH (alkalosis)
+  C) No change in pH
+  D) Increased PaCO₂
+#7008 [Adult ]
+A nurse is caring for a patient with COPD who presents to the emergency department with tachypnea, difficulty breathing, and tachycardia. What complication has most likely occurred?
+  A) Pulmonary embolism
+  B) Respiratory failure
+  C) Myocardial infarction
+  D) Pneumothorax
+#7010 [Adult ]
+A nurse is caring for an unconscious client who is actively bleeding and needs emergency surgery. How should consent be handled?
+  A) Wait for family
+  B) Proceed with implied consent
+  C) Ask the administrator
+  D) Delay surgery
+  ~site 6967: A client arrives in the emergency department with severe bleeding and requires immediate surgery. She is uncon => Proceed with emergency surgery under implied conse
+#7012 [Adult ]
+A nurse is evaluating a patient with chest pain and ST elevation on the ECG in the emergency department. Which laboratory test is the priority to confirm myocardial injury?
+  A) CK
+  B) Troponin
+  C) BNP
+  D) D-dimer
+  ~site 7204: A patient with ST elevation on ECG is suspected of myocardial infarction. What lab test confirms this? => Troponin
+#7014 [Adult ]
+A nurse is interpreting a cardiac monitor showing ventricular tachycardia (VT) in a patient who is pulseless and unresponsive. What is the nurse’s first action?
+  A) Start CPR and defibrillate as soon as possible
+  B) Administer amiodarone immediately
+  C) Prepare for intubation only
+  D) Call the physician before starting resuscitation
+#7015 [Adult ]
+A nurse is interpreting arterial blood gas (ABG) results for a patient with chronic respiratory issues, showing a normal pH but evidence of respiratory acidosis. How should the nurse interpret this finding?
+  A) Uncompensated
+  B) Partially compensated
+  C) Fully compensated respiratory acidosis
+  D) Metabolic acidosis
+  ~site 7042: A nurse reviews the following arterial blood gas (ABG) results: pH = 7.28, PaCO₂ = 30 mmHg, HCO₃⁻ = 18 mEq/L.  => Partially compensated metabolic acidosis
+#7018 [Adult ]
+A nurse is preparing to draw an arterial blood gas sample. What test must be done first?
+  A) Allen’s test
+  B) Romberg test
+  C) Babinski test
+  D) Brudzinski test
+  ~site 1668: Before obtaining an arterial blood gas (ABG) sample from the radial artery, which assessment should be perform => Allen’s test
+#7019 [Adult ]
+A nurse is prioritizing care for a newly admitted patient with cystic fibrosis experiencing respiratory distress and thick secretions. What is the first priority intervention?
+  A) Ventilation and airway clearance
+  B) Start antibiotics
+  C) Isolate patient immediately
+  D) Administer IV fluids only
+#7026 [Adult ]
+A nurse is supervising an assistant caring for two patients on mechanical ventilators. What is the nurse’s priority action?
+  A) Assign all tasks to the assistant
+  B) Provide direct supervision and ensure patient safety
+  C) Leave assistant to work independently
+  D) Focus on documentation only
+#7027 [Adult ]
+A nurse is triaging a patient in the emergency department who has severe chest pain and severe leg bleeding. What is the priority intervention?
+  A) Oxygen
+  B) Control bleeding
+  C) ECG
+  D) IV line
+#7029 [Adult ]
+A nurse is triaging patients in the emergency department. Which patient should be seen first?
+  A) Patient with minor laceration
+  B) Patient with stable vital signs
+  C) Patient with chronic back pain A. Thank the reporting nurse and privately discuss the tardiness issue with the late nurse A. Patient with chest pain
+#7031 [Adult ]
+A nurse observes an ECG rhythm showing chaotic, irregular waveforms with no identifiable P waves, QRS complexes, or T waves. What rhythm does this represent?
+  A) Atrial fibrillation
+  B) Ventricular tachycardia
+  C) Asystole C. Daily hygiene activities C. Ventricular fibrillation
+  ~site 6889: The nurse identifies a chaotic, irregular rhythm with no identifiable P waves or QRS complexes. What is this r => Ventricular fibrillation
+#7037 [Adult ]
+A nurse reviews an ECG description showing wide QRS complexes, rapid rate, and no identifiable P waves. Which rhythm does this most likely indicate?
+  A) Atrial fibrillation
+  B) Ventricular tachycardia
+  C) Sinus tachycardia
+  D) Ventricular fibrillation
+  ~site 7355: An adult patient collapses with a rapid heart rate and ECG showing wide QRS complexes and no discernible P wav => Ventricular tachycardia
+#7038 [Adult ]
+A nurse reviews an ECG strip showing a heart rate of 55 beats per minute with regular P waves followed by QRS complexes. How should this rhythm be documented?
+  A) Sinus tachycardia
+  B) Normal sinus rhythm
+  C) Sinus arrhythmia A. Altered taste sensation A. Back and abdominal pain A. Sinus bradycardia
+  ~site 7039: A nurse reviews an ECG strip showing a regular rhythm with normal P waves and a slow heart rate below 60 beats => Sinus bradycardia
+#7043 [Adult ]
+A nurse saw a patient in the parking got collapse. What should she do?
+  A) Initiate CPR immediately.
+  B) Call for nearby help
+  C) Check responsiveness of patient 1871. Which of the following nursing interventions is a priority for a neonate during the immediate post-operative period following a myelomeningocele repair?
+#7054 [Adult ]
+A patient arrives to the emergency department with a swollen and painful ankle after a previous injury and recent intense sports activity. The nurse assigns him as Triage Level 3, and he must wait approximately 3 ‫بخير‬ ‫الدنيا‬‫مازالت‬ ‫و‬ .....‫للناس‬ ‫الناس‬‫ف‬ ‫روحك‬ ‫ولتهدء‬ ‫لبك‬‫ق‬ ‫ليطمئن‬‫ف‬ 241 hours before being seen by the physician. Which of the following is the best nursing action while the patient waits?
+  A) Turn on the television to distract the patient
+  B) Apply an ice pack to the injured ankle
+  C) Send the patient for an X-ray immediately
+  D) Ask the patient to walk around to reduce stiffness
+#7059 [Adult ]
+A patient came after an accident and his signs and appearance were stable and conscious, but he stopped after he was given ICP. What options indicate to us that he apparently did ICP? ‫؟‬
+  A) Chang LOC
+  B) unreactive pupil
+  C) Bradycardia
+  D) depress respiratory
+#7071 [Adult ]
+A patient fell from a height of 10 meters and has clear fluid leaking from the nose. This indicates
+  A) Nasal fracture
+  B) Skull fracture
+  C) Sinus infection
+  D) Facial trauma
+#7073 [Adult ]
+A patient has ABG results showing low pH and low bicarbonate levels. The nurse analyzes for acid-base imbalance. What indicates metabolic acidosis?
+  A) pH < 7.35, HCO3 < 22
+  B) pH > 7.45, PaCO2 < 35
+  C) pH < 7.35, PaCO2 > 45
+  D) pH > 7.45, HCO3 > 26 patient
+  ~site 5132: What are the normal ranges of arterial blood pH and bicarbonate (HCO3)? => pH 7.35–7.45, HCO3 22–26 mEq/L
+#7075 [Adult ]
+A patient has GCS 10. When should the nurse reassess?
+  A) Every 15 minutes
+  B) Every 1 hour
+  C) Every 2-4 hours
+  D) Once per shift
+  ~site 7072: A patient had a head injury 24 hours ago with a GCS of 10. How often should GCS be monitored? => Every 30 minutes
+#7082 [Adult ]
+A patient has a pH of 7.25, PaCO2 of 55 mmHg, and HCO3- of 24 mEq/L. This represents which acid-base imbalance?
+  A) Compensated respiratory acidosis
+  B) Compensated metabolic acidosis
+  C) Uncompensated metabolic acidosis B. 90 weeks B. Naloxone B. Uncompensated respiratory acidosis
+  ~site 6840: A patient's ABG shows pH 7.10, PaCO2 70 mmHg, and HCO3 24 mEq/L. What does this mean? => Respiratory acidosis, uncompensated
+#7108 [Adult ]
+A patient has severe diarrhea for 2 days, dry skin, and signs of dehydration. What type of shock is likely?
+  A) Cardiogenic
+  B) Septic
+  C) Hypovolemic shock
+  D) Neurogenic
+  ~site 7174: A patient presents with hypotension, pale skin, and heart rate of 140 beats/min. Which type of shock is suspec => Hypovolemic shock
+#7109 [Adult ]
+A patient has severe diarrhea for two days and presents with dry skin. What type of shock is this?
+  A) Cardiogenic shock
+  B) Septic shock
+  C) Neurogenic shock
+  ~site 7174: A patient presents with hypotension, pale skin, and heart rate of 140 beats/min. Which type of shock is suspec => Hypovolemic shock
+#7130 [Adult ]
+A patient is brought to the emergency department during a seizure. The nurse observes generalized stiffening of the body with limbs extended and back arched (opisthotonus), along with an epileptic cry. Which phase of seizure is the patient experiencing?
+  A) Clonic phase
+  B) Tonic phase
+  C) Postictal phase
+  D) Aura phase
+#7139 [Adult ]
+A patient is in ventricular tachycardia. What is the priority action? ‫متكرر‬
+  A) Give atropine
+  B) Assess pulse and prepare for cardioversion/defibrillation
+  C) Start antibiotics
+  D) Give aspirin
+#7148 [Adult ]
+A patient on mechanical ventilation has ABG results showing pH 7.30 and PaCO₂ 55 mmHg. What is the interpretation?
+  A) Respiratory alkalosis
+  B) Metabolic acidosis
+  C) Respiratory acidosis
+  D) Metabolic alkalosis
+  ~site 7577: ABG results: pH 7.30, PaCO₂ 40 mmHg, HCO₃⁻ 19 mEq/L. What is the interpretation? => Metabolic acidosis
+#7158 [Adult ]
+A patient presents to the emergency department with chest pain. What treatment should the nurse anticipate?
+  A) Nitroglycerin
+  B) Oxygen
+  C) Aspirin
+  D) All depending on cause
+#7171 [Adult ]
+A patient presents with chest pain. What is the priority diagnostic test?
+  A) ECG
+  B) Troponin level
+  C) X-ray
+  D) MRI
+  ~site 10038: All patients with chest pain should be assessed using which test first? => 12-lead ECG
+#7177 [Adult ]
+A patient presents with shock symptoms following an accident, but exhibits bradycardia instead of tachycardia. Which type of shock is most likely?
+  A) Hypovolemic shock
+  B) Cardiogenic shock
+  C) Septic shock
+  ~site 7174: A patient presents with hypotension, pale skin, and heart rate of 140 beats/min. Which type of shock is suspec => Hypovolemic shock
+#7181 [Adult ]
+A patient presents with supraventricular tachycardia (SVT). Which ECG finding is most characteristic of this arrhythmia?
+  A) Wide QRS complex with irregular rhythm
+  B) Prolonged QT interval with T-wave inversion
+  C) Delta waves with shortened PR interval
+  ~site 7653: Which ECG finding is characteristic of supraventricular tachycardia (SVT)? => Narrow QRS complexes with rapid regular rhythm

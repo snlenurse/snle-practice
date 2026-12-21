@@ -1,0 +1,242 @@
+#15826 [Matern]
+A pregnant woman is in labor with cervical effacement of 90%, contractions every 60–90 seconds, and is in stage 1 of labor. What should the nurse assess next?
+  A) Fetal heart rate
+  B) Blood glucose level
+  C) Deep tendon reflexes
+  D) Visual acuity
+#15827 [Matern]
+A pregnant woman is in labor: cervical dilation 3 cm, effacement 100%, fetal station -2. What is the appropriate action to help relieve pain?
+  A) Ambulate (walking)
+  B) Administer opioid
+  C) Apply cold packs
+  D) Place in supine position
+#15843 [Matern]
+A pregnant woman is suspected to have preeclampsia. Which laboratory finding supports this diagnosis?
+  A) Low blood sugar
+  B) Protein in urine
+  C) Low hemoglobin
+  D) Decreased platelets only
+#15848 [Matern]
+A pregnant woman made an incorrect statement
+  A) Over-the-counter medications are unsafe
+  B) I should avoid alcohol
+  C) I need folic acid
+#15851 [Matern]
+A pregnant woman needs food rich in vitamin D. The best recommendation is
+  A) Fruits
+  B) Leafy vegetables
+  C) Fish and cod liver oil
+  D) Milk only
+#15860 [Matern]
+A pregnant woman presents with abdominal pain and vaginal bleeding. What is a key sign of ectopic pregnancy?
+  A) Severe hypertension
+  B) Unilateral abdominal pain
+  C) Polyuria
+  D) Bradycardia
+  ~site 14843: A pregnant woman involved in a car accident presents with abdominal pain and vaginal bleeding. What is the mos => Abruptio placenta
+#15875 [Matern]
+A pregnant woman presents with painless vaginal bleeding in the second half of pregnancy. This finding is most consistent with
+  A) Abruptio placenta
+  B) Ectopic pregnancy
+  C) Placenta previa
+  D) Uterine rupture
+  ~site 14846: A pregnant woman presents with painless vaginal bleeding. What is the likely diagnosis? => Placenta previa
+#15877 [Matern]
+A pregnant woman presents with painless vaginal bleeding in the third trimester. Ultrasound shows the placenta completely covers the cervical os. This type of placenta previa is classified as
+  A) Marginal placenta previa
+  B) Partial placenta previa
+  C) Low-lying placenta
+  ~site 14848: A pregnant woman undergoes ultrasound, which shows the placenta completely covering the cervical os. What is t => Total placenta previa
+#15891 [Matern]
+A pregnant woman presents with vaginal bleeding. The cervix is closed. Which type of spontaneous abortion should the nurse consider?
+  A) Threatened abortion
+  B) Inevitable
+  C) Incomplete
+  D) Complete
+  ~site 15871: A pregnant woman presents with light vaginal bleeding. Assessment reveals that the cervix remains closed. Whic => Threatened abortion
+#15902 [Matern]
+A pregnant woman reports experiencing heartburn at night. Which instruction should the nurse provide?
+  A) Drink milk before bedtime
+  B) Elevate the head of the bed during sleep
+  C) Skip dinner completely
+  D) Take antacids frequently
+#15913 [Matern]
+A pregnant woman seeks an abortion in Saudi Arabia. Under which circumstance is it legally permitted?
+  A) Based on the mother's request.
+  B) If the fetus is male.
+  C) If the pregnancy is a result of a legal marriage.
+  D) To save the mother's life or if the fetus has a severe, untreatable congenital anomaly.
+#15923 [Matern]
+A pregnant woman wants to continue pregnancy, but her husband requests abortion. What is the appropriate nursing action?
+  A) Follow husband’s request
+  B) Support patient’s decision
+  C) Delay intervention
+  D) Consult family 1.2
+#15931 [Matern] K=B
+A pregnant woman with an uncomplicated pregnancy asks the nurse how many antenatal visits she should expect during her pregnancy. The nurse provides health education about the recommended schedule of prenatal care visits to ensure appropriate monitoring of maternal and fetal health. What is the expected number of visits?
+  A) 11–12
+  B) 12–14
+  C) 16–18
+#15932 [Matern]
+A pregnant woman with anemia during labor. What should the nurse administer?
+  A) Blood transfusion
+  B) Iron supplement
+  C) Oxygen
+  D) Vitamin C
+#15951 [Matern]
+A pregnant woman with no uterine age recorded is admitted for an emergency Cesarean section after assessment. Which condition is most likely the cause?
+  A) Complete placenta previa
+  B) Partial placenta previa
+  C) Premature labor
+  D) Severe preeclampsia
+#15967 [Matern]
+A pregnant woman with recurrent UTIs is given instructions. Which should be prioritized?
+  A) Restrict protein
+  B) Increase fluids and frequent voiding
+  C) Reduce sodium
+  D) Avoid activity
+#15980 [Matern] K=B DIS
+A pregnant woman’s obstetric history is documented as G5 T2 P1 A1. What does the “G5” indicate?
+  A) Five living children
+  B) Five pregnancies total
+  C) Five term deliveries
+  D) Five abortions
+#15983 [Matern]
+A primi-gravida client at 25 weeks gestation complains of lower backache after returning from work. What should the nurse suggest?
+  A) Tailor sitting
+  B) Leg lifting
+  C) Shoulder circling
+  D) Squatting exercises
+  ~site 15986: A primigravida at 25 weeks gestation complains of lower back pain after work. Which exercise should the nurse  => Tailor sitting
+#15991 [Matern]
+A primigravida in active labor is experiencing severe pain during the first stage of labor. What is the most appropriate pain management option at this stage?
+  A) Epidural anesthesia
+  B) Spinal anesthesia
+  C) General anesthesia B. Hypoxia B. Opioid analgesics
+#15997 [Matern]
+A primigravida is instructed about hemorrhage as a delivery complication. What else should be included in education?
+  A) Infection
+  B) Uterine inversion
+  C) Embolism
+  D) All of the above
+#16016 [Matern]
+A woman 3 days postpartum cries frequently and has difficulty sleeping. The nurse recognizes this as
+  A) Postpartum depression
+  B) Postpartum psychosis
+  C) Anxiety
+  D) Bipolar disorder
+#16021 [Matern]
+A woman arrives in the emergency department in active labor, and no delivery room is available. What should the nurse do?
+  A) Transfer to another hospital
+  B) Delay care
+  C) Assist delivery in ER
+  D) Wait
+  ~site 16020: A woman arrives at the emergency department fully dilated and about to deliver. No labor room is available. Wh => Assist with delivery in the emergency department
+#16057 [Matern]
+A woman at 7 weeks of pregnancy attends her first antenatal visit. Her vital signs are normal, and she asks about expected body changes during pregnancy. The nurse assesses her understanding. Which statement by the patient indicates correct understanding?
+  A) “The pigmentation on my skin will decrease during pregnancy.”
+  B) “My blood pressure will increase at the end of pregnancy.”
+  C) “My breathing will become deep and rapid throughout pregnancy.”
+  D) “It is normal to develop an increased curvature in my back.”
+#16062 [Matern]
+A woman complains of bleeding after delivery but the fundus is contracted. What is the diagnosis?
+  A) Uterine atony
+  B) Retained placenta
+  C) Coagulation disorder
+#16064 [Matern]
+A woman delivers in the emergency department due to no available beds. What is the most common cause of postpartum hemorrhage the nurse should anticipate?
+  A) Cervical lacerations
+  B) Retained placental fragments
+  C) Coagulation disorders
+#16069 [Matern]
+A woman experiences postpartum hemorrhage due to uterine atony. What is the primary cause?
+  A) Uterine infection
+  B) Uterine agony
+  C) Retained placenta
+  D) Cervical laceration
+  ~site 15464: A postpartum woman has heavy bleeding with a firm, contracted uterus. What is the cause? => Perineal laceration
+#16072 [Matern]
+A woman had her first delivery by cesarean section and now wishes to have a vaginal birth. What is the most serious potential complication she may face?
+  A) Uterine rupture
+  B) Fetal distress
+  C) Infection
+#16104 [Matern]
+A woman in labor shows fetal heart rate 180 bpm. What should the nurse do?
+  A) Notify physician
+  B) Continue monitoring
+  C) Give oxygen
+  D) Assess contractions
+#16110 [Matern]
+A woman in the second stage of labor reports a strong urge to bear down. The nurse should
+  A) Discourage pushing
+  B) Encourage effective pushing efforts
+  C) Place her in Trendelenburg position
+  D) Administer analgesics immediately
+#16127 [Matern]
+A woman is pregnant and is preparing for a long flight. Which advice is most important for the nurse to give to reduce the risk of venous stasis and DVT?
+  A) Request a window seat to enjoy the view.
+  B) Wear compression stockings and walk every hour.
+  C) Sit in the same position throughout the entire flight.
+  D) Restrict fluid intake during the flight.
+#16138 [Matern] K=C
+A woman presents with dark vaginal bleeding and elevated hCG levels. Which finding supports a diagnosis of molar pregnancy?
+  A) Fetal movement
+  B) Fetal heart rate 140 bpm
+  C) Enlarged uterus for gestational age
+  ~site 15693: A pregnant woman diagnosed with molar pregnancy usually presents with: => Excessive fundal height for gestational age
+#16139 [Matern]
+A woman presents with threatened abortion. What is the first assessment you should check?
+  A) Abdominal tenderness
+  B) Vaginal bleeding
+  C) Vital signs only
+  D) Uterine size
+#16147 [Matern]
+A woman visits clinic 15 days postpartum with signs including blood rubra. What is the first intervention?
+  A) Monitor vital signs
+  B) Start antibiotics
+  C) Schedule follow-up B. Request doctor evaluation and file a report B. Address the blood rubra symptoms
+#16151 [Matern]
+A woman who is 32 weeks gestation. Her weight was 66 kg last month and today it is 78 kg (rapid weight gain of 12 kg in a month). Which of the following is the best nursing action?
+  A) Assess size of fetus
+  B) Give health education on nutrition
+  C) Advise exercise and weight loss
+  D) Check her blood pressure and test her urine for protein (screening for preeclampsia /
+  ~site 14771: A woman at 32 weeks' gestation weighed 66 kg last month and 78 kg today. What is the best nursing action? => Check her blood pressure and test her urine for pr
+#16153 [Matern]
+A woman with COVID-19 is breastfeeding. What is the recommendation?
+  A) Stop breastfeeding
+  B) Continue with precautions
+  C) Pump and discard milk
+  D) Only formula feed
+  ~site 15214: A mother with COVID-19 wants to breastfeed. The nurse teaches: => Breastfeeding with precautions
+#16177 [Matern]
+After 3 days of breastfeeding, postpartum patient reports nipple soreness. To relieve discomfort
+  A) Lubricate nipples with a few drops of expressed breast milk before/after feeding and let air dry
+  B) Dry with soft towel
+  C) Apply warm compresses
+  D) Apply soap
+  ~site 14873: After 3 days of breastfeeding, a postpartum patient reports nipple soreness. To relieve her discomfort, the nu => Lubricate her nipples with expressed breast milk b
+#16179 [Matern] K=A
+After a normal vaginal delivery, how often should vital signs be monitored?
+  A) Every 15-30 minutes for the first hour, then every 2 hours
+  B) Every 4 hours
+  C) Every 12 hours
+  ~site 16461: In the first 24 hours after delivery, how often should vital signs be taken? => Every 4 hours
+#16196 [Matern]
+After dilation and curettage abortion, discharge instructions include
+  A) High protein diet
+  B) Use tampons
+  C) Avoid sexual intercourse for 2 weeks
+  D) Bed rest for 2 weeks
+#16203 [Matern]
+After the delivery of the placenta, what should the nurse do?
+  A) Assess for bleeding
+  B) Immediately give oxytocin
+  C) Start IV fluids
+#16207 [Matern]
+Alpha-fetoprotein (AFP) test A 14-week pregnant woman asks, “What does AFP test detect?”
+  A) Kidney defects
+  B) Urinary tract defects
+  C) Neural tube defects
+  D) Cardiac defects Rationale (NCLEX): AFP is elevated in neural tube defects (spina bifida, anencephaly) and decreased in Down syndrome.
+  ~site 12315: A pregnant woman is scheduled for a maternal serum alpha-fetoprotein (AFP) test. Which condition can this test => Neural tube defects

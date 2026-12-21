@@ -1,0 +1,248 @@
+#5885 [Nursin]
+A client has a signed DNR but nurse performs CPR and revives the client. What legal issue could arise?
+  A) Assault
+  B) Battery
+  C) Malpractice
+  D) False imprisonment
+  ~site 6050: A client has a DNR order. The nurse performs CPR successfully. What is the legal issue? => Battery
+#5903 [Nursin] K=A
+A head nurse plans a study on nurse burnout during working hours. To ensure ethics, she should guarantee that
+  A) Nurses know all study details before giving informed consent
+  B) Participation is mandatory
+  C) Results are anonymous
+#5908 [Nursin]
+A manager encourages staff to continue education. This reflects?
+  A) Lifelong learning.
+  B) Autocratic style.
+  C) Short-term planning.
+  D) Cost reduction.
+  ~site 5909: A manager encourages staff to continue learning new skills. This reflects: => Lifelong learning
+#5913 [Nursin]
+A new nurse accidentally disposes of a needle improperly and admits the mistake when questioned. Which professional behavior does this demonstrate?
+  A) Responsibility
+  B) Accountability
+  C) Autonomy
+  D) Assertiveness
+  ~site 5914: A new nurse admits throwing a needle in the trash. Which professional behavior is demonstrated? => Accountability
+#5915 [Nursin]
+A new nurse throws a needle in regular trash. What principle applies?
+  A) Autonomy
+  B) Accountability
+  C) Beneficence
+  D) Fidelity
+#5916 [Nursin] K=C
+A new unlicensed staff member performs an intravenous insertion without authorization or supervision. This action constitutes
+  A) Assault
+  B) Battery
+  C) Violation of practice standards
+#5919 [Nursin]
+A nurse administers medication without verifying the patient's identification, resulting in harm. This is an example of
+  A) Assault
+  B) Battery
+  C) Malpractice
+  D) Defamation
+  ~site 6031: A registered nurse administers an intravenous medication without performing two patient identifiers, resulting => Malpractice (professional negligence)
+#5926 [Nursin]
+A nurse did something that harmed the patient. Which principle was violated?
+  A) Autonomy
+  B) Beneficence
+  C) Justice B. Respiratory Distress Syndrome B. Pyloric stenosis B. Nonmaleficence
+#5941 [Nursin]
+A nurse gave medication to a patient who refused it. What type of legal issue is this?
+  A) Negligence
+  B) Assault
+  C) Battery
+  D) Malpractice
+  ~site 5944: A nurse inserts a cannula without a license or job description allowing it. What is this? => Malpractice
+#5945 [Nursin]
+A nurse involves parents in teaching and educating them about their child's condition. This nursing action represents which ethical principle?
+  A) Autonomy
+  B) Beneficence
+  C) Justice
+  ~site 6062: Informed consent is based on which ethical principle? => Autonomy
+#5948 [Nursin]
+A nurse is discussing a patient's private information in the hallway. What should you remind her about?
+  A) Patient autonomy
+  B) Informed consent
+  C) Documentation standards
+#5954 [Nursin]
+A nurse is teaching about the principle of autonomy. Which scenario demonstrates this principle?
+  A) Patient decides on treatment plan after education
+  B) Nurse chooses treatment for patient
+  C) Family decides for the patient
+  D) Doctor mandates treatment
+#5962 [Nursin]
+A nurse manager involves nursing staff in decision-making regarding unit policies and procedures. This management approach is
+  A) Centralized
+  B) Autocratic
+  C) Decentralized
+  D) Bureaucratic
+  ~site 22902: A nurse manager involves nursing staff in decisions on unit policies and procedures. This decision-making styl => Decentralized
+#5969 [Nursin]
+A nurse notices increasing pressure injury cases in the ward and reports to the manager for corrective measures. This action represents
+  A) Advocacy
+  B) Case management
+  C) Risk management
+#5980 [Nursin]
+A nurse performs an intervention that results in harm or complications to a patient. Which ethical principle has been violated?
+  A) Maleficence
+  B) Beneficence
+  C) Autonomy
+  D) Justice
+  ~site 6054: During a home visit, the nurse discusses the patient’s case with relatives without the patient’s permission. W => Privacy / Confidentiality
+#5982 [Nursin]
+A nurse prepared the left leg for surgery but mistakenly prepped and draped the right leg. This action is an example of
+  A) Negligence
+  B) Malpractice
+  C) Battery
+  D) Assault
+  ~site 5984: A nurse prepped the wrong leg for surgery. This is an example of: => Malpractice
+#5987 [Nursin]
+A nurse refuses to share patient information with unauthorized individuals. This reflects which principle?
+  A) Autonomy
+  B) Beneficence
+  C) Confidentiality
+  D) Justice
+  ~site 5947: A nurse is asked by family to share patient information. What principle is being violated if information is gi => Confidentiality
+#5995 [Nursin]
+A nurse takes a photo of herself in hospital uniform and posts it on social media without violating any patient information. Which ethical principle is most reflected in this situation?
+  A) Confidentiality
+  B) Integrity
+  C) Accountability
+  D) Autonomy
+#6004 [Nursin]
+A nursing student mocks a patient’s cultural beliefs. What ethical principle is violated?
+  A) Respect for patient dignity
+  B) Nonmaleficence
+  C) Justice
+  D) Beneficence
+#6008 [Nursin]
+A patient is non-compliant with the physicians’ instructions and does not take prescribed medications. Therefore, the physician discussed a DNR (Do Not Resuscitate) order with the patient’s family. The nurse feels uncomfortable and refuses the decision. Which ethical concept best explains the nurse’s reaction?
+  A) Negligence
+  B) Abandonment
+  C) Moral distress
+  D) Family distress
+#6015 [Nursin]
+A patient is suddenly confused and disoriented two weeks after discharge from surgery. The nurse performing a follow-up home visit suspects the symptoms may be related to
+  A) History of Alzheimer's disease
+  B) Post-operative infection
+  C) Side effect from a new medication
+  D) Normal healing process 5. Management & Ethics
+#6019 [Nursin]
+A patient requests the nurse explain his health condition. What ethical principle does this represent?
+  A) Autonomy
+  B) Beneficence
+  C) Non-maleficence
+  D) Justice
+  ~site 6062: Informed consent is based on which ethical principle? => Autonomy
+#6022 [Nursin]
+A patient was admitted for abortion due to congenital defects. The husband did not tell his wife the reason. Which nursing ethic is the nurse trying to maintain?
+  A) Autonomy
+  B) Justice
+  C) Fidelity
+#6034 [Nursin]
+A staff nurse observes a co-worker documenting care for a patient that the co-worker did not actually provide. The priority action for the observing nurse is to
+  A) Ignore the situation as it is not directly impacting patient care.
+  B) Talk to the co-worker privately about the ethical violation.
+  C) Document the observation in the patient's chart.
+  D) Report the incident to the nurse manager (Head Nurse).
+#6042 [Nursin]
+An elderly cancer patient decides to discontinue treatment despite the nurse's recommendations. The nurse respects the patient's decision. This demonstrates which ethical principle?
+  A) Beneficence
+  B) Non-maleficence
+  C) Justice C. Empowerment C. Autonomy
+#6043 [Nursin]
+An elderly cancer patient refuses further treatment, and the nurse respects the decision. This reflects
+  A) Beneficence
+  B) Autonomy
+  C) Justice
+  D) Fidelity
+  ~site 5884: A client diagnosed with cancer tells the nurse, “I do not want my family to know about my diagnosis.” The nurs => Autonomy
+#6048 [Nursin]
+Autonomy (ethical principle) A nurse supports a patient’s decision to refuse a blood transfusion. Which ethical principle is the nurse demonstrating?
+  A) Beneficence
+  B) Autonomy
+  C) Nonmaleficence
+  D) Justice
+  ~site 5989: A nurse respecting the patient’s right to refuse treatment demonstrates: => Autonomy
+#6057 [Nursin] K=B
+Every patient complaining of chest pain came to ER, and the doctors ordered a Troponin level. This is considered as?
+  A) Overuse
+  B) Misuse (The user's answer is misuse, suggesting that ordering the test for every patient, regardless of other signs/symptoms, could be considered misapplication of a diagnostic tool.)
+  C) Negligence 26.The head nurse gives a low evaluation to the nurse because of her being late. What is the type of her evaluation effect? A. Halo effect C. Central tendency
+  ~site 21306: The head nurse gives a low evaluation to a nurse because of her lateness. What type of evaluation effect is th => Horn effect
+#6059 [Nursin]
+Group management – unclear roles During a team meeting, the nurse notices confusion about members’ responsibilities. What should the nurse manager do?
+  A) Ignore and allow them to decide
+  B) Assign tasks randomly
+  C) Clarify the role and responsibility of each member
+  D) Delegate all to senior nurse
+#6063 [Nursin] K=B
+Intentional tort example - - - - - Battery 991) Nurse during in emergency situation ...dr order to administer medication verbally.. What nurse do ?
+  A) Write order repeat it to dr and administer
+  B) Repeat order again to dr and administer it
+  C) Have another nurse to hear order and administer
+#6065 [Nursin]
+Leadership, Ethics, and Quality Improvement (QI) 109. A nurse finds an unused dose of a scheduled narcotic medication dropped on the floor. What is the nurse's immediate priority action?
+  A) Place the narcotic in a sharps container.
+  B) Document the waste immediately and have the loss witnessed by another nurse.
+  C) Notify the head nurse about the misplaced medication.
+  D) File an incident report after the end of the shift.
+#6072 [Nursin]
+Man came to ER he screaming and yelling that his wife bleeding in the car ?
+  A) Assault
+  B) Battery
+  C) Violation
+  ~site 6993: A nurse in the emergency department receives a report that a man has arrived, screaming and yelling that his w => Triage the wife
+#6075 [Nursin]
+Newly graduated nurse inserting IV cannula, withdraws needle, called for help, rushes, throws needle into waste basket instead of sharps container. Admits mistake when asked. Professional act
+  A) Responsibility
+  B) Accountability (owning up to one's actions and mistakes)
+  C) Assertiveness
+  D) Leadership
+  ~site 5825: A newly graduated nurse is inserting an IV cannula when another nurse calls for help. She secures the catheter => Accountability
+#6076 [Nursin]
+Nurse A wants to take a break and delegates her task to Nurse B. During that time the patient falls. Who is responsible and accountable for the fall?
+  A) Head nurse
+  B) Nurse A
+  C) Nurse B
+  D) Nurse A and B
+#6077 [Nursin]
+Nurse accidentally dropped medication ampule, informed charge nurse, completed incident report. Best describes nurse's role/action
+  A) Responsiveness
+  B) Timely decision making
+  C) Profession accountability
+  D) Abiding by moral obligation
+#6078 [Nursin]
+Nurse delegates all tasks to other Question: A nurse delegates all her tasks to another nurse. What is this behavior called?
+  A) Professional delegation
+  B) Accountability
+  C) Laziness
+  D) Supervision
+#6082 [Nursin]
+Nurse refuses to place NGT against doctor’s order. This is an example of
+  A) Advocacy
+  B) Negligence
+  C) Malpractice
+  D) Ethics violation
+#6083 [Nursin]
+Nurse started blood transfusion, patient experienced complications from wrong blood type due to negligence/error. Termed as
+  A) Failure to follow policy / medical error / lack of attention
+  B) Defect documentation
+  C) Weak communication
+  D) Patient liability
+  ~site 39: A nurse started a blood transfusion for the patient. Then the patient experienced complications due to receivi => Failure to follow policy.
+#6084 [Nursin]
+Nurse sterilizes wrong knee before surgery. This is
+  A) Negligence
+  B) Malpractice
+  C) Assault
+  D) Battery
+  ~site 5984: A nurse prepped the wrong leg for surgery. This is an example of: => Malpractice
+#6097 [Nursin]
+Patient scheduled for operation admitted to surgical ward. Who is responsible for obtaining informed consent?
+  A) Surgeon
+  B) Nurse
+  C) Head Nurse
+  D) Anesthetist
+  ~site 13348: A patient scheduled for surgery from the outpatient clinic one day ago was admitted to the surgical ward. Who  => Surgeon

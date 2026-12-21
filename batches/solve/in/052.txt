@@ -1,0 +1,235 @@
+#7847 [Adult ] K=A DIS
+The patient is bedridden and not allowed to walk. How can the nurse measure the weight of a bedridden patient?
+  A) Hoist scale
+  B) Sitting scale
+  C) Don’t do weight measure
+  D) Standing sc
+  ~site 8386: The patient is bedridden and not allowed to walk. How can the nurse accurately measure the patient's weight? => Use a bed scale (or hoist scale).
+#7850 [Adult ] K=C DIS
+What is the impairement definition?
+  A) Social isolation
+  B) Difficulties in executing activities
+  C) Difficulties in body functioning such as exetremity loss
+#7851 [Adult ] K=B
+What is the medical abbreviation used for At bedtime?
+  A) Hs
+  B) Prn
+  C) Stat
+#7852 [Adult ] K=B DIS
+When does mature surfactant begin to be Produced or secreted?
+  A) 21 week
+  B) 24 week
+  C) 28 week
+  D) 16 week
+  ~site 11116: Surfactant Production When does mature surfactant begin to be produced? => 24 weeks
+#7859 [Adult ] K=C
+Why should recommend food with acid base (increase acidity)?
+  A) Prevent kidney stones
+  B) Prevent urinary retention
+  C) Increase urine output
+#7862 [Adult ] K=C DIS
+which of the following the role of informatic nurse?
+  A) software
+  B) design system
+  C) respiratory rate
+#7863 [Adult ]
+73 A 45 year-old immigrant from Southeast Asia is administered a Mantoux test. He has no significant health history and shows no symptoms of active cough, night sweats, fatigue or weight loss. 72 hours after the subcutaneous injection there is a wheal of 6 mm diameter at the site. A sputum sample and blood sample are collected for analysis. X-ray: Shows clear lung fields with an absence of infiltrates bilaterally. Which of the following should be suspected?
+  A) Active tuberculosis
+  B) BCG1 vaccination
+  C) HIV infection
+  D) Reactivation
+#7865 [Adult ] K=C
+A 32 years old man develops chronic productive cough. He has not been feeling hungry and has lost three kilograms body weight in the past three weeks. On examination of his lung fields, there was diminished breath sound and widespread crackles. An early morning sputum culture was sent to the lab?
+  A) Droplet
+  B) Contact
+  C) Airborn
+#7866 [Adult ]
+A 35-year-old woman presents to the clinic with complaints of itching and pain in the eyes. there are large amounts of watery discharge and mucous from both eyes. The whites of the eyes are pink-colored and irritated. the doctor orders a prescription for eye drops that contain prednisolone. The nurse educates the patient on correct administration. Which advice is most important ?
+  A) Irrigate the eye with saline before administration
+  B) Continue taking medication until the bottle is empty
+  C) Prior to administration block tear ducts with fingers
+  D) Apply to the inner aspect of conjunctival sac
+#7868 [Adult ]
+A 40 years old female is diagnosed with chlamydia with no signs and symptoms ?
+  A) Subclinical stage
+  B) Clinical stage
+  C) Susceptibility 1407. Diaphragmatic hernia diagnostic test after delivery for newborn? A. X – RAY B. Ultrasound C. MRI
+  D) CT scan
+#7870 [Adult ]
+A 55 year patient stats states that he has difficulty in sleeping in the hospital because of the noise. The nurse kept trying reassuring the patient but still cannot sleep. To assist an adult patient to sleep better the nurse recommends which of the following?
+  A) Eating a large meal one hour before bedtime
+  B) Consuming a small glass of warm milk at bedtime
+  C) Performing mild exercise 30 minutes before going to bed
+  D) Administer a sedative, as ordered by physician
+#7871 [Adult ] K=C DIS
+A 68-year-old patient presents with manifestations of pulmonary embolism. Which diagnostic test confirms the condition?
+  A) CT scan
+  B) MRI
+  C) Pulmonary angiography
+  D) Pulmonary function test
+  ~site 6944: A 68-year-old patient is admitted to the Emergency Room with clinical manifestations of pulmonary embolism. Ar => Pulmonary angiography
+#7873 [Adult ]
+A nurse calls together an interdisciplinary team with members from medicine, social service, the clergy, and nutritional services to care for a patient with a terminal illness. Which of the following types of care would the team most likely be providing?
+  A) Palliative
+  B) curative
+  C) respite
+  D) preventive
+#7876 [Adult ]
+A nurse is caring for a client who is having a febrile, flushed allergic reaction to a blood transfusion. What is the first nursing action?
+  A) Slow down the blood transfusion rate.
+  B) Stop the blood transfusion immediately.
+  C) Call the physician to report the reaction.
+  D) Administer an antipyretic medication.
+  ~site 7877: A nurse is caring for a client receiving a blood transfusion who develops an allergic reaction and becomes feb => stop infusion
+#7878 [Adult ] K=A
+A nurse is caring for a patient with diabetes who has a blood glucose level of 30mg/dl after a meal. What is the nurse's priority action?
+  A) Measure the blood glucose level again after 30 minutes y
+  B) Notify the physician immediatel
+  C) Ask another nurse (or head nurse) to measure the blood glucose level
+#7879 [Adult ] K=D DIS
+A nurse is putting together a presentation Meningitis. On which of the following has not been linked to Meningitis in?
+  A) S. Pneumonia
+  B) H. Influenza
+  C) N. Meningitis
+  D) C. Difficile 211
+  ~site 10639: Which of the following has NOT been linked to meningitis? => C. difficile
+#7880 [Adult ]
+A patient admitted for a 3-day hospital stay decides to leave against medical advice (AMA) on the second day. What is the nurse’s priority action?
+  A) Implied consent
+  B) Expressed consent
+  C) Informed consent
+  D) Out of pass consent
+#7881 [Adult ] K=A DIS
+A patient came with neck stiffness. He can't straighten his leg. What is this called?
+  A) 4 minutes
+  B) Brudzinski sign
+  C) Seizure activity sign
+#7883 [Adult ] K=B
+A patient has a low- grade fever and is shivering. What is appropriate action?
+  A) Analgesic
+  B) Antipyretic
+  C) Antibiotic
+  ~site 9086: A patient has a low-grade fever and is shivering. What is the appropriate nursing action? => Administer antipyretic
+#7884 [Adult ] K=B
+A patient has cognitive impairment. Which part of the brain is affected?
+  A) Cerebellum
+  B) Cerebrum
+  C) Medulla
+  ~site 12014: Which part of the brain is responsible for movement and balance? => Cerebellum
+#7885 [Adult ]
+A patient has symptoms of hyperthyroidism and weight loss. What is the most likely diagnosis?
+  A) Hashimoto’s disease
+  B) Graves’ disease
+  C) Addison’s disease
+  D) Cushing’s syndrome
+  ~site 9167: A patient has numbness, fatigue, and weight gain. What is the most likely diagnosis? => Hypothyroidism
+#7886 [Adult ]
+A patient height is 183 cm and weight is 63.5 kg BMI 19. What is the patient weight classified is ?
+  A) Underweight
+  B) Normal
+  C) Overweight
+  D) Obese
+#7890 [Adult ] K=C
+A patient with chronic obstructive pulmonary disease (COPD) Experiencing frequent dyspnea which of the following exercise would teach the patient how to BETTER control breathing?
+  A) Lower side rib
+  B) Segmental
+  C) Pursed lip {99}
+#7891 [Adult ] K=B DIS
+A patient with gout should avoid which food?
+  A) Vegetables
+  B) Organ meats
+  C) Rice
+  D) Fruits
+  ~site 9711: A patient with gout should avoid: => Red meat
+#7892 [Adult ] K=A DIS
+A patient's blood pressure is 135/73 mmHg. How is it classified?
+  A) Normal
+  B) Elevated
+  C) Hypertension Stage 1
+  D) Hypertension Stage 2
+  ~site 8109: Blood pressure is 145/95 mmHg. How is this classified? => Stage 2 Hypertension
+#7897 [Adult ] K=B
+Barrel chest find in
+  A) Lung abcess
+  B) Emphesema
+  C) Cor pulmonale
+#7899 [Adult ] K=A DIS
+Blood transfusion reaction — first action
+  A) Stop transfusion
+  B) Call physician
+  C) Give antihistamine
+  D) Check temperature
+  ~site 9003: A patient develops dyspnea and chills during blood transfusion. What is the priority action? => Stop transfusion
+#7901 [Adult ] K=C
+Classical sign of adrenal insufficiency?
+  A) Hypernatremia
+  B) Hypotension
+  C) Hyperpigmentation
+#7904 [Adult ]
+Concussion patient develops polyuria and thirst. Diagnosis
+  A) SIADH
+  B) Diabetes Insipidus
+  C) Diabetes Mellitus
+  D) Hyperglycemia
+  ~site 9041: A patient experienced head concussion and has excessive thirst. The diagnosis is: => Diabetes insipidus
+#7905 [Adult ] K=B
+During blood transfusion. The patient suffering from low back pain and chills. What should the nurse to do?
+  A) Give normal saline
+  B) Slow rate
+  C) Review identification of blood
+#7907 [Adult ] K=B
+Elderly patient referred to home health care department ...nurse observe home environment for any harms .?
+  A) Benefiece
+  B) Non malifecnce
+  C) Privacy
+#7909 [Adult ] K=A
+Hazard factory workers exposed to accidents and lesions and complain from backache and other problems it is called ? hysical P A.
+  A) Spotting between menses
+  B) Psychological
+  C) Mechanical
+#7911 [Adult ] K=A
+High reading of Blood Pressure what is the reason?
+  A) Imbalance nutrition B- Acute pain
+  B) Low BP
+  C) Dizziness
+#7912 [Adult ]
+Hypertonic IV Fluid Which of the following types of IV fluid is considered hypertonic?
+  A) 33% NaCl solution
+  B) 5% NaCl solution
+  C) Ringer’s lactate solution
+  D) Ringer’s solution
+#7913 [Adult ] K=C DIS
+Ineffective airway clearance related to copd as evidence persistent cough. The problem is refer to . Which of the following?
+  A) Copd.
+  B) Persistent cough.
+  C) Serous drainage and crust formation at the pin insertion site
+#7914 [Adult ]
+Look at the graph below showing the number of deaths and the proportion of vaccinated individuals (DTP and Measles) from 1986 to 1999. What is the relationship between vaccination rates and mortality rates shown in the graph?
+  A) As vaccination rates increase, the number of deaths increases.
+  B) As vaccination rates increase, the number of deaths decreases.
+  C) Vaccination rates have no effect on the number of deaths.
+  D) Death rates fluctuate independently of vaccination rates.
+  ~site 12224: A hospital graph shows vaccination (DTP and measles) rates and death rates between 1986 and 1999. What is the  => Deaths decrease as vaccination increases
+#7915 [Adult ] K=A
+New nurse during orientation period she feel that her preceptor isolated from her. What should she do?
+  A) 5580 B. 6580 C. 6680 D. 7680
+  B) came to the work late.
+  C) Ask preceptor for important summary lectures in Nursing.
+#7916 [Adult ] K=B
+Nurse enter patient room ...found him crying ...she asked him question about why he crying ....he didn't respond...?
+  A) Get out of room to maintain privacy
+  B) Sit with him and not say anything
+  C) Say don't cry
+#7917 [Adult ] K=A DIS
+Objective Data Which is objective data?
+  A) Radiation
+  B) Patient feelings
+  C) Mood
+  D) Pain level
+#7918 [Adult ]
+Older woman not performing BSE for 7 years. Advice
+  A) Monthly
+  B) Annually
+  C) Quarterly
+  D) Biannual
+  ~site 10152: An older woman hasn't done breast self-examination (BSE) for 7 years. How often should she do it? => Monthly

@@ -1,0 +1,244 @@
+#2402 [Nursin] K=A
+What is the most important nursing intervention for a patient with hepatitis?
+  A) High fiber diet.
+  B) Avoid alcohol.
+  C) Balanced diet.
+#2403 [Nursin] K=A
+What is the most important nursing intervention for a patient with irritable bowel syndrome (IBS)?
+  A) Avoid fluids before bedtime.
+  B) Dietary modifications.
+  C) Regular exercise.
+  ~site 1334: A patient with Irritable Bowel Syndrome (IBS) is advised to: => Reduce stress
+#2404 [Nursin] K=A
+What is the most important nursing intervention for a patient with tuberculosis (TB)?
+  A) Administer bronchodilators.
+  B) Maintain respiratory isolation.
+  C) Encourage coughing and deep breathing.
+#2411 [Nursin]
+What is the optimal positioning for a child undergoing tonsillectomy?
+  A) Supine with head extended
+  B) Prone position
+  C) Trendelenburg position C. Complete (total) placenta previa C. Semi-Fowler position with head turned to side
+#2412 [Nursin] K=B
+What is the oxygen partial pressure?
+  A) Fio2
+  B) Pao2
+  C) So2
+#2419 [Nursin]
+What is the primary method to reduce the spread of tuberculosis?
+  A) Isolation precautions
+  B) Antibiotic prophylaxis
+  C) Contact tracing
+#2421 [Nursin]
+What is the primary purpose of cardiac catheterization?
+  A) Repair valves
+  B) Check pressures in heart chambers
+  C) Treat arrhythmias
+  D) Administer medications
+#2427 [Nursin]
+What is the proper position for a patient after adenotonsillectomy in PACU?
+  A) Prone
+  B) Squatting
+  C) Trendelenburg
+  D) Sitting
+  ~site 2429: What is the proper position for tonsil examination? => Sitting upright
+#2430 [Nursin] K=C
+What is the proper positioning during a hemorrhoidectomy operation?
+  A) Head below knee
+  B) Right knee out of material spot
+  C) Pelvic placed on the table, with knees tied without touching the table
+#2431 [Nursin]
+What is the purpose of NGT (Nasogastric Tube)?
+  A) Breathing
+  B) Medication
+  C) Drainage
+#2433 [Nursin]
+What is the recommended diet for a patient taking lithium?
+  A) Balanced diet with consistent salt intake
+  B) High-protein diet
+  C) Low-salt diet
+  D) High-potassium diet
+  ~site 2284: The recommended diet for a patient with high cholesterol should be: => Low-fat and low-cholesterol diet
+#2434 [Nursin]
+What is the recommended isolation period for measles?
+  A) 1 day
+  B) 2 days
+  C) 3 days
+  D) 5 days
+  ~site 1891: Isolation period for measles: => Until 4 days after rash onset
+#2435 [Nursin]
+What is the recommended position after cardiac catheterization?
+  A) High Fowler’s position
+  B) Trendelenburg position
+  C) Lying flat
+  D) Prone position
+  ~site 525: What is the recommended position after appendectomy? => High Fowler’s position
+#2437 [Nursin]
+What is the recommended position for a patient with appendicitis to relieve pain?
+  A) Prone position
+  B) Semi-Fowler’s position
+  C) Trendelenburg position
+  D) Left lateral position B. Semi-Fowler’s position
+  ~site 2352: What is the best position for an adult after appendectomy? => Semi-Fowler’s position
+#2439 [Nursin]
+What is the recommended position for insertion of a nasogastric tube (NGT) in a patient on mechanical ventilation?
+  A) Flat supine position
+  B) High Fowler’s position
+  C) Trendelenburg position
+  D) Prone position
+  ~site 2607: Which position is indicated for the insertion of a Nasogastric Tube (NGT)? => High Fowler's position
+#2441 [Nursin]
+What is the safest sleep position for a healthy infant to reduce the risk of SIDS?
+  A) Side-lying position
+  B) Prone position (on stomach)
+  C) Any position is acceptable C. Use a specialized feeder with soft squeezable bottle C. Supine position (on back)
+  ~site 18314: What is the safest sleep position for a newborn? => Supine
+#2442 [Nursin]
+What is the standard classification for the route of administration for the PPD (Tuberculosis) test?
+  A) Subcutaneous (SQ)
+  B) Intramuscular (IM)
+  C) Intradermal (ID)
+  D) Intravenous (IV)
+  ~site 4918: What is the correct route for insulin administration? => Subcutaneous (SC)
+#2449 [Nursin]
+What isolation precaution is typically required for bacterial meningitis?
+  A) Airborne precautions
+  B) Droplet precautions
+  C) Contact precautions
+  D) Protective isolation B. Droplet precautions
+  ~site 1180: A patient is diagnosed with bacterial meningitis. Which transmission- based precaution is required? => Droplet precautions
+#2451 [Nursin]
+What personal protective equipment is required when caring for a tuberculosis patient?
+  A) Surgical mask
+  B) Face shield only
+  C) Gloves only A. Cover with warm blanket and place on mother chest A. Promotes mother-infant bonding A. N95 respirator
+  ~site 2097: A patient is on airborne precautions. Which personal protective equipment (PPE) is required when entering the  => N95 respirator mask
+#2453 [Nursin]
+What position is recommended for a child with Tetralogy of Fallot during hypoxic spell?
+  A) Knee-chest position
+  B) Supine
+  C) Trendelenburg
+  D) Semi-Fowler’s
+  ~site 2454: What position is used for an infant or child experiencing a hypercyanotic spell (Tet spell) associated with Te => Knee-chest position
+#2457 [Nursin]
+What precautions are necessary when caring for a patient with Hepatitis A?
+  A) Gowning before entering the room
+  B) Wearing gloves for direct care
+  C) Wearing a mask at all times
+  D) Placing the patient in a private room
+#2458 [Nursin]
+What precautions are needed for rubella?
+  A) Contact precautions
+  B) Airborne precautions
+  C) Standard precautions only
+  ~site 2471: What type of isolation is needed for rotavirus? => Contact precautions
+#2463 [Nursin]
+What symptoms occur when feeding an infant with esophageal atresia?
+  A) Excessive salivation only
+  B) Normal feeding tolerance
+  C) Rapid weight gain A. Coughing, choking, cyanosis A. Coughing and choking with feeding
+#2464 [Nursin]
+What time should sun exposure be avoided for skin cancer prevention?
+  A) 8am to 2pm
+  B) 12pm to 6pm
+  C) 2pm to 8pm
+#2468 [Nursin]
+What type of dressing is most appropriate for a patient with spina bifida?
+  A) Dry sterile dressing
+  B) Pressure dressing
+  C) No dressing needed B. Patient taking steroids B. Moist dressing
+  ~site 1511: A postoperative patient with spina bifida and myelomeningocele repair has a clean, dry surgical wound. What ty => Dry sterile dressing
+#2478 [Nursin]
+What type of precautions are needed for meningitis?
+  A) Contact
+  B) Droplet
+  C) Airborne
+  D) Protective
+  ~site 1442: A patient with meningitis requires isolation precautions. What type is required? => Droplet
+#2482 [Nursin]
+What type of wound drainage is serous?
+  A) Thick, yellow
+  B) Blood-tinged
+  C) Green, foul-smelling
+#2483 [Nursin]
+What vaccine prevents TB transmission?
+  A) MMR
+  B) DPT
+  C) Hepatitis B
+  ~site 8355: Which vaccine prevents chickenpox? => Varicella vaccine
+#2486 [Nursin]
+When caring for MRSA patient, PPE should be
+  A) Worn only during wound care
+  B) Worn for all patient contact
+  C) Optional
+  D) Only gloves needed
+#2517 [Nursin]
+Where should the palm of the hand be placed during CPR?
+  A) On the xiphoid process
+  B) On the lower half of the sternum
+  C) On the upper abdomen
+  D) On the clavicle
+  ~site 433: During adult CPR, where should the nurse place the hands for chest compressions? => On the lower half of the sternum
+#2525 [Nursin]
+Which behavior indicates correct application of universal precautions to prevent HIV transmission?
+  A) Pregnant worker refuses to care for client with AIDS
+  B) Aide wears gloves to feed a helpless client
+  C) Lab tech rests hand while recapping needle
+  D) Assistant puts on mask and protective eyewear before assisting nurse to suction tracheostomy ■
+#2526 [Nursin] K=A
+Which blood component is responsible for transporting oxygen to body tissues?
+  A) Red blood cells
+  B) White blood cells
+  C) Platelets
+  ~site 7887: A patient is diagnosed with leukemia. Which blood component is primarily affected? => White blood cells
+#2527 [Nursin]
+Which catheter insertion site would indicate that the new nurse needs to be corrected?
+  A) A site that has soft and elastic skin
+  B) A site next to a joint
+  C) The right arm
+  D) A distal site
+#2533 [Nursin]
+Which description best matches a Stage 1 pressure injury?
+  A) Shallow open ulcer with red-pink bed
+  B) Intact skin with non-blanchable redness
+  C) Exposed bone or muscle
+  D) Obscured by slough/eschar Correct: B
+  ~site 335: A pressure injury shows intact skin with non-blanchable redness. What is the stage? => Stage 1
+#2539 [Nursin]
+Which feeding method is recommended for infants with cleft lip and palate?
+  A) Regular bottle feeding
+  B) Nasogastric tube feeding
+  C) Intravenous nutrition B. Specialized feeding bottles
+  ~site 1573: After cleft lip surgery, which feeding method is recommended for the infant? => Spoon feeding
+#2541 [Nursin]
+Which food is considered a low potassium diet?
+  A) Bananas (high K)
+  B) Avocado (high K)
+  C) Berries / apples / cranberries (low potassium fruits)
+  D) Potatoes
+  ~site 2540: Which food is considered part of a low-potassium diet? => Strawberry
+#2546 [Nursin] K=C
+Which intervention is most effective in preventing hospital-acquired infections?
+  A) Antibiotics
+  B) Isolation rooms
+  C) Hand hygiene
+  ~site 2568: Which method is most effective in preventing hospital infection? => Hand hygiene
+#2552 [Nursin] K=D DIS
+Which intervention is most likely to reduce pain during a dressing change?
+  A) Explain procedure
+  B) Position patient comfortably
+  C) Use distraction
+  D) Administer analgesic 30–45 min before
+#2557 [Nursin]
+Which isolation precaution is appropriate for a patient diagnosed with tuberculosis?
+  A) Droplet
+  B) Airborne
+  C) Contact
+  D) Protective
+  ~site 1889: Which isolation precaution is required for both RSV and MRSA? => Contact
+#2567 [Nursin]
+Which measurement shows oxygen saturation in a patient?
+  A) PaO2
+  B) SpO2
+  C) HCO3
+  D) pH 195.17

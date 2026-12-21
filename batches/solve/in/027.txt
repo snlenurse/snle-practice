@@ -1,0 +1,243 @@
+#3937 [Nursin]
+A patient is prescribed a medication that is contraindicated with vaccines. What should the nurse do?
+  A) Administer anyway
+  B) Hold medication and notify provider
+  C) Administer with food
+  D) Only give at night
+#3952 [Nursin]
+A patient is prescribed levothyroxine. The nurse should instruct the patient to take the medication
+  A) With a full meal
+  B) Before meals by 30–60 minutes
+  C) Immediately after eating
+  D) At bedtime with a snack
+#3955 [Nursin]
+A patient is prescribed morphine. The order reads 0.2 g. What should the nurse do first?
+  A) Administer medication
+  B) Clarify the order with physician
+  C) Reduce dose
+  D) Give half dose
+#3956 [Nursin]
+A patient is prescribed oral corticosteroids. The nurse should instruct the patient to take the medication
+  A) Late at night before sleep
+  B) In the early morning between 7–8 AM
+  C) Immediately before meals
+  D) After dinner with food
+#3981 [Nursin]
+A patient is taking a vaccine and comes back for the 2nd dose. What model of care is this?
+  A) Continuity of care
+  B) Personal model
+  C) Administrative model
+#3983 [Nursin]
+A patient is taking anti-hypertensive medication and reports feeling dizzy and lightheaded upon standing (Orthostatic Hypotension). The nurse should advise the patient to take the medication at
+  A) Breakfast time
+  B) Noon
+  C) Before bedtime
+  D) Only when blood pressure is high
+#3987 [Nursin]
+A patient is taking warfarin therapy. Which laboratory test should the nurse monitor to evaluate the effectiveness of the medication?
+  A) Hemoglobin level
+  B) White blood cell count
+  C) Platelet count
+  ~site 3720: A nurse is evaluating the effectiveness of warfarin therapy for a client. Which laboratory value should the nu => International normalized ratio (INR)
+#3994 [Nursin]
+A patient needs 1 gm of antibiotic, but only 250 mg is available. How many tablets or vials should the nurse give?
+  A) 1
+  B) 2
+  C) 3
+#4016 [Nursin]
+A patient presents with gout. Which medication is most appropriate?
+  A) Allopurinol
+  B) Ibuprofen
+  C) Colchicine
+  D) Prednisone
+#4035 [Nursin]
+A patient receiving Digoxin has a heart rate of 54 beats/minute. What is the priority nursing action?
+  A) Administer the scheduled dose and reassess in 30 minutes.
+  B) Hold the dose and notify the physician.
+  C) Administer half the dose and document.
+  D) Check the patient's blood pressure only.
+  ~site 3490: A cardiac nurse is preparing to administer digoxin to a client with heart failure. The apical pulse is 119 bpm => Administer the dose as ordered.
+#4040 [Nursin]
+A patient receiving Levothyroxine asks when to take the medication. Which instruction should the nurse provide?
+  A) Take with meals
+  B) Take before breakfast on an empty stomach
+  C) Take at bedtime with milk
+  D) Take after lunch
+  ~site 3079: What is the correct teaching for levothyroxine? => Take on an empty stomach in the morning
+#4057 [Nursin]
+A patient receiving obesity medication. The most important advice is to
+  A) Take the medication alone
+  B) Take it with multivitamins
+  C) Increase dose
+  D) Stop eating fats
+#4081 [Nursin]
+A patient says he will take nitroglycerin every 3 minutes instead of every 5 minutes because AI recommended it. What is the nurse’s best response?
+  A) “AI recommendations are always correct.”
+  B) “You may adjust the dose if chest pain is severe.”
+  C) “Follow the prescribed instructions and do not rely on AI for medication dosing.”
+  D) “Take the medication whenever you feel discomfort.”
+#4082 [Nursin]
+A patient scheduled for CABG surgery, why is beta blocker (metoprolol) given 24 hrs before?
+  A) To reduce surgical pain
+  B) To prevent infection
+  C) To prevent arrhythmia/AF
+  D) To increase blood pressure
+#4088 [Nursin]
+A patient takes antihypertensive medication before sleep. When should it be administered?
+  A) Morning
+  B) Evening/bedtime
+  C) With breakfast
+  D) Only if dizzy
+#4096 [Nursin]
+A patient taking benzodiazepines long-term wants to stop the medication immediately. What is the most appropriate nursing response?
+  A) Stop the medication immediately
+  B) Substitute with alcohol
+  C) Explain the need for gradual tapering
+  D) Reassure that no withdrawal occurs
+#4108 [Nursin]
+A patient taking medication for hypertension (“prazosin”) should take it
+  A) Before meals
+  B) With meals
+  C) Before bedtime
+  D) On an empty stomach
+#4120 [Nursin]
+A patient took a high dose of medication recently. What is the appropriate intervention?
+  A) Naloxone
+  B) Activated charcoal
+  C) Dialysis
+  D) Oxygen 1.7
+#4135 [Nursin]
+A patient wants to take nitroglycerin every 3 minutes instead of every 5 minutes because an AI chatbot suggested this approach. What is the nurse's best response?
+  A) Agree with the AI recommendation
+  B) Tell the patient to consult their physician only
+  C) Ignore the patient's concern
+  ~site 4085: A patient states that an AI chatbot advised changing medication dosage. What is the best nursing response? => Explain that the dose should follow the prescripti
+#4137 [Nursin]
+A patient was prescribed pain medication every 4 hours. After giving the medication, the patient complained of pain after few minutes. What should you do?
+  A) Give another dose immediately
+  B) Wait for the next scheduled dose
+  C) Change to a different medication B. Reassess the patient after 15 minutes
+#4140 [Nursin]
+A patient weighs 67 kg. He is receiving a drug at a dosage of 30 mg/kg/24 hr. How many grams should the nurse give for 24 hr? Calculation: 1. Calculate the total dose in mg: 67 kg x 30 mg/kg = 2010 mg :‫تلقرام‬ ‫قناتنا‬ 2. Convert mg to grams: 2010 mg ÷ 1000 = 2.01 g The nurse should give approximately 2 grams for 24 hours.
+  A) Defibrillate
+  B) Cardioversion
+  C) Pacemaker preparation D. Intravenous amiodarone
+  ~site 4139: A patient weighs 67 kg and needs 30 mg/kg/24 hr. How many grams should be given in 24 hours? => 2 g
+#4142 [Nursin]
+A patient weighs 70 kg and is prescribed Dobutamine at 2 mcg/kg/min. The medication is available as 400 mg in 250 mL. The IV infusion pump is currently set at 8.5 mL/hour. What is the correct infusion rate in mL/hour?
+  A) 2 mL/hr
+  B) 25 mL/hr
+  C) 10 mL/hr 197.2 A 70-year-old woman presents to the ER with decreased reflexes, hypoventilation, hypotension, and pinpoint pupils. A family member brings a bottle of diazepam and
+  ~site 4635: A patient weighing 70 kg is ordered a medication at 2 mcg/kg/min. The available solution is 400 mg in 250 mL.  => 5.25 mL/hr
+#4168 [Nursin]
+A patient with a cast on the right leg complains of severe, throbbing pain that is unrelieved by pain medication. The priority nursing intervention is to
+  A) Administer an additional dose of PRN pain medication.
+  B) Assess the distal circulation, movement, and sensation (Neurovascular Check).
+  C) Elevate the leg on two pillows above the heart level.
+  D) Notify the physician immediately.
+#4187 [Nursin]
+A patient with asthma is prescribed medication. Which of the following is appropriate if bronchodilators are not listed?
+  A) Antihistamines
+  B) Corticosteroids
+  C) Antibiotics
+  D) Anticholinergics
+#4200 [Nursin]
+A patient with chronic pain shows increasing tolerance to morphine. What medication should the physician consider prescribing?
+  A) Higher dose morphine
+  B) Acetaminophen
+  C) Ibuprofen
+#4202 [Nursin]
+A patient with diabetes has high blood sugar. The doctor was busy in surgery and gave telephone orders for NPH insulin. What justifies the nurse administering it?
+  A) Emergency situation / clinical necessity
+  B) Physician is busy
+  C) Trust between nurse and doctor
+  D) Phone order witness
+  ~site 3307: A diabetic patient has high blood sugar. The nurse calls the doctor, who is busy in an operation and gives a t => Write down the order, read it back, and have a sec
+#4209 [Nursin]
+A patient with heart failure and bradycardia is prescribed digoxin and atropine. Which medication should the nurse administer first?
+  A) Digoxin
+  B) Atropine
+  C) Both
+  D) Hold medications
+#4212 [Nursin]
+A patient with heart failure is scheduled to receive digoxin and atropine. The nurse notes that the patient’s heart rate is 54 bpm. What should the nurse do first?
+  A) Administer digoxin
+  B) Administer atropine
+  C) Administer both medications as ordered
+  D) Recheck the heart rate in 30 minutes
+#4236 [Nursin]
+A patient with severe pain is resistant to some analgesics. A stronger medication ending in “-phrine” was prescribed. What is the antidote?
+  A) Naloxone
+  B) Flumazenil
+  C) Protamine sulfate
+  D) Vitamin K
+  ~site 3390: What is the antidote for morphine? => Naloxone
+#4249 [Nursin]
+A patient's identification band is missing. What should the nurse do before administering medication?
+  A) Ask another nurse to identify the patient
+  B) Ask the patient to state their full name and another identifier
+  C) Use the room number
+  D) Use the patient's diagnosis
+  ~site 3820: A patient arrives in the emergency department without an identification bracelet after being transferred from  => Ask the patient to state their full name and verif
+#4281 [Nursin]
+A physician orders a sedative medication for a patient who reports insomnia. When the nurse arrives to administer the medication, the patient is found asleep. What is the most appropriate action for the nurse?
+  A) Administer the medication as ordered.
+  B) Wake the patient and administer the medication.
+  C) Hold the medication and document the patient’s status.
+  D) Call the physician for clarification.
+  ~site 3314: A psychiatric patient with insomnia is prescribed a sedative. The nurse enters the patient's room to administe => Hold the medication and report the finding to the 
+#4285 [Nursin]
+A physician prescribed an unusually high medication dose. What should the nurse do?
+  A) Administer the dose
+  B) Give the previous dose
+  C) Contact the prescribing physician
+  D) Contact the pharmacist only
+  ~site 4293: A physician prescribes an unusually high dose of morphine. What is the most appropriate nursing action? => Contact the prescribing physician
+#4302 [Nursin]
+A physician writes a medication order with an unusual dose. The nurse questions it; the doctor insists. What should the nurse do?
+  A) Administer the medication
+  B) Report to the supervisor before giving
+  C) Ignore the order
+  D) Change the dose herself 11. Best position after appendectomy? A) Semi-Fowler’s position B) Trendelenburg C) Prone D) Left lateral
+#4305 [Nursin]
+A physician yells at a nurse in the hallway for questioning a complex medication order. What is the nurse's most professional and appropriate response?
+  A) Yell back and demand to be treated with respect.
+  B) Calmly state, "Your tone is unprofessional. Let's discuss this order respectfully and privately."
+  C) Immediately report the physician to the hospital administrator.
+  D) Ignore the physician's tone and focus only on clarifying the order.
+#4322 [Nursin]
+A prescription order is 1 gram. Available tablets are 200 mg each. How many tablets should the patient take?
+  A) 2
+  B) 5
+  C) 3
+  D) 5
+  ~site 4323: A prescription requires 1000 mg/day. Tablets are 200 mg each. How many tablets should be given per day? => 5
+#4326 [Nursin]
+A psychiatric patient is prescribed benzodiazepine medication. Which substance should be avoided while taking this medication?
+  A) Caffeine
+  B) Vitamin supplements
+  C) Over-the-counter pain relievers
+#4337 [Nursin]
+A student nurse measures blood glucose after meal and finds it 30 mg/dl. What should you do?
+  A) Measure yourself
+  B) Call the doctor
+  C) Give glucose immediately
+  ~site 4385: An intern measured patient blood sugar and it was 30 mg/dl after lunch. What should you do? => Recheck the blood glucose yourself
+#4344 [Nursin] K=A
+A woman takes an analgesic and experienced a loud noise in her ear. She took it from 4 to 5 times a day and can't remember the name of the medication. What should the nurse expect regarding the medication?
+  A) Neurological deficit
+  B) Diclofenac
+  C) Naproxen
+#4353 [Nursin]
+After a patient's surgery, when the nurse wanted to administer antibiotics, she discovered that the patient had not received any antibiotics since the operation. What should she do?
+  A) Give him medication
+  B) Inform the head nurse
+  C) Ask other nurse
+  D) Inform the doctor to state new order
+#4358 [Nursin]
+Agranulocytosis is a serious side effect associated with which medication group?
+  A) SSRIs
+  B) Typical antipsychotics
+  C) Atypical antipsychotics
+  D) Benzodiazepines
+  ~site 3320: Agranulocytosis is commonly associated with which group of medications? => Atypical antipsychotics

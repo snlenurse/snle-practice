@@ -1,0 +1,245 @@
+#9806 [Adult ]
+A patient with significant edema—what IV fluid should be avoided?
+  A) Normal saline
+  B) D5W
+  C) Half-normal saline
+  D) LR
+  ~site 9181: A patient has severe edema. Which IV fluid should be avoided unless specifically prescribed? => Normal saline
+#9808 [Adult ] K=D DIS
+A patient with small intestine obstruction will most likely present with
+  A) Diminished bowel sounds
+  B) Abdominal distention
+  C) Vomiting
+  D) All of the above
+#9809 [Adult ]
+A patient with stage IV colon cancer. Expected symptom includes
+  A) Headache
+  B) Ascites
+  C) Polyuria
+  D) Bradycardia
+#9812 [Adult ]
+A patient with suspected appendicitis. What’s the priority nursing action?
+  A) Give analgesics
+  B) Keep the patient NPO
+  C) Start oral fluids
+  D) Apply warm compress
+#9818 [Adult ]
+A patient with symptoms including tingling in the fingers this question will be the result of any deficiency?
+  A) Sodium
+  B) Potassium
+  C) Magnesium
+  D) Calcium
+  ~site 20821: A patient is experiencing symptoms including tingling in the fingers. Which deficiency could be the cause? => Calcium
+#9823 [Adult ]
+A patient with systemic lupus erythematosus reports symptoms. Which factor usually increases symptoms?
+  A) Cold temperatures
+  B) Hot temperatures
+  C) Blood pressure rise
+  D) Blood pressure irrelevant
+#9845 [Adult ]
+A patient's gown becomes soiled during a procedure. What should the nurse do?
+  A) Continue with the procedure
+  B) Document the incident
+  C) Ask the patient to change it
+#9851 [Adult ]
+A patient’s blood pressure is 148/92 mmHg. According to current guidelines, this is classified as
+  A) Elevated blood pressure
+  B) Stage 1 hypertension
+  C) Stage 2 hypertension
+  D) Hypertensive crisis
+  ~site 8521: A client has a blood pressure reading of 134/85 mmHg. According to current blood pressure classifications, thi => Stage 1 Hypertension
+#9855 [Adult ]
+A patient’s lab results show elevated potassium levels. What is the most critical effect to monitor?
+  A) Dysrhythmias
+  B) Muscle weakness
+  C) Increased urination
+  D) Nausea
+#9856 [Adult ]
+A patient’s serum sodium is 128 mEq/L. How would you classify this electrolyte disturbance?
+  A) Hypertonic
+  B) Isotonic
+  C) Hypotonic
+  D) Normal
+#9866 [Adult ]
+A physician has multiple patients to see. Which should be the priority? (A patient who has used all diuretic pills and presents with cough and sputum)
+  A) Patient with routine follow-up
+  B) Patient with diuretic overuse, cough, and sputum
+  C) Patient with scheduled procedure
+  D) Patient requesting prescription refill
+#9870 [Adult ]
+A physician orders an intravenous fluid of D5NS at 100 cc/hr. This is an example of which of the solutions?
+  A) Hyperalimentation
+  B) Hypertonic
+  C) Hypotonic
+  D) Isotonic
+#9875 [Adult ]
+A physician suspects cervical cancer. Which diagnostic test confirms the diagnosis?
+  A) Pelvic ultrasound
+  B) Pap smear test
+  C) MRI
+  D) CT scan
+  ~site 275: Best screening test for cervical cancer: => Pap smear
+#9878 [Adult ]
+A physician wants to access the computer system to view lab results while a nurse is currently logged in. What should the nurse do?
+  A) Allow the physician to use her login credentials
+  B) Share the screen while remaining logged in
+  C) Ask the physician to wait until she finishes her work
+  ~site 9879: A physician wants to check a patient’s lab results while the nurse is logged into the system. What should the  => Log out and ask the physician to log in
+#9880 [Adult ]
+A physician wants to review a patient’s laboratory results while the nurse is logged into the computer system. What is the nurse’s best action?
+  A) Allow the physician to use the nurse’s account
+  B) Share the password temporarily
+  C) Log out and ask the physician to log in using his own account
+  D) Print the patient file and leave the system open
+  ~site 9879: A physician wants to check a patient’s lab results while the nurse is logged into the system. What should the  => Log out and ask the physician to log in
+#9884 [Adult ]
+A question showed a picture indicating pain in the left iliac region. What is the most likely diagnosis?
+  A) Crohn’s disease
+  B) Ulcerative colitis
+  C) Sigmoid diverticulitis
+  D) Gastritis
+#9905 [Adult ]
+A student asks about the required qualifications to enroll in a nursing college program. Which of the following is most appropriate?
+  A) Only practical experience
+  B) High school certificate with science background
+  C) No formal education required
+  D) Work experience only
+#9908 [Adult ]
+A student’s blood glucose reading is abnormally high. The nurse accompanies the student to repeat the test. What does this action represent?
+  A) Verification of result
+  B) Teaching moment
+  C) Quality control
+  D) All of the above
+#9909 [Adult ]
+A study analyzes relationship between two variables. This is
+  A) Experimental
+  B) Correlational
+  C) Qualitative
+  D) Cohort 195.30
+  ~site 22545: A study examines the relationship between two variables. What type of research design is this? => Correlational study
+#9939 [Adult ]
+A vegetarian patient shows signs of fatigue and neurological symptoms. This suggests deficiency of
+  A) Vitamin C
+  B) Vitamin B12
+  C) Vitamin D
+  D) Vitamin A
+  ~site 7893: A vegetarian patient is most at risk of deficiency in: => Vitamin B12
+#9941 [Adult ] K=A
+A vegetarian patient who does not eat meat is at risk for deficiency of which vitamin?
+  A) Vitamin B12
+  B) Riboflavin
+  C) Vitamin D
+  ~site 11332: Vegetarian patient who doesn’t eat meat is at risk for deficiency of? => Vitamin B12 and iron
+#9946 [Adult ]
+A woman arrives at the ER with signs of abuse but denies it. What is the best nursing action?
+  A) Confront her immediately
+  B) Ask again privately
+  C) Report immediately
+  D) Ignore
+#9957 [Adult ]
+A woman has laceration. What signs indicate correct diagnosis?
+  A) Soft abdomen
+  B) Normal vital signs
+  C) Clear discharge
+#9958 [Adult ]
+A woman has laceration. What signs indicate proper healing?
+  A) Swelling and redness
+  B) Purulent discharge
+  C) Increased pain
+#9961 [Adult ] K=B
+A woman is diagnosed with gonorrhea, and she is worried about her diagnosis. Which of the following is the appropriate description of the disease?
+  A) Partner test should not be present in
+  B) Asymptomatic
+  C) Sexual inactivity
+#9963 [Adult ]
+A woman is receiving a blood transfusion. After providing education about risks and benefits, what is the most important next step?
+  A) Obtain informed consent
+  B) Start transfusion immediately
+  C) Monitor vital signs only
+  D) Ask family approval
+#9966 [Adult ]
+A woman presents with hair loss (including eyebrows) and yellowish, pale skin. What should the nurse ask first?
+  A) History of family baldness
+  B) Unusual stress at work or home
+  C) Dietary habits
+  D) Recent medication use
+#9990 [Adult ]
+According to Levine’s theory of nursing, nursing practice should focus on which of the following?
+  A) The art and science of a human-to-human care process with a spiritual dimension
+  B) The human and the complexity of his or her relationships with the environment
+  C) The balance within an individual, specific to the behavioral system, when illness occurs
+  D) The variables affecting human response to
+#9996 [Adult ]
+After Bee sting which of the white blood cell is the most likely elevated
+  A) Eosinophils
+  B) Basophils
+  C) Monocytes
+  D) Neutrophils
+#10002 [Adult ]
+After a blood transfusion, the patient complains of low back pain. The nurse suspects
+  A) Febrile reaction
+  B) Allergic reaction
+  C) Hemolytic reaction
+  D) Circulatory overload
+  ~site 10292: During a blood transfusion, a patient develops low back pain and chills. Which transfusion reaction should the => Acute hemolytic reaction
+#10003 [Adult ]
+After a generalized tonic-clonic seizure, the patient is found to be exhausted, sleepy, unresponsive, with salivary drooling and limp body. Which phase is the patient in?
+  A) Tonic phase
+  B) Clonic phase
+  C) Ictal phase
+  D) Postictal slowing
+#10008 [Adult ]
+After all the data presented, what part of descriptive statistics will you use in order to place a systematic arrangement of numerical values from lowest to highest?
+  A) Deviance
+  B) Central Tendency
+  C) Mode
+  D) Frequency Distribution
+#10011 [Adult ]
+After birth, a patient receives a perineal massage. What is the next step?
+  A) Encourage ambulation
+  B) Empty the bladder
+  C) Administer analgesics
+  D) Monitor vitals only
+#10012 [Adult ]
+After blood transfusion, patient develops fever and flushing. Nurse should
+  A) Continue transfusion
+  B) Stop transfusion and notify doctor
+  C) Give antihistamine only
+  D) Remove IV
+#10014 [Adult ]
+After curettage, patient should avoid sexual intercourse for
+  A) 1 week
+  B) 4 weeks
+  C) 6 weeks B. 2 weeks
+  ~site 10015: After curettage, sexual intercourse should be avoided for: => 2 weeks
+#10016 [Adult ]
+After discharge, which sign should mother report immediately?
+  A) Mild redness
+  B) Slight swelling
+  C) Persistent bleeding
+  D) Slight discomfort
+#10021 [Adult ]
+After hemodialysis, what should the nurse monitor closely?
+  A) Sodium
+  B) Hemoglobin
+  C) Potassium
+  D) Creatinine
+#10022 [Adult ]
+After hemodialysis, which food should the patient eat?
+  A) Low protein
+  B) High protein
+  C) High sodium
+  D) High potassium
+  ~site 2023: Patient with renal failure — diet should be: => Low protein
+#10029 [Adult ]
+After selecting a vein for IV-line placement, the next step is
+  A) Wipe vein with alcohol
+  B) Apply tourniquet
+  C) Flatten/palpate the vein
+  D) Insert needle
+  ~site 10028: After selecting a vein for IV insertion, what is the next step? => Clean the site with alcohol
+#10031 [Adult ] K=A
+After the operation, which of the following should the patient receive in full: fluids?
+  A) To assess ventricle pressure
+  B) Tomato juice
+  C) Tea with milk

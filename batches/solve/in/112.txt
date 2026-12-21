@@ -1,0 +1,240 @@
+#16946 [Matern]
+Which dietary advice is most appropriate during pregnancy?
+  A) High sugar diet
+  B) Leafy green vegetables
+  C) Low protein diet
+  D) No fruits
+#16947 [Matern]
+Which dietary recommendation is most important during pregnancy?
+  A) Eat dark leafy green vegetables
+  B) Take a minimum of 400 mcg of folic acid daily
+  C) Avoid all carbohydrates
+  D) Restrict calcium intake
+#16961 [Matern]
+Which finding is MOST characteristic of an ectopic pregnancy?
+  A) Enlarged uterus
+  B) Heavy vaginal bleeding
+  C) Palpable adnexal (rounded) mass
+  D) Fetal heart sounds
+#16969 [Matern]
+Which food should a pregnant woman avoid due to high risk of infection (Listeria)?
+  A) Processed cheese
+  B) Unprocessed (unpasteurized) cheese
+  C) Pasteurized milk 1562. A patient experiencing symptoms of PTSD is admitted to the unit. What is the nurse’s initial action? A. Encourage the patient to avoid talking about the traumatic event
+  ~site 16808: What food should a pregnant woman avoid because it can lead to infection? => Unpasteurized cheese
+#16982 [Matern]
+Which hormone is release from placenta?
+  A) HCG
+  B) Progestron
+  C) Estrogen
+  ~site 3306: A patient with bowlegs due to abnormal bone formation and deformities has a calcium level of 7.5 mg/100 mL. Wh => Egg yolks
+#16992 [Matern]
+Which intervention is the highest priority for a pregnant woman with Pre-eclampsia?
+  A) Reducing dietary salt intake
+  B) Encouraging bed rest
+  C) Daily weight monitoring
+  D) Restricting fluid intake
+#17000 [Matern]
+Which maternal finding, post-delivery, would the nurse teach the mother to report immediately as a potential warning sign?
+  A) Sore, cracked nipples from breastfeeding.
+  B) Lochia rubra that persists beyond 4 days.
+  C) Night sweats.
+  D) Uterine cramps (afterpains). Psychiatry & Communication
+#17002 [Matern]
+Which medication is commonly used to induce abortion?
+  A) Oxytocin
+  B) Misoprostol (Cytotec)
+  C) Methylergonovine
+  D) Magnesium sulfate
+#17008 [Matern]
+Which of the following conditions is considered a major obstacle (hinderance) to Uterine Involution (the return of the uterus to its non-pregnant state)?
+  A) Early ambulation after delivery.
+  B) A full urinary bladder.
+  C) Breastfeeding.
+  D) Administration of Oxytocin.
+#17011 [Matern]
+Which of the following is a risk factor for PIH (Pregnancy-Induced Hypertension)?
+  A) Maternal age below 20 and above 40 years
+  B) Multipara
+  C) Previous history of HTN
+  D) Normal BMI
+#17017 [Matern]
+Which of the following statement made by the mother suggest their appropriate understandings of antepartum periods?
+  A) First three months of pregnancy
+  B) Second three months of pregnancy
+  C) Entire pregnancy period
+#17018 [Matern]
+Which of the following statements describe puerperal infection ?
+  A) presence of fever of 38 or higher from 2 days to 10 days
+  B) presence of fever of 40 322. When would the nurse schedule a woman for a glucose tolerance test? A. 6th -10th week of pregnancy B. 12th -16th week of pregnancy
+  C) 24th -28th week of pregnancy
+  D) 32th -36th week of pregnancy
+  ~site 11767: When to schedule glucose tolerance test? => 24th-28th week of pregnancy
+#17019 [Matern]
+Which organism is the most common cause of mastitis in breastfeeding mothers?
+  A) Streptococcus pneumoniae
+  B) Escherichia coli
+  C) Staphylococcus aureus
+  D) Klebsiella pneumoniae
+  ~site 17020: Which organism is the most common cause of mastitis? => Staphylococcus aureus
+#17021 [Matern]
+Which patient is at highest risk during labor?
+  A) Office worker
+  B) Teacher
+  C) Nurse
+  ~site 17033: Which pregnant woman is at highest risk during labor? => Factory worker exposed to chemicals
+#17025 [Matern]
+Which postpartum finding on day 2 should be reported to the physician immediately?
+  A) Lochia rubra
+  B) Soft uterus
+  C) Breast engorgement A. Neurogenic shock A. Notify the physician A. Lochia rubra with large blood clots
+  ~site 17028: Which postpartum finding should be reported immediately? => Lochia rubra persisting
+#17029 [Matern]
+Which postpartum sign should be reported immediately?
+  A) Lochia rubra persists
+  B) Nipples become red
+  C) Lochia decreases
+  D) Afterpains increase
+  ~site 16595: Postpartum patient education: Which signs should be reported immediately? => Lochia rubra persists
+#17031 [Matern]
+Which pregnant patient should the nurse prioritize?
+  A) A woman with mild nausea
+  B) A woman with painless vaginal bleeding and placenta previa
+  C) A woman with ankle edema
+  D) A woman requesting discharge instructions
+#17045 [Matern]
+Which statement describes total placenta previa?
+  A) Partial covering of the cervix
+  B) Complete covering of the cervix
+  C) Marginal placenta
+  D) Low-lying placenta
+  ~site 14825: A patient is diagnosed with placenta previa and the ultrasound shows the placenta is 5 cm from the cervix. Wha => Low-lying placenta
+#17047 [Matern]
+Which symptom indicates false labor rather than true labor?
+  A) Cervical dilation and effacement
+  B) Progressive cervical changes
+  C) Regular, increasing contractions B. Empowering B. Begin CPR immediately B. Irregular contractions that decrease with activity
+  ~site 16959: Which finding indicates true labor? => Cervical dilation and effacement
+#17059 [Matern] K=B
+Why Postpartum hemorrhage cause infection?
+  A) Body not able to defense infection
+  B) Good media of bacteria
+  C) Body loss blood component that help for prevent infection
+#17061 [Matern]
+Why is RhoGAM given to the mother?
+  A) Prevent Rh sensitization
+  B) Treat infection
+  C) Prevent bleeding
+  D) Enhance immunity
+#17067 [Matern]
+Why is routine vaginal examination avoided in certain patients?
+  A) To reduce patient discomfort
+  B) To reduce infection risk
+  C) To save time
+  D) To prevent bleeding
+#17076 [Matern]
+Woman having miscarriage – priority nursing action
+  A) Judge patient
+  B) Perform procedure without criticism
+  C) Delay care
+  D) Notify authorities 195.29
+#17079 [Matern]
+Women with Ectopic pregnancy most confirm sign ?
+  A) throbbing pain in right upper quadrant
+  B) Stabbing pain in lower abdomen quadrant 64- 1 month old infant what long term complications after clift palate repair ? A. Teeth pain B. Deaviated septum
+  C) speach difficulty
+  D) recurrent tonsillitis
+#17082 [Matern] K=A
+a pregnant woman 32 weeks came to the ER with severe abdominal pain and ECG showed fetal distress. what should the nurse suspect? ectopic pregnancy placental abruption molar pregnancy
+  A) Chocolate
+  B) Milk
+  C) Apple juice
+#17083 [Matern] K=A
+accurate statement from the options is "Complete dilation". 21. What is a contraindication for vaginal examination?
+  A) Placenta previa
+  B) Molar pregnancy
+  C) Abruptio placenta
+  ~site 14685: What is the contraindication for vaginal examination? => Placenta previa
+#17086 [Matern]
+air and patchy infiltrates in the lungs. :‫تلقرام‬ ‫قناتنا‬ 51. At what gestational week is surfactant production in fetal lungs adequate? A. 24-28 weeks
+  A) 32 weeks
+  B) 36 weeks
+  C) 40 weeks
+  ~site 16912: When is surfactant production complete in fetal lungs? => 36 weeks
+#17090 [Matern]
+are movements performed by a therapist or caregiver without the patient's active involvement. These exercises help maintain joint flexibility, prevent contractures, and improve circulation when the patient is unable to move the affected limb actively. 68.Because cervical effacement and dilation aren't progressing in a client in labor, the physician orders I.V. administration of oxytocin (Pitocin). Way must the nurse monitor the client's fluid intake and output closely during oxytocin administration?
+  A) Oxytocin causes water intoxication
+  B) Oxytocin causes excessive thirst
+  C) Oxytocin is toxic to the kidneys
+  D) Oxytocin has a diuretic effect
+  ~site 16243: Because cervical effacement and dilation aren't progressing in a client in labor, the physician orders I.V. ad => Oxytocin has an antidiuretic effect (risk of water
+#17097 [Matern]
+collecting stable data like Intake and Output (I&O). The RN must retain responsibility for assessment, planning, evaluation, and patient teaching. Late-Term Pregnancy and Leg Cramps 117. A client who is 36 weeks pregnant reports frequent, painful leg cramps, especially at night. Which instruction should the nurse provide as the most effective immediate relief measure?
+  A) Apply a heating pad to the calf muscle.
+  B) Lie on the back with the legs straight for 10 minutes.
+  C) Straighten the leg and dorsiflex the foot (pull the toes toward the head).
+  D) Elevate the legs above the heart level.
+#17099 [Matern]
+failure, or other medical issues23 . 23. Vaginal Birth After C-section (VBAC) A pregnant woman who had a C-section wants her next delivery to be a vaginal delivery. What may be the biggest risk? :‫تلقرام‬ ‫قناتنا‬ A. Uterine rupture
+  A) Postpartum hemorrhage
+  B) Infection
+  C) Fetal distress
+#17102 [Matern]
+gestational hypertension due to sudden excessive weight gain and edema) ‫ا‬ ‫قسم‬ ‫سﺎ‬ ‫التمريض‬ ‫سيﺎت‬ _ ‫اللهم‬ ‫الملف‬ ‫تنظيم‬ ‫في‬ ‫اجتهد‬ ‫من‬ ‫واوﻻد‬ ‫ومﺎل‬ ‫علم‬ ‫في‬ ‫بﺎرك‬ ٤٩ 256. Teaching elementary students about safety measures of hazards. Most appropriate topic for safety at this age
+  A) Sport activities / helmet use / pedestrian safety / bicycle safety
+  B) Riding bicycle
+  C) Swimming
+  D) Driving
+  ~site 18486: A nurse is preparing a teaching session for elementary school students about safety hazards. Which topic is mo => Riding bicycle
+#17106 [Matern]
+irregular edges and moderate serosanguinous exudate. 1. A pregnant woman seeks an abortion in Saudi Arabia. Under which circumstance is it legally permitted?
+  A) Based on the mother's request.
+  B) If the fetus is male.
+  C) If the pregnancy is a result of a legal marriage.
+  D) To save the mother's life or if the fetus has a severe, untreatable congenital anomaly.
+#17107 [Matern]
+is flexed to 90 degrees due to hamstring stiffness. :‫تلقرام‬ ‫قناتنا‬ 9. A pregnant woman has severe hypertension but no proteinuria. This indicates
+  A) Preeclampsia
+  B) Eclampsia C. Gestational hypertension
+  C) Chronic hypertension
+#17108 [Matern]
+is one that is regularly found among particular people or in a certain area. A pandemic is a worldwide epidemic. 1. After massaging the fundus, you notice the uterus is deviated to the right side. What should you do next?
+  A) Encourage breastfeeding
+  B) Massage the uterus again C. Empty the bladder
+  C) Administer oxytocin
+#17111 [Matern] K=C
+nervosa what does she do?
+  A) Push them to eat.
+  B) One to one superior during eating
+  C) Let students eat with them the same meals (48) A 20 weeks pregnant, primary gravid woman visits the antenatal has sickle cell anemia trait and worried this disease transmitted to her baby which
+  ~site 14655: A 20 weeks pregnant, primary gravid woman visits the antenatal has sickle cell anemia trait and worried this d => Gather data about the other family members having 
+#17113 [Matern]
+nition Symptoms/signs Photo or something Made with Xodo PDF Reader and Editor Human Immunodeficiency Virus (HIV) a retrovirus that attacks CD4+ T-helper cells, leading to progressive immunodeficiency. Untreated, it advances to AIDS (Acquired Immunodeficiency Syndrome) when CD4 count <200 cells/mm³ or AIDS- defining illnesses appear. Sexual contact + Blood + pregnancy, birth, breastfeeding
+  A) Fever, night sweats, fatigue
+  B) Weight loss, diarrhea
+  C) Persistent generalized lymphadenopathy
+  D) Opportunistic infections (oral thrush, shingles, TB, CMV)
+  E) Cancers (Kaposi sarcoma, lymphoma) MAP (mean arterial pressure) Calculations
+#17119 [Matern]
+postpartum priority assessment episiotomy for
+  A) Edema
+  B) Discharge
+  C) Appearance
+#17122 [Matern] K=A
+pregnancy. When the nurse assesses the health condition of the lady, she provides nursing care and health teaching.Which of the following types of home visiting is the best to be conducted?
+  A) Increase fluid intake
+  B) Selective
+  C) Systematic routine (22) A 56- year old man with history of COPD is complaining of chest, shortness of breath , lethargy, fever and productive cough. Upon examination,
+#17128 [Matern] K=B DIS
+results, provide health explanations, and manage your follow-up appointments."
+  A) The upper abdominal region
+  B) The perineal area
+  C) The upper thoracic back
+  D) The entire uterine musculature
+#17130 [Matern]
+seizures or coma in pregnancy.
+  A) Priority: Airway, safety, seizure precautions (suction and oxygen on bed side)
+  B) Medications: Magnesium sulfate (seizure prophylaxis)
+  C) Delivery is definitive treatment if severe
+  D) Severe hypertension
+  E) Proteinuria • Edema • Headache, visual changes (blurred vision, seeing spots) • Seizures → hallmark of eclampsia Term De fi nition Symptoms/signs Photo or something

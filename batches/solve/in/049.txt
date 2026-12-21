@@ -1,0 +1,247 @@
+#7503 [Adult ]
+Patient on mechanical ventilation, transferred to another unit. Ventilator type used
+  A) Portable MV
+  B) ICU MV
+  C) Home ventilator 743. Patient on IV medication, nurse finds swelling and coldness at site. Likely complication: A. Infiltration B. Phlebitis C. Hematoma
+  D) Infection
+#7504 [Adult ]
+Patient post-rheumatic fever. Diagnostic test
+  A) ASO titer
+  B) CRP
+  C) ESR
+  D) ECG
+  ~site 7558: Rheumatic fever diagnostic test: => ASO titre (Anti-Streptolysin O)
+#7505 [Adult ]
+Patient presents with sawtooth pattern on ECG. What is the rhythm?
+  A) Atrial fibrillation
+  B) Ventricular tachycardia
+  C) Sinus tachycardia
+  ~site 7333: An ECG shows a sawtooth pattern. What is the rhythm? => Atrial flutter
+#7507 [Adult ]
+Patient scheduled for total hip arthroplasty. Chart review: serum potassium 2.8 mEq/L (hypokalemia), AB positive, elevated ST segment. Most appropriate action to do next?
+  A) Report abnormal diagnostic results (hypokalemia and ECG changes) to the surgeon / anesthesia provider prior to surgery
+  B) Review consent
+  C) Educate patient
+  D) Ensure physical therapy
+  ~site 7705: A patient is scheduled for total hip arthroplasty. The chart shows serum potassium 2.8 mEq/L, AB positive bloo => Report abnormal diagnostic results to the surgeon
+#7508 [Adult ]
+Patient with ABG PH 7.33 ‫و‬HCO3 30 , PCO2 50
+  A) Compensate respiratory
+  B) Compensate metabolic
+  C) Uncompensated respiratory
+  D) Uncompensated metabolic
+  ~site 7509: Patient with ABG results. The patient has been diagnosed with acidemia what is the expected interpretation? => Uncompensated metabolic
+#7511 [Adult ]
+Patient with Cushing's syndrome (excess corticosteroids). Condition expected
+  A) Metabolic alkalosis
+  B) Respiratory acidosis
+  C) Metabolic acidosis
+  D) Respiratory alkalosis
+  ~site 21060: Pyloric stenosis causes: => Metabolic alkalosis
+#7515 [Adult ]
+Patient with hypermagnesemia. ECG finding
+  A) Prolonged QRS
+  B) Tall T waves
+  C) Depressed ST
+  D) Short PR
+#7516 [Adult ]
+Patient with hypermagnesemia: ECG change
+  A) Prolonged QRS
+  B) Tall T wave
+  C) ST depression
+  D) Short PR
+  ~site 7104: A patient has myocardial infarction (MI). Which ECG change is most expected? => ST elevation
+#7517 [Adult ]
+Patient with increased intracranial pressure. The nurse should prevent
+  A) Sleeping
+  B) Coughing
+  C) Talking
+  D) Eating
+  ~site 13649: A patient recovering from brain surgery reports increased headache with coughing. What should the nurse instru => Coughing
+#7521 [Adult ]
+Patient with strangulated hernia requires surgery. The main goal is
+  A) Short procedure to pull hernia organ
+  B) Restore blood supply to affected organ 8. First sign of increased intracranial pressure (ICP) is: A) Change in level of consciousness B) Unreactive pupil
+  C) Bradycardia
+  D) Depressed respirations
+  ~site 13997: A strangulated hernia requires surgery. What is the purpose of the procedure? => Restore blood supply to affected organ
+#7522 [Adult ] K=B
+Patients eat contaminated food and the diagnosed with hepatitis A as result of that food which of the following s related to hepatitis A disease
+  A) The disease is transmitted through the blood. B- The disease is transmitted through sexual contact.
+  B) Refer him to Emergency Room
+  C) Incubation period 3-5weeks. D- Incubation period 4-5 month
+  ~site 12219: Patients ate contaminated food and were diagnosed with hepatitis A as a result. Which of the following is rela => Incubation period 3-5weeks.
+#7534 [Adult ]
+33-year old man presents to the emergency department with high grade fever, tachycardia, and tachypnea. What is an appropriate nursing intervention for the patient’s fever?
+  A) provide dry clothing
+  B) keep limbs close to the body
+  C) cover the patient’s scalp with a cap
+  D) measure the patient’s fluid intake and output
+#7537 [Adult ]
+What occurs during cardiogenic shock and result I adequate tissue perfusion?
+  A) Increase resistance of arterial
+  B) Decrease effectiveness of the heart as pump
+  C) Increased shunting of critical blood flow to heart
+  D) Decrease capacity of the venous beds
+  ~site 6809: What occurs during cardiogenic shock and results in inadequate tissue perfusion? => Decreased effectiveness of the heart as a pump
+#7538 [Adult ]
+Patient blood pressure is 180/65 and ICP 25 what is the cerebral prefusion pressure ?
+  A) 72
+  B) 78 C.
+  C) 83 CPP cerebral prefusion pressure = MAP ( main arterial pressure – ICP ( intracranial pressure ) MAP ( main arterial pressure )= Systolic blood pressure +( 2 x diastolic blood pressure ) /3
+  ~site 7496: Patient blood pressure is 180/65 and ICP 25. What is the cerebral perfusion pressure (CPP)? => 78
+#7542 [Adult ]
+What should be your first concern at the scene where a person has been seriously burned?
+  A) Checking the scene for safety.
+  B) Checking the victims breathing and pulse.
+  C) Calling your local emergency phone number.
+  D) Cooling the burned area.
+#7543 [Adult ]
+After activating the emergency call system, what should be the next immediate action?
+  A) Initiate ventricular pacing
+  B) Administer a bolus of lidocaine as prescribed
+  C) Defibrillate the patient
+  D) Open the patient's airway
+#7556 [Adult ]
+Respiratory Nursing Why would a physician select Pressure-Controlled Ventilation (PCV) instead of CPAP?
+  A) To ensure a set inspiratory pressure B. To control peak airway pressures
+  B) To provide minimal respiratory support
+  C) To allow spontaneous breathing only
+  ~site 7715: What is the main purpose of Pressure-Controlled Ventilation (PCV)? => To ensure a set inspiratory pressure
+#7559 [Adult ]
+Rise in pressure within skull due to bleeding, tumor, edema, or infection. Normal ICP: 5–15 mmHg
+  A) Meds: Mannitol ↓CP
+  B) Early: Headache, vomiting, blurred vision, restlessness
+  C) Late: Cushing’s triad (↑ BP (widened pulse pressure) +↓ HR (bradycardia) +Irregular respirations usually low
+  D) Pupillary changes, ↓ LOC Term De fi nition Symptoms/signs Photo or something
+#7561 [Adult ]
+ST Elevation on ECG A patient’s ECG shows ST elevation (indicative of acute myocardial infarction). The nurse should prioritize monitoring for which of the following complications?
+  A) Urinary tract infection.
+  B) Ventricular dysrhythmias (e.g., Ventricular Fibrillation).
+  C) Pulmonary embolism.
+  D) Deep vein thrombosis.
+#7565 [Adult ]
+Swelling neck after thyroidectomy (confirmation) A patient after thyroidectomy reports swelling and choking sensation. What should the nurse do first?
+  A) Assess wound for bleeding
+  B) Call rapid response and prepare for tracheostomy
+  C) Elevate the head of bed
+  D) Notify the physician later
+#7566 [Adult ]
+Swelling of the neck after thyroidectomy A postoperative thyroidectomy patient reports neck swelling and difficulty breathing. What is the priority action?
+  A) Document the finding
+  B) Call the rapid response team and prepare for tracheostomy
+  C) Give pain medication
+  D) Reposition the patient Rationale (NCLEX): Swelling at the incision site may indicate airway obstruction from hemorrhage or hematoma — an emergency requiring immediate
+#7576 [Adult ]
+The doctor orders a Stress Test for every patient admitted with chest pain, regardless of the initial ECG or cardiac enzyme results. This action is most accurately described as
+  A) Misuse of resources.
+  B) Overuse of resources.
+  C) Underuse of resources.
+  D) Negligence. Infection Control & Procedures
+#7590 [Adult ] K=B
+The nurse reviews a client’s electrolyte laboratory report and notes that the potassium level is 2.5 mEq/L (2.5 mmol/L). Which patterns should the nurse watch for on the electrocardiogram (ECG) as a result of the laboratory value ? Select all that apply.
+  A) Absent P waves
+  B) Inverted T waves
+  C) Depressed ST segment 932- A 9 A cardiac monitor for a patient in a Coronary Care unit shows abnormal ECG rhythm with heart rate of 159 beats, QRS complex (0.18 second), and absent P wave. What could be the type of possible
+  ~site 6792: A cardiac monitor for a patient in a Coronary Care Unit shows an abnormal rhythm with a heart rate of 159 beat => Ventricular tachycardia
+#7593 [Adult ]
+The patient ICP 10 : 15 mmhg. What should the nurse expect to do?
+  A) Normal
+  B) Slight elevation When the nurse taking medical and personal history for the patient. The nurse should ask patient all of the following Except? A. Name B. Religion
+  C) System review
+  D) Race
+  ~site 7978: When taking the medical and personal history, the nurse should ask the patient all of the following except: => System review
+#7594 [Adult ]
+The patient diagnosed with syphilis and He complains a sore (chancre) that is usually painless. Which phase of syphilis for patient?
+  A) Primary phase
+  B) Secondary phase
+  C) Tertiary phase 482. Most common cause for acute renal failure? A. pyelonephritis B. Tubular destruction C. Urinary tract obstruction
+  D) Dehydration 483. The patient with burn in the face and hand what will be site to assess the pulse ‫؟‬ A.radial B.apical C.femoral
+#7595 [Adult ] K=B
+The patient in the surgical ward underwent surgery for a diaphragmatic hernia. What should the nurse be alert for?
+  A) Metabolic alkalosis
+  B) Impaired cardiac output
+  C) Portal hypotension
+#7601 [Adult ]
+Tow digits or fingers fused together —-> Syndactyly
+  A) ICP —-> bulging anterior fontanel
+  B) Pone healing for Neonatal period —-> 2-3 week
+  C) Pone healing for early childhood —-> 2-4 week until 3 years
+  D) Pone healing for later childhood —-> 6-8 week until 4,5,6,7,8,9 years
+  E) Pone healing for Adolescence —-> 8-12 week until 10 years and above
+#7603 [Adult ]
+Triggered by stressors (infection, surgery, cold exposure, sedatives, trauma)
+  A) Very low everything (metabolism, temp, HR, BP, RR, LOC).
+  B) Neuro: Altered LOC → confusion → coma.
+  C) Cardio: Bradycardia, hypotension.
+  D) Resp: Hypoventilation, respiratory failure (CO₂ retention).
+  E) Severe hypothermia. • Skin: Dry, puffy face, periorbital edema, non- pitting edema. • Other: Generalized swelling, macroglossia (large tongue). Term De fi nition Symptoms/signs Photo or something
+#7605 [Adult ]
+VP Shunt (Ventriculoperitoneal shunt) follow-up After VP shunt placement, which finding requires immediate intervention?
+  A) Soft fontanel
+  B) Sleeping after feeding
+  C) High-pitched cry and vomiting
+  D) Decreased appetite Rationale (NCLEX): High-pitched cry, vomiting, or bulging fontanel indicate increased intracranial pressure → possible shunt malfunction or infection.
+  ~site 18132: Infant with VP shunt develops bulging fontanelle and high-pitched cry. This indicates: => Increased intracranial pressure
+#7608 [Adult ]
+Weakness, fatigue, Nausea, vomiting, abdominal pain Confusion, coma in severe cases Term De fi nition Symptoms/signs Photo or something Made with Xodo PDF Reader and Editor Gout Inflammatory Disease Uric acid crystal deposition in joints. Starts in big toe or thumb. Red, swollen, painful great toe Avoid purine foods (meat, alcohol) Rheumatoid Arthritis Inflammatory Disease Autoimmune joint inflammation. Starts in wrist and fingers. (osteoarthritis usually starts in the knees) Morning stiffness, symmetrical swelling, fatigue
+  A) MV tidal volume is the amount of air a ventilator delivers
+  B) Setting the tidal volume: Tidal volume is set based on a patient's predicted body weight (PBW), which is calculated based on their height and gender, not their actual weight.
+  C) A common starting point for an average adult male is 6–8 mL/kg, which equals about 420–560 mL. Atelectasis RESPI Partial collapse or closure of a lung resulting in reduced or absence in gas
+#7615 [Adult ]
+What is a common complication after CABG?
+  A) Infection
+  B) Arrhythmia
+  C) Constipation
+  D) Headache 1.9 Nephrotic syndrome urine appearance: A. Clear B. Dark brown C. Frothy (proteinuria) D. Red 1.10
+#7622 [Adult ] K=B DIS
+What is the characteristic ECG finding in atrial flutter?
+  A) Irregular rhythm with no P waves
+  B) Sawtooth pattern (F waves) with regular atrial rate of 250-350 bpm
+  C) Elevated ST segment
+  D) Wide QRS complex
+  ~site 7652: Which ECG finding is characteristic of atrial fibrillation? => Irregularly irregular rhythm with absent P waves
+#7628 [Adult ] K=A
+What is the most important nursing intervention for a patient with a head injury?
+  A) Administer eye drops as ordered.
+  B) Maintain airway patency.
+  C) Control intracranial pressure.
+#7629 [Adult ] K=A
+What is the most important nursing intervention for a patient with acute respiratory distress syndrome (ARDS)?
+  A) Administer iron supplements.
+  B) Administer oxygen.
+  C) Provide mechanical ventilation.
+#7630 [Adult ] K=A DIS
+What is the most important nursing intervention for a patient with burns?
+  A) Promote skin integrity.
+  B) Administer IV fluids.
+  C) Manage pain.
+#7633 [Adult ]
+What is the purpose of administering Beta-Blockers before a Coronary Artery Bypass Graft (CABG) surgery?
+  A) To increase heart rate and cardiac output.
+  B) To reduce the risk of postoperative atrial fibrillation.
+  C) To prevent hyperglycemia.
+  D) To decrease blood pressure dramatically. 2. Obstetrics & Pediatrics
+#7634 [Adult ]
+What is the purpose of using the Glasgow Coma Scale (GCS)?
+  A) To assess the patient's pain level
+  B) To evaluate the patient's fall risk C. To assess the patient's level of consciousness
+  C) To measure the severity of a stroke
+  ~site 2524: Which assessment tool is used to evaluate a patient’s level of consciousness? => Glasgow Coma Scale (GCS)
+#7637 [Adult ]
+What is the tidal volume of mechanical ventilation?
+  A) 540
+  B) 600
+  C) 700 A. 450 Apr 2026 Question Bank NCLEX & SCFHS 4Nurse Bank
+#7641 [Adult ]
+What should the nurse do before drawing an ABG?
+  A) Apply heat pack
+  B) Perform Allen test
+  C) Ask the patient to cough
+  D) Start IV fluids 17. ABG Interpretation Example
+#7642 [Adult ]
+What should the nurse do to ensure patient safety during intubation?
+  A) Place pulse oximeter to monitor hypoxia
+  B) Help doctor with laryngoscopy and manage airway
+  C) Prepare emergency equipment
+  D) All of the above

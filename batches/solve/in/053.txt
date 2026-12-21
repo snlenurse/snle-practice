@@ -1,0 +1,227 @@
+#7921 [Adult ] K=A DIS
+Patient came to ER and diagnosed with meningitis. How should the nurse handle with patient?
+  A) Keep patient in same isolation room
+  B) Use mask N95 all times
+  C) Limit the visitors
+#7922 [Adult ] K=B
+Patient came to ER asked to perform pcr corona test . Which of the following indications should the nurse educate him to do the test ?
+  A) If you have friend with positive test
+  B) If you has contacted closely with affected relative Positive corona
+  C) If you have suspect with symptoms .
+#7923 [Adult ] K=C
+Patient diagnosed with appendicitis Which statement by patient indicates absolute ruptured of appendicitis?
+  A) I feel like I want to vomit.
+  B) Pain in the epigastric
+  C) Painless in right quadrant / No hurts suddenly
+#7926 [Adult ] K=B
+Patient is taking streptokinase. Suddenly he is complaining fever, shortness of breathing. What should the nurse expect that effect?
+  A) Side effect
+  B) Allergic reaction
+  C) Normal response
+#7927 [Adult ] K=B
+Patient underwent for endoscopic GIT. What is the expected symptoms that patient complain?
+  A) Fever
+  B) Sore throat
+  C) Abdominal pain
+#7928 [Adult ] K=B
+Patient with I. V infusion . The patient is complaining redness swelling pain at infusion site. What should the nurse do?
+  A) Slow rate
+  B) Stop and inform doctor
+  C) Cold compress
+#7929 [Adult ] K=A
+Patient with Rheumatic fever. what the accurate test for Rheumatic Fever?
+  A) Ant streptolysin Test
+  B) Blood cultures
+  C) Urine culture
+  ~site 11662: What is the test for rheumatic fever? => Anti-streptolysin O (ASO) titer
+#7930 [Adult ] K=C DIS
+Patient with SLE. What is the patient statement indicating that need furthered education?
+  A) Exposure to sun will harm my skin
+  B) Hypertension must be anticipated
+  C) Hypertension is not common with SLE.
+  D) The symptom will exacerbate more in winter and spring.
+#7933 [Adult ] K=B
+Patient with fluid volume deficit . What is the most likely symptoms will be found by nurse ?
+  A) Tachypnea
+  B) Tachycardia
+  C) Nausea
+#7938 [Adult ]
+A patient hospitalized with chest pain is diagnosed with angina Which of the following discharge instruction takes priority?
+  A) recognize signs and symptoms that require immediate report
+  B) Maintain low cholesterol, low sodium, and low potassium
+  C) Carry heavy objects away from the chest area
+  D) Maintain physical exercise daily
+  ~site 11953: Which of the following discharge planning instructions takes PRIORITY in patient with congestive heart failure => Recognizing signs and symptoms that require immedi
+#7939 [Adult ]
+The primary nurse in the Cardiac Care Unit provided care for a patient with myocardial infraction with chest pain. Which activity is related to nursing planning?
+  A) Administer morphine as prescribed
+  B) Assess the level of pain management
+  C) Clearly state the nursing diagnosis as pain
+  D) Determine a set of nursing intervention outcomes for pain.
+#7941 [Adult ] K=A DIS
+Radon cancer mostly affected?
+  A) pancreas
+  B) Cervical
+  C) Prostate
+#7944 [Adult ] K=B
+Saudi Arabia has noticed the spread of a disease osteoporosis among people, low attitude towards the problem and lack of commitment of people, what do we do ?
+  A) Apply strict decisions
+  B) Provide educational program for population
+  C) Cure all affected
+#7947 [Adult ] K=B
+The Doctor prescribed 75 ml /hr of 0.9 NS. How much will infused through 12 hour?
+  A) 1500
+  B) 900
+  C) 1000
+#7952 [Adult ]
+The nurse has attempted to administer a breath to a patient who was found unconscious on the floor. There was resistance to air entering the patient air way. Which of the following action should the nurse take next?
+  A) Feel for air movement from the patient nose
+  B) Perform finger sweep in then patient mouth
+  C) Hyperextended the patient neck
+  D) Administer abdominal thrusts
+#7954 [Adult ]
+The nurse would increase the comfort of the patient with appendicitis by
+  A) Having the patient lie prone
+  B) Flexing the patient’s right knee
+  C) Sitting the patient upright in a chair
+  D) Turning the patient onto his or her left side
+#7956 [Adult ] K=C DIS
+The patient has huntington's disease. Which of the following is the most expected symptoms of disease ?
+  A) Weight gain
+  B) SeverHeadache
+  C) CNS depression
+#7958 [Adult ]
+The vegetarian people that not eat red meat. Which of deficiency is high risk ?
+  A) Vitamin D
+  B) Vitamin C
+  C) Folic Acid
+  D) Riboflavin or B12
+  ~site 8249: Vegetarians who do not eat red meat are at high risk for deficiency of: => Iron
+#7961 [Adult ] K=C
+What are the two glands inside to the urethral responsible for moisturizing?
+  A) Seminal
+  B) Bartholin
+  C) Cowper's glands
+  ~site 11367: What are the two glands located near the urethra that are responsible for lubrication? => Cowper’s glands
+#7965 [Adult ]
+What is a characteristic of an outstanding hospital vision?
+  A) Specific in scope
+  B) Easily understood
+  C) Focused on the past
+  D) Kept in a private place
+#7969 [Adult ] K=C
+What is the gland that inside urethral canal that responsible from secretion of discharge /mucus ?
+  A) Seminal
+  B) Bartholin
+  C) Cowper's
+#7970 [Adult ] K=B
+What is the primary sign for ARF acute renal failure?
+  A) Hypertension
+  B) Oliguria
+  C) Face edema
+#7971 [Adult ] K=A DIS
+What is the urine color in nephrotic syndrome?
+  A) Dark
+  B) Clear
+  C) Cloudy
+  D) Red
+  ~site 19280: A child with nephrotic syndrome has which type of urine? => Dark frothy
+#7973 [Adult ]
+What should you do if I. V line infltration happen ?
+  A) Remove line
+  B) Apply Cold compress
+  C) Review identification of blood
+#7974 [Adult ] K=B
+What vitamin helps with iron absorption?
+  A) Vitamin A
+  B) Vitamin C
+  C) Vitamin DD. Vitamin E
+  ~site 7857: Which vitamin increases iron absorption? => Vitamin C
+#7975 [Adult ] K=B DIS
+When is the best time for breast self-examination?
+  A) ‫الدورة‬ ‫أثناء‬
+  B) ‫مباشرة‬ ‫الدورة‬ ‫بعد‬
+  C) ‫النوم‬ ‫قبل‬
+  D) ‫وقت‬ ‫أي‬
+#7976 [Adult ] K=B DIS
+When should discharge planning begin?
+  A) The day before discharge
+  B) From the time of admission
+  C) After treatment is complete
+  D) When the patient requests it
+#7977 [Adult ] K=C
+When the nurse knows the strengths and weaknesses point in her personality. What is consider?
+  A) Self-awareness
+  B) Self-understanding
+  C) Self – concept
+  ~site 22047: The head nurse encourages staff to reflect on their own strengths and weaknesses. This promotes: => Self-awareness
+#7980 [Adult ]
+Which of the Following Is the First Step for Inhaler Technique ducation in Patients with Asthma?
+  A) Breathe out gently.
+  B) Place mouthpiece between lips.
+  C) Shake the inhaler.
+  D) Wait a few seconds then repeat the above process
+#7984 [Adult ] K=A DIS
+Which of the following is a sign of Cushing syndrome?
+  A) Hypertension
+  B) Hypercalcemia
+  C) Hypermagnesemia
+  D) Hypoglycemia
+  ~site 11966: Which of the following is a classic clinical manifestation of Cushing’s syndrome? => Hypertension
+#7987 [Adult ]
+Which of the following vaccines in highly recommended to be taken by pilgrims before Haji season?
+  A) Meningococcal meningitis
+  B) Tuberculosis
+  C) Hepatitis A
+  D) Polio myelitis
+#7988 [Adult ]
+Which statement refers to decision making?
+  A) Make a choice among alternatives
+  B) Provide feedback about deficiency in care
+  C) Increase interpersonal relation
+  D) Gather data
+#7991 [Adult ] K=B DIS
+Which vaccines are recommended for elderly patients?
+  A) Measles and polio
+  B) Influenza and pneumococcal vaccines
+  C) Hepatitis A only
+  D) Varicella only
+  ~site 643: A 68-year-old patient is coming for vaccination. Which vaccines are recommended for prevention of influenza an => Influenza and pneumococcal vaccines
+#7994 [Adult ]
+Why do we use “log rolling" Technique?
+  A) Facility good circulation
+  B) Avoid movement
+  C) To protect the spinal cord from moving
+#7997 [Adult ]
+year-old man college student was rushed fainted at the school. He complained of severe quadrant. Upon palpation, he jerks even with sample was obtained. What is the most likely diagnosis of this patient?
+  A) Appendicitis
+  B) Liver Cirrhosis
+  C) Kidney stones
+  D) Duodenal ulcer
+  ~site 10040: An 18-year-old college student fainted at school. He complained of severe right lower quadrant pain, and he je => Appendicitis
+#7998 [Adult ] K=C DIS
+Patient came to ER complain from blood in stool. What is the most common diagnosis??
+  A) GERD
+  B) Gastroenteritis
+  C) BID bowel inflammatory disease
+#7999 [Adult ]
+* Raynaud phenomenon is taking Calcium channel blockers Why? Calcium channel blockers, such as nifedipine, are confirmed as useful in reducing the frequency, duration, severity of attacks, pain and disability associated with Raynaud's phenomenon. 1702. Every day the hospital has received many corona virus cases. They should record affected, critical and healing persons. Where to sace all data? { 189 } ِ ‫ض‬‫أ‬‫ر‬َ ‫أ‬ ‫يِاْل‬‫ِِف‬ُ‫ث‬ُ‫ك‬‫أ‬‫َم‬‫ي‬َ‫ِِف‬َ‫اس‬َّ‫ِالن‬ُ‫ع‬َ‫ف‬‫أ‬‫ن‬َ‫ي‬ِ‫ا‬َ‫م‬ِ‫ا‬َّ‫م‬َ‫أ‬َ‫و‬
+  A) Dashboard
+  B) Nursing notes
+  C) Nising reports
+#8000 [Adult ] K=B
+*What is Early sign of portal hypertension?
+  A) Bradycardia
+  B) Hypotension
+  C) Flat jugular vein
+#8002 [Adult ] K=A
+37 years old patient with spinal paralysis. He can't do self-care. What is the long term goal?
+  A) Strength of body muscles
+  B) Provide socialization and prevent depression
+  C) Provide self-care
+#8004 [Adult ]
+A 23-year-old woman presents to the clinic with an intense headache that rates at a level 8 on the 1- 10 scale. Additionally, she feels nauseous is sensitive when exposed to bright light. Cerebrospinal fluid samples sent to the laboratory for analysis and complete blood count. Testing both kerning’s and Brzezinski’s sign are positive. The patient is admitted the hospital and one hour later she has a seizure. In the period mediately following the seizure, the nurse stays at the bedside to vide on-going care. Which of the following assessments has priority at this time?
+  A) Blood pressure
+  B) Respiratory drive
+  C) Pupillary changes
+  D) Level of consciousness

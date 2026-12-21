@@ -1,0 +1,254 @@
+#531 [Nursin] K=C DIS
+What position is used during an appendectomy?
+  A) Prone
+  B) Lithotomy
+  C) Supine
+  D) Trendelenburg
+  ~site 2448: What is the usual position for laparoscopic appendectomy? => Supine
+#533 [Nursin] K=A
+What precaution is used for meningitis?
+  A) Droplet
+  B) Contact
+  C) Airborne
+  ~site 1992: Patient in negative pressure room what precaution? => Airborne
+#537 [Nursin]
+When a patient is admitted with acute influenza, what type of isolation is MOST appropriate?
+  A) Reverse isolation
+  B) Contact isolation
+  C) strict isolation
+  D) Respiratory isolation
+#538 [Nursin] K=C DIS
+When is Total Parenteral Nutrition (TPN) indicated for a burn patient?
+  A) Immediately after injury
+  B) During resuscitation phase
+  C) After the acute/critical phase
+  D) Before uid therapy
+#539 [Nursin] K=A DIS
+When should a fall-risk assessment be performed?
+  A) At hospital admission
+  B) After 24 hours
+  C) After surgery only
+  D) Before discharge
+  ~site 2503: When should a nurse perform a fall risk assessment for a hospitalized patient? => At admission
+#540 [Nursin]
+Where should the enema bag be placed?
+  A) Below patient level
+  B) Same patient level
+  C) Above 20–30 cm
+  D) 50 cm above patient
+  ~site 846: A nurse is administering an enema. At what height should the enema bag be placed? => 50 cm above patient
+#543 [Nursin] K=C DIS
+Which blood component is responsible for transporting oxygen in the body?
+  A) Platelets
+  B) Leukocytes
+  C) Erythrocytes
+  D) Plasma
+  ~site 2382: What is the main carrier of oxygen in the blood? => Erythrocytes
+#544 [Nursin]
+Which diet is appropriate for a patient with Parkinson’s disease?
+  A) Solid or semi-solid diet
+  B) Only liquids
+  C) Pureed diet exclusively
+  D) Low-protein diet
+  ~site 1346: A patient with Parkinson’s disease should be given: => Soft/semi-solid diet
+#550 [Nursin] K=A DIS
+Which isolation precaution is required for an infant with respiratory syncytial virus (RSV)?
+  A) Droplet precautions
+  B) Airborne precautions
+  C) Protective (reverse) isolation
+  D) No precautions are needed
+  ~site 2560: Which isolation precaution is required for Respiratory Syncytial Virus (RSV)? => Contact
+#551 [Nursin]
+Which of the following risk can be determined by Alpha fetoprotein analysis screening test ?
+  A) Neural tube defects
+  B) Placental insufficiency
+  C) Hydrous fatalism
+  D) Intra uterine growth retardation
+#554 [Nursin] K=C DIS
+Which patient is at highest risk for aspiration?
+  A) Alert patient eating
+  B) Unconscious patient with tube feeding
+  C) Patient on oxygen
+  D) Ambulatory patient
+#560 [Nursin]
+While attempting to get of the bed a patient accidentally disconnects the chest tube from the pleura evac drainage system which of the following actions should the nurse take first
+  A) Insert the end of the chest tube in a container of sterile solution
+  B) Raise the end chest tube above the level of insertion of the chest tube
+  C) Clamp the chest tube near pleura evac drainage system
+  D) Apply pressure dressing to chest tube insertion site
+  ~site 563: While getting out of bed, a patient accidentally disconnects the chest tube from drainage system. What should  => Insert end of chest tube in sterile water
+#562 [Nursin]
+While flushing a nasogastric tube (NGT), the nurse feels resistance. What should the nurse do first?
+  A) Reinsert the tube to a new location.
+  B) Instill carbonated beverages to remove the clog.
+  C) Check the tube for any kinks.
+  D) Aspirate the gastric content.
+#565 [Nursin]
+Women come to ER with her husband and the husband demonstrate she not talk or voluntary eat since the son died in accident, what the women need according to Maslow?
+  A) loving and belonging
+  B) psychological needs
+  C) spiritual support
+  D) family support
+#566 [Nursin] K=A DIS
+You have obtained the following assessment information about a 3-year-old who has just returned to the pediatric unit after having a tonsillectomy. Which finding requires the most immediate follow-up?
+  A) Frequent swallowing
+  B) Hypotonic bowel sounds
+  C) Complaints of a sore throat
+  D) Heart rate of 112 beats/min
+#569 [Nursin]
+diagnosed the case tuberculosis and order to give hypertonic solution, what the suitable should be given?
+  A) Dextrose 10%
+  B) Normal saline 9%
+  C) Normal saline 45%
+  D) Dextrose 5 % % NaCl 0.9%
+  ~site 1981: A patient diagnosed with tuberculosis has an order for a hypertonic IV solution. Which solution should be give => Dextrose 5% in NaCl 0.9%
+#571 [Nursin] K=C
+patient with liver disease and take lactulose enema. what type of enema?
+  A) feeding
+  B) cleaning
+  C) medicated
+#575 [Nursin]
+spirometer that you taught the patient to use early ambulation 1141. During the night shift routine rounds, a nurse found that a patient complain of sleep disturbance due to frequent voiding several times at night. Which of the following is the best condition that describes the patient complain?
+  A) Dysuria
+  B) Polyuria
+  C) Nocturia
+  D) Hematuria
+  ~site 8123: During night shift rounds, a nurse finds that a patient complains of sleep disturbance due to voiding several  => Nocturia
+#576 [Nursin]
+was doing suction for patient and yellow secretion coming out. What is the cause?
+  A) Diet imbalance
+  B) Infection around tracheotomy
+  C) iatrogenic infection
+#577 [Nursin]
+year-old man is undergoing pre-operative preparation for endoscope procedure in which the physician will visualize the large and distal part of the small bowel with a camera attached to the flexible tube. Which of the following positions is the most appropriate?
+  A) Left lateral Sim's
+  B) Right lateral recumbent
+  C) Trendelenbreg
+  D) Prone
+#578 [Nursin]
+year-old man, 3 days post hip arthroplasty, no bowel movement, abdominal distension, hypoactive bowel sounds, on opioids. Best nursing intervention?
+  A) Request increased opioid dosage
+  B) Perform passive range of motion exercise
+  C) Encourage increased fluid intake
+  D) Provide soft foods based on bland diet
+#585 [Nursin]
+*Isolation for RSV>>> Contact isolation 756.Complication DVT deep veinthrombosis
+  A) pulmonary embolism
+  B) Thrombophlebitis 759.What is the most common hazard in hospitals? A. Chemical B. Physical
+  C) Biological
+  D) Psychological
+  ~site 11533: What is the most common hazard in hospitals? => Biological
+#586 [Nursin]
+136 A patient received morphine and was previously able to ambulate independently but now appears dizzy and has fallen while attempting to transfer from bed to chair. What should the nurse do first?
+  A) Administer oxygen
+  B) Assist the patient to sit and return to bed
+  C) Check vital signs
+  D) Assess for injury
+#587 [Nursin]
+145 A patient is post–hip replacement surgery. Which position is most appropriate?
+  A) Internal rotation
+  B) External rotation
+  C) Abduction
+  D) Adduction
+  ~site 1591: After total hip replacement surgery, which position should be avoided? => Internal rotation and adduction
+#588 [Nursin]
+166 A patient with COPD should be placed in which position?
+  A) High Fowler’s
+  B) Supine
+  C) Prone
+  D) Trendelenburg
+  ~site 21004: Immediately after tonsillectomy, the child should be placed in which position? => Side-lying/Prone
+#589 [Nursin]
+195 A patient being weaned from mechanical ventilation requires 40% oxygen. Which device is appropriate?
+  A) Venturi mask
+  B) Simple face mask
+  C) Non-rebreather mask
+  D) Nasal cannula
+  ~site 2593: Which oxygen delivery device provides the highest oxygen saturation? => Non-rebreather mask
+#591 [Nursin]
+200 During CPR, where should the nurse place their hands?
+  A) Center of the chest on the lower half of the sternum
+  B) Upper sternum
+  C) Left chest
+  D) Between nipples
+  ~site 433: During adult CPR, where should the nurse place the hands for chest compressions? => On the lower half of the sternum
+#592 [Nursin]
+21 years old patient exhibit nervousness .. isolated from all family and friends ... difficult falling sleep ... develop this after having crash train accident and have been trapped for aday in train but wihout injury? A . Post traumatic stress disorder B . 488.A 12- year- old boy was brought to the Emergency respiratory arrest due to drowning. Cardiac resuscitation what is the major complication that might happen if treated after drowning quickly?
+  A) Sepsis
+  B) Alkalosis
+  C) Acidosis
+  D) Hypothermia
+#594 [Nursin]
+223 A patient post–cardiac catheterization has a large femoral sheath. What is the priority nursing action?
+  A) Keep the affected leg straight
+  B) Elevate the leg
+  C) Apply heat
+  D) Encourage movement
+#595 [Nursin]
+224 A pale patient with anemia requires assessment of which lab first?
+  A) Hemoglobin
+  B) Hematocrit
+  C) RBC count
+  D) Iron levels
+#597 [Nursin]
+6 year old male diagnosed with Nephrotic syndrome. Diet plan should be
+  A) High salt
+  B) High cholesterol
+  C) Low salt (sodium restriction to control edema), low fat / normal protein
+  D) Low protein
+  ~site 253: A 6 year old male is diagnosed with Nephrotic syndrome. When nursing care for the patient the plan of diet sho => Low salt, low fat
+#598 [Nursin] K=A
+80 years old patient married from 70 years old woman . He suffering from Inability to do daily activities, bedridden with daiper and NGT for feeding . The patient need long term care . Which of the following developmental stage For both of them ?
+  A) Aging
+  B) Middle age
+  C) Adulthood
+#602 [Nursin]
+A 17-year-old says his family always criticizes him. According to Maslow’s hierarchy, this relates to
+  A) Self-esteem
+  B) Safety needs
+  C) Self-actualization
+  D) Physiologic needs
+#609 [Nursin]
+A 32-year-old man presents with a chronic productive cough, loss of appetite, and a 3-kg weight loss over the past three weeks. On lung examination, there are diminished breath sounds and widespread crackles. An early morning sputum specimen is sent to the laboratory. Which type of isolation precaution should be implemented?
+  A) Droplet
+  B) Contact
+  C) Airborne
+#611 [Nursin]
+A 35 year old patient was admitted to a medical ward with confirmed diagnosis of meningococcal infection. Which infection control precaution should the nurse implement?
+  A) Droplet precaution
+  B) Contact precaution
+  C) Airborne precaution
+  D) Standard precaution D. Broad spectrum antibiotic
+  ~site 2145: RSV requires which precaution? => Contact precaution
+#623 [Nursin]
+A 45 year old patient admitted with pulmonary tuberculosis in negative pressure room. Which PPE is the most important for the nurse?
+  A) Hair cover
+  B) Sterile gloves
+  C) N95 respirator
+  D) Protective goggle
+#626 [Nursin]
+A 45-year-old patient admitted with pulmonary tuberculosis placed in negative pressure room. What type of precaution measure has the nurse activated?
+  A) Contact
+  B) Droplet
+  C) Airborne
+  D) Standard
+  ~site 138: A 45-year-old patient admitted with pulmonary tuberculosis. The unit nurse placed the patient in an isolation  => Airborne
+#636 [Nursin]
+A 60 year old man is recovering in a hospital ward three days after hip arthroplasty. He has not had a bowel movement since the operation and complains of feeling bloated up on examination reveals abdominal distension and hypoactive bowel the patient rate his pain at a level 7 at rest and 9 with movement pain scale of 1-10. He is taking opioid analgesics. The nurse care plan based on diagnosis altered bowel elimination surgical intervention as evidence by lack of bowel movement. Which of the following is the most appropriate intervention?
+  A) Request an increased opioid dosage
+  B) Perform passive range of motion exercise
+  C) Encourage increase fluid intake
+  D) Provide soft foods based on bland diet
+#640 [Nursin]
+A 60year old woman was admitted with chronic pulmonary disease associated with carbon dioxide rétention the patient is on nasal prong 3lpm which of the following is the potential risk this patient if excessive oxygen is administered?
+  A) Apnea
+  B) Hypoxemia .
+  C) Hypercapnia
+  D) Pulmonary edema
+#644 [Nursin]
+A 72-year-old woman with cranial fracture after fall. Which diagnosis should be prioritized?
+  A) Risk for fall
+  B) Self-care deficit
+  C) Risk for altered consciousness due to head injury
+  D) Pain
+  ~site 5365: A 72-year-old woman is admitted to the neurosurgery ward with a hairline fracture of the right cranial region  => Risk of altered consciousness due to head injury

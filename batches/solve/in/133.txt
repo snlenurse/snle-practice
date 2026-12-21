@@ -1,0 +1,243 @@
+#20188 [Matern] K=A
+What is the most important nursing intervention for a patient with epiglottitis?
+  A) Administer analgesics.
+  B) Administer antibiotics.
+  C) Prepare for intubation.
+#20200 [Matern]
+What is the research objective? :‫مستعدين‬ ‫كم‬ّ‫ل‬‫وخ‬ ‫التليجرام‬ ‫على‬ ‫قناتنا‬ ‫تابعوا‬
+  A) Specific mortality
+  B) Total mortality
+  C) Case fatality rate
+  D) Crude mortality
+#20201 [Matern]
+What is the route of administration for MMR vaccine in a 5-year-old child?
+  A) Intramuscular
+  B) Intradermal
+  C) Oral
+  ~site 11148: The MMR vaccine is administered by which route? => Subcutaneous
+#20205 [Matern]
+What is usually the earliest sign of diabetes insipidus in a child?
+  A) Weight gain
+  B) Polyuria
+  C) Bradycardia
+  D) Constipation
+  ~site 11808: Which clinical manifestation is most characteristic of diabetes insipidus? => Polyuria
+#20208 [Matern]
+What vaccination should a 4-month-old infant receive?
+  A) MMR
+  B) Varicella
+  C) HPV
+#20210 [Matern]
+When checking rectal temperature, how deep should thermometer be inserted in an infant/child?
+  A) 2 cm (approx. 1 to 1.5 inches / 1.5 to 2.5 cm depending on age)
+  B) 5 cm
+  C) 4 cm
+  D) 5 cm
+#20214 [Matern]
+When is the PKU (phenylketonuria) test performed after birth?
+  A) Within the first 24 hours B. 48-72 hours
+  B) After one week
+  C) After one month
+  ~site 17753: A newborn is scheduled for phenylketonuria (PKU) screening. When should the nurse ensure the test is performed => Between 24 and 72 hours after birth
+#20216 [Matern] K=B
+When messure Blood pressure for child patient with using adult cuff. What is the expected result?
+  A) False high reading
+  B) False low reading
+  C) Normal reading
+  ~site 19931: One-year-old child needs blood pressure measurement but no pediatric cuff available, only adult cuff is used.  => False low reading
+#20218 [Matern] K=B
+When put baby with high temp. In cold water to lower his temp.
+  A) convention
+  B) evaporation
+  C) conduction
+#20228 [Matern]
+Which diagnostic test is most definitive for confirming spina bifida?
+  A) X-ray of the spine
+  B) Serum alpha-fetoprotein level
+  C) Magnetic resonance imaging (MRI)
+  D) Ultrasound
+  ~site 19915: Most definitive diagnostic test for spina bifida (prenatal): => Ultrasound
+#20238 [Matern]
+Which is a physical effect of child neglect?
+  A) Delayed motor skills
+  B) Vision problems
+  C) Low self-esteem
+  D) Depression
+  ~site 20240: Which is an emotional effect of child neglect? => Low self-esteem
+#20249 [Matern] K=C
+Which mother risk to have baby with cognitive impairment see the table : Mother with
+  A) Wbcs in urine
+  B) Albumin in urine
+  C) Folic acid deficit
+#20250 [Matern]
+Which muscle is appropriate for intramuscular injection in a 2-year-old child?
+  A) Deltoid
+  B) Dorsogluteal
+  C) Rectus femoris
+  ~site 20264: Which site is most suitable for intramuscular injection in an infant? => Rectus femoris
+#20252 [Matern]
+Which muscle should be used for IM antibiotic injection in a child?
+  A) Ventrogluteal
+  B) Deltoid
+  C) Dorsogluteal A. Turn the patient every 1-2 hours as needed A. Vastus lateralis
+  ~site 7967: What is the best IM injection site for infants? => Vastus lateralis
+#20254 [Matern]
+Which of the following conditions is a common complication associated with Down syndrome?
+  A) Congestive heart failure
+  B) Chronic obstructive pulmonary disease (COPD)
+  C) Type 1 diabetes mellitus
+  D) Cystic fibrosis
+#20257 [Matern]
+Which pain assessment scale is most appropriate for a 7-year-old boy who twisted his ankle?
+  A) Numeric
+  B) Behavioral
+  C) Wong-baker faces
+  D) Simple decretive
+  ~site 20347: Which pain assessment scale is most appropriate for a 7-year-old boy who twisted his ankle while playing footb => Wong-Baker Faces Pain Rating Scale
+#20262 [Matern]
+Which position should infants be placed in to prevent Sudden Infant Death Syndrome (SIDS)?
+  A) Prone
+  B) Side
+  C) Supine
+  D) Trendelenburg
+  ~site 20261: Which position is recommended to reduce the risk of sudden infant death syndrome (SIDS)? => Supine with no blankets or toys
+#20267 [Matern]
+Which symptom is associated with Tetralogy of Fallot?
+  A) Abdominal distension
+  B) Clubbing
+  C) Dyspnea
+  ~site 19201: A child with Tetralogy of Fallot presents with typical symptoms. Which is NOT a common feature? => Abdominal distension
+#20270 [Matern]
+Which test differentiates hip dysplasia?
+  A) Ortolani and Barlow
+  B) Trendelenburg
+  C) ROM assessment
+  D) Galeazzi
+#20271 [Matern]
+Which types of shock are commonly encountered in clinical practice? (Focus on pathophysiology; around 5 types) 47. A child with vomiting requires weight-based fluid calculation. The correct fluid volume is
+  A) 1700 mL
+  B) 1500 mL
+  C) 2000 mL
+  D) 1800 mL
+#20274 [Matern]
+Which vaccine is linked to a decrease in infant mortality rates?
+  A) Polio vaccine
+  B) Measles vaccine
+  C) Tetanus vaccine
+  D) BCG vaccine
+  ~site 12117: Which vaccine significantly reduced mortality rates according to epidemiological data? => MMR vaccine
+#20277 [Matern]
+Which week lung (surfactant) will be mature? 761. What is the main organism that cause meningitis for a child?
+  A) Meningococcal
+  B) Staphylococcus
+  C) H. Influenza
+  D) Streptococcal Pneumonia
+#20284 [Matern]
+Why should you report a child with suspicious bruises?
+  A) For legal documentation
+  B) Hospital policy
+  C) Insurance requirements
+#20286 [Matern]
+Woman who lost her baby and her husband refuses to talk to her. This describes
+  A) Postpartum psychosis
+  B) Antisocial behavior
+  C) Complicated grief
+  D) Normal denial
+#20309 [Matern]
+hip and knee up > crying baby Ortalani dr Orto ‫خبير‬ : abducts the hip knee down > baby happy
+  A) Hip click
+  B) Limited movement
+  C) Different leg lengths
+  D) Waddle
+  E) Positive Barlow and Ortalani tests - Excessive lordosis
+#20310 [Matern]
+home care nurse instructing a mother of child diagnosed with cystic fibrosis (CF) about the appropriate dietary measures. Which diet should the nurse tell the mother that the child needs to consume ?
+  A) Low calorie – low fat diet
+  B) High calorie – restricted fat
+  C) Low calorie – low protein diet
+  D) High calorie – high protein diet
+  ~site 2388: What is the most appropriate diet for a patient with cystic fibrosis? => High protein, high calorie, high fat
+#20314 [Matern]
+in that a change in one element does not affect other systems. 5. According to Eric Erikson’s developmental the-ory, psychosocial development is accomplished through which of the following processes?
+  A) Socialization
+  B) Human needs
+  C) Heredity
+  D) Health status
+#20315 [Matern]
+incidence rate for disease still at some rate for 10 year but now prevenance more increase? Disease prevenance higher in 5y old children more than 10 year old?
+  A) Incident rate higher in younger children
+  B) Incident rate higher in older children
+  C) Fatality rate increase in older children
+  D) Duration longer
+  ~site 19643: A study shows that a disease is more common in children under 5 years than in children aged 10 years, with the => Incidence rate is higher in younger children
+#20323 [Matern]
+month-old boy vomiting green vomit, intermittent abdominal pain, draws legs, pale, cries. Stool has jelly-like consistency. Abdominal palpation shows long tube-like mass. Initial treatment
+  A) Manual manipulation
+  B) Surgical resection
+  C) Normal saline enema / air enema / hydrostatic reduction (non-surgical reduction)
+  D) Laparoscopy
+  ~site 18447: A 5-month-old boy has bilious (green) vomiting and intermittent abdominal pain during which he draws up his le => Normal saline enema
+#20325 [Matern]
+month-old with RSV bronchiolitis — required isolation
+  A) Standard
+  B) Airborne
+  C) Contact
+  D) Droplet 27. Tuberculosis transmission: A. Airborne B. Direct contact C. Oral exposure D. Physical touch
+#20326 [Matern] K=C
+mother has infant 6 months came to the clinic and afraid that her baby May will have meningitis as his brother already have. What should the nurse tell the mother? 1-hib vaccine can decrease the meningitis 2-there are now vaccinations for all meningitis type 3- tell the mother the disease is will not come
+  A) radial
+  B) apical
+  C) femoral
+#20328 [Matern] K=C
+nor diarrhea are hyperactive in all quadrants. Which is the most likely form of initial treatment?
+  A) Manual manipulation
+  B) Surgical resection
+  C) Normal saline enema 158 741- Mother has child with Spastic cerebral palsy. The mother was asking the nurse when her child be adult he will have mental retardation or
+#20330 [Matern] K=C
+paper and draw the child face and nose and tell him that ‘he will look like them after the procedure’. Which of the following step in Maslow hierarchy missed for child?
+  A) Self conception
+  B) Self deception
+  C) Self esteem 1142- A child with deformity (broken) nose, the child went to the school and his friends find this funny, the child was upset and went to the nurse in the school and told him, he will stop coming to school, the nurse tokes a
+#20349 [Matern] K=A
+what predisposing factor of child with autism
+  A) family history
+  B) child abuse
+  C) history of AHDH and mental illness
+#20350 [Matern]
+year-old brought to ED with fever, diarrhea, vomiting (4 loose motions, 3 vomiting in 24 hrs), anorexic, irritable, dry lips, moderate skin turgor. Given ORS, refused after first sip. Immediate nursing intervention to encourage baby to drink ORS
+  A) Give in a cup once cold a day
+  B) Help her to drink with a syringe
+  C) Give in small amount frequently / slowly using spoon or syringe
+  D) Engage in playing
+  ~site 18446: A 3-year-old is brought to the Emergency Department with fever, diarrhea, and vomiting (four loose stools and  => Give it in small amounts frequently
+#20351 [Matern]
+year-old child admitted for vomiting and dehydration. Nurse sits with parents for admission interview. Which communication technique should nurse use?
+  A) Use of questions containing the word 'how' (open-ended questions encourage parents to elaborate)
+  B) Direct comments
+  C) Statements that patient will be fine
+  D) Leading questions with yes/no
+#20352 [Matern]
+year-old girl admitted with diarrhea, vomiting for a week, lethargic, oriented. Nurse prepares electronic thermometer. Most appropriate measurement route?
+  A) Oral (if alert/cooperative and breathing normally)
+  B) Rectal
+  C) Axillary
+  D) Tympanic
+#20365 [Matern] K=B DIS
+After tonsillectomy, a child begins to vomit bright red blood. Initial nursing action
+  A) Notify physician
+  B) Turn child to side
+  C) Maintain NPO
+  D) Give antiemetic
+#20368 [Matern] K=C DIS
+During physical assessment of a male infant’s genitalia, one testis is enlarged. What is the most likely cause?
+  A) Chordee
+  B) Cryptorchidism
+  C) Hydrocele
+  D) Hypospadias
+  ~site 18194: One side of a newborn's scrotum is enlarged. What is this called? => Hydrocele
+#20369 [Matern] K=A DIS
+Establishes baby's hydration A 11-month-old boy with cleft lip & palate was discharged from the hospital after surgery. The nurse provided the parents with teaching . Which of the following statement by the parents indicate appropriate understanding of the teaching instruction?
+  A) Apply elbow restrain
+  B) I will use a spoon to feed my child after the surgery
+  C) I will put my child in his abdomen after feeding
+  D) I will use lotion to ease my child's lip irritation 1106- After repairing for child with cleft lip left side. Which of the following position should the nurse put the baby to prevent Aspiration?

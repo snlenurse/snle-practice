@@ -648,7 +648,7 @@ function quizView() {
   ${(z.tr || {})[z.i] ? `<div class="ar tr">(${q.qa ? esc(q.qa) : 'الترجمة العربية لهذا السؤال قيد الإضافة'})</div>` : ''}
   <button class="trb ar" id="trb" aria-pressed="${!!(z.tr || {})[z.i]}">${(z.tr || {})[z.i] ? 'إخفاء الترجمة' : '🌐 ترجم السؤال'}</button>
   <div class="opts">${opts}</div>
-  ${shown ? `<div class="why"><b>${picked === q.a ? '✓ Correct! <span class="ar">(إجابة صحيحة)</span>' : `✗ The answer is ${'ABCD'[q.a]} <span class="ar">(هذي الإجابة الصحيحة)</span>`}</b>${q.x ? `<span>${esc(q.x)}</span>` : ''}${q.xa ? `<span class="ar" style="font-size:14px">${esc(q.xa)}</span>` : (q.x ? '' : '<span class="ar" style="font-size:14px;text-align:left">(الشرح قيد الإضافة)</span>')}${q.t ? `<span style="font-size:13px;opacity:.85;margin-top:4px">📖 Topic: <b style="display:inline">${esc(q.t)}</b> <span class="ar">(${'ابحث عنه في كتابك للمزيد'})</span></span>` : ''}</div>` : ''}
+  ${shown ? `<div class="why"><b>${picked === q.a ? '✓ Correct! <span class="ar">(إجابة صحيحة)</span>' : `✗ The answer is ${'ABCD'[q.a]} <span class="ar">(هذي الإجابة الصحيحة)</span>`}</b>${q.w ? `<span class="ar" style="font-size:13px;background:#fef3c7;color:#92400e;border-radius:8px;padding:4px 8px">⚠️ هذه الإجابة الأقرب للصحة لاختلاف المصادر</span>` : ''}${q.x ? `<span>${esc(q.x)}</span>` : ''}${q.xa ? `<span class="ar" style="font-size:14px">${esc(q.xa)}</span>` : (q.x ? '' : '<span class="ar" style="font-size:14px;text-align:left">(الشرح قيد الإضافة)</span>')}${q.t ? `<span style="font-size:13px;opacity:.85;margin-top:4px">📖 Topic: <b style="display:inline">${esc(q.t)}</b> <span class="ar">(${'ابحث عنه في كتابك للمزيد'})</span></span>` : ''}</div>` : ''}
   ${shown && (z.i + 1) % 10 === 0 ? ((z.i + 1) % 20 === 0 ? ayahHTML(z.i + dayNum()) : motiveHTML(z.i + dayNum())) : ''}
   <div class="nav"><button class="ghost" id="pv" ${z.i && !(z.full && z.i === 100) ? '' : 'disabled'}>‹ Back</button><button class="btn" id="nx" style="background:${S.c}">${last ? (z.kind === 'endless' && !z.n ? 'More questions ›' : 'Finish ✓') : 'Next ›'}</button></div>`;
   document.getElementById('bk').onclick = () => { if (z.sim && !confirm('Leave the simulation? Your answers will be lost. (تبي تطلع؟ إجاباتك بتروح)')) return; go(z.back ? z.back.name : z.kind === 'test' ? 'section' : 'home', z.back || (z.kind === 'test' ? { s: z.s } : {})); };
@@ -861,7 +861,7 @@ function savedView() {
     IMGQ = (im && im.qs) || []; IMGQ.forEach(q => byId.set(q.id, q));
     Q = d; Q.forEach(q => { byId.set(q.id, q); SECQ[q.s].push(q); });
     TESTS = SECQ.map(a => Math.ceil(a.length / PER));
-    REPQ = Q.filter(q => q.r).sort((a, b) => a.id - b.id); REPT = Math.ceil(REPQ.length / PER);
+    REPQ = Q.filter(q => q.r);   // file order: new questions are appended at the end so old tests keep their questions REPT = Math.ceil(REPQ.length / PER);
   } catch (e) { app.innerHTML = '<p class="ar">ما قدرنا نحمّل الأسئلة. حدّث الصفحة.</p>'; return; }
   try {
     const { data } = await db.auth.getSession();

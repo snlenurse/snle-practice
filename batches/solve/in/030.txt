@@ -1,0 +1,240 @@
+#4645 [Nursin]
+Patent ductus arteriosus in infant. Medication to close PDA?
+  A) Indomethacin
+  B) Ibuprofen
+  C) Paracetamol
+  D) Morphine
+  ~site 3705: A nurse is caring for a child with patent ductus arteriosus. Which medication may be prescribed to close the d => Indomethacin
+#4646 [Nursin]
+Patient 4 hours post CABG has confusion, restlessness, nausea, weakness, paresthesia. Lab: K+ 6.8 mmol/L (Hyperkalemia). Best medication
+  A) Naloxone
+  B) Hydralazine
+  C) Potassium chloride
+  D) Sodium polystyrene sulfonate (Kayexalate) or insulin/glucose
+  ~site 3808: A patient 4 hours post-CABG is confused, restless, nauseous, weak, with paresthesia. Labs: Na 145, K 6.8, Ca 2 => Sodium polystyrene sulfonate
+#4649 [Nursin]
+Patient Refusal of Treatment An end-stage cancer patient refuses to take their scheduled chemotherapy dose, stating, "It's useless now." What is the nurse's best action?
+  A) Allow the patient to leave and return any time for the treatment B. Explain the benefits and risks of refusing the chemotherapy
+  B) Notify security to ensure the patient stays for treatment
+  C) Administer the medication despite the refusal
+#4652 [Nursin]
+Patient allergic to sulfa drugs, which medication should be avoided?
+  A) TMP-SMX
+  B) Penicillin
+  C) Cephalexin
+  D) Metronidazole
+  ~site 3863: A patient has an eye condition and is allergic to sulfa drugs. Which medication should be avoided? => Acetazolamide
+#4653 [Nursin]
+Patient allergic to sulfa: do not give
+  A) Penicillin
+  B) Sulfa drugs
+  C) NSAIDs
+  D) Acetaminophen
+#4654 [Nursin]
+Patient asks about drug. Nurse changes topic. This is
+  A) Ignoring
+  B) Confronting
+  C) Non-therapeutic communication
+  D) Therapeutic
+#4655 [Nursin]
+Patient denies drug allergies. Medical record states 'No known drug allergies.' Pharmacy record shows allergy to gentamicin. Best way for nurse to proceed
+  A) Administer with Benadryl
+  B) Notify the doctor of the allergy and request new orders / clarify
+  C) Investigate further then call doctor
+  D) Give medication as ordered
+  ~site 3900: A patient is admitted and denies any known drug allergies (NKDA). A prescription for Gentamicin is sent to the => Investigate further then call the doctor for clari
+#4659 [Nursin]
+Patient given morphine every 3 hours; after 3 hours, pain present but RR 8. What to do?
+  A) Give full dose
+  B) Hold dose
+  C) Give half dose
+  D) Administer antagonist
+#4661 [Nursin]
+Patient is prescribed an antihypertensive medication that may cause dizziness. What is the best time for the patient to take it?
+  A) Morning
+  B) At bedtime
+  C) Before meals
+  D) After meals
+  ~site 3665: A nurse documents that a medication is given “HS.” What does this administration time mean? => At bedtime
+#4662 [Nursin] K=A DIS
+Patient is receiving chemotherapy. When should the nurse give antiemetic to avoid side effect?
+  A) Blood pressure
+  B) During session
+  C) Half hour After session
+#4666 [Nursin]
+Patient on ongoing magnesium sulfate infusion, nurse should be alert to
+  A) Temperature
+  B) Respiratory rate (monitoring for toxicity / loss of deep tendon reflexes)
+  C) Heart rate
+  D) Blood glucose
+  ~site 4051: A patient receiving magnesium sulfate therapy is at risk for toxicity. What should the nurse monitor? => Deep tendon reflexes, respiratory rate, urine outp
+#4667 [Nursin]
+Patient post-CABG prescribed beta-blocker 24 hrs prior to surgery. Purpose
+  A) Prevent postoperative atrial fibrillation
+  B) Lower BP
+  C) Reduce pain
+  D) Prevent infection
+#4668 [Nursin]
+Patient post-CABG prescribed beta-blocker. Purpose
+  A) Prevent postoperative atrial fibrillation
+  B) Reduce pain
+  C) Prevent infection
+  D) Lower cholesterol
+#4669 [Nursin]
+Patient post-IV medication infiltration. Correct action
+  A) Stop infusion, remove cannula
+  B) Massage site
+  C) Continue infusion
+  D) Apply heat
+#4670 [Nursin]
+Patient post-appendectomy shows fever. What interventions are appropriate?
+  A) Antipyretics
+  B) IV fluids and prophylactic antibiotics
+  C) Only antibiotics
+  D) Only fluids 195.16
+#4671 [Nursin]
+Patient post-craniotomy experiences decreased BP. Likely cause?
+  A) Decreased blood flow
+  B) Pain
+  C) Anxiety
+  D) Medication effect 714. Meaning of “affordable care”: A. Reduces cost B. Provides free medications C. Increases accessibility
+#4672 [Nursin]
+Patient post-tonsillectomy, frequent swallowing indicates
+  A) Pain
+  B) Bleeding
+  C) Infection 726. Patient with heart failure on digoxin and atropine, HR 54. What to administer first? A. Digoxin B. Atropine C. Both
+  D) Hold medications
+#4679 [Nursin]
+Patient scheduled to perform venacava filter surgery. The doctor ordered to stop medication before one day of operation for preoperative preparation. Which of the following drug should be stopped?
+  A) Warfarin
+  B) Sodium bicarb
+  C) Potassium
+  ~site 3976: A patient is scheduled for vena cava filter surgery. The doctor ordered to stop one medication one day before  => Warfarin
+#4682 [Nursin]
+Patient take nitroglycerin and has headache ?
+  A) normal side effect
+  B) Stop the medication
+  C) Ask the doctor
+#4686 [Nursin]
+Patient using AI-prescribed medications - what should you tell them?
+  A) Continue using
+  B) Reduce dose
+  C) Take with food A. Increase fluid intake A. Recent pharyngitis A. Wrong, need doctor prescription
+#4688 [Nursin]
+Patient weight 67 kg receiving 30 mg/kg/24 hr. How many grams per 24 hr?
+  A) 2 g
+  B) 3 g
+  C) 1 g
+  D) 4 g
+  ~site 4139: A patient weighs 67 kg and needs 30 mg/kg/24 hr. How many grams should be given in 24 hours? => 2 g
+#4689 [Nursin]
+Patient weight 67 kg, dosage 30 mg/kg/24hr. How many grams required?
+  A) 5 g
+  B) 5 g
+  C) 2 g
+  D) 1 g
+  ~site 4139: A patient weighs 67 kg and needs 30 mg/kg/24 hr. How many grams should be given in 24 hours? => 2 g
+#4692 [Nursin]
+Patient with HF on digoxin and atropine, HR 54. Priority
+  A) Administer atropine
+  B) Administer digoxin
+  C) Withhold medication
+  D) Notify physician
+#4694 [Nursin]
+Patient with atrial fibrillation has order for 25 milligrams of drug X, available supply is 0.25 mg (250 mcg). Correct dose
+  A) Dispense correct calculation tablets
+  B) Administer
+  C) Check calculations / clarify order with pharmacy 115. Patient with atrial fibrillation has order for 0.25 mg of drug X, available supply is 0.125 mg tablets. Correct dose
+#4696 [Nursin]
+Patient with cardiactamponed muffled heart sound Which of the following the nurse monitor?
+  A) Pulse and respiratory rate.
+  B) Paradoxicalpulse 40 in inspiration. 451. Float nurse from medicine floor. Came to telemetry unite Which patient she receives? A. MI patient in heparin infusion B. Hypertensivepatient on Lasix.
+  C) Atrial Fibrational with anticoagulant drug.
+#4698 [Nursin] K=C
+Patient with decrease Glomerular filtration rate GFR and small kidney size 8cm, creatinine 8.5 mg/dl. What is the appropriate treatment?
+  A) Nephrotomy
+  B) Nephrectomy
+  C) Hemodialysis 42
+#4699 [Nursin]
+Patient with heart rate 50 bpm. Which medication is appropriate?
+  A) Dopamine
+  B) Epinephrine
+  C) Atropine
+  D) Amiodarone
+#4700 [Nursin]
+Patient with low RR (10) and morphine order every 30 min — what should nurse do?
+  A) Give morphine
+  B) Hold the dose
+  C) Give naloxone
+  D) Continue observation
+#4702 [Nursin]
+Patient with pneumonia stops antibiotics when symptoms improve. This is
+  A) Correct
+  B) Incorrect
+  C) Optional
+  D) Depends
+#4703 [Nursin] K=A
+Patient with rheumatoid takes antimalarial . What is common side effect?
+  A) Tinnitus
+  B) Visual changs
+  C) Something in the GIT
+#4705 [Nursin]
+Patient-Controlled Analgesia (PCA) A patient is on patient-controlled analgesia (PCA). What finding requires immediate attention?
+  A) Nausea B. Respiratory rate of 8
+  B) Drowsiness
+  C) Heart rate of 90
+#4706 [Nursin]
+Pediatric Dosage Calculation A 4-year-old patient weighing 15 kg is prescribed a medication at a dosage of 10mg/kg/day for one week. The medication is available in a concentration of 125mg/5ml. How many mL should be given to the patient per day?
+  A) 2 mL QID B. 3 mL BID
+  B) 5 mL OD
+  C) 6 mL PRN
+  ~site 3461: A 4-year-old child weighing 15 kg is prescribed medication 10 mg/kg/day. The medication available is 125 mg/5  => 3 mL BID
+#4710 [Nursin]
+Pediatric Pharmacology / Dosage Calculation A hospitalized pediatric patient weighing 28 kg presents with a confirmed bacterial infection. The attending physician prescribes oral amoxicillin at 50 mg/kg/day partitioned into equal administrations every 8 hours. What single quantity should the nurse administer at each scheduled interval?
+  A) 233 mg
+  B) 467 mg
+  C) 700 mg
+  D) 1,400 mg
+#4712 [Nursin]
+Physician orders Amoxicillin 500 mg BID for 3 days. Available stock 250 mg per capsule. How many capsules total for 3 days?
+  A) 12 Capsules / 3 days (1000 mg/day = 4 caps/day x 3 days)
+  B) 2 Capsules
+  C) 4 Capsules
+  D) 6 Capsules
+  ~site 4300: A physician prescribes phenytoin 0.2 g orally twice daily. The pharmacy dispenses capsules labeled 100 mg each => 2 capsules
+#4714 [Nursin]
+Placebo effect means
+  A) Response due to patient belief
+  B) Medication effect
+  C) Toxic reaction
+  D) Side effect 50. Sentinel event example: A. Delay in life-saving procedure B. Minor fall C. Documentation error D. Verbal conflict
+#4715 [Nursin]
+Pneumonia patient: which statement is wrong?
+  A) Stop antibiotics once symptoms improve
+  B) Finish full course
+  C) Take medications as prescribed
+  D) Rest adequately
+#4718 [Nursin]
+Post-operatively, the doctor prescribed ondansetron to be given after 8 hours. Why is this medication given?
+  A) Wound pain
+  B) Nausea and vomiting
+  C) Urinary retention
+  D) Urinary incontinence
+#4719 [Nursin] K=A
+Postoperative patient the doctor ordered blood transfusion. The nurse assessed the patient after 15 minutes. The patient feels freezing and tight breathing. What should the nurse do first?
+  A) Just wait for the parents
+  B) Stop infusion , cover patient with blanket and notify the doctor
+  C) Slow infusion rate to half and give anti allergic medication
+#4722 [Nursin]
+Pulmonary Embolism – Diagnostic Test What is the diagnostic test for pulmonary embolism? :‫الشائع‬ ‫لكن‬ ،‫الجواب‬ ‫أو‬ ‫الخيارات‬ ‫ذكرتي‬ ‫(ما‬ CT angiography ) 12. Medication Order – Drop Factor ‫تلقرام‬ ‫قناتنا‬ : A medication order mentions drop factor 20 and is changed to 30. What should the nurse do?
+  A) Increase rate
+  B) Decrease rate
+  C) Keep drop factor at 15
+  D) Recalculate infusion
+#4732 [Nursin]
+Trousseau’s sign A sign of hypocalcemia. Carpal spasm can be elicited by compressing the brachial artery with a blood pressure cuff for 3 minutes. . Source-marked
+  A) Statins
+  B) Anti-hypertensive
+  C) Synthetic thyroid hormones
+  D) Cholesterol absorption inhibitors
+  ~site 3120: A 60-year-old woman with hypertension, hypothyroidism and high cholesterol takes a daily tablet for each probl => Synthetic thyroid hormones

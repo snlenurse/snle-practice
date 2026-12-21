@@ -1,0 +1,250 @@
+#18259 [Matern]
+Type of incubator for neonate with meconium aspiration
+  A) Closed box
+  B) Portable
+  C) Double-walled
+  D) Servo-controlled
+#18263 [Matern]
+Vitamins K sits for baby —-> Vastus lateralis
+  A) Normal Systolic for newborn —-> 60-80
+  B) Normal Dystolic for newborn —-> 20-60
+  C) Newborn stomach capacity —-> 6ml
+  D) Newborn mortality rate —-> 1:1000
+  E) Fetal —-> 2 arteries , 1 vein
+#18265 [Matern]
+What are the classic symptoms of esophageal atresia in a newborn?
+  A) Vomiting and diarrhea
+  B) Fever and lethargy
+  C) Abdominal distension and constipation B. Continuous suction with double-lumen catheter B. Coughing, choking, and cyanosis
+  ~site 17762: A newborn is suspected of having esophageal atresia. Which classic signs are expected? => Coughing, choking, and cyanosis
+#18266 [Matern] K=A DIS
+What characterizes Spina bifida Occulta?
+  A) Vitamin K
+  B) Open neural tube
+  C) Visible sac
+  D) Paralysis
+#18270 [Matern]
+What is the benefit of placing newborn on mother chest immediately after birth?
+  A) Prevents hypothermia only
+  B) Improves breathing
+  C) Facilitates cord clamping
+  ~site 18287: What is the main benefit of placing the newborn on the mother’s chest immediately after delivery? => Promotion of mother-infant bonding
+#18282 [Matern]
+What is the first action after delivery of a newborn?
+  A) Administer vitamin K
+  B) Perform heel stick
+  C) Apply eye ointment
+#18284 [Matern]
+What is the first nursing intervention for a newborn with low blood sugar?
+  A) Feed the baby (breast or formula)
+  B) Give IV fluids immediately
+  C) Take blood for testing only
+  D) Place under phototherapy
+#18297 [Matern]
+What is the most serious complication to watch for after circumcision?
+  A) Infection
+  B) Hemorrhage
+  C) Hematuria A. Enlargement of the head A. Urinary retention
+  ~site 17500: A mother brings her newborn after circumcision. What is the most important complication the nurse should teach => Hemorrhage
+#18302 [Matern]
+What is the primary benefit of vernix caseosa covering the newborn’s skin?
+  A) Provides extra body fat for temperature regulation
+  B) Protects the skin from infection and fluid loss
+  C) Helps the newborn breathe easier after delivery
+  D) Stimulates the newborn’s immune system
+#18303 [Matern]
+What is the primary purpose of the Apgar score in newborn assessment?
+  A) Diagnose congenital diseases
+  B) Assess newborn’s immediate adaptation after birth
+  C) Determine long-term growth
+  D) Measure intelligence
+#18306 [Matern]
+What is the priority preoperative intervention for a newborn with tracheoesophageal fistula?
+  A) Start feeding
+  B) Keep NPO
+  C) Give antibiotics
+  D) Place in prone position
+  ~site 17738: A newborn is diagnosed with tracheoesophageal fistula. What is the priority preoperative care? => Keep NPO
+#18309 [Matern]
+What is the purpose of administering vitamin K to a newborn?
+  A) Prevent hemorrhagic disease of the newborn
+  B) Treat anemia
+  C) Improve immunity
+  D) Support digestion
+  ~site 18220: Reason to give vitamin K to newborn: => Prevent bleeding (hemorrhagic disease)
+#18312 [Matern]
+What is the recommended dose of vitamin K for a healthy newborn according to WHO?
+  A) 2mg IM
+  B) 1mg IM
+  C) 5mg IM
+  ~site 3191: According to WHO (2017), what is the IM dose of vitamin K for a newborn? => 1 mg
+#18316 [Matern]
+What is the stomach capacity of a newborn in milliliters?
+  A) 6 mL
+  B) 14 mL
+  C) 24 mL
+  D) 34 mL
+#18323 [Matern] K=C
+When a postpartum mother is not showing affection to her newborn, such as smiling, kissing, and not making eye contact, what assessment should be used?
+  A) Newborn initial assessment
+  B) Newborn transitional assessment
+  C) Newborn attachment assessment
+#18324 [Matern]
+When does piological jaundice typically appear in a full-term newborn?
+  A) At birth
+  B) Within 24 hours of life
+  C) At 3–5 days of life
+  D) After the first week
+  ~site 10889: Physiologic jaundice typically appears: => After the first 24 hours of life
+#18327 [Matern]
+When transferring a newborn to the NICU, which intervention is most important?
+  A) Measure vital signs
+  B) Insert an IV line
+  C) Administer oxygen
+  D) Cover the head and body with a blanket
+#18339 [Matern]
+Which complication is a major risk for a newborn whose mother had uncontrolled diabetes during pregnancy?
+  A) Hypoglycemia.
+  B) Microcephaly.
+  C) Severe Hyperkalemia.
+  D) Prematurity. Adult Health & Critical Care
+#18341 [Matern]
+Which finding indicates a possible umbilical cord infection in a newborn?
+  A) Dry, dark cord stump
+  B) Clear serous drainage
+  C) Normal cord separation
+#18348 [Matern]
+Which instruction should the nurse give to a mother regarding umbilical cord care for a newborn?
+  A) Apply powder daily
+  B) Keep the cord clean and dry
+  C) Cover the cord tightly with dressing
+  D) Clean with scented lotion
+  ~site 11889: Which instruction about umbilical cord care is correct? => Keep the cord clean and dry
+#18358 [Matern]
+Which is the preferred and safest site for taking the temperature of a newborn (up to 1 month old)?
+  A) Tympanic
+  B) Oral
+  C) Rectal
+  D) Axillary
+  ~site 17232: Which is the preferred method of taking a newborn's temperature? => Axillary
+#18365 [Matern]
+Which newborn requires the highest priority intervention?
+  A) Apgar score 8 at 5 minutes
+  B) Apgar score 7 at 1 minute
+  C) Apgar score 3 at 1 minute
+  D) Apgar score 9 at 5 minutes
+  ~site 18364: Which newborn history finding is most concerning? => APGAR score 0–3 at birth
+#18367 [Matern]
+Which part of the newborn is used for heel prick blood sampling?
+  A) Lateral or medial plantar surface
+  B) Central heel
+  C) Arch of foot
+  D) Big toe
+#18384 [Matern]
+Which vaccine is known to reduce neonatal death rates?
+  A) DTaP
+  B) MMR
+  C) Influenza
+  D) Hepatitis B
+  ~site 559: Which vaccine is used to prevent tuberculosis? => BCG
+#18387 [Matern]
+While a nurse is assessing the vital signs of a newborn infant in the first hour after delivery: HR 170, RR 70, Temp 36°C. The nurse would interpret these findings as
+  A) Anemia
+  B) Cold stress
+  C) Heart defects
+  D) Hyperglycemia
+#18391 [Matern]
+Wound Care You notice fresh blood coming from a newborn's circumcision site. What should you do first?
+  A) Inform the physician B. Apply gentle pressure with sterile gauze
+  B) Apply a cold compress
+  C) Re-dress the wound without pressure
+  ~site 17461: A circumcised infant has a large amount of fresh bleeding. What should the nurse do first? => Apply gentle pressure with sterile gauze
+#18393 [Matern] K=A
+affected when stenosis diagnosed
+  A) Paralytic ileus
+  B) Stomach and esophagus
+  C) Liver and spleen (183) A 5-week-old newborn was admitted to pediatric Ward with pyloric stenosis, the newborn has weight loss, and projectile vomiting during feeding. They scheduled surgical repair of pyloric
+  ~site 17174: A 5-week-old infant is admitted to the pediatric ward with pyloric stenosis, weight loss, and projectile vomit => Stomach and duodenum
+#18409 [Matern]
+day-old newborn has milk coming from nose and mouth and becomes cyanotic during feeding. Which condition is suspected?
+  A) Anorectal malformation
+  B) Tracheoesophageal fistula
+  C) Cleft lip and palate
+  D) Cardiac disease
+  ~site 17184: A 2-day-old newborn is in the nursery. During oral feeding, the milk returns through the nose and mouth and th => Tracheoesophageal fistula
+#18410 [Matern]
+for the nurse providing discharge education. 45. How does the nurse recognize tracheoesophageal fistula in a newborn?
+  A) Loud crying
+  B) Abdominal distension C. Absent lung sounds
+  C) Excessive urination
+#18421 [Matern]
+sentence unble continue train of thought , unrelated to the topic
+  A) Overdose of Benzodiazepine —-> Seizure Heat loss
+  B) Wight scale heat loss —-> conduction
+  C) Blanket and nursery temp is suitable for babies , Open window —-> Convention (air)
+  D) shower baby with cold water —-> Evaporation (liquid)
+  E) child by cold window —-> Radiaton
+#18433 [Matern]
+❖ For patients with genital warts or a history of recurrent HPV infections, annual Pap smears are recommended. This is because they are at higher risk for cervical dysplasia and cervical cancer. ❖ Routine screening for average-risk women typically starts every 3 years (age 21–29), but: ❖ High-risk patients (e.g., HPV-positive or recurrent genital warts) need more frequent monitoring, usually annually. 1708. A newborn having meconium aspiration. What are the appropriate diagnostic evaluation tests?
+  A) Chest-Xray
+  B) Blood gas
+  C) Ultrasound
+#18435 [Matern] K=C DIS
+A mother of nine children, three with congenital anomalies (e.g., Down syndrome), is a primary school graduate and has low socioeconomic status. She is not using any method of family planning. The community nurse has referred her for counseling. Which type of home visit should the community nurse conduct?
+  A) Systematic routine
+  B) Selective
+  C) Follow up
+  D) Field trip
+  ~site 18682: Mother with nine children, three with Down syndrome, low education, no family planning. What type of home visi => Selective
+#18437 [Matern] K=B DIS
+Mother of nine children, three of them with congenital anomalies and one down syndrome: she is a primary school graduate, with low. financial status. She is not using any method of family planning. So, the primary health care nurse has referred her for counseling. Which of the following indicates that the summarizes the important points during {29} ِ ‫ض‬‫أ‬‫ر‬َ ‫أ‬ ‫يِاْل‬‫ِِف‬ُ‫ث‬ُ‫ك‬‫أ‬‫َم‬‫ي‬َ‫ِِف‬َ‫اس‬َّ‫ِالن‬ُ‫ع‬َ‫ف‬‫أ‬‫ن‬َ‫ي‬ِ‫ا‬َ‫م‬ِ‫ا‬َّ‫م‬َ‫أ‬َ‫و‬ counseling?
+  A) Provision broad ideas to the client
+  B) Restatement for better understanding
+  C) Keeping silent while the client asking questions.
+  D) Interpreting feelings and resistance of the client
+  ~site 18469: A mother of nine children, three of them with congenital anomalies (Down syndrome), is a primary school gradua => Action
+#18438 [Matern] K=B DIS
+Mother of nine children, three of them with congenital anomalies and one down syndrome; she is primary school graduate, with low financial status. She is not using any method of family planning. So, the primary health care nurse has referred her for {37} ِ ‫ض‬‫أ‬‫ر‬َ ‫أ‬ ‫يِاْل‬‫ِِف‬ُ‫ث‬ُ‫ك‬‫أ‬‫َم‬‫ي‬َ‫ِِف‬َ‫اس‬َّ‫ِالن‬ُ‫ع‬َ‫ف‬‫أ‬‫ن‬َ‫ي‬ِ‫ا‬َ‫م‬ِ‫ا‬َّ‫م‬َ‫أ‬َ‫و‬ counselling. Which of the following is the best health education method that can be used?
+  A) community organization
+  B) individual counselling
+  C) group discussion
+  D) health class
+  ~site 18469: A mother of nine children, three of them with congenital anomalies (Down syndrome), is a primary school gradua => Action
+#18442 [Matern] K=C DIS
+Stick like muscle is Marasmus. 791)A 12- year- old boy was brought to the Emergency respiratory arrest due to drowning. Cardiac resuscitation what is the major complication that might happen if treated after drowning quickly?
+  A) Sepsis
+  B) Alkalosis
+  C) Acidosis
+  D) Hypothermia
+  ~site 7472: Major complication of untreated drowning is: => Acidosis
+#18445 [Matern] K=C DIS
+A 1-year-old girl admitted to podiatric medical unit significant weight loss, diminished mid-arm circumference diarrhea, and red hair. Which of the following type of malnutrition do the nurse suspect?
+  A) Marasmus
+  B) Spitting up
+  C) Kwashiorkor
+  D) Rickets
+  ~site 19907: Malnutrition 1-year-old girl, weight loss, diarrhea, red hair. Suspected type? => Kwashiorkor
+#18450 [Matern] K=A DIS
+A nurse is caring for a child who sustained a head injury after falling from a tree. On assessment of the child, the nurse notes the presence of a watery discharge from the child's nose. The nurse will immediately test the discharge for the presence of which of the following substance?
+  A) Straily gloves B. Swap cotton
+  B) b. Protein
+  C) c. White blood cells
+  D) True labor
+#18451 [Matern] K=A DIS
+A nurse is giving discharge planning instructions to the parents of a one year old child acute otitis media which of the following discharge instruction takes priority?
+  A) Steroids
+  B) Administer influenza vaccination
+  C) Breast feeding as long as possible
+  D) Continue using of pacifier 115 537- A 4 years old girl, was playing outside, she came to her mom crying and holding her right upper arm, she went to the hospital with swelling
+#18454 [Matern] K=B
+(160) Child has urine incontinence two day ago with increase WBC in urine. What is the cause?
+  A) Psychological abuse
+  B) Urinary tract infection
+  C) Genitalia defect (161) Pregnant woman 12 week after motor accident. She came to ER with vaginal bleeding. What is the most appropriate Diagnosis? A. Placenta previa
+#18455 [Matern] K=D DIS
+8 month-old child diagnosed with bronchiolitis due to respiratory ncytial virus RSV):s admitted to the pediatrichospital. The nurse should initiate which of the following isolation precaution?
+  A) Droplet
+  B) Standard
+  C) Airborne
+  D) Contact
+  ~site 159: Measles requires which type of isolation precaution? => Airborne

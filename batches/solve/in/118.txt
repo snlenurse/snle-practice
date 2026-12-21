@@ -1,0 +1,246 @@
+#18004 [Matern]
+After the birth of a neonate, which of the system is immature?
+  A) Cardio
+  B) Respiratory
+  C) Thermoregulation Chat1
+  D) Neuro
+#18008 [Matern]
+An HIV-positive mother gave birth. What is the priority action? A. Start antiviral therapy
+  A) Monitor weight
+  B) Breastfeed immediately
+  C) Vaccinate the baby
+#18011 [Matern]
+An infant is covered with a blanket. Heat loss occurs primarily through which two mechanisms?
+  A) Elaboration and radiation
+  B) Conduction and evaporation
+  C) Convection and evaporation
+  ~site 18382: Which type of heat loss is the nurse preventing when wrapping a newborn in a blanket and ensuring the nursery  => Convection and Radiation
+#18013 [Matern]
+An infant presents with enlarged head circumference and bulging fontanelle. What is the likely condition?
+  A) Hydrocephalus
+  B) Meningitis
+  C) Microcephaly
+  D) Brain tumor
+#18014 [Matern]
+An infant with VP shunt presents with bulging fontanelle and high-pitched cry. What do these symptoms most likely indicate?
+  A) Normal post-operative healing
+  B) Dehydration
+  C) Sleep deprivation
+  ~site 18132: Infant with VP shunt develops bulging fontanelle and high-pitched cry. This indicates: => Increased intracranial pressure
+#18020 [Matern]
+Apgar = skin pale , no refalx , no heart rate , no respiration ?
+  A) 0
+  B) 3
+  C) 6
+  D) 8
+#18022 [Matern]
+Apgar score —-> 1-5 min at brith
+  A) Rheumatic fever test —-> Antiserptolysin
+  B) Secreted in Lung at gestation age of —-> 24
+  C) Anterior fontanelle closes —-> 12-18 month
+  D) Posterior fontanelle closes —-> end of 2nd month
+  E) Breastfeeding Jaundice —-> 2-4 week
+#18024 [Matern]
+Assessment of newborn with jaundice
+  A) Color only
+  B) Skin, weight, vitals
+  C) Reflexes only
+  D) Urine
+#18033 [Matern]
+Basal skull fracture signs................... Racoon eyes 850. Signs Intracranial pressure in infant with hydrocephalus is bulging anterior fontanel 851. For physical assessment steps for the foot is
+  A) Inspection , palpitation
+  B) Palpation , auscultation
+  C) Percussion, palpation 852. A nurse is teaching cord care to a group of new mothers during a baby bath demonstration. One of the mothers ask the nurse on how to prevent infection of the cord. Which of the following is the best nursing
+#18034 [Matern]
+Basal skull fracture signs................... Racoon eyes 860. Signs Intracranial pressure in infant with hydrocephalus is bulging anterior fontanel 861. For physical assessment steps for the foot is
+  A) Inspection , palpitation
+  B) Palpation , auscultation
+  C) Percussion, palpation 862. A nurse is teaching cord care to a group of new mothers during a baby bath demonstration. One of the mothers ask the nurse on how to prevent infection of the cord. Which of the following is the best nursing
+#18035 [Matern]
+Best way to keep newborn warm after delivery?
+  A) Place under warmer
+  B) Place on mother’s chest and cover with warm blanket
+  C) Wrap separately
+  D) Use electric warmer
+#18037 [Matern]
+Child is pale ,no responsive, no active and heart rate and breath sound not auscultated . What is the expected APGAR result?
+  A) 0 
+  B) 3
+  C) 6 93. What is the most common Nosocomial infection in hospitals? A. I. V line B. Blood stream  C. Environment 94. Patient admitted to hospital for first session of chemotherapy. The patient WBCs is low and the nurse
+#18038 [Matern]
+Child placed in warm water bath to reduce fever, what type of heat loss?
+  A) Convection
+  B) Radiation
+  C) Evaporation
+  ~site 18155: Neonate during bath what type of heat loss? => Evaporation
+#18041 [Matern]
+Circumcision site bleeding — first action
+  A) Apply pressure with gauze
+  B) Notify physician
+  C) Observe
+  D) Clean with water 47. Definition of Spina Bifida: A. Neural tube defect B. Spinal fracture C. Hydrocephalus D. Muscular dystrophy 48. Mongolian spot is: A. Normal bluish discoloration in newborn
+#18042 [Matern]
+Cleft lip and cleft palate are associated with deficiency of which nutrient?
+  A) Vitamin A
+  B) Vitamin D
+  C) Vitamin K D. Folic acid (Vitamin B9)
+#18043 [Matern]
+Dexamethasone ............ accelerates maturation of fetal lung . 599. Hirschsprung disease failure of neonate to pass stool )Meconium ) for 24 hours 600. Apgar score done at 1 minute and 5 minutes at birth 601. most common cause of diarrhoea in paediatric ........................ virus rotavirus , 602. Meconium is................. Dark green stool in newborn 603. In determining the one minute APGAR score of a male infant the nurse assesses a heart rate of 120 beats per minute and respiratory rate of 44 per minute. He has flaccid muscle tone with slight flexion and resistance to straightening. He has a loud cry with colour is acrocyanotic What is the APGAR score for the infant
+  A) 7
+  B) 8
+  C) 9
+  D) 10
+  ~site 17165: In determining the one-minute APGAR score of a male infant, the nurse finds a heart rate of 120/min and respir => 8
+#18044 [Matern]
+Dexamethasone ............ accelerates maturation of fetal lung . 605. In determining the one minute APGAR score of a male infant the nurse assesses a heart rate of 120 beats per minute and respiratory rate of 44 per minute. He has flaccid muscle tone with slight flexion and resistance to straightening. He has a loud cry with colour is acrocyanotic What is the APGAR score for the infant
+  A) 7
+  B) 8
+  C) 9
+  D) 10
+  ~site 17165: In determining the one-minute APGAR score of a male infant, the nurse finds a heart rate of 120/min and respir => 8
+#18045 [Matern]
+Down syndrome —-> heart disease
+  A) On testes are enlarged —-> Hydrocele
+  B) Hypospadias Avoid —-> Circumcision
+  C) Anemia sever pain upper and lower extremity—-> Vasoocclusive
+  D) Elementary school students ( safety ) —-> riding bicycle
+  E) Extra finger —-> Polydactyl
+#18056 [Matern]
+Estimated stomach capacity for a newborn on day 1
+  A) 30 mL
+  B) 6 mL
+  C) 60 mL
+  D) 10 mL 195.20
+  ~site 17916: A nurse is preparing to feed a newborn infant. What is the approximate capacity of the infant’s stomach? => 6 mL
+#18065 [Matern]
+For PKU screening in a newborn, where should the sample be taken?
+  A) Arm
+  B) Heel
+  C) Umbilical cord
+  D) Placenta
+  ~site 18328: Where is blood for PKU test collected from newborn? => Heel prick
+#18070 [Matern]
+Full-term newborn. Mother wants bottle feeding. What should be given?
+  A) Cow milk
+  B) Oats
+  C) Soy formula
+  D) Vegetable juice
+#18071 [Matern]
+HIV-positive mother’s newborn — what to do?
+  A) Stop breastfeeding
+  B) No medication
+  C) Document visit only
+  D) Observe
+#18073 [Matern]
+Harlequin color change in newborn is
+  A) Pathological
+  B) Normal transient finding
+  C) Infection sign
+  D) Emergency condition
+#18074 [Matern]
+Head circumference for neonate after birth during the first 3 months ?
+  A) 1 cm
+  B) 2 cm
+  C) 3 cm
+  D) 4 cm
+  ~site 17407: During the first 3 months of life, by approximately how much does an infant's head circumference increase each => 2 cm
+#18079 [Matern]
+Hepatitis B vaccine should be administered to a newborn at
+  A) 0, 2, 6 months
+  B) 0, 1, 6 months
+  C) 0, 4, 6 months
+  D) 1, 3, 6 months 196.4
+  ~site 11751: When should Hepatitis B vaccine be given? => 0, 2, 4, 6 months
+#18084 [Matern]
+Hirschsprung disease (Congenital aganglionic megacolon) A newborn fails to pass meconium within 24–48 hours and has abdominal distention. Which finding supports the diagnosis of Hirschsprung disease?
+  A) Projectile vomiting
+  B) Ribbon-like foul-smelling stools
+  C) Bloody stools
+  D) Pale stools Rationale (NCLEX): Hirschsprung disease = absence of ganglion cells → no peristalsis → chronic constipation and ribbon-like stool due to partial obstruction.
+#18086 [Matern]
+Hirschsprung disease is characterized by
+  A) Excessive meconium
+  B) Failure to pass meconium
+  C) Projectile vomiting
+  D) Hypoglycemia
+  ~site 18060: Failure to pass meconium indicates: => Hirschsprung’s Disease
+#18088 [Matern]
+Hirschsprung disease vs intussusception. Infant with abdominal distension
+  A) Hirschsprung disease
+  B) Intussusception
+  C) Malrotation
+  D) Meconium ileus
+#18092 [Matern]
+How does a nurse maintain a neonate’s temperature in the NICU?
+  A) Dry the baby and use a warmer
+  B) Only cover the baby with blankets
+  C) Place baby in a cold environment
+  D) No intervention needed
+#18093 [Matern]
+How does the nurse first assess newborn breathing?
+  A) Skin color observation
+  B) Reflex check
+  C) Feeding ability
+  D) Crying only
+#18094 [Matern]
+How does the nurse recognize tracheoesophageal fistula in a newborn?
+  A) Loud crying
+  B) Abdominal distension
+  C) Absent lung sounds
+  D) Excessive urination
+#18100 [Matern]
+How should a nurse assess skin turgor in a neonate to evaluate for dehydration?
+  A) Pinch the skin on the forehead
+  B) Pinch the skin on the chest
+  C) Pinch the skin on the thigh
+#18101 [Matern]
+How should a nurse teach parents to care for a newborn’s umbilical cord?
+  A) Use alcohol swab several times daily
+  B) Cover with dry bandage
+  C) Keep clean and dry, don’t submerge in water
+  D) Apply antibiotic ointment
+  ~site 18104: How to care for umbilical cord in newborn? => Keep it clean and dry
+#18105 [Matern]
+How to decrease heat loss by convection in a neonate?
+  A) Dry baby
+  B) Turn off air conditioning
+  C) Cover baby with wet cloth
+  D) Keep baby under sunlight
+#18119 [Matern]
+In APGAR scoring, which finding receives a score of 0?
+  A) Weak cry
+  B) No breathing / limp / blue
+  C) Grimace present
+  D) Flexed extremities
+#18125 [Matern]
+In neonates, which site is best for capillary blood glucose measurement?
+  A) Earlobe
+  B) Fingertip
+  C) Heel
+  D) Abdomen
+  ~site 18140: Most common site for capillary blood sugar in neonate? => Heel
+#18133 [Matern]
+Infant with abdominal pain, ribbon-like stools. Most relevant question for mother
+  A) History of failure to pass meconium
+  B) History of recent infections
+  C) Dietary habits
+  D) Family history
+#18134 [Matern]
+Infant with congenital diaphragmatic hernia admitted to NICU. First intervention
+  A) Start feeding
+  B) Mechanical ventilation and intubation
+  C) Give antibiotics
+  D) Monitor only
+#18136 [Matern]
+Lanugo hair in a newborn is most commonly found on which of the following areas?
+  A) Back
+  B) Shoulders
+  C) Chest
+  D) Abdomen
+#18137 [Matern]
+Made with Xodo PDF Reader and Editor Term De fi nition Symptoms/signs Photo or something Cephalohematoma Pedia
+  A) Collection of blood between the newborn’s skull bone and periosteum due to birth trauma (does not cross suture lines).
+  B) May increase in size for 1–2 days before stabilizing
+  C) Common after birth and usually heal by itself. Caput succedaneum Pedia
+  D) Diffuse swelling/edema of the newborn scalp caused by pressure during delivery (crosses suture lines).
+  E) Common after birth and usually heal by itself.

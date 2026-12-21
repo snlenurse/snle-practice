@@ -1,0 +1,240 @@
+#9042 [Adult ]
+A patient experiences pain after meals that is relieved by defecation. What is the likely diagnosis?
+  A) Crohn’s disease
+  B) Peptic ulcer
+  C) Ulcerative colitis
+#9049 [Adult ]
+A patient feels the medical team lacks empathy for his suffering. What is the best nursing response?
+  A) “We’re doing our best”
+  B) “I understand this is difficult for you. Can you tell me more about what you’re experiencing?”
+  C) “Everyone here cares about patients”
+  D) “You should be grateful for the care”
+#9054 [Adult ]
+A patient found unconscious with fruity (acetone) breath and unknown history. What does the nurse suspect?
+  A) Hypoglycemia
+  B) Diabetic ketoacidosis
+  C) Alcohol intoxication
+  D) Hepatic failure
+#9058 [Adult ]
+A patient from different culture and language - what should you do?
+  A) Use gestures
+  B) Ask family member
+  C) Use translation app A. Edema A. Bleeding A. Get an interpreter
+#9060 [Adult ]
+A patient had a right-sided stroke. Where should the nurse place objects for the patient?
+  A) On the left side
+  B) On the right side
+  C) In front
+  D) Above
+#9066 [Adult ]
+A patient has DVT and severe leg pain. What nursing intervention can help relieve discomfort?
+  A) Elevate the leg
+  B) Apply cold packs
+  C) Encourage vigorous walking
+  D) Massage the leg
+#9069 [Adult ]
+A patient has Vitamin D deficiency and elevated calcium. What is the appropriate nursing action?
+  A) Increase calcium
+  B) Maintain same calcium
+  C) Reduce calcium intake
+  D) Give vitamin D only
+#9076 [Adult ]
+A patient has a cough with yellow sputum. Which lung sound is expected?
+  A) Wheezing
+  B) Crackles
+  C) Rhonchi
+  ~site 8055: A patient has productive cough with yellow sputum and abnormal breath sounds. Which sound is expected? => Rhonchi
+#9098 [Adult ]
+A patient has a strangulation hernia causing severe pain and requiring hernia repair. What is an explanation of the procedure?
+  A) To remove the hernia completely
+  B) To strengthen the abdominal wall
+  C) To reduce inflammation
+  ~site 13594: A patient has a strangulated hernia causing severe pain. The purpose of the hernia repair surgery is to: => Restore blood supply to the affected organ
+#9099 [Adult ]
+A patient has a urine output of less than 400 ml for 24 hours. What is the common diagnosis for this condition?
+  A) Dysuria
+  B) Polyuria C. Oliguria
+  C) Anuria
+  ~site 9857: A patient’s total urine output over 24 hours is less than 400 mL. How should the nurse document this finding? => Oliguria
+#9104 [Adult ]
+A patient has an NG tube removed. Which sign indicates readiness?
+  A) Vomiting
+  B) Inability to speak
+  C) Coughing
+  D) Abdominal distension
+#9108 [Adult ]
+A patient has atherosclerosis affecting the lower limbs. Which area is most commonly affected first?
+  A) Knee
+  B) Hip
+  C) Ankle
+  D) Thigh
+#9114 [Adult ]
+A patient has bright red blood in urine. This indicates a problem in the
+  A) Nephrons
+  B) Ureters
+  C) Bladder
+  D) Renal cortex
+#9122 [Adult ]
+A patient has diarrhea, poor appetite, and GI disturbance. They are at risk for
+  A) Dehydration
+  B) Abdominal rigidity
+  C) Chest pain
+  D) Polyuria
+#9136 [Adult ]
+A patient has eye pain with yellow-green discharge. What should you advise?
+  A) Apply warm compresses
+  B) Use antibiotic drops
+  C) Flush with normal saline
+#9150 [Adult ]
+A patient has high albumin levels. What should the nurse do first?
+  A) Discuss liver disease with patient
+  B) Restrict protein, fat, and sodium
+  C) Provide high-protein diet
+  D) Encourage more fluids
+#9153 [Adult ]
+A patient has inflammation around the nail (Paronychia). What is the cause?
+  A) Viral infection
+  B) Fungal infection
+  C) Bacterial infection
+  D) Allergy
+  ~site 11486: What is the cause of Rheumatic fever? => Group A beta-hemolytic Streptococcus infection
+#9164 [Adult ]
+A patient has myopia. Which statement is correct?
+  A) Can see distant objects clearly
+  B) Can see near objects clearly
+  C) Requires bifocal lenses
+  D) Cannot see near objects clearly
+  ~site 10668: Myopia patient is able to: => See near objects clearly
+#9185 [Adult ]
+A patient has signs of thrombophlebitis. What finding would you expect?
+  A) Cold, pale extremity B. Redness, warmth, and tenderness at IV site
+  B) Cyanosis of fingers
+  C) Petechiae :‫تلقرام‬ ‫قناتنا‬
+  ~site 11034: Redness, warmth, and tenderness at IV site indicate: => Phlebitis
+#9205 [Adult ] K=A
+A patient in the neurology department has a seizure. What is the priority nursing action after the seizure ends?
+  A) Teach patient and family about safety
+  B) Evaluate the cause and sequence of the seizure
+  C) Restrain the patient
+  ~site 10791: Patient in neurology with seizure - priority after seizure ends: => Position on side, assess
+#9208 [Adult ]
+A patient involved in a car accident keeps asking about his wife, who died in the same accident. The patient is not yet informed. What is the most appropriate response by the nurse?
+  A) “She passed away, I’m sorry.”
+  B) “She is in another department.”
+  C) “Ask your family about her.”
+  D) “The doctor will discuss everything with you.”
+#9216 [Adult ]
+A patient is admitted with Addisonian crisis. Which nursing action is the priority?
+  A) Keep the patient warm with blankets
+  B) Administer rapid IV fluids and hydrocortisone ( keep patient thermoregulated)
+  C) Place the patient in Trendelenburg position
+  D) Encourage oral fluid intake
+#9226 [Adult ]
+A patient is being educated about preventing urinary tract infections (UTIs). Which instruction is most appropriate?
+  A) Limit fluid intake
+  B) Wipe from back to front
+  C) Increase fluid intake and wipe front to back
+  D) Avoid urination
+  ~site 19638: A school-age girl has recurrent urinary tract infections (UTIs). Which instruction should the nurse prioritize => Wipe from front to back after toileting
+#9227 [Adult ]
+A patient is being treated for rheumatic fever. Which test is most appropriate to confirm the diagnosis?
+  A) CRP
+  B) ESR
+  C) Antistreptolysin O (ASO) test
+  D) CBC
+#9231 [Adult ]
+A patient is crying and refuses to answer questions when asked by the nurse. What is the most appropriate nursing action?
+  A) Remain with the patient in silence
+  B) Leave the patient alone
+  C) Ask more questions immediately
+  D) Refer to physician
+#9232 [Adult ]
+A patient is crying and refuses to answer when the nurse asks why. What should the nurse do?
+  A) Leave the patient to give them privacy
+  B) Insist the patient explain their feelings
+  C) Call the family to find out what is wrong
+#9250 [Adult ]
+A patient is diagnosed with chronic renal failure (CRF). The nurse reviews laboratory findings. Which of the following is expected?
+  A) Decreased creatinine
+  B) Increased creatinine
+  C) Decreased potassium
+  D) Increased hemoglobin
+#9258 [Adult ]
+A patient is diagnosed with kidney stones. Which treatment options may be included in the plan of care?
+  A) Lithotripsy
+  B) Increase fluids
+  C) Pain management
+  D) All of the above
+#9270 [Adult ] K=B
+A patient is discovered to have a brain tumor. Upon discovery, he becomes sad and angry. When the nurse talks to him, he calms down. What is the long- term goal for this patient?
+  A) Introduce nursing support
+  B) Develop acceptance of his condition
+  C) Return to normal activities and social life
+  ~site 10769: Patient discovered brain tumor, was sad and angry but calmed after talking. Long-term goal: => Return to normal activities and social life
+#9271 [Adult ]
+A patient is exhibiting symptoms of Tension Pneumothorax (deviated trachea, dyspnea). This condition is characterized by air accumulation in the
+  A) Bronchial tubes
+  B) Alveoli
+  C) Pleural cavity
+  D) Pericardial space
+#9283 [Adult ]
+A patient is on long-term steroid therapy (Corticosteroids). The nurse assesses the patient for signs of
+  A) Hypothyroidism (Myxedema).
+  B) Cushing's Syndrome (e.g., Moon face, central obesity, striae).
+  C) Addison's Disease (Adrenal insufficiency).
+  D) Diabetic Ketoacidosis (DKA).
+#9284 [Adult ]
+A patient is ordered 600 ml NS over 10 hours. The IV set delivers 20 drops/ml. The IV was previously set at 15 drops/min. What should the nurse do?
+  A) Adjust to correct drip rate
+  B) Leave as is
+  C) Call doctor
+  D) Stop infusion
+  ~site 5105: A patient is to receive 300 mL of normal saline over 5 hours. The IV set's drop factor is 20 drops/mL. How man => 20 drops/min
+#9291 [Adult ]
+A patient is prescribed diclofenac. What is its pharmacological class?
+  A) Antibiotic
+  B) NSAID
+  C) Anticoagulant
+  D) Antihypertensive
+#9299 [Adult ]
+A patient is receiving a blood transfusion. After 15 minutes, he reports chills and a feeling of heaviness in his chest. The nurse suspects a transfusion reaction. What is the priority nursing action?
+  A) Slow the transfusion
+  B) Stop the transfusion and maintain IV line with normal saline
+  C) Cover the patient with a blanket
+  D) Continue the transfusion and reassess
+  ~site 9001: A patient develops chills and shortness of breath within the first 15 minutes of a blood transfusion. What is  => Stop the transfusion and keep the IV line open wit
+#9310 [Adult ]
+A patient is scheduled for an MRI but has an implanted pacemaker. What is the nurse’s priority action?
+  A) Proceed as scheduled
+  B) Notify the healthcare provider
+  C) Sedate the patient
+  D) Shield the pacemaker
+#9312 [Adult ]
+A patient is shouting and standing very close to the nurse because he did not receive his dinner. What is the best therapeutic response?
+  A) We are sorry, but this is a morning shift problem
+  B) You need to step back and lower your voice immediately
+  C) Let me get the charge nurse to handle this situation
+#9313 [Adult ]
+A patient is shouting at the nurse because he has not received his dinner and is standing very close to her in an aggressive manner. What is the most appropriate nursing response?
+  A) “Please calm down; I will call the kitchen to bring your food shortly.”
+  B) “This is not my responsibility.”
+  C) “Stop shouting immediately.”
+  D) Leave the patient and return later
+#9327 [Adult ]
+A patient is too heavy to move manually. What is the most appropriate nursing action?
+  A) Ask two staff members to lift manually
+  B) Wait until the patient loses weight
+  C) Use a mechanical lift
+  D) Ask the patient to move themselves
+#9334 [Adult ]
+A patient needs admission but requires specific equipment that is unavailable. What is the most appropriate action to meet the patient’s needs?
+  A) Borrow equipment from another unit
+  B) Give available equipment regardless of outcomes
+  C) Schedule monthly meeting to discuss alternatives
+  D) Task personnel preferences
+#9339 [Adult ]
+A patient on antipsychotics develops muscle rigidity. This is most likely
+  A) Anxiety reaction
+  B) Parkinsonism side effect
+  C) Allergy
+  D) Infection

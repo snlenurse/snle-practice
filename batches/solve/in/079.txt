@@ -1,0 +1,236 @@
+#11742 [Adult ]
+When involving families in patient care, the nurse is practicing
+  A) Enabling
+  B) Encouraging
+  C) Educating
+#11745 [Adult ]
+When is the best time to collect a sputum specimen for culture?
+  A) After breakfast
+  B) Before bedtime
+  C) Early morning
+  D) Before eating
+  ~site 8470: A 55-year-old man is admitted with a productive cough, fever, and night sweats, and the physician orders a spu => Early morning, immediately after waking up, before
+#11746 [Adult ]
+When is the best time to collect a urine sample for analysis?
+  A) Afternoon
+  B) Evening
+  C) First morning sample
+  D) After meals
+  ~site 904: A nurse is collecting a urine specimen for analysis. When is the best time to collect the sample? => Early morning
+#11750 [Adult ]
+When reviewing laboratory benchmarks, which value would be considered most critical requiring immediate intervention?
+  A) Prothrombin time 24 seconds
+  B) Hemoglobin 10 g/dL
+  C) Platelet count 150,000 A. Tachypnea and tachycardia A. Feeding instructions A. Lactate 18 mg/dL
+#11755 [Adult ]
+When should cold compresses be discontinued?
+  A) Shivering
+  B) Tachycardia
+  C) Increased respirations
+  D) Hypertension
+#11760 [Adult ]
+When should urine sample be collected?
+  A) After meals
+  B) Before sleep
+  C) Anytime A. Filtered apple juice A. Prone A. Early morning
+#11761 [Adult ]
+When students discuss a patient, what should the nurse do first?
+  A) Report
+  B) Join the discussion
+  C) Ignore it
+  D) Correct the students in front of others Meningitis is associated with: A. Negative Brudzinsky sign B. Positive Brudzinsky sign C. Positive Kernig sign only
+#11763 [Adult ] K=A
+When the nurse knows the strengths and weaknesses point in her personality. What is this considered?
+  A) Take it every day at the same time.
+  B) Self-understanding
+  C) Self-concept (Self-awareness is the direct answer, as it specifically refers to knowledge of one's own character, feelings, motives, and desires.) 24.Ringer Lactate is considered which type of IV solution?
+#11768 [Adult ]
+When transferring a heavy patient to CT scan, which device is most appropriate?
+  A) Sliding board
+  B) Gait belt
+  C) Cane
+  D) Lift sheet
+#11772 [Adult ]
+When using an interpreter, which is appropriate?
+  A) Watch verbal and non-verbal communication
+  B) Speak and look directly to interpreter
+  C) Use accurate medical terminology
+  D) Have interpreter paraphrase
+#11773 [Adult ]
+Where does atherosclerosis most commonly cause symptoms?
+  A) Calf
+  B) Ankle
+  C) Knee
+  D) Thigh
+  ~site 11774: Where does atherosclerosis most commonly increase blood flow obstruction in peripheral arteries? => Calf
+#11777 [Adult ]
+Where is it located deuodenum ulcer?
+  A) 2
+  B) 3
+  C) 4
+  D) 1
+#11788 [Adult ]
+Which abnormal lung sound requires immediate intervention?
+  A) Stridor
+  B) Crackles
+  C) Wheezing
+  D) Rales
+  ~site 11930: Which lung sound requires the highest priority nursing intervention? => Wheezing
+#11796 [Adult ]
+Which beverage enhances iron absorption when taken with iron supplements?
+  A) Apple juice
+  B) Milk
+  C) Coffee A. Meningococcal vaccine A. Orange juice
+  ~site 11240: The nurse teaches a patient about iron supplementation. Which beverage enhances iron absorption? => Citric juice (orange juice)
+#11797 [Adult ]
+Which beverage is recommended for patients with iron deficiency?
+  A) Coffee
+  B) Tea
+  C) Milk C. Orange juice
+  ~site 9738: A patient with iron deficiency anemia is advised to take iron with which drink? => Orange juice
+#11806 [Adult ]
+Which clients has a high risk of obesity and diabetes mellitus?
+  A) A 45-years-old
+  B) A 23-year-old
+  C) A 20-year-old
+#11809 [Adult ]
+Which clinical manifestations are characteristic of nephrotic syndrome?
+  A) Hematuria and oliguria
+  B) Fever and flank pain
+  C) Hypertension and azotemia
+#11810 [Adult ]
+Which clinical sign is most indicative of tension pneumothorax?
+  A) Bilateral breath sounds
+  B) Normal percussion
+  C) Clear chest X-ray
+#11812 [Adult ]
+Which complication of Rheumatic Fever is of most concern for long-term health?
+  A) Skin rashes
+  B) Joint inflammation (Arthritis)
+  C) Cardiac valve problems
+  D) Subcutaneous nodules
+#11827 [Adult ]
+Which diagnostic test confirms bacterial meningitis?
+  A) Blood culture
+  B) CT scan
+  C) Cerebrospinal fluid aspiration
+  D) EEG
+#11830 [Adult ]
+Which diagnostic test is most effective for detecting liver cancer metastasis?
+  A) Ultrasound
+  B) CT scan
+  C) MRI only
+  D) X-ray
+  ~site 20418: What is the best diagnostic test for pyloric stenosis? => Ultrasound
+#11835 [Adult ]
+Which dietary recommendation is appropriate for a patient with constipation?
+  A) Increase fiber and fluid intake
+  B) Reduce carbohydrates
+  C) Limit fruits and vegetables
+  D) Increase dairy intake
+#11842 [Adult ]
+Which factor most affects heat loss in infants?
+  A) Convection
+  B) Evaporation
+  C) Radiation
+  ~site 18141: Most common source of heat loss in a neonate? => Evaporation
+#11878 [Adult ]
+Which food should a patient with high cholesterol avoid?
+  A) Oats
+  B) Fruits
+  C) Fried/fast foods and high-fat meats
+  D) Vegetables
+#11879 [Adult ]
+Which food source is richest in Vitamin B12?
+  A) Leafy greens
+  B) Animal products (meat, dairy, eggs)
+  C) Fruits
+  D) Grains
+#11885 [Adult ]
+Which group is least capable of giving consent?
+  A) Adults
+  B) Teenagers
+  C) Elderly
+  D) Married woman
+#11887 [Adult ]
+Which hormone is primarily responsible for endometrial growth and breast enlargement?
+  A) Progesterone
+  B) Follicle-stimulating hormone (FSH)
+  C) Luteinizing hormone (LH) A. International Normalized Ratio (INR) A. Estrogen
+  ~site 14977: Which hormone is primarily responsible for uterine growth and breast enlargement during pregnancy? => Estrogen
+#11898 [Adult ]
+Which intervention is most effective in reducing hospital-acquired infections?
+  A) Wearing gloves only
+  B) Hand washing
+  C) Masking patient
+  D) Limiting visitors
+  ~site 8281: What is the most effective way to prevent hospital-acquired infections? => Hand washing before and after patient contact
+#11899 [Adult ]
+Which is NOT a feature of Stage 2?
+  A) Serum-filled blister
+  B) Red-pink shallow wound bed
+  C) Visible subcutaneous fat
+  D) Partial-thickness loss Correct: C
+#11905 [Adult ] K=B
+Which is consider as normal blood pressure?
+  A) 90/60
+  B) 111/72
+  C) 136/82
+#11907 [Adult ]
+Which is the treatment of choice for Addison’s disease?
+  A) Antibiotics
+  B) Hormonal therapy
+  C) Antihypertensive
+  D) Diuretics
+#11928 [Adult ]
+Which lung sound indicates heart failure with pulmonary edema?
+  A) Rhonchi
+  B) Crackles (Rales)
+  C) Wheezing
+  D) Stridor
+  ~site 10137: Asthma sound is: => Wheezing
+#11947 [Adult ] K=C
+Which of following support nurse assumptions that pt risk for recurrence, uncontrollable, lack of sleep
+  A) Patient avoid taking king makreal
+  B) Patient taking oatmeal for 2 years
+  C) Patient taking vitamin E for 2 year
+#11949 [Adult ]
+Which of the following are common signs of IV infiltration?
+  A) Warmth, redness, pain
+  B) Coolness, pallor, swelling
+  C) Bleeding, ‫حرارة‬
+  D) Bruising only
+#11950 [Adult ]
+Which of the following assess effective liver and consider liver function test?
+  A) Creatinine
+  B) BUN
+  C) Urea
+  D) Urine gravity
+#11954 [Adult ]
+Which of the following diseases is prevented by the Chickenpox (Varicella) vaccine?
+  A) Measles
+  B) Rubella
+  C) Varicella
+  D) Diphtheria 196.5
+#11961 [Adult ]
+Which of the following foods is rich in fiber?
+  A) Boiled egg with green salad
+  B) Caesar salad, beef, boiled shrimp C. Green salad with whole wheat bread and vegetables
+  C) Meat and pasta
+  ~site 8959: A patient asks for food rich in fiber. What should the nurse recommend? => Boiled egg with green salad
+#11964 [Adult ] K=A
+Which of the following is a cardiac enzyme?
+  A) CK-MB
+  B) CK-BB
+  C) CK-CC
+#11965 [Adult ]
+Which of the following is a characteristic symptom of nephrotic syndrome?
+  A) Hypotension
+  B) Hypertension
+  C) Bradycardia B. Abdominal pain
+#11969 [Adult ]
+Which of the following is a common complication of cardiovascular disease?
+  A) Heart failure
+  B) Appendicitis
+  C) Pneumothorax
+  D) Renal colic

@@ -1,0 +1,238 @@
+#2571 [Nursin]
+Which nursing diagnosis is priority for esophageal atresia?
+  A) Altered nutrition
+  B) Risk for infection
+  C) Impaired skin integrity
+  ~site 1206: A patient is postoperative after abdominal surgery. Which nursing diagnosis is the priority? => Acute pain
+#2574 [Nursin]
+Which nursing intervention is crucial before administering a nasogastric (NG) feed?
+  A) Pull to check the tube is in place.
+  B) Aspirate the content.
+  C) Check the tube for patency.
+  D) Ensure correct placement.
+  ~site 10745: Patient NG feed what to check? => Aspirate the content
+#2577 [Nursin]
+Which nutrient deficiency is most commonly associated with patients following a strict vegetarian (vegan) diet?
+  A) Vitamin B12
+  B) Vitamin C
+  C) Vitamin K
+  D) Vitamin D
+  ~site 11946: Which nutrient deficiency is common in vegetarians? => Vitamin B12
+#2578 [Nursin]
+Which nutrient deficiency is most commonly associated with patients following a strict vegetarian (vegan) diet? A. Vitamin B12
+  A) Vitamin C
+  B) Vitamin A
+  C) Vitamin D
+  ~site 9902: A strict vegetarian patient avoids all animal products. Which vitamin deficiency should the nurse monitor for? => Vitamin B12
+#2585 [Nursin]
+Which of the following is recommended for skin cancer prevention?
+  A) Use moisturizer daily
+  B) Take vitamin supplements
+  C) Wear light colored clothing only
+#2586 [Nursin] K=B
+Which of the following is the article for assessment of sensory?
+  A) Hammar
+  B) Tunnig fork
+  C) Tounge depressor
+#2587 [Nursin]
+Which of the following is the most effective infection control precaution to prevent nosocomial infection? A. Hand washing before and after patient contact
+  A) Wearing gloves and a mask for direct patient care
+  B) Isolation precaution
+  C) Broad-spectrum antibiotics
+  ~site 2286: The single most effective way to prevent hospital-acquired (nosocomial) infections is: => Hand washing before and after patient contact
+#2589 [Nursin] K=A
+Which of the following taking highest priority according to Maslow's hierarchy of needs?
+  A) Set priority
+  B) Safety
+  C) Love and belong 1133- Women come to ER with her husband and the husband demonstrate she not talk or voluntary eat since the son died in accident, what the women need according to Maslow?
+#2591 [Nursin]
+Which of the following would correspond to Intervene in Nursing Process?
+  A) Select design plan
+  B) Report findings
+  C) Implement planned study
+  D) Select a plan analysis Nursing Research Questions Ms. Shimaa Ibrahim
+#2592 [Nursin]
+Which of the following would correspond to the Plan in Nursing Process?
+  A) Select design plan
+  B) Report findings
+  C) Implement planned study
+  D) Change the objectives after implementation
+#2596 [Nursin]
+Which pain assessment tool indicates a high level of evaluation?
+  A) Horn
+  B) Halo
+  C) FLACC
+  D) Wong-Baker
+#2597 [Nursin]
+Which patient is a CONTRAINDICATION for enema administration?
+  A) Gluocoma
+  B) hypertensive
+  C) renal failure
+  D) liver disease
+  ~site 241: Which patient is a contraindicated for enema? => Renal failure.
+#2598 [Nursin]
+Which patient position during an appendectomy allows the surgeon clear access to the appendix?
+  A) Lateral
+  B) Supine
+  C) Trendelenburg
+  D) Semi-Fowler
+  ~site 2355: What is the best position to improve breathing? => Semi-Fowler’s
+#2613 [Nursin]
+Which position is used in tetralogy of Fallot?
+  A) Semi-Fowler’s
+  B) Knee-chest
+  C) Prone
+  D) Supine
+  ~site 2454: What position is used for an infant or child experiencing a hypercyanotic spell (Tet spell) associated with Te => Knee-chest position
+#2621 [Nursin]
+Which statement is a correct NANDA nursing diagnosis?
+  A) Pain as shown
+  B) Anxiety due to exam
+  C) Acute pain as evidenced by facial grimace
+  D) Patient has fever
+#2622 [Nursin]
+Which statement is a correct NANDA nursing diagnosis? The option with “as evidenced by” is correct. 31. A study conducted to capture information at a single point in time is called
+  A) Case-control
+  B) Cohort
+  C) Cross-sectional
+  D) Experimental
+#2623 [Nursin]
+Which statement is a correct NANDA nursing diagnosis? A. The option with "as evidenced by" is correct.
+  A) Case-control
+  B) Experimental C. Cross-sectional
+  C) Longitudinal
+#2624 [Nursin]
+Which statement is a correct NANDA nursing diagnosis? A. The option with "as evidenced by" is correct.
+  A) Case-control
+  B) Cohort C. Cross-sectional
+  C) Experimental
+  ~site 22479: A researcher collects data from a group of participants at a single point in time. What type of study is this? => Cross-sectional study
+#2627 [Nursin]
+Which step of the nursing process involves setting measurable goals?
+  A) Assessment
+  B) Diagnosis
+  C) Planning
+  D) Evaluation
+  ~site 1960: Nursing process – first step => Assessment
+#2629 [Nursin]
+Which strategy is most effective in reducing tuberculosis in Saudi Arabia?
+  A) Early screening only
+  B) Isolation of patients
+  C) BCG vaccination
+  D) Antibiotic prophylaxis
+  ~site 6639: Which strategy is most effective in reducing TB transmission in the community? => Early isolation of cases
+#2633 [Nursin] K=C DIS
+Which task must be performed by the registered nurse (RN)?
+  A) Feeding patient
+  B) Taking vital signs
+  C) Patient assessment
+  D) Bed making
+#2654 [Nursin]
+While attempting to get out of the bed a patient accidentally disconnects the chest tube from the pleuravac drainage system. Which of the following actions should the nurse take first?
+  A) Insert the end of the chest tube in a container of sterile water/solution
+  B) Raise the end chest tube above the level of insertion
+  C) Clamp the chest tube near pleuravac
+  D) Apply pressure dressing to insertion site
+  ~site 563: While getting out of bed, a patient accidentally disconnects the chest tube from drainage system. What should  => Insert end of chest tube in sterile water
+#2655 [Nursin]
+While changing a dressing for a pressure ulcer, the nurse forgot to wear a mask. What should she do?
+  A) Remove all materials and get new equipment
+  B) Wear a mask and continue dressing
+  C) Continue without a mask
+#2657 [Nursin]
+While changing the tracheostomy tape, the nurse hears crackles over the patient’s lungs. What is the most appropriate action?
+  A) Turn off the suction
+  B) Lower the head of the bed
+  C) Prepare the aspiration (suction) tray 1582. Which vaccines are routinely given at 4 months of age? A. MMR, Varicella, Hepatitis A B. DTaP, IPV, Hib, PCV, Rotavirus
+#2660 [Nursin]
+While performing an assessment, a patient suddenly becomes anxious. What is the nurse’s best action?
+  A) Continue the assessment quickly
+  B) Leave the patient alone
+  C) Stay with the patient and provide reassurance
+  D) Call security immediately
+#2665 [Nursin] K=C
+Why are Diuretics typically administered in the morning?
+  A) To promote sleep
+  B) To eliminate uids accumulated overnight
+  C) To prevent nocturia [284] Q : During which phase of the nursing process does the nurse determine whether a medication has achieved the desired e ect? A) Assessment
+#2667 [Nursin]
+Why is an N95 mask used?
+  A) For droplet precautions
+  B) For airborne precautions
+  C) For contact precautions
+  D) For standard precautions
+  ~site 1867: Image of N95 mask - when is it used? => Airborne precautions
+#2673 [Nursin]
+Wound Care A surgeon contaminates a pair of gloves during a dressing change. What should the nurse do?
+  A) Continue the procedure B. Change gloves and provide a new sterile pair
+  B) Ignore and finish quickly
+  C) Disinfect gloves with alcohol
+  ~site 2191: Surgeon contaminates gloves during dressing change—nurse should: => Change gloves and provide new sterile pair
+#2674 [Nursin]
+Wound Care The nurse is removing abdominal sutures and the patient suddenly sneezes, causing the wound to open. What should the nurse do? A. Cover the wound with sterile gauze
+  A) Apply adhesive tape
+  B) Re-suture the wound
+  C) Apply pressure
+#2679 [Nursin]
+alotand he has loss of appetite, very thin . The patient also don't sleep. What is the most appropriate nursing diagnosis?
+  A) High risk for suicide
+  B) High risk for injury
+  C) Nutritional disturbance
+  D) Alter sleep pattern
+  ~site 12409: A patient with bipolar mania is hyperactive, constantly moving and talking, has lost appetite, is very thin an => High risk for injury
+#2680 [Nursin] K=A
+an infection control hospital, a study is being conducted on hospital-acquired infections, and they took the ile of patients who with an infection. What is this step called? / OR What type of report is this?
+  A) Evaporation
+  B) Reporting
+  C) Selecting Hospital-acquired infections ‫ﺑـ‬ ‫أﺻﻴﺒﻮا‬ ‫اﻟﻠﻲ‬ ‫اﻟﻤﺮﺿﻰ‬ ‫ﻣﻠﻔﺎت‬ ‫ﻓﻘﻂ‬ ‫ﻳﺒﻐﻮن‬ ‫واﻟﺒﺎﺣﺜﻴﻦ‬ ،‫اﻟﻤﻠﻔﺎت‬ ‫آﻻف‬ ‫ﻓﻴﻪ‬ ‫🔸اﻟﻤﺴﺘﺸﻔﻰ‬ :Sorting ‫ﺗﺴﻤﻰ‬ ‫ﺳﻮوﻫﺎ‬ ‫اﻟﻠﻲ‬ ‫اﻟﻌﻤﻠﻴﺔ‬ .(‫اﻟﻤﺴﺘﺸﻔﻰ‬ ‫ﻣﻦ‬ ‫ﻣﻜﺘﺴﺒﺔ‬ ‫)ﻋﺪوى‬
+  ~site 22588: In an infection control hospital study on hospital-acquired infections, researchers select patient files of th => Selecting
+#2684 [Nursin]
+bowel sounds. Which of the following interventions is most appropriate?
+  A) Encourage ambulation
+  B) Provide liquid diet as tolerated
+  C) Administer hemolytic enema
+  D) Check surgical site for signs of infection
+#2689 [Nursin]
+classic sign of Irritable Bowel Syndrome (IBS), which is often considered alongside inflammatory bowel diseases like Crohn's. The options provided make Crohn's disease the most plausible answer. 13. A patient presents with hyperthyroidism symptoms and weight loss. What is the most likely diagnosis?
+  A) Hashimoto's disease B. Graves' disease
+  B) Addison's disease
+  C) Cushing's disease
+#2706 [Nursin]
+further clot formation with aspirin. 18. Patient Positioning A patient with a spinal cord injury is suspected of having autonomic dysreflexia. What intervention should the nurse avoid?
+  A) Checking for a full bladder
+  B) Removing tight clothing C. Avoiding a quiet environment
+  C) Elevating the head of the bed
+#2709 [Nursin]
+health care provider on call. May I ask what has been bothering you about this department's pages" 51. The Elderly patient, 80 years old, underwent a nurse assessment of activities to measure their ability to perform self-care tasks such as bathing and eating. What type of assessment is the nurse conducting?
+  A) Psychosocial
+  B) Economic
+  C) Functional
+  D) Psychological
+  ~site 1787: An 80-year-old is assessed for the ability to perform self-care such as bathing and eating. What type of asses => Functional
+#2715 [Nursin]
+inability to move independently 256 1157- Intrauterine growth curves were used to classify a 32-week-old preterm new-born. Birth weight and gestational age shows the infant's growth rate falls below the 10th percentile. What is the priority nursing diagnosis for a new-born with small for gestational age?
+  A) Risk for injury related to impaired gluconeogenesis
+  B) Risk for impaired gas exchange related to meconium aspiration
+  C) Risk for ineffective thermoregulation related to lack of subcutaneous fat ✓
+  D) Risk for altered nutrition less than body requirement related to increased metabolic needs
+#2727 [Nursin]
+levels of blood acids called ketones due to a lack of insulin and high blood glucose (hyperglycemia). 73. Best position for a patient after hemorrhoidectomy?
+  A) Supine
+  B) Lithotomy C. Prone
+  C) Trendelenburg
+#2729 [Nursin]
+medication to patient but still no documentation yet. What should the nurse do to prevent any error result from delayed documentation?
+  A) Document at the end of the shift
+  B) Write note that drug done and the dose
+  C) Don't go to emergency situation until you finish documentation
+#2734 [Nursin] K=C
+nasogastric tube for patient. What is the purpose for Nasogastric tube For this patient?
+  A) obstruction
+  B) enteral feeding
+  C) decompression
+#2743 [Nursin]
+patient with ulcerative colitis has a physician's order to receive 300 mL of feeding through a nasogastric tube (NGT). Which nursing intervention is most appropriate?
+  A) Warm the feeding solution before administration.
+  B) Administer the feeding every 15 minutes.
+  C) Administer the feeding slowly according to the prescribed rate.
+  D) Place the patient in a supine position during feeding.

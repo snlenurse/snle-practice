@@ -1,0 +1,249 @@
+#3352 [Nursin]
+Nurse manger pullout nurse from medical ward to CCU which PT should be assigned to this nurse
+  A) patient just transferred from cardiac catheterization
+  B) Patient just received with unstable angina on heparin infusion
+  C) Patient need discharge education about coronary stenting
+  D) Patient on lasix iv have acute left ventricular failure
+  ~site 21955: Nurse manager pulls (floats) a nurse from medical ward to CCU. Which of the following patients should be assig => Patient just received with unstable angina on hepa
+#3353 [Nursin]
+Patient 4 years, order doctor medication 10 mg/kg/day, available 125 mg/5 ml, body weight 15 kg. How many ml/day should be given?
+  A) 2 QID
+  B) 3 BID
+  C) 5 OD
+  D) 6 PRN Emergency & Medical-Surgical 13. 5 minutes after blood transfusion patient developed fever. What is the first action? • A) Obtain vital signs • B) Inform physician
+  ~site 5133: A 4-year-old patient weighing 15 kg is ordered a medication 10 mg/kg/day. Available: 125 mg/5 mL. How many mL  => 3 bid
+#3356 [Nursin]
+Patient in ICU after accident: opens eyes to voice, localizes pain, confused speech. What is the GCS?
+  A) 6
+  B) 9
+  C) 10
+  D) 15 Medication dosage
+  ~site 7152: A patient opens eyes spontaneously, localizes pain, and is confused. What is the GCS? => 13
+#3358 [Nursin] K=A DIS
+Patient on heparin shows which warning sign?
+  A) Korotko sounds
+  B) Polyuria
+  C) Fever
+  D) Hypertension [404] Q : A pre-operative patient scheduled for hip replacement uses an external pneumatic compression device to help with: A. Decrease breath sounds
+#3359 [Nursin]
+Patient receiving warfarin. Lab to monitor
+  A) aPTT
+  B) INR
+  C) Hemoglobin
+  D) Platelet count
+  ~site 3295: A patient is receiving warfarin therapy. Which laboratory value should the nurse monitor? => INR
+#3360 [Nursin] K=D DIS
+Patient with HIV. The nurse reassurance the patient about immunity the body will be antidote against the diseases. How many during week the body do antibody?
+  A) 6 weeks
+  B) 12 weeks Chat
+  C) 18 weeks
+  D) She continues cleaning and then reports
+#3361 [Nursin]
+Patient with Mitral valve prolapsed. The doctor ordered prolonged antibiotics. Why give prophylaxis antibiotics to patient? A. Prevent endocarditic B. Prevent infection
+  A) Tinnitus
+  B) Visual changes
+  C) Something in the GIT
+#3362 [Nursin]
+Patient with decrease Glomerular filtration rate (GFR) and small kidney size 8cm, creatinine 8.5 mg/dl. What is the appropriate treatment? 1-nephrotomy 2-nephroctomy 3-heamodialysis
+  A) Creatinine
+  B) BUN
+  C) Urea
+  D) Urine gravity
+#3363 [Nursin]
+Patient with meningitis after treatment with effective MCV4. Which of the following confirm that was effective ?
+  A) CBC
+  B) Negative brudzinskis signs 1093. Which of the following medication types is given rectal ? A. Tablet B. Capsule
+  C) Injection
+  D) Suppository
+#3364 [Nursin]
+Patient with type 1 diabetes has tremors, sweating, and confusion. Most likely blood glucose level?
+  A) 50 mg/dL (2.8 mmol/L)
+  B) 120 mg/dL (6.7 mmol/L)
+  C) 180 mg/dL (10.0 mmol/L)
+  D) 250 mg/dL (13.9 mmol/L)
+#3365 [Nursin]
+Physician orders: Analgesic 2 g every 6 hours. Available: 500 mg/tablet. How many grams per day?
+  A) 8 g/day
+  B) 6 g/day
+  C) 10 g/day
+#3366 [Nursin] K=A
+Preoperative patient scheduled for surgery. Before 4 hours of operation. Which of the following if done will risk for complications?
+  A) heparin
+  B) oral beta blocker
+  C) analgesic I. V
+#3367 [Nursin] K=A DIS
+Sequence of sounds during BP measurement
+  A) "It is common for critically clients to develop type diabetes. We give insulin to keep
+  B) Braxton-Hicks contractions
+  C) Reynolds numbers
+  D) Arrhythmia [566] Q : Patient with chest pain – first medication: A. Nitroglycerin B. Morphine C. Oxygen [570] Q : MI – first sign within 12 hours: A. ECG – Inverted T-waves
+#3376 [Nursin]
+The nurse finds narcotics missing from the medication cart. The first action is
+  A) Document and ignore
+  B) Report to nurse supervisor immediately
+  C) Call pharmacy
+  D) Count medication alone Weber test
+#3377 [Nursin]
+The nurse is assessing a young-adult pregnant client with no allergies who has tested positive for gonorrhea. Which of the following medications should the nurse expect to be part of the treatment plan?
+  A) Tetracycline
+  B) Ciprofloxacin
+  C) Azithromycin
+  D) Ceftriaxone
+#3381 [Nursin]
+The physician writes the following order. Vancomycine 500mg intravenous injection. The infusion is to be mixed with 200 ml of 0.9% normal saline and administered through a central. The nurse order the medication from the pharmacy. Which reviewing the chart, the nurse notes the patient has a penicillin allergy.
+  A) Withhold the medication and notify the physician
+  B) Suggest an additional order for antihistamine
+  C) Dilute in 500 ml prior to administration
+  D) Administer the medication as ordered
+#3383 [Nursin]
+To prevent recurrence of Rheumatic fever, the nurse should
+  A) Give corticosteroids
+  B) Long-term antibiotics (Penicillin injection)
+  C) Blood transfusion
+  D) Analgesics ECG & Emergency
+#3384 [Nursin]
+Tocolytic agents are drugs designed to inhibit contractions of myometrial smooth muscle cells. Such an effect has been demonstrated in vitro or in vivo for several pharmacological agents, i 1511. Woman has experienced recurrent vaginal infection and she is asking the nurse how to prevent the infection. What is the response if she say the nurse expect she need further instructions and consider alter preventive measures that kill good bacteria?
+  A) Wear cotton untiat underwear
+  B) Wipes front to back each toilet
+  C) Wear condom to prevent infection
+  D) Avoid douch and perfume spray D. Withhold medication and inform medical office
+#3385 [Nursin]
+Treatment of nephritic syndrome is corticosteroids 109. Isoniazid for TB side effect numbness , hepatitis symptoms , stomach upset ,rashes 110. A 66 year old woman with a history of unstable angina and hypertension present to the emergency department with a dull chess pain that she describes as similar to heartburn. The pain radiates down the left arm. She had taken sublingual nitro-glycerine tablets with any relief any electrocardiograph is perform and shows elevated S T segments. Which medication is most likely to given to dissolve the thrombus?
+  A) Heparin
+  B) Warfarin
+  C) Streptokinase
+  D) Aspirin
+  ~site 5073: A patient presents with chest pain, and an electrocardiogram shows elevated ST segments. Which medication is m => Streptokinase
+#3386 [Nursin] K=C DIS
+Warfarin interacts with
+  A) Calcium
+  B) Aspirin
+  C) Vitamin K
+  D) Iron
+#3388 [Nursin] K=C DIS
+What is a common side effect of BCG vaccine?
+  A) High fever
+  B) Severe rash
+  C) Small scar at injection site
+  D) Paralysis
+  ~site 14940: What is a common side effect of BCG vaccination? => A small papule that ulcerates and heals with a sca
+#3393 [Nursin] K=A
+What is the meaning of Black box alarming for severe medication reactions ?
+  A) Bed rest
+  B) Interpreting
+  C) Critique
+#3396 [Nursin]
+What is the primary side effect of Furosemide?
+  A) Hyperkalemia
+  B) Hypokalemia
+  C) Hypernatremia
+  D) Hypoglycemia
+  ~site 4045: A patient receiving furosemide reports muscle weakness. What is most likely cause? => Hypokalemia
+#3398 [Nursin]
+What is the proper procedure for opening a glass medication ampule?
+  A) Snap the neck of the ampule using a bare thumb.
+  B) Wrap the ampule neck with a paper towel and snap it towards the body.
+  C) Wrap the ampule neck with a gauze pad and snap it away from the body.
+  D) Use a knife or scissors to cut the top off.
+#3399 [Nursin] K=B DIS
+What is the treatment for MRSA (Methicillin -resistant Staphylococcus aureus)?
+  A) Regular penicillin
+  B) Vancomycin or other resistant -organism antibiotics
+  C) Aspirin
+  D) No treatment needed
+  ~site 1902: MRSA (Methicillin-Resistant Staphylococcus Aureus) infection control - type of isolation: => Contact precautions
+#3400 [Nursin] K=A DIS
+What medication for DVT?
+  A) Warfarin
+  B) Aspirin
+  C) Heparin only
+  D) Clopidogrel
+#3401 [Nursin]
+What medication is typically given to a patient with hyperthyroidism?
+  A) Levothyroxine
+  B) Methimazole
+  C) Insulin
+  D) Prednisone
+  ~site 18498: What is the initial treatment for pediatric hyperthyroidism? => Methimazole
+#3402 [Nursin] K=B DIS
+Which drug is associated with extrapyramidal symptoms such as muscle cramps and upward eye deviation?
+  A) Clozapine
+  B) Phenytoin
+  C) Levodopa
+  D) Haloperidol
+#3408 [Nursin]
+Which of the following is the appropriate nursing advice to mother complaining of epigastric burning sensation and do use of drugs?
+  A) Chewing gums
+  B) Increase fluids at bedtime
+  C) Drink orange juice on getting up
+  D) Eat small meals every 2 to 3 hours
+#3409 [Nursin] K=C DIS
+Which of the following medications should the nurse give first?
+  A) Vancomycin 200 mg TID
+  B) Cefazolin 250 IV BID
+  C) Furosemide 40 gm STAT
+  D) Paracetamol 500 PRN
+  ~site 3432: The nurse receives the following medication orders. Which one should the nurse give first? => Furosemide 40 mg STAT
+#3410 [Nursin] K=A DIS
+Which of the following patients is a candidate for a hypotonic solution?
+  A) Patient with angina
+  B) Patient with hypotension
+  C) Patient with diabetic ketoacidosis
+  D) Patient scheduled for routine lab tests [306] Q : A patient is receiving anticoagulant therapy (Warfarin or Heparin). Which vital sign should the nurse monitor most closely?
+  ~site 5472: A patient is receiving anticoagulant therapy. Which vital sign should the nurse monitor most closely for early => Blood pressure
+#3411 [Nursin]
+Which of the following statement by the nurse about the clomid as an ovulation inducing drug?
+  A) Given for the first 15 days in each cycle
+  B) Maximum dose is 50 mg daily for a month
+  C) It increases the risk of birth defects
+  D) It increase the risk of multiple pregnancies
+#3412 [Nursin]
+Which of the following statement by the nurse describes the effect of clomid an ovulation inducing drug?
+  A) Given for the first 15 days in each cycle
+  B) Maximum dose is 50mg daily for a month
+  C) Increase the risk of birth defects
+  D) It increases the risk of multiple pregnancy
+#3413 [Nursin]
+Which of the following tests measures the total quantity of prothrombin in the blood and monitors the effectiveness of warfarin sodium (Coumarin) Therapy and prolonged deficiencies in the extrinsic factor?
+  A) Thrombin time
+  B) Prothrombin time
+  C) Partial prothrombin time
+  D) Activated partial prothrombin time
+#3414 [Nursin] K=C DIS
+Which side effect is common with captopril?
+  A) Hyperglycemia
+  B) Tachycardia
+  C) Postural hypotension
+  D) Bradycardia
+  ~site 5037: Which of the following is a possible side effect of Captopril? => Orthostatic hypotension
+#3416 [Nursin]
+Which type of insulin can never be mixed with another types?
+  A) Rapid acting
+  B) Long acting
+  C) Intermediate
+  D) Regular
+#3427 [Nursin] K=A
+(123) what is drug that prevent recurrence of rheumatic fever?
+  A) Upward
+  B) Corticosteroids
+  C) Salicylate (124) The community midwife has just finished an educational session with a group of women regarding maternal health and annual gynecological examination along with mammogram and Pap
+  ~site 14170: The community midwife has just finished an educational session with a group of women regarding maternal health => Early detection of related issues.
+#3433 [Nursin]
+1/10/2025 1. A woman has arthritis, took OTC medication 8 times a day, and developed ringing in the ear (ototoxicity).
+  A) Ibuprofen
+  B) Acetaminophen
+  C) Naproxen
+  D) Diclofenac
+#3434 [Nursin]
+133 A patient is diagnosed with measles. Which medication is most appropriate to manage this condition?
+  A) Antipyretic
+  B) Oral antibiotics
+  C) IV antibiotics
+  D) Fluids
+  E) Vitamin A
+#3435 [Nursin]
+134 A patient with measles asks which medication can be safely used without restriction. Which medication is appropriate?
+  A) Ibuprofen
+  B) Acetaminophen
+  C) Aspirin
+  D) Paracetamol

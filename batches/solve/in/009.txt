@@ -1,0 +1,250 @@
+#1057 [Nursin]
+A patient follows a strict vegetarian diet and avoids red meat. Which deficiency is the patient at highest risk for based on available options?
+  A) Vitamin D
+  B) Vitamin C
+  C) Folic acid
+  D) Riboflavin
+  ~site 9938: A vegetarian patient does not consume red meat. Which deficiency is most likely? => Iron
+#1060 [Nursin]
+A patient had CABG surgery and an ECG is shown. It is the first hour post-op. What should the nurse do first?
+  A) Place the patient in 40° semi-Fowler position
+  B) Monitor apical and peripheral pulses
+  C) Administer pain medication
+  D) Encourage ambulation
+#1068 [Nursin]
+A patient has MRSA infection. What isolation is required?
+  A) Airborne
+  B) Droplet
+  C) Contact
+  D) Standard only
+  ~site 1259: A patient presents with fever, cough, and hemoptysis. What isolation is required? => Airborne
+#1083 [Nursin]
+A patient has a fracture in his right leg and now uses crutches. What could cause him problems when using them?
+  A) Biceps muscle weakness
+  B) Shoulder weakness
+  C) Wrist weakness
+  ~site 2024: Patient with right leg fracture using crutches. What may cause problems? => Forearm weakness
+#1100 [Nursin]
+A patient has been vomiting seven times per day. On assessment, the nurse notes sunken eyes and delayed skin turgor. Which level of dehydration does this indicate?
+  A) No dehydration
+  B) Some dehydration
+  C) Severe dehydration
+  D) Moderate dehydration
+  ~site 10827: Patient vomiting 7 times per day with sunken eyes and skin turgor that doesn’t return when pinched. What is th => Severe dehydration
+#1125 [Nursin]
+A patient has undergone cardiac catheterization. What is the appropriate position for this patient immediately post-procedure?
+  A) High Fowler position
+  B) Trendelenburg position
+  C) Semi-Fowler position
+  ~site 2303: Transfer patient has NGT, What is the appropriate position with him? => Semi fowler position
+#1139 [Nursin]
+A patient is admitted with a chief complaint of severe dizziness and lightheadedness (orthostatic hypotension) during assessment. The nurse's priority action is to
+  A) Obtain a full set of vital signs and call the doctor.
+  B) Assist the patient to a sitting or lying position and raise the side rails.
+  C) Encourage the patient to ambulate slowly to the chair.
+  D) Administer a prescribed PRN dose of IV fluid.
+#1154 [Nursin]
+A patient is bedridden and not allowed to ambulate. Which method is most appropriate for measuring the patient’s weight?
+  A) No weight measurement
+  B) Sitting scale
+  C) Hoist scale
+  D) Standing scale
+  ~site 8386: The patient is bedridden and not allowed to walk. How can the nurse accurately measure the patient's weight? => Use a bed scale (or hoist scale).
+#1155 [Nursin]
+A patient is being discharged after appendectomy. What should the nurse monitor before discharge?
+  A) Vital signs
+  B) Pain level
+  C) Bowel sounds
+#1164 [Nursin]
+A patient is coughing up bloody sputum (Hemoptysis). Which type of isolation is the most appropriate until the cause is determined?
+  A) Contact precautions
+  B) Droplet precautions
+  C) Airborne precautions
+  D) Standard precautions only
+  ~site 1475: A patient with tuberculosis requires which type of isolation precautions? => Airborne precautions
+#1197 [Nursin]
+A patient is on Continuous Positive Airway Pressure (CPAP) via a mechanical ventilator. What is the most appropriate position for this patient to promote gas exchange and prevent complications?
+  A) Flat (Supine) position.
+  B) Semi-Fowler's position.
+  C) Trendelenburg position.
+  D) Prone position.
+  ~site 2303: Transfer patient has NGT, What is the appropriate position with him? => Semi fowler position
+#1203 [Nursin]
+A patient is post liver transplantation. Which diet is most appropriate during recovery?
+  A) Low protein, low carbohydrate
+  B) Low protein, high carbohydrate
+  C) High protein, high carbohydrate
+  D) High fat, low carbohydrate
+  ~site 2534: Which diet is appropriate for a patient with nephritic syndrome? => Normal protein, low sodium
+#1216 [Nursin]
+A patient is receiving nasogastric tube feeding. Why should feeding be started gradually?
+  A) To prevent hypoglycemia
+  B) To prevent hyperglycemia
+  C) To prevent vomiting
+  D) To prevent diarrhea
+  ~site 8212: TPN should be started gradually to prevent: => Hyperglycemia
+#1223 [Nursin]
+A patient is scheduled for an endoscopy. Which position is most appropriate?
+  A) Supine
+  B) Right lateral
+  C) Left lateral
+  D) Prone
+  ~site 1220: A patient is scheduled for a liver biopsy. What is the correct position during the procedure? => Supine
+#1239 [Nursin]
+A patient on mechanical ventilation requires pain assessment. Which tool is most appropriate?
+  A) Numeric scale
+  B) FLACC scale
+  C) Bar scale 197.4 Magnesium sulfate during pregnancy is primarily administered to prevent: A. Convulsions B. Hypertension 197.5 A child with nephrotic syndrome presents with proteinuria. Which of the following
+#1243 [Nursin]
+A patient presents to the ER with chest pain but no evidence of myocardial infarction. What is the appropriate nursing diagnosis?
+  A) Anxiety
+  B) Acute pain
+  C) Decreased cardiac output
+  D) Activity intolerance
+  ~site 1599: An ECG shows ST-segment elevation. What is the priority nursing diagnosis? => Ineffective tissue perfusion
+#1251 [Nursin]
+A patient presents with chest pain, but no MI is found. What is the most appropriate nursing diagnosis?
+  A) Anxiety
+  B) Ineffective coping
+  C) Acute pain
+  D) Risk for cardiac arrest
+  ~site 1015: A patient arrives at the emergency department with chest pain, and MI is being ruled out. What is the most app => Acute pain
+#1252 [Nursin]
+A patient presents with chest pain, but no myocardial infarction (MI) is found. What is the most appropriate nursing diagnosis?
+  A) Anxiety
+  B) Ineffective coping C. Acute pain
+  C) Risk for cardiac arrest
+#1253 [Nursin]
+A patient presents with chronic cough, night sweats, fever, and weight loss. The nurse suspects pulmonary tuberculosis. Which isolation precaution should be implemented?
+  A) Droplet precautions
+  B) Contact precautions
+  C) Airborne precautions
+  D) Standard precautions only
+  ~site 202: A child is diagnosed with measles. Which type of isolation precautions should be implemented? => Airborne precautions
+#1254 [Nursin]
+A patient presents with constipation and impaired stool passage. What type of nursing diagnosis applies?
+  A) Constipation related to decreased motility
+  B) Risk for infection
+  C) Acute pain
+  D) Knowledge deficit
+#1260 [Nursin]
+A patient presents with leg edema and pitting on pressure. Which dietary intervention is recommended?
+  A) Increase protein
+  B) Restrict fluid
+  C) High sodium diet
+  D) High carbohydrate diet
+  ~site 2004: Patient with Addison’s disease — nursing care includes: => High sodium diet
+#1264 [Nursin] K=B
+A patient presents with symptoms of tuberculosis. What is the most likely diagnosis?
+  A) Pneumonia
+  B) TB
+  C) COPD exacerbation
+#1268 [Nursin]
+A patient receiving TPN requires assessment. What should the nurse assess?
+  A) Monitor blood glucose levels
+  B) Check for signs of infection
+  C) Monitor electrolytes and fluid balance
+#1270 [Nursin]
+A patient receiving an enema complains of cramps. What should the nurse do?
+  A) Massage the abdomen
+  B) Lower the enema container
+  C) Raise head of bed
+  D) Increase the rate
+  ~site 1269: A patient receiving an enema complains of abdominal pain. What should the nurse do? => Lower the enema level
+#1272 [Nursin]
+A patient refuses to ambulate after hip replacement surgery due to pain. What should the nurse do?
+  A) Document patient refusal
+  B) Notify the physician
+  C) Force ambulation
+  ~site 1508: A postoperative patient on day 1 refuses to ambulate. What is the best action? => Document refusal
+#1274 [Nursin]
+A patient reports dizziness and headache after a fall, and the assessment shows one leg is shorter than the other. This finding is highly suggestive of
+  A) Fractured femur
+  B) Sprained ankle
+  C) Hip dislocation
+  D) Sciatica
+#1275 [Nursin]
+A patient reports hearing voices telling him to kill himself. The patient appears withdrawn and distressed. What is the most appropriate nursing diagnosis?
+  A) Risk for infection
+  B) Risk for violence toward self related to auditory hallucinations
+  C) Social isolation
+  D) Ineffective coping
+#1277 [Nursin]
+A patient reports voices telling him to kill himself. What is the priority nursing diagnosis?
+  A) Anxiety
+  B) Risk for self-harm
+  C) Depression
+  D) Confusion
+#1279 [Nursin]
+A patient requires positioning before a craniotomy. Which position is most appropriate?
+  A) Supine flat
+  B) Prone
+  C) Head elevated with neutral alignment
+  D) Trendelenburg
+#1280 [Nursin]
+A patient requires respiratory isolation (RCV). Which type is appropriate?
+  A) Contact
+  B) Droplet
+  C) Airborne
+  D) Protective
+  ~site 1442: A patient with meningitis requires isolation precautions. What type is required? => Droplet
+#1284 [Nursin]
+A patient returns from appendectomy surgery. What is the most appropriate initial position for this patient?
+  A) Trendelenburg position
+  B) Left lateral position
+  C) Prone position
+  ~site 2603: Which position helps relieve discomfort in a pregnant woman? => Left lateral position
+#1287 [Nursin]
+A patient rotates their right leg during assessment. What test is this?
+  A) Ortolani
+  B) Barlow
+  C) Trendelenburg
+  D) ROM assessment
+#1308 [Nursin]
+A patient who was immobilized in skeletal traction for six weeks develops urinary incontinence after the urinary catheter is discontinued. What is the most appropriate intervention?
+  A) Scheduled toileting B. Bladder retraining
+  B) Promoted voiding
+  C) Behavioral training
+#1310 [Nursin]
+A patient with COPD assumes a tripod position. What is the primary benefit?
+  A) Improve gas exchange and ventilation
+  B) Change breathing pattern only
+  C) Reduce anxiety
+  D) Decrease oxygen demand
+#1313 [Nursin] K=C
+A patient with COPD has been admitted to the hospital, and he complains of difficulty breathing and states, "I need more oxygen." The nurse should keep the oxygen saturation at
+  A) 90% and above
+  B) 92% and above
+  C) 88% to 92%
+  ~site 2693: A patient with COPD is admitted with difficulty breathing and says, "I need more oxygen." The nurse should kee => 88% to 92%
+#1315 [Nursin]
+A patient with COPD has shortness of breath. What is a key nursing intervention?
+  A) Administer oxygen as ordered
+  B) Encourage bed rest only
+  C) Restrict fluids
+  D) Administer sedatives A. Administer oxygen as ordered
+  ~site 5783: A patient with pneumonia is experiencing shortness of breath. What is the most appropriate nursing interventio => Administer oxygen as prescribed
+#1316 [Nursin]
+A patient with COPD is admitted to the hospital. How can the nurse best position the patient to improve gas exchange
+  A) Sitting up at the bedside in a chair and leaning slightly forward
+  B) Resting in bed with the head elevated to 45 to 60 degrees
+  C) In the Trendelenburg's position with several pillows behind the head
+  D) Resting in bed in a high-Fowler's position with the knees flexed
+#1319 [Nursin]
+A patient with COPD is experiencing significant shortness of breath. The most appropriate position for this patient is
+  A) Supine with one pillow
+  B) Low Fowler's position
+  C) Semi-Fowler's position
+  D) High Fowler's position
+  ~site 2390: What is the most comfortable position for a patient after appendectomy? => Low Fowler’s position
+#1320 [Nursin]
+A patient with COPD is found to have an oxygen saturation of 84%. What is the most appropriate initial nursing intervention?
+  A) Administer oxygen via a non-rebreather mask at 10-15 L/min
+  B) Encourage the patient to breathe deeply :‫تلقرام‬ ‫قناتنا‬ C. Administer oxygen via nasal cannula at 2 L/min
+  C) Prepare the patient for intubation
+  ~site 1314: A patient with COPD has oxygen saturation of 84%. What is the priority nursing intervention? => Administer 2 L oxygen via nasal cannula
+#1322 [Nursin] K=C
+A patient with COVID -19 in isolation keeps saying “How long until I die?”. What is the best nurse response?
+  A) Do not worry, you won’t die
+  B) Ignore the comment
+  C) Ask the patient to explain his feelings D. Leave the room

@@ -1,0 +1,241 @@
+#20689 [Matern]
+A child presents with “red jelly-like stool,” and the physician suspects intussusception. What is the most appropriate diagnostic and therapeutic tool?
+  A) Plain abdominal X-ray
+  B) Ultrasonography
+  C) MRI scan
+  D) CT scan only
+#20700 [Matern]
+A child suffers a rib fracture after trauma. What is the priority nursing intervention?
+  A) Immobilize limbs
+  B) Pain management and monitoring
+  C) Immediate surgery
+  D) Strict bed rest
+#20704 [Matern]
+A child undergoes cleft palate repair surgery. What is the most important advice to give the parents?
+  A) Bathing techniques
+  B) Activity restrictions
+  C) Pain management
+#20705 [Matern]
+A child undergoes myringoplasty for recurrent otitis media. What is the primary purpose?
+  A) Remove cerumen
+  B) Drain fluid from ear
+  C) Treat hearing loss only
+  D) Administer antibiotics
+#20709 [Matern]
+A child underwent leg fracture surgery. How is the length measured?
+  A) Heel to knee
+  B) Knee to thigh
+  C) Hip to ankle
+  D) Heel to hip
+#20724 [Matern]
+A child with Hirschsprung disease underwent surgery. When is the first flatus expected?
+  A) 24 hours
+  B) 48 hours
+  C) 72 hours
+  D) 96 hours
+  ~site 15085: A Rh-negative woman undergoes a spontaneous abortion at 8 weeks. The nurse prepares to administer Rhogam. With => 72 hours
+#20725 [Matern]
+A child with TOF, surgery not scheduled yet. What should the nurse do?
+  A) Knee-chest position
+  B) Insert NGT
+  C) Oxygen
+  D) Restrict fluids
+#20730 [Matern]
+A child with a cleft palate — which feeding method is appropriate?
+  A) Breastfeeding
+  B) Liquids and soup
+  C) Standard formula
+#20733 [Matern]
+A child with a history of intussusception and intestinal obstruction now presents with abdominal distention, severe pain on palpation, and absent bowel sounds. Which finding is most indicative of recurrent intestinal obstruction?
+  A) Constipation
+  B) Currant jelly–like stools
+  C) Weight loss
+  D) Nausea
+#20734 [Matern]
+A child with a leg cast has no distal pulse. What should the nurse do first?
+  A) Elevate the leg
+  B) Notify the physician immediately
+  C) Apply warm compress
+  D) Reposition the cast
+#20735 [Matern]
+A child with a long cast comes to the clinic. What should the nurse assess first?
+  A) Check pulse in the hands
+  B) Check nail color of the left hand
+  C) Wear sterile gloves (Dominant correct answer expected: pulse or neurovascular check)
+#20736 [Matern]
+A child with chickenpox should remain in isolation until
+  A) Fever subsides
+  B) First lesions appear
+  C) Child feels better A. Shunt malfunction A. Avoid prone positioning A. All lesions are dry and crusted
+  ~site 1692: Chickenpox isolation precautions should continue until: => All lesions are dry and crusted
+#20740 [Matern] K=C
+A child with cleft lip is being fed. Which type of feeding is recommended?
+  A) Breastfeeding only
+  B) Formula only
+  C) Combination of breastfeeding and formula
+#20761 [Matern]
+A child with pyloric stenosis, what is the best feeding method?
+  A) Breastfeeding
+  B) IV (Intravenous)
+  C) Oral formula feeding
+#20764 [Matern]
+A child with suspected intussusception. What is the appropriate intervention?
+  A) IV antibiotics
+  B) Barium enema
+  C) Oral rehydration
+  D) Abdominal binder
+#20793 [Matern]
+A nurse is assessing a child (infant) with pyloric stenosis. What is likely to be observed?
+  A) Projectile vomiting
+  B) Diarrhea
+  C) Constipation
+  D) Fever
+  ~site 20469: Pyloric stenosis symptom? => Projectile vomiting
+#20799 [Matern]
+A nurse is caring for an infant after pyloromyotomy for pyloric stenosis. What is the priority postoperative intervention?
+  A) Keep NPO for 48 hours
+  B) Start small frequent feeds as tolerated
+  C) Position prone
+  D) Restrict fluids
+#20800 [Matern]
+A nurse is caring for an infant diagnosed with pyloric stenosis who is scheduled for a diagnostic procedure to confirm the condition prior to surgery. Which procedure is most commonly used for diagnosis?
+  A) Upper GI series (barium swallow)
+  B) Endoscopy
+  C) CT scan
+  D) MRI
+#20801 [Matern]
+A nurse is caring for an infant with tracheoesophageal fistula. What is a classic manifestation?
+  A) Continuous crying and milk coming from the nose during feeding
+  B) Projectile vomiting
+  C) Currant jelly stool
+  D) Abdominal distention only
+  ~site 20893: An infant is diagnosed with pyloric stenosis. Which assessment finding should the nurse expect? => Projectile vomiting
+#20803 [Matern]
+A nurse is counseling the mother of an infant with cleft palate. What is the most important topic?
+  A) Surgical timing only
+  B) Feeding techniques and nutrition
+  C) Speech therapy only
+  D) Dental care
+#20806 [Matern]
+A nurse is providing postoperative care in the PACU for a child who has undergone adenoidectomy. Which position should the nurse place the child in to facilitate drainage and prevent aspiration?
+  A) Supine
+  B) Prone
+  C) Semi-Fowler
+  D) Trendelenburg
+  ~site 1123: A patient has undergone appendectomy. What is the best postoperative position? => Semi-Fowler’s
+#20807 [Matern]
+A nurse is providing postoperative care to a child who has undergone tonsillectomy. What is the best action the nurse should take to promote recovery?
+  A) Encourage coughing
+  B) Give straw fluids
+  C) Supine position
+  D) Clear throat frequently
+#20809 [Matern]
+A nurse is teaching parents about the best time for surgical repair of hypospadias in their infant. Why is surgery ideally performed before the child is 3 years old?
+  A) To reduce anesthesia risk
+  B) To allow normal psychological and sexual development
+  C) To prevent infection
+  D) To improve urinary flow only
+#20810 [Matern]
+A nurse is teaching the mother of a pediatric patient who has a gastrostomy tube. Which of the following instructions is most appropriate if the tube becomes dislodged?
+  A) Bring the child to the hospital immediately
+  B) Attempt to reinsert the tube at home
+  C) Keep the child NPO and observe for symptoms
+  ~site 21033: Pediatric patient with dislodged gastrostomy tube. First action: => Cover site with sterile gauze
+#20812 [Matern]
+A nurse palpates an olive-like mass in the epigastric area of a 6-week-old infant who has been vomiting. This finding is most characteristic of
+  A) Intussusception
+  B) Hirschsprung disease
+  C) Gastroesophageal reflux
+  ~site 17796: A newborn presents with projectile vomiting, weight loss, and an olive-like mass in the epigastrium. What is t => Pyloric stenosis
+#20817 [Matern]
+A patient diagnosed with Hirschsprung disease. The initial management is
+  A) Enema
+  B) Surgical intervention
+  C) NPO
+  D) Antibiotics
+#20818 [Matern]
+A patient has failure to pass stool. Which diagnostic test is most appropriate for Hirschsprung disease?
+  A) Ultrasound
+  B) MRI
+  C) Rectal biopsy
+  D) CT scan
+  ~site 20661: A child is suspected to have Hirschsprung disease. What is the diagnostic test? => Rectal biopsy
+#20825 [Matern]
+A patient with intussusception — what diagnostic examination should the nurse expect?
+  A) Barium enema
+  B) Ultrasound of the abdomen
+  C) Upper GI endoscopy
+  D) Colonoscopy
+#20831 [Matern]
+A patient with pyloric stenosis shows ABG results. What is the expected acid-base imbalance?
+  A) Metabolic acidosis
+  B) Respiratory alkalosis
+  C) Respiratory acidosis
+  ~site 20439: A child with pyloric stenosis is most likely to develop which acid-base imbalance? => Metabolic alkalosis
+#20836 [Matern]
+A physician examines a child and observes a sac on the back with minimal neurological deficit. What is this?
+  A) Meningocele
+  B) Myelomeningocele
+  C) Spina bifida occulta
+  D) Encephalocele
+#20837 [Matern]
+A post-pyloric surgery child has vomiting and weight loss. What is the most important indicator of fluid deficit?
+  A) Weight loss
+  B) Bradycardia
+  C) Increased urine output
+  D) Hypertension
+  ~site 20874: After pyloric stenosis surgery, sign of fluid deficit: => Weight loss
+#20843 [Matern]
+A pregnant patient has a folic acid deficiency. What risk is the baby at?
+  A) Neural tube defects
+  B) Congenital heart defect
+  C) Cleft lip/palate
+  D) Down syndrome
+  ~site 16378: Folic Acid Supplementation Folic acid supplementation during pregnancy helps prevent: => Neural tube defects
+#20844 [Matern]
+A pregnant woman asks how to prevent cleft lip and palate. What should the nurse recommend?
+  A) Vitamin A
+  B) Folic acid (B9)
+  C) Iron
+  D) Calcium
+#20858 [Matern]
+After cleft lip repair, which nursing interventions are appropriate?
+  A) Prevent infection
+  B) Monitor feeding
+  C) Avoid trauma
+#20868 [Matern]
+After cleft palate repair, where should the restraint be placed?
+  A) Neck
+  B) Elbows
+  C) Wrists
+  D) Ankles
+#20873 [Matern]
+After hypospadias repair, what should the nurse advise the parents?
+  A) Restrict activity for 2 weeks
+  B) Increase protein intake
+  C) Avoid diapering
+  D) Delay bathing for 10 days
+#20882 [Matern]
+An infant diagnosed with pyloric stenosis is admitted for management. What is the priority feeding method before surgery?
+  A) Oral feeding
+  B) Nasogastric feeding
+  C) IV fluids
+  D) Breastfeeding
+#20899 [Matern]
+An infant post-Tracheoesophageal Fistula (TEF) repair is ordered nothing by mouth (NPO). The nurse notices the infant is dehydrated. The priority intervention is to
+  A) Perform oral suctioning immediately.
+  B) Start a prescribed intravenous (IV) fluid infusion.
+  C) Place the infant in a supine position.
+  D) Administer a sedative to keep the infant calm.
+#20901 [Matern]
+An infant presents with forceful vomiting after feeding. Which condition does the nurse suspect?
+  A) Gastroenteritis
+  B) Pyloric stenosis
+  C) Intestinal obstruction
+  D) GERD
+  ~site 20525: A 4-week-old infant presents with forceful vomiting after every feeding. Which condition should the nurse susp => Pyloric stenosis
+#20920 [Matern]
+An infant with pyloric stenosis is most likely to present with which of the following signs?
+  A) Projectile vomiting :‫تلقرام‬ ‫قناتنا‬
+  B) Low-grade fever
+  C) Abdominal rash

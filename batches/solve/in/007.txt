@@ -1,0 +1,249 @@
+#646 [Nursin]
+A 76-year-old adult is visiting the clinic for routine immunization. The nurse is reviewing recommended vaccines for older adults. Which vaccine is most appropriate for this age group?
+  A) Pneumococcal vaccine
+  B) Influenza vaccine
+  C) MMR vaccine
+  D) HPV vaccine
+  ~site 10102: An older adult asks about recommended vaccines. Which vaccine is especially recommended for older adults? => Pneumococcal vaccine
+#650 [Nursin]
+A Nurse is surgical unit prepares for a wound dressing. While she is preparing. She sneeze over the dressing trolley without wearing a facemask. Which of the following is the most appropriate action should the nurse take? ‫بخير‬ ‫الدنيا‬‫مازالت‬ ‫و‬ .....‫للناس‬ ‫الناس‬‫ف‬ ‫روحك‬ ‫ولتهدء‬ ‫لبك‬‫ق‬ ‫ليطمئن‬‫ف‬ 17
+  A) set up a new sterile field
+  B) put on a mask and continue working
+  C) continue working the most sterile field
+  D) Replace the equipment she thinks is contaminated
+#651 [Nursin] K=B
+A Patient with chest tube in the right side, what is the comfortable position for him?
+  A) Elevated the head 30 degrees and left lateral
+  B) Elevated the head 30 degrees and right lateral
+  C) Supine
+#652 [Nursin]
+A Stage 2 pressure injury is described as
+  A) Full-thickness loss with visible fat
+  B) Partial-thickness loss: shallow open ulcer with red-pink wound bed or blister (no slough)
+  C) Non-blanchable erythema of intact skin
+  D) Purple discoloration or blood-filled blister Correct: B
+  ~site 1868: Image of pressure ulcer - identify Stage 1: => Non-blanchable erythema of intact skin
+#658 [Nursin]
+A bedridden patient requires safe transfer. What device should be used?
+  A) Wheelchair
+  B) Hoist lift
+  C) Walker
+  D) Crutches
+#661 [Nursin]
+A cancer patient has cachexia documented in their chart. What would you expect to observe during assessment?
+  A) Fluid retention
+  B) Weight gain
+  C) Increased appetite A. Subclinical A. Muscle wasting
+  ~site 11449: What is cachexia? => Muscle wasting
+#667 [Nursin]
+A child has a contagious disease and needs home isolation to prevent school transmission. What type of isolation is needed?
+  A) Primary
+  B) Secondary
+  C) Tertiary
+  D) None
+#680 [Nursin] K=B
+A child is diagnosed with acute otitis media. How should the mother position the infant during feeding to reduce discomfort?
+  A) Prone position
+  B) Semi-vertical position
+  C) Supine position
+  ~site 2848: A 9-month-old infant is diagnosed with acute otitis media. The nurse provides discharge teaching to the mother => Upright position
+#705 [Nursin]
+A child with multi-resistant sepsis develops explosive diarrhea and is being investigated for C. difficile. Which transmission-based precaution is most appropriate? (Ghaith 2, p. 46)
+  A) Combination airborne and droplet
+  B) Contact
+  C) Droplet
+  D) Airborne Suggested
+#739 [Nursin]
+A colleague documents a physical assessment without performing it. What should the nurse do?
+  A) Confront the colleague.
+  B) Ignore it.
+  C) Report to supervisor.
+  D) Document for them.
+#742 [Nursin]
+A confused and irritable patient was restrained by nurses without a doctor order. What is the correct action for the nurse?
+  A) Remove restraints immediately
+  B) Continue restraints until shift ends
+  C) Document the incident only
+#755 [Nursin]
+A female patient is diagnosed with Chlamydia during routine screening but has no symptoms. This condition is classified as
+  A) Acute infection
+  B) Chronic infection
+  C) Subclinical infection
+  D) Opportunistic infection
+  ~site 9237: A patient is diagnosed with Chlamydia infection but has no symptoms. How is this condition classified? => Subclinical infection
+#758 [Nursin]
+A fit-tested N95 or equivalent respirator is required for airborne TB precautions. Ghaith 2 • Infection Control Q295. An 8-month-old child with bronchiolitis due to RSV is admitted. Which isolation precaution should be initiated? (Ghaith 2, p. 48)
+  A) Contact
+  B) Airborne
+  C) Standard
+  D) Droplet Suggested
+#776 [Nursin]
+A liver transplant patient needs dietary advice. What is important?
+  A) High-calorie diet
+  B) Protein-rich diet
+  C) Low sodium diet
+  D) Low carb diet
+  ~site 727: A client with acute renal failure has a serum potassium of 6.2 mEq/L and normal sodium. Which dietary modifica => Low-potassium diet
+#787 [Nursin]
+A mother with active tuberculosis (TB) asks if she can breastfeed her newborn. The nurse advises the mother that
+  A) Breastfeeding is contraindicated and must be stopped immediately.
+  B) She can breastfeed if she takes TB medication and adheres to appropriate precautions (e.g., wearing a mask).
+  C) She can breastfeed only after the newborn receives a BCG vaccine.
+  D) She should only pump and bottle-feed, discarding the milk.
+#791 [Nursin]
+A new admission presents with chest pain and cough. Which isolation precaution should be applied until diagnostic results are available?
+  A) Airborne
+  B) Contact
+  C) Droplet
+  D) Protective
+#803 [Nursin]
+A newborn of diabetic mother refuses feeding. What is the priority?
+  A) Force feeding
+  B) Wait and observe
+  C) Give formula A. Start IV fluids
+  ~site 19740: Baby born to diabetic mother refuses to breastfeed - what to do? => Give dextrose IV
+#821 [Nursin]
+A nurse assesses a pressure injury with intact skin and non-blanchable redness over a bony prominence. This pressure injury is classified as
+  A) Stage 1
+  B) Stage 2
+  C) Stage 3
+  D) Unstageable
+  ~site 1525: A pressure ulcer with intact skin and non-blanchable redness is classified as: => Stage I
+#822 [Nursin]
+A nurse cares for a patient with smallpox placed on airborne precautions. Which item should be used before entering?
+  A) Gloves and gown
+  B) Gloves and goggles
+  C) Gloves and mask
+  D) Gloves, gown, and N95 respirator / Air-purifying respirator
+  ~site 181: When caring for a patient with smallpox in isolation, what should the nurse wear? => Gloves, gown and N95 mask
+#828 [Nursin]
+A nurse enters a patient’s room and finds that all vital signs are abnormal (hypotension, tachycardia, tachypnea, and low oxygen saturation). What is the nurse’s priority action?
+  A) Document the findings and continue routine care
+  B) Perform a full head-to-toe assessment
+  C) Ensure the patient has regular and frequent vital signs monitoring and notify the physician immediately
+  D) Administer oxygen without further assessment
+#836 [Nursin]
+A nurse finds a patient with a fever, cough, and shortness of breath who has not yet been diagnosed. What type of isolation precautions should the nurse initiate immediately?
+  A) Airborne Precautions (N95 mask).
+  B) Droplet Precautions (Surgical mask).
+  C) Contact Precautions.
+  D) Standard Precautions only.
+  ~site 1168: A patient is diagnosed with MRSA infection. What type of isolation precautions and mask are required? => Contact precautions with surgical mask
+#837 [Nursin]
+A nurse forgot to document an intervention. What should she do?
+  A) Leave it undocumented
+  B) Document it now as if done earlier C. Write it as late documentation with a reason
+  C) Skip it if the patient is fine
+#838 [Nursin]
+A nurse hears an abnormal bowel sound described as “clanging” with high- pitched sounds (hot, bot)”. This finding is most consistent with
+  A) Paralytic ileus
+  B) Intestinal obstruction
+  C) Normal bowel activity
+  D) Peritonitis
+#840 [Nursin]
+A nurse in surgical unit sneezes over dressing trolley without mask. Most appropriate action
+  A) Set up a new sterile field
+  B) Put on mask and continue working
+  C) Continue working on sterile field
+  D) Replace equipment she thinks is contaminated
+#847 [Nursin]
+A nurse is ambulating a patient post-coronary artery bypass graft (CABG) surgery when the patient suddenly complains of chest pain. What is the nurse's priority action?
+  A) Tell the patient to take deep breaths and continue walking slowly.
+  B) Immediately call the physician.
+  C) Assist the patient to stop walking and sit/lie down.
+  D) Check the incision site for bleeding.
+#849 [Nursin]
+A nurse is assessing a patient who presented with chest pain but has been ruled out for myocardial infarction (MI). What is the appropriate nursing diagnosis?
+  A) Anxiety
+  B) Ineffective breathing
+  C) Acute pain
+  D) Decreased cardiac output
+  ~site 1015: A patient arrives at the emergency department with chest pain, and MI is being ruled out. What is the most app => Acute pain
+#852 [Nursin]
+A nurse is assessing a patient’s sacral area and notes a full-thickness skin loss with visible subcutaneous fat but no exposed bone or tendon. This is classified as which stage of pressure ulcer?
+  A) Stage 1
+  B) Stage 2
+  C) Stage 3
+  D) Stage 4
+  ~site 269: A pressure injury shows full-thickness skin loss with visible subcutaneous fat, but no bone, tendon, or muscle => Stage 3
+#853 [Nursin]
+A nurse is assessing a pressure injury showing full-thickness tissue loss with visible subcutaneous fat but no bone or tendon. This is
+  A) Stage 2
+  B) Stage 3
+  C) Stage 4
+  D) Unstageable
+  ~site 269: A pressure injury shows full-thickness skin loss with visible subcutaneous fat, but no bone, tendon, or muscle => Stage 3
+#859 [Nursin]
+A nurse is assessing the wound shown in the image. Which of the following is the most appropriate documentation of this wound?
+  A) Intact skin with erythema, non-blanchable, approximately 5 cm in length.
+  B) Full-thickness tissue loss with exposed bone, tendon, or muscle, approximately 5 cm in length.
+  C) Deep tissue injury, purple or maroon localized area of discolored intact skin, approximately 5 cm in length.
+  D) Partial-thickness skin loss involving the epidermis and/or dermis, red-pink wound bed, approximately 5 cm in length with
+  ~site 1175: A patient is diagnosed with a stage IV pressure ulcer. The wound shows exposed bone and tissue. Which statemen => Full-thickness tissue loss with exposed bone or te
+#860 [Nursin]
+A nurse is assigned to care for a patient on oxygen. The nurse checks the oxygen concentration using a . Which of the following reading indicates that the patient has ?
+  A) Less than 90%
+  B) 91%-92%
+  C) 93%-94%
+  D) 95% and above
+  ~site 5204: A nurse is caring for a patient on oxygen and checks oxygen saturation with a pulse oximeter. Which reading in => 95% and above
+#862 [Nursin]
+A nurse is assigned to care for a patient with smallpox that needs to be placed on airborne precautions. Which of the following items should be used before entering the patient's room?
+  A) Gloves and gown
+  B) Gloves and goggles
+  C) Gloves and mask D. Gloves, gown, and N95 respirator
+  ~site 181: When caring for a patient with smallpox in isolation, what should the nurse wear? => Gloves, gown and N95 mask
+#867 [Nursin]
+A nurse is caring for a child who just underwent a tonsillectomy. What is the most appropriate initial positioning for this patient?
+  A) Position the child supine with head elevated
+  B) Position the child in Trendelenburg position
+  C) Position the child in high Fowler's position B. Position the child in prone position to facilitate drainage
+#869 [Nursin]
+A nurse is caring for a client after leg amputation. The client is distressed about how others will see him. What is the most appropriate nursing diagnosis?
+  A) Disturbed body image
+  B) Acute pain
+  C) Risk for infection
+  D) Impaired mobility
+#872 [Nursin]
+A nurse is caring for a client with MRSA. What precautions are required?
+  A) Airborne
+  B) Contact (gloves and gown)
+  C) Droplet
+  D) Standard only
+  ~site 2459: What precautions are required for patients with measles and tuberculosis? => Airborne
+#877 [Nursin]
+A nurse is caring for a patient in the emergency department who was brought in with pleural effusion. After the physician applies an occlusive dressing, the patient suddenly becomes restless and confused. What is the most appropriate nursing action?
+  A) Monitor the patient for signs of pneumothorax
+  B) Reduce the pressure on the dressing
+  C) Monitor the patient’s neurological status
+#880 [Nursin]
+A nurse is caring for a patient who develops abdominal distention and absent bowel sounds 24 hours after abdominal surgery. The nurse suspects which complication?
+  A) Mechanical intestinal obstruction
+  B) Paralytic ileus
+  C) Peritonitis
+  D) Constipation
+  ~site 1500: A postoperative patient develops abdominal distension and absent bowel sounds. What is the most likely complic => Paralytic ileus
+#892 [Nursin]
+A nurse is caring for a patient with surgical wound staples. While preparing the patient, the patient sneezes, and one staple falls to the floor. What should the nurse do?
+  A) Bring the staple from the floor
+  B) Bring it and put it back on the wound C. Leave the staple and get a new sterile one
+  C) Apply dressing to the wound
+#898 [Nursin]
+A nurse is caring for an infant after cleft lip repair. What type of restraint is used?
+  A) Wrist restraints
+  B) Elbow restraints
+  C) Jacket restraint
+  D) No restraints
+  ~site 20535: A 6-month-old infant has recently undergone a cleft palate repair. To prevent the infant from touching the sur => Elbow restraints
+#900 [Nursin]
+A nurse is caring for patients with different types of lower extremity amputations. What is the correct positioning approach for these patients?
+  A) Above knee amputation: keep flat without pillow; Below knee amputation: elevate on multiple pillows
+  B) Both above knee and below knee amputations should be elevated on pillows continuously
+  C) Both above knee and below knee amputations should avoid pillow elevation A. Lying flat with affected leg straight A. Above knee amputation: elevate stump on pillow; Below knee amputation: avoid pillow
+#902 [Nursin]
+A nurse is changing a dressing with blood drainage. Which PPE is essential?
+  A) N95 respirator
+  B) Sterile gloves
+  C) Goggles only
+  D) Gown only
+  ~site 865: A nurse is bathing a patient on contact precautions. Which PPE is required? => Gloves

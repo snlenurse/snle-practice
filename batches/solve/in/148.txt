@@ -1,0 +1,246 @@
+#22469 [Nursin]
+A research study compares women eating high vs low salt for hypertension risk. What type of study is this?
+  A) Cohort study
+  B) Randomized control trial
+  C) Case report
+  D) Cross-sectional study
+  ~site 9915: A study follows a group of participants over time to assess outcomes. What type of study is this? => Cohort study
+#22475 [Nursin]
+A research study was answered by 120 out of 200 people. What is the response rate?
+  A) 20%
+  B) 40%
+  C) 80%
+  D) 60%
+  ~site 22476: A research study was distributed to 200 participants. Only 120 completed it. What was the response rate? => 60%
+#22478 [Nursin]
+A researcher chooses participants who are easy to reach. Which sampling method?
+  A) Convenience sampling
+  B) Systematic sampling
+  C) Cluster sampling
+  D) Purposive sampling
+  ~site 22705: Cluster sampling belongs to which category of sampling? => Purposive sampling
+#22484 [Nursin]
+A researcher compares patients with a disease to those without it to identify past exposure. Which type of study is this?
+  A) Cohort study
+  B) Cross-sectional study
+  C) Case-control study
+  D) Experimental study
+  ~site 22479: A researcher collects data from a group of participants at a single point in time. What type of study is this? => Cross-sectional study
+#22499 [Nursin] K=C
+A researcher is conducting a qualitative study using interviews and questionnaires. After interviewing several participants, the researcher notices that no new themes or information are emerging from additional participants. What is this phenomenon called?
+  A) Theoretical sampling
+  B) Triangulation data
+  C) Saturation data
+#22502 [Nursin]
+A researcher is selecting participants based on equal chance for each member. Which sampling technique is this?
+  A) Convenience sampling
+  B) Stratified sampling
+  C) Simple random sampling
+  D) Purposive sampling
+  ~site 22579: If a researcher selects participants based on expert judgment, this is: => Purposive sampling
+#22523 [Nursin]
+A researcher studies pneumonia cases in a unit. What type of evaluation is this?
+  A) Outcome
+  B) Structure
+  C) Input
+  ~site 22522: A researcher studies pneumonia cases in a hospital to evaluate outcomes. What type of study focus is this? => Outcome
+#22527 [Nursin]
+A researcher wants to capture data at one point in time. Which design is appropriate?
+  A) Case-control
+  B) Experimental
+  C) Cross-sectional
+  D) Longitudinal
+  ~site 9912: A study examines the relationship between high salt intake and hypertension in a population at one point in ti => Cross-sectional
+#22547 [Nursin]
+A study includes participants divided into age groups before selecting samples. This is
+  A) Quota sampling
+  B) Stratified sampling
+  C) Random sampling
+  D) Snowball sampling
+  ~site 22621: Participants were divided into groups, then selected using stratified sampling. What type of sampling is this? => Stratified sampling
+#22548 [Nursin]
+A study is conducted to explore patient experiences without intervention. What type of research is this?
+  A) Experimental
+  B) Qualitative
+  C) Randomized control trial
+  D) Meta-analysis
+#22555 [Nursin]
+All of these are specific objectives except
+  A) This study is for nursing researchers in the future.
+  B) This study aims to determine if there is a significant relationship between levels of knowledge regarding prevention of needle prick injuries and socio-demographic of Staff Nurses in a certain private hospital.
+  C) The study aims to determine the levels of knowledge regarding the prevention of needle prick injuries of Staff Nurses in a certain private hospital.
+  D) This study aims to determine the socio-demographic of Staff Nurses in a certain private hospital.
+#22557 [Nursin]
+Based on the research title which of the following will be the general objective?
+  A) This study aims to determine the level of knowledge and practice of prevention of needle prick injuries of Staff Nurses in a certain private hospital.
+  B) This study aims to determine if there is a significant relationship between levels of knowledge regarding prevention of needle prick injuries and socio-demographic of Staff Nurses in a certain private hospital.
+  C) The study aims to determine the levels of knowledge regarding the prevention of needle prick injuries of Staff Nurses in a certain private hospital.
+  D) This study aims to determine the socio-demographic of Staff Nurses in a certain private hospital.
+#22564 [Nursin]
+Ethics in Nursing Research has always been an issue when it comes to the identity of the respondents. When the topics of research are very sensitive, which of the following rights of individual participants must be ensured when the researcher cannot link the information given by the respondent from the source of the information?
+  A) Confidentiality
+  B) Anonymity
+  C) Virility
+  D) Volunteerism
+#22574 [Nursin]
+Forming Orientation Polite, cautious, looking for guidance. Storming Conflict Power struggles, questioning authority. Norming Cooperation Shared goals, resolved conflict, teamwork. Performing Productivity High performance, problem-solving, synergy. 1940. What is the most reliable parameter indicating fluid deficit after pyloric stenosis surgery? ‫بخير‬ ‫الدنيا‬‫مازالت‬ ‫و‬ .....‫للناس‬ ‫الناس‬‫ف‬ ‫روحك‬ ‫ولتهدء‬ ‫لبك‬‫ق‬ ‫ليطمئن‬‫ف‬ 293
+  A) Weight loss
+  B) Vomiting
+  C) Bradycardia
+  D) Hypertension
+#22576 [Nursin]
+GHAITH 2 • Questions & source-marked answers • Question 192 The nurse research study to women eat more salt high risk for hypertension other group low risk. What is the type of study?
+  A) Cohort study
+  B) Randomized control trial
+  C) Case report
+#22577 [Nursin]
+Handbook on nursing research emphasizes comprehensive reading and summarizing previous publications related to topic. Component of research
+  A) Literature review
+  B) Systematic review
+  C) Discussion of results
+  D) Referencing
+  ~site 22309: A handbook on nursing research emphasizes comprehensive reading and summarizing of previous publications relat => Systematic review
+#22578 [Nursin]
+He checks if his instruments meet the criteria for evaluation. Which refers to the consistency of results?
+  A) Validity
+  B) Reliability
+  C) Sensitivity
+  D) Objectivity
+  ~site 22628: A researcher checks whether his instruments meet evaluation criteria. Which criterion refers to the ability to => Reliability
+#22581 [Nursin]
+In a hospital infection control study on hospital-acquired infections, the research team reviews the medical records of all patients who developed an infection during their stay. What is this research step called?
+  A) Sorting
+  B) Reporting
+  C) Selecting
+  ~site 22588: In an infection control hospital study on hospital-acquired infections, researchers select patient files of th => Selecting
+#22582 [Nursin]
+In a research study about pain and sleep, what was the correlation found?
+  A) Strong positive correlation
+  B) Weak positive correlation
+  C) No significant positive strong
+  D) Negative correlation
+  ~site 22471: A research study reports p = 0.02 and r = -0.87. How should the nurse interpret these findings? => Strong negative correlation that is statistically 
+#22589 [Nursin]
+In emergency care, what type of data is collected for a patient with myocardial infarction?
+  A) Quantitative, immediate, and objective
+  B) Qualitative only
+  C) Retrospective data
+  D) Longitudinal survey data
+#22598 [Nursin]
+In research, the team performs “ask and appraise” in order. This is part of
+  A) Clinical judgment
+  B) Evidence-based practice
+  C) Research methodology
+  D) Quality improvement Rovsing sign is: A. Pain in the RLQ when the LLQ is palpated B. Relief of pain in the RLQ C. Nausea and vomiting D. Rebound tenderness
+#22601 [Nursin]
+In starting a focused group discussion, Nurse Dina wants to stress out the confidentiality of the topics that they will be discussing. Which of the following instruction convey confidentiality?
+  A) “This discussion should not only be confined within this group of people. Any information discussed should be told publicly.”
+  B) “This discussion should only be confined within this group of people. Any information discussed should not be told publicly.”
+  C) “This discussion should not be confined within this group of people. Any information discussed should not be told publicly.”
+  D) “This discussion should only be confined within this group of people. Any information discussed should be told publicly.” Nursing Research Questions Ms. Shimaa Ibrahim
+#22608 [Nursin]
+Nurse conducting research should start with
+  A) Data collection
+  B) Hypothesis
+  C) Literature review
+  D) Conclusion
+#22613 [Nursin]
+Nursing Research can be classified according to the time frame the research study has been made. As a nurse, you know that the study entitled “Knowledge and practice of Staff Nurses in preventing needle prick injuries in a private hospital in Manila is classified as
+  A) Basic Research
+  B) Historical Research
+  C) Descriptive Research
+  D) Experimental Research
+#22618 [Nursin]
+Nursing research: longitudinal study, insufficient participants. Limitation
+  A) Requires large sample
+  B) Requires blinding
+  C) Only qualitative
+  D) Short duration
+#22623 [Nursin]
+Patients participating in research want to withdraw halfway through the study. What should you tell them?
+  A) You must complete the study
+  B) Withdrawal affects results
+  C) Need permission to withdraw
+#22632 [Nursin]
+Question Which of the following conclusions of Ms. Caputo about leadership characteristics is true?
+  A) There is a high correlation between the communication skills of a leader and the ability to get the job done.
+  B) A manager is effective when he has the ability to plan well.
+  C) Assessment of personality traits is a reliable tool for predicting a manager’s potential.
+  D) There is good evidence that certain personal qualities favor success in a managerial role.
+#22634 [Nursin]
+Research - Hypothesis Which statement is a hypothesis? 81 A. “Children with high income have better hygiene than those with low income.”
+  A) “The study describes hygiene patterns.”
+  B) “Children are the focus group.”
+  C) “Hygiene is a priority.”
+#22636 [Nursin]
+Research Study Type: Salt and Hypertension A nurse research study compares one group of women who eat more salt (high risk) for hypertension against another group with low salt intake (low risk). What is the type of study?
+  A) Cohort study.
+  B) Randomized control trial.
+  C) Case report.
+#22637 [Nursin]
+Research Study Type: Toxic Substance Exposure A factory has conducted the use of toxic substances, which has caused diseases among the workers. What is the type of study where researchers look backward at the exposure (toxic substances) and compare disease outcomes?
+  A) Cohort study.
+  B) Case series.
+  C) Cross-sectional study.
+#22642 [Nursin]
+Research and Quality Improvement A nurse researcher conducted educational sessions at a school but noticed no improvement in outcomes. She decides to
+  A) Change the curriculum immediately B. Evaluate and modify the teaching method
+  B) Increase the number of teaching hours
+  C) Stop the educational sessions entirely
+#22649 [Nursin]
+Research using samples from 10 PHCs in north Riyadh. What type of sampling?
+  A) Cluster sampling
+  B) Stratified sampling
+  C) Snowball sampling
+  D) Simple random sampling
+  ~site 22621: Participants were divided into groups, then selected using stratified sampling. What type of sampling is this? => Stratified sampling
+#22650 [Nursin]
+Researcher conducts evaluation after first session — this is
+  A) Summative
+  B) Peer evaluation
+  C) Formative
+  D) Impact
+  ~site 10000: After a 3-session educational program, participants are asked to evaluate the first session. This is an exampl => Formative evaluation
+#22651 [Nursin]
+Researcher evaluates measles vaccine at age 1 and again at age 6. Type of study?
+  A) Longitudinal / correlation
+  B) Longitudinal / cross-sectional
+  C) Cross-sectional / correlation
+  ~site 19361: A group of children was examined at age 1 year and again at age 6 years to study the relationship with measles => Longitudinal correlation
+#22659 [Nursin]
+Scenario.. patient with signs of urinary tract infection (urgency , frequency,....)Treatment will be?
+  A) Anti fungal
+  B) Antibiotic
+  C) Antimicrobial 7.A nurse insists on obtaining a urine sample despite the patient’s refusal. Which ethical principle is violated? A. Justice B. Autonomy C. Beneficence
+  D) Nonmaleficence
+  ~site 22326: A nurse insists to obtain urine sample despite patient refusal. Which ethical principle is violated? => Autonomy
+#22662 [Nursin]
+Staff highly motivated for research. Which leadership style is most effective?
+  A) Laissez-faire
+  B) Autocratic
+  C) Collaborative / Transformational
+  D) Transactional
+  ~site 22176: Which leadership style is considered strict and controlling? => Autocratic
+#22671 [Nursin]
+The nurse manager conducts nurse evaluations based on standards of care. The manager understands that standards of care are based on established models of high-quality performance and may reflect all except
+  A) Recommendations of hospital physicians 
+  B) Recommendations of professional organizations
+  C) The performance of industry leaders
+  D) Scientific or clinical research
+#22675 [Nursin] K=B
+The nurse was doing research with two groups of smokers, the first group took Nicotine Patch and the second group not achieved the target goal, what is the research type? -Cohort study 13-A nurse researcher wrote in her explanatory statement: "The researcher will - 35 Use a questionnaire to measure nursing job satisfaction," which ethics principle is the researcher addressing here? 14- A researcher want to conduct a research for measles vaccine at 1 year of age then will remeasure again at age of 6 years in the relation to healthy child. What is the type of research.
+  A) Longtudinal/correlation.
+  B) Longtudinal/cross sectional.
+  C) Cross sectional/correlation.
+#22676 [Nursin]
+The nurses in medical unit decided to make research study about fall. What is the first step for doing?
+  A) Literature review
+  B) Select research design
+  C) Research question
+#22678 [Nursin]
+The research study design best suited to determine if a specific exposure (e.g., high cholesterol) is related to the development of a long-term outcome (e.g., heart disease) over time is a
+  A) Cross-sectional study
+  B) Descriptive study
+  C) Cohort study
+  D) Case-control study
+  ~site 9916: A study follows a group of participants over time to determine the development of disease. What type of study  => Cohort study

@@ -1,0 +1,249 @@
+#3436 [Nursin]
+138 A patient is restricted to 1400 mL of fluid per 24 hours. The patient receives a medication of 50 mL four times daily. How much fluid remains available for the rest of the day?
+  A) 1200 mL
+  B) 1400 mL
+  C) 1000 mL
+  D) 1300 mL
+  ~site 9288: A patient is prescribed a total fluid intake of 1400 mL/day. The patient receives 50 mL IV four times daily. W => 1200 mL
+#3438 [Nursin]
+159 A discrepancy is noted between a prescribed medication dose and the pharmacy label. What should the nurse do?
+  A) Continue the medication
+  B) Adjust the dose independently
+  C) Hold the medication and inform the physician
+  D) Administer as labeled
+#3439 [Nursin]
+164 Which side effect is associated with chlorpromazine?
+  A) Sexual dysfunction
+  B) Hair thinning
+  C) Weight gain
+  D) Dry mouth
+#3440 [Nursin]
+165 A patient with liver cirrhosis is prescribed medication. Pharmacokinetics is most affected in which process?
+  A) Absorption
+  B) Metabolism
+  C) Excretion
+  D) Distribution
+#3441 [Nursin]
+172 A medication calculation involves a child weighing 2.5 kg with a dose of 1 mg/mL and a factor of 0.01. Which answer is correct?
+  A) 1
+  B) 25
+  C) 1
+  D) 025
+#3444 [Nursin]
+6 months —-> Diphtheria, tetanus , pertussis
+  A) Vitamin K dose newborn —-> 1 mg
+  B) Contraindications immunization —-> PT take Steroid medication
+  C) Type medication give Rectal —-> Suppository
+  D) Medication Sublingual —-> Under the tongue
+  E) STAT —-> immediately
+#3445 [Nursin]
+Clinical Rationale & Evidence-Based Answer Totalminutes=8×60=480min.Flowrate=(1,000mL×15gtt/mL)/480min=15,000/480=31.25≈ 31 gtt/min. Question#62 ✓ ‫جاب‬ ‫ُم‬ Calculations Anorderreads:Infuse600mLof5%Dextroseover5hours.TheIVsetdelivers15gtt/mL.Whatis thecalculatedflowrate? A
+  A) 20gtt/min B
+  B) 25gtt/min C
+  C) 30gtt/min
+#3446 [Nursin]
+A 0.9% NS IV bag 75 mL is ordered to infuse over 12 hours. What is the infusion rate (mL/hr)?
+  A) 900
+  B) 1000
+  C) 1200
+  D) —
+  ~site 11168: The doctor orders 75 mL of IV fluid per hour to infuse over 12 hours. What is the total volume the patient wil => 900 mL
+#3447 [Nursin]
+A 10 years old boy was riding a long on the back of the father's motorcycle when the feel while going around a corner he was brought to the emergency and the chilled was placed in a leg cast with right fracture tibia , the flowing day the nurse notes that the patient drugs dosage requirement in increasing in order to effectively manage his pain, furthe assessment reveals on absent distal pulse. What is the most appropriate immediate nursing action?
+  A) Evaluate extremity
+  B) Apply ice to the cast
+  C) Notify the doctor
+  D) Assess for edema
+#3448 [Nursin]
+A 11-year-old patient has been taught by the nurse how to self-administer an insulin injection and has completed all the steps. When reaching the last step, disposing of the needle, what should the patient do?
+  A) Ask the mother for help
+  B) Recap the needle
+  C) Dispose of the needle in a sharps container
+  ~site 18806: A 12-year-old child is learning to self-administer insulin. What is the safest nursing action? => Allow child to dispose of needle in sharps contain
+#3462 [Nursin]
+A 4-year-old needs 150 mg of medication. Concentration 125 mg/5 ml. How many ml?
+  A) 6 ml
+  B) 3 ml BID
+  C) 3 ml QID
+  D) 5 ml
+  ~site 3582: A doctor orders 0.125 mg of a medication. Available: 0.5 mg/2 mL. How many mL should be given? => 0.5 mL
+#3463 [Nursin]
+A 4-year-old patient needs medication at 10 mg/kg/day for 1 week. Concentration 125 mg/5 ml. Weight 15 kg. How many ml per day?
+  A) 2 ml QID
+  B) 3 ml BID
+  C) 5 ml OD
+  D) 6 ml total per day (150 mg = 6 ml)
+  ~site 3461: A 4-year-old child weighing 15 kg is prescribed medication 10 mg/kg/day. The medication available is 125 mg/5  => 3 mL BID
+#3474 [Nursin] K=A
+A 66-year-old patient came to the emergency department with angina, and the doctor prescribed heparin. Which of the following is a risk factor for bleeding?
+  A) Retrospective
+  B) Hypertension
+  C) Angina NOTE: Naegele’s rule requires subtracting 3 months and adding 7 days and 1 year if appropriate to the first day of a pregnant woman’s last menstrual period. When this rule, is used with
+#3489 [Nursin] K=B
+A cardiac ICU patient has elevated CVP and elevated PAWP with crackles and shortness of breath. What is the most appropriate intervention?
+  A) Increase IV fluids
+  B) Administer IV furosemide 40 mg
+  C) Flush saline
+#3513 [Nursin]
+A child with Rheumatic Fever is being discharged. The nurse teaches the parents that long-term prophylactic treatment with which medication is often required to prevent recurrence?
+  A) Amoxicillin
+  B) Penicillin
+  C) Erythromycin
+  D) Cefazolin 4. Infection Control & Safety
+#3520 [Nursin]
+A child, 11 years old, weighs 8 kg and has diarrhea. Calculate hydration
+  A) Respiratory depression
+  B) Hypertension
+  C) Tachycardia
+  D) Hypoglycemia
+#3567 [Nursin]
+A diabetic ketoacidosis (DKA) patient is prescribed insulin, but potassium level is 3.0 mEq/L. What should the nurse do first?
+  A) Administer IV potassium
+  B) Increase insulin dose
+  C) Hold IV fluids
+  D) Lower insulin rate
+#3569 [Nursin]
+A diabetic patient asks the nurse when insulin teaching will begin. The nurse responds: “Let’s discuss your current situation first, then we’ll talk about insulin.” What type of response is this?
+  A) Avoidance
+  B) Focusing on present reality
+  C) Deflection
+  D) Denial
+#3573 [Nursin]
+A diabetic patient using herbal remedies should be advised to
+  A) Stop insulin
+  B) Inform the healthcare provider about herbal use
+  C) Double insulin dose
+  D) Stop herbal use without telling provider
+#3575 [Nursin]
+A diabetic patient working in a factory took insulin in the morning but skipped breakfast. What complication is most likely?
+  A) Hyperglycemia
+  B) Hypoglycemia
+  C) Ketoacidosis
+  D) Insulin resistance
+#3577 [Nursin] K=B
+A diabetic patient’s random blood sugar (RBS) after a meal is reported as 30 mg/dL. What should the nurse do first?
+  A) Notify the physician immediately
+  B) Recheck the random blood sugar
+  C) Ask the intern to recheck the RBS
+  ~site 4385: An intern measured patient blood sugar and it was 30 mg/dl after lunch. What should you do? => Recheck the blood glucose yourself
+#3581 [Nursin]
+A doctor ordered nitroglycerin sublingually for a patient with angina. What is the most likely effect that the drug has on the patient's body?
+  A) Increases heart rate
+  B) Increases blood pressure C. Increases blood supply to the heart
+  C) Increases myocardial oxygen consumption
+  ~site 3374: The doctor ordered nitroglycerin sublingual for a patient with angina. What is the most likely effect of the d => Increase blood supply to the heart
+#3601 [Nursin]
+A hypertensive patient feels dizzy after taking medication. When should they take it?
+  A) Morning
+  B) Before meals
+  C) Before bedtime
+  D) After exercise
+#3625 [Nursin]
+A mother with type 1 diabetes has just delivered. How should her insulin dosage be adjusted postpartum?
+  A) Increase the insulin dosage
+  B) Keep the dosage the same
+  C) Discontinue insulin temporarily
+  ~site 4349: A woman with type 1 diabetes has just delivered her baby. How should her insulin dose be adjusted after delive => Decrease the insulin dose, because insulin needs d
+#3626 [Nursin]
+A neonate post-craniotomy develops generalized edema and increased intracranial pressure. The physician prescribes medication to reduce edema. Which medication should the nurse expect to administer?
+  A) Prednisolone
+  B) Ceftriaxone
+  C) Diuretic
+  D) Analgesic
+  ~site 20745: A child with craniotomy develops edema. Which medication should the nurse anticipate? => Diuretic
+#3631 [Nursin]
+A newborn placed near a cold window loses heat by
+  A) Conduction
+  B) Radiation
+  C) Convection
+  D) Evaporation 6. Antidote for warfarin: A) Protamine sulfate B) Vitamin K (Phytonadione) C) Naloxone D) Atropine 7. Antidote for digoxin toxicity: A) Digoxin immune Fab
+  ~site 3391: What is the antidote for warfarin overdose? => Vitamin K
+#3648 [Nursin]
+A nurse calculates an IV infusion rate using a drop factor of 60 gtt/mL. Which action is correct? (Common dosage calculation question) 10. A patient produces frothy sputum. Which condition is most likely?
+  A) Pulmonary embolism
+  B) Pneumonia
+  C) Asthma
+  D) Pulmonary edema
+  ~site 13728: A patient with a chest tube suddenly develops a productive cough with frothy sputum. Which complication is mos => Pulmonary edema
+#3657 [Nursin]
+A nurse checked medication. What is the medication not refill new prescription?
+  A) Diazepam
+  B) Digoxin
+  C) Ibuprofen
+  D) Tetracycline.
+  ~site 3206: A nurse is checking medications for a patient. Which medication does not require a refill or new prescription? => Ibuprofen
+#3664 [Nursin]
+A nurse documents medication given, but it was still in patient drawer. What is the correct action?
+  A) Ignore
+  B) Notify supervisor
+  C) Remove medication
+  D) Re-administer
+#3667 [Nursin] K=A
+A nurse dropped an ampoule of medication. According to SBAR, what is the first thing to state?
+  A) I have lost one ampoule of medication
+  B) The medication was expensive
+  C) This happened during the shift D. I need advice
+  ~site 3668: A nurse drops an ampoule of medication. According to SBAR, what should be written first? => I dropped one ampoule of medication (Situation)
+#3671 [Nursin]
+A nurse enters room of patient Ahmed Saeed to administer medication but patient is not wearing ID bracelet. Most appropriate nursing action
+  A) Ask patient 'Are you Ahmed Saeed?'
+  B) Ask patient 'What is your name?' (using open-ended two identifiers)
+  C) Ask what medication
+  D) Administer anyway
+#3672 [Nursin]
+A nurse enters the room of a patient named Ahmed Saeed to administer medication, but the patient is not wearing his identification bracelet. What is the most appropriate nursing action?
+  A) Ask the patient, "Are you Ahmed Saeed?" B. Ask the patient, "What is your name?"
+  B) Ask the patient, "What medication do you take?"
+  C) Assume he is the correct patient
+#3684 [Nursin]
+A nurse is about to administer digoxin to a patient with high potassium and low magnesium levels. What should the nurse do?
+  A) Give the medication as ordered
+  B) Withhold the medication only
+  C) Check normal values first
+#3686 [Nursin]
+A nurse is administering 500 mg of Erythromycin IV. After 5 minutes, the site is red, warm, painful, and the infusion is slow. What is the most appropriate nursing action?
+  A) Apply a warm pack to the site.
+  B) Elevate the arm to the level of the heart.
+  C) Increase the infusion rate to flush the vein.
+  D) Discontinue the IV and re-establish a new site.
+  ~site 5233: A nurse inserted an IV cannula into a patient's right forearm and began erythromycin 500 mg by pump. After fiv => Discontinue and re-establish a new site
+#3687 [Nursin]
+A nurse is administering IV potassium chloride. Which action is correct?
+  A) Dilute and infuse slowly via pump
+  B) Give IV push
+  C) Mix with antibiotics
+  D) Add to hanging bag without mixing
+#3690 [Nursin]
+A nurse is administering an intramuscular injection and wants to prevent medication leakage into subcutaneous tissue. Which technique should be used?
+  A) Air-lock
+  B) Aspiration
+  C) Z-track technique
+  D) Slow push
+  ~site 5055: Which technique is commonly used for IM injections to prevent medication leakage into subcutaneous tissue? => Z-track technique
+#3692 [Nursin]
+A nurse is administering furosemide to a client. What is the most important parameter to monitor?
+  A) Blood pressure
+  B) Temperature
+  C) Respiratory rate
+  D) Pain level
+  ~site 4665: Patient on morphine what to monitor? => Respiratory rate
+#3694 [Nursin]
+A nurse is administering nitroglycerin to a patient with angina who subsequently complains of a headache. What is the appropriate nursing action?
+  A) Stop medication
+  B) Call doctor
+  C) Tell patient it is normal
+  D) Go to ER
+#3700 [Nursin]
+A nurse is assessing a patient presenting with bradycardia in the emergency department. What medication should the nurse anticipate administering?
+  A) Epinephrine
+  B) Atropine
+  C) Dopamine
+  D) Lidocaine
+  ~site 4015: A patient presents with dizziness and bradycardia in the emergency department. Which medication should be admi => Atropine
+#3704 [Nursin]
+A nurse is calculating the epinephrine dose for a 2.5 kg infant in cardiac arrest, where the pediatric dose is 0.01 mg/kg using a 1:10,000 concentration (0.1 mg/mL). How many mL should be administered?
+  A) 1 mL
+  B) 5 mL
+  C) 01 mL
+  D) 25 mL
+  ~site 4499: Epinephrine pediatric dose is 0.01 mg/kg (available 1 mg/mL). For an infant weighing 2.5 kg, how many mL shoul => 0.025 mL

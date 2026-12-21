@@ -1,0 +1,247 @@
+#19381 [Matern]
+A mother asks the nurse about her child’s diagnosis and treatment plan before the physician arrives. What is the best nursing response?
+  A) Provide full medical details immediately
+  B) Tell her not to ask questions
+  C) Reassure her and explain general care while waiting for the doctor
+  D) Refuse to answer any questions
+#19391 [Matern]
+A mother blames herself after the death of her child. Which nursing approach is appropriate?
+  A) Provide emotional support and counseling
+  B) Avoid discussion of feelings
+  C) Blame the medical team
+  D) Focus only on clinical care
+#19394 [Matern]
+A mother brings her 5-month-old infant to the health center with a history of diarrhea (4-5 times a day). The nurse notes that the infant's skin goes back slowly after a skin pinch and their eyes are sunken. What is the correct classification of this infant's dehydration according to IMCI guidelines?
+  A) No signs of dehydration B. Some dehydration
+  B) Severe dehydration
+  C) The data is insufficient
+  ~site 18936: A child comes to the ER with sunken eyes and decreased skin turgor. The skin pinch goes back slowly. What degr => Some dehydration
+#19398 [Matern] K=C
+A mother brings her child who is prescribed iron supplements for iron deficiency anemia. What advice should the nurse provide to the mother regarding iron administration?
+  A) Administer the iron supplement with milk
+  B) Take the iron supplement with antacids
+  C) Give the iron supplement with tea or coffee A. Spotting B. Explain the correct dosing protocol and emphasize not relying on AI for medication dosing A. Give the iron supplement with citrus juice
+  ~site 15586: A pregnant woman at 24 weeks has iron-deficiency anemia (hemoglobin 9.5 g/dL). What should the nurse advise he => Take the iron supplement with orange juice, eat ir
+#19401 [Matern]
+A mother brought her 6-month-old healthy infant to the well-baby clinic Which immunization should the nurse anticipate to administer as per World Health Organization's recommendation?
+  A) Varicella (Chicken pox)
+  B) Rotavirus and hepatitis
+  C) Measles, Mumps, Rubella
+  D) Diphtheria, Tetanus and pertussis
+#19407 [Matern]
+A mother does not want to discuss her child’s thalassemia diagnosis because the child lives far away. What is the nurse’s best approach?
+  A) Force discussion
+  B) Respect her wishes
+  C) Inform family members
+  D) Document without discussion
+#19408 [Matern]
+A mother does not want to know about her child’s leukemia. Options are slightly changed. What is the nurse’s priority action?
+  A) Provide full disclosure
+  B) Respect autonomy
+  C) Ask husband for consent
+  D) Notify social worker
+#19414 [Matern]
+A mother has more than one child diagnosed with congenital abnormalities. Based on this history, what is the most appropriate nursing consideration?
+  A) Genetic counseling needed
+  B) Normal occurrence
+  C) Preventable
+  D) Environmental factors
+#19427 [Matern]
+A mother is upset seeing her 2-year-old restrained with an NG tube. The nurse should explain
+  A) It is necessary to prevent the child from pulling out the tube
+  B) It helps the child breathe
+  C) It is only for decoration
+  D) It reduces infection
+#19433 [Matern]
+A mother of nine children is admitted to the hospital. Which of the following should the nurse assess first (initial assessment)?
+  A) Risk for postpartum hemorrhage
+  B) Signs of infection
+  C) Maternal bonding
+  D) Nutritional status
+#19436 [Matern]
+A mother refuses to vaccinate her child. What is the best nursing response?
+  A) Respect her decision completely
+  B) Threaten to call child services
+  C) Schedule follow-up appointment only A. Start IV 5% dextrose A. Check capillary refill time after blanching A. Educate that vaccination prevents diseases
+#19438 [Matern]
+A mother refuses to vaccinate her child. What should the nurse emphasize?
+  A) Prevent illness
+  B) It’s mandatory
+  C) Other parents do it
+  D) Doctor’s orders
+#19441 [Matern]
+A mother refuses vaccines for her child. What is the best nurse response?
+  A) Explain vaccines prevent disease
+  B) Force vaccination
+  C) Ignore refusal
+  D) Delay vaccination 195.14
+  ~site 19439: A mother refuses vaccination for her child. What is the best response? => Educate about benefits and risks
+#19442 [Matern]
+A mother repeatedly measures her baby’s weight. What is the main reason for this?
+  A) Monitor growth and nutrition
+  B) Predict future intelligence
+  C) Determine delivery method
+  D) Prevent infections
+#19450 [Matern]
+A mother shows signs of stress after her child is diagnosed with cancer. How can you help reduce her anxiety?
+  A) Avoid discussing the diagnosis
+  B) Refer to another department
+  C) Prescribe sedatives
+#19458 [Matern]
+A mother with 9 children is experiencing difficulty coping with family management. What is the primary factor influencing her situation?
+  A) Physical health problems
+  B) Educational level only
+  C) Age of the children
+#19465 [Matern]
+A mother with nine children, some with congenital anomalies, referred for counseling. Which model sees disability as social injustice?
+  A) Health belief
+  B) Biomedical
+  C) Sociopolitical
+  D) Economic
+  ~site 19431: A mother of nine children (three with congenital anomalies, one with Down syndrome) has low education and inco => Sociopolitical
+#19466 [Matern]
+A mother, 3 days postpartum, tells the nurse, "I'm so exhausted, I feel overwhelmed and hopeless. I can't seem to bond with my baby." Which question is the nurse's priority?
+  A) "Have you tried to sleep when the baby sleeps?"
+  B) "Do you have family support available to help you?"
+  C) "Are you taking your prenatal vitamins regularly?"
+  D) "Are you having any thoughts of harming yourself or the baby?"
+  ~site 15401: A postpartum mother appears hopeless and depressed. What is the priority question? => Do you have thoughts of harming yourself or the ba
+#19472 [Matern]
+A nurse allows a child to choose a toy during a painful procedure to reduce distress. This technique is called
+  A) Sedation
+  B) Distraction
+  C) Restraint
+  D) Avoidance
+#19475 [Matern]
+A nurse assesses an infant born 11 hours ago via C-section and hears moist lung sounds. What does this finding indicate?
+  A) Abnormal
+  B) Normal finding
+  C) Pneumothorax
+  D) Surfactant aspiration
+  ~site 19706: An infant born 11 hours ago by cesarean section has moist lung sounds. What is the most likely interpretation? => Normal finding
+#19483 [Matern]
+A nurse educates parents about bone healing in children. Which statement is most accurate?
+  A) 3 years for complete remodeling
+  B) Faster than adults
+  C) Varies by fracture
+  D) 6–8 weeks for union
+#19484 [Matern]
+A nurse examines a child. What finding indicates spina bifida occulta?
+  A) Tuft of hair
+  B) Visible sac
+  C) Paralysis
+  D) Hydrocephalus
+  ~site 20009: Sign of spina bifida occulta? => Tuft of hair
+#19489 [Matern]
+A nurse in the emergency department is assessing a child who fell and hit their head, now leaking a white fluid from the nose suspected to be cerebrospinal fluid (CSF). How should the nurse confirm this?
+  A) Test for protein levels
+  B) Check for glucose presence
+  C) Measure the pH value
+  D) Observe the fluid’s viscosity
+#19490 [Matern]
+A nurse in the emergency department is caring for a child who sustained a head injury and is now presenting with nasal leakage. What is the nurse’s first action?
+  A) Check for glucose
+  B) Report to physician
+  C) Assess patient condition
+#19492 [Matern]
+A nurse is administering immunizations to a 4-month-old infant during a well- child visit. Which vaccine is appropriate to give at this age?
+  A) BCG
+  B) Hep B
+  C) Pentavalent booster
+  D) MMR
+#19493 [Matern]
+A nurse is assessing a 3-year-old child in the emergency department who presents with fever, a barking cough, and stridor. The chest X-ray shows widening of the pretracheal space. What is the most likely diagnosis?
+  A) Pneumonia
+  B) Bronchitis
+  C) Asthma
+  D) Croup
+  ~site 18830: A 3-year-old child presents with hoarseness, barking cough, and inspiratory stridor. The most likely diagnosis => Croup
+#19495 [Matern]
+A nurse is assessing a 6-month-old infant during a well-child visit whose parents report a musty odor in the urine, fair skin, eczema, and developmental delays. The nurse suspects phenylketonuria (PKU). Which of the following is a classic symptom of this condition in children?
+  A) Dark urine and jaundice
+  B) Musty odor in urine and sweat
+  C) Excessive weight gain
+  D) Frequent diarrhea
+#19497 [Matern]
+A nurse is assessing a child with Tetralogy of Fallot who has clubbing in fingernails. What might be the reason for this clubbing?
+  A) Chronic infection
+  B) Nutritional deficiency
+  C) Genetic factors
+  ~site 18443: The nurse is assessing a child who has Tetralogy of Fallot observed that the child is having clubbing in his f => Prolonged tissue hypoxia
+#19498 [Matern]
+A nurse is assessing a child with fever, malaise, and vesicular rash. What is the most likely diagnosis?
+  A) Measles
+  B) Chickenpox
+  C) Rubella
+  D) Scarlet fever
+  ~site 19122: A child presents with fever and Koplik spots. What is the most likely diagnosis? => Measles
+#19500 [Matern]
+A nurse is assessing a pediatric patient diagnosed with Tetralogy of Fallot who exhibits clubbing of the fingernails. What is the underlying cause of this finding?
+  A) Hyperoxia
+  B) Hypoxia
+  C) Infection
+  D) Nutritional deficiency
+  ~site 18664: Clubbing of fingernails in Tetralogy of Fallot is due to: => Hypoxia
+#19501 [Matern]
+A nurse is assessing an 11-month-old infant who has vomited 10 times due to gastroenteritis and shows signs of moderate dehydration. How much fluid replacement (in mL/kg) should the nurse administer over the next 4-6 hours?
+  A) 10 mL/kg
+  B) 20 mL/kg
+  C) 50 mL/kg
+  D) 100 mL/kg
+#19508 [Matern]
+A nurse is caring for a 10-year-old child diagnosed with hyperthyroidism who exhibits irritability and restlessness in the pediatric unit. What is the best environmental intervention to promote the child’s comfort and reduce symptoms?
+  A) Encourage vigorous play activities
+  B) Provide a calm and quiet environment
+  C) Limit family visits to increase rest
+  D) Administer stimulants for energy
+#19509 [Matern]
+A nurse is caring for a child at risk of pressure ulcers. What is the most effective prevention?
+  A) Reposition every 2 hours
+  B) Keep skin moist
+  C) Use donut cushions
+  D) Limit fluids
+  ~site 2569: Which nursing action reduces risk of pressure ulcer formation? => Reposition every 2 hours
+#19514 [Matern]
+A nurse is caring for a child with acute otitis media. Which position helps relieve ear pain?
+  A) Supine
+  B) Side-lying on the affected side
+  C) Prone
+  D) Trendelenburg
+#19518 [Matern]
+A nurse is caring for a child with suspected meningococcal meningitis. What isolation is needed?
+  A) Contact
+  B) Droplet
+  C) Airborne
+  D) Protective
+  ~site 20207: What type of isolation is needed for a child with RSV? => Contact
+#19519 [Matern]
+A nurse is caring for an infant who has been separated from the mother due to hospitalization. The infant is refusing comfort from caregivers and showing signs of distress. The nurse recognizes this as which stage of separation anxiety?
+  A) Protest
+  B) Despair
+  C) Detachment
+  D) Refusal
+  ~site 19728: An infant separated from his mother cries loudly, searches for her, and refuses comfort from others. Which sta => Protest
+#19521 [Matern]
+A nurse is caring for an infant with hydrocephalus who is deteriorating rapidly. What is the priority action?
+  A) Prepare the infant for surgery
+  B) Restrict fluids
+  C) Position prone
+  D) Administer sedatives
+#19524 [Matern]
+A nurse is educating parents about preventing the spread of respiratory syncytial virus (RSV) in their infant. How is RSV primarily transmitted?
+  A) Contact
+  B) Airborne
+  C) Droplet
+  D) Blood
+#19527 [Matern]
+A nurse is educating parents of a child newly diagnosed with cerebral palsy about potential comorbidities. What percentage of patients with cerebral palsy typically develop cognitive impairment?
+  A) 20%
+  B) 50%
+  C) 80%
+  D) 100%
+#19529 [Matern]
+A nurse is evaluating a child presenting with fever, cough, and inflammation in the respiratory tract. The X-ray reveals widening of the pretracheal space. Based on these findings, which condition is most likely?
+  A) Croup
+  B) Pneumonia
+  C) Bronchitis
+  D) Asthma

@@ -1,0 +1,237 @@
+#11151 [Adult ]
+The Wassermann reaction test is primarily used for the diagnosis of which disease?
+  A) Tuberculosis
+  B) Malaria
+  C) Syphilis
+  D) Hepatitis B
+#11162 [Adult ]
+The breath sound in a patient with asthma is
+  A) Crackles
+  B) Wheeze
+  C) Stridor
+  D) Rhonchi
+  ~site 10137: Asthma sound is: => Wheezing
+#11166 [Adult ]
+The developmental stage from 2–8 weeks
+  A) Fetal
+  B) Embryonic stage
+  C) Neonatal
+  D) Pre-embryonic
+#11167 [Adult ]
+The diagnostic test used for Rheumatic (Rheumatoid) Heart Disease is
+  A) Antistreptolysin O titer (ASO)
+  B) ANA test
+  C) Rheumatoid factor
+  D) CRP
+#11175 [Adult ]
+The hepatitis B vaccine (HBV) is typically first administered at which time?
+  A) At birth
+  B) At 6 months
+  C) At 12 months
+  D) At 18 months A. At birth
+  ~site 11744: When is the Hepatitis B vaccine administered? => At birth, then 2, 4, 6 months
+#11180 [Adult ]
+The liver is primarily located in which area?
+  A) Left lower quadrant
+  B) Right upper quadrant
+  C) Left upper quadrant
+  D) Pelvic cavity
+  ~site 12027: Which quadrant of the abdomen contains most of the liver? => Right upper quadrant
+#11192 [Adult ]
+The most prominent cause of physiological jaundice in newborns is
+  A) Immature hepatic function
+  B) Decreased milk intake
+  C) Rh incompatibility
+  D) RBC enzyme defects
+#11193 [Adult ]
+The nurse asked another nurse to check the infusion pumps in the storage and clean them while she was cleaning. If one of them breaks, what should she do?
+  A) She tries to fix it.
+  B) She continues cleaning and closes the storage..
+  C) She continues cleaning and asks another nurse to report
+  D) She continues cleaning and then reports
+#11194 [Adult ]
+The nurse auscultates moist crackles in a patient’s lungs. What should be done?
+  A) Document as normal finding
+  B) Notify the doctor
+  C) Give cough syrup
+  D) Increase IV fluids
+#11195 [Adult ]
+The nurse begins a morning shift with the following see the doctor in the waiting room (see table)?
+  A) A first time mother who delivered two days ago and is having Difficulties breast feeding .
+  B) A60 year-old man who has a history of deep vein thrombosis and is taking daily heparin .
+  C) A76 year-old women who was hospitalized three days Previously with pneumonia .
+  D) A 56-year-old man who has used all his diuretic pills Coughing up sputum .
+  ~site 16364: The nurse begins a morning shift with the following patients: 1) a first-time mother who delivered two days ag => Four
+#11198 [Adult ] K=A
+The nurse forgot to raise side rails for patient.?
+  A) Breach in duty
+  B) Nature in duty
+  C) Assault
+#11210 [Adult ] K=A
+The nurse is conducting an interview of a 60-year-old client and is concerned about the possibility of benign prostatic hyperplasia. Which are characteristics of this disorder? Select all that apply.
+  A) Steroids
+  B) Nocturnal emissions
+  C) Decreased desire for sexual intercourse
+#11212 [Adult ]
+The nurse is giving health education about copper IUCD disadvantages. Which of the following is consider disadvantage for IUCD?
+  A) Cause Iron deficiency anaemia
+  B) Short term cost
+  C) Painful Insertion 1565. A patient was admitted with a head injury, recovered, and is now being discharged. Which discharge instruction is most appropriate? A. Repeat CT scan routinely
+#11214 [Adult ]
+The nurse is performing a Weber test. Which cranial nerve is being tested?
+  A) CN V (Trigeminal) :‫تلقرام‬ ‫قناتنا‬
+  B) CN VIII (Vestibulocochlear)
+  C) CN VII (Facial)
+  D) CN IX (Glossopharyngeal)
+  ~site 11823: Which cranial nerve is responsible for hearing? => CN VIII (Vestibulocochlear/Acoustic)
+#11234 [Adult ]
+The nurse should wear which of the following if she will enter room of patient diagnosed with small pox? with small pox?
+  A) Mask
+  B) Gloves and gown
+  C) N95 mask , gown and gloves
+  ~site 2492: When entering the room of a patient placed on Contact Precautions, the nurse should wear which personal protec => Gloves and Gown
+#11242 [Adult ]
+The nurse would icrease comfort of the patient with appendicitis by
+  A) Having the patient lie prone
+  B) Flexing the patient's right knee
+  C) Sitting the patient upright in a chair
+  D) Turning the patient onto his or her left side
+#11243 [Adult ]
+The nursing director wants to evaluate the quality of nursing care at in-patient areas... most important data source to identify quality of care?
+  A) Patient's complaints and time taken to resolve them
+  B) Patient's satisfaction level at the time of discharge
+  C) Details of nursing notes for patient's progress / clinical outcomes and documentation
+  ~site 8932: A nursing director wants to evaluate the quality of nursing care in inpatient units. Which is the most importa => Patient satisfaction level at discharge
+#11247 [Adult ]
+The patient complained from stomachache continue after eating for 2 to 3 hours The patient has increased weight 3 kg during . Which of the following is the most ?
+  A) Imbalance nutrition
+  B) Acute pain
+  C) Fluid volume deficit
+#11248 [Adult ]
+The patient has an order to receive 500 ml of normal saline in 6 hours. The IV set delivers 20 drops/ml. The IV was previously set to 30 drops/min. What should the nurse do?
+  A) Decrease to 15 drops/min
+  B) Decrease to 20 drops/min
+  C) Increase to 60 drops/min
+  D) Increase to 40 drops/min
+  ~site 5105: A patient is to receive 300 mL of normal saline over 5 hours. The IV set's drop factor is 20 drops/mL. How man => 20 drops/min
+#11249 [Adult ]
+The patient has kidney stones. What foods should the patient eat to prevent kidney stone?
+  A) Cranberry and prunes
+  B) Cola
+  C) Salt food
+  D) Liver
+#11250 [Adult ]
+The patient presented with severe chest pain, rated 7 on the scale, which started 3 days ago and has been increasing throughout the day. The nurse should question the patient further regarding the pain.
+  A) Timing
+  B) Radiation
+  C) Quality
+  D) Duration
+#11251 [Adult ] K=B
+The patient presents with symptoms of unilateral weakness and/or numbness, facial droop, and speech deficits ranging from mild dysarthria and mild aphasia to global aphasia. Which of the following best describes this patient's symptoms?
+  A) Brain stem
+  B) Middle cerebral artery damage
+  C) Posterior cerebral artery
+#11252 [Adult ] K=C
+The patient received a blood transfusion. After 30 minutes, the patient developed neck vein distension, pulmonary edema, increased blood pressure, tachycardia, and dyspnea. Which of the following nursing diagnoses is related to blood and occludes the patient's problem?
+  A) Hemolytic reaction (Patient and donor incompatibility)
+  B) Allergic reaction
+  C) Fluid volume excess
+#11253 [Adult ]
+The patient with cancer. He is on I. V infusion the nurse observed there is Extravasation. What should the nurse do?
+  A) Stop the Infusion immediately
+  B) Slow the rate
+  C) Report the doctor 670.female patient is diagnosed with deep-vein thrombosis. Which nursing diagnosis should receive the highest priority at this time? A. Impaired gas exchange related to increased blood flow.
+  ~site 332: A female patient is diagnosed with deep vein thrombosis. Which nursing diagnosis has the highest priority? => Altered peripheral tissue perfusion related to ven
+#11254 [Adult ] K=A
+The patient with sign of severe asthma. What is the treatment youwill administer first?
+  A) Corticosteroids.
+  B) Bronchodilator.
+  C) Beta agonist.
+  ~site 10869: Patient with severe asthma - first treatment: => Bronchodilator (Beta-2 agonist like Albuterol)
+#11262 [Adult ]
+The point midway between the symphysis pubis and the umbilicus is known as
+  A) McBurney’s point
+  B) Hegar’s sign
+  C) Midline reference point
+  D) Halfway pelvic landmark
+#11263 [Adult ]
+The primary focus of intervention for a patient experiencing an Anemia Crisis (e.g., Sickle Cell Crisis) should be
+  A) Fluid restriction and rest
+  B) Pain management and hydration
+  C) Administration of iron supplements
+  D) Increasing physical activity
+#11268 [Adult ]
+The speed of transmission of the disease from person to person?
+  A) Infection
+  B) Infectivity
+  C) Precaution
+#11273 [Adult ]
+The use of a personal ID and password for accessing patient records ensures which principle?
+  A) Data accessibility
+  B) Authorities authentication
+  C) Cost-effectiveness
+  D) Patient preference
+#11275 [Adult ] K=A
+There is a family that was exposed to a fire in their house when they were sleep but nothing happens to them but there is elderly man can’t walk lives with them, and they ask the nurse how can the do to protect the older man from the fire if it occur : A Put someone sleep with him
+  A) Put fire sensors on all the house
+  B) Keep his room near the exit
+  C) Keep the door and window opening
+#11276 [Adult ]
+These are the purpose of Review of Related Literature except
+  A) Reveal investigations
+  B) Reveal sources of data
+  C) Reveal what is the problem
+  D) Reveal the significant research personalities
+#11277 [Adult ] K=C
+Three educational sessions were planned. After the first session, participants were evaluated. This evaluation type is
+  A) Summative
+  B) Outcome
+  C) Formative
+#11281 [Adult ]
+Tidal volume calculation for 70 kg patient
+  A) 420
+  B) 490
+  C) 560 ml
+  D) 600
+  ~site 8488: A 70 kg adult requires tidal volume calculation (6–8 mL/kg). What is the appropriate tidal volume? => 560 mL
+#11282 [Adult ]
+Tinea infection is caused by which type of microorganism?
+  A) Virus
+  B) Bacteria
+  C) Fungus
+  D) Parasite
+#11284 [Adult ]
+To assess cranial nerve IX (glossopharyngeal), what should the nurse do?
+  A) Check pupil reaction
+  B) Test gag reflex
+  C) Assess hearing
+  D) Check eye movement
+  ~site 11290: To test cranial nerves IX and X, the nurse should: => Test gag reflex and observe swallowing
+#11286 [Adult ]
+To evaluate if a mother understands umbilical cord care instructions, the nurse should ask her to
+  A) Explain the procedure in her own words
+  B) Repeat the written instructions
+  C) Sign a consent form B. Decrease the number of nursing staff B. Help her sit up first, then assist to stand B. Demonstrate the cleaning technique
+#11288 [Adult ]
+To prevent middle ear infection in infants, you should?
+  A) Keep baby in supine position
+  B) Clean ears regularly
+  C) Use ear drops
+  ~site 19520: A nurse is caring for an infant with a middle ear infection. What is the best advice to the mother? => Feed the baby upright and burp frequently after bo
+#11292 [Adult ] K=A
+Toxic chemical exposure among workers. What type of study?
+  A) Cohort study
+  B) Case series
+  C) Cross-sectional
+  ~site 11037: Relative Risk can be directly calculated from data collected in which type of study? => Cohort study
+#11296 [Adult ]
+Trousseau's sign is a sign of hypocalcemia elicited by compressing the brachial artery with a blood pressure cuff for
+  A) 1 minute
+  B) 2 minutes
+  C) 3 minutes
+  D) 5 minutes
+#11297 [Adult ] K=A
+Two groups of women: high salt intake = higher HTN risk; low salt intake = lower risk. Type of study?
+  A) Cohort study
+  B) Randomized control trial
+  C) Case report

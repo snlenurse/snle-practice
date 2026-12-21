@@ -1,0 +1,238 @@
+#19530 [Matern]
+A nurse is making a home visit to parents who lost their infant to respiratory distress. What is the priority?
+  A) Give pamphlets
+  B) Allow them to express feelings and grief
+  C) Assess the home
+  D) Teach about future pregnancies
+#19531 [Matern]
+A nurse is monitoring the respiratory status of a 2-year-old child admitted for observation after a minor procedure. Which respiratory rate (breaths per minute) indicates effective respiration for this age group?
+  A) 10
+  B) 24
+  C) 70
+  D) 90
+#19533 [Matern]
+A nurse is performing a painful procedure on a child. Which intervention would be most appropriate to reduce the child's pain and anxiety?
+  A) Administer sedation before the procedure
+  B) Restrain the child to complete the procedure quickly
+  C) Perform the procedure without preparation
+#19541 [Matern]
+A nurse is providing discharge education to a parent after their child received the BCG vaccine. Which statement by the nurse is correct regarding expected reactions?
+  A) Report fever immediately
+  B) Swelling and mild fever are normal
+  C) Give antibiotics
+  D) Avoid bathing
+#19542 [Matern]
+A nurse is responding to a child experiencing a seizure in the pediatric unit. What is the first priority action?
+  A) Administer diazepam immediately
+  B) Insert an oral airway
+  C) Ensure the child’s safety
+  D) Restrain the child’s limbs
+#19543 [Matern]
+A nurse is responding to a child who is vomiting bright red blood in the emergency department. Which position should the nurse place the child in to prevent aspiration?
+  A) Supine
+  B) Side-lying
+  C) Sitting
+  D) Prone
+  ~site 20719: A child who underwent tonsillectomy earlier in the day begins vomiting bright red blood in the recovery room.  => Side-lying
+#19549 [Matern]
+A nurse is teaching the mother of an infant with PDA. What important information should be included?
+  A) It will close in days
+  B) Follow-up is needed; many close within 6 months to 1 year
+  C) Immediate surgery always required
+  D) No follow-up needed
+#19556 [Matern]
+A nurse observes a child with clubbing fingers. This indicates
+  A) Congenital heart disease with hypoxia
+  B) Nutritional deficiency
+  C) Rheumatic fever
+  D) Dehydration
+#19561 [Matern] K=C DIS
+A nurse prepares to administer a 3ml injection via intramuscular injection to a 5-year-old child. The nurse selects which site to administer the medication?
+  A) Rectus femoris.
+  B) Deltoid.
+  C) Ventrogluteal
+  D) Vastus lateralis Note: Intramuscular injection sites are chosen based on the child’s age and muscle development of the child. The ventrogluteal muscle is the ideal choice to
+  ~site 19536: A nurse is preparing to administer an intramuscular injection to a 2-year-old child. Which site is most approp => Vastus lateralis
+#19567 [Matern]
+A nurse shares a baby picture to the group. What should she obtain first?
+  A) Mother’s consent
+  B) Father’s consent
+  C) Institutional approval
+  D) No consent needed
+#19572 [Matern]
+A nurse teaches a child how to inject insulin. What is appropriate?
+  A) Teach the child with parents present
+  B) Teach child alone
+  C) Let parents do it entirely
+  D) Demonstrate once only
+#19580 [Matern]
+A patient has poor financial status, is unemployed, cannot support his children, is considering leaving his wife, and smokes 20 cigarettes per day. What should the nurse prioritize in care?
+  A) Quit smoking
+  B) Provide financial counseling
+  C) Offer marital counseling
+  D) Encourage more physical activity
+#19593 [Matern]
+A pediatric nurse measures BP for a child using an adult-sized cuff because no small size is available. What will happen to the reading?
+  A) Higher than actual BP
+  B) Lower than actual BP
+  C) Accurate reading
+  D) Cannot be measured
+  ~site 19550: A nurse measures a child’s blood pressure using an adult-size cuff because no pediatric cuff is available. Wha => The reading will be falsely low
+#19595 [Matern]
+A pediatric nurse wants to integrate spiritual care. What is the best action?
+  A) Ask about religious leaders
+  B) Validate family beliefs
+  C) Provide religious materials
+  D) Pray with the family
+#19596 [Matern]
+A pediatric nurse wants to integrate spiritual care. What's best? :‫تلقرام‬ ‫قناتنا‬ A. Validate family beliefs
+  A) Accept that kids have limited understanding
+  B) Focus on parents only
+  C) Avoid discussing beliefs
+#19598 [Matern]
+A pediatric patient is diagnosed with rotavirus infection. Which statements are true about this condition?
+  A) Causes gastroenteritis
+  B) Vaccine available
+  C) Highly contagious
+  D) All of the above
+#19601 [Matern]
+A pediatric patient presents with acute appendicitis. What is the first nursing action?
+  A) Administer pain medication as ordered
+  B) Apply heat to the abdomen
+  C) Encourage oral fluid intake B. Encourage increased fluid intake B. Ensure strict adherence to prescribed medications B. Prepare the patient for ultrasound
+  ~site 19102: A child presents to ER with suspected acute appendicitis. What is the first nursing action? => Prepare for ultrasound and assessment
+#19603 [Matern]
+A pediatric unit has frequent cases of IV infiltration. What is the best intervention?
+  A) Ignore the issue
+  B) Change all IV fluids
+  C) Provide nurse training and competency evaluation
+  D) Stop IV therapy
+#19605 [Matern] K=B DIS
+A postpartum mother states, “Someone stole my baby and wants to kill me.” The nurse notes a history of psychiatric illness. What is the priority action?
+  A) Ignore the statement
+  B) Assess the mother’s safety and mental status immediately
+  C) Discharge the patient
+  D) Contact community services without assessment
+#19606 [Matern]
+A pregnant patient with diabetes asks about her baby’s likely condition at birth.
+  A) Baby may be small for gestational age
+  B) Baby may be macrosomic (larger than average)
+  C) Baby will be premature
+  D) Baby will have low blood sugar
+#19614 [Matern]
+A pregnant woman with gestational diabetes delivered at 39 weeks, baby weight 4800g. What is the baby most at risk for?
+  A) Hyperglycemia
+  B) Respiratory distress
+  C) Birth trauma
+#19618 [Matern]
+A preterm baby weighing 1000 grams at 24 weeks gestation is assessed using the growth chart. What is the approximate percentile for this baby?
+  A) 10%
+  B) 50%
+  C) 90%
+  D) 75%
+#19620 [Matern]
+A question from the “mother of nine children” scenario refers to
+  A) Placenta previa
+  B) Grand multiparity
+  C) Hyperemesis
+  D) Ectopic pregnancy
+#19630 [Matern]
+A school nurse notices a child developing wheezing and respiratory distress after playing. She administers medication immediately. What type of intervention is this?
+  A) Primary prevention
+  B) Secondary prevention
+  C) Emergency intervention
+  D) Tertiary prevention
+#19637 [Matern]
+A school-age child has Rubeola (Measles). What type of isolation is necessary to prevent transmission to other children in the school setting?
+  A) Contact isolation
+  B) Droplet isolation
+  C) Airborne isolation
+  D) Standard precautions only
+  ~site 529: What is the type of isolation for a patient with chickenpox? => Airborne isolation
+#19645 [Matern]
+A teenage girl cannot administer insulin to herself. What should the nurse do?
+  A) Make her come back every few weeks
+  B) Teach the patient and empower self-care
+  C) Teach her parents exclusively
+  D) Switch to oral meds
+#19654 [Matern]
+A teenager girl cannot administer insulin. Nurse's action
+  A) Make her come back to hospital
+  B) Teach the patient step-by-step
+  C) Teach parents
+  D) Change treatment
+#19659 [Matern]
+A vaccine schedule question where the correct answer was
+  A) At birth
+  B) At 6 months
+  C) At 9 months
+  D) At 1 year
+  ~site 11744: When is the Hepatitis B vaccine administered? => At birth, then 2, 4, 6 months
+#19670 [Matern]
+Adolescent with primary amenorrhea. First assessment to rule out
+  A) Cancer
+  B) Pregnancy
+  C) Hormonal imbalance
+  D) Infection
+#19671 [Matern] K=A DIS
+Advise mother to give child foods rich in Vitamin D. Which foods?
+  A) Fish and egg yolk
+  B) Rice and bread
+  C) Vegetables only
+  D) Fruits only
+  ~site 8132: Foods rich in vitamin D include: => Fish and egg yolk
+#19676 [Matern] K=B
+An 11-month-old child in the ICU is receiving IV fluids. How should the nurse calculate urine output?
+  A) Insert a catheter
+  B) Diaper weight
+  C) Collect urine in a bag
+#19677 [Matern] K=B
+An 11-month-old child in the intensive care unit is receiving intravenous fluids. How should the nurse calculate the urine output?
+  A) Insert a catheter
+  B) Diaper weight
+  C) Collect urine in a bag
+#19678 [Matern] K=B
+An 11-month-old girl (8 kg) has diarrhea 10 times daily, pale skin, and dry mucous membranes (signs of dehydration). How many ml of oral rehydration solution (ORS) should she take initially over 4 hours?
+  A) 400 ml
+  B) 600 ml
+  C) 800 ml
+#19690 [Matern]
+An 18-month-old child is due for routine immunizations. Which vaccination is typically administered at this age?
+  A) Hepatitis B vaccine
+  B) DTaP booster
+  C) Rotavirus vaccine
+  ~site 19687: An 18-month-old child arrives for immunization. Which vaccine is commonly scheduled at this age? => MMR and DTaP booster
+#19726 [Matern]
+An infant refuses both breastfeeding and bottle feeding. What is the most appropriate immediate nursing intervention?
+  A) Force feed with a syringe
+  B) Wait until the baby gets hungry
+  C) Offer different formula types
+#19733 [Matern]
+An infant with spina bifida requires monitoring of which parameter?
+  A) Weight
+  B) Length
+  C) Blood pressure
+#19735 [Matern]
+Appropriate precaution when drawing blood from a child
+  A) Airborne
+  B) Droplet
+  C) Standard
+  D) Contact
+  ~site 1847: How should the nurse protect herself when drawing blood from a patient? => Standard precautions
+#19736 [Matern] K=B
+As parents with three children, which type of food should be maximized for their kids?
+  A) Fat
+  B) Protein
+  C) Carbohydrate
+#19741 [Matern]
+Baby boy birth weight is 3 kg what the expected weight ate age of year ?
+  A) 7
+  B) 9
+  C) 11
+  D) 13
+#19742 [Matern]
+Baby complains of difficulty breathing and nasal flaring. What is the diagnosis?
+  A) Pneumonia
+  B) Bronchiolitis
+  C) Asthma
+  ~site 17962: A preterm infant (24 weeks) has nasal flaring, retractions, and respiratory distress. What is the most likely  => Respiratory distress syndrome (RDS)

@@ -1,0 +1,235 @@
+#6373 [Adult ] K=B
+A community nurse discovers a diabetic patient missed two appointments and is now fatigued. What is the most appropriate intervention?
+  A) Empower the patient regarding disease management
+  B) Correct misconceptions about diabetes and lifestyle
+  C) Build trust and respect cultural habits
+#6382 [Adult ]
+A community nurse visits an undiagnosed woman at home, finds high blood sugar, and refers her to health center for further examination. What level of prevention is this?
+  A) Primary prevention
+  B) Tertiary prevention
+  C) Health promotion
+  ~site 6381: A community nurse visits a patient with a history of stroke and discovers elevated blood glucose during assess => Secondary prevention
+#6383 [Adult ] K=B
+A community nurse visits schools for immunization, during assessment of a child, she feels resonance sound all over the lung, what interventions should do ?
+  A) Refer child to the hospital
+  B) Documents the normal finding
+  C) Stop vaccination
+#6388 [Adult ]
+A disease spread across Africa, Latin America, and the Middle East killing 200–300 million people is classified as
+  A) Epidemic
+  B) Pandemic (student answer)
+  C) Endemic
+  D) Sporadic
+#6395 [Adult ]
+A formulated plan in community health represents
+  A) Community organization
+  B) Individual care
+  C) Hospital discharge
+  D) Emergency response
+#6401 [Adult ] K=A
+A measles epidemic has been reported in the community. A public health nurse is assigned to develop preventive interventions to reduce the spread of infection, particularly among infants and young children. Which intervention should the nurse prioritize?
+  A) Give vaccines to 3 and 6 months old infants
+  B) Five 6 - 8 infants vitamin K
+  C) Instruct the mother to feed their babies adequately for their immunity
+#6412 [Adult ] K=A
+A nurse is discussing BCG vaccine for Hajj pilgrims. What type of prevention is it, considering airborne spread?
+  A) Primary
+  B) Secondary
+  C) Tertiary
+  ~site 6413: A nurse is discussing Hajj vaccination. What level of prevention is it? => Primary
+#6419 [Adult ]
+A nurse is providing education to a pilgrim who is preparing for Hajj and inquires about the required vaccinations to prevent infectious diseases during the pilgrimage. This nursing intervention represents which level of prevention?
+  A) Secondary
+  B) Tertiary
+  C) Primary
+  D) Rehabilitation
+  ~site 6678: A pilgrim is preparing for Hajj. Vaccination before Hajj is considered which level of prevention? => Primary
+#6422 [Adult ]
+A nurse is teaching a group of healthcare workers about strategies to reduce the incidence of hospital-acquired infections in the unit. What is the most important topic the nurse should emphasize?
+  A) Mask use
+  B) Gloves only
+  C) Hand hygiene
+  D) Isolation rooms
+  ~site 2229: The most important measure to reduce hospital-acquired infections is: => Hand hygiene
+#6426 [Adult ]
+A nurse is teaching elderly clients at a community center. Which vaccine is especially important for adults over 65?
+  A) Hepatitis B
+  B) Influenza vaccine
+  C) Varicella
+  D) Tetanus only
+#6440 [Adult ]
+A public health nurse is developing a strategy to limit the spread of tuberculosis (TB) in Saudi Arabia as part of national health initiatives. What is the most effective intervention?
+  A) Administering the BCG vaccine
+  B) Promoting hand hygiene only
+  C) Isolating all suspected cases immediately
+  D) Providing nutritional supplements
+#6441 [Adult ]
+A public health nurse is explaining to pilgrims why certain vaccinations are mandatory before performing Hajj. This requirement is an example of which level of prevention?
+  A) Secondary prevention
+  B) Tertiary prevention
+  C) Primary prevention
+  D) Health promotion only
+  ~site 6517: Hajj vaccinations are an example of which level of prevention? => Primary prevention
+#6455 [Adult ]
+A student went to a school nurse and after the visit, the nurse asked the student about his opinion of this visit. What does this mean?
+  A) Feedback
+  B) Assessment
+  C) Counseling
+  D) Documentation
+#6466 [Adult ]
+An epidemic refers to the occurrence of disease that is
+  A) Always present in a community at expected levels
+  B) Occurs in multiple countries simultaneously
+  C) Affects only immunocompromised individuals C. Semi-Fowler position C. Occurs in excess of normal expectancy in a community
+#6467 [Adult ] K=C
+An infection control nurse conducts surveillance on hospital staff's adherence to flu precautions and provides awareness training. What is the goal of this nursing practice?
+  A) Infection control management.
+  B) Research and survey.
+  C) Primary prevention.
+#6468 [Adult ]
+An infection control nurse notices purulent exudates, redness and tenderness on a surgical wound site. Which of the following is the best possible action to minimize the incidence of wound infection?
+  A) Perform assessment of pain on the wound site
+  B) Wash hands before and after each patient activity
+  C) Encourage adequate intake and early ambulation
+  D) Change dressing daily
+#6474 [Adult ] K=B
+Between 2000 –2001, meningitis spread in Saudi Arabia during Hajj season, leading to annual vaccination for pilgrims until control was achieved. This situation is considered
+  A) Pandemic
+  B) Epidemic
+  C) Endemic
+  ~site 6561: Meningitis spread during hajj is considered: => Epidemic
+#6478 [Adult ]
+Community Health When developing a community program, what should be considered?
+  A) Only the cost of the program B. The program's success in other communities
+  B) The staff workload
+  C) The time of the year
+#6479 [Adult ] K=B
+Community health nurse visited Alzheimer's disease patient. The patient complained from bruises and many injuries. The caregiver denied r this Nursing diagnosis fo caused for patient. What is the any fallness patient?
+  A) Impaired memory related to disease process
+  B) Risk of injury related to lack of judgment, impaired cognitive, neglecting of caregiver
+  C) Impaired physical mobility related to immobilization 1145- A patient with server diverticulitis had surgery for placement of a colostomy. The patient is upset, crying, and will not look at the colostomy.
+#6480 [Adult ] K=A
+Community health nurse was visiting people in certain area for observation and assessment. She found their high risk for lead poison. She refer all to get lab invistigation and doing tests. What is the type for that?
+  A) Screening
+  B) Survillance
+  C) Assessment
+#6482 [Adult ]
+Community nurse documents demographic information. This refers to
+  A) Data
+  B) Information
+  C) Knowledge (student
+#6486 [Adult ] K=A
+During Haji timing there is outbreak of meningitis in KSA. The Saudi helath authority request the vaccine. What is the type of disease ?
+  A) Epidemic
+  B) Pandemic
+  C) Endemic
+#6489 [Adult ]
+During Hajj season, multiple cases of meningitis suddenly appear in a population. This pattern is best described as
+  A) Endemic
+  B) Epidemic
+  C) Sporadic
+  D) Pandemic only
+  ~site 6560: Meningitis spread during Hajj is described as: => Epidemic
+#6506 [Adult ]
+During a home visit, which phase of the nursing process accomplishes the nursing interventions?
+  A) Initial
+  B) Closing
+  C) Action
+  D) Terminal
+  ~site 19619: A primary health care nurse refers a mother for counseling due to multiple congenital anomalies in her childre => Action
+#6509 [Adult ]
+Epidemic disease (staphylococcal). What should nurses do?
+  A) Wash hands before and after
+  B) Wear gloves only
+  C) Mask only
+  D) No precaution
+#6514 [Adult ]
+Hajj vaccination is considered which type of precaution?
+  A) Secondary precaution
+  B) Tertiary precaution
+  C) Universal precaution A. Primary precaution
+#6515 [Adult ]
+Hajj vaccination is required for which type of disease?
+  A) Pandemic
+  B) Epidemic
+  C) Endemic
+  ~site 6552: Malaria is considered? => Endemic
+#6518 [Adult ]
+Hajj vaccines are considered
+  A) Secondary prevention
+  B) Tertiary prevention
+  C) Quaternary prevention
+  ~site 6292: The Hajj vaccine is considered what type of prevention? => Primary prevention
+#6523 [Adult ]
+Home care nurse visits a stroke patient and notes gangrene in his fingers. She refers him to the clinic. What type of prevention is being applied?
+  A) Primary prevention
+  B) Secondary prevention
+  C) Tertiary prevention
+  D) Rehabilitation
+  ~site 6453: A stroke patient has high blood glucose and is transferred to hospital. What level of prevention is this? => Secondary prevention
+#6538 [Adult ] K=C
+In Saudi Arabia, TB incidence is approximately 10–13 cases per 100,000 population. Which intervention is most effective in preventing the spread of TB?
+  A) Mass BCG vaccination
+  B) Increased ventilation in public areas
+  C) Early screening programs
+  ~site 2548: Which intervention is most effective in preventing the spread of TB? => TB screening programs
+#6541 [Adult ]
+In a village near Jeddah, there is a measles outbreak. What should the community nurse do?
+  A) Give measles vaccine to children 6 months old
+  B) Give vitamin A to 6–11 months
+  C) Tell mothers to keep babies indoors
+  D) Encourage breastfeeding only
+#6545 [Adult ]
+Influenza originated in Hong Kong, then spread to two towns and later to two countries. This pattern represents which type of disease spread?
+  A) Epidemic
+  B) Pandemic
+  C) Endemic
+  D) Sporadic
+  ~site 6251: A flu that started in Hong Kong and spread to many other countries is called: => Pandemic
+#6566 [Adult ]
+Obesity in Saudi Arabia is best described as
+  A) Endemic
+  B) Pandemic
+  C) Sporadic B. Twice a week with warm water and mild soap B. Fowler position B. Epidemic
+  ~site 6296: The increasing prevalence of obesity in Saudi Arabia over recent years is best described as: => Epidemic
+#6568 [Adult ] K=A
+Obesity spread in Saudi Arabia is? Epidemic . A
+  A) ICU
+  B) Pandemic C. Endemic
+  C) Sporadic ? spread in Saudi Arabia is Increase BMI
+  ~site 6567: Obesity increasing in Saudi Arabia is considered: => Epidemic
+#6571 [Adult ]
+Patient education most important in case of eye infection (conjunctivitis / transmission prevention)
+  A) Proper hand hygiene and avoid sharing personal items / towels
+  B) Apply warm pads
+  C) Wash face two times a day
+  D) Take more fluids 280. Colonized infection is: A. Germs are on the body but do not make you sick / show no symptoms of infection B. Active disease C. Contagious outbreak
+#6581 [Adult ]
+Saudi Arabia has high TB prevalence. Which interventions reduce incidence?
+  A) BCG vaccination
+  B) Patient education sessions
+  C) Only antibiotics
+  D) Isolation of all patients
+#6586 [Adult ]
+Sudden cases of meningitis appearing during Hajj season would be classified as
+  A) Endemic
+  B) Pandemic
+  C) Sporadic B. Storming B. Epidemic
+  ~site 6484: A sudden outbreak of meningitis occurs during Hajj. This is classified as: => Epidemic
+#6587 [Adult ]
+Suggested
+  A) Vector
+  B) Airborne
+  C) Direct contact
+  D) Common vehicle Suggested
+  ~site 6233: The nurse is assigned to care for the a patient with Ebola virus disease. Which of the following is the most c => Direct contact
+#6588 [Adult ]
+Suggested
+  A) Droplet
+  B) Contact
+  C) Airborne Suggested
+#6594 [Adult ] K=B
+The community nurse was instructing for two partners will marry and advise them about health life and obligations. What is this considering?
+  A) Counseling
+  B) Education
+  C) Screening

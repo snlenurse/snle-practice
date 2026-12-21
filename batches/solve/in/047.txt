@@ -1,0 +1,254 @@
+#7182 [Adult ]
+A patient presents with tachycardia and hypotension. What is the most likely cause?
+  A) Hypertensive crisis
+  B) Bradycardia
+  C) Hypervolemia A. Hypovolemic shock A. Fluid volume deficit
+#7192 [Adult ]
+A patient suddenly develops right arm weakness, slurred speech, and a change in Glasgow Coma Scale (GCS). Which part of the brain is most likely affected?
+  A) Cerebellum
+  B) Brain stem
+  C) Posterior brain
+  D) Occipital lobe
+#7200 [Adult ]
+A patient weighing 70 kg requires tidal volume calculation for ventilation. What is the tidal volume?
+  A) 420 mL (6 mL/kg standard)
+  B) 700 mL
+  C) 350 mL
+  D) 600 mL 195.12
+  ~site 8488: A 70 kg adult requires tidal volume calculation (6–8 mL/kg). What is the appropriate tidal volume? => 560 mL
+#7205 [Adult ]
+A patient with a Do Not Resuscitate (DNR) order is currently on mechanical ventilation and stable. What is the appropriate nursing action?
+  A) Remove mechanical ventilation immediately
+  B) Continue aggressive treatment in ICU
+  C) Ignore the DNR order due to current ventilation A. Contact precautions with private room A. Iron deficiency anemia A. Transfer the patient to the medical ward
+#7207 [Adult ]
+A patient with a history of hypertension is experiencing symptoms of angina. The ECG shows no ST elevation but there is T-wave inversion. What is the most likely diagnosis?
+  A) Myocardial Infarction
+  B) Heart failure C. Myocardial Ischemia
+  C) Pericarditis
+#7212 [Adult ]
+A patient with burns is assessed for fluid resuscitation using the percentage of body surface area burned. Which formula is typically used?
+  A) Parkland formula
+  B) Glasgow formula
+  C) Brooke formula
+  D) Burn index method
+#7215 [Adult ]
+A patient with colostomy shows signs of complications. What indicates a problem?
+  A) Normal pink color
+  B) Slight swelling
+  C) Clear output B. Uncompensated respiratory acidosis B. Dark purple skin around stoma
+#7229 [Adult ]
+A patient with increased ICP, what is expected?
+  A) Restlessness
+  B) Dyspnea
+  C) Bradypnea
+  D) Tachycardia
+#7241 [Adult ]
+A patient with respiratory disease has ABG done. What is the expected result?
+  A) Compensated respiratory acidosis
+  B) Metabolic alkalosis
+  C) Normal values
+  ~site 7068: A patient experienced drowning. What is the expected ABG finding? => Respiratory acidosis
+#7244 [Adult ]
+A patient with second degree AV block. After confirming safety in patient arrest/emergency, what is the second action?
+  A) Check responsiveness
+  B) Shout for help / Activate emergency response
+  C) Start chest compressions
+  D) Defibrillate
+  ~site 3202: A patient collapses in cardiac arrest. After confirming scene safety, what is the next action? => Check responsiveness
+#7255 [Adult ]
+A patient with trauma drinks excessive fluids and urinates frequently. What is the likely diagnosis?
+  A) Diabetes mellitus
+  B) Diabetes insipidus
+  C) Heart failure
+  D) Hypertension
+#7260 [Adult ] K=B DIS
+A patient's ABG shows pH 7.48, PaCO2 30 mmHg, and HCO3 24 mEq/L. What is the interpretation?
+  A) Respiratory acidosis
+  B) Respiratory alkalosis
+  C) Metabolic acidosis
+  D) Metabolic alkalosis
+  ~site 7261: A patient's ABG shows pH 7.50, HCO3 31, and PaCO2 10 (normal range 4–6). What is the interpretation? => Metabolic alkalosis
+#7269 [Adult ]
+A patient’s ECG strip shows a rapid ventricular rhythm with wide QRS complexes and no clear P waves. What is the rhythm?
+  A) Atrial tachycardia
+  B) Ventricular tachycardia
+  C) Atrial bradycardia
+  D) Ventricular bradycardia
+  ~site 7345: An ECG strip shows a rapid rhythm with wide QRS complexes and no visible P waves. What is the rhythm? => Ventricular Tachycardia (VT)
+#7270 [Adult ]
+A patient’s arterial blood gas (ABG) results are: pH 7.30, PaCO₂ 50 mmHg, HCO₃⁻ 24 mEq/L. Which condition does this indicate?
+  A) Respiratory acidosis
+  B) Respiratory alkalosis
+  C) Metabolic acidosis
+  D) Metabolic alkalosis
+  ~site 7301: ABG results for a patient in respiratory distress: pH: 7.30,PaCO₂: 55 mmHg, HCO₃: 24 mEq/L. How should the nur => Respiratory acidosis
+#7271 [Adult ]
+A patient’s arterial blood gas (ABG) results are: pH: 7.35 , PaCO₂: 45 mmHg, HCO₃: 25 How would you interpret these results?
+  A) Respiratory acidosis, uncompensated
+  B) Respiratory acidosis, compensated
+  C) Metabolic acidosis, compensated
+  D) Metabolic alkalosis, uncompensated
+  ~site 7042: A nurse reviews the following arterial blood gas (ABG) results: pH = 7.28, PaCO₂ = 30 mmHg, HCO₃⁻ = 18 mEq/L.  => Partially compensated metabolic acidosis
+#7292 [Adult ]
+A wife asks permission to help care for her husband who is admitted to ICU. What is the most appropriate nursing action?
+  A) Refuse completely
+  B) Ask the head nurse first
+  C) Allow her to assist with brushing teeth, applying moisturizer to the back, and combing hair
+  D) Allow full participation in care
+#7299 [Adult ]
+ABG report: pH 7.20, HCO3 20, PCO2 35. Interpretation
+  A) Metabolic acidosis
+  B) Respiratory alkalosis
+  C) Respiratory acidosis
+  D) Metabolic alkalosis
+  ~site 21060: Pyloric stenosis causes: => Metabolic alkalosis
+#7304 [Adult ]
+ABG results: low pH, high CO₂, normal HCO₃ indicate
+  A) Metabolic acidosis
+  B) Compensated respiratory acidosis
+  C) Uncompensated respiratory acidosis
+  ~site 7311: ABG: low pH, high PCO₂, normal HCO₃ — interpretation: => Uncompensated respiratory acidosis
+#7312 [Adult ]
+ABG: pH 7.50, CO₂ 30, HCO₃ 24. Interpretation?
+  A) Metabolic acidosis
+  B) Respiratory alkalosis
+  C) Respiratory acidosis
+  D) Metabolic alkalosis
+  ~site 7323: An ABG result shows pH 7.50, PaCO₂ 30 mmHg, HCO₃⁻ 24 mEq/L. How should the nurse interpret this? => Respiratory alkalosis
+#7315 [Adult ]
+Acid-base balance with symptoms shows what condition?
+  A) Metabolic acidosis
+  B) Respiratory acidosis
+  C) Metabolic alkalosis B. Fibula dislocation B. Calories and proteins B. Uncompensated respiratory alkalosis due to hypoxia
+  ~site 22229: A patient is admitted with severe vomiting. Which acid-base imbalance is most likely? => Metabolic alkalosis
+#7316 [Adult ]
+Acute accumulation of fluid in the lungs’ alveoli and interstitial spaces due to left-sided heart failure or severe cardiac overload. It’s a medical emergency. 🔹 Causes
+  A) Left-sided heart failure (most common)
+  B) MI or ischemic damage
+  C) Fluid overload (renal failure, IV excess)
+  D) Hypertensive crisis
+  E) Valvular disease (mitral/aortic)
+#7318 [Adult ]
+After third-degree burns over 30% of the body, which instruction is important because of loss of serum and immune function? (Ghaith 2, p. 51)
+  A) Wash hands frequently each day
+  B) Wear supplemental oxygen at night
+  C) Wear masks in public spaces
+  D) Take a multivitamin at night
+  ~site 2804: When planning discharge teaching for a patient treated for third-degree burns over 30% of the body, the nurse  => Wear a mask while in public spaces
+#7319 [Adult ]
+Airway, O₂ (high metabolic demand → hypoxia risk) 2. Antithyroid meds (PTU, methimazole) 3. Beta-blockers (propranolol) to control HR & BP 4. Cooling measures (cooling blanket, acetaminophen – NOT aspirin, which increases free T4) 5. IV fluids & electrolytes
+  A) High fever (up to 105 °F / 40.5 °C)
+  B) Severe tachycardia (can lead to arrhythmias, HF)
+  C) Hypertension → then hypotension/ shock
+  D) Agitation, delirium, seizures, coma
+  E) GI: N/V, diarrhea • Everything very high Myxedema Coma (Severe complication of hypothyroidism) Hormonal • Life-threatening emergency from severe untreated or decompensated
+#7321 [Adult ]
+An 82 year old man who is dehydrated and lethargic was admitted after being found on the floor at home by a family member. X-ray report reveals a fractured left femur. A family member asks if the client has lost blood HCT 0.45 0.42-0.52
+  A) Circulating blood volume is within normal limits
+  B) Emergency surgery must be scheduled by physician
+  C) There has been little or no bleeding from fractured from fractured site
+  D) A normal or elevated Hct can be misleading in a client who is dehydrated.
+#7326 [Adult ]
+An ECG shows PVCs (Premature Ventricular Contractions). What should the nurse monitor?
+  A) Blood pressure
+  B) Cardiac rhythm and frequency of PVCs
+  C) Respiratory rate
+  D) Temperature
+#7336 [Adult ]
+An ECG shows irregular waves with no identifiable QRS complexes. Which cardiac rhythm is indicated?
+  A) Atrial flutter
+  B) Ventricular fibrillation
+  C) Ventricular tachycardia
+  D) Asystole
+  ~site 6855: An ECG strip shows chaotic, irregular waves with no identifiable QRS complexes. What is the rhythm? => Ventricular fibrillation
+#7343 [Adult ]
+An ECG strip shows a narrow QRS complex with a heart rate >150 bpm and absent P waves. This rhythm is MOST consistent with
+  A) Ventricular tachycardia
+  B) Atrial fibrillation
+  C) Supraventricular tachycardia (SVT)
+  D) Sinus tachycardia
+  ~site 7327: An ECG shows a narrow-complex tachycardia with a rate of 180 bpm and absent visible P waves. Which rhythm is m => Supraventricular tachycardia (SVT)
+#7348 [Adult ]
+An ICU nurse reviews chart of a 47-year-old man on mechanical ventilator. ABG results: HCO3 24 (normal 22-28), PCO2 10.66 KPa (elevated, normal 4.7-6.0), pH 7.16 (acidotic, normal 7.36-7.45), PO2 6.13 KPa, SaO2 81%. What condition is the patient experiencing presently?
+  A) Metabolic acidosis
+  B) Metabolic alkalosis
+  C) Respiratory acidosis (high PCO2, low pH, normal HCO3)
+  D) Respiratory alkalosis
+#7362 [Adult ]
+An arterial blood gas (ABG) result shows low pH and elevated PaCO₂. Which acid-base imbalance does this indicate?
+  A) Metabolic acidosis
+  B) Metabolic alkalosis
+  C) Respiratory acidosis
+  D) Respiratory alkalosis
+  ~site 6847: ABG results show low pH and elevated PaCO₂. What is the interpretation? => Respiratory acidosis
+#7372 [Adult ]
+An intubated patient begins to cry. Which is the most appropriate nursing action?
+  A) Ignore the behavior
+  B) Increase pain medication
+  C) Use nonverbal communication, such as nodding or writing
+  D) Restrain the patient
+#7379 [Adult ]
+Arterial Blood Gas (ABG) Interpretation A patient’s ABG results are pH 7.35, HCO₃ slightly elevated, and PaCO₂ within the normal range. The patient reports shortness of breath (dyspnea). This result suggests
+  A) Compensated Metabolic Acidosis.
+  B) Partially Compensated Respiratory Alkalosis.
+  C) Uncompensated Metabolic Alkalosis.
+  D) Respiratory Acidosis.
+  ~site 7042: A nurse reviews the following arterial blood gas (ABG) results: pH = 7.28, PaCO₂ = 30 mmHg, HCO₃⁻ = 18 mEq/L.  => Partially compensated metabolic acidosis
+#7380 [Adult ]
+BP 120/70 mmHg HR 75 /min RR 22 /min T 36.4 ℃ Which of the following conditions should the nurse suspect?
+  A) Sepsis
+  B) Atelectasis
+  C) Congestive heart failure
+  D) Emphysema
+  ~site 5186: A nurse is caring for a patient who had abdominal surgery three days ago. Due to pain, the patient has not bee => Atelectasis
+#7382 [Adult ]
+Blood Transfusion Reaction During a blood transfusion, a patient experiences low back pain and chills. What is the nurse's priority action? A. Stop the blood transfusion immediately
+  A) Give normal saline
+  B) Slow the rate of infusion
+  C) Review the identification of the blood
+  ~site 10292: During a blood transfusion, a patient develops low back pain and chills. Which transfusion reaction should the => Acute hemolytic reaction
+#7383 [Adult ]
+Blood clot in a deep vein, usually in the legs. It is dangerous because the clot can break off → pulmonary embolism (PE). Diagnosis
+  A) Swelling of the affected leg
+  B) Pain or tenderness (often
+  C) Positive Homan sign (pain with dorsiflexion) Term De fi nition Symptoms/signs Photo or something Made with Xodo PDF Reader and Editor Hypovolemic Shock Type Fluid loss (bleeding, burns)
+#7384 [Adult ]
+Burn Depth Classification A patient presents with a burn injury that appears dry, leathery, and insensate. The injury extends through the epidermis and dermis, reaching the subcutaneous fat. How should the nurse classify this burn?
+  A) First-degree (Superficial)
+  B) Second-degree (Partial Thickness)
+  C) Third-degree (Full Thickness)
+  D) Fourth-degree (Deep Full Thickness)
+  ~site 6857: Burn involves epidermis, dermis, and fatty tissue. What degree is this? => Third-degree (full-thickness)
+#7385 [Adult ]
+Burn Graft Priority A patient with 50\% Total Body Surface Area (TBSA) burns has just returned from the operating room after a skin graft to the leg. What is the nurse's highest priority intervention for this patient immediately post-operatively?
+  A) Controlling the risk of infection at the graft site.
+  B) Monitoring for adequate peripheral perfusion and stabilization of the graft.
+  C) Maintaining a high-calorie, high-protein diet.
+  D) Administering pain medication for burn injury.
+#7387 [Adult ]
+Calculating Tidal Volume (Estimate) A person weighs 70 kg. The estimated tidal volume (for mechanical ventilation settings) is typically calculated as
+  A) 4 mL/kg to 6 mL/kg of ideal body weight.
+  B) 6 mL/kg to 8 mL/kg of ideal body weight.
+  C) 10 mL/kg to 12 mL/kg of actual body weight.
+  D) 15 mL/kg to 20 mL/kg of actual body weight.
+#7388 [Adult ]
+Cardiac Care unit nurse decide to gather relevant data of myocardia infraction patient who has breathing difficulty, bradycardia. What is the best kind of databases relevant to his situation for the nurse?
+  A) Focused database
+  B) Complete database
+  C) Emergency database
+  D) Follow-up database
+#7391 [Adult ]
+Client with an ileostomy is at risk for developing which acid-base imbalance?
+  A) Metabolic acidosis (loss of bicarbonate-rich fluid)
+  B) Metabolic alkalosis
+  C) Respiratory acidosis
+  D) Respiratory alkalosis
+  ~site 7228: A patient with ileostomy is at risk for: => Metabolic acidosis
+#7392 [Adult ]
+Client with severe burn injury. What fluid should be given first?
+  A) Lactated Ringer’s
+  B) Normal saline
+  C) Dextrose 5%
+  D) Half normal saline
+  ~site 9181: A patient has severe edema. Which IV fluid should be avoided unless specifically prescribed? => Normal saline

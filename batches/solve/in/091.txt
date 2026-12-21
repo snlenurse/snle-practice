@@ -1,0 +1,249 @@
+#13557 [Adult ]
+A patient asks the nurse about the details of surgery. What should the nurse do?
+  A) Provide full explanation herself
+  B) Refer the patient to the surgeon for explanation
+  C) Ask family to explain
+  D) Refuse to answer
+#13563 [Adult ]
+A patient develops bone and joint pain weeks after cardiac surgery. This most likely represents
+  A) Cardiac tamponade
+  B) Infective endocarditis
+  C) Pulmonary embolism
+  ~site 13564: A patient develops chest pain weeks after cardiac surgery. What complication is most likely? => Postcardiotomy syndrome
+#13578 [Adult ] K=C DIS
+A patient has a 20-cm hand laceration requiring repair. Which anesthesia is most appropriate?
+  A) General anesthesia
+  B) Spinal anesthesia
+  C) Local anesthesia
+  D) Regional anesthesia
+  ~site 13577: A patient has a 20-cm deep laceration on the right forearm requiring suturing. Which anesthesia is most approp => Local anesthesia
+#13599 [Adult ]
+A patient has multiple fractures. Which condition requires the most urgent surgical intervention?
+  A) Arm fracture
+  B) Leg fracture
+  C) Rib fracture
+  D) Cervical (neck) fracture
+  ~site 7103: A patient has multiple fractures after trauma. Which fracture requires urgent surgical intervention within 12– => Femoral neck fracture
+#13600 [Adult ]
+A patient has rectal masses and bleeding. What procedure is needed?
+  A) Colonoscopy
+  B) Sigmoidoscopy
+  C) Rectal biopsy A. Let her measure again A. Early satiety A. Hemorrhoidectomy
+#13603 [Adult ]
+A patient has undergone abdominal surgery. During the first postoperative days, the nurse assesses the surgical drainage. What is the expected color of drainage in the early postoperative period?
+  A) Clear
+  B) Bloody
+  C) Yellow-green
+  D) Purulent
+#13604 [Adult ]
+A patient has undergone abdominal surgery. Which nursing intervention is most appropriate to prevent respiratory complications?
+  A) Encourage shallow breathing
+  B) Maintain supine position at all times
+  C) Encourage deep breathing and coughing
+  D) Restrict fluid intake C. Encourage deep breathing and coughing
+#13611 [Adult ]
+A patient is at risk for malignant hyperthermia. Who should receive the preoperative endorsement about this risk?
+  A) Charge nurse
+  B) PACU nurse
+  C) Scrub nurse
+  D) Anesthesia team
+  ~site 14117: A patient reports a family history of serious reactions to general anesthesia. To whom would this information  => Anesthesia team
+#13613 [Adult ]
+A patient is being prepared for a total hip replacement (THR). Which intervention is a priority action for the nurse to complete before the patient goes to the Operating Room (OR)?
+  A) Ensuring the patient has voided.
+  B) Administering the pre-operative antibiotic.
+  C) Confirming that blood is typed and cross-matched for possible transfusion.
+  D) Removing all patient jewelry.
+#13614 [Adult ]
+A patient is brought to the operating room, but the surgical site is not marked. What is the nurse’s priority action?
+  A) Proceed with surgery
+  B) Ask the patient about the site
+  C) Stop the procedure until site is verified
+  D) Inform family only
+#13628 [Adult ]
+A patient is scheduled for ear surgery. Image shows absence of the tympanic membrane. Which surgical procedure is most appropriate?
+  A) Myringotomy with tube insertion
+  B) Tympanoplasty
+  C) Mastoidectomy
+  D) Stapedectomy
+  ~site 13853: An image showing surgical repair of the tympanic membrane represents: => Tympanoplasty
+#13632 [Adult ]
+A patient is scheduled for urgent surgery. Pre-operative lab results show a potassium level of 6.2 mEq/L.What is the nurse's most critical and immediate action?
+  A) Obtain an order for oral Kayexalate.
+  B) Prepare to administer a rapid IV fluid bolus.
+  C) Connect the patient to continuous cardiac monitoring and notify the physician.
+  D) Restrict all fluids and high-potassium foods.
+  ~site 13389: A patient is scheduled for an urgent surgical procedure. Pre-operative lab results show a potassium level of 6 => Begin continuous cardiac monitoring and prepare me
+#13640 [Adult ]
+A patient post-tonsillectomy. Which food is most appropriate after surgery?
+  A) Mashed potatoes and soup
+  B) Fried food
+  C) Citrus juice
+  D) Hard crackers
+  ~site 13608: A patient is 6 hours post-tonsillectomy. Which food is most appropriate? => Mashed potatoes
+#13643 [Adult ]
+A patient presents with a rectal mass. What is the priority action?
+  A) Perform hemorrhoidectomy
+  B) Start laxatives
+  C) Perform further assessment (colonoscopy/biopsy)
+  D) Apply topical cream
+#13664 [Adult ]
+A patient scheduled for gastric bypass surgery. Which statement shows understanding of the procedure?
+  A) It is a fast way to lose weight
+  B) It is like liposuction
+  C) I will have an opening in my abdomen
+  D) Part of my stomach will be removed
+  ~site 14110: A 44-year-old obese patient is scheduled for bariatric gastric bypass surgery. Which statement shows understan => The surgery will reduce the size of my stomach
+#13665 [Adult ]
+A patient scheduled for hysterectomy asks for an explanation of the procedure. Who is primarily responsible for explaining it?
+  A) Staff nurse
+  B) Physician
+  C) Social worker
+  D) Physical therapist
+  ~site 13666: A patient scheduled for hysterectomy asks who should explain the procedure. Who is responsible? => Physician
+#13675 [Adult ]
+A patient signed a surgical consent but later appeared confused and thought he was in a hotel. What is the best action?
+  A) Proceed with surgery
+  B) Delay surgery and notify the physician
+  C) Ignore and continue
+  D) Ask family to sign again
+#13678 [Adult ]
+A patient signed consent for an exploratory surgery and mentioned the doctor might remove her gallbladder. What is the nurse’s role?
+  A) Ignore the patient
+  B) Ensure consent is updated and verify with the doctor
+  C) Let the surgery proceed as scheduled
+  D) Call legal department
+#13685 [Adult ]
+A patient undergoes a diagnostic imaging scan (e.g., X-ray, MRI, CT). The radiologist's report states: "No evidence of fracture, mass, or acute pathology. All visualized structures are within normal limits for the patient's age." Based on this description, how would you classify the finding?
+  A) Normal
+  B) Abnormal
+  C) Indeterminate
+  D) Requires immediate surgical intervention
+#13703 [Adult ]
+A patient using a pneumatic compression device after surgery. Its main benefit is to
+  A) Prevent bleeding
+  B) Prevent thrombosis
+  C) Reduce pain
+  D) Improve wound healing
+#13704 [Adult ]
+A patient wants to remain conscious during cesarean section. What type of anesthesia would be most appropriate?
+  A) General anesthesia
+  B) Local anesthesia
+  C) IV sedation
+  ~site 15501: A pregnant client wants to remain awake during cesarean section. The nurse explains the preferred anesthesia i => Spinal or epidural anesthesia
+#13705 [Adult ]
+A patient was given epidural anesthesia. What is the first nursing action?
+  A) Check blood pressure
+  B) Check fetal heart rate
+  C) Encourage ambulation
+  D) Assess pain scale
+#13708 [Adult ]
+A patient who had partial gastrectomy will most likely experience
+  A) Gastric contractions
+  B) Increased appetite
+  C) Delayed gastric emptying
+#13711 [Adult ]
+A patient who has undergone a thyroidectomy is most at risk for imbalance of which electrolyte?
+  A) Sodium
+  B) Potassium
+  C) Calcium
+  D) Magnesium
+  ~site 9840: A patient with vomiting is most likely deficient in which electrolyte? => Potassium
+#13720 [Adult ] K=C
+A patient with a Tracheostomy Tube, possible complication?
+  A) ARDS
+  B) Headache
+  C) Laryngeal nerve damage
+#13725 [Adult ]
+A patient with a chest tube has accidental disconnection, and drainage fluid is leaking onto the floor. The patient is also complaining of pain. What is the nurse’s priority action?
+  A) Administer pain medication
+  B) Reconnect the same drainage system
+  C) Obtain a new sterile drainage system and reconnect
+  D) Ignore and document
+#13729 [Adult ]
+A patient with a chest tube. How often should the nurse check the drainage system?
+  A) Every hour
+  B) Every 2 hours
+  C) Every 4 hours
+  D) Every 12 hours
+  ~site 16440: How often should a nurse assess a postpartum mother during the first 24 hours? => Every 4 hours
+#13730 [Adult ]
+A patient with a chest tube. The tube becomes dislodged and drainage spills under the bed. The nurse should
+  A) Reinsert the tube
+  B) Bring a new tube and insert it
+  C) Cover the site and notify the physician
+  D) Ignore the situation
+#13756 [Adult ]
+A patient with thyroid enlargement (goiter) presents with difficulty swallowing. What is the most appropriate intervention?
+  A) Iodine therapy
+  B) Radioactive iodine
+  C) Surgical resection of thyroid
+  D) Observation
+  ~site 13646: A patient presents with goiter, lymph node enlargement, and difficulty swallowing. What is the most appropriat => Thyroidectomy
+#13772 [Adult ]
+A post-thyroidectomy patient develops tetany. The nurse suspects?
+  A) Hypokalemia
+  B) Hyponatremia
+  C) Hyperkalemia
+#13773 [Adult ] K=B
+A post-thyroidectomy patient transferred to the ward develops tetany. Which electrolyte imbalance should the nurse suspect?
+  A) Hypokalemia
+  B) Hypocalcemia
+  C) Hyponatremia
+#13780 [Adult ]
+A postoperative patient advised to take vitamin K or vitamin K–rich foods. The reason is to
+  A) Improve immunity
+  B) Enhance blood clotting and prevent bleeding
+  C) Increase appetite
+  D) Reduce pain
+#13790 [Adult ]
+A postoperative patient requests juice. Which is most appropriate?
+  A) Apple
+  B) Grape
+  C) Orange
+  D) Pineapple
+  ~site 20573: A child after tonsillectomy asks for juice. Which is appropriate? => Apple juice
+#13803 [Adult ]
+After a mastectomy, where should the nurse avoid inserting an IV?
+  A) Soft elastic skin
+  B) Near a joint
+  C) Distal to the surgical site
+  D) On the affected arm (Correct answer should be: avoid affected arm, though options seem off)
+#13808 [Adult ]
+After adrenalectomy, which juice is most suitable for the patient?
+  A) Apple juice
+  B) Orange juice
+  C) Pineapple juice
+  D) Tomato juice
+  ~site 13842: After tonsillectomy, which juice is appropriate? => Apple juice
+#13810 [Adult ]
+After chest tube insertion, the nurse notices blood returning into the drainage system. This indicates
+  A) Pneumothorax
+  B) Hemothorax
+  C) Empyema
+  D) Atelectasis
+#13812 [Adult ]
+After colostomy, patient can eat
+  A) Citrus and gelatin
+  B) Spicy food
+  C) Raw vegetables
+  D) Milk
+#13819 [Adult ]
+After prostate surgery, what should the nurse focus on the most?
+  A) Pain management
+  B) Monitor for bleeding
+  C) Monitor for nausea
+  D) Respiratory complications
+#13828 [Adult ]
+After thyroidectomy, how should the nurse assess for postoperative bleeding?
+  A) Inspect the anterior neck
+  B) Check under the pillow
+  C) Inspect the back of the neck
+  D) Assess only the dressing
+#13835 [Adult ]
+After tonsillectomy, best food choice
+  A) Meat and rice
+  B) Hot dog and chips
+  C) Mashed potatoes and soup
+  D) Salad
+  ~site 20428: A 5-year-old child is postoperative after tonsillectomy. Which food should the nurse recommend after discharge => Mashed potatoes and soup

@@ -1,0 +1,247 @@
+#2164 [Nursin]
+Small wound, 5 cm, no bleeding. What to document?
+  A) 4 cm, bleeding
+  B) 5 cm, no bleeding
+  C) 5 cm, drainage
+  D) 3 cm, oozing
+#2165 [Nursin]
+Spina bifida patient: what position is correct for sterile dressing?
+  A) Supine
+  B) Side-lying
+  C) Prone
+  D) Sitting
+  ~site 1422: A patient with epilepsy should avoid which position? => Supine
+#2167 [Nursin]
+Stage 4 pressure injury involves
+  A) Non-blanchable redness only
+  B) Partial-thickness loss with blister
+  C) Full-thickness loss with exposed bone, tendon, or muscle (may have undermining/tunneling)
+  D) Base obscured by eschar Correct: C
+  ~site 1868: Image of pressure ulcer - identify Stage 1: => Non-blanchable erythema of intact skin
+#2168 [Nursin]
+Standard precautions for MRSA include
+  A) Airborne precautions only
+  B) Contact precautions with gloves and gown
+  C) Droplet precautions
+  D) No precautions needed
+  ~site 1176: A patient is diagnosed with active pulmonary tuberculosis (TB). Which infection-control measures are required? => Airborne precautions with N95 respirator
+#2170 [Nursin]
+Sterile gloves are required for which procedure?
+  A) Vaginal exams
+  B) Oral assessment
+  C) Bathing
+  D) Vital signs
+#2172 [Nursin]
+Suggested
+  A) Droplet precautions
+  B) Contact precautions
+  C) Airborne precautions
+  D) Standard precautions Suggested
+  ~site 2025: Patient with streptococcal meningitis requires which isolation? => Droplet precautions
+#2173 [Nursin]
+Suggested
+  A) Hand scrubs should be three minutes between cases
+  B) Continue the surgical hand scrub for five minutes
+  C) Validate that the nurse is implementing the OR policy for a surgical hand scrub
+  D) Ask the experienced nurse to perform this scrub since it is the first one of the day
+#2174 [Nursin]
+Suggested
+  A) Latent
+  B) Suspected
+  C) Active Suggested
+#2175 [Nursin]
+Suggested
+  A) Combination airborne and droplet
+  B) Contact
+  C) Droplet
+  D) Airborne Suggested
+#2176 [Nursin]
+Suggested
+  A) Hand washing before and after patient contact
+  B) Wearing gloves and mask for direct patient care
+  C) Isolation precaution
+  D) Broad-spectrum antibiotic
+  ~site 2286: The single most effective way to prevent hospital-acquired (nosocomial) infections is: => Hand washing before and after patient contact
+#2177 [Nursin]
+Suggested
+  A) Notify the head nurse
+  B) Wear two sterile gloves on the right hand
+  C) Wash hands for five minutes before gloving
+  D) Ask to change roles with the circulating nurse
+#2178 [Nursin]
+Suggested
+  A) Gown
+  B) Gloves
+  C) Face mask
+  D) Face shield
+#2179 [Nursin]
+Suggested
+  A) Assess pain at the wound site
+  B) Wash hands before and after each patient activity
+  C) Encourage adequate intake and early ambulation Suggested
+#2181 [Nursin]
+Suggested
+  A) Face mask, gown, eyewear, and gloves
+  B) Gown, face mask, eyewear, and gloves
+  C) Eyewear, gloves, face mask, and gown
+  D) Gloves, eyewear, gown, and face mask
+  ~site 2216: The correct sequence for donning (putting on) Personal Protective Equipment (PPE) for droplet precautions (ass => Gown, Face Mask, Eyewear, and Gloves
+#2182 [Nursin]
+Suggested
+  A) Reverse isolation
+  B) Contact isolation
+  C) Strict isolation
+  D) Respiratory isolation Suggested
+#2183 [Nursin]
+Suggested
+  A) Droplet precaution
+  B) Contact precaution
+  C) Airborne precaution
+  D) Standard precaution Suggested
+  ~site 195: A 35-year-old patient is admitted with confirmed meningococcal infection. Which infection control precautions  => Droplet precautions
+#2184 [Nursin]
+Suggested
+  A) Influenza
+  B) Pertussis
+  C) Bacterial pneumonia
+  D) Pulmonary tuberculosis Suggested
+#2185 [Nursin]
+Suggested
+  A) Contact
+  B) Droplet
+  C) Airborne
+  D) Standard Suggested
+  ~site 685: A child is placed in a negative-pressure isolation room. Which type of precaution is being implemented? => Airborne precautions
+#2186 [Nursin]
+Suggested
+  A) Hand hygiene
+  B) Wearing gloves
+  C) Wearing a mask
+  D) Wearing a gown Suggested
+#2187 [Nursin]
+Suggested
+  A) Coronavirus
+  B) Swine flu
+  C) Zika virus
+  D) Hepatitis
+  ~site 8540: A client presents with shortness of breath, diarrhea, and severe respiratory distress. Which diagnosis is most => Coronavirus infection
+#2188 [Nursin]
+Suggested
+  A) Set up a new sterile field
+  B) Put on a mask and continue working
+  C) Continue working with the sterile field
+  D) Replace equipment thought to be contaminated
+#2189 [Nursin]
+Suggested
+  A) Airborne
+  B) Contact
+  C) Droplet Suggested
+  ~site 287: To reduce the risk of transmission from a patient with diphtheria, which precautions should the nurse implemen => Droplet
+#2190 [Nursin]
+Suggested
+  A) Use hot water to ensure pathogens are killed
+  B) Use circular motion, washing from clean to dirty areas
+  C) Rinse soap off keeping hands and forearms lower than elbows
+  D) Hold hands higher than elbows and scrub
+#2192 [Nursin]
+Surgical Positioning What is the recommended position for a patient after craniotomy surgery?
+  A) Supine B. Semi-Fowler's
+  B) Prone
+  C) Lithotomy
+  ~site 2414: What is the position for craniotomy surgery? => Semi-Fowler’s
+#2193 [Nursin] K=C
+Suspect patient with TB what is the highest priority nursing action?
+  A) Isolate the patient in private negative pressure room.
+  B) Take nasal swab
+  C) NG tube D-bottle feeding
+#2196 [Nursin]
+TB is transmitted by
+  A) Airborne
+  B) Exposure to mouth
+  C) Physical contact
+  D) Fecal-oral
+#2198 [Nursin]
+TB patient isolation precaution
+  A) Droplet
+  B) Airborne
+  C) Contact
+  D) Reverse
+  ~site 159: Measles requires which type of isolation precaution? => Airborne
+#2201 [Nursin]
+TB test result—how long does it take to get the result?
+  A) 24 hours
+  B) 48–72 hours
+  C) 1 week
+  D) Immediately
+  ~site 1839: How long does it take for the ovum to reach the fallopian tube after ovulation? => 24 hours
+#2203 [Nursin] K=A
+TB transmission?
+  A) Droplet precaution
+  B) Exposure to mouth
+  C) Physical
+#2206 [Nursin]
+Tetanus – “Titany” A patient develops muscle spasms and jaw stiffness after a wound infection. What is this condition called?
+  A) Meningitis
+  B) Tetanus (Lockjaw)
+  C) Botulism
+  D) Epilepsy Rationale (NCLEX): Tetanus (caused by Clostridium tetani) produces muscle rigidity, jaw lock (“trismus”), and painful spasms due to neurotoxin effects.
+#2218 [Nursin]
+The diet for a patient after tonsillectomy should be
+  A) Hard and crunchy
+  B) Soft, pureed foods and liquids
+  C) Spicy foods
+  D) High-fiber diet
+#2220 [Nursin] K=C
+The doctor is allow woman to go in with her husband during CPR resuscitation. What should the nurse tell her?
+  A) Try to stand away in seperate place to prevent stoping work because the work at this time very fast ✓
+  B) Don't cry or move during CPR and don't try to share 440- When ventricular fibrillation occurs in a CCU, the first person reaching the client should? A. Administer oxygen
+  C) Discuss with family regarding DNR and patient needs
+  ~site 2510: When ventricular fibrillation occurs in a CCU, the first person reaching the client should? => Defibrillate the client
+#2221 [Nursin]
+The doctor is conducting an assessment while the patient is uncomfortable and exposed. What should the nurse do?
+  A) Cover the unassessed area (ensure privacy)
+  B) Stop the assessment and write a report
+  C) Ignore the patient
+  D) Complete the assessment quickly
+#2225 [Nursin]
+The most critical principle of documentation in the medical record is to
+  A) Use all abbreviations possible
+  B) Sign and date each entry
+  C) Document only positive outcomes
+  D) Use a pencil for corrections
+#2230 [Nursin]
+The most serious potential complication associated with Total Parenteral Nutrition (TPN) insertion is
+  A) Hyperglycemia
+  B) Pneumothorax
+  C) Fluid overload
+  D) Infection
+#2233 [Nursin]
+The neonate is delivered from diabetic mother gestational. He is high risk for hypoglycemia. What should the nurse do to avoid it? A⁃ Give insulin B⁃ Oral feeding C ⁃ Nothing to do 11 - A 65 year-old woman presents to her care provider with complaints of bright red – blood in the stool, a loss of appetite, a feeling of fullness and fatigue. She has lost five kilograms in the past three weeks without dieting. A faecal occult blood test is positive and the patient scheduled for an additional screening test. Which of the following screening tests is the most appropriate?
+  A) barium enema
+  B) colonoscopy
+  C) endoscopy
+  D) computed tomography scan  Bright red and blood in stool = Colon  Dark blood = Endoscopy
+#2235 [Nursin]
+The nurse cares for 50 years-old women in the post-admitted care unit following a Pneumonectomy of the left lung, there is bright red blood on the patient’s dressing.The nurse draws a circle around it and notes the time. Which additional signs and symptoms would indicate immediate problems?
+  A) Restlessness, hypotension and tachycardia
+  B) Face reddening, hypertension and bradycardia
+  C) Tachycardia, flushing and tremors
+  D) Hypertensions, tremors and pallor
+#2236 [Nursin]
+The nurse cares for a 78 year old woman in skin traction for a fractured right hip. She has a nursing diagnosis of alerted tissue perfusion. The nurse administers anticoagulant therapy and applies pressure stocking on both legs to prevent deep vein thrombosis. Which additional intervention is the most appropriate?
+  A) Observe for bradycardia and dyspnea
+  B) Prevent friction rubbing of clothing and sheets
+  C) Reposition patient in the bed
+  D) Assess calves for tenderness and warmth
+#2237 [Nursin]
+The nurse conducts morning rounds to compare postoperative fall incidents. In PICOT, what does the “I” represent?
+  A) Conducting morning safety rounds
+  B) Recording incident reports
+  C) Collecting patient feedback
+  D) Reviewing previous data
+#2239 [Nursin]
+The nurse in the Critical Care Unit is preparing a plan of care for a postoperative cardiac transplant client. Which of the following maintain highest priority intervention?
+  A) Apply sequential compression devices to prevent deep vein thrombosis
+  B) Assist the client in changing positions slowly to prevent hypotension
+  C) Encourage coughing and deep breathing to prevent paranoia
+  D) Use careful hand washing and aseptic technique to prevent infection

@@ -1,0 +1,240 @@
+#21047 [Matern]
+Post-op hypospadias care
+  A) Allow swimming immediately
+  B) Let child play straddling toys
+  C) Change standard diapers frequently
+  D) Use double diaper to protect surgical site
+  ~site 20708: A child underwent hypospadias repair. What postoperative instruction should the nurse give the mother? => Use double diaper technique to protect site
+#21048 [Matern]
+Post-op vomiting after pyloric stenosis surgery: expected finding?
+  A) Constipation
+  B) Vomiting
+  C) No output
+  D) Fever
+#21051 [Matern]
+Post-tonsillectomy child, urine output 40 ml in 2 hours, VS normal. Nurse reports
+  A) Notify physician
+  B) Observe
+  C) Flush
+  D) Document
+#21054 [Matern]
+Postoperative sign in pyloric stenosis
+  A) Abdominal pain
+  B) Watery stool
+  C) Vomiting
+  D) Urinary pain
+  ~site 21118: A child had surgery for pyloric stenosis. What is the expected sign postoperatively? => Vomiting
+#21055 [Matern]
+Preoperative action for pyloric stenosis patient?
+  A) IV fluids only
+  B) Insert NGT for daily feeding
+  C) Administer analgesics
+  D) Monitor vital signs
+  ~site 20459: What is the pre-operative management of pyloric stenosis? => Insert NGT for gastric decompression
+#21056 [Matern]
+Preoperative care for Hirschsprung disease includes
+  A) Restrict oral intake to clear fluids
+  B) Tap water enema
+  C) Gastrostomy tube
+  D) Povidone iodine prep
+  ~site 17198: A 3-week-old infant is diagnosed with Hirschsprung disease. Which preoperative measure should be included in t => Restricting oral intake to clear fluids
+#21058 [Matern]
+Projectile vomiting in a child. Diagnosis?
+  A) Vitamin D
+  B) Vitamin A
+  C) Vitamin C
+  D) Vitamin B12
+  ~site 2651: Which vitamin helps with pressure ulcer healing? => Vitamin C
+#21071 [Matern] K=A
+Sign of Hirschsprung’s disease in newborns
+  A) Bar chart
+  B) Excessive crying
+  C) Projectile vomiting
+#21075 [Matern]
+Test for DDH ? Positive ortolani test 1505. The nurse should wear which of the following if she will enter room of patient diagnosed with small pox?
+  A) Mask
+  B) Gloves and gown
+  C) N95 mask , gown and gloves
+  ~site 2492: When entering the room of a patient placed on Contact Precautions, the nurse should wear which personal protec => Gloves and Gown
+#21079 [Matern]
+The classic symptom of Pyloric Stenosis observed during physical examination is
+  A) Projectile vomiting
+  B) Abdominal distention
+  C) Visible peristaltic waves moving from left to right
+  D) Bloody stool
+  ~site 18212: A newborn is suspected to have pyloric stenosis. Which assessment finding supports the diagnosis? => Peristaltic waves moving from left to right
+#21080 [Matern]
+The earliest age at which a Cleft Lip repair is typically performed is around
+  A) 2 weeks
+  B) 3 months
+  C) 12 months
+  D) 18 months
+  ~site 20928: At what age is cleft lip repair typically performed? => 2–3 months
+#21083 [Matern]
+The mother was feeding her child with milk, and suddenly the milk came out through the nose and the child became cyanotic. What is the most likely problem?
+  A) Pyloric stenosis
+  B) Intussusception
+  C) Tracheoesophageal fistula
+  D) Hirschsprung disease
+  ~site 20909: An infant repeatedly coughs and milk comes out through the nose during feeding. Which condition should the nur => Tracheoesophageal fistula
+#21093 [Matern] K=B
+The nurse is providing health education for parent has child after shunt. What is the teaching should included to family ?
+  A) Increase protein diet
+  B) Restrict activity
+  C) Isolate Child From Others
+#21094 [Matern]
+The nurse is reviewing the laboratory results of an infant suspected of having hypertrophic pyloric stenosis. Which acid-base disorder would the nurse expect to note in the infant?
+  A) Metabolic acidosis
+  B) Respiratory acidosis
+  C) Respiratory alkalosis
+  ~site 20439: A child with pyloric stenosis is most likely to develop which acid-base imbalance? => Metabolic alkalosis
+#21098 [Matern]
+The optimal time frame for surgical repair of a Cleft Palate is generally between
+  A) Birth and 3 months.
+  B) 6 and 12 months (or 6-18 months, depending on the source).
+  C) 13 and 19 months.
+  D) 2 years and 3 years.
+  ~site 20743: A child with cleft palate is scheduled for surgical repair. What is the best age for surgery? => 6–12 months
+#21102 [Matern]
+The priority nursing concern before a patient with Wilms' Tumor undergoes surgery is to prevent
+  A) Palpation of the abdomen
+  B) Nausea and vomiting
+  C) Increased vital signs
+  D) Postoperative pain
+#21106 [Matern] K=A
+To decrease edema in a baby with craniotomy, what medication would the nurse administer to the client?
+  A) Hyperthyroidism
+  B) Prednisolone
+  C) Ceftriaxone
+#21108 [Matern] K=C
+Treatment of pyloric stenosis? * Rehydration and pyloromyotomy 104) Which medicine prescription the nurse should question?
+  A) Lasix 40mg oral BID
+  B) Codeine oral PRN
+  C) Offering self D. Reflecting
+#21111 [Matern]
+What are the primary symptoms of Hirschsprung disease in children?
+  A) Diarrhea and weight loss
+  B) Vomiting and dehydration
+  C) Abdominal pain and fever
+#21115 [Matern]
+What finding would confirm the diagnosis of intussusception in a child?
+  A) Projectile vomiting
+  B) High fever
+  C) Decreased bowel sounds A. BCG vaccine A. Atypical antipsychotics A. Red jelly-like stool
+#21117 [Matern]
+What is hormons for biological difference between male and female?
+  A) Estrogen and HCG
+  B) Testosterone and progestron
+  C) Vomiting
+  D) Urinary
+#21119 [Matern]
+What is the PREFERRED initial treatment for intussusception in children?
+  A) Immediate surgery
+  B) Antibiotic therapy
+  C) IV fluids only
+  D) Air or contrast enema
+#21120 [Matern]
+What is the appropriate post-operative position for an infant following repair of a Left-Sided Cleft Lip?
+  A) Prone to promote drainage.
+  B) Flat on the back.
+  C) On the left side.
+  D) On the right side (non-operative side) or in a supine/upright position. Fluid, Electrolytes & Endocrine
+#21122 [Matern]
+What is the characteristic stool finding most associated with Hirschsprung Disease in an infant or child?
+  A) Steatorrhea (fatty, foul-smelling stools).
+  B) Tarry, black stools (melena).
+  C) Ribbon-like or pencil-thin stools.
+  D) Watery diarrhea.
+#21124 [Matern]
+What is the correct action to prevent infection preoperatively for a cleft lip patient?
+  A) Ban prone position
+  B) Place patient prone
+  C) Position patient in supine
+  D) Place patient in Trendelenburg
+#21125 [Matern]
+What is the correct position for a child after adenoidectomy?
+  A) Supine
+  B) Semi-Fowler
+  C) Prone
+  D) Lateral 196.10
+  ~site 2414: What is the position for craniotomy surgery? => Semi-Fowler’s
+#21127 [Matern]
+What is the first/early sign of bleeding in post-tonsillectomy child?
+  A) Vomiting blood
+  B) Decreased blood pressure
+  C) Pallor
+#21134 [Matern]
+What is the most appropriate juice for a child after tonsillectomy and adenoidectomy?
+  A) Orange juice
+  B) Cranberry juice
+  C) Grape juice
+  ~site 2562: Which juice is commonly recommended for prevention of urinary tract infections (UTIs)? => Cranberry juice
+#21137 [Matern] K=A
+What is the most important nursing intervention for a child with Hirschsprung's disease?
+  A) Gluten-free diet.
+  B) Prepare for surgery.
+  C) Provide emotional support.
+  ~site 2093: What is the most appropriate diet for a patient with celiac disease? => Gluten-free diet
+#21138 [Matern] K=A
+What is the most important nursing intervention for a child with cleft lip and palate? :‫التليجرام‬ ‫قناة‬
+  A) Monitor for abdominal pain.
+  B) Prepare for surgery.
+  C) Provide emotional support.
+#21139 [Matern] K=A
+What is the most important nursing intervention for a child with intussusception?
+  A) Elevate the head of the bed.
+  B) Prepare for reduction.
+  C) Provide emotional support.
+  ~site 12230: What is the most important nursing intervention for a patient with a hiatal hernia? => Elevate the head of the bed.
+#21140 [Matern] K=A
+What is the most important nursing intervention for a child with pyloric stenosis?
+  A) Monitor for abdominal pain.
+  B) Maintain fluid and electrolyte balance.
+  C) Prepare for surgery.
+  ~site 5085: What is the most important nursing intervention for a patient with acute gastroenteritis? => Maintain fluid and electrolyte balance
+#21141 [Matern] K=A
+What is the most important nursing intervention for a child with tracheoesophageal fistula (TEF)?
+  A) Monitor for constipation.
+  B) Prevent aspiration.
+  C) Prepare for surgery.
+#21144 [Matern] K=A DIS
+What is the most important thing to do after pediatric surgery?
+  A) Hypoglycemia
+  B) Fluid restriction
+  C) Early mobilization
+  D) Antibiotic prophylaxis
+#21145 [Matern]
+What is the most reliable parameter indicating fluid deficit after pyloric stenosis surgery?
+  A) Weight loss
+  B) Vomiting
+  C) Bradycardia
+  D) Hypertension
+  ~site 20874: After pyloric stenosis surgery, sign of fluid deficit: => Weight loss
+#21150 [Matern]
+What is the primary symptom of pyloric stenosis in infants?
+  A) Diarrhea
+  B) Fever
+  C) Constipation B. Vomiting
+  ~site 21123: What is the classic sign of pyloric stenosis in infants? => Projectile vomiting
+#21152 [Matern] K=B
+What is the priority nursing intervention for a child after cleft lip and cleft palate surgery?
+  A) Encourage crying
+  B) Position child on side and maintain airway
+  C) Give oral fluids immediately D. Use oral thermometer
+#21153 [Matern]
+What is the priority preoperative intervention for an infant with esophageal atresia?
+  A) Administer antibiotics
+  B) Position in Trendelenburg
+  C) Begin enteral feeding
+#21155 [Matern]
+What is the typical bone healing time for a fracture in a 9-year-old child?
+  A) 6 weeks
+  B) 10 weeks
+  C) 12 weeks B. Apple juice B. 6-8 weeks
+  ~site 20426: A 10-year-old girl has a fracture in the fibula. What is the expected bone healing time? => 6–8 weeks
+#21157 [Matern]
+What test is used to diagnose developmental dysplasia of the hip (DDH)?
+  A) Negative Ortolani test
+  B) Barlow test only
+  C) X-ray only B. High blood pressure reading B. Positive Ortolani test
+  ~site 20269: Which test confirms congenital hip dislocation in an infant? => Positive Ortolani test

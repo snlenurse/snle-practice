@@ -1,0 +1,241 @@
+#21729 [Nursin]
+A nurse wants to delegate a post op patient from major surgery to assistant nurse, what task she will delegate?
+  A) ambulate the patient
+  B) obtain vital signs.
+  C) check patency of NGT
+#21730 [Nursin]
+A nurse wants to demonstrate leadership in caring for a patient with sickle cell anemia and opioid dependency. The best action is
+  A) Ignore opioid use
+  B) Coordinate pain management with the healthcare team
+  C) Stop all opioids immediately
+  D) Refer to psychiatry only
+#21731 [Nursin] K=A
+A nurse who has been working in the unit for 15 years has been receiving a lot of complaints from patient and staff. She’s meeting with the nurse manger. Which statement the nurse manger would start with the appraisal?
+  A) It compress the cord and prevent exchange of oxygen wastes
+  B) “You don’t deserve to be in this unit”
+  C) “I’ve received a lot of good feedback back about the way you administer medication”
+#21735 [Nursin]
+A nursing manager is handing over care of a non-English-speaking Arabic patient to a team member during shift change. From the options provided, what is the most important consideration to ensure safe care?
+  A) Medication reconciliation only
+  B) Cultural safety and language support
+  C) Routine vital signs check
+  D) Dietary preferences assessment
+  ~site 11738: When handing over a non-English-speaking patient, the most important consideration is: => Cultural safety and language support
+#21736 [Nursin]
+A nursing manager wants to hire new staff. What should be the first step?
+  A) Interview
+  B) Orientation
+  C) Training A. High purine foods A. Hypoglycemia A. Recruitment
+#21739 [Nursin]
+A nursing team is now working in harmony, showing cooperation, agreement, and shared responsibilities. What stage is this?
+  A) Storming
+  B) Norming
+  C) Forming
+  D) Adjourning
+#21740 [Nursin]
+A nursing team is observed during conflict where members argue, resist each other’s ideas, and show tension. What stage of team development is this?
+  A) Forming
+  B) Storming
+  C) Norming
+  D) Performing
+  ~site 21559: A new nursing team is formed. The members argue about their roles and resist the leader's direction. Which sta => Storming
+#21742 [Nursin]
+A patient complains about a nurse's behaviour. What should the nurse manager do first?
+  A) Defend the nurse
+  B) Discipline the nurse
+  C) Listen to both sides of the story
+  D) Apologize to the patient immediately
+#21744 [Nursin]
+A patient has burns involving extremities, chest, and face. What is the priority concern?
+  A) Pain management
+  B) Fluid resuscitation
+  C) Wound care B. Vitamin B12 B. Airway management
+  ~site 22085: Third-degree burns to face and hands - priority: => Airway management
+#21745 [Nursin]
+A patient is diagnosed with premenstrual syndrome (PMS) and asks the nurse for advice on how to manage her symptoms. Which response by the nurse is most appropriate?
+  A) “Take only the medications your doctor prescribed.”
+  B) “Use herbal remedies instead of medications.”
+  C) “Increase your salt intake to reduce bloating.”
+  D) “Take your prescribed medications, reduce stress, and engage in regular exercise.”
+#21752 [Nursin]
+A patient shows symptoms of cyanide poisoning. What is the appropriate management?
+  A) Oxygen therapy only
+  B) Activated charcoal
+  C) Administer cyanide antidote
+  D) IV fluids
+#21753 [Nursin]
+A patient states he read online that nitroglycerin should be taken every 3 minutes, but the policy states every 5 minutes. He refuses to follow the policy. What is the nurse's best response?
+  A) Tell the patient he must follow hospital policy
+  B) Give the medication according to his preference
+  C) Contact the physician to change the order
+#21756 [Nursin]
+A patient with Hyperemesis Gravidarum should be advised to manage nausea by consuming
+  A) Large meals only when hungry
+  B) Small, frequent meals
+  C) High-fat, greasy foods
+  D) Liquids only 3. Pharmacology & Medications
+#21759 [Nursin]
+A patient with carpal tunnel syndrome (CTS) is being prepared for surgery. Which is appropriate to delegate to assistive personnel?
+  A) Assess wrist and hand
+  B) Assist patient with self-care activities such as bathing
+  C) Check digits for tingling
+  D) Initiate splint
+  ~site 21760: A patient with carpal tunnel syndrome is preparing for surgery. Which task is appropriate to delegate to assis => Check vital signs and pain
+#21762 [Nursin]
+A patient with diabetes is managed by a nurse, physician, and dietitian. Which additional healthcare professional best completes the team?
+  A) Physical therapist
+  B) Social worker
+  C) Pharmacist
+  D) Radiology technician
+#21795 [Nursin]
+A staff nurse repeatedly delays answering calls. What should the head nurse do first?
+  A) Provide a verbal warning
+  B) Write her up immediately
+  C) Suspend her
+  D) Ignore unless it continues
+#21796 [Nursin]
+A staff nurse resists a change proposed by the head nurse. What is the best initial management approach?
+  A) Issue a warning
+  B) Report the nurse to administration
+  C) Discuss the reasons for resistance
+  D) Remove the nurse from the unit
+#21809 [Nursin]
+A unit shows increased surgical site infections from C-sections. What should management do first?
+  A) Review the surgical process with the staff and reinforce proper steps
+  B) Replace all surgical equipment
+  C) Assign more nurses
+  D) Close the OR temporarily
+#21812 [Nursin] K=D DIS
+According to Blake and Mouton’s Managerial Grid, which management style demonstrates high concern for people and high concern for production?
+  A) Impoverished Management
+  B) Country Club Management
+  C) Organization Management
+  D) Team Management
+  ~site 21552: A manager shows high concern for staff and low concern for production. This leadership style is: => Country club management
+#21825 [Nursin]
+As a charge nurse, you witness a conflict between a physician and a staff nurse regarding patient care. What is your most appropriate initial action?
+  A) Ignore the situation and let them resolve it
+  B) Document the incident immediately
+  C) Report the physician to administration
+  ~site 22259: A charge nurse observes conflict between a physician and a nurse regarding unsafe orders being carried out. Wh => Mediate and ensure patient safety
+#21830 [Nursin]
+Best management for fracture ?
+  A) Immbolization
+  B) Moblization
+  C) Control pain
+  ~site 22126: What is the best initial management for a fracture? => Immobilization
+#21831 [Nursin]
+Charge nurse evaluating skills of newly registered nurse providing care to client with shock. Action indicating need for further instruction (error)
+  A) Administers furosemide in cardiogenic shock
+  B) Increase norepinephrine
+  C) Moves pulse oximeter sensor from finger to forehead in septic shock
+  D) Place head of bed in high Fowler position for a client with hypovolemic shock
+#21835 [Nursin]
+Communication Two nurses are loudly discussing a patient's condition in the hospital corridor, and the patient's family can overhear the conversation. What is the most appropriate action for the charge nurse?
+  A) Ignore the conversation
+  B) Ask the nurses to speak more quietly C. Tell the nurses to go to a private place to discuss the patient :‫تلقرام‬ ‫قناتنا‬
+  C) Yell at the nurses for violating confidentiality
+#21839 [Nursin]
+Conflict management – Performing stage A nursing team is working together smoothly after resolving initial differences. Which stage of conflict resolution or group development are they in?
+  A) Forming
+  B) Storming
+  C) Norming
+  D) Performing Rationale (NCLEX): In the performing stage, team members cooperate effectively toward shared goals with minimal conflict.
+#21843 [Nursin] K=C
+Delegation by the nurse must ensure tasks are
+  A) Assigned without supervision
+  B) Assigned to any staff available
+  C) Assigned according to competency and scope
+#21849 [Nursin]
+Democratic leadership style is not used in which situation?
+  A) Team meetings
+  B) Planning sessions
+  C) Training programs B. Stage 2 hypertension B. Emergency situations
+  ~site 22173: Which leadership style is NOT used in emergency situations? => Laissez-faire
+#21852 [Nursin]
+Diaphragmatic hernia management includes
+  A) Bag-mask ventilation
+  B) Oxygen by mask
+  C) Immediate intubation
+  D) Chest physiotherapy
+  ~site 21764: A patient with diaphragmatic hernia requires emergency management. What is contraindicated? => Bag-mask ventilation
+#21853 [Nursin]
+Directing leadership style A nurse manager is using a “directing” leadership style. Which behavior best reflects this style?
+  A) Encouraging staff to make decisions
+  B) Giving specific instructions and closely supervising
+  C) Sharing decision-making with team members
+  D) Promoting independent problem-solving
+#21858 [Nursin]
+During a code blue, the physician arrives and takes charge. This leadership style is
+  A) Democratic
+  B) Laissez-faire
+  C) Autocratic
+  D) Transformational
+  ~site 21808: A unit manager makes all decisions without involving staff input. This leadership style is: => Autocratic
+#21863 [Nursin]
+During a team discussion, members begin to argue and show resistance. This represents which stage of team development?
+  A) Forming
+  B) Storming
+  C) Norming
+  D) Performing
+#21866 [Nursin]
+During handover the nurse tells the other nurse about the patient. she says: the patient had a surgery 4 years ago, she came for elective surgery. her blood pressure dropped from 130/90 to 90/60 within the past 3 hours. what is the nurse using from SBAR?
+  A) Situation
+  B) Background
+  C) Assessment
+  D) Recommendation
+#21867 [Nursin]
+During the norming stage of team development, team members usually
+  A) Compete for leadership
+  B) Experience confusion about roles
+  C) Develop cooperation and teamwork
+  D) Refuse assigned tasks Stage Key Characteristic Member Behavior
+#21870 [Nursin]
+During which stage of team development do members typically experience conflict, arguments, and resistance to group tasks?
+  A) Forming
+  B) Norming
+  C) Performing
+  ~site 21869: During which stage of team development do members first meet, get acquainted, and establish basic rules? => Forming
+#21871 [Nursin]
+ECG: P waves present but unrelated to QRS; ventricular rate slow (<40 bpm). S/S: Severe bradycardia, syncope, dizziness, hypotension, ↓ CO. Management: Emergency! Temporary pacing → permanent pacemaker.
+  A) Atropine/epi may be used while waiting for pacing. Term De fi nition Symptoms/signs Photo or something Made with Xodo PDF Reader and Editor Angina Heart condition
+  B) Transient myocardial ischemia due to reduced blood flow, no permanent damage.
+  C) Pain with exertion, relieved by rest or nitro
+  D) Unstable : If not relieved
+#21872 [Nursin]
+ECG: PR interval gradually lengthens → then a QRS dropped.
+  A) S/S: Usually asymptomatic.
+  B) Management: Monitor; treat if symptomatic (atropine, pacemaker). Mobitz II
+  C) ECG: PR interval constant, but some P waves not followed by QRS.
+  D) S/S: Often symptomatic (dizziness, syncope).
+  E) Management: Dangerous → can progress to 3rd degree. Needs pacemaker. Third-degree AV block (Complete heart block) Heart condition Arrhythmia
+#21873 [Nursin]
+Each person in the organization should take orders and report only one person
+  A) Transformational leader
+  B) Transactional leader
+  C) Servant leader
+  D) Charismatic leader
+#21875 [Nursin]
+Emergency Roles and Code Blue Management 187. Major task of staff nurse during a code blue emergency
+  A) Direct code
+  B) Intubate
+  C) Make treatment decision
+  D) Coordinate use of crash cart / perform chest compressions / record / retrieve equipment
+#21878 [Nursin]
+Experienced nurse upset, approaches manager angrily. Best response
+  A) Tell her to resign
+  B) Suggest taking time off
+  C) Ignore
+  D) Discipline
+#21882 [Nursin]
+For asthma management, what is the correct instruction for using an inhaler?
+  A) Shake, inhale deeply, exhale slowly
+  B) Shake, exhale forcefully
+  C) Inhale shallow, hold
+  D) Do not shake 195.13
+#21883 [Nursin]
+Forming: Team members meet and get acquainted.
+  A) Storming: Conflicts arise as roles and responsibilities are clarified.
+  B) Norming: Rules, norms, and procedures are established.
+  C) Performing: Team works effectively toward goals.
+  D) Adjourning: Team disbands or moves on to new projects.

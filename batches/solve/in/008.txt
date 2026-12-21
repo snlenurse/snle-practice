@@ -1,0 +1,260 @@
+#907 [Nursin]
+A nurse is counseling a mother who is HIV positive about the safest feeding practice for her newborn to prevent vertical transmission. What should the nurse recommend?
+  A) Exclusive breastfeeding
+  B) Mixed feeding
+  C) Stop breastfeeding and use formula only
+  D) Breastfeed for the first 6 months only
+#908 [Nursin]
+A nurse is counseling a mother who tested positive for HIV and has delivered a newborn infected via vertical transmission. Regarding feeding, what is the recommendation to minimize further viral load?
+  A) Encourage exclusive breastfeeding
+  B) Recommend mixed feeding
+  C) Advise against any breastfeeding
+  D) Suggest formula with breast milk additives
+#909 [Nursin]
+A nurse is counseling an HIV-positive mother about feeding. What is the safest recommendation?
+  A) Exclusive breastfeeding
+  B) Formula feeding only
+  C) Mixed feeding
+  D) Breastfeed for 6 months
+  ~site 785: A mother with HIV asks about feeding. What is safest? => Bottle feeding
+#911 [Nursin]
+A nurse is documenting a pressure injury with partial-thickness skin loss involving epidermis and dermis. This is
+  A) Stage 1
+  B) Stage 2
+  C) Stage 3
+  D) Stage 4
+  ~site 1526: A pressure ulcer with partial -thickness skin loss and no slough is: => Stage 2
+#913 [Nursin]
+A nurse is documenting patient information using digital documentation in the hospital system. She is unsure whether she should print the record or rely on electronic screen documentation at the bedside while providing care. What is the most appropriate practice regarding documentation?
+  A) Print all records for every patient interaction
+  B) Use digital documentation on screen while ensuring confidentiality and accuracy
+  C) Avoid documenting during care
+  D) Write only handwritten notes
+#917 [Nursin]
+A nurse is instructing a client on how to collect a urine specimen for diagnostic testing to ensure the most accurate results. What is the best time the nurse should recommend for collecting the sample?
+  A) Afternoon
+  B) Evening
+  C) Night
+  D) Early morning sample
+  ~site 2497: When is the best time to collect a urine specimen? => Early morning
+#919 [Nursin]
+A nurse is instructing parents on the best feeding position for their infant with cleft lip and palate to minimize aspiration risk. Which position is recommended?
+  A) Supine
+  B) Side-lying
+  C) Upright position
+  D) Prone
+  ~site 510: What is the best feeding position for an infant with cleft lip and palate? => Upright position
+#920 [Nursin]
+A nurse is measuring NGT length for an adult client before insertion. What is the correct method?
+  A) Nose to umbilicus
+  B) Tip of nose to earlobe to xiphoid process
+  C) 50 cm for all adults
+  D) Mouth to stomach
+  ~site 1837: How is the length for NGT insertion measured? => Nose to earlobe to xiphoid process
+#921 [Nursin]
+A nurse is measuring the nasogastric tube (NGT) for insertion in an adult patient. Which of the following is the correct method to determine the appropriate length for insertion?
+  A) Measure from the tip of the nose to the earlobe to the xiphoid process.
+  B) Measure from the mouth to the sternum to the umbilicus.
+  C) Measure from the earlobe to the chin to the navel.
+  D) Measure from the nose to the mouth to the stomach.
+  ~site 1837: How is the length for NGT insertion measured? => Nose to earlobe to xiphoid process
+#922 [Nursin]
+A nurse is obtaining vital signs for patient, which of the following she will document Bp; 138/78 HR: 108 RR: 18 T: 36.5
+  A) arrhythmia
+  B) tachypnea
+  C) hypertension
+  ~site 2313: Vital signs: HR 108, BP 138/78, Temp 37.5°C, RR normal. What abnormality is present? => Tachycardia
+#926 [Nursin]
+A nurse is planning care for a patient with elevated intracranial pressure (ICP) following a traumatic brain injury. Which intervention should the nurse prioritize to prevent further increases in ICP?
+  A) Encourage frequent ambulation
+  B) Administer cough suppressants and prevent sneezing
+  C) Provide high-fiber diet to promote bowel movements
+  D) Elevate the head of the bed to 0 degrees
+#927 [Nursin]
+A nurse is planning care for an infant diagnosed with tracheoesophageal fistula (TEF) prior to surgical correction. What is the appropriate feeding plan?
+  A) Breastfeed normally
+  B) Bottle feeding
+  C) NPO and insert NGT
+  D) Thickened feeds
+#928 [Nursin]
+A nurse is planning isolation precautions for a patient presenting with hemoptysis (cough with blood) and fever, suspected of having active tuberculosis. Which type of isolation is required?
+  A) Contact
+  B) Airborne
+  C) Droplet
+  D) Standard
+  ~site 1163: A patient is coughing up blood and is suspected of having pulmonary tuberculosis. What type of isolation is re => Airborne
+#930 [Nursin]
+A nurse is positioning a patient receiving chemotherapy infusion to promote comfort and prevent complications such as aspiration. Which position is most appropriate?
+  A) Supine
+  B) Prone
+  C) Semi-Fowler
+  D) Trendelenburg
+  ~site 1114: A patient has just returned from surgery following an appendectomy. Which position should the nurse place the  => Semi-Fowler’s
+#931 [Nursin]
+A nurse is preparing a client for liver biopsy. What is the correct post- procedure position?
+  A) Supine
+  B) Right side-lying with pillow under costal margin
+  C) Prone
+  D) Left lateral
+  ~site 1220: A patient is scheduled for a liver biopsy. What is the correct position during the procedure? => Supine
+#933 [Nursin]
+A nurse is preparing a sterile field prior to a procedure. Which of the following illustrates proper aseptic technique?
+  A) Touch the outer 2-inch border of the sterile gloves
+  B) Place the sterile linen-wrapped package on waist level
+  C) Hold the bottle lip 1-2 inches above sterile solution before pouring
+  D) Open sterile item while holding outside hand then throw object onto sterile field
+  ~site 2520: Which action by the OR nurse best demonstrates correct sterile technique when pouring solution? => Pouring from 1-2 inches above the field
+#935 [Nursin]
+A nurse is preparing the room for a patient returning from the recovery room post-surgery to minimize fall risk. What should the nurse ensure is available?
+  A) Dim lighting for rest
+  B) Cluttered pathways for accessibility
+  C) Non-slip surfaces in the toilet
+  D) Unsecured rugs on the floor
+#936 [Nursin]
+A nurse is preparing to administer a TB skin test. Where should it be given?
+  A) Subcutaneous
+  B) Intramuscular
+  C) Intradermal
+  D) Intravenous
+  ~site 8828: A nurse is preparing to administer a PPD test. Which route should be used? => Intradermal
+#938 [Nursin]
+A nurse is preparing to administer a cleansing enema to an adult patient. Which position should the nurse place the patient in to ensure the best flow of solution into the sigmoid colon?
+  A) Prone position with a pillow under the knees
+  B) Right lateral position with legs extended
+  C) Left lateral (Sims’) position with right knee flexed
+  D) High Fowler’s position with legs supported
+#939 [Nursin]
+A nurse is preparing to administer the PPD test (purified protein derivative) for tuberculosis screening. Which route of administration is correct?
+  A) Subcutaneous (SQ)
+  B) Intramuscular (IM)
+  C) Intradermal (ID)
+  D) Z-Track
+  ~site 2283: The purified protein derivative (PPD) test for tuberculosis is administered by which route? => Intradermal
+#951 [Nursin]
+A nurse is preparing wound care for a patient with MRSA. Which precautions should be taken?
+  A) Droplet precautions
+  B) Respiratory N95
+  C) Hand washing before and after care
+  D) Patient wear surgical mask before transfer
+#958 [Nursin]
+A nurse is reviewing the mechanism of action for aspirin prescribed to a patient for cardiovascular prevention, not its classification. What is the primary action?
+  A) Increased platelet production
+  B) Decreased formation of platelet plugs
+  C) Direct anticoagulation
+  D) Vasoconstriction
+#960 [Nursin]
+A nurse is suctioning a child with TEF who becomes cyanotic. What is the priority?
+  A) Suction immediately
+  B) Give oxygen only
+  C) Change position
+  D) Call the physician
+#961 [Nursin]
+A nurse is using the REEDA scale to assess a surgical wound. What does the letter “A” represent?
+  A) Approximation (well-approximated edges)
+  B) Amount of drainage
+  C) Appearance of surrounding skin
+  D) Area of redness
+  ~site 10553: In the REEDA scale used to assess the perineum after birth, what does the letter A stand for? => Approximation of the wound edges
+#968 [Nursin]
+A nurse monitors a patient’s wound that becomes covered with hard, dark tissue. What is the next step?
+  A) Leave it alone
+  B) Debridement
+  C) Apply antibiotic ointment
+  D) Cover with dry dressing
+#972 [Nursin]
+A nurse needs to obtain a sterile urine sample from a patient with an indwelling urinary catheter. The correct procedure is to
+  A) Empty the urine from the collection bag into a sterile cup.
+  B) Clamp the drainage tube, clean the port, and aspirate urine with a sterile syringe.
+  C) Disconnect the catheter from the drainage tube and collect urine directly from the catheter tip.
+  D) Ask the patient to void into a sterile container after clamping the catheter.
+  ~site 971: A nurse needs to collect a urine specimen from a patient with an indwelling urinary catheter. Which method is  => Obtain urine from the aspiration port
+#977 [Nursin]
+A nurse observes a patient with COPD assuming a tripod position (leaning forward with arms supported). This position primarily helps to
+  A) Improve gas exchange and ventilation
+  B) Change breathing pattern only
+  C) Reduce anxiety
+  D) Decrease oxygen demand
+#1001 [Nursin]
+A nurse working in medical unit is removing PPE with droplet precaution measures in place (gloves, eyewear, gown, face mask). What is the correct sequence for removing (doffing) PPE?
+  A) Face Mask, Gown, Eyewear, and Gloves
+  B) Gown, Face Mask, Eyewear, and Gloves
+  C) Eyewear, Gloves, Face Mask, and Gown
+  D) Gloves, Eyewear, Gown, and Face Mask (or Gloves first, then Gown/Eyewear/Mask)
+  ~site 2216: The correct sequence for donning (putting on) Personal Protective Equipment (PPE) for droplet precautions (ass => Gown, Face Mask, Eyewear, and Gloves
+#1002 [Nursin]
+A nursing manager is concerned about increased pressure ulcer rates despite using air mattresses. What should be done?
+  A) Continue with air mattresses due to lower cost
+  B) Implement air-fluidized technology based on recent evidence
+  C) Discontinue pressure ulcer prevention
+  D) Increase staff training only
+#1003 [Nursin]
+A nursing student asks about the correct duration for hand washing between procedures. Which statement is correct?
+  A) True
+  B) False – 2 minutes standard
+  C) Varies by facility
+  D) No time requirement
+#1007 [Nursin]
+A nursing student is reviewing the nursing process. Which sequence is correct?
+  A) Assessment, Diagnosis, Planning, Implementation, Evaluation
+  B) Different order
+  C) Varies by situation
+  D) No specific order
+  ~site 1004: A nursing student asks about the correct order of the Nursing Care Plan (NCP). Which sequence is correct? => Assessment → Diagnosis → Planning → Implementation
+#1021 [Nursin]
+A patient becomes anxious during assessment. What is the best nursing action?
+  A) Continue quickly
+  B) Stop and reassure patient
+  C) Leave patient
+  D) Ignore behavior
+#1024 [Nursin]
+A patient complains about her nose’s appearance, but assessment reveals no physical abnormality. What is the likely diagnosis?
+  A) Pain disorder
+  B) Conversion disorder
+  C) Somatization disorder
+  D) Body dysmorphic disorder
+  ~site 8434: A 25-year-old woman presents to the Emergency Room because she woke up this morning unable to see anything. Al => Conversion disorder
+#1029 [Nursin]
+A patient complains of nocturia. What nursing assessment is appropriate?
+  A) Fluid intake diary
+  B) Daily weight
+  C) Blood sugar
+  D) Skin turgor
+#1032 [Nursin]
+A patient consumes 1800 calories daily and weighs 43 kg. Which nursing diagnosis is appropriate?
+  A) Imbalanced nutrition: Less than body requirements
+  B) Risk for obesity
+  C) Activity intolerance
+  D) Disturbed body image
+  ~site 1517: A pregnant woman weighs 46 kg, is 164 cm tall, and consumes 1800 calories daily. What is the most appropriate  => Imbalanced nutrition: less than body requirements
+#1034 [Nursin]
+A patient develops a spinal headache after spinal anesthesia. Which nursing intervention is most appropriate?
+  A) Place the patient in high-Fowler’s position
+  B) Encourage adequate hydration
+  C) Apply cold compress to the head
+  D) Ambulate the patient immediately
+#1041 [Nursin]
+A patient diagnosed with TB. Appropriate precaution is
+  A) Surgical mask
+  B) N95 mask
+  C) Gloves only
+  D) Contact isolation
+  ~site 1414: A patient with cough and fever—what PPE is required? => N95 mask
+#1045 [Nursin]
+A patient diagnosed with measles rubella is placed on airborne precautions. Which personal protective equipment (PPE) must the nurse wear when entering the room?
+  A) Gloves
+  B) Gown
+  C) N95 Mask
+  D) Face shield
+  ~site 2097: A patient is on airborne precautions. Which personal protective equipment (PPE) is required when entering the  => N95 respirator mask
+#1046 [Nursin]
+A patient diagnosed with meningitis should be placed under which isolation precaution?
+  A) Contact precautions
+  B) Airborne precautions
+  C) Droplet precautions 1922. A patient with thalassemia is receiving treatment. Which intervention should the nurse monitor carefully? A. Iron supplementation B. Fluid restriction
+  ~site 1440: A patient with meningitis is admitted. What isolation precaution should be implemented? => Droplet precautions
+#1049 [Nursin]
+A patient diagnosed with systemic lupus erythematosus (SLE) presents with chest pain. On assessment, the physician suspects inflammation around the heart. What is the most likely condition?
+  A) Myocarditis
+  B) Pericarditis
+  C) Endocarditis
+  D) Angina

@@ -1,0 +1,252 @@
+#2840 [Nursin] K=A DIS
+The patient has TB, and the nurse wants to educate him about the safe way to dispose of secretions. What can she do to ensure that he has done it correctly? What are the instructions during discharge? 26.A patient presented with an aortic aneurysm and requires an urgent operation. What is the most important investigation to perform?
+  A) Opioid
+  B) PPT
+  C) Cross match and type blood group
+  D) Ultrasound
+  ~site 7153: A patient presented with an aortic aneurysm and requires an urgent operation. What is the most important inves => Cross-match and type blood group
+#2841 [Nursin]
+What is the goal of the admission assessment?
+  A) Set goals for discharge
+  B) Administer medications
+  C) Collect data about the patient
+  D) Provide education
+#2844 [Nursin]
+150 A pediatric patient with a tracheostomy develops respiratory distress. When teaching the family, which instruction is most important?
+  A) Clean the stoma
+  B) Change the tube immediately
+  C) Change the tracheostomy collar
+  D) Perform suctioning
+  ~site 13735: A patient with a tracheostomy develops respiratory distress. What is the first nursing action? => Suction the tracheostomy
+#2859 [Nursin]
+A mother has a son with a gastric tube. How can the nurse teach the mother if the tube falls out?
+  A) Come to ER
+  B) Cover with dressing
+  C) Clean the area with water and soap
+  D) reinsert the tube
+#2869 [Nursin]
+A nurse is caring for a client with active HIV (detectable viral load). What is the priority teaching?
+  A) The client is not infectious
+  B) Strict adherence to antiretroviral therapy
+  C) No follow-up needed
+  D) Stop all medications
+#2870 [Nursin]
+A nurse is caring for a psychiatric patient who repeatedly removes their nasogastric tube (NGT) despite instructions. What is the appropriate action for the nurse to take?
+  A) Sedate
+  B) Restrain
+  C) Ignore
+  D) Educate only
+#2876 [Nursin]
+A nurse is educating a patient diagnosed with latent tuberculosis (TB) about the treatment regimen to prevent progression to active disease. What duration of treatment should the nurse recommend?
+  A) 3 months
+  B) 6 months
+  C) 1 month
+  D) 2 weeks
+#2879 [Nursin]
+A nurse is educating parents of a newborn diagnosed with cleft lip about feeding options to ensure adequate nutrition and minimize aspiration risk. Which feeding method is most appropriate?
+  A) Exclusive natural breastfeeding
+  B) Exclusive formula feeding
+  C) Both natural and formula, with specialized techniques
+  D) Tube feeding only
+#2880 [Nursin]
+A nurse is educating staff on infection control measures in the hospital setting. Which of the following is the most effective precaution to prevent nosocomial infections?
+  A) Hand washing before and after patient contact
+  B) Wearing gloves and mask for direct patient care
+  C) Isolation precautions
+  D) Broad-spectrum antibiotics
+  ~site 2286: The single most effective way to prevent hospital-acquired (nosocomial) infections is: => Hand washing before and after patient contact
+#2886 [Nursin]
+A nurse is providing discharge education to a patient who has undergone vagotomy for peptic ulcer disease. What diet should the nurse recommend, and what post-operative action is essential to prevent complications?
+  A) High-fiber diet and monitor for dumping syndrome
+  B) Low-residue diet and encourage frequent coughing
+  C) Clear liquid diet and restrict fluid intake
+  D) Regular diet and avoid ambulation
+#2887 [Nursin] K=A
+A nurse is providing education to a patient about COVID-19 transmission. Which of the following statements indicates that the patient did not understand the teaching?
+  A) “When I eat, I will get COVID-19”
+  B) “When I contact a patient, I may get COVID-19”
+  C) “COVID-19 is transmitted via droplets”
+#2892 [Nursin]
+A nurse is teaching a client after CABG surgery about diet. Which diet is recommended?
+  A) High-fat
+  B) Low-sodium, heart-healthy diet
+  C) High-protein only
+  D) No restrictions
+  ~site 2979: A patient with nephrotic syndrome is being educated about diet. Which diet is most appropriate? => High protein, low sodium, low fat
+#2896 [Nursin]
+A nurse is teaching a client with vitamin D deficiency. What is the best non- pharmacological advice?
+  A) Avoid all sunlight
+  B) Increase safe sun exposure
+  C) Take high-dose calcium only
+  D) Eat more dairy products
+#2897 [Nursin]
+A nurse is teaching a diabetic patient about foot care. Which statement shows correct understanding?
+  A) I will walk barefoot at home
+  B) I will inspect my feet carefully every Friday
+  C) I will apply moisturizer cream every day
+  D) I will soak my feet daily
+  ~site 2882: A nurse is evaluating teaching provided to an older adult with diabetes. Which statement indicates correct und => “I will inspect my feet every day.”
+#2905 [Nursin]
+A nurse is teaching a newly diagnosed HIV client. When do antibodies to HIV usually become detectable?
+  A) Within 1 week
+  B) 3–12 weeks after infection
+  C) After 6 months
+  D) Immediately upon infection
+#2916 [Nursin]
+A nurse is teaching a postoperative patient the correct use of an incentive spirometer. What is the main goal of this intervention?
+  A) Promote lung expansion and prevent atelectasis
+  B) Increase alveolar oxygen diffusion only
+  C) Strengthen respiratory muscles
+  D) Remove secretions from the bronchi
+  ~site 11265: The primary purpose of an incentive spirometer is to: => Promote lung expansion and prevent atelectasis
+#2918 [Nursin]
+A nurse is teaching about the stages of infectious disease progression. Which sequence is correct?
+  A) Incubation, prodromal, illness, convalescence
+  B) Different order
+  C) Varies by disease
+  D) No specific order
+#2922 [Nursin]
+A nurse is teaching cord care to new parents. What is the most important instruction?
+  A) Keep the cord moist
+  B) Keep the cord clean and dry with diaper folded below
+  C) Apply alcohol daily
+  D) Cover with bandage
+  ~site 2983: A postpartum nurse is teaching a new mother about umbilical cord care. The teaching includes: => Keep the area clean and dry, fold diaper below the
+#2924 [Nursin]
+A nurse is teaching feeding for an infant with cleft lip/palate. What position is recommended?
+  A) Supine
+  B) Upright position
+  C) Prone
+  D) Side-lying
+  ~site 17839: A newborn with cleft lip and palate—what is the best feeding method? => Upright position
+#2925 [Nursin]
+A nurse is teaching new parents about safe sleep practices to reduce the risk of sudden infant death syndrome (SIDS). Which sleeping position is associated with the lowest risk?
+  A) Prone position
+  B) Supine position (on the back)
+  C) Right side-lying position
+  D) Left side-lying position
+  ~site 2930: A nurse is teaching parents about safe sleep positioning for a term newborn. What is the correct position? => Supine position
+#2927 [Nursin]
+A nurse is teaching parents about delayed cleft lip repair. What is a major complication of late surgery?
+  A) Speech and language problems
+  B) Increased infection risk
+  C) Permanent feeding difficulty
+  D) Dental problems only
+#2929 [Nursin]
+A nurse is teaching parents about preventing recurrence of nephrotic syndrome in their child. Which instruction should be prioritized?
+  A) Teach daily urine protein monitoring
+  B) Implement a low-sodium diet
+  C) Encourage increased physical activity
+#2933 [Nursin]
+A nurse is teaching parents how to prevent nosocomial infection in their hospitalized child. What is the most effective measure?
+  A) Hand washing before and after contact
+  B) Wearing gloves only
+  C) Using masks at all times
+  D) Limiting visitors
+  ~site 2397: What is the most effective way to prevent infection in the surgical department? => Hand hygiene
+#2934 [Nursin] K=B
+A nurse is teaching parents of a child with Type 1 diabetes how to give insulin injections. The nurse asks them to demonstrate the technique several times. What is this teaching method called? - A. Lecture
+  A) Discussion
+  B) Demonstration
+  C) Simulation
+  ~site 19574: A nurse teaches parents how to give insulin injection to their child with type 1 diabetes and asks them to per => Demonstration
+#2935 [Nursin]
+A nurse is teaching safe sleep to prevent SIDS. Which is most important?
+  A) Prone position
+  B) Supine with no heavy blankets or toys
+  C) Thick blankets
+  D) Co-sleeping
+#2945 [Nursin]
+A nurse witnesses another nurse entering an isolation room for a patient on airborne precautions while wearing only a gown and gloves. What is the appropriate action? (Ghaith 2, printed p. 258)
+  A) Talk with the nurse about wearing a mask
+  B) Ask the education nurse to introduce a staff lecture about PPE
+  C) Inform the head of the department about the nurse
+  D) Ignore the nurse’s action
+#2992 [Nursin] K=B
+An elderly woman diagnosed with osteoporosis asks for health teaching. What is the most important information to provide?
+  A) Increase daily exercise aggressively
+  B) Your bones are fragile and can fracture easily
+  C) Avoid calcium intake
+#3000 [Nursin]
+Diabetes – newly diagnosed patient A client newly diagnosed with diabetes asks how to manage the condition. Which teaching is most important?
+  A) Start insulin immediately
+  B) Refer to a nutritionist for diet planning
+  C) Increase water intake
+  D) Avoid all carbohydrates
+#3001 [Nursin]
+Diet for Nephrotic Syndrome The nurse is providing dietary teaching for a patient diagnosed with Nephrotic Syndrome. Which dietary modification is most appropriate for this patient?
+  A) High protein, unrestricted sodium.
+  B) Low protein, low sodium.
+  C) Adequate protein, low sodium.
+  D) High potassium, low calorie.
+  ~site 1730: Diet for nephrotic syndrome includes: => Normal protein, low sodium
+#3004 [Nursin]
+During discharge teaching, the nurse evaluates the wife’s understanding of colostomy care. Which step of the nursing process is this?
+  A) Implementation
+  B) Planning
+  C) Assessment
+  D) Evaluation
+  ~site 2941: A nurse teaches a patient how to use an incentive spirometer after surgery. Which step of the nursing process  => Implementation
+#3006 [Nursin] K=A
+During shift change, a postoperative patient’s family complains about the previous nurse, saying they don’t know how to do wound care. What is the correct action?
+  A) Review the discharge instructions to check if proper teaching was documented
+  B) Report to the nursing supervisor immediately
+  C) Discuss with other staff about similar issues
+  ~site 3025: Nurse shift change, family complains previous nurse didn’t teach wound care. Correct action: => Review discharge instructions to verify teaching
+#3008 [Nursin]
+Educational workshop on infection control. What is the body's FIRST line of defense against microorganisms?
+  A) Cellular response
+  B) Vascular response
+  C) Antibody mediated defenses
+  D) Intact skin and mucous membranes
+#3011 [Nursin]
+Health teaching – husband’s pain (family promotion) A nurse is teaching a woman how to respond to her husband’s chronic pain. Which action best promotes health and family well-being?
+  A) Ignore his pain to make him strong
+  B) Encourage communication and shared coping strategies
+  C) Refer directly to social services
+  D) Let him deal alone
+#3013 [Nursin]
+How should a mother be educated about initial prevention of rheumatic fever?
+  A) Treat viral infection
+  B) Treat streptococcal infection with antibiotics
+  C) Provide analgesics only
+  D) No action needed
+#3016 [Nursin]
+In PICOT, nurse conducted morning rounds to compare post-op fall rates. What is “I” (Intervention)?
+  A) Patient education
+  B) Conducting morning safety rounds
+  C) Administering medication
+  D) Physical therapy
+#3017 [Nursin]
+In a hospital setting where a nurse is assisting a family to change a complex wound dressing and is teaching them to avoid blood splatter, the minimum personal protective equipment (PPE) that the family should use is
+  A) Eye protection (Goggles or face shield)
+  B) N95 mask
+  C) Sterile gloves
+  D) Sterile gown and cap
+  ~site 2495: When instructing family members on changing a wound dressing at home to prevent the spread of bloodborne patho => Eye protection (goggles or face shield)
+#3019 [Nursin]
+Indian patient, vegetarian, discharged after elective surgery. Teaching food combinations for complete protein
+  A) Lentils (legumes combined with grains make complete proteins)
+  B) Potatoes
+  C) Macaroni
+  D) Green salad
+#3023 [Nursin]
+Male client prescribed orlistat for weight management, plans to take multivitamin. Teaching nurse should provide
+  A) Take multivitamin and orlistat at least two hours apart (orlistat impairs absorption of fat-soluble vitamins)
+  B) Contains all vitamins
+  C) Contraindicated
+  D) Diet is better
+  ~site 2812: A male client has received a prescription for orlistat for weight and nutrition management. In addition to the => Following a well-balanced diet is a much healthier
+#3028 [Nursin]
+Nurse teaching group about hand hygiene. Which statement shows correct understanding?
+  A) “I’ll wash my hands before and after contact with each patient.”
+  B) “I only need gloves with isolation patients.”
+  C) “I’ll use sanitizer once per shift.”
+  D) “I’ll wash only if hands look dirty.”
+#3029 [Nursin]
+Nurse teaching students about blood transfusion. Which patient should receive blood?
+  A) Hypertension
+  B) Anemia
+  C) Fracture
+  D) Dehydration
+  ~site 3071: The nurse is teaching students about blood transfusion administration. Which patient condition would indicate  => Iron deficiency anemia

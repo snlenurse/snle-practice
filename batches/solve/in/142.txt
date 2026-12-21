@@ -1,0 +1,249 @@
+#21503 [Nursin]
+A head nurse encourages staff to attend educational programs and continuously develop professionally. Which leadership style is demonstrated?
+  A) Autocratic
+  B) Laissez-faire
+  C) Transformational
+  D) Transactional
+  ~site 21646: A nurse manager encourages the staff to develop their skills and grow professionally. Which leadership style i => Transformational
+#21516 [Nursin]
+A head nurse is reviewing and modifying an elderly patient’s care plan. Which of the following should the nurse focus on first?
+  A) Routine daily activities
+  B) Family preferences
+  C) Goals of care (Goal)
+  D) Documentation style
+#21522 [Nursin]
+A head nurse wants to increase data protection for patient information. What should she do?
+  A) Use shared computers
+  B) Keep files open
+  C) Allow unlimited access
+#21540 [Nursin]
+A leadership style that involves shared decision-making is known as
+  A) Autocratic
+  B) Laissez-faire
+  C) Collaboration
+  D) Bureaucratic
+  ~site 21471: A community health nurse is using a leadership style that involves shared decision-making with the team. What  => Democratic
+#21542 [Nursin]
+A manager allows staff to share opinions. What style is this?
+  A) Autocratic
+  B) Laissez-faire
+  C) Reclining semi-sitting
+  ~site 21541: A manager allows staff to participate in decision making. This leadership style is: => Democratic
+#21554 [Nursin] K=C DIS
+A manager trusts employees to make decisions. What leadership style is this?
+  A) Autocratic
+  B) Democratic
+  C) Airborne precautions
+  D) Transformational C. Laissez-faire
+  ~site 22163: Which leadership style allows employees to make their own decisions with minimal supervision? => Laissez-faire
+#21555 [Nursin]
+A manager who cares about staff wellbeing but not services is
+  A) Authoritative
+  B) Laissez-faire
+  C) Country club style
+  D) Democratic
+#21565 [Nursin]
+A newly hired nurse frequently skips giving shift reports and has been absent several times. What should the nurse manager do first?
+  A) Ignore the behavior
+  B) Thank the nurses and appreciate them
+  C) Talk to the nurse and give a verbal warning
+  D) Defend the nurse’s behavior
+#21568 [Nursin] K=A
+A nurse accidentally breaks a pump while cleaning it, after the manager instructed her to do so. What should be the priority action?
+  A) Ask another nurse to report it
+  B) Try to fix the pump
+  C) Lock the supply room
+#21578 [Nursin]
+A nurse delegates a task to an LPN. Which task is appropriate?
+  A) Patient education
+  B) Initial assessment
+  C) Medication administration (stable patient)
+  D) Care planning
+  ~site 12071: Which task is appropriate for assistive personnel? => Vital signs measurement
+#21581 [Nursin] K=C
+A nurse delegates care, and the patient falls. Who is responsible?
+  A) Delegator
+  B) Delegatee
+  C) Both
+  ~site 21582: A nurse delegates patient care to another nurse and leaves for break. During that time, a patient falls. Who i => Delegatee
+#21604 [Nursin]
+A nurse is consistently late for shifts, causing the night shift nurse to stay overtime. Another nurse reports this issue to you as the charge nurse. What is the most appropriate initial action?
+  A) Immediately suspend the tardy nurse
+  B) Ignore the complaint as it is not your direct concern
+  C) Publicly reprimand the late nurse in front of other staff
+#21607 [Nursin]
+A nurse is determining priority risk for falls among patients. Which patient should the nurse consider highest priority?
+  A) Patient with cerebrovascular stroke (CVA)
+  B) Patient with myocardial infarction (MI)
+  C) Patient with diabetes The charge nurse notices two staff nurses talking privately in the unit about a patient’s condition where others can overhear them. What is the most appropriate action by the charge nurse?
+  ~site 22042: The charge nurse notices two staff nurses talking privately in the unit about a patient’s condition where othe => Remind them about patient confidentiality and hosp
+#21609 [Nursin]
+A nurse is explaining the purpose of Saudi Arabia’s requirement for vaccinations prior to performing Hajj to a group of pilgrims. What is the primary goal of this policy?
+  A) Secondary prevention
+  B) Tertiary prevention
+  C) Primary prevention
+  D) Rehabilitation
+  ~site 6280: Hajj vaccination is considered: => Primary prevention
+#21611 [Nursin] K=B
+A nurse is leading a newly formed healthcare team. During the first few meetings, the members are getting to know each other and trying to understand their roles. As the team begins working together, disagreements and conflicts arise regarding responsibilities and decision- making. According to Tuckman’s stages of group development, which stage is characterized by conflict among team members?
+  A) Forming
+  B) Storming
+  C) Norming
+  ~site 21562: A newly formed committee is experiencing disagreements regarding responsibilities and decision-making. Accordi => Storming
+#21612 [Nursin]
+A nurse is managing a patient diagnosed with hyperparathyroidism presenting with severe hypercalcemia, confusion, and dehydration in the emergency department. What is the appropriate intravenous treatment to stabilize the patient?
+  A) Calcium gluconate
+  B) Vitamin D
+  C) IV fluids and calcitonin
+  D) Potassium chloride
+#21614 [Nursin]
+A nurse is managing several nurse groups for a specific service and needs to assign staff to each group. What is the correct way to distribute the nurses?
+  A) Nurses choose the group they prefer
+  B) Nurses are assigned randomly
+  C) Nurses only listen to general leader instructions
+  D) The leader assigns nurses based on service needs
+#21618 [Nursin]
+A nurse is performing an assessment and suddenly the patient states, "Sometimes I think about ending my life, but please don't tell anyone." The nurse's priority action, regardless of the promise of confidentiality, is to
+  A) Respect the patient's confidentiality and encourage them to talk more.
+  B) Tell the patient that all thoughts are confidential unless a direct threat is made.
+  C) Ask the patient about any specific plan (plan, means, time) and notify the healthcare team immediately.
+  D) Document the statement in the chart and check on the patient every 30 minutes.
+#21619 [Nursin]
+A nurse is reported to the charge nurse by a physician for ignoring an order that the physician gave regarding patient care. The charge nurse investigates the issue and finds that it appears as if the nurse did ignore the order. The charge nurse would
+  A) Go to the nurse and request an explanation.
+  B) Ask another nurse to go get the nurse in question.
+  C) Ask the client if the task was performed.
+  D) Discuss the situation with the nurse in an office.  { 11 }
+#21621 [Nursin]
+A nurse is teaching bulk-forming foods for constipation. Which food is a good example?
+  A) Chocolate
+  B) Bran and whole grains
+  C) White rice
+  D) Cheese
+#21626 [Nursin]
+A nurse leader focuses on inspiring staff with a vision, mission, and long-term plans. This describes which leadership aspect?
+  A) Autocratic leadership
+  B) Transactional leadership
+  C) Transformational leadership
+  D) Laissez-faire leadership C. Transformational leadership
+  ~site 22182: Which leadership style is most effective at motivating and inspiring staff? => Transformational leadership
+#21636 [Nursin]
+A nurse manager assigns tasks to staff nurses but provides no supervision, guidance, or feedback. Which leadership style does this manager demonstrate?
+  A) Laissez-faire
+  B) Autocratic
+  C) Democratic
+  D) Transformational
+#21650 [Nursin]
+A nurse manager has received multiple reports of ongoing conflicts between physicians and nurses on the unit and decides to hold a team meeting. What is the primary goal of this meeting?
+  A) To discuss interprofessional relationships among the medical staff
+  B) To assign blame for the conflicts
+  C) To revise hospital policies
+  D) To evaluate individual performance
+#21657 [Nursin]
+A nurse manager involves staff nurses in decision-making and encourages participation in planning patient care. Which leadership style is being demonstrated?
+  A) Autocratic
+  B) Laissez-faire
+  C) Democratic
+  D) Authoritative
+  ~site 21301: A nurse manager involves the staff in decision-making and encourages their participation. Which leadership sty => Democratic
+#21659 [Nursin]
+A nurse manager is considering changing the policy for administering medications to clients on a unit. Which of the following actions should the nurse manager take first?
+  A) Select the change strategy
+  B) Determine / Identify the unit staff's perception of the need for change. 
+  C) Set goals for change.
+  D) Implement the solution for change
+#21660 [Nursin]
+A nurse manager is describing transformational leadership. What is a key feature of this style?
+  A) Strict rules
+  B) Clear vision and inspiration
+  C) Hands-off approach
+  D) Focus only on daily tasks
+#21666 [Nursin]
+A nurse manager is evaluating the performance of all nursing staff. Which action ensures a fair and effective evaluation process and promotes positive feedback?
+  A) Apply the same evaluation criteria to all staff members.
+  B) Evaluate staff members based on personal relationships.
+  C) Use different evaluation standards for each staff member.
+  D) Focus only on the mistakes made by staff members.
+#21669 [Nursin]
+A nurse manager is implementing a new patient care system, but a long-term nurse strongly resists the change. The manager's best initial action is to
+  A) Ignore the resisting nurse and proceed with the implementation.
+  B) Reassign the nurse to another unit.
+  C) Ask the nurse about their concerns and reasons for resistance.
+  D) Force the nurse to comply by issuing a written warning.
+#21670 [Nursin]
+A nurse manager is implementing a new policy but encounters staff resistance and refusal to comply with the change. The first and most appropriate action for the nurse manager is to
+  A) Immediately report the staff to HR.
+  B) Discipline the non-compliant staff.
+  C) Talk with the staff to understand their concerns and reasons for refusal.
+  D) Implement the policy despite the refusal.
+#21689 [Nursin]
+A nurse manager reviews patient satisfaction surveys and finds that 30% of patients are not satisfied. What should the manager do first?
+  A) Meet with the dissatisfied patients
+  B) Conduct a meeting with the nursing staff
+  C) Revise hospital policies
+  D) Dismiss the responsible nurses
+  ~site 22232: A nurse manager reviews patient satisfaction surveys and finds that 30% of patients are not satisfied. What is => Conduct a meeting with the nursing staff
+#21692 [Nursin]
+A nurse manager tells one of the staff, "I don't have time to discuss the matter with you now. See me in my office later." Which conflict resolution strategy did she use?
+  A) Collaboration
+  B) Accommodation C. Avoidance
+  C) Compromise
+  ~site 21344: Katherine tells one of the staff, "I don't have time to discuss the matter with you now. See me in my office l => Avoidance
+#21698 [Nursin]
+A nurse manager who gives direct orders and expects strict obedience from the staff is utilizing which leadership style?
+  A) Democratic
+  B) Laissez-faire
+  C) Autocratic
+  D) Transformational
+  ~site 21533: A leader makes all decisions alone and expects the staff to follow without discussion. Which leadership style  => Autocratic
+#21703 [Nursin]
+A nurse notices conflict between team members with frequent arguments and lack of agreement. What stage of team development is this?
+  A) Forming
+  B) Storming
+  C) Norming
+  D) Performing
+  ~site 21543: A manager conducts the first meeting, introduces team members, and assigns roles. Which stage of team developm => Forming
+#21705 [Nursin]
+A nurse notices that an assistant nurse was verbally abusive to a violent patient because he refused breakfast. What should the charge nurse do?
+  A) Document the incident only
+  B) Discuss the matter privately with the assistant nurse
+  C) Report directly to administration
+  D) Reassign the patient
+  ~site 22040: The charge nurse hears that an assistant nurse was violent toward a patient who refused breakfast. What should => Report immediately to administration
+#21712 [Nursin]
+A nurse overhears colleagues discussing a patient. What is the correct action?
+  A) Ignore
+  B) Report immediately
+  C) Remind about confidentiality
+  D) Tell the head nurse
+  ~site 8882: A nurse overhears another nurse discussing a patient in a public area. What is the appropriate action? => Remind about confidentiality
+#21713 [Nursin]
+A nurse overhears colleagues discussing confidential patient information in the hallway. What is the most appropriate action?
+  A) Report to supervisor immediately
+  B) Ignore the situation
+  C) Join the conversation
+  ~site 21709: A nurse overhears a colleague discussing confidential patient information in the hallway. What is the most app => Remind the colleague about confidentiality and pri
+#21720 [Nursin]
+A nurse receives a patient delegation. Which patient should the nurse assign first?
+  A) Patient stable
+  B) Patient unstable
+  C) Patient new admit
+  D) Patient post-op
+#21722 [Nursin]
+A nurse receives an incomplete handover. What should she do? A. Use SBAR to get a complete handover
+  A) Report to the manager
+  B) Continue care with limited info
+  C) Document missing data
+#21723 [Nursin]
+A nurse refused to care for bedridden patients due to fatigue. What should the head nurse do first?
+  A) Accept her request
+  B) Let her express her feelings
+  C) Ignore her
+  D) Report to nursing director
+#21727 [Nursin] K=B DIS
+A nurse uses a democratic and collaborative leadership style. What does this mean?
+  A) Nurse decides alone
+  B) Team participates in decision-making
+  C) No decisions are made
+  D) Only physician decides
+  ~site 21850: Democratic leadership: => Team participates in decision-making

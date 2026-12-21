@@ -1,0 +1,243 @@
+#19885 [Matern] K=B
+In the middle of providing care for the patient by the nurse. Father of child came to her from another room and told her that his child has sever abdominal pain. What should the nurse do?
+  A) Ask him to wait for 10 minutes
+  B) Leave the patient and go to child
+  C) Go to room after the shift
+#19889 [Matern]
+Infant Urine Output Measurement What is the correct method to measure infant urine output? 61
+  A) Insert Foley catheter
+  B) Use a pediatric urine bag C. Weigh diapers
+  C) Estimate based on intake
+#19891 [Matern]
+Infant bathing frequency
+  A) Once daily with warm water
+  B) Once daily with warm water and soap
+  C) Twice weekly with warm water and mild soap
+  D) Twice daily with warm water
+  ~site 19863: How often should a baby be bathed? => Twice a week with warm water
+#19893 [Matern]
+Infant born with low developing nasal bones and flat face. Expected cause
+  A) Iron deficiency anemia
+  B) Sickle cell anemia
+  C) Aplastic anemia
+  D) Hemolytic anemia
+  ~site 18526: A child has an underdeveloped, flat nasal bridge and facial bone changes. Which diagnosis is most likely the c => Hemolytic anemia
+#19895 [Matern]
+Infant mortality is a critical indicator of children health status. Which of the following statements probably describes the " infant mortality " term?
+  A) Deaths of infant during the first year of the life per 100 live births
+  B) Death of infants during the first year of life per 1000 live births
+  C) Death of infants during the first year of life per 10000 live births
+  D) Death of infants during the first year of life per 10000 live births
+#19898 [Matern]
+Infant receives vaccination at 4 months. Type
+  A) DTaP, Polio, Hib, HepB
+  B) MMR
+  C) Varicella
+  D) HepA
+#19901 [Matern]
+Infant with cephalohematoma: risk for
+  A) Infection
+  B) Jaundice
+  C) Hypoglycemia 722. Early management of bacterial meningitis: A. Antibiotics B. Lumbar puncture only C. Monitor vital signs
+  D) Isolation
+#19902 [Matern]
+Infant with iron deficiency anemia, cause
+  A) Formula feeding
+  B) Breast milk as poor iron source
+  C) Delayed introduction of solids
+  D) Maternal iron deficiency
+#19905 [Matern]
+Involving parents in the education and care of their child reflects which concept?
+  A) Autonomy
+  B) Justice
+  C) Empowerment
+  D) Nonmaleficence
+#19906 [Matern]
+Iron Deficiency Anemia Dietary Advice A child with iron deficiency anemia is advised to increase dietary iron intake. To enhance the absorption of non-heme iron, the nurse should recommend consuming iron-rich foods with
+  A) Dairy products.
+  B) Acidic juices (Vitamin C).
+  C) High-fiber foods.
+  D) Tea or coffee.
+#19908 [Matern]
+Marasmus diet should be
+  A) High protein
+  B) Low protein and low calories
+  C) High fat
+  D) High carb
+#19912 [Matern]
+Measles (rubeola) – Koplik spots During assessment of a child with measles, which finding is characteristic?
+  A) Rash starting on trunk
+  B) Small white spots with red background inside the cheeks (Koplik spots)
+  C) Vesicles on hands and feet
+  D) Strawberry tongue Rationale (NCLEX): Koplik spots = pathognomonic for measles, appearing before rash. Rash starts on face → spreads downward.
+  ~site 12039: Which sign is pathognomonic for measles and appears before the rash? => Koplik spots (small white spots on the buccal muco
+#19916 [Matern]
+Mother doesn’t want child to know leukemia diagnosis The mother says, “Don’t tell my child he has leukemia.” What should the nurse do?
+  A) Agree not to tell the child
+  B) Refuse and tell the child anyway
+  C) Discuss with the mother her feelings and reasons
+  D) Tell the social worker Rationale (NCLEX): Therapeutic communication: explore the mother’s feelings before deciding. Respect, empathy, and collaboration are key.
+#19917 [Matern]
+Mother has a child diagnosed with leukemia and does not want child informed. Nurse should
+  A) Okay, I will not tell the child
+  B) No, I will tell the child
+  C) Let’s talk with the mother about these feelings
+  D) Tell me why you don’t want your son to know
+  ~site 20052: The mother of a child diagnosed with leukemia asks the nurse not to tell the child about the diagnosis. What s => Encourage the mother to talk about her feelings an
+#19921 [Matern]
+Mother with 9 children, at which stage are interventions required?
+  A) Assessment
+  B) Action
+  C) Evaluation
+  D) Planning
+#19922 [Matern] K=A
+Mothers of children aged 1-4 years, what should you teach them about for their child safety?
+  A) Pick up medicine and sharps
+  B) Don't use violence because it turns out to be a homicide.
+  C) Accidents
+#19923 [Matern] K=B
+New staff checking weight of an 18-month-old. Which action shows competency?
+  A) Used adult scale for the child
+  B) Used new infant scale
+  C) Let mother hold the child on adult scale and subtract mother’s weight
+#19927 [Matern]
+Nurse observes petechiae and bruising on child’s legs. Which disorder to suspect?
+  A) Idiopathic thrombocytopenic purpura (ITP)
+  B) Leukemia
+  C) Hemophilia
+  D) Anemia
+#19928 [Matern]
+Nurse teaching adolescent about testicular self-exam. Correct instruction
+  A) “Do it monthly after a warm shower.”
+  B) “Do it once a year.”
+  C) “Perform when cold.”
+  D) “No need to report lumps.”
+#19929 [Matern]
+Nurse teaching parents of toddler about safety. Which statement shows understanding?
+  A) “We’ll keep small toys away from him.”
+  B) “He can sleep with a pillow.”
+  C) “He can drink hot soup alone.”
+  D) “He’ll play outside unsupervised.”
+#19930 [Matern]
+Nursing research scenario: bandage causing skin irritation in children. Best method to confirm
+  A) Randomized control trial
+  B) Cohort study
+  C) Case report
+  D) Expert opinion
+  ~site 11512: What is the highest level of evidence? => Randomized controlled trial
+#19943 [Matern]
+Parents bring a child with weight loss, irritability, and difficulty sleeping at night. Likely diagnosis?
+  A) Hypothyroidism
+  B) Hypoparathyroidism
+  C) Hyperthyroidism
+  D) Cushing syndrome
+#19960 [Matern]
+Parents visited the clinic with their 3-month-old infant who was delivered vaginally and is HIV positive. Which of the following is correct for the infant?
+  A) Start antiviral therapy
+  B) Stop breastfeeding the baby
+  C) Continue breastfeeding the baby with the HIV-positive mother
+  ~site 19944: Parents bring their 3-month-old HIV-positive baby to the clinic. What is the correct management? => Start antiviral therapy immediately.
+#19961 [Matern]
+Patient with Marasmus lacks which nutritional elements?
+  A) Vitamins only
+  B) Minerals only
+  C) Fats only
+#19962 [Matern]
+Patient with hydrocephalus has increased ICP. What is the likely cause?
+  A) Infection
+  B) Tube obstruction
+  C) Dehydration
+  D) Head trauma
+#19963 [Matern]
+Patient with spina bifida. Appropriate nursing intervention
+  A) Cover with moist dressing
+  B) Keep dry
+  C) Monitor vitals only
+  D) Start oral feeding
+#19964 [Matern]
+Pediatric Care A 5-month-old infant is brought to the clinic with a history of diarrhea (4-5 times/day). The nurse notes that the infant's skin goes back slowly after a skin pinch and their eyes are sunken. Using IMCI guidelines, how would the nurse classify this infant's dehydration?
+  A) No signs of dehydration B. Some dehydration
+  B) Severe dehydration
+  C) Insufficient data
+  ~site 18936: A child comes to the ER with sunken eyes and decreased skin turgor. The skin pinch goes back slowly. What degr => Some dehydration
+#19967 [Matern]
+Pediatric nurse wants to integrate spiritual care. What’s best?
+  A) Validate family beliefs
+  B) Accept that kids have limited understanding
+  C) Focus on parents only
+  D) Avoid discussing beliefs
+#19969 [Matern]
+Pediatric patient with cystic fibrosis. Timing for postural drainage
+  A) Before meals
+  B) After meals
+  C) 1 hour after meals 760. Patient with PTSD. Initial nursing intervention: A. Support, verbalize feelings B. Start medication C. Distraction techniques 761. Pregnant woman: breast self-examination timing
+  ~site 18597: A child with cystic fibrosis needs postural drainage. When is the best time to perform it? => Before meals
+#19973 [Matern]
+Picture of a pressure ulcer. What stage is this ulcer? : ‫مستعدين‬ ‫كم‬ّ‫ل‬‫وخ‬ ‫التليجرام‬ ‫على‬ ‫قناتنا‬ ‫تابعوا‬ 3 10. ventricular fibrillation (VF). ? )‫جدا‬ ‫(مهم‬ 11. Situation: Mother of nine children. Which phase of home visit accomplishes intervention?
+  A) Initial
+  B) Closing
+  C) Action
+  D) Terminal
+#19978 [Matern]
+Pregnant woman expresses worry about baby’s health. Nurse should
+  A) Tell her not to worry
+  B) Allow her to express concerns
+  C) Distract her
+  D) Reassure condition is fine
+#19982 [Matern]
+Prevalence vs. Incidence (age comparison) Children aged 5 years have higher prevalence of a disease than those aged 10 years, but both have the same incidence rate. What does this indicate?
+  A) Recovery rate is higher in older children
+  B) Mortality rate is equal
+  C) Disease lasts longer in younger children
+  D) Disease occurs more in older children
+  ~site 19643: A study shows that a disease is more common in children under 5 years than in children aged 10 years, with the => Incidence rate is higher in younger children
+#19984 [Matern]
+Proper position for infant with multiple trauma to prevent further injury
+  A) Supine
+  B) Prone
+  C) Side-lying
+  D) Sitting
+  ~site 1422: A patient with epilepsy should avoid which position? => Supine
+#19985 [Matern]
+A nurse is caring a one year old child with congestive heart failure . which nursing goals appropriate?
+  A) Relieving pain
+  B) Improving myocardial efficiency
+  C) Maintaining thermoregulation
+  D) Promoting oral feeding
+#19995 [Matern] K=C
+Question When several areas of a daycare center collapsed due to an earthquake, children, especially injured ones, were brought to the ED. As a competent nurse, you know that children will be more predisposed to which of the following? Select all that apply.
+  A) Bradycardia
+  B) Fracture of the long bones
+  C) Head trauma
+  D) Hypothermia
+  E) Hypoxemia F. Junctional arrhythmias G. Liver and spleen contusions H. Lumbar spine injuries
+#20001 [Matern] K=A
+Scenario mother and her child came to ER with rheumatic fever . What should you expect?
+  A) Fever for the last week
+  B) Recent pharyngitis
+  C) Headache
+#20005 [Matern] K=C DIS
+Sickle Cell Crisis A child with sickle cell anemia reports severe limb pain. What is the priority intervention?
+  A) Apply cold compress
+  B) Encourage ambulation
+  C) Administer oxygen
+  D) Restrict fluids
+  ~site 19301: A child with sickle cell anemia presents with severe leg pain. What is the nurse’s priority action? => Start IV fluids
+#20008 [Matern]
+Sign of malnutrition in school-aged child: Dry hair, brittle nails, delayed growth, fatigue, underweight, irritability 12. Pregnant nurse (5 months): which case can she be assigned to?
+  A) Pneumonia
+  B) Measles
+  C) C. difficile 13. A patient developed edema and multiple symptoms post-transfusion. What is the cause? A. Allergic reaction B. Contaminated blood C. Wrong blood transfusion
+  ~site 20007: Sign of malnutrition in a school-aged child: => Dry hair, brittle nails, delayed growth, fatigue, 
+#20012 [Matern]
+Signs of physical neglect in child
+  A) Poor vision
+  B) Bruises
+  C) Fever
+  D) Vomiting
+#20027 [Matern] K=C
+Sudden infantdeath syndrome (SIDS) is one of the most common causes of death in infants. Which of the following position should the nurse avoid for infant that cause SIDS??
+  A) Left side
+  B) Back {118}
+  C) Prone
+  ~site 20026: Sudden infant death syndrome (SIDS) is one of the most common causes of death in infants. To prevent it, in wh => Back

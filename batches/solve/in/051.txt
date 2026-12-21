@@ -1,0 +1,242 @@
+#7774 [Adult ] K=A DIS
+Best diagnostic test for diaphragmatic hernia is
+  A) Radiology (X-ray)
+  B) Ultrasound
+  C) MRI
+  D) CT scan
+  ~site 18290: What is the most accurate diagnostic test for diaphragmatic hernia in a newborn? => Chest X-ray
+#7776 [Adult ] K=A DIS
+Doctor order sputum culture how to collect?
+  A) Checking the scene for safety.
+  B) Collect 30ml
+  C) Cough the first sputum in the throat
+  D) Cough in the morning and send it in the night
+#7778 [Adult ] K=C DIS
+During the Weber test, the tuning fork is placed
+  A) Behind the ear
+  B) On the mastoid process
+  C) On the top/midline of the head
+  D) Under the chin
+  ~site 5796: The doctor performs a Weber test on a patient. Where should the tuning fork be placed? => On the center of the forehead.
+#7780 [Adult ] K=A DIS
+Leaving the tourniquet for long time can cause?
+  A) I have a headache that gets worse when I sit up
+  B) Low blood flow
+  C) Limb embolism
+  ~site 10588: Leaving the tourniquet on the arm for a long time during blood draw can cause: => Hemoconcentration
+#7781 [Adult ] K=C
+Nurse was documenting, and she documented wrongly (Error), what she should do?
+  A) Review policy of how to correct wrong documentation.
+  B) A- use liquid and Waite until dry then write the correct one above it. C- use liquid and write the correct one beside.
+  C) do line then write the correct beside
+  ~site 965: A nurse makes a documentation error in the patient’s chart. What should the nurse do? => Review policy to correct
+#7782 [Adult ] K=A DIS
+Patient diagnosed with UTI. He has frequent urination . The urine analysis is rescheduled to the next day. What is the best action for the patient?
+  A) Drink 2-3 liters of water
+  B) Decrease fluid intake
+  C) Normal fluid intake
+  D) Avoid fluid intak
+#7783 [Adult ] K=B
+Patient has AV fistula in his leg. The patient came to dialysis unit for session. When the nurse check the fistula, She found that fistula not working. What is the first action?
+  A) Auscultate the fistula
+  B) Notify the physician
+  C) Monitor vital signs
+  ~site 19095: A child is treated for bacterial meningitis with an intravenous antimicrobial agent. Which of the following BE => Low Temperature
+#7785 [Adult ] K=A
+Patient with Addison's disease. What is appropriate action,?
+  A) Calm environment
+  B) Bed Rest
+  C) Daily activities should be maintained
+#7787 [Adult ] K=A DIS
+Question He raised the issue of giving priority to patient needs. Which of the following offers the best way for setting priority?
+  A) Increase the patient satisfaction rate.
+  B) Giving instructions on how nursing care needs are to be met.
+  C) Controlling and evaluating the delivery of nursing care.
+  D) Assigning a safe nurse: patient ratio.
+#7788 [Adult ] K=A DIS
+Question Which of the following is true about functional nursing?
+  A) Psychological and sociological needs are emphasized.
+  B) Emphasizes the use of group collaboration.
+  C) One-to-one nurse-patient ratio.
+  D) Provides continuous, coordinated, and comprehensive nursing services.
+#7789 [Adult ] K=D DIS
+Recurrent urinary tract infection what advice to give?
+  A) Drink 2-3 liters of water
+  B) Wipe from back to front
+  C) Urinate only when you have the urge.
+  D) Who has CP most of them has cognitive impairment with some mental retardation
+#7790 [Adult ] K=B DIS
+Signs and symptoms of early fluid volume deficit, except.
+  A) Decreased urine output
+  B) Decreased pulse rate
+  C) Concentrated urine
+  D) Decreased skin turgor
+#7791 [Adult ] K=D DIS
+Spoon nails are due to?
+  A) Zinc deficiency
+  B) Vitamin D
+  C) Malnutrition
+  D) Iron deficiency
+  ~site 12255: Spoon nails (koilonychia) are due to which of the following? => Iron deficiency
+#7793 [Adult ] K=B DIS
+There is crisis in hospital. Which of the following category of patients should be evacuated first during fire???
+  A) Infant
+  B) Ambulatory
+  C) elderly
+  D) Critically ill
+  ~site 12247: During a fire in a hospital, which category of patients should be evacuated first? => Ambulatory patients
+#7794 [Adult ] K=A DIS
+Weber test placement
+  A) Top of head/forehead
+  B) Mastoid process
+  C) External ear canal
+  D) Neck
+#7801 [Adult ] K=D DIS
+Which of the following is subjective data?
+  A) Blood pressure
+  B) Temperature
+  C) Respiratory rate
+  D) Pain score 9/10
+  ~site 5811: Which of the following is subjective data? => Pain level 9/10
+#7802 [Adult ] K=C DIS
+Which of the following related to High pitched breath sound?
+  A) Crackles
+  B) Rhonchi
+  C) Wheezing
+  D) Bronchial
+  ~site 8423: Which of the following is a low-pitched adventitious breath sound? => Rhonchi
+#7807 [Adult ] K=B DIS
+(83) To make cornea reflux you should use?
+  A) Straily gloves.
+  B) Swap cotton
+  C) Cotton tap
+  D) Sterile tongue depressor
+#7808 [Adult ] K=C DIS
+(84) The patient has ranaud's syndrome on his toes. The patient has yellow ulceration changed from blue to pale. What is the most common cause?
+  A) Ascites
+  B) palpitation
+  C) digital sensitivity to cold (85) Patient developed ascites which procedure will help relieve this condition ? B. Hemodialysis C. Lumber puncture (86) A patient fell in the bathroom and his left leg
+#7809 [Adult ] K=D DIS
+A 57 year-old woman presents with complaints of pain in the bones of her toes, foot and swelling on knees . What type of musculoskeletal disorder is most likely?
+  A) Osteoarthritis.
+  B) Rheumatic arthritis
+  C) Osteomyelitis
+  D) Gout
+#7810 [Adult ]
+A 60-year-old man is admitted to the male medical ward with coronary artery disease. The patient has a history of hypertension, stress, high cholesterol, diabetes, and smoking. His father died of myocardial infarction. Which of the following are modifiable risk factors for coronary artery disease?
+  A) Age and gender
+  B) Gender and diabetes
+  C) Family history and smoking
+  D) Smoking and high cholesterol
+#7811 [Adult ] K=A DIS
+A Girl come hospital with thalassemia . She is given blood transfusion every 3 weeks. She came to hospital for blood transfusion and the doctor ordered lab investigation before administration, he found on results increase ferritin level. What should the nurse give for her to prevent complication?
+  A) Hemolytic reaction
+  B) Iron supplement
+  C) Sodium chloride 51
+  ~site 3269: A girl with thalassemia receives blood transfusions every three weeks. The doctor orders a lab investigation b => Deferoxamine (Desferal)
+#7816 [Adult ] K=B
+Acute Respiratory distress syndrom is relates to?
+  A) Disease that cause chronic obstruction in airway
+  B) Disease that affect alveolar capilly permeability
+  C) Disease caused due to excorine dysfunction
+  ~site 9991: Acute respiratory distress syndrome (ARDS) is related to: => Disease that affect alveolar capillary permeabilit
+#7817 [Adult ] K=B
+Agitated man with history of schizoprenia. He tries to kill his wife , people caught him and took him to ER, What do you observe on his behavior that indicate active schizoprenia ?
+  A) Blunt,
+  B) Hallucination,
+  C) Poor speech
+#7820 [Adult ] K=A
+Classical signs of adrenal insufficiency?
+  A) Sickle cell anemia
+  B) Hyponatremia
+  C) Hypernatremia
+#7824 [Adult ] K=B
+German measles incubation period?
+  A) 1 week
+  B) 2 weeks
+  C) 5 days
+  ~site 12237: What is the incubation period for German measles (rubella)? => 2-3 weeks
+#7825 [Adult ] K=C DIS
+How can the nurse give health education to prevent or reduce sinusitis by health education?
+  A) Increase carbohydrate intake
+  B) Increase fluids intake
+  C) Avoid travel with air plane 36
+#7826 [Adult ] K=C DIS
+How should Levothyroxine be taken?
+  A) With milk
+  B) With food
+  C) On an empty stomach 30–60 minutes before breakfast
+  D) At bedtime with snacks
+  ~site 4557: Levothyroxine medication should be taken: => In the morning before breakfast
+#7827 [Adult ] K=D DIS
+How to know it the left shoulder dislocated??
+  A) left arm longer than right arm
+  B) patient cannot move the left shoulder.
+  C) swelling in the left shoulder
+  D) Inform nurse supervisor to resolve issues
+#7828 [Adult ]
+In the hospital digital dashboard, what types of data are displayed?
+  A) Staffing
+  B) Financial
+  C) Performance (key performance indicators)
+  D) Knowledge-based
+#7830 [Adult ] K=C DIS
+Multiple myeloma is a neoplastic proliferation of Which of the following??
+  A) lymphocytes
+  B) Granulocytes
+  C) Plasma cells
+  D) Monocytes
+#7833 [Adult ] K=C
+Physician came to the ward and he checked patient medical record. After finishing the nurse find that the physician not related to the patient. What should the nurse do?
+  A) Nothing to do that is patient and normal
+  B) Call patient to clarify for reasons and inform the patient
+  C) Inform nurse supervisor
+#7834 [Adult ] K=B DIS
+Physician orders an intravenous fluid of D5 in water at 100cc/hr. This is an example of which of the solution?
+  A) Hyper alimentation
+  B) Hypertonic
+  C) Hypotonic
+  D) Isotonic
+#7838 [Adult ] K=A DIS
+Radon can cause any cancer?
+  A) Lung
+  B) cervical
+  C) colon
+  D) prostatic 9
+#7839 [Adult ] K=A DIS
+Rayed is provided new wheelchair program needs. Which of the following Priority should include in the program??
+  A) Elderly
+  B) Psychiatric
+  C) Pre-eclampsia
+  D) Measles
+  ~site 11028: A health program is being planned for the community. Which of the following should be given priority in the pr => Pre-eclampsia
+#7840 [Adult ] K=B DIS
+Rheumatic fever treatment?
+  A) Aspirin
+  B) Penicillin
+  C) Steroids
+  D) Antivirals
+  ~site 3910: A patient is diagnosed with rheumatic fever. What is the most appropriate treatment? => Penicillin
+#7841 [Adult ] K=A
+The Saudi Ministry of health is developing education health program. All clerks not aware for the program and not have skills to deal. What should the authority do?
+  A) Patient advocate
+  B) Gap analysis
+  C) SWOT analysis 71
+#7842 [Adult ] K=C
+The doctor ordered I. V fluids . The patient connected with CVL and is taking I. V solution. What should the nurse do?
+  A) Slow the rate for the first solution
+  B) Discard the first solution
+  C) Inform doctor about complication as patient receiving I. V fluid
+#7843 [Adult ] K=B DIS
+The doctor ordered a blood sample from the patient. A nurse wants to insert an IV line for the patient after selecting a vein for IV- line placement. What is the next step they should take?
+  A) Wipe the vein with alcohol swab
+  B) Apply tourniquet above vein
+  C) Palpate the vein
+  D) Needle insertion
+  ~site 12281: A doctor has ordered an IV line. After selecting a vein, what is the next step the nurse should take? => Wipe the vein with an alcohol swab
+#7844 [Adult ] K=B DIS
+The doctor ordered a blood transfusion for the patient. What will be the appropriate action to prevent an allergic reaction?
+  A) Slow rate of blood lower than the ordered rate
+  B) Proper labeling and patient identification
+  C) Administer antihistamine before the blood transfusion
+  D) Administer antipyretic before the transfusion

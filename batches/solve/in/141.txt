@@ -1,0 +1,249 @@
+#21410 [Nursin]
+Nurse leader noticed increased patient falls. Which tool to use?
+  A) PCRA
+  B) Delphi chart
+  C) Flow chart
+  D) Cause-and-effect chart
+  ~site 22206: The head nurse noticed an increase in patient falls on the unit. Which tool should she use to analyze the root => Cause and effect chart
+#21411 [Nursin]
+Nurse manager discusses with staff. Conflict arises between team members. This is which stage of group development?
+  A) Forming
+  B) Storming
+  C) Norming
+  D) Performing Narcotics missing
+  ~site 22192: Which stage of group development involves conflict? => Storming
+#21412 [Nursin]
+Nurse manager received complaints from some nurses regarding improper work distribution and discrimination. How should the nurse manager handle the situation?
+  A) Investigate the complaints
+  B) Individual counseling
+  C) Identify list of problems
+  D) Continue to observe
+  ~site 21687: A nurse manager receives complaints about unfair work distribution and discrimination. What is the most approp => Investigate the complaints
+#21413 [Nursin]
+Nurse manager receives complaints about staff and doctors. What should she discuss in meeting?
+  A) Individual mistakes
+  B) Common problems
+  C) Specific nurse performance
+  D) Hospital policy
+#21414 [Nursin]
+Nurse manager reviewing report: patient condition worsened due to delayed care from complex decisions. Best action
+  A) Skilled communication
+  B) Authoritarian leadership
+  C) Ignore issue
+  D) Punish nurse Pediatric & Growth
+#21415 [Nursin]
+Nurse reports: stroke patient, ↑WBC, rash, chest X-ray normal. Requested doctor review. Which SBAR element is missing?
+  A) Situation
+  B) Background
+  C) Assessment
+  D) Recommendation Patient identification
+#21416 [Nursin]
+Nurse using SBAR to report. Patient had stroke, ↑WBC, rash, normal CXR. Missing part is
+  A) Situation
+  B) Background
+  C) Assessment
+  D) Recommendation
+#21418 [Nursin]
+Staff discussing patient info in front of others – another patient overhears and feels unsafe. What should be done?
+  A) Report staff to supervisor
+  B) Arrange immediate meeting about confidentiality
+  C) Review confidentiality policy in the next staff meeting
+  D) Apologize to the overhearing patient only
+#21419 [Nursin]
+Staff reports to a charge nurse that they suspect temperature are being incorrectly measured by a certain machine. Which of the following actions is the best for the charge nurse to take?
+  A) As those taking vital signs to compare result two different machines
+  B) Tell staff to obtain a machine another unit and use to take temperature
+  C) Spend time at shift change to personally assess the accuracy of machines
+  D) Call maintenance department and as them to pick up machine for repair
+#21420 [Nursin]
+Stroke patient with ↑WBC, skin rash, normal CXR. Nurse reported but missing in SBAR?
+  A) Situation
+  B) Background
+  C) Assessment
+  D) Recommendation
+#21421 [Nursin]
+The Surgical unit nursing staff were instructed to follow the hospital protocol by reporting cases of any patient's illnesses that are developed during their hospitalization especially the post-surgical wound infectors Why must the nurses implement this protocol?
+  A) Control unnecessary hospitalization
+  B) Assess hospital infection rate
+  C) Report nosocomial infection
+  D) Improve reporting system
+#21422 [Nursin] K=C
+The head nurse encourages nurses to reflect on themselves, their strengths, and their weaknesses. What should be considered?
+  A) Self awareness
+  B) Self understanding
+  C) Self-concept
+  ~site 22047: The head nurse encourages staff to reflect on their own strengths and weaknesses. This promotes: => Self-awareness
+#21424 [Nursin] K=D
+The head nurse noticed an increase in patient falls in the unit. Which tool should she use to analyze and solve the problem?
+  A) PCRA
+  B) Delphi chart
+  C) Flow chart
+  D) Cause and effect chart :‫توضيح‬Cause and effect chart (Ishikawa) :‫الخيارات‬ ‫باقي‬ .‫للمشاكل‬ ‫الجذرية‬ ‫األسباب‬ ‫تحلل‬
+  E) PCRA = .‫عامة‬ ‫مشكلة‬ ‫تحلل‬ ‫ما‬ ،‫فردي‬ ‫مريض‬ ‫مخاطر‬ ‫تقييم‬ Delphi chart = .‫باألبحاث‬ ‫ًا‬‫ب‬‫غال‬ ،‫الخبراء‬ ‫آراء‬ ‫لجمع‬ • Flow chart = .‫أسباب‬ ‫لتحليل‬ ‫مش‬ ،‫عملية‬ ‫خطوات‬ ‫لرسم‬
+  ~site 22206: The head nurse noticed an increase in patient falls on the unit. Which tool should she use to analyze the root => Cause and effect chart
+#21425 [Nursin]
+The hospital has introduced a new infection control protocol aimed at reducing nosocomial infections. As the unit manager, how should you ensure successful implementation by all staff?
+  A) Send an email with the new policy and expect compliance
+  B) Conduct mandatory in-service education sessions, provide resources, and obtain staff feedback
+  C) Make the policy optional for experienced nurses
+  D) Assign one nurse to enforce the policy
+#21426 [Nursin] K=C
+The hospital managers observed that staff using personal smart phones too much during work time to get information related job. What should hospital do?
+  A) Prevent staff to accompany the phones or bring inside work area
+  B) Provide staff with another phones from the hospital
+  C) Set new policy to reduce staff using smart phones
+#21427 [Nursin]
+The nurse admits a client who is in sickle cell crisis. The nurse should prepare for which intervention as a priority in the management of the client?
+  A) Pain management with an opioid
+  B) Intravenous fluid therapy
+  C) Oxygen administration
+  D) Blood transfusion
+#21429 [Nursin]
+The nurse manager trying to develop plans in future and modify mistakes. What is the term?
+  A) Proactive
+  B) Inactive
+  C) Reactive
+#21430 [Nursin]
+The said that the head staff gave all of them the LOW evaluation because she did not have time to review their of work? What is the behaviour of the head nurse in this situation?
+  A) Halo Effect
+  B) Horn Effect 1309. Adult CPR ? A. 30:2 100 at 5 cm B. 15:2 120 at 5 cm
+  C) 2 120 at 5 cm
+  D) 2 100 at 4 cm
+#21431 [Nursin]
+The unit has experienced a significant increase in aggressive and combative patients over the past month. As the nurse manager, what is the best initial approach to manage this situation?
+  A) Implement a comprehensive security protocol and staff de-escalation training
+  B) Instruct staff to restrain all agitated patients immediately
+  C) Discharge or transfer the difficult patients
+  D) Educate the patients only without changing unit processes
+#21433 [Nursin]
+Two physicians strongly disagree on the treatment plan for a critically ill patient. As the charge nurse, what is the most appropriate action?
+  A) Tell the family which doctor is correct
+  B) Choose one physician’s plan and proceed
+  C) Document the disagreement and follow the chain of command
+  D) Ask the physicians to resolve it privately without documentation
+  ~site 11306: Two physicians disagree on the treatment plan for a patient. What should the nurse do? => Use the chain of command to resolve the conflict
+#21436 [Nursin] K=D DIS
+What is the Role of head nurse?
+  A) Ambulate the pt.
+  B) Monitor ECG for the patient
+  C) Recruiting the nurses
+  D) Allocate the nurse to the patient 88
+#21437 [Nursin] K=A
+What is the management/treatment for woman who has gestational diabetes?
+  A) Diet management
+  B) Insulin
+  C) Oral diabetic drugs
+#21439 [Nursin] K=D DIS
+Which of the following is a leadership style?
+  A) Autocratic
+  B) Democratic
+  C) Laissez-faire
+  D) All of the above
+  ~site 22177: Which leadership style is least appropriate for emergency situations? => Laissez-faire
+#21441 [Nursin] K=C DIS
+Which task can the nurse delegate to a nursing assistant?
+  A) Assessing a newly admitted patient
+  B) Teaching a diabetic patient about insulin
+  C) Measuring the vital signs of a stable patient
+  D) Evaluating a patient's response to a new medication
+  ~site 3491: A charge nurse has 3 RNs and 1 nursing assistant available. Which task is most appropriate to delegate to the  => Measuring vital signs of a stable patient
+#21442 [Nursin] K=C DIS
+Which task is appropriate to delegate to a nursing assistant?
+  A) Assessing chest pain
+  B) Teaching medication use
+  C) Measuring vital signs
+  D) Evaluating response to treatment
+  ~site 3491: A charge nurse has 3 RNs and 1 nursing assistant available. Which task is most appropriate to delegate to the  => Measuring vital signs of a stable patient
+#21444 [Nursin]
+underweight, malnutrition and is over worked, BMI 17kg/m2,what intervention is desired immediately ?
+  A) Admission and intravenous line management for induction.
+  B) Family planning and birth control measures
+  C) Dietary management and supplements.
+  D) Support , reassurance and counselling.
+  ~site 14715: A13-weeks-pregnant, multi gravida women is anxious and apprehensive she has five children and is not willing t => Support, reassurance and counselling
+#21445 [Nursin]
+151 A hospital administration wants nurses to participate in decision-making. Which management approach supports this?
+  A) Collaboration
+  B) Laissez-faire
+  C) Autocratic
+  D) Democratic
+  ~site 22062: The hospital wants nurses involved in decision-making. What leadership style is this? => Collaboration
+#21446 [Nursin]
+158 A charge nurse in maternity cares for a patient with congestive heart failure during pregnancy. Which task can be delegated to staff nurses?
+  A) Check vital signs
+  B) Develop care plans
+  C) Provide complication instructions
+  D) Administer high-risk medications
+#21447 [Nursin]
+180 A nurse manager introduces a new policy that staff resist. What is the best action?
+  A) Address concerns and involve staff in discussion
+  B) Enforce the policy strictly
+  C) Ignore resistance
+  D) Change the policy
+#21448 [Nursin]
+187 Access to a patient’s file is limited to the primary physician only. This is an example of
+  A) Authorization
+  B) Authentication
+  C) Confidentiality
+  D) Privacy
+  ~site 8705: A nurse attempts to access laboratory results but receives a message that only the primary physician can view  => Authorization
+#21449 [Nursin]
+A Head Nurse has only two experienced nurses in the unit and allows them to work independently, providing minimal direction and no routine supervision. Which leadership style is the Head Nurse primarily demonstrating?
+  A) Autocratic
+  B) Democratic
+  C) Situational
+  D) Laissez-Faire
+#21453 [Nursin]
+A charge nurse assigns a float nurse from another unit. Which task is most appropriate?
+  A) Complex patient care
+  B) Critical patient
+  C) Vital signs and basic care
+  D) Medication administration
+#21456 [Nursin]
+A charge nurse brings a nurse from another department to help. What task should be assigned first?
+  A) Medication administration
+  B) Complex wound care
+  C) Critical patient assessment
+#21461 [Nursin]
+A chest diagram marked with locations asks: where is the CPR site? Middle of the chest - lower half of the sternum (center between nipples). 5. A nurse in charge of narcotic meds finds a missing dose. What should she do? Report immediately, document, and follow facility policy for investigation. 6. Two nurses argue in a meeting. What should the head nurse do? De-escalate the conflict professionally and mediate privately. 7. When should a woman start mammogram screening?
+  A) 30
+  B) 35
+  C) 40
+  D) 50 31/7/2025
+  ~site 22231: Two nurses argue in a meeting. What should the head nurse do? => De-escalate the conflict professionally and mediat
+#21479 [Nursin]
+A diabetic patient had breakfast and a nursing student checked his blood glucose level which was 30mg/dl. What is the first intervention by the charge nurse?
+  A) Let the student repeat the test again
+  B) Inform the doctor
+  C) Ignore and document in the chart
+  ~site 21851: Diabetic patient has blood glucose 30 mg/dL after breakfast. Charge nurse first action: => Repeat glucose test
+#21485 [Nursin]
+A float nurse arrives to the ICU. What should be assigned to her?
+  A) The most stable patients
+  B) The most critical patients
+  C) New admissions
+  D) Patients requiring specialized procedures
+  ~site 22151: When delegating care to assistive personnel, which patients should be assigned? => The most stable patients
+#21488 [Nursin]
+A float nurse is assigned to a unit. Which tasks are appropriate to delegate?
+  A) Routine care
+  B) Critical care procedures
+  C) Initial assessments
+  D) IV insertion
+#21489 [Nursin]
+A float nurse is assigned to multiple patients. Which patient is appropriate for her to take care of?
+  A) Walk stable patient
+  B) Post-op unstable patient
+  C) ICU patient
+  D) Newly admitted critical patient
+#21492 [Nursin]
+A group of foreign nurses joins as new staff. What challenge might they face most?
+  A) Cultural differences
+  B) Lack of clinical skills
+  C) Language barriers
+  D) Time management
+#21501 [Nursin]
+A head nurse assigns an assistant nurse. Under what condition should they work?
+  A) Independently
+  B) Only during day shifts
+  C) Only for basic care A. Antithyroid medications A. Vastus lateralis A. Under direct supervision

@@ -1,0 +1,247 @@
+#17842 [Matern]
+A newborn with cleft lip is being prepared for feeding. What is the most appropriate nursing intervention?
+  A) Use a standard bottle with regular nipple
+  B) Position the infant supine during feeding
+  C) Feed only through nasogastric tube
+#17852 [Matern]
+A newborn with meningocele is admitted to the NICU. What is the most important nursing priority when providing care for this infant?
+  A) Prevent infection
+  B) Promote weight gain
+  C) Stimulate the infant
+  D) Encourage oral feeding
+#17853 [Matern]
+A newborn with meningocele. The priority nursing action is to
+  A) Clean the sac
+  B) Cover with sterile dressing
+  C) Aspirate the sac
+  D) Leave exposed to air
+  ~site 17716: A newborn is diagnosed with meningocele. What is the priority nursing intervention? => Cover with sterile moist dressing
+#17858 [Matern]
+A newborn with spina bifida (myelomeningocele). What is the most appropriate immediate nursing intervention?
+  A) Cover the sac with moist sterile dressing
+  B) Leave the sac open to air
+  C) Place the infant in supine position
+  D) Clean the sac with betadine every hour
+  ~site 17725: A newborn is diagnosed with spina bifida (myelomeningocele). Which type is considered the most dangerous, and  => Myelomeningocele; cover the sac with sterile moist
+#17862 [Matern]
+A newborn with spina bifida. What is the correct positioning?
+  A) Supine
+  B) Prone
+  C) Side-lying
+  D) Sitting
+  ~site 19307: A child with spina bifida is admitted. What is the correct position? => Prone
+#17876 [Matern]
+A newborn’s stool color is greenish-brown. This is
+  A) Normal
+  B) Indicative of infection
+  C) Indicative of bleeding
+  D) Indicative of obstruction 195.4
+#17883 [Matern]
+A nurse educates a pregnant woman about preventing neural tube defects and cleft lip/palate. Which vitamin is most important?
+  A) Vitamin K
+  B) Vitamin D
+  C) Vitamin A
+  D) Folic acid (B9)
+  ~site 17054: Which vitamin deficiency during pregnancy is most strongly associated with neural tube defects? => Folic acid
+#17885 [Matern]
+A nurse in the Neonatal Intensive Care Unit is caring for a premature newborn diagnosed with Respiratory Distress Syndrome (RDS). The doctor orders administration of surfactant. Which route should be used?
+  A) Intravenous
+  B) Subcutaneous
+  C) Intramuscular
+  D) Endotracheal
+#17889 [Matern]
+A nurse is anticipating the delivery of a newborn to a mother with diabetes mellitus. What is the expected condition of the infant?
+  A) Microsomia
+  B) Macrosomia
+  C) Intrauterine growth restriction
+  D) Prematurity
+#17891 [Matern]
+A nurse is assessing a newborn 2 hours after circumcision. The site is red, no bleeding, infant is crying. What is the best action?
+  A) Notify the physician
+  B) Hold and comfort the infant
+  C) Apply pressure dressing
+  D) Give morphine
+#17892 [Matern]
+A nurse is assessing a newborn 30 minutes after circumcision. The site is slightly red with no bleeding. What is the best action?
+  A) Notify the physician
+  B) Hold and comfort the infant
+  C) Apply tight dressing
+  D) Give opioid
+#17893 [Matern]
+A nurse is assessing a newborn to ensure effective breathing and airway patency. The infant appears slightly restless, and the nurse needs to determine the best immediate nursing action to confirm adequate respiration. Which action is the most appropriate initial assessment?
+  A) Check skin for cyanosis
+  B) Perform suction of nose and mouth routinely
+  C) Observe chest rise and breathing effort
+  D) Administer oxygen immediately
+#17895 [Matern]
+A nurse is assessing a newborn’s respiratory status immediately after birth. Which finding should the nurse assess first?
+  A) Bluish skin color
+  B) Birth weight
+  C) Length of the newborn
+  D) Head circumference
+#17896 [Matern] K=C
+A nurse is assessing a patient with an abdominal aortic aneurysm. Which of the following findings is most likely to be observed? 62.A newborn is suspected of having a congenital diaphragmatic hernia. Which diagnostic test should the nurse anticipate as most appropriate to confirm the diagnosis?
+  A) Abdominal MRI
+  B) Electrocardiogram (ECG)
+  C) Chest X-ray 63.Which of the following is considered objective data? A. Patient’s medical history B. Patient interview 64.Barlow maneuver
+  ~site 17759: A newborn is suspected of having a congenital diaphragmatic hernia. Which diagnostic test is most useful for c => Chest X-ray
+#17900 [Matern]
+A nurse is caring for a newborn born with thick, hard, plate-like skin that cracks and fissures, causing severe pain and restricted movement. This rare genetic condition is
+  A) Harlequin color change
+  B) Harlequin ichthyosis
+  C) Epidermolysis bullosa
+  D) Ichthyosis vulgaris
+#17901 [Matern]
+A nurse is caring for a newborn immediately after birth. What medication is given first to prevent hemorrhagic disease?
+  A) Hepatitis B vaccine
+  B) Vitamin K injection
+  C) Erythromycin eye ointment
+  D) BCG vaccine
+  ~site 18385: Which vitamin is administered intramuscularly to a newborn immediately after birth to prevent hemorrhagic dise => Vitamin K
+#17903 [Matern]
+A nurse is caring for a premature infant in the NICU who develops abdominal distention, bloody stools, feeding intolerance, green bilious vomiting, lethargy, and apnea. The nurse suspects which serious gastrointestinal emergency?
+  A) Pyloric stenosis
+  B) Necrotizing enterocolitis (NEC)
+  C) Intussusception
+  D) Hirschsprung disease
+  ~site 17969: A preterm infant develops abdominal distention, bloody stools, and feeding intolerance. The nurse suspects: => Necrotizing enterocolitis (NEC)
+#17907 [Matern]
+A nurse is educating new parents about heat loss in newborns. Which mechanism of heat loss is primarily prevented by drying the infant immediately after birth?
+  A) Conduction
+  B) Convection
+  C) Radiation
+  D) Evaporation
+  ~site 18360: Which mechanism is the most common cause of heat loss in a newborn immediately after birth? => Evaporation
+#17908 [Matern]
+A nurse is educating new parents about the physiological changes in a newborn immediately after birth, explaining that an increase in right atrial pressure leads to the closure of a specific structure. Which structure closes due to this pressure change?
+  A) Ductus arteriosus
+  B) Foramen ovale
+  C) Ductus venosus
+  D) Umbilical vein
+  ~site 16952: Which fetal structure closes after birth due to increased left atrial pressure? => Foramen ovale
+#17910 [Matern]
+A nurse is managing a newborn diagnosed with esophageal atresia in the neonatal intensive care unit. What is the most important intervention to implement?
+  A) Initiate oral feedings slowly
+  B) Keep the infant NPO
+  C) Administer IV antibiotics
+  D) Position the infant supine
+#17911 [Matern]
+A nurse is managing an 11-month-old infant in the pediatric clinic who has vomited 10 times in the past 24 hours and exhibits signs of moderate dehydration, such as dry mucous membranes and sunken fontanelles. What is the appropriate initial fluid replacement strategy?
+  A) Oral rehydration only
+  B) 5 mL/kg bolus
+  C) 20 mL/kg isotonic IV fluid
+  D) Hypotonic solution
+#17912 [Matern]
+A nurse is monitoring a preterm newborn to prevent intraventricular hemorrhage. Which parameter should the nurse prioritize in assessments?
+  A) Weight
+  B) Head circumference
+  C) Temperature
+  D) Urine output
+#17913 [Matern]
+A nurse is monitoring the heart rate of a newborn in the nursery. The heart rate was initially 160 beats per minute and then decreased to 120 beats per minute. The nurse recognizes this change as
+  A) A sign of distress requiring immediate intervention
+  B) Normal findings in a healthy newborn
+  C) Indication of hypothermia
+  D) Early sign of sepsis
+  ~site 14142: What is the normal range for adult heart rate? => 60–100 beats per minute
+#17914 [Matern]
+A nurse is planning care for a newborn diagnosed with myelomeningocele, a form of spina bifida, in the neonatal intensive care unit. Which nursing intervention is most appropriate to prevent trauma to the exposed sac?
+  A) Position the infant supine for feeding
+  B) Position the infant prone
+  C) Apply dry gauze directly to the sac
+  D) Encourage early ambulation
+#17915 [Matern]
+A nurse is preparing to collect a blood sample for the newborn phenylketonuria (PKU) screening test. From which site should the nurse obtain the blood sample?
+  A) Arm (antecubital vein)
+  B) Heel
+  C) Scalp vein
+  D) Finger
+  ~site 6315: What is the best site to obtain a blood sample from a newborn? => Heel
+#17918 [Matern]
+A nurse is providing health education to new parents about skeletal development in newborns. The parents ask why babies have more bones than adults. Which of the following is the correct number of bones a healthy newborn is born with?
+  A) 206 bones
+  B) 250 bones
+  C) 270 bones
+  D) 300 bones
+#17919 [Matern]
+A nurse is providing phototherapy to a newborn. What is essential to protect the infant?
+  A) Cover the eyes with opaque patches
+  B) Keep eyes open
+  C) Use sunglasses
+  D) No eye protection needed
+#17920 [Matern]
+A nurse is providing preoperative teaching to the parents of a newborn diagnosed with myelomeningocele (spina bifida). The parents ask about possible complications associated with this condition. Which complication should the nurse emphasize as the most common?
+  A) Hydrocephalus
+  B) Renal failure
+  C) Pulmonary hypertension
+  D) Severe scoliosis
+#17921 [Matern]
+A nurse is reviewing the immunization schedule for a newborn during a well- child visit. At which month should the second dose of the hepatitis B vaccine be administered?
+  A) At birth
+  B) 1 month
+  C) 2 months
+  D) 6 months
+  ~site 18078: Hepatitis B vaccine schedule for newborn: => At birth, 2 months, 4 months, 6 months
+#17924 [Matern]
+A nurse observes a newborn with a sharp midline demarcation of skin color — one side of the body is bright red while the other side is pale. The infant is otherwise stable. This transient finding is known as
+  A) Harlequin ichthyosis
+  B) Harlequin color change
+  C) Cutis marmorata
+  D) Mongolian spots
+#17927 [Matern]
+A nurse performed Apgar score after 3 minutes and got 7, repeated after 5 minutes and got 10. What is the interpretation?
+  A) Severely depressed baby
+  B) Moderately depressed baby
+  C) Critical baby A. Primary prevention A. Normal baby
+#17968 [Matern]
+A preterm infant born at 24 weeks weighs 1000g. Based on common growth charts, how is this infant's weight classified?
+  A) Low birth weight
+  B) Very low birth weight
+  C) Small for gestational age (SGA)
+  ~site 17360: A preterm infant weighs 900 g at 30 weeks gestation. How is this weight classified? => Extremely low birth weight
+#17972 [Matern]
+A preterm infant in NICU has sudden respiratory problems. The nurse is asked to give morphine. What should she do?
+  A) Administer while monitoring vital signs closely
+  B) Give without monitoring
+  C) Hold medication indefinitely
+  D) Call another nurse only
+#17984 [Matern]
+A scenario describes signs of thrombophlebitis. What is this likely related to? (This question was only described as a scenario; the correct identification is “Thrombophlebitis.”) 21. Cleft lip and cleft palate are associated with deficiency of which nutrient?
+  A) Vitamin A
+  B) Vitamin D
+  C) Vitamin K
+  D) Folic acid (Vitamin B9)
+#17990 [Matern]
+A woman delivered at 40 weeks. What is the square window sign for the newborn?
+  A) 0 angle
+  B) 45 angle
+  C) 60 angle
+  D) 90 angle
+#17992 [Matern]
+APGAR score at 1 minute was 7, at 5 minutes was 8. What is the interpretation?
+  A) Needs resuscitation
+  B) Critical condition
+  C) Immediate intervention needed A. Fundus firm A. Normal baby
+#17993 [Matern]
+APGAR score was 7 at 1 minute and 8 at 5 minutes. What does this indicate?
+  A) Severely depressed baby
+  B) Moderately depressed baby
+  C) Critical condition B. 24-28 weeks B. Fundus firm B. Normal baby
+  ~site 18021: Apgar score was 7 at 1 minute and 10 at 5 minutes. This score is considered: => Normal
+#17997 [Matern]
+After birth, what’s the first action to prevent newborn asphyxia?
+  A) Warm the baby
+  B) Clear mouth and nose
+  C) Clamp cord
+  D) Check Apgar
+#18001 [Matern]
+After confirming normal APGAR score, what is the first action?
+  A) Discharge immediately
+  B) Call pediatrician
+  C) Start feeding
+#18002 [Matern]
+After cutting and clamping the umbilical cord, the next step is
+  A) Apgar assessment
+  B) Mother holds the baby
+  C) Assess sucking reflex
+  D) Bath the newborn

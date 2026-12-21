@@ -1,0 +1,206 @@
+#11565 [Adult ] K=A
+What is the most important nursing intervention for a patient with diabetic neuropathy?
+  A) Encourage lifestyle modifications.
+  B) Promote foot care.
+  C) Provide education about the condition.
+#11566 [Adult ] K=A
+What is the most important nursing intervention for a patient with diabetic retinopathy? :‫التليجرام‬ ‫قناة‬
+  A) Encourage lifestyle modifications.
+  B) Provide education about the condition.
+  C) Refer to ophthalmologist.
+#11567 [Adult ] K=A
+What is the most important nursing intervention for a patient with disseminated intravascular coagulation (DIC)?
+  A) Manage pain.
+  B) Administer blood products.
+  C) Monitor for bleeding.
+#11568 [Adult ] K=A
+What is the most important nursing intervention for a patient with eczema?
+  A) Promote skin hygiene.
+  B) Administer topical corticosteroids.
+  C) Identify and avoid triggers.
+#11569 [Adult ] K=A
+What is the most important nursing intervention for a patient with fibromyalgia?
+  A) Elevate the affected limb.
+  B) Promote sleep.
+  C) Encourage exercise.
+  ~site 2761: What is the primary nursing intervention for a patient with suspected deep vein thrombosis (DVT)? => Elevate the affected limb and administer anticoagu
+#11570 [Adult ] K=A DIS
+What is the most important nursing intervention for a patient with fractures?
+  A) Maintain airway patency.
+  B) Manage pain.
+  C) Monitor for complications.
+#11571 [Adult ] K=A
+What is the most important nursing intervention for a patient with glaucoma?
+  A) Low sodium diet.
+  B) Monitor intraocular pressure.
+  C) Provide education about the disease.
+#11572 [Adult ] K=A
+What is the most important nursing intervention for a patient with glomerulonephritis?
+  A) Monitor for hematuria.
+  B) Fluid restriction.
+  C) Monitor blood pressure.
+#11573 [Adult ] K=A
+What is the most important nursing intervention for a patient with gout?
+  A) Immobilize the affected limb.
+  B) Encourage fluid intake.
+  C) Avoid purine-rich foods.
+#11574 [Adult ] K=A
+What is the most important nursing intervention for a patient with hemophilia?
+  A) Prevent opportunistic infections.
+  B) Administer clotting factors.
+  C) Manage pain.
+#11575 [Adult ] K=A
+What is the most important nursing intervention for a patient with hemorrhoids?
+  A) Increase fluid intake.
+  B) Sitz bath.
+  C) Stool softeners.
+#11576 [Adult ] K=A
+What is the most important nursing intervention for a patient with hepatic encephalopathy?
+  A) NPO.
+  B) Administer lactulose.
+  C) Monitor mental status.
+#11577 [Adult ] K=A
+What is the most important nursing intervention for a patient with herpes zoster (shingles)?
+  A) Administer antifungal medications.
+  B) Manage pain.
+  C) Promote skin integrity.
+#11578 [Adult ] K=A
+What is the most important nursing intervention for a patient with human immunodeficiency virus (HIV)?
+  A) Manage pain.
+  B) Administer antiretroviral medications.
+  C) Provide emotional support.
+#11579 [Adult ] K=A
+What is the most important nursing intervention for a patient with impetigo?
+  A) Administer antibiotics.
+  B) Promote skin hygiene.
+  C) Prevent spread of infection.
+#11580 [Adult ] K=A
+What is the most important nursing intervention for a patient with intellectual disability?
+  A) Set clear boundaries.
+  B) Provide individualized care.
+  C) Support families.
+#11581 [Adult ] K=A
+What is the most important nursing intervention for a patient with kidney stones?
+  A) Manage fatigue.
+  B) Strain all urine.
+  C) Administer analgesics.
+#11582 [Adult ] K=A
+What is the most important nursing intervention for a patient with laryngitis? :‫التليجرام‬ ‫قناة‬
+  A) Administer oxygen.
+  B) Increase fluid intake.
+  C) Administer analgesics.
+#11583 [Adult ] K=A
+What is the most important nursing intervention for a patient with leukemia?
+  A) Prevent bleeding.
+  B) Manage pain.
+  C) Provide emotional support.
+#11584 [Adult ] K=A DIS
+What is the most important nursing intervention for a patient with lymphoma?
+  A) Treat the underlying cause.
+  B) Manage side effects of treatment.
+  C) Provide emotional support.
+#11585 [Adult ] K=A
+What is the most important nursing intervention for a patient with malnutrition?
+  A) Address underlying emotional issues.
+  B) Monitor weight.
+  C) Identify underlying cause.
+#11586 [Adult ] K=A
+What is the most important nursing intervention for a patient with metabolic syndrome?
+  A) Restore nutritional status.
+  B) Monitor vital signs.
+  C) Provide education about the condition.
+#11587 [Adult ] K=A
+What is the most important nursing intervention for a patient with multiple myeloma?
+  A) Prevent bleeding.
+  B) Prevent complications.
+  C) Provide emotional support.
+#11588 [Adult ] K=A
+What is the most important nursing intervention for a patient with multiple sclerosis (MS)?
+  A) Maintain airway patency.
+  B) Promote independence.
+  C) Prevent complications.
+#11589 [Adult ] K=A DIS
+What is the most important nursing intervention for a patient with nephrotic syndrome?
+  A) Maintain proper body alignment.
+  B) Low sodium diet.
+  C) Protein restriction.
+#11590 [Adult ] K=A
+What is the most important nursing intervention for a patient with obesity?
+  A) Break the cycle of bingeing and purging.
+  B) Provide emotional support.
+  C) Refer to dietitian.
+#11591 [Adult ] K=A
+What is the most important nursing intervention for a patient with osteoarthritis (OA)?
+  A) Prevent falls.
+  B) Promote joint mobility.
+  C) Encourage weight management.
+#11592 [Adult ] K=A
+What is the most important nursing intervention for a patient with osteoporosis?
+  A) Promote wound healing.
+  B) Encourage calcium and vitamin D intake.
+  C) Encourage weight-bearing exercise.
+#11593 [Adult ] K=A
+What is the most important nursing intervention for a patient with otitis media?
+  A) Rest.
+  B) Administer analgesics.
+  C) Apply warm compresses.
+#11594 [Adult ] K=A
+What is the most important nursing intervention for a patient with pelvic inflammatory disease (PID)?
+  A) Monitor for pain.
+  B) Manage pain.
+  C) Provide emotional support.
+#11595 [Adult ] K=A
+What is the most important nursing intervention for a patient with peptic ulcer disease? :‫التليجرام‬ ‫قناة‬
+  A) Rest.
+  B) Avoid spicy foods.
+  C) Avoid alcohol.
+  ~site 12205: What is the most important nursing intervention for a patient with peptic ulcer disease? => Avoid NSAIDs.
+#11596 [Adult ] K=A
+What is the most important nursing intervention for a patient with peritonitis?
+  A) Elevate the head of the bed.
+  B) Administer antibiotics.
+  C) Administer analgesics.
+  ~site 12213: What is the most important nursing intervention for a patient with peritonitis? => NPO.
+#11597 [Adult ] K=A
+What is the most important nursing intervention for a patient with personality disorders?
+  A) Provide a safe and supportive environment.
+  B) Promote coping skills.
+  C) Provide emotional support.
+#11598 [Adult ] K=A
+What is the most important nursing intervention for a patient with pharyngitis?
+  A) Maintain airway patency.
+  B) Increase fluid intake.
+  C) Administer analgesics.
+  ~site 11191: The most important nursing action for a client with myasthenia gravis is to: => Maintain airway patency
+#11599 [Adult ] K=A
+What is the most important nursing intervention for a patient with pituitary disorders?
+  A) Monitor visual acuity.
+  B) Administer medications as ordered.
+  C) Provide education about the condition.
+#11600 [Adult ] K=A
+What is the most important nursing intervention for a patient with pleurisy?
+  A) Maintain airway patency.
+  B) Encourage deep breathing.
+  C) Apply heat or cold.
+#11601 [Adult ] K=A
+What is the most important nursing intervention for a patient with pneumonia?
+  A) Administer oxygen.
+  B) Administer antibiotics.
+  C) Encourage coughing and deep breathing.
+  ~site 5783: A patient with pneumonia is experiencing shortness of breath. What is the most appropriate nursing interventio => Administer oxygen as prescribed
+#11602 [Adult ] K=A DIS
+What is the most important nursing intervention for a patient with prostate cancer?
+  A) Monitor for edema.
+  B) Administer hormone therapy.
+  C) Provide emotional support.
+#11603 [Adult ] K=A
+What is the most important nursing intervention for a patient with pulmonary embolism (PE)?
+  A) Administer oxygen at a low flow rate.
+  B) Administer anticoagulants.
+  C) Elevate the head of the bed.
+  ~site 12230: What is the most important nursing intervention for a patient with a hiatal hernia? => Elevate the head of the bed.
+#11604 [Adult ] K=A
+What is the most important nursing intervention for a patient with renal failure?
+  A) Increase fluid intake.
+  B) Low protein diet.
+  C) Monitor electrolytes.

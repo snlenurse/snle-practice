@@ -1,0 +1,249 @@
+#8273 [Adult ]
+What is the correct method for disposing of a used needle after an injection?
+  A) Place it in a regular trash bin.
+  B) Recap the needle and dispose of it in a biohazard bag.
+  C) Place it on the bedside table for disposal later.
+  D) Dispose of the needle in a sharps container without recapping.
+  ~site 10019: After giving an injection, how should the nurse dispose of the used needle? => Place it immediately in the designated sharps cont
+#8275 [Adult ]
+What is the main action of corticosteroids for a patient with asthma?
+  A) Bronchodilation
+  B) Increased mucus production
+  C) Anti-inflammatory action
+  D) Suppression of the immune system
+#8276 [Adult ]
+What is the main cause of diabetic ketoacidosis (DKA)?
+  A) Hypoglycemia
+  B) Insulin overdose
+  C) Hyperglycemia
+  D) Electrolyte imbalance
+#8277 [Adult ] K=C DIS
+What is the most accurate method to confirm NG tube placement?
+  A) Auscultation of air
+  B) pH testing
+  C) Chest X-ray
+  D) Observation of gastric content
+#8278 [Adult ]
+What is the most appropriate blood product for a patient with haemorrhage due to upper GI bleeding?
+  A) Plasma
+  B) Whole blood
+  C) packed red cell
+  D) Serum albumin
+#8280 [Adult ] K=C
+What is the most common complication during TPN insertion?
+  A) Rebound hypoglycemia
+  B) Air emoblism
+  C) Pneumothorax
+#8282 [Adult ] K=A DIS
+What is the most important nursing intervention for a patient with diabetic ketoacidosis (DKA)?
+  A) Administer insulin.
+  B) Administer an oral hypoglycemic.
+  C) Administer a diuretic.
+  D) Administer a sedative.
+  ~site 12213: What is the most important nursing intervention for a patient with peritonitis? => NPO.
+#8283 [Adult ] K=B DIS
+What is the most important nursing intervention for a patient with gastroesophageal reflux disease (GERD)?
+  A) Elevate the head of the bed.
+  B) Avoid trigger foods.
+  C) Administer an antibiotic.
+  D) Administer a diuretic.
+  ~site 12230: What is the most important nursing intervention for a patient with a hiatal hernia? => Elevate the head of the bed.
+#8284 [Adult ] K=B DIS
+What is the most important nursing intervention for a patient with hypoglycemia?
+  A) Administer insulin.
+  B) Administer glucose.
+  C) Administer a diuretic.
+  D) Administer a sedative.
+  ~site 12213: What is the most important nursing intervention for a patient with peritonitis? => NPO.
+#8285 [Adult ] K=B DIS
+What is the most important nursing intervention for a patient with myocardial infarction (MI)?
+  A) Administer an analgesic.
+  B) Administer oxygen.
+  C) Administer a sedative.
+  D) Administer a diuretic.
+  ~site 12213: What is the most important nursing intervention for a patient with peritonitis? => NPO.
+#8287 [Adult ] K=A
+What is the normal lung sound over the sternum?
+  A) Grapes and gelatin
+  B) Vesicular
+  C) Bronchovesicular
+#8288 [Adult ]
+What is the primary diagnostic test for Sickle Cell Disease (SCD)?
+  A) Complete Blood Count (CBC)
+  B) Reticulocyte count
+  C) Hemoglobin electrophoresis
+  D) Serum iron studies
+  ~site 8328: Which laboratory test provides a definitive diagnosis of Sickle Cell Anemia? => Hemoglobin Electrophoresis
+#8289 [Adult ]
+What is the primary goal of a nursing assignment when no intervention is performed?
+  A) To enhance patient comfort
+  B) To prevent harm
+  C) To gather patient data
+  D) To administer medications
+#8290 [Adult ]
+What is the priority early intervention for suspected meningitis?
+  A) Collect cerebrospinal fluid sample
+  B) Start antibiotics
+  C) Place in isolation only
+  D) Administer antipyretics
+#8291 [Adult ]
+What is the priority nursing intervention for a patient with a deep vein thrombosis (DVT)?
+  A) Encourage the patient to walk frequently.
+  B) Administer anticoagulation medication as ordered.
+  C) Apply a heating pad to the affected leg.
+  D) Elevate the affected leg.
+  ~site 12304: What is the most important nursing intervention for a patient with deep vein thrombosis (DVT)? => Administer an anticoagulant.
+#8292 [Adult ]
+What is the proper technique to evaluate a patient's understanding of breast self-examination?
+  A) Asking the patient to verbally describe the steps.
+  B) Providing a pamphlet with instructions.
+  C) Asking the patient to demonstrate the technique.
+  D) Showing the patient a video about the procedure.
+#8293 [Adult ] K=A DIS
+What is the risk factor for otitis media?
+  A) Short wide ear
+  B) Long narrow ear
+  C) Allergy
+  D) Smoking
+  ~site 18715: What is a major risk factor for otitis media in children? => Short, wide Eustachian tube
+#8294 [Adult ] K=A DIS
+What is the schedule for Hepatitis B vaccination?
+  A) 0, 1, 6 months
+  B) 0, 2, 6 months
+  C) 0, 3, 6 months
+  D) Single dose
+  ~site 18718: What is the recommended Hepatitis B vaccination schedule? => 0, 2, 4, 6 months
+#8295 [Adult ]
+What is the test used for diagnosing syphilis?
+  A) Mantoux test
+  B) VDRL
+  C) ELISA
+  D) Widal test
+#8296 [Adult ] K=A
+What is the thing that prevent overlapping in duty of work?
+  A) Organizational structure
+  B) Job description
+  C) Need for assessment
+#8297 [Adult ] K=C
+What is the transmission method of H1N1?
+  A) Blood
+  B) Body fluid
+  C) Saliva
+#8298 [Adult ] K=B DIS
+What key procedure for Occupational health nursing to protect health and security for working population?
+  A) Health promotion and prevention
+  B) Health hazard identification
+  C) Cost containment , job productivity
+  D) Eliminate complaints
+#8299 [Adult ] K=B DIS
+What should a patient with a pacemaker avoid?
+  A) Hair dryer
+  B) MRI machine
+  C) Electric toothbrush
+  D) TV
+#8300 [Adult ] K=B
+What should the nurse do post test for the patient after IVP intravenous pyelogram?
+  A) Doing exercise
+  B) Encourage oral intake fluids
+  C) Eat something
+#8303 [Adult ]
+What type of questions are "yes" or "no" questions?
+  A) Open-ended questions
+  B) Probing questions
+  C) Close-ended questions
+  D) Leading questions
+#8304 [Adult ]
+When assessing cranial nerves 9 (Glossopharyngeal) and 10 (Vagus), which tools are used?
+  A) Ophthalmoscope and otoscope
+  B) Penlight and hammer
+  C) Tongue depressor and penlight
+  D) Tuning fork and cotton swab
+  ~site 11283: To assess Cranial Nerves IX (Glossopharyngeal) and X (Vagus), which tools are most appropriate? => Tongue depressor and penlight
+#8305 [Adult ]
+When caring for a client who has acute respiratory distress syndrome, a nurse elevates the head of the bed to 30 degrees. What is the reason for this intervention?
+  A) Reduce abdominal pressure on the diaphragm.
+  B) Promote bronchodilation and effective airway clearance
+  C) Decrease pressure on medullary centre which stimulates breathing
+  D) Promote retraction of intercostal accessory muscle of respiration.
+#8310 [Adult ]
+Where does atherosclerosis increase most?
+  A) Calf
+  B) Ankle
+  C) Knee
+  D) Thigh
+  ~site 11774: Where does atherosclerosis most commonly increase blood flow obstruction in peripheral arteries? => Calf
+#8313 [Adult ]
+Where should a vaccine be administered for a patient with MMR?
+  A) In the thigh
+  B) In the buttock
+  C) In the subcutaneous tissue
+  D) In the deltoid muscle Pharmacology & Patient Education
+#8314 [Adult ]
+Where to begin chest compressions in adults?
+  A) Lower half of sternum, between nipples
+  B) Upper sternum
+  C) Left chest wall
+  D) Below diaphragm Immunization & Infectious Diseases
+  ~site 1684: CPR adult: heel of hand placement => Lower half of sternum, between nipples
+#8317 [Adult ]
+Which electrolyte imbalance is associated with Chvostek’s and Trousseau’s signs?
+  A) Hyperkalemia
+  B) Hypocalcemia
+  C) Hypernatremia
+  D) Hypermagnesemia
+  ~site 8946: A patient after thyroid gland removal is at risk for which electrolyte imbalance? => Hypocalcemia
+#8321 [Adult ] K=B DIS
+Which finding is commonly associated with nephrotic syndrome?
+  A) Severe hematuria
+  B) Generalized edema
+  C) Hypernatremia
+  D) Polycythemia
+#8325 [Adult ]
+Which lab finding indicates iron deficiency anemia?
+  A) Increased hemoglobin
+  B) Low serum ferritin
+  C) High hematocrit
+  D) Elevated calcium level
+#8327 [Adult ] K=C DIS
+Which laboratory test confirms a diagnosis of rheumatic fever?
+  A) C-reactive protein
+  B) ESR
+  C) Antistreptolysin O titer
+  D) White blood cell count
+#8330 [Adult ]
+Which of the following could adversely affect the function of a pacemaker?
+  A) Hair dryer
+  B) Electric razor
+  C) Television
+  D) Electric mixer
+#8331 [Adult ]
+Which of the following diagnostic tests is most effective for detecting metastasis from liver cancer?
+  A) Chest X-ray
+  B) Ultrasound (US)
+  C) CT scan
+  D) MRI
+  ~site 11828: Which diagnostic test confirms congenital diaphragmatic hernia? => Chest X-ray
+#8335 [Adult ] K=A DIS
+Which of the following is an incorrect way to administer epinephrine?
+  A) PT / INR
+  B) Intravenous
+  C) Subcutaneous / IM
+  D) Cough [113] Q: A female patient presents with signs of myocardial infarction (chest pain, diaphoresis, shortness of breath). Which medication should the nurse give first?
+#8337 [Adult ]
+Which of the following is independent function of primary health care nurse?
+  A) Complete history and nursing assessment
+  B) Referral for diagnostic evolution
+  C) Medical examination
+  D) Psychotherapy referral
+#8338 [Adult ]
+Which of the following is most appropriate intervention?
+  A) Inform the doctor in case of bleeding
+  B) Do not raise the arm above shoulder level
+  C) Apply dressing for 2-3 weeks to reduce swelling)
+  ~site 8349: Which of the following vitamins, if deficient, causes sleep disorder? => Vitamin D
+#8339 [Adult ]
+Which of the following is the best method Report an issue Report an issue to decrease confusion and irritability for asthmatic patient
+  A) Give antibiotic
+  B) Give sedative
+  C) Give vasodilator
+  D) Give oxygen

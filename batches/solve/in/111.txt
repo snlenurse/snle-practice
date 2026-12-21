@@ -1,0 +1,233 @@
+#16792 [Matern]
+Vaginal examinations during labor should be minimized to
+  A) Prevent bleeding
+  B) Prevent infection
+  C) Prevent rupture
+  D) Follow hospital policy
+#16794 [Matern] K=C
+What Anthropometric measurements are included?
+  A) Weight and Wrist
+  B) BMI, Wrist and Arm
+  C) BMI, Wrist and Skinfold thickness
+  ~site 15036: A 26-year old multigravida is 14 weeks’ pregnant and is scheduled for an alpha-fetoprotein test. She asks the  => Neural tube defects
+#16797 [Matern] K=A DIS
+What are the signs that indicate placental separation?
+  A) Aspirin
+  B) Uterine contractions increase
+  C) Maternal blood pressure rises
+  D) Fetal heart rate increases
+#16810 [Matern]
+What happens to progesterone, estrogen, and prostaglandin after delivery?
+  A) Progesterone and estrogen decrease, prostaglandin increases
+  B) All increase
+  C) All decrease
+  D) No change A. Progesterone and estrogen decrease, prostaglandin increases
+#16811 [Matern]
+What hinders uterine involution?
+  A) Retained placental fragments
+  B) Oxytocin secretion
+  C) Breastfeeding
+  D) Early ambulation
+#16813 [Matern]
+What hormonal changes occur near the onset of labor?
+  A) Increased progesterone and decreased prostaglandins
+  B) Increased estrogen and decreased oxytocin
+  C) Decreased cortisol and increased aldosterone
+  ~site 15790: A pregnant woman is approaching labor. Which hormonal changes are expected just before onset of labor? => Decreased progesterone and increased prostaglandin
+#16821 [Matern]
+What is a sign of placental separation during the third stage of labor?
+  A) Decreased vaginal bleeding
+  B) Shortening of umbilical cord
+  C) Maternal urge to push A. Small for gestational age A. Change maternal position to lateral A. Fundal rise in abdomen
+  ~site 16711: Signs of placental separation in the third stage of labor include: => Fundal rise in the abdomen
+#16824 [Matern]
+What is an indication for a C-section? A. Total placenta previa
+  A) Cephalic presentation
+  B) Normal fetal heart rate
+  C) Spontaneous labor
+#16825 [Matern]
+What is considered a normal pelvic gynecological finding?
+  A) Soft, non-tender, regular-sized uterus
+  B) Enlarged and tender uterus
+  C) Hard nodules in the cervix
+  D) Excessive discharge
+#16828 [Matern]
+What is stage 1 of birth characterized by?
+  A) Complete dilatation
+  B) Crowning
+  C) Delivery of placenta
+#16829 [Matern]
+What is the 4TS most common for postpartum hemorrhage?
+  A) Tone
+  B) Tissue
+  C) Thrombin
+  D) Trauma
+  ~site 16723: Which of the 4 T's (Tone, Trauma, Tissue, Thrombin) is the most common cause of postpartum hemorrhage? => Tone (Uterine atony)
+#16830 [Matern]
+What is the FIRST nursing intervention for a patient with postpartum hemorrhage?
+  A) Administer oxytocin
+  B) Start IV fluids
+  C) Perform fundal massage
+  D) Prepare for blood transfusion
+  ~site 16580: A woman presents with heavy vaginal bleeding 18 hours after delivery. What is the first nursing intervention? => Perform uterine massage
+#16833 [Matern]
+What is the approximate weight of the uterus immediately after delivery?
+  A) 500 g
+  B) 700 g
+  C) 900 g
+  D) 1000 g
+  ~site 16832: What is the approximate weight of the uterus at term? => 1000 g
+#16835 [Matern]
+What is the benefit of folic acid supplementation during pregnancy?
+  A) Prevents anemia only
+  B) Improves bone density
+  C) Reduces morning sickness A. Prevents neural tube defects
+  ~site 16377: Folic Acid Education A woman has been taking folic acid before marriage and continues during the first trimest => Prevents neural tube defects
+#16836 [Matern]
+What is the benefit of skin to skin after delivery?
+  A) Control mother and baby temperature
+  B) Initiate and facilitate early breast-feeding during 3rd stage of labor
+  C) Improve circulation of baby.
+  D) Improve Uterine Contraction
+#16839 [Matern]
+What is the cause of cord prolapse and infection? what is the factor causing a cord prolapse in first stage of labor
+  A) Cardiocentesis
+  B) Amniocentesis
+  C) Trendelenburg position
+  D) Amniotomy
+  ~site 16815: What increases cord prolapse in first stage of labor? => Amniotomy
+#16842 [Matern]
+What is the condition when placenta separates from the uterus before delivery?
+  A) Placenta previa
+  B) Retained placenta
+  C) Placental insufficiency B. Placenta abruption
+#16845 [Matern]
+What is the duration of uterine contractions?
+  A) 90 seconds
+  B) 10 seconds
+  C) 3 minutes
+  D) Over 5 minutes A. 30-90 seconds
+#16846 [Matern]
+What is the estimated gestational age based on fundal height measurement?
+  A) 85 weeks
+  B) 95 weeks
+  C) 100 weeks
+#16847 [Matern] K=B
+What is the function of the fibers of endometrium?
+  A) Help in expulsion of fetus during deluvery
+  B) Help in implantation of the fetus in the uterus
+  C) Help in preventing tumors
+#16857 [Matern]
+What is the most characteristic sign of placental abruption?
+  A) Painless vaginal bleeding
+  B) Soft, boggy uterus
+  C) Intermittent cramping B. Rigid, board-like abdomen
+#16858 [Matern]
+What is the most common cause of spontaneous abortion?
+  A) Infection
+  B) Hormonal imbalance
+  C) Trauma
+  ~site 6765: What is the most common cause of acute renal failure? => Dehydration
+#16862 [Matern]
+What is the most important cause of uterine atony?
+  A) Multiple pregnancies
+  B) Large baby
+  C) Maternal age
+#16864 [Matern] K=A
+What is the most important nursing intervention for a patient with uterine fibroids?
+  A) Provide emotional support.
+  B) Manage pain.
+  C) Prepare for surgery.
+#16869 [Matern]
+What is the primary mechanism of action of magnesium sulfate when used in the treatment of eclampsia?
+  A) Reduces blood pressure by vasodilation
+  B) Increases urine output by diuretic effect
+  C) Stabilizes cardiac rhythm by electrolyte balance
+#16870 [Matern]
+What is the primary use of oxytocin in labor?
+  A) To induce or augment contractions
+  B) To relieve pain
+  C) To prevent infection
+  D) To lower blood pressure A. To induce or augment contractions
+#16874 [Matern]
+What is the priority intervention for a pregnant woman at 32 weeks gestation who experiences a premature rupture of membranes (PROM)?
+  A) Administering a narcotic analgesic
+  B) Assessing the Fetal Heart Rate (FHR)
+  C) Preparing for immediate delivery
+  D) Encouraging ambulation
+#16875 [Matern] K=A
+What is the priority patient for triage nurse to assess? 570) Pregnant woman came to ER with rupture of membrane. Why should the nurse Limit vaginal examination for her?
+  A) Case Study B. Cohort study
+  B) Prevent further loss of membrane fluid
+  C) Prevent fetal hypoxia
+#16882 [Matern]
+What is the recommended total number of prenatal visits during pregnancy?
+  A) 8 visits
+  B) 10 visits
+  C) 15 visits
+  ~site 16834: What is the average number of prenatal visits during a normal pregnancy? => 12 visits
+#16890 [Matern]
+What organism commonly causes mastitis?
+  A) Streptococcus pyogenes
+  B) Escherichia coli
+  C) Pseudomonas aeruginosa
+  ~site 17020: Which organism is the most common cause of mastitis? => Staphylococcus aureus
+#16893 [Matern]
+What should be done for a breech presentation fetus?
+  A) Immediate cesarean section
+  B) Vaginal delivery without intervention
+  C) Wait and observe
+#16896 [Matern]
+What should the nurse include in a breastfeeding education session?
+  A) Helps regulate ovulation
+  B) Helps mother choose milk amount
+  C) Decreases GI and respiratory infections in baby
+  D) Allows mother to get more sleep
+#16900 [Matern]
+When administering magnesium sulfate to a pregnant patient, which assessments are essential to monitor? (Select all that apply)
+  A) Blood pressure only
+  B) Fetal heart rate only
+  C) Temperature and pulse only
+#16901 [Matern]
+When assessing maternal and fetal pulse simultaneously, where should the nurse place her hand?
+  A) On the maternal pulse
+  B) On the fetal pulse
+  C) Between maternal and fetal pulses
+  D) On the umbilical cord
+#16906 [Matern]
+When do zygotes enter the uterus?
+  A) 3 days
+  B) 6 days
+  C) 8 days
+  D) 9 days
+  ~site 14651: When does the zygote typically enter the uterus after fertilization? => 4 days
+#16908 [Matern]
+When does breastfeeding jaundice typically begin?
+  A) 7 days
+  B) 2 weeks
+  C) 3 weeks
+  ~site 16262: Breastfeeding jaundice typically occurs at: => 2–4 weeks
+#16924 [Matern]
+When should vital signs be taken for a mother after normal delivery?
+  A) Every 15 minutes for the first hour
+  B) Once per day
+  C) Every 8 hours
+  D) Only if symptomatic A. Every 15 minutes for the first hour
+  ~site 10900: A multiparous patient has just delivered. How often should postpartum vital signs be taken? => Every 15 minutes for the first hour
+#16925 [Matern]
+When teaching breastfeeding, which method is most effective?
+  A) Video
+  B) Demonstration on self
+  C) Lecture
+#16928 [Matern] K=A
+When the nurse knows the strengths and weaknesses point in her personality. What is considering? 616) Getting birth for mother who has gestational diabetes. How will this affect delivery process?
+  A) Skimmed milk with yolk B. Evaporated milk with whole egg
+  B) It will be fast
+  C) It will be slow
+  ~site 16406: Getting birth for mother who has gestational diabetes. How will this affect delivery process? => It will be Difficult
+#16943 [Matern]
+Which condition requires cesarean section delivery FIRST (most urgent)?
+  A) Mild preeclampsia at term
+  B) Complete (total) placenta previa with active bleeding
+  C) Gestational diabetes controlled with diet
+  D) Previous cesarean section

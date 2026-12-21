@@ -1,0 +1,234 @@
+#20028 [Matern]
+Suggested
+  A) Frequent hand washing
+  B) Increase milk intake
+  C) Increase water intake
+  D) Change diaper frequently
+#20029 [Matern]
+Suggested
+  A) Contact
+  B) Airborne
+  C) Standard
+  D) Droplet Suggested
+  ~site 665: A child diagnosed with Respiratory Syncytial Virus (RSV) is admitted to the pediatric unit. Which isolation pr => Contact precautions
+#20030 [Matern]
+Summer months, 5-year-old girl presents with sore throat, dry cough worsening over 3 weeks, temp 38°C, wheezing, SOB. Lives in overcrowded low-income neighborhood. Greatest risk factor
+  A) Residing in low-income neighborhood
+  B) Exposure to pathogen / living in crowded conditions (facilitates transmission of respiratory infections like Mycoplasma or viral pathogens)
+  C) Attending school
+  D) Summer season
+#20045 [Matern] K=A
+The infant would likely already be on ARVs.) 47.A pregnant woman with varicose veins. What should the nurse do?
+  A) Blood glucose level
+  B) Teach the patient distraction techniques
+  C) Encourage the patient to talk about the traumatic event in detail
+  ~site 12805: A patient with Post-Traumatic Stress Disorder (PTSD) is admitted to the unit. What is often considered the mos => Encourage the patient to gradually talk about the 
+#20046 [Matern]
+The main cause of diarrhea in children is
+  A) E. coli
+  B) Salmonella
+  C) Rotavirus
+  D) Giardia
+  ~site 20301: What is the most common cause of acute gastroenteritis in infants and young children? => Rotavirus
+#20050 [Matern]
+The most important nursing action for a child with Wilms’ tumor is
+  A) Monitor blood pressure
+  B) Ensure abdominal integrity
+  C) Empowerment
+#20058 [Matern]
+The nurse educates mothers about preventing hypoglycemia in children. Which instruction is most appropriate?
+  A) Skip snacks
+  B) Reduce carbohydrates
+  C) Provide frequent small meals
+  D) Offer sugar-free foods only
+#20061 [Matern]
+The nurse is caring for a child with Tetralogy of Fallot. Which intervention is most appropriate during a cyanotic episode?
+  A) Encourage oral fluids
+  B) Keep the child NPO and elevate the head of bed
+  C) Apply heat packs to extremities
+  D) Give high-protein food
+#20063 [Matern] K=C
+The nurse is caring for child regarding his activity. Which of the following is consider fine? motor activity?
+  A) Ride bicycle
+  B) Walking
+  C) Holding cup
+#20071 [Matern] K=D DIS
+The nurse prepares to administer an intramuscular injection to a 4- month-old infant. The nurse selects which best site to administer the injection?
+  A) Ventrogluteal
+  B) Lateral deltoid
+  C) Rectus femoris
+  D) Vastus lateralis Note: (MMR) the vaccine is administered subcutaneously in the outer aspect of the upper arm. Options A and B: MMR is not administered intramuscularly.
+  ~site 17384: Which site is considered the best site for administering the vitamin K injection to a newborn? => Vastus lateralis
+#20072 [Matern]
+The nurse teaches mothers how to prevent hypoglycemia in children. Which instruction is most appropriate?
+  A) Skip snacks between meals
+  B) Limit carbohydrate intake
+  C) Provide small, frequent snacks
+  D) Offer only sugar-free foods
+#20077 [Matern]
+The same mother of nine children is being evaluated for disability. Which of the following should the nurse prioritize?
+  A) Assess her ability to perform activities of daily living
+  B) Evaluate emotional bonding with the infant
+  C) Encourage early ambulation
+  D) Provide health teaching on family planning
+#20081 [Matern]
+To enhance vision development in children, which nutritional element should be provided?
+  A) Vitamin A
+  B) Vitamin C
+  C) Vitamin D
+  D) Vitamin E
+  ~site 10570: Iron supplements should be taken with which vitamin? => Vitamin C
+#20086 [Matern]
+To prevent spina bifida, what should be given to the mother?
+  A) Iron supplements
+  B) Calcium
+  C) Vitamin D B. Lateral spinal curvature B. Folic acid
+  ~site 4949: What medication should be given to a patient with thalassemia? => Folic acid
+#20088 [Matern]
+To reduce separation anxiety in hospitalized children, the nurse should
+  A) Increase the number of nursing staff
+  B) Limit parental visits
+  C) Restrict visiting hours
+#20091 [Matern]
+Vaccine schedule picture question 8. Which respiratory pattern is described as progressively deeper and faster breathing followed by a gradual decrease and apnea?
+  A) Kussmaul respirations
+  B) Regular shallow breathing
+  C) Cheyne–Stokes respirations
+  D) Biot’s respirations
+  ~site 7676: Which respiratory pattern is classically associated with increased intracranial pressure? => Cheyne-Stokes respirations
+#20092 [Matern]
+Vaso-occlusive crisis (Sickle cell crisis) A child with sickle cell disease is experiencing vaso-occlusive crisis. Which nursing intervention is priority?
+  A) Restrict fluids
+  B) Apply cold compresses
+  C) Administer IV fluids and pain relief
+  D) Encourage ambulation
+  ~site 9796: A patient with sickle cell anemia is admitted during a vaso-occlusive crisis. Which nursing intervention is th => Encourage hydration
+#20094 [Matern]
+What are the different types of stool in children?
+  A) Hard, soft, liquid
+  B) Green, yellow, brown
+  C) Formed, loose, watery
+#20096 [Matern] K=C
+What causes the increase of bilirubin in children?
+  A) Lack of sunlight
+  B) Mother blood group
+  C) Condom
+#20098 [Matern]
+What does hydrocephalus mean?
+  A) Increased size of the head
+  B) Water on the brain
+  C) Brain swelling
+#20099 [Matern]
+What happens to the baby if mother has gestational diabetes?
+  A) Hyperglycemia
+  B) Jaundice
+  C) Macrosomia
+#20104 [Matern]
+What is a common symptom of spina bifida?
+  A) Bowel and bladder dysfunction
+  B) Excessive crying
+  C) High fever
+  D) Rapid growth A. Bowel and bladder dysfunction
+#20105 [Matern]
+What is a common symptom of vitamin D deficiency in children (rickets)?
+  A) Bowing of the legs
+  B) Excessive hair growth
+  C) Rapid weight gain
+  D) Hyperactivity A. Bowing of the legs
+  ~site 11971: Which of the following is a common symptom of Vitamin D deficiency? => Rickets
+#20106 [Matern]
+What is a key nursing consideration for hydrocephalus?
+  A) Restrict fluid intake
+  B) Encourage physical activity
+  C) Administer antibiotics
+#20114 [Matern]
+What is the PRIORITY intervention for a child with burns to the face and neck?
+  A) Pain management
+  B) Fluid resuscitation
+  C) Wound dressing
+  D) Secure the airway
+  ~site 7093: A patient has burns to the face and neck. What is the priority? => Maintain a patent airway
+#20115 [Matern]
+What is the appropriate position for an infant with meningocele?
+  A) Supine
+  B) Side-lying
+  C) Prone
+  D) Sitting
+  ~site 20120: What is the best position for an infant after lumbar puncture or similar procedure? => Side-lying
+#20123 [Matern]
+What is the confirmation test for spina bifida?
+  A) X-RAY
+  B) MRI
+  C) COMPUTED TOMOGRAPHY (CT Scan)
+  D) U/ S
+  ~site 19915: Most definitive diagnostic test for spina bifida (prenatal): => Ultrasound
+#20125 [Matern]
+What is the correct method to measure infant urine output?
+  A) Insert Foley catheter
+  B) Use pediatric urine bag
+  C) Weigh diapers
+  D) Estimate based on intake 50–51. What is the most likely complication of gestational diabetes?
+#20126 [Matern]
+What is the correct route of administration for BCG (Bacillus Calmette-Guérin) vaccination in infants and children?
+  A) Subcutaneous
+  B) Intramuscular
+  C) Intravenous
+#20128 [Matern] K=B
+What is the development of six months infant?
+  A) Startle reflex improve
+  B) Move from prone to supine
+  C) Get ready to crawling
+#20129 [Matern]
+What is the difference between measles and German measles? Koplik spot and high fever 696) What is signs and symptoms of Esophagial atrasia?
+  A) Crying
+  B) Excessive frothy salivation from nose and mouth
+  C) Absent respiratory sound
+#20131 [Matern]
+What is the immediate action when a child presents with bruises?
+  A) Document findings
+  B) Call parents
+  C) Order X-rays B. BCG B. Discharge Against Medical Advice B. Report immediately
+#20133 [Matern]
+What is the main symptom of spina bifida occulta?
+  A) Paralysis
+  B) Muscle weakness
+  C) Sensory loss
+#20135 [Matern]
+What is the most accurate method for measuring the urine output of a 6-month-old infant?
+  A) Placing a urine collection bag on the child.
+  B) Weighing the wet diaper and subtracting the weight of the dry diaper.
+  C) Inserting a straight catheter every 4 hours.
+  D) Estimating output based on fluid intake.
+  ~site 20429: A 6-month-old infant is admitted post-surgery. What is the most accurate method for measuring the infant's uri => Weighing the wet diapers and subtracting the weigh
+#20140 [Matern]
+What is the most effective way to prevent obesity in school-age children?
+  A) Hypothesis
+  B) Research question
+  C) Goal
+  D) Intervention
+#20142 [Matern] K=A
+What is the most important nursing intervention for a child with Crohn's disease?
+  A) Prepare for surgery.
+  B) Administer anti-inflammatory medications.
+  C) Provide emotional support.
+#20143 [Matern] K=A
+What is the most important nursing intervention for a child with Down syndrome?
+  A) Monitor for increased intracranial pressure.
+  B) Provide individualized care.
+  C) Support families.
+#20144 [Matern] K=A DIS
+What is the most important nursing intervention for a child with Ewing's sarcoma?
+  A) Monitor for signs of infection.
+  B) Prepare for treatment.
+  C) Provide emotional support.
+#20145 [Matern] K=A
+What is the most important nursing intervention for a child with Reye's syndrome?
+  A) Immobilize the affected limb.
+  B) Maintain fluid and electrolyte balance.
+  C) Administer glucose.
+  ~site 5085: What is the most important nursing intervention for a patient with acute gastroenteritis? => Maintain fluid and electrolyte balance
+#20146 [Matern] K=A
+What is the most important nursing intervention for a child with Wilms' tumor?
+  A) Manage pain.
+  B) Prepare for surgery.
+  C) Provide emotional support.

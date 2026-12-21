@@ -1,0 +1,262 @@
+#1327 [Nursin]
+A patient with COVID-19 was placed in a negative pressure room, and the nurse wore full PPE. What type of precautions is this?
+  A) Standard precautions
+  B) Droplet precautions
+  C) Airborne precautions
+  D) Contact precautions
+  ~site 2645: Which type of precautions is required for a patient with pulmonary tuberculosis? => Airborne precautions
+#1329 [Nursin] K=C
+A patient with HIV had contact with a TB patient. The Mantoux test result is 6.5 cm. What does this indicate?
+  A) Latent
+  B) Suspected
+  C) Active
+#1347 [Nursin]
+A patient with Parkinson’s disease. The recommended diet is
+  A) Liquid
+  B) Solid
+  C) Semi-solid
+  D) High-fat
+  ~site 1345: A patient with Parkinson’s disease is having difficulty swallowing. What type of diet should the nurse recomme => Semi-solid
+#1352 [Nursin]
+A patient with TB is admitted. Which precautions are appropriate?
+  A) Standard precautions
+  B) N95 respirator with negative pressure room
+  C) Droplet precautions
+  D) Contact precautions
+  ~site 2009: Patient with TB – what type of room/precaution: => Negative pressure room
+#1354 [Nursin] K=A
+A patient with Tetralogy of Fallot (TOF) is experiencing a hypercyanotic spell. What is the priority intervention? A. Place patient in supine position
+  A) Place patient in knee-chest position
+  B) Administer oxygen only
+  C) Start IV fluids immediately
+  ~site 19193: A child with Tetralogy of Fallot develops a hypercyanotic spell. What is the priority nursing action? => Place the child in knee-chest position
+#1358 [Nursin]
+A patient with a coronary artery disease (CAD) and ST Elevation on the ECG is admitted. The most appropriate nursing diagnosis for this patient is
+  A) Impaired Tissue Perfusion (Cardiac).
+  B) Decreased Cardiac Output.
+  C) Ineffective Breathing Pattern.
+  D) Risk for Infection. Obstetrics & Postpartum
+#1359 [Nursin]
+A patient with a diabetic wound is being discharged. Which instruction is most important?
+  A) Ignore wound if no pain
+  B) Keep wound clean and monitor for infection
+  C) Stop medications
+  D) Avoid follow-up
+#1370 [Nursin]
+A patient with a severe burn (50% TBSA) has recently undergone a skin graft on the leg. What is the highest priority assessment or intervention in the immediate post-operative period?
+  A) Pain management.
+  B) Maintaining adequate hydration with oral fluids.
+  C) Control of infection (Wound Care/Aseptic technique).
+  D) Promoting ambulation to prevent deep vein thrombosis (DVT).
+#1373 [Nursin]
+A patient with a tracheotomy requires nursing care. Which intervention is essential?
+  A) Deep breathing exercises
+  B) Suctioning
+  C) Oral feeding
+#1385 [Nursin]
+A patient with active tuberculosis is admitted to the hospital. Which infection control measures are required?
+  A) Airborne precautions
+  B) Negative pressure room
+  C) N95 mask required
+  D) All of the above
+  ~site 1176: A patient is diagnosed with active pulmonary tuberculosis (TB). Which infection-control measures are required? => Airborne precautions with N95 respirator
+#1386 [Nursin]
+A patient with acute glomerulonephritis verbalizes appropriate diet
+  A) Restricted fluid intake
+  B) Restricted dietary protein
+  C) Increase intake of low fiber food
+  D) Increase intake of sodium-rich food
+  ~site 833: A nurse evaluates the dietary practices of a patient who had been diagnosed with Acute Glomerulonephritis. Whi => Restricted fluid intake
+#1395 [Nursin]
+A patient with bacterial meningitis presents with headache, photophobia, fever 102.6 F. Which isolation is suitable?
+  A) Airborne
+  B) Contact
+  C) Droplet
+  D) Standard
+  ~site 1662: Bacterial meningitis requires which isolation? => Droplet
+#1407 [Nursin]
+A patient with cleft lip. What is the action to prevent infection pre operative?
+  A) Bran of prone position
+  B) Suction the mouth
+  C) nasoesophageal suction
+  D) Keep in prone position
+  ~site 1406: A patient with cleft lip is preoperative. What is the best action to prevent infection? => Nasoesophageal suction
+#1409 [Nursin]
+A patient with confirmed COVID-19 is admitted to a negative-pressure isolation room. Which type of transmission-based precautions should the nurse implement?
+  A) Contact
+  B) Droplet
+  C) Airborne
+  D) Protective
+  ~site 1411: A patient with confirmed COVID-19 is admitted to the medical ward. Which type of isolation should the nurse im => Airborne and contact precautions with eye protecti
+#1426 [Nursin]
+A patient with gallbladder disease is instructed to follow a low-fat diet. Which food should be avoided?
+  A) Skim milk
+  B) Whole milk
+  C) Fresh fruits
+  D) Rice
+  ~site 1208: A patient is prescribed a low-sodium diet. Which food should be avoided? => Processed foods
+#1445 [Nursin]
+A patient with nephrotic syndrome asks about diet. Which is appropriate advice?
+  A) High sodium diet
+  B) Low protein diet
+  C) Low sodium, adequate protein diet
+  D) High fat diet
+  ~site 2740: What is the most appropriate diet for a patient with cholecystitis? => Low fat diet.
+#1447 [Nursin]
+A patient with pelvic fracture (pelvic dislocation). What is the priority?
+  A) Encourage ambulation
+  B) Assess for internal bleeding (vital signs & stability)
+  C) Apply heat
+  D) Give high-protein diet
+#1454 [Nursin] K=C
+A patient with respiratory failure receiving oxygen should be placed in which position?
+  A) Supine
+  B) Prone
+  C) High Fowler’s
+  ~site 21004: Immediately after tonsillectomy, the child should be placed in which position? => Side-lying/Prone
+#1456 [Nursin]
+A patient with rheumatoid ulcerative disease is experiencing severe pain. What is the priority nursing diagnosis?
+  A) Impaired skin integrity
+  B) Risk for infection
+  C) Impaired physical mobility
+  D) Acute pain
+  ~site 19241: A child with burns on the face and neck is admitted. What is the priority nursing diagnosis? => Ineffective airway clearance
+#1482 [Nursin]
+A patient’s GCS score needs to be calculated. Assessment findings
+  A) Opens eyes to speech
+  B) Follows motor commands
+  C) Confused and disoriented What is the patient’s Glasgow Coma Scale (GCS) score? A. 9 B. 11 C. 13
+  D) 15
+  ~site 7121: A patient in the recovery room opens eyes spontaneously, localizes to pain, and is confused. What is the patie => 13
+#1491 [Nursin]
+A post-operative appendectomy patient complains of pain. What is the best position to reduce discomfort?
+  A) Supine
+  B) Side-lying with knees flexed
+  C) Trendelenburg
+  D) Prone
+  ~site 227: What is the best position for a patient with appendicitis pain? => Knee-chest or right side-lying with knees flexed
+#1492 [Nursin]
+A post-operative patient has O2 saturation 88%. Which oxygen delivery method is preferred?
+  A) Face mask
+  B) Nasal cannula
+  C) Venturi mask
+  D) No oxygen
+  ~site 1257: A patient presents with dyspnea, RR 32, and oxygen saturation 88%. What is the most appropriate oxygen deliver => Face mask
+#1515 [Nursin]
+A pregnant woman is admitted with cord prolapse. What is the most appropriate nursing position for the patient?
+  A) Semi-Fowler's position
+  B) Prone position
+  C) Knee-chest position or Trendelenburg position
+  D) Lithotomy position
+  ~site 934: A nurse is preparing a woman for a vulvar examination. Which position should the nurse place her in? => Lithotomy position
+#1532 [Nursin]
+A scrub nurse arrives for duty, falls, and injures her hand before surgery. What should she do?
+  A) Proceed with the surgery
+  B) Cover the wound with gauze and continue
+  C) Report the injury and leave the surgery area
+  D) Wash with antiseptic and continue
+#1561 [Nursin]
+Adult CPR ratio and depth
+  A) 2, 100/min, 5 cm
+  B) 2, 120/min, 5 cm
+  C) 2, 120/min, 4 cm
+  D) 2, 100/min, 4 cm
+  ~site 2318: What are the correct rate and depth of chest compressions in adult CPR? => 100–120/min, at least 5 cm (2 inches) deep
+#1565 [Nursin] K=A
+After abdominal surgery, patient reports “pop” and intestines protruding through sutures. What are priority nursing interventions? (Select all)
+  A) Notify the health care provider
+  B) Allow area to be exposed to air
+  C) Place cold packs over area
+  D) Cover area with sterile, saline-soaked towels immediately
+  E) Cover with sterile gauze and apply abdominal binder
+#1577 [Nursin]
+After coronary artery bypass graft (CABG), what is the priority assessment?
+  A) Pain
+  B) Cardiac status and perfusion
+  C) Appetite
+  D) Sleep 1.8
+  ~site 13648: A patient recently underwent coronary artery bypass graft (CABG) surgery. Which of the following nursing diagn => Impaired gas exchange
+#1579 [Nursin]
+After craniotomy, which position is recommended?
+  A) Trendelenburg
+  B) Semi-Fowler’s
+  C) Prone
+  D) Flat
+  ~site 2606: Which position is commonly recommended for a patient with acute appendicitis? => Semi-Fowler’s
+#1586 [Nursin]
+After receiving initial treatment for tuberculosis, a 27-year-old woman is given discharge instructions. What instruction needs to be emphasized the most?
+  A) Increase protein diet to promote healing
+  B) More rest and relaxation to restore therapy :‫تلقرام‬ ‫قناتنا‬
+  C) Maintain a daily exercise schedule to improve health D. Dispose of sputum as guided to avoid the spread of disease
+#1592 [Nursin]
+After vagotomy surgery, which diet should the nurse recommend?
+  A) Low-fat diet
+  B) High-fat diet
+  C) Fluid restriction
+  D) High-fiber diet
+  ~site 508: What is the appropriate diet for a patient with high cholesterol? => Low fat, high fiber diet
+#1603 [Nursin]
+An Unstageable pressure injury is described as
+  A) Shallow crater with pink bed
+  B) Full-thickness loss where base is obscured by slough or eschar (depth unknown)
+  C) Intact skin with blanchable redness
+  D) Visible subcutaneous fat Correct: B
+#1614 [Nursin]
+An elderly care unit used alarm systems to prevent falls. After reviewing recent studies showing individual mobilization is more effective, what should be done?
+  A) Continue using the alarm system
+  B) Implement the new evidence-based practice
+  C) Wait for more research
+  D) Use both methods together
+#1620 [Nursin]
+An elderly patient with cognitive impairment cannot describe pain clearly. Which pain assessment tool is most appropriate?
+  A) Numeric Rating Scale
+  B) Visual Analog Scale
+  C) Behavioral pain scale (FLACC)
+  D) Wong-Baker Faces Pain Scale
+  ~site 18724: Which pain assessment tool is most appropriate for a child with cognitive impairment? => FLACC scale
+#1651 [Nursin]
+An unsteady patient requires assistance. Which device should the nurse use first?
+  A) Gait belt
+  B) Walker
+  C) Crutches
+  D) Chair
+  ~site 2744: A 72-year-old unsteady patient asks for help getting up to walk. The nurse asks him to wait while she gets a t => Gait belt
+#1652 [Nursin]
+Appendicitis post-op: Which positions reduce pain?
+  A) Supine
+  B) High Fowler’s
+  C) Low Fowler
+  D) Prone
+  ~site 1568: After appendectomy, what position during nursing care? => Low Fowler’s
+#1654 [Nursin]
+Assessing daily life activities such as bathing — type of assessment
+  A) Physical
+  B) Functional
+  C) Psychosocial
+  D) Cognitive
+#1656 [Nursin]
+Assessment of the hypoglossal nerve involves
+  A) Tongue movement
+  B) Facial sensation
+  C) Hearing
+  D) Vision A. Tongue movement
+  ~site 11176: The hypoglossal nerve (cranial nerve XII) is responsible for: => Tongue movement
+#1657 [Nursin]
+Assessment tool for fall risk after surgery?
+  A) Glasgow scale
+  B) Norton scale
+  C) Braden scale
+  ~site 1617: An elderly patient lives alone and the nurse is concerned about fall risk assessment. Which standardized scale => Hendrich II Fall Risk Model
+#1659 [Nursin]
+Average pressure in a patient's arteries during one cardiac cycle. Syp + (dyp*2)/ 3 CPP (Cerebral Perfusion Pressure) Calculations Measures the pressure gradient driving blood flow to the brain. It ensures the brain receives enough oxygen and nutrients.
+  A) CPP = MAP − ICP
+  B) Normal CPP: 60–100 mmHg
+  C) ICP: 5–15 mmHg
+  D) MAP: 70–100 mmHg Term De fi nition Symptoms/signs Photo or something
+#1660 [Nursin]
+BP reading of 145/95 mmHg falls under which stage of hypertension?
+  A) Normal BP
+  B) Prehypertension
+  C) Stage 1 hypertension
+  D) Stage 2 hypertension
+  ~site 8109: Blood pressure is 145/95 mmHg. How is this classified? => Stage 2 Hypertension

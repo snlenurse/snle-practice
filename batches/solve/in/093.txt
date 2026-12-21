@@ -1,0 +1,229 @@
+#14000 [Adult ]
+Surgical scrub: how long should a nurse scrub before first patient in OR?
+  A) 1 minute
+  B) 3 minutes
+  C) 5 minutes
+  D) 10 minutes
+#14001 [Adult ] K=A
+The circulating nurse notices that a cotton swab is missing in the operating room. The doctor insists there is no cotton inside the patient and tells you to close the incision. What should the nurse do?
+  A) For people to attain their birthrights of health and longevity
+  B) Ask the scrub nurse to recount the cotton swabs
+  C) Go outside to report to the nurse supervisor NOTE
+#14002 [Adult ]
+The counting nurse is missing on cotton in the operation room the doctor insist that there is no cotton inside the patient an tell you to close the incision. What should the nurse do ?
+  A) Assertively tell the surgeon to stop closing the incision
+  B) Ask the scrub nurse to recount the cotton
+  C) Go out side to report nurse superviser
+#14006 [Adult ]
+The most serious complication of postoperative Deep Vein Thrombosis (DVT) is
+  A) Thrombophlebitis
+  B) Pulmonary Embolism (PE)
+  C) Phlebitis
+  D) Varicose veins
+  ~site 11444: What is a serious complication of deep vein thrombosis (DVT)? => Pulmonary embolism
+#14007 [Adult ]
+The nurse assesses level of consciousness post-surgery. Patient answers name correctly but cannot answer place and time. What should the nurse do?
+  A) Document findings, re-assess orientation periodically, and notify surgeon if confusion worsens
+  B) Notify surgeon immediately
+  C) Ignore finding
+  D) Give sedative
+#14010 [Adult ]
+The nurse is assessing a client response to skeletal traction applied to the lower extremity . Which finding would be considered normal?
+  A) Coolness and pallor below the fracture level
+  B) Eryrthema and swelling immediately around the pin insertion site
+  C) Moderate to severe muscle spasms around the fracture eara
+  D) Serous drainage and crust formation at the pin insertion site 
+#14016 [Adult ] K=C
+The patient's schedule for surgery: the previous nurse didn't do the pre-checklist for the operation. The morning nurse received the patient without the pre-checklist for the operation. What should the nurse do?
+  A) Call the night nurse and obtain the patient's information
+  B) Call the doctor to review the checklist
+  C) Prepare the pre-checklist for the operation
+#14019 [Adult ]
+The second image displays a procedure used to align and stabilize fractured long bones, specifically showing a weight-and- pulley system applied to the limb. This setup, where a continuous pulling force is maintained, is known as
+  A) External Fixation
+  B) Skeletal Traction
+  C) Internal Fixation (ORIF)
+  D) Continuous Passive Motion (CPM) Delegation for Assistant Nurse
+#14020 [Adult ] K=A
+The surgeon aspirated both tonsils. What is the diagnosis?
+  A) Aspirin
+  B) Laryngitis
+  C) Tonsillectomy
+#14022 [Adult ] K=C
+There is 20 cm laceration on right forearm of girl in ER why type of anesthesia to use before repair?
+  A) Local
+  B) General
+  C) Regional
+#14024 [Adult ]
+Thyroxin T4 normal 4.5-11.2
+  A) Thyroidectomy
+  B) Incision and drainage
+  C) polythyroidectomy
+  D) adrenalectomy
+#14029 [Adult ]
+What does time out mean?
+  A) Anesthesia is ready
+  B) All equipments are ready
+  C) Time for patient identity, the surgical procedure and the site to start✓
+  D) Time for patient to go back to ward
+#14037 [Adult ] K=B
+What is the location of colostomy 1581. What is the name of anatomy site or location ?
+  A) Esophagus
+  B) Duodenum
+  C) Stomach
+#14041 [Adult ] K=A
+What is the most important nursing intervention for a patient with amputations?
+  A) Promote skin integrity.
+  B) Manage pain.
+  C) Promote rehabilitation.
+#14042 [Adult ] K=A
+What is the most important nursing intervention for a patient with bladder cancer?
+  A) Promote mobility.
+  B) Provide emotional support.
+  C) Prepare for surgery.
+#14043 [Adult ] K=A
+What is the most important nursing intervention for a patient with breast cancer?
+  A) Provide emotional support.
+  B) Prepare for surgery.
+  C) Provide education about treatment options.
+#14044 [Adult ] K=A
+What is the most important nursing intervention for a patient with cataracts?
+  A) Administer antibiotics.
+  B) Prepare for surgery.
+  C) Provide education about the disease.
+#14045 [Adult ] K=A
+What is the most important nursing intervention for a patient with cervical cancer? :‫التليجرام‬ ‫قناة‬
+  A) Monitor vital signs.
+  B) Prepare for surgery.
+  C) Provide education about treatment options.
+#14046 [Adult ] K=A
+What is the most important nursing intervention for a patient with compartment syndrome? :‫التليجرام‬ ‫قناة‬
+  A) Provide education about sun protection.
+  B) Apply ice.
+  C) Prepare for fasciotomy.
+#14047 [Adult ] K=A
+What is the most important nursing intervention for a patient with detached retina?
+  A) Administer antibiotics.
+  B) Prepare for surgery.
+  C) Administer eye drops.
+#14049 [Adult ] K=A
+What is the most important nursing intervention for a patient with skin cancer?
+  A) Administer antibiotics.
+  B) Prepare for surgery.
+  C) Provide emotional support.
+#14050 [Adult ] K=A
+What is the most important nursing intervention for a patient with testicular cancer?
+  A) Monitor vital signs.
+  B) Prepare for surgery.
+  C) Provide education about treatment options.
+#14053 [Adult ]
+What is the reason for 1-day surgery?
+  A) To reduce cost
+  B) Not enough staffing
+  C) To reduce hospital-acquired infection
+  D) Convenience for family
+#14056 [Adult ] K=A DIS
+What should be done before giving epidural anesthesia?
+  A) Continue routine procedures
+  B) Give prophylactic antibiotics
+  C) Check coagulation studies
+  D) Monitor blood pressure
+#14057 [Adult ]
+What should be monitored after thyroid surgery?
+  A) Blood glucose levels
+  B) Liver function tests
+  C) Kidney function tests
+#14058 [Adult ]
+What sign indicates problem with colostomy?
+  A) Pink color
+  B) Mild swelling
+  C) Normal drainage
+#14059 [Adult ] K=A DIS
+What to do in shoulder dystocia?
+  A) Suprapubic pressure
+  B) McRoberts maneuver
+  C) Episiotomy
+  D) All of the above
+  ~site 16477: Labor with shoulder dystocia, baby crowning. Maneuver? => McRoberts maneuver
+#14060 [Adult ]
+What type of juice should be offered to a patient after surgery?
+  A) Orange juice
+  B) Cranberry juice
+  C) Grape juice A. Nutrition education and physical activity A. Risk-taking behavior and inexperience A. Apple juice
+  ~site 2562: Which juice is commonly recommended for prevention of urinary tract infections (UTIs)? => Cranberry juice
+#14062 [Adult ] K=A
+When changing the colostomy bag, the nurse noted that there was a dry, shiny appearance with purple color. What is the nurse's next step?
+  A) Inform the doctor
+  B) Nothing
+  C) Change the bag
+  ~site 14131: When changing a colostomy bag, the nurse notes the stoma is dry and shiny with a purple color. What is the nur => Document the finding and inform the doctor.
+#14065 [Adult ]
+Where are bronchial breath sounds best heard?
+  A) Peripheral lung fields
+  B) Over trachea
+  C) Lower lobes
+  D) Posterior bases 17. Who performs informed consent? A. Social worker B. Nurse C. Physician D. Anesthesiologist
+#14078 [Adult ]
+Which laboratory test is commonly reviewed before surgery to assess coagulation status?
+  A) HbA1c
+  B) Creatinine
+  C) PT/PTT
+  D) Bilirubin
+  ~site 14079: Which laboratory test is most important before tonsillectomy? => PT/INR
+#14084 [Adult ]
+Which of the following is patient more risk for fluid volume Excess?
+  A) Ileostomy
+  B) Patient with chronic renal failure
+  C) Patient with attach to intestinal suctioning
+  D) Patient used loop diuretics
+  ~site 13364: Which patient is at greater risk for fluid volume excess? => Patient with chronic renal failure
+#14085 [Adult ]
+Which of the following is the nurse best response?
+  A) Facility good circulation
+  B) Avoid movement
+  C) Prevent post-operative bed sore
+  D) Makes changing of patient position easier
+  ~site 28: A 38-year-old patient is about to have lumbar disk surgery. During preoperative care, the nurse instructs the  => Avoid spinal movement
+#14086 [Adult ]
+Which of the following sites is the basilic vein (see image)? [Refers to forearm/antecubital venous anatomy where basilic vein is medial]
+  A) A
+  B) B
+  C) C
+  D) D 231. Incentive spirometry is: A. Used to prevent atelectasis after surgery by encouraging deep sustained inhalation B. Used to measure blood pressure C. Used for suctioning
+#14089 [Adult ]
+Which patient should be checked by the nurse first ?
+  A) Patient with potassium level 7.5
+  B) Patient with sickle cell with pain score 6
+  C) Patient with cancer for discharge 1494. Why do we use “log rolling" Technique after spinal surgery? A.Facility good circulation B. Avoid movement C. To protect the spinal cord from moving
+#14100 [Adult ]
+Why might a patient’s respiratory rate be decreased postoperatively?
+  A) Blood loss
+  B) Effects of opioids or anesthesia
+  C) Pain
+  D) IV fluids
+#14103 [Adult ]
+Why use evidence based practice? - Order sets  88. 15 years old girl diagnosed with DM and she tell the nurse she couldn't give her self injection. What is the nursing intervention?
+  A) Refer to home care
+  B) Teach her how to inject her self 
+  C) Instruct her to come to hospital 89. 1115. A 45 year old man is admitted to the surgical ward for stoma. The stoma appears a dark red purple color, is slightly swollen and leaks scant amount of blood. The is no presence of stool around or on the
+#14106 [Adult ]
+adjacent to the outer ear ) —-> Rinne test
+  A) If he hears from the ear he is complaining of —-> Conductive
+  B) If heard from the healthy ear —-> Sensrorineural
+  C) Otitis media surgery —-> Myringotomy Arithmetic laws
+  D) WT at Brith * 3 = ‫الوزن‬ ‫حساب‬ ‫ثابت‬ ‫قانون‬
+  E) Weight * 75 = ‫السوائل‬ ‫عن‬ ‫الطفل‬ ‫لتعويض‬ ‫ثابت‬ ‫قانون‬
+#14108 [Adult ]
+caring for the client?
+  A) Impaired transfer ability related to sedation as evidenced by drowsiness
+  B) Nausea related to manipulation of intestines as evidenced by client report ✓
+  C) Risk for infection related to recent open abdominal surgery
+  D) Acute pain related to surgery as evidenced by pain score of 4 out of 10 257
+  ~site 2572: Which nursing diagnosis is written correctly in NANDA format? => Acute pain related to the surgical incision as evi
+#14122 [Adult ]
+often silent and don't cause symptoms Priority in elderly risk for injury Basilar Skull Fracture Ortho
+  A) Fracture at the base of the skull (temporal, occipital, sphenoid, ethmoid bones).
+  B) High risk for CSF leak and infection (meningitis).
+  C) If CSF leak suspected → place patient on side or semi- Fowler’s to drain.
+  D) Watch for late complication → meningitis.
+  E) Battle’s sign: bruising behind the ear • Raccoon eyes: periorbital ecchymosis

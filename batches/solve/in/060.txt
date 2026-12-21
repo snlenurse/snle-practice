@@ -1,0 +1,238 @@
+#8415 [Adult ]
+203 A patient with sickle cell crisis presents to the unit. What is the priority intervention?
+  A) Administer fluids
+  B) Pain management
+  C) Oxygen therapy
+  D) Blood transfusion
+  ~site 9799: A patient with sickle cell anemia presents with severe pain and dehydration. What is the priority intervention => Pain management and hydration
+#8416 [Adult ]
+204 A patient with heart failure has crackles on lung auscultation. What is the cause?
+  A) Pulmonary edema
+  B) Pneumonia
+  C) Atelectasis
+  D) Pleural effusion
+  ~site 9716: A patient with heart failure has bilateral crackles. What is the most likely cause? => Pulmonary edema
+#8417 [Adult ]
+210 A patient with hypocalcemia asks how to improve calcium absorption. What should the nurse recommend?
+  A) Vitamin D
+  B) Vitamin C
+  C) Iron
+  D) Magnesium
+  ~site 11682: What should a patient take with calcium to enhance absorption? => Vitamin D
+#8418 [Adult ]
+211 Dark spots appearing in front of the eyes indicate
+  A) Retinal detachment
+  B) Glaucoma
+  C) Cataract
+  D) Macular degeneration
+  ~site 9497: A patient reports seeing blind spots. Which condition is most likely responsible? => Macular degeneration
+#8419 [Adult ]
+212 Which is a sign of diabetes insipidus?
+  A) Increased thirst
+  B) Weight gain
+  C) Hypertension
+  D) Edema
+  ~site 11808: Which clinical manifestation is most characteristic of diabetes insipidus? => Polyuria
+#8420 [Adult ]
+213 A patient fears losing her job due to illness. What is the most therapeutic response?
+  A) “I understand how you feel; let’s talk about possible solutions.”
+  B) “Don’t worry, it will be fine.”
+  C) “Focus on getting better.”
+  D) “Many people go through this.”
+#8421 [Adult ]
+217 A patient has elevated T3 and T4 levels. What is the diagnosis?
+  A) Graves’ disease
+  B) Hypothyroidism
+  C) Hashimoto’s thyroiditis
+  D) Goiter
+  ~site 9443: A patient presents with weight loss, heat intolerance, and increased metabolism. Which thyroid disorder is mos => Graves’ disease
+#8422 [Adult ]
+218 A patient with hyperthyroidism is expected to have which lab finding?
+  A) Elevated T3 and T4
+  B) Low TSH
+  C) High TSH
+  D) Normal T3/T4
+  ~site 11914: Which laboratory finding is expected in hypothyroidism? => Low T3/T4, high TSH
+#8424 [Adult ] K=A
+40 year woman should screen every 2 years for which of the following ?
+  A) Mammogram
+  B) Breast biopsy
+  C) Self ckeck cancer
+#8425 [Adult ]
+72 year-old patient bedriddend. He is complaining sever abdominal pain and suffering from loss of skin integrity. What is the most appropriate Diagnosis?
+  A) Addison's crisis
+  B) Thyrotoxicosis
+  C) Cushing syndrome
+#8426 [Adult ]
+To assess good tissue perfusion
+  A) First Assess, capillary refill
+  B) Second, Assess skin turgor
+  C) Third, Assess urine output tissue-perfusion-nursing-care-plan/
+#8429 [Adult ] K=B
+A 15 year old girl diagnosed with DM and she tell the nurse she could not give her self-injection. What is the nursing intervention?
+  A) Refer to home care
+  B) Teach her how to inject her self
+  C) Instruct her to come to the hospital
+#8436 [Adult ]
+A 28 year old man is recovering from a moderate concussion following a motor vehicle accident two week ago, when he suddenly develops an increased thirst, craving cold water, the patient urinated very large amounts of dilute, water like urine with a specific gravity of 1.001 to 1.005. Which of the following is the patient most likely developing ?
+  A) Diabetes mellitus
+  B) Diabetes insipidus
+  C) Hypothyroidism
+  D) Thyroid storm
+#8437 [Adult ] K=B
+A 28-year-old male recovering from concussion suddenly develops polydipsia and polyuria with low specific gravity. What is the most likely diagnosis?
+  A) Diabetes mellitus
+  B) Diabetes insipidus
+  C) Hypothyroidism
+#8438 [Adult ]
+A 28-year-old patient presents with sudden onset of unilateral vision loss, eye pain with movement, and central scotoma. Ophthalmologic examination reveals optic disc swelling. What is the most likely underlying condition associated with optic neuritis?
+  A) Diabetic retinopathy
+  B) Hypertensive retinopathy
+  C) Glaucoma A. Provide a calm, quiet environment A. Remain with the patient in silence A. Multiple sclerosis
+#8454 [Adult ] K=A
+A 40-year-old female is diagnosed with chlamydia with no signs or symptoms. Which stage is this?
+  A) Subclinical stage
+  B) Clinical stage
+  C) Susceptibility
+#8459 [Adult ]
+A 43-year-old woman speaks a different language. The nurse does not understand her. What should the nurse do?
+  A) Ask the son to translate
+  B) Use translation app
+  C) Find an interpreter employed in the clinic
+  D) Use flash cards
+  ~site 7766: A 43-year-old woman comes to the primary health clinic with her son. She speaks a different language from the  => Find out an interpreter employed the clinic
+#8461 [Adult ] K=A
+A 45-year-old man is admitted for stoma care. The stoma is dark red to purple, slightly swollen, and leaks scant blood with no stool. What observation requires immediate attention?
+  A) Colour
+  B) Edema
+  C) Absence of stool
+#8463 [Adult ]
+A 5 year old boy seen in the primary care clinic with suspicion of retardation. The result of the intelligence Quotient (IQ) is 45. Which of the following finding should the nurse document?
+  A) The range of normal intelligence
+  B) Mild cognitive impairment
+  C) Moderate cognitive impairment
+  D) Sever cognitive impairment
+#8464 [Adult ]
+A 5-year-old has vomiting 3x and diarrhea 2x. How much oral fluid replacement is needed?
+  A) 900
+  B) 1200
+  C) 1500
+  D) 1700
+  ~site 19009: A child has vomiting twice and diarrhea three times. How much fluid replacement is appropriate? => 1500 mL
+#8478 [Adult ]
+A 65-year-old hypertensive patient presents with severe back pain and abdominal pain. On physical examination, a pulsatile abdominal mass is palpated. What is the most likely diagnosis?
+  A) Myocardial infarction
+  B) Renal colic
+  C) Peptic ulcer disease
+#8485 [Adult ]
+A 68-year-old chronic smoker presents with progressive dyspnea and chronic productive cough. Physical examination reveals an increased anteroposterior chest diameter giving a barrel-shaped appearance. What is the most likely diagnosis?
+  A) Pneumonia
+  B) Pulmonary edema
+  C) Pleural effusion
+#8487 [Adult ]
+A 68-years-old woman diagnosed with thrombocytopenia due to acute lymphocytic leukemia is admitted to the hospital. The nurse should assign the patient to a
+  A) To a private room so she will not infect other patients and health care workers.
+  B) To a private room so she will not be infected by other patients and health care workers
+  C) To a semiprivate room so she will have stimulation during her hospitalization.
+  D) To a semiprivate room so she will have the opportunity to express her feelings about her illness.
+#8496 [Adult ] K=A
+A Patient with yellowish sputum. What is expected lung sound?
+  A) 100%
+  B) Wheezing
+  C) Bronchial 788- Patient complain that he has difficulty in night sleeping, needs to put 3 pillows behind back lung sounds crackles & heart sounds confirm S gallop which is the Most diagnosis?
+#8534 [Adult ] K=A
+A client presents to the clinic for an evaluation of a firm, painless ulcer (chancre) located in the genital area. Based on these clinical findings, the nurse should recognize that the client is most likely in which stage of syphilis?
+  A) Breastfeed from both sides it is safe
+  B) Secondary stage
+  C) Latent stage
+  ~site 17590: A newborn failure to pass meconium within 24-48 hours of life, no stool impaction. What is the best diagnostic => Rectal Biopsy
+#8546 [Adult ]
+A client scheduled for MRI. What should the nurse ask first?
+  A) Do you have any allergies?
+  B) Are you pregnant?
+  C) Do you have a pacemaker?
+  D) Are you claustrophobic?
+#8581 [Adult ]
+A comatose patient. To prevent pressure ulcers, the nurse should
+  A) Limit movement
+  B) Keep patient supine
+  C) Move the patient frequently
+  D) Massage bony prominences
+#8588 [Adult ]
+A couple visits a fertility clinic. What is the first test the doctor should order?
+  A) Semen analysis
+  B) Hormone panel
+  C) Ultrasound
+  D) Genetic testing
+#8599 [Adult ]
+A disease that has no symptoms is called
+  A) Subclinical
+  B) Clinical
+  C) Acute
+  D) Chronic
+#8604 [Adult ]
+A doctor will use Leopold maneuvers. What should the nurse do?
+  A) Ensure privacy
+  B) Prepare equipment
+  C) Position patient
+  D) All of the above
+#8611 [Adult ]
+A female patient complains of abdominal discomfort. Watery stool has been leaking from her rectum. This could be a sign of which of the following?
+  A) constipation
+  B) bowel incontinence
+  C) diarrhea
+  ~site 8130: A female patient has abdominal discomfort and watery stool leaking from the rectum. This suggests: => Fecal impaction
+#8612 [Adult ]
+A female patient complains of abdominal discomfort. Watery stool has been leaking from her rectum. This could be a sign of which of the following? { 14 } ِ ‫ض‬‫أ‬‫ر‬َ ‫أ‬ ‫يِاْل‬‫ِِف‬ُ‫ث‬ُ‫ك‬‫أ‬‫َم‬‫ي‬َ‫ِِف‬َ‫اس‬َّ‫ِالن‬ُ‫ع‬َ‫ف‬‫أ‬‫ن‬َ‫ي‬ِ‫ا‬َ‫م‬ِ‫ا‬َّ‫م‬َ‫أ‬َ‫و‬ 141) Which of the following religion is prohibited the blood transfusion?
+  A) Christian
+  B) Muslims
+  C) Jewish
+  D) Jehovah
+#8613 [Adult ]
+A female patient has had recurrent urinary tract infections (UTI) twice. She is instructed to clean herself from front to back. What is the rationale?
+  A) Prevent kidney stones
+  B) Prevent UTI recurrence
+  C) Prevent constipation
+  D) Prevent diarrhea
+#8618 [Adult ]
+A female patient with no symptoms is diagnosed with Chlamydia. This type of infection is considered
+  A) Acute
+  B) Chronic
+  C) Latent
+  ~site 9249: A patient is diagnosed with chlamydia infection but has no symptoms. How is this condition best described? => Subclinical
+#8621 [Adult ]
+A graph shows mortality rates versus vaccination coverage over time. How should this be interpreted?
+  A) Mortality increases with vaccination
+  B) Mortality decreases with vaccination
+  C) No correlation
+  D) Mortality fluctuates randomly
+#8623 [Adult ]
+A graph shows the relationship between vaccination rates (DTP and Measles) and mortality rates from 1986 to 1999. What relationship is demonstrated between vaccination rates and mortality rates?
+  A) As vaccination rates increase, the number of deaths increases
+  B) Vaccination rates have no effect on the number of deaths
+  C) Death rates fluctuate independently of vaccination rates B. Glutamine supplements B. Oxytocin is synthesized in the hypothalamus and secreted by the posterior pituitary gland
+  ~site 12224: A hospital graph shows vaccination (DTP and measles) rates and death rates between 1986 and 1999. What is the  => Deaths decrease as vaccination increases
+#8635 [Adult ]
+A home health nurse visits a patient who complains that the respiratory therapist left quickly because he was busy. The nurse replies, “He was very busy. What can I help you with?” This response demonstrates
+  A) Disagreement
+  B) Understanding
+  C) Avoidance
+  D) Judgment
+#8648 [Adult ]
+A hypomanic patient refuses to eat. What is the best nursing intervention?
+  A) Allow patient to skip meals
+  B) Offer finger foods while moving
+  C) Force feed the patient
+  D) Wait until the episode resolves
+#8653 [Adult ]
+A large endometrial growth outside the pelvis on X-ray indicates
+  A) Endometriosis
+  B) Polyp
+  C) Fibroids
+  D) Cancer C. Fibroids
+#8668 [Adult ]
+A mother is experiencing irregular contractions and the cervical os is still closed. What should the nurse advise?
+  A) Monitor fetal movement
+  B) Bed rest
+  C) Continue regular walking
+  D) Increase fluid intake

@@ -1,0 +1,241 @@
+#6769 [Adult ] K=B DIS
+After a code blue, a doctor announced the death of a patient. A signature other begins to show signs of decreased level of consciousness. What is the priority intervention of the nurse at this time?
+  A) Offer a meal
+  B) Ensure safety
+  C) Set up an IV line
+  D) Offer a glass of water 260
+#6770 [Adult ] K=C
+What is Signs of ICP?
+  A) Tachypnia
+  B) Intermittent tachycardia
+  C) Restlessness
+#6772 [Adult ] K=B
+A 45-year-old woman presents to the Emergency Room and reported that she has lost her husband due to lung cancer three months aga. She believes that she has colon cancer, despite of negative results in repetitive and extensive diagnostic tests which were negative. What is the most likely diagnosis?
+  A) Pain disorder
+  B) Hypochondriasis C Depersonalization
+  C) Body dysmorphic disorder
+  ~site 13067: A woman believes she has colon cancer despite negative test results. What is the most likely diagnosis? => Hypochondriasis / Somatic Symptom Disorder
+#6779 [Adult ] K=C DIS
+Patient admitted in ICU semiconscious, disoriented, vomiting, and GCS 10. What is the time nurse should follow Glasgow’s Coma Scale?
+  A) Every 15 minutes
+  B) Every one hour
+  C) Every 2-4 hour
+  D) Every 8 hours
+  ~site 6786: How often should the nurse assess the Glasgow Coma Scale? => Every 2 to 4 hours
+#6780 [Adult ] K=C DIS
+Patient admitted to hospital diagnosed with meningitis.. GCS 9 E2 V3 M4. The Patient is drowsy and loss of weight. Bp 163/80 -Temp 39 - HR 106 Height 165 -Wight 56 , Most important finding?
+  A) vital signs instability
+  B) cognitive impairment
+  C) Mental state change 987- A mother came to the clinic and afraid that her baby maybe will have meningitis as his brother already have . What should the nurse tell
+#6787 [Adult ] K=B DIS
+What should be your first concern at the scene where a person has been seriously burned?
+  A) Assess the depth of the burn
+  B) Ensure scene safety
+  C) Check for airway obstruction
+  D) Apply cold water to burns
+#6794 [Adult ] K=C
+A nurse is caring for an immobile and ventilated patient in the intensive care unit. The patient is at high risk for pressure ulcers. Which intervention should the nurse prioritize to prevent pressure ulcers in this patient?
+  A) Keep the head of the bed at 40°
+  B) Massage the reddened prominent bones
+  C) Keep the head of the bed at 30° while in a side-lying position
+  ~site 5554: A nurse cares for an immobile, ventilated patient at high risk for pressure ulcers. Which intervention should  => Keeping the head of the bed at 30° while in a side
+#6797 [Adult ]
+ABG results show pH normal, HCO3 normal, CO2 high. What is the interpretation?
+  A) Respiratory acidosis
+  B) Metabolic acidosis
+  C) Respiratory alkalosis
+  D) Metabolic alkalosis
+  ~site 6847: ABG results show low pH and elevated PaCO₂. What is the interpretation? => Respiratory acidosis
+#6798 [Adult ]
+An ICU nurse reviews the chart of a 47-year-old man patient mechanical ventilator for a long time. Arterial blood gas result see lab results). Test Result Normal Values ABG HCO3 24 22-28 mmd/L ABG PCO3 10.66 4.7-6.0 KPa PH 7.16 7.36-7.45 ABG PO2 6.13 10.6-14.2 KPa SA O2 81 95-100 % What condition the patient is experiencing presently?
+  A) Metabolic acidosis
+  B) Metabolic alkalosis
+  C) Respiratory acidosis
+  D) Respiratory alkalosis
+#6802 [Adult ]
+GHAITH 2 • Questions & source-marked answers • Question 1338 A 66 year old woman was admitted to the hospital with a history of hypertension he presents with breathing difficulties that worsen with activity and while sleeping. He is weak and feel that her heart misses beats. An electrocardiogram confirms atrial fibrillation, right ventricular hypertrophy and deviation towards the right. Which of the following is the most likely origin of the disorder?
+  A) Hypertension
+  B) Rheumatic fever
+  C) Atherosclerosis
+  D) Genetic predisposition
+  ~site 7690: A patient presents with palpitations and irregular heartbeats. An electrocardiogram confirms atrial fibrillati => Rheumatic fever
+#6803 [Adult ] K=A
+Lanugo hair found on?
+  A) Emergency situation
+  B) holder
+  C) forehead
+#6804 [Adult ] K=B
+Mechanical ventilator used for patient with respiratory problems. When can we use Mechanical ventilator ?
+  A) To assess respiratory muscle fuction at the the end of expiration
+  B) To maintain tidal volume if HO2 less than 30 per minute
+  C) To protect lung from accidity
+#6806 [Adult ] K=B DIS
+The nurse receives ECG for patient via Internet. What is consider?
+  A) Telehealth
+  B) Telecommunication
+  C) Telemedicine
+  ~site 21255: A nurse receives MRI results electronically from a distant location. This is an example of: => Telemedicine
+#6807 [Adult ] K=B
+The patient is experiencing burn 20% TBSA. Which of the following hormone affected?
+  A) Ranin
+  B) Cortisol
+  C) Anti diuretic
+#6812 [Adult ] K=A
+5 years old boy experienced an accident. A stranger taken him to hospital, after stabilization he needs blood transfusion. From whom you should take the consent?
+  A) Vomiting and difficult breathing SOB
+  B) From the stranger
+  C) From the child ABG
+#6813 [Adult ] K=C
+A 17-year-old women went to the Emergency Department complaining of fever, sore throat, and hoarseness of voice. Laboratory tests were done (see lab results) Test Result Normal values
+  A) HB 120.5 120-158 g/L - - HCT 0.39 0.36-0.47 g/L
+  B) RBC 4.0 3.8-5.1 × 1022/L - WBC 14.2 4-10.5 × 109/L Throat culture positive Beta Hemolytic Nonfound Streptococcus. Which of the following. Would be the possible complication for the patient
+  C) Rheumatic heart disease
+  ~site 11279: Throat culture positive Beta Hemolytic Nonfound Streptococcus. Which of the following. Would be the possible c => Rheumatic heart disease
+#6815 [Adult ]
+A 25 years client is admitted to the emergency department with sudden onset of right lower abdomen pain. Which of the following physician orders should the nurse question at this time?
+  A) Apply heating pads to Abdomen
+  B) Obtain abdomen x ray
+  C) Start intravenous dextrose 5%
+  D) Nothing by mouth
+#6816 [Adult ]
+A 30-year-old man was brought to the hospital by ambulance sitter felling from a height of 10 meters. He was mechanically ventilated on after a Glasgow Coma Score showed a level of six. The nurse is observe for any changes in perceptual, sensory or cognitive Which of the following is an expected patient's response at this time?
+  A) Slowly obeys commands
+  B) Exhibits no motor response
+  C) Reacts towards painful stimuli
+  D) Uses incomprehensible words
+#6817 [Adult ]
+A 45 years old male patient admitted to the emergency department complaining of crusting chest pain . An ECG was done for him. Based on the ECG where is the location of patient MI?
+  A) Inferior
+  B) Anterior . rational ST elevation in V3 V4
+  C) Posterior
+  D) lateral
+#6819 [Adult ]
+A 57 year old man is admitted to the cardiac unit with palpations, headache, and chest tightness, on auscultation S3 gallop and a diagnostic murmur can be heard, a doctor orders 2.5mg of verapamil slow IV push. However, the ventricular rate does not slow down BP 95/62 HR 170 RR 25 TEMP. 36.9 what next action should the nurse expect?
+  A) Vagal maneuver
+  B) Sedation and intubation
+  C) Another dose of verapamil
+  D) Synchronized cardio version
+#6821 [Adult ]
+A client is receiving mechanical ventilation when the alarm sounds and displays an alert showing low tidal volumes. All connections and the ET tube are checked and secured but the alarm persists while O2 saturation continues to drop. Which of the following is the most appropriate initial action?
+  A) Increase oxygen delivery to 100%
+  B) Manually ventilate through the endotracheal tube
+  C) Call the respiratory therapist to assess the patient
+  D) Elevate the head of the bed and apply a non-rebreather mask
+#6822 [Adult ]
+A nuclear plant experienced a leakage, and all involved workers were brought to the Emergency Department for treatment . the medical team prescribed potassium iodide for the workers to block radioactive iodine to be absorbed by an organ in the body. Which of the following organs is the most sensitive to radioactive iodine?
+  A) Brain
+  B) Lungs
+  C) Kidney
+  D) Thyroid
+  ~site 12174: Workers from a nuclear plant leakage are treated with potassium iodide to block radioactive iodine absorption. => Thyroid
+#6823 [Adult ]
+A nurse enters the room of a patient who is on the patient complains of not feeling well, the (see image). What is the most likely interpretation?
+  A) Sinus tachycardia
+  B) Ventricular fibrillation
+  C) Normal sinus rhythm
+  D) Ventricular tachycardia
+  ~site 6852: An ECG image shows a rapid rhythm originating from the ventricles. What is the rhythm? => Ventricular tachycardia
+#6824 [Adult ]
+A nurse is conducting a fire safety class and she was explaining that elderly are twice was likely to die at home from fire accidents compared to younger people therefore the nurse has suggested some safety measures What should the nurse suggest to prevent fire accidents at home?
+  A) Have a smoke detectors installed in the houses
+  B) Invite a family member to sleep with the elderly at nigh
+  C) Encourage practicing evacuation I case of emergency 1068. What is the major task of the staff nurse during a code blue? ) A.Direct the code B. Intubate the patient
+#6825 [Adult ]
+A nurse is interpreting a second ECG strip during routine monitoring, which shows regular P waves followed by QRS complexes at a rate of 80 bpm with consistent PR intervals. This rhythm is classified as
+  A) Ventricular tachycardia
+  B) Normal sinus rhythm
+  C) Atrial flutter
+  D) Complete heart block
+#6826 [Adult ]
+A nurse is reviewing an ECG strip from a client in the cardiac unit showing wide QRS complexes in a rapid, regular rhythm without P waves. This finding is consistent with which arrhythmia?
+  A) Atrial fibrillation
+  B) Ventricular tachycardia (VT)
+  C) Normal sinus rhythm
+  D) Supraventricular tachycardia
+  ~site 7337: An ECG shows narrow QRS complexes with heart rate of 180 bpm and regular rhythm. This indicates: => Supraventricular tachycardia (SVT)
+#6827 [Adult ]
+A nurse reviewed a chart of a 42 year-old man whose ABG analysis report is shown PH 7.20 PCO2 35 HCO3 20. Which of the following I the most likely interpretation of the findings in the report?
+  A) Respiratory alkalosis
+  B) Metabolic acidosis
+  C) Respiratory acidosis
+  D) Metabolic acidosis
+  ~site 6810: Which of the following indicates severe COPD? => Respiratory acidosis
+#6828 [Adult ]
+A patient has a low pH and high PaCO2. The HCO3 is normal. What is the patient's likely acid-base balance?
+  A) Partially compensated respiratory acidosis
+  B) Uncompensated respiratory acidosis
+  C) Metabolic acidosis
+  D) Respiratory alkalosis
+  ~site 7311: ABG: low pH, high PCO₂, normal HCO₃ — interpretation: => Uncompensated respiratory acidosis
+#6832 [Adult ]
+A patient is admitted to the emergency room with an unknown infection disorder. Which of the following is the most important measure a nurse implement to reduce the risks of transmitting these microorganisms other?
+  A) Hand hygiene
+  B) Wearing gloves
+  C) Wearing a mask
+  D) Wearing a gown
+#6834 [Adult ]
+A patient is scheduled for a magnetic resonance imaging (MRI) scan for suspected lung cancer. Which of the following is a contraindication to the study for this patient?
+  A) The patient is allergic to shellfish
+  B) The patient has a pacemaker
+  C) The patient suffers claustrophobia 1056. A 45 year-old patient is admitted in the Intensive Care Unit and has been on a mechanical ventilator for five days. Which weaning parameter indicates the patient has enough muscle strength to breathe?
+#6835 [Adult ]
+A patient was admitted to burns unit 12 hours ago with deep partial-thickness burns. Which of the following would be expected to be seen?
+  A) Increased body temperature
+  B) Increase hematocrit levels
+  C) Increase blood pressure
+  D) Increase urine output
+#6838 [Adult ]
+A patient with ECG showing peaked T waves. This finding is associated with
+  A) Hypokalemia
+  B) Hyperkalemia
+  C) Hypocalcemia
+  D) Hyponatremia
+#6839 [Adult ]
+A patient with a kidney transplantation returns to the hospital a few days after discharge complaining of fever, tenderness, and edema. What should the nurse suspect?
+  A) Urinary tract infection (UTI).
+  B) Organ rejection.
+  C) Dehydration.
+  D) Sepsis.
+#6841 [Adult ]
+A patient with myasthenia gravis develops sudden weakness and difficulty breathing. What condition is suspected?
+  A) Cholinergic crisis
+  B) Myasthenic crisis
+  C) Respiratory acidosis
+  D) Guillain-Barré syndrome
+#6842 [Adult ]
+A patient with suspected MI shows ECG with ST elevation. Indicates
+  A) Atrial fibrillation
+  B) Myocardial infarction
+  C) Ventricular tachycardia
+  D) Normal sinus rhythm
+  ~site 7414: ECG showing ST elevation indicates: => Myocardial infarction
+#6843 [Adult ]
+A patient's ECG shows a regular rhythm with a heart rate below 60 beats per minute. What is this rhythm?
+  A) Atrial fibrillation
+  B) Sinus tachycardia
+  C) Sinus bradycardia
+  D) Ventricular fibrillation
+  ~site 7039: A nurse reviews an ECG strip showing a regular rhythm with normal P waves and a slow heart rate below 60 beats => Sinus bradycardia
+#6849 [Adult ]
+AED – de nition
+  A) Automated External De brillator, used to analyze heart rhythm and deliver shock if needed ■
+  B) Device to measure oxygen
+  C) Manual blood pressure monitor
+  D) Heart rate monitor only
+#6850 [Adult ] K=A DIS
+Adult Patient (big Scenario with ECG finding at last situation) patient with HR : 55 b/m. What is the most appropriate Diagnosis?
+  A) Atrial fibrillation
+  B) Tachycardia
+  C) Normal rhythm ?Atrial Fibrillation ‫ﻟﻴﺶ‬ .‫وﻓﻮﺿﻮﻳﺔ‬ ً‫ﺗﻤﺎﻣﺎ‬ ‫ﻣﻨﺘﻈﻤﺔ‬ ‫ﻏﻴﺮ‬ (R-R intervals) ‫اﻟﻘﻠﺐ‬ ‫ﺿﺮﺑﺎت‬ ‫ﺑﻴﻦ‬ ‫اﻟﻤﺴﺎﻓﺎت‬ :Rapid & Irregular QRS .1 .‫ﺑﺪاﻟﻬﺎ‬ ‫ﻣﻬﺘﺰ‬ ‫أو‬ ‫ﻣﺘﻌﺮج‬ ‫ﺧﻂ‬ ‫ووﺟﻮد‬ ،ً‫ﺗﻤﺎﻣﺎ‬ waves P ‫ﻏﻴﺎب‬ :No discernible P waves .2
+#6851 [Adult ]
+After activating the emergency call system ,what should be the next immediate action ( seeimage ) ?
+  A) Initiate ventricular pacing
+  B) Administer a bolus of lidocaine as prescribed
+  C) Defibrillate the patient
+  D) Open the patient's airway
+#6856 [Adult ]
+Before obtaining arterial blood sample for ABG, the nurse must perform
+  A) Allen’s test
+  B) Tinel’s test
+  C) Phalen’s test
+  D) Murphy’s sign Blood transfusion safety

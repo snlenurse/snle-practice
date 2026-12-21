@@ -1,0 +1,242 @@
+#17523 [Matern]
+A mother reports noticing a red, brick-colored stain in her newborn’s diaper. What is the most likely cause?
+  A) Uric acid crystals (normal in newborns)
+  B) Blood
+  C) Medication mother took
+  D) Medication baby received
+#17529 [Matern]
+A mother with HIV gives birth. What is the priority intervention for the newborn?
+  A) Immediate isolation
+  B) Start antiviral therapy
+  C) Administer antibiotics
+  D) Vaccinate immediately
+#17530 [Matern]
+A mother with diabetes delivers a newborn. What complication is the baby at risk for?
+  A) Hypoglycemia
+  B) Hyperglycemia
+  C) Hypocalcemia
+  D) Hyperbilirubinemia
+  ~site 17533: A mother with gestational diabetes delivers a baby. What complication is most expected in the newborn? => Hypoglycemia
+#17534 [Matern]
+A mother with gestational diabetes delivers a baby. What is the most common immediate complication in the newborn?
+  A) Hyperglycemia
+  B) Hypernatremia
+  C) Hypercalcemia
+  ~site 17359: A pregnant woman with gestational diabetes delivers a baby. What complication should the nurse monitor for in  => Hypoglycemia
+#17542 [Matern]
+A neonate in the NICU has uncontrolled hypoglycemia. What is the priority intervention?
+  A) Normal saline
+  B) Ringer lactate
+  C) Oral feeding
+  D) IV dextrose
+#17547 [Matern]
+A neonate is suspected of dehydration. The nurse needs to assess skin turgor. What is the correct method for assessing skin turgor in a neonate?
+  A) Pinching the skin on the forehead
+  B) Pinching the skin on the abdomen using two fingers
+  C) Pinching the skin on the forearm
+  D) Pressing the chest area
+#17551 [Matern]
+A neonate with congenital diaphragmatic hernia is intubated and mechanically ventilated. The team needs to transport the infant to another unit. Which device is MOST appropriate for safe transport?
+  A) Self-inflating Ambu bag
+  B) Simple oxygen mask
+  C) Portable mechanical ventilator
+  D) Nasal CPAP device
+#17552 [Matern]
+A newborn after circumcision has redness and small bloody drainage. What should the nurse do?
+  A) Apply gentle pressure
+  B) Reinforce dressing
+  C) Document findings
+  D) Call HCP
+#17556 [Matern]
+A newborn at 22/24 weeks, 1000 g weight, admitted to NICU. Percentile on growth chart is
+  A) 20%
+  B) 70% :‫تلقرام‬ ‫قناتنا‬
+  C) 90%
+  D) 25%
+#17588 [Matern]
+A newborn fails to pass meconium in first 24 hours. What condition is suspected?
+  A) Normal variation
+  B) Intestinal obstruction
+  C) Feeding intolerance B. Head circumference B. Hirschsprung disease
+  ~site 18059: Failure to pass meconium in a newborn may indicate: => Hirschsprung’s disease
+#17615 [Matern]
+A newborn has an APGAR score of 8 at 1 min and 9 at 5 min. What should the nurse do next?
+  A) Nothing
+  B) Give oxygen
+  C) Give vitamin K
+  D) Intubate
+#17618 [Matern]
+A newborn has been discharged from NICU. Which symptom requires immediate hospital visit?
+  A) Mild crying
+  B) Feeding well
+  C) Fever
+  D) Sleeping longer
+#17619 [Matern]
+A newborn has caput succedaneum, and the mother is worried. How should the nurse reassure the mother appropriately?
+  A) It will resolve within 3–4 days
+  B) Ignore her concerns
+  C) Say it may never go away
+  D) Advise immediate surgery
+#17623 [Matern]
+A newborn has excessive lanugo hair. This finding is
+  A) Abnormal and dangerous
+  B) A sign of endocrine disorder
+  C) Normal in some newborns
+  D) A sign of infection
+#17629 [Matern]
+A newborn has just been delivered. What is the priority action to prevent heat loss?
+  A) Place in incubator
+  B) Dry the baby immediately
+  C) Give oxygen
+  D) Wrap after 10 minutes
+#17639 [Matern]
+A newborn has not passed meconium for 2 days. What is the likely condition?
+  A) Normal
+  B) Hirschsprung disease
+  C) Pyloric stenosis
+  D) Cleft palate 195.3
+  ~site 17638: A newborn has not passed meconium for 2 days. He has abdominal distension and is vomiting green (bilious) flui => Hirschsprung disease
+#17661 [Matern]
+A newborn infant is suspected to have Respiratory Distress Syndrome (RDS). Which clinical signs would confirm this diagnosis?
+  A) Bradycardia and hypertension
+  B) Fever and increased appetite
+  C) Normal respiratory rate and pink color A. Hypoglycemia A. Blood glucose levels A. Nasal flaring and tachypnea
+  ~site 19717: An infant is diagnosed with Respiratory Distress Syndrome (RDS). Which findings support this diagnosis? => Nasal flaring and tachypnea
+#17669 [Matern]
+A newborn is admitted to the emergency department with diarrhea, vomiting, and a sodium level of 140 mEq/L. What type of intravenous fluid should the nurse administer?
+  A) Hypotonic
+  B) Hypertonic
+  C) Colloid
+  ~site 11702: What type of IV fluid is 0.45% sodium chloride? => Hypotonic
+#17672 [Matern]
+A newborn is admitted with a tracheoesophageal fistula (TEF). What is the correct nursing intervention?
+  A) Elevate the head for feeding.
+  B) Elevate the head but keep the child NPO (nothing by mouth).
+  C) Place the child in a prone position.
+  D) Give small, frequent oral feeds.
+  ~site 17163: A newborn is admitted to the NICU with tracheoesophageal fistula (TEF). Which nursing intervention should be i => Elevating the head but keep the child NPO
+#17682 [Matern]
+A newborn is born to a mother with a fever for the past two days, and the infant is suspected of having sepsis. Which finding is most indicative of neonatal sepsis?
+  A) Low body temperature (hypothermia)
+  B) High fever
+  C) Constant crying
+  D) Jaundice within 24 hours
+#17683 [Matern]
+A newborn is born to a mother with gestational diabetes mellitus (GDM). What is the most likely complication to expect in this newborn immediately after birth?
+  A) Hyperglycemia
+  B) Hyperthermia
+  C) Bradycardia
+  ~site 17256: A newborn born to a mother with gestational diabetes is at increased risk for which complication during the fi => Hypoglycemia
+#17685 [Matern]
+A newborn is born to an HIV-positive mother. Which intervention should the nurse anticipate to prevent HIV transmission?
+  A) No treatment is required
+  B) Administer antibiotics
+  C) Initiate antiviral therapy
+  D) Place the newborn in isolation
+#17689 [Matern]
+A newborn is delivered and found to be significantly larger than expected for gestational age. Which maternal condition is most associated with this finding?
+  A) Maternal hypertension
+  B) Diabetic Mother
+  C) Maternal anemia
+  D) Maternal dehydration
+#17695 [Matern]
+A newborn is delivered to a mother with gestational diabetes mellitus (GDM). What is the priority nursing intervention for this infant?
+  A) Initiate oral feeding immediately
+  B) Administer IV fluids
+  C) Start phototherapy B. Monitor blood glucose levels closely
+#17696 [Matern] K=A
+A newborn is delivered to a mother with uncontrolled diabetes mellitus. Shortly after birth, the infant becomes jittery and lethargic. What is the nurse’s priority intervention?
+  A) Administer 5% dextrose
+  B) Provide ventilation with an ambu bag
+  C) Activate the emergency code and call the airway team
+#17704 [Matern]
+A newborn is diagnosed with a tracheoesophageal fistula (TEF). Which of the following are appropriate nursing interventions before and after surgery?
+  A) Maintain NPO to prevent aspiration (milk can cause choking)
+  B) Monitor for cyanosis, choking, or coughing during feeds
+  C) Perform suctioning after surgery as needed
+  D) When feeding after surgery, position the baby on the side
+  E) Immediately notify the physician if respiratory distress or cyanosis occurs postoperatively
+#17713 [Matern]
+A newborn is diagnosed with jaundice (icterus). If left unmanaged, what complications may occur?
+  A) Liver damage
+  B) Kernicterus
+  C) Hyperbilirubinemia
+  D) All of the above
+#17720 [Matern]
+A newborn is diagnosed with phenylketonuria (PKU). This condition is best described as
+  A) Blood disorder
+  B) Kidney disorder
+  C) Metabolic disorder
+  D) Neurological disorder
+#17731 [Matern]
+A newborn is diagnosed with spina bifida. Which complication should the nurse anticipate?
+  A) Hearing loss
+  B) Hydrocephalus
+  C) Congenital heart defect
+  D) Respiratory distress
+#17734 [Matern]
+A newborn is diagnosed with tracheoesophageal fistula (TEF) and is scheduled for surgical repair. Which preoperative intervention is appropriate?
+  A) Oral feeding
+  B) Supine positioning
+  C) Sedative administration
+  D) Antibiotic therapy
+#17754 [Matern]
+A newborn is scheduled for tracheoesophageal fistula repair. What is the priority preoperative nursing intervention?
+  A) Administer prophylactic antibiotics
+  B) Position in Trendelenburg
+  C) Start IV fluids immediately
+#17774 [Matern] K=B
+A newborn loses heat through a cold window nearby. This is an example of heat loss by: A. Convection
+  A) Conduction
+  B) Radiation
+  C) Evaporation
+  ~site 18264: Ways newborn loses heat: => Conduction, convection, evaporation, radiation
+#17781 [Matern]
+A newborn of a gestational diabetic mother refuses breastfeeding and bottle. What should the nurse do? Check blood glucose level and initiate interventions to prevent hypoglycemia. 9. Best position post cleft lip surgery?
+  A) Supine with head turned
+  B) Prone
+  C) Upright
+  D) Side-lying
+  ~site 21208: What is the best position after cleft lip surgery? => Supine with head turned
+#17788 [Matern] K=A
+A newborn presented with secretions. The nurse performed suction on the newborn, and as a result, the newborn developed cyanosis and low oxygen levels. What intervention should be done by the nurse?
+  A) Fluid faces
+  B) Continue suction until no secretion
+  C) Wash suction catheter and resection
+#17789 [Matern]
+A newborn presents with +2 head molding in the birth canal. The question asks about assessment of this finding.
+  A) Assess for neurological deficits
+  B) Monitor for jaundice
+  C) Assess the head shape and swelling
+  D) Immediate intervention is required
+#17793 [Matern]
+A newborn presents with choking, coughing, and cyanosis during feeding. What is the most likely diagnosis?
+  A) Pyloric stenosis
+  B) Tracheoesophageal fistula
+  C) Intussusception
+  D) GERD
+  ~site 17846: A newborn with esophageal atresia and tracheoesophageal fistula will most likely present with: => Choking, coughing, and cyanosis during feeding
+#17802 [Matern]
+A newborn requires frequent blood glucose monitoring. Which nursing intervention is most appropriate to minimize pain during the procedure?
+  A) Give the infant a pacifier without sucrose during the procedure.
+  B) Swaddle the infant only after the procedure is completed.
+  C) Administer oral sucrose before checking the blood glucose.
+  D) Apply warm compresses after the procedure.
+#17817 [Matern]
+A newborn was resuscitated and transferred to NICU. Which transport incubator is used?
+  A) Isolette transport incubator
+  B) Open warmer
+  C) Radiant warmer
+  D) Humidified crib
+#17830 [Matern]
+A newborn with Tetralogy of Fallot is unable to breastfeed effectively. What is the immediate nursing intervention?
+  A) Bottle feed
+  B) Insert NGT tube
+  C) Delay feeding
+  D) IV fluids only
+#17835 [Matern]
+A newborn with bronchiolitis shows signs of dehydration. Which nursing intervention is the priority?
+  A) Give nasal cannula oxygen at 1 L/min
+  B) Monitor intake and output
+  C) Check for amber-colored urine
+  D) Limit oral fluids

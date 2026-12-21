@@ -1,0 +1,247 @@
+#9342 [Adult ]
+A patient prescribed aspirin has a respiratory rate of 11. What should the nurse do?
+  A) Administer the medication
+  B) Notify the physician
+  C) Wait and reassess later
+#9355 [Adult ]
+A patient presents with a widespread rash characteristic of syphilis. What stage of syphilis does this symptom indicate?
+  A) Primary stage
+  B) Latent stage
+  C) Tertiary stage
+  ~site 11129: Syphilis rash on palms: => Secondary stage
+#9356 [Adult ] K=B
+A patient presents with abdominal pain and hematuria. Which diagnostic test is most appropriate? A. Endoscopy
+  A) Colonoscopy
+  B) Cystoscopy
+  C) Ultrasound
+  ~site 7163: A patient presents with abdominal pain and bright red blood per rectum. Which diagnostic test is most appropri => Colonoscopy
+#9360 [Adult ]
+A patient presents with asthma and bronchitis symptoms including wheezing. Which clinical manifestation is characteristic of these conditions?
+  A) Bradycardia
+  B) Wheezing
+  C) Hypothermia
+  D) Cyanosis
+#9369 [Adult ]
+A patient presents with cough with sputum and night sweats. What is the most likely diagnosis?
+  A) Pneumonia
+  B) Bronchitis
+  C) Asthma
+  ~site 9368: A patient presents with cough producing pink frothy sputum and crackles heard on auscultation. What is the mos => Pulmonary edema
+#9377 [Adult ]
+A patient presents with fatigue, diarrhea, fever, and dry cough. These symptoms are most consistent with
+  A) Influenza
+  B) Gastroenteritis
+  C) Pneumonia C. Obturator sign C. COVID-19
+  ~site 9378: A patient presents with fatigue, diarrhea, fever, and dry cough. Which condition does the nurse suspect? => Coronavirus infection
+#9379 [Adult ]
+A patient presents with fatigue, easy tiredness, and brittle spoon-shaped nails. These symptoms are most likely due to
+  A) Malnutrition
+  B) Vitamin B12 deficiency
+  C) Hyperthyroidism
+  ~site 9138: A patient has fatigue, tires easily, and has brittle spoon-shaped nails. This is most likely due to: => Malnutrition
+#9382 [Adult ]
+A patient presents with fatigue, weight loss, and poor appetite. Which deficiency is likely?
+  A) Iron
+  B) Vitamin B12
+  C) Vitamin D
+  ~site 9903: A strict vegetarian presents with fatigue and anemia. Which deficiency is most likely? => Vitamin B12
+#9387 [Adult ]
+A patient presents with fever, neck stiffness, and positive Brudzinski sign. What is the most likely diagnosis?
+  A) Meningitis
+  B) Encephalitis
+  C) Hydrocephalus
+  D) Brain tumor
+  ~site 9385: A patient presents with fever, headache, neck stiffness, and positive Kernig’s sign. What is the most likely d => Meningitis
+#9391 [Adult ]
+A patient presents with gasping for air and deviated trachea. What is the most likely diagnosis?
+  A) Simple pneumothorax
+  B) Pleural effusion
+  C) Hemothorax
+  ~site 8530: A client is gasping for air with a deviated trachea. The nurse suspects: => Tension pneumothorax
+#9397 [Adult ]
+A patient presents with high blood pressure, pale skin, and delayed capillary refill. Which physiological mechanism is responsible?
+  A) Decreased cardiac output
+  B) Increased peripheral vascular resistance
+  C) Decreased blood viscosity
+  D) Increased plasma volume
+#9402 [Adult ]
+A patient presents with left lower abdominal pain near the ileum, constipation for 8 days, vomiting, and diarrhea. What is the most likely diagnosis?
+  A) Appendicitis
+  B) Intussusception
+  C) Intestinal obstruction
+  D) Gastroenteritis
+  ~site 20681: A child presents with projectile vomiting that is green in color. What is the most likely diagnosis? => Intestinal obstruction
+#9408 [Adult ]
+A patient presents with optic neuritis. This condition is most commonly associated with
+  A) Parkinson’s disease
+  B) Multiple sclerosis
+  C) Alzheimer’s disease
+  D) Epilepsy
+#9413 [Adult ]
+A patient presents with potassium 7 mEq/L. What is the priority intervention?
+  A) Administer potassium
+  B) Cardiac monitoring and management
+  C) Restrict potassium
+  D) Increase fluid intake
+#9414 [Adult ]
+A patient presents with productive cough producing yellow sputum. Which breath sound is most likely to be heard on auscultation?
+  A) Crackles
+  B) Wheezing
+  C) Stridor
+  D) Rhonchi
+  ~site 11207: The nurse is caring for a patient with asthma. Which sound is expected on auscultation? => Wheezing
+#9420 [Adult ]
+A patient presents with right lower quadrant abdominal pain, nausea, and fever. What is the most likely diagnosis?
+  A) Cholecystitis
+  B) Appendicitis
+  C) Pancreatitis
+  D) Gastritis
+  ~site 9418: A patient presents with rebound tenderness in the right lower quadrant. Which condition is most likely? => Appendicitis
+#9438 [Adult ]
+A patient presents with tachycardia and hypotension. What is the most likely condition?
+  A) Fluid volume excess
+  B) Fluid volume deficit
+  C) Infection
+  D) Hypertension
+  ~site 132: A woman with acute gastritis and dehydration is admitted. What is the most appropriate nursing diagnosis? => Fluid volume deficit
+#9439 [Adult ]
+A patient presents with trouble speaking and uneven face. What is the most likely diagnosis?
+  A) Myocardial infarction
+  B) Bell's palsy
+  C) Seizure B. Stroke
+  ~site 11318: Upon receiving a patient, the nurse observes trouble speaking and facial asymmetry. What is the most likely di => Stroke
+#9440 [Adult ]
+A patient presents with vitamin D deficiency. What would you expect to hear on chest examination?
+  A) Wheeze
+  B) Crackles
+  C) Stridor
+  ~site 10772: Patient experiences difficulty breathing when walking. What sound would you expect to hear? => Crackles
+#9445 [Adult ]
+A patient presents with wheezing. This most likely indicates
+  A) Pulmonary edema
+  B) Asthma / bronchospasm
+  C) Pneumonia
+  D) Pleural effusion
+#9458 [Adult ]
+A patient receiving an organ transplant develops sudden signs of rejection. The nurse reviews the labs. If the patient received a kidney transplant, what is an acute sign of rejection the nurse might observe?
+  A) Jaundice
+  B) Hematuria.
+  C) Hypoglycemia
+  D) Increased platelet count.
+#9459 [Adult ]
+A patient receiving blood transfusion develops a rash within the first 5 minutes. What should the nurse do first?
+  A) Slow the transfusion
+  B) Notify physician
+  C) Stop the transfusion
+  D) Document the reaction
+  ~site 8505: A blood transfusion reaction occurs. What is the first action? => Stop the transfusion
+#9465 [Adult ]
+A patient receiving gentamicin for 3 days with diabetes, hypertension, cellulitis, and fever. The most important test to monitor is
+  A) Blood sugar
+  B) Temperature
+  C) Renal function tests
+  D) CBC
+#9467 [Adult ]
+A patient recovering from a stroke is referred to occupational therapy. What is the main goal of occupational therapy?
+  A) Improve muscle strength only
+  B) Assist patient to perform activities of daily living
+  C) Provide psychological counseling
+  D) Prescribe medications
+#9468 [Adult ]
+A patient recovering from myocarditis. What can be expected after discharge?
+  A) Heart enlargement
+  B) Kidney failure
+  C) Pulmonary embolism
+  D) Stroke
+#9472 [Adult ]
+A patient refuses care from a specific nurse. What is the most appropriate nursing response?
+  A) Ignore the request
+  B) Document and respect the patient’s preference
+  C) Force assignment
+  D) Discharge the patient
+#9478 [Adult ]
+A patient reports burning during urination, frequent nighttime urination, and poor sleep. What is the likely diagnosis?
+  A) Urinary tract infection (UTI)
+  B) Diabetes mellitus
+  C) Kidney stones
+  D) Gastroenteritis
+  ~site 8661: A male patient reports burning during urination and frequent nighttime bathroom trips disrupting sleep. What i => Acute pain related to urinary tract infection
+#9486 [Adult ]
+A patient reports experiencing interrupted breathing during sleep. What is the likely condition?
+  A) Obstructive sleep apnea
+  B) Asthma
+  C) Pneumonia
+  D) COPD exacerbation
+#9501 [Adult ]
+A patient reports waking up multiple times at night to urinate. What is this called?
+  A) Polyuria
+  B) Dysuria
+  C) Nocturia
+  D) Oliguria
+  ~site 9561: A patient wakes up multiple times at night to urinate. What is the best intervention? => Reduce fluid intake before bedtime
+#9504 [Adult ]
+A patient requires special equipment, and it will take time for the unit to obtain it. Which action is most appropriate?
+  A) Borrow the required equipment from another unit until it becomes available in the current unit.
+  B) Use the available equipment regardless of the patient’s outcome.
+  C) Ignore the patient’s needs and wait until the equipment is available.
+#9505 [Adult ]
+A patient says "shop-hop-bop-top". This is an example of?
+  A) Flight of ideas
+  B) Word salad
+  C) Neologism
+  ~site 13041: During an interview, a client with schizophrenia repeatedly says “shop-hop- bop-top.” This is an example of: => Clang association
+#9508 [Adult ] K=B
+A patient says, “Please leave me alone.” What is the most therapeutic nursing response?
+  A) “Okay” and leave the room
+  B) “I see you’re upset. I want to help you.”
+  C) Call for help because the patient may become aggressive
+#9514 [Adult ]
+A patient shows leg pain and swelling after long immobilization. What is the best indicator of DVT?
+  A) Babinski sign
+  B) Homan’s sign
+  C) Brudzinski sign
+  D) Kernig sign
+  ~site 11285: To assess for DVT, the nurse performs: => Homan’s sign
+#9518 [Adult ]
+A patient shows signs of ketoacidosis (vomiting, polyuria). What is the first nursing action?
+  A) Administer insulin
+  B) Check blood glucose
+  C) Restrict fluids
+  D) Call dietitian
+#9521 [Adult ]
+A patient smokes 20 cigarettes per day and presents with persistent cough. What is the most likely underlying cause?
+  A) Asthma
+  B) Chronic bronchitis / chronic cough
+  C) Pneumonia
+  D) Pulmonary embolism
+#9522 [Adult ]
+A patient smokes 30 cigarettes daily, lives alone, and has job stress. What is the priority intervention?
+  A) Refer to social worker
+  B) Smoking cessation counseling
+  C) Stress management class
+  D) Nicotine patch prescription
+#9526 [Adult ]
+A patient starting TPN. What complication must be prevented by gradual initiation?
+  A) Hyperglycemia
+  B) Hypoglycemia
+  C) Electrolyte depletion
+  D) Fluid overload
+#9539 [Adult ]
+A patient takes levothyroxine and asks when to take it during Ramadan. The nurse should instruct the patient to take it
+  A) With Iftar meal
+  B) After Iftar meal
+  C) On an empty stomach before Iftar or Suhoor
+  D) At bedtime with food
+#9541 [Adult ]
+A patient taking MAOIs fails to follow the dietary restrictions. What is the likely symptom?
+  A) Severe headache
+  B) Hypotension
+  C) Bradycardia
+  D) Dizziness
+  ~site 12767: A patient taking an MAOI antidepressant does not follow the dietary restrictions. Which symptom may he develop => Severe headache
+#9542 [Adult ]
+A patient taking benzodiazepines long-term wants to stop immediately. What is the nurse’s best response?
+  A) Stop immediately
+  B) Replace with alcohol
+  C) Gradual tapering under supervision
+  D) No withdrawal effects expected

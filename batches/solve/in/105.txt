@@ -1,0 +1,240 @@
+#15545 [Matern]
+A pregnant woman arrives at emergency with signs of labor. What should you do first?
+  A) Give pain medication
+  B) Call the family
+  C) Prepare discharge papers A. Provide emotional support and information A. Hemoglobin electrophoresis A. Assess cervical dilation
+#15575 [Matern]
+A pregnant woman at 12 weeks asks how many visits she should have. What is the standard recommendation?
+  A) 2 visits
+  B) 5 visits
+  C) Routine schedule per trimester
+  D) Only when complications arise
+#15578 [Matern]
+A pregnant woman at 15 weeks has BP 200/?. No proteinuria or other symptoms. What is the likely diagnosis?
+  A) Gestational hypertension
+  B) Preeclampsia
+  C) Chronic hypertension
+  D) Eclampsia
+  ~site 15579: A pregnant woman at 15 weeks has chronic elevated blood pressure. Which condition is most likely? => Chronic hypertension
+#15590 [Matern]
+A pregnant woman at 28 weeks asks about follow-up visits. What is the recommended schedule?
+  A) Every 4 weeks
+  B) Every 2 weeks
+  C) Weekly
+  D) Monthly
+  ~site 15591: A pregnant woman at 28 weeks asks about visit frequency. What is correct? => Every 2 weeks
+#15609 [Matern] K=B DIS
+A pregnant woman at 32 weeks presents with painless vaginal bleeding. An ultrasound image shows the placenta completely covering the internal cervical os. What is this condition called?
+  A) Placenta accreta
+  B) Placenta previa complete (total placenta previa)
+  C) Placental abruption
+  D) Low-lying placenta
+  ~site 15721: A pregnant woman has an ultrasound image showing the placenta located close to but not covering the internal c => Low-lying placenta
+#15618 [Matern] K=B DIS
+A pregnant woman at 34 weeks has BP 160/110 mmHg, proteinuria, headache, and edema, and she develops seizures. What is the diagnosis?
+  A) Eclampsia
+  B) Preeclampsia
+  C) Epilepsy
+  D) Gestational hypertension
+  ~site 15625: A pregnant woman at 34 weeks presents with blood pressure of 160/110 mmHg and proteinuria but no seizures. Wha => Preeclampsia
+#15619 [Matern]
+A pregnant woman at 34 weeks has breech presentation. What is the management?
+  A) Immediate cesarean section
+  B) Tell her she cannot deliver vaginally
+  C) Emergency delivery
+  ~site 14833: A pregnant woman at 34 weeks gestation presents with breech presentation. What is the appropriate intervention => Continue monitoring
+#15624 [Matern] K=C
+A pregnant woman at 34 weeks of gestation is admitted to the maternity unit with elevated blood pressure. Her systolic blood pressure is 190 mmHg. The nurse assesses her condition and classifies the severity of hypertension. How should this blood pressure reading be classified?
+  A) Mild hypertension
+  B) Moderate hypertension
+  C) Severe hypertension
+#15635 [Matern] K=C
+A pregnant woman at 36 weeks of gestation is informed during her prenatal visit that the fetus is in a breech presentation. The physician discusses options to manage this condition. What is the most likely initial management the nurse should prepare the patient for?
+  A) Prepare the patient for an immediate Cesarean Section (C-section).
+  B) Inform the patient that she will have a normal vaginal delivery.
+  C) Schedule the patient for an External Cephalic Version (ECV).
+  ~site 15634: A pregnant woman at 36 weeks has a breech presentation. What is the initial management? => External cephalic version
+#15640 [Matern] K=A
+A pregnant woman at 38 weeks has been in labor for 12 hours, had a normal vaginal delivery, and has vaginal bleeding after delivery. What is the risk factor for postpartum hemorrhage for this woman?
+  A) Problem solving
+  B) Prolong labour
+  C) The delivered placenta 30 minutes after the baby is delivered
+#15642 [Matern] K=A
+A pregnant woman at 38weeks of gestation presents to the hospital with spontaneous rupture of membranes. Upon assessment, the nurse notes that there are no uterine contractions. What is the most appropriate next step in management?
+  A) Notify the physician to start Oxytocin induction.
+  B) Prepare the patient for an immediate Cesarean Section.
+  C) Discharge the patient and advise her to return when contractions start.
+#15643 [Matern]
+A pregnant woman at 39 weeks gestation presents with ruptured membranes but no contractions. What is the priority nursing action?
+  A) Notify the physician immediately
+  B) Prepare for immediate cesarean section
+  C) Position patient in Trendelenburg
+  ~site 15644: A pregnant woman at 39 weeks has rupture of membranes but no contractions. What is the first nursing action? => Apply CTG to assess fetal heart rate
+#15646 [Matern]
+A pregnant woman at 40 weeks. How many weeks are in each trimester?
+  A) 12
+  B) 5
+  C) 14
+  ~site 15792: A pregnant woman is at 40 weeks gestation. How many weeks are there approximately in each trimester? => 13 weeks
+#15655 [Matern]
+A pregnant woman attends her antenatal clinic appointment and asks the nurse how many antenatal visits she should expect throughout an uncomplicated pregnancy. The nurse provides education based on the recommended antenatal care schedule. Which number is closest to the schedule discussed in the question?
+  A) 11–12
+  B) 12–14
+  C) 16–18
+#15658 [Matern]
+A pregnant woman comes and menions to the nurse that she is gaining so much weight that even her shoes and rings are getting wight - What is the expected size of uterus at the end of pregnancy?
+  A) 900 g
+  B) 1000 g
+  C) 1200 g
+  D) 1500 g
+#15667 [Matern] K=A
+A pregnant woman complains of back pain. Which exercise is most appropriate?
+  A) Shoulder rolling
+  B) Squatting
+  C) Sitting exercises
+#15671 [Matern]
+A pregnant woman complains of heartburn and GI symptoms. What is the most likely cause?
+  A) Elevated estrogen levels
+  B) Decreased bowel motility
+  C) Increased gastric acid
+  D) Iron supplementation
+  ~site 15676: A pregnant woman complains of heartburn. What is the most likely cause? => Relaxation of the lower esophageal sphincter by pr
+#15672 [Matern]
+A pregnant woman complains of heartburn and other gastrointestinal symptoms. What is the most likely cause?
+  A) Elevated estrogen levels
+  B) Decreased bowel motility 31. After a tonsillectomy, in which position should the nurse place the patient? A. Supine B. Prone
+  C) Trendelenburg
+  D) Semi-Fowler’s
+#15673 [Matern]
+A pregnant woman complains of heartburn. What is the main cause?
+  A) Hormonal changes
+  B) Pressure from enlarged uterus on stomach
+  C) Infection
+  D) Poor diet
+  ~site 16054: A woman at 38 weeks’ gestation complains of heartburn. What is the most likely cause? => Pressure from the enlarged uterus on the stomach
+#15674 [Matern] K=A
+A pregnant woman complains of heartburn. What is the most appropriate advice to relieve her symptoms? A) Eat three large meals daily
+  A) Eat dry crackers at night
+  B) Lie down immediately after eating
+  C) Drink large amounts of water during meals
+  ~site 15675: A pregnant woman complains of heartburn. What is the most appropriate advice? => Dry crackers at night
+#15681 [Matern]
+A pregnant woman complains of nausea in the morning. Which advice is most appropriate?
+  A) Take antiemetic medications
+  B) Eat crackers before getting out of bed
+  C) Drink coffee immediately
+  D) Skip breakfast
+#15687 [Matern]
+A pregnant woman craves non-food substances such as clay or starch. This condition is called
+  A) Anorexia
+  B) Pica
+  C) Bulimia
+  D) Hyperemesis
+  ~site 14847: A pregnant woman reports eating clay. What condition is this called? => Pica
+#15691 [Matern]
+A pregnant woman diagnosed with HELLP syndrome. The appropriate assessment is
+  A) Vaginal examination
+  B) Leopold’s maneuver
+  C) Pelvic exam
+  D) Ultrasound only
+  ~site 15808: A pregnant woman is diagnosed with HELLP syndrome. Which procedure should be avoided? => Leopold maneuver
+#15703 [Matern]
+A pregnant woman feels decreased fetal movement. The nurse checks fetal heart rate and finds it below 100 bpm. What should the nurse do?
+  A) Notify the physician
+  B) Change maternal position
+  C) Continue monitoring
+  D) Prepare for delivery
+#15707 [Matern] K=A
+A pregnant woman had an accident and come to ER with brown bleeding abdominal distension cramps. In abdomen fetus heart rate not heard ?
+  A) Diazepam
+  B) Threatened
+  C) Abruptio placenta 644- Mother has inevitable abortion. What should the nurse monitor? A. Hemorrhage ✓ B. Uterine contractions 645- A pregnant mother at early pregnancy was admitted in Emergency
+#15723 [Matern]
+A pregnant woman has blood glucose 6.0 mmol/L (range up to 6.2). What is the best initial intervention?
+  A) Start insulin
+  B) Diet and exercise
+  C) Oral hypoglycemic
+  D) No intervention
+#15735 [Matern]
+A pregnant woman has high blood pressure (180/120) and potassium 9.7. She is at risk for which condition?
+  A) Heart disease
+  B) Diabetes
+  C) Infection
+  D) Hypotension
+#15745 [Matern] K=C
+A pregnant woman has previous preterm labor and she was asking the nurse if sexual intercourse is safe during her pregnancy?
+  A) Its safe
+  B) It’s not safe
+  C) It’s safe until 3rd trimaster
+#15759 [Matern]
+A pregnant woman in her 5th month of pregnancy presents with spots of vaginal bleeding. What type of abortion is most likely?
+  A) Inevitable abortion
+  B) Missed abortion
+  C) Incomplete abortion
+  D) Threatened abortion
+  ~site 16093: A woman in early pregnancy presents with vaginal bleeding, passage of tissue, and an open cervix. Which type o => Incomplete abortion
+#15762 [Matern]
+A pregnant woman in her second trimester lies flat on her back. Why should this position be avoided?
+  A) Maternal tachycardia
+  B) Low oxygen supply to the baby
+  C) Increase in fetal movement
+#15765 [Matern]
+A pregnant woman in her third trimester reports persistent heartburn, especially at night. Which recommendation should the nurse provide?
+  A) Lie flat immediately after meals
+  B) Eat large meals before bedtime
+  C) Eat dry crackers before lying down
+  D) Increase intake of spicy foods
+#15766 [Matern]
+A pregnant woman in labor arrives at emergency department but delivery room is not available. What is the best action?
+  A) Transfer to another hospital
+  B) Let her wait for delivery room
+  C) Deliver in corridor C. Deliver in emergency room
+  ~site 16020: A woman arrives at the emergency department fully dilated and about to deliver. No labor room is available. Wh => Assist with delivery in the emergency department
+#15767 [Matern]
+A pregnant woman in labor arrives at the emergency department and no delivery room is available. What is the most appropriate action?
+  A) Transfer to another hospital
+  B) Have her wait until room is available
+  C) Deliver in the hallway C. Deliver in the emergency department
+  ~site 16020: A woman arrives at the emergency department fully dilated and about to deliver. No labor room is available. Wh => Assist with delivery in the emergency department
+#15768 [Matern] K=A
+A pregnant woman in labor has a cervix dilated to 7cm. What is the frequency of contractions?
+  A) Give an antipyretic
+  B) 3 minutes
+  C) 2 minutes
+#15769 [Matern]
+A pregnant woman in labour has a cervix dilated to 7cm. What is the frequency of contractions?
+  A) 4 minutes
+  B) 3 minutes
+  C) 2 minutes 1790. When is abortion allowed in Saudi Arabia? A. There is a risk to the mother B. here is a risk to the baby 1791. 173- There is a difference between invasive and non-invasive fetal assessments. What non-invasive
+  ~site 18705: There is a difference between invasive and non-invasive fetal assessments. What non-invasive assessment does n => Non stress test
+#15770 [Matern]
+A pregnant woman in late pregnancy experiences hypotension when lying supine, causing fetal distress. What is the best position for her?
+  A) High Fowler’s position
+  B) Supine with pillows under knees
+  C) Left lateral position
+  D) Trendelenburg position
+#15776 [Matern]
+A pregnant woman is 20 weeks with twins (G3P2). What is the priority assessment?
+  A) Fundal height and fetal growth
+  B) BP only
+  C) Diet
+  D) Heart rate
+#15794 [Matern]
+A pregnant woman is at increased risk for falls. What is the primary reason?
+  A) Distension of lower abdomen
+  B) Impaired balance due to shift in center of gravity
+  C) Dehydration
+  D) Fatigue
+#15800 [Matern]
+A pregnant woman is being assessed for risk factors of pregnancy-induced hypertension (PIH). Which of the following increases her risk?
+  A) Age 25 years
+  B) Underweight
+  C) Age below 20 or above 40
+  D) Regular exercise
+  ~site 15801: A pregnant woman is being assessed for risk factors of pregnancy-induced hypertension. Which condition increas => Multiple pregnancy
+#15822 [Matern]
+A pregnant woman is experiencing muscle cramps in her leg due to less calcium intake. What should the nurse instruct her during spasm?
+  A) Knee flexion
+  B) Ankle rotation
+  C) Leg elevation A. Knee extension
+  ~site 15701: A pregnant woman experiences leg muscle cramps due to low calcium intake. During a spasm, the nurse should ins => Knee extension
