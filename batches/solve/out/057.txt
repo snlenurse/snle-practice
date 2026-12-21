@@ -1,0 +1,40 @@
+8201	F4	C	0	After checking the patient's weight, an RN finds the dose ordered is wrong, but the doctor denies the error. What should the nurse do?	-	If the prescriber will not correct an unsafe order, the nurse holds the drug and reports to the nursing supervisor (chain of command).	الطبيب رفض التصحيح: نبلغ المشرفة.	ممرضة لاحظت إن الجرعة غلط بعد ما تأكدت من الوزن، والطبيب ينكر. وش تسوي؟
+8203	A4	A	0	What is the Rule of Nines used to calculate?	-	The Rule of Nines estimates the percentage of total body surface area burned.	قاعدة التسعات: نسبة الحرق.	قاعدة التسعات تُستخدم لحساب وش؟
+8204	X
+8205	F2	C	0	What is a sign of IV infiltration?	-	Fluid leaking into tissue causes cool, pale, swollen skin around the site; warmth and redness suggest phlebitis.	التسرب: تورم بارد.	وش علامة تسرب المحلول تحت الجلد؟
+8207	D
+8208	X
+8210	D
+8213	A3	C	0	What does agoraphobia refer to?	-	Agoraphobia is fear of places where escape may be hard, such as crowds or open public spaces.	الخوف من الأماكن المزدحمة = Agoraphobia.	وش معنى رهاب الساح (Agoraphobia)؟
+8215	F6	A	0	Who produces and publishes the Code of Professional Conduct for nurses and midwives in the UK?	-	The Nursing and Midwifery Council (NMC) sets the code for nurses and midwives in the UK.	مجلس التمريض والقبالة (NMC).	مين ينشر ميثاق السلوك المهني للممرضين والقابلات ببريطانيا؟
+8221	L3	A	1	Researchers study factory workers exposed to toxic substances to see who develops disease. What type of study is this?	Cohort study;;Case series;;Cross-sectional study;;Randomized trial	Following an exposed group to compare disease outcomes is a cohort study.	متابعة المعرضين = دراسة كوهورت.	مصنع استخدم مواد سامة وظهرت أمراض عند العمال. وش نوع الدراسة؟
+8224	M2	C	0	Which statement shows a mother understands why her newborn gets a vitamin K injection?	-	Newborns lack the intestinal bacteria that make vitamin K, so they are at risk of bleeding.	فيتامين K: أمعاء المولود ما فيها بكتيريا.	أي عبارة تدل إن الأم فهمت ليش المولود ياخذ إبرة فيتامين K؟
+8225	M3	B	0	At what age does the anterior fontanelle usually close?	-	The anterior fontanelle closes at about 12-18 months.	اليافوخ الأمامي: يقفل 12-18 شهر.	متى يقفل اليافوخ الأمامي عادة؟
+8226	X
+8227	D
+8229	A2	C	0	Which test helps diagnose myocardial infarction?	-	CK-MB is the cardiac form of creatine kinase that rises with heart muscle injury (troponin is more specific).	الجلطة: CK-MB.	أي تحليل يساعد بتشخيص الجلطة القلبية؟
+8232	M3	D	1	An 8-month-old is going home after gastroenteritis. Which topic should discharge teaching include?	-	After gastroenteritis, teaching focuses on feeding and fluids to restore nutrition and prevent dehydration.	بعد النزلة المعوية: الاحتياجات الغذائية.	رضيع عمره 8 شهور بيطلع بعد نزلة معوية. وش موضوع التثقيف؟
+8234	A2	D	1	After pacemaker implantation, which item should the client be told about?	-	Metal detectors can set off alarms, so the client shows his pacemaker card and avoids lingering; strong magnets and MRI are avoided. Household appliances are safe.	منظم القلب: ينتبه لأجهزة كشف المعادن بالمطار.	ممرضة تعطي تعليمات خروج بعد تركيب منظم ضربات دائم. من أي شي ينتبه؟
+8235	X
+8237	A2	B	0	A patient comes to the ER with an asthma exacerbation. Which sign shows improvement?	Respiratory rate 50;;O2 saturation 97% on room air;;Using accessory muscles;;Silent chest	A normal saturation on room air shows oxygenation has improved.	تحسن الربو: تشبع 97% بدون أكسجين.	مريض جا الطوارئ بنوبة ربو. أي علامة تدل على التحسن؟
+8243	M2	C	0	What should the nurse tell a mother about cord care while the clamp is still on?	-	The cord is kept clean and dry; the clamp is removed by staff or falls off with the cord stump.	المشبك: نتركه، يطيح لحاله.	وش تقول الممرضة للأم عن العناية بالسرة والمشبك موجود؟
+8246	D
+8247	D
+8248	D
+8250	D
+8252	X
+8253	D
+8254	M0	C	0	Which symptom is typical of premenstrual syndrome?	Weight loss;;Dizziness;;Mood swings;;Fever	PMS commonly causes mood swings, irritability, bloating, and breast tenderness before menstruation.	متلازمة ما قبل الدورة: تقلب المزاج.	وش الأعراض المتوقعة لمتلازمة ما قبل الدورة؟
+8256	D
+8257	D
+8258	F5	B	0	What can cause a falsely high blood pressure reading?	-	A cuff that is too loose or too small needs more pressure to compress the artery, giving a falsely high reading.	كفة واسعة أو صغيرة = قراءة عالية كاذبة.	وش ممكن يسبب قراءة ضغط عالية بشكل كاذب؟
+8259	F5	B	0	What commonly causes cyanosis of the hands and feet in an adult?	High altitude;;A cold room temperature;;Enlarged prostate;;Fever	Cold causes vasoconstriction in the extremities, leading to peripheral cyanosis.	زرقة الأطراف: البرد.	وش يسبب زرقة الأطراف عند البالغ عادة؟
+8261	D
+8262	D
+8263	D
+8264	X
+8265	A2	B	0	Which is a complication of pernicious anemia?	-	Anemia lowers oxygen delivery, so the heart speeds up to compensate.	الأنيميا: تسرع ضربات القلب.	وش من مضاعفات الأنيميا الخبيثة؟
+8268	D
+8269	D
+8270	X
+8272	A2	A	0	What causes diabetes insipidus?	-	Lack of antidiuretic hormone (or kidney resistance to it) prevents water reabsorption, causing large amounts of dilute urine.	السكري الكاذب: نقص الهرمون المضاد لإدرار البول.	وش سبب السكري الكاذب؟

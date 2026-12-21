@@ -1,0 +1,40 @@
+8273	D
+8275	A2	C	0	What is the main action of corticosteroids in asthma?	-	Corticosteroids reduce airway inflammation and swelling; they are not bronchodilators.	الكورتيزون بالربو: مضاد للالتهاب.	وش الوظيفة الأساسية للكورتيزون عند مريض الربو؟
+8276	A2	C	0	What is the main cause of diabetic ketoacidosis?	Hypoglycemia;;Insulin overdose;;Lack of insulin with severe hyperglycemia;;Low sodium	Without insulin, cells cannot use glucose, so fat is broken down into ketones, causing acidosis.	الحماض الكيتوني: نقص الإنسولين.	وش السبب الرئيسي للحماض الكيتوني السكري؟
+8277	D
+8278	X
+8280	D
+8282	D
+8283	X
+8284	A2	B	0	What is the most important intervention for a patient with hypoglycemia?	-	Giving glucose (oral if awake, IV if not) quickly raises blood sugar.	هبوط السكر: نعطي جلوكوز.	وش أهم تدخل لمريض هبوط السكر؟
+8285	X
+8287	F5	C	0	Which normal breath sound is heard near the sternum (upper anterior chest)?	Bronchial (tracheal) only;;Vesicular;;Bronchovesicular;;Crackles	Bronchovesicular sounds are heard over the main bronchi next to the sternum and between the scapulae.	بجانب القص: صوت قصبي حويصلي.	وش صوت التنفس الطبيعي اللي ينسمع بجانب عظمة القص؟
+8288	D
+8289	X
+8290	D
+8291	D
+8292	D
+8293	D
+8294	D
+8295	M0	B	0	Which test is used to screen for syphilis?	-	The VDRL is a common screening test for syphilis. Mantoux is for TB and Widal for typhoid.	الزهري: تحليل VDRL.	أي تحليل يُستخدم لفحص الزهري؟
+8296	L1	B	0	What prevents overlapping duties among staff?	Organizational structure;;Job description;;Needs assessment;;Annual leave plan	A job description defines each person's duties and responsibilities, preventing overlap.	الوصف الوظيفي يمنع تداخل المهام.	وش اللي يمنع تداخل المهام بين الموظفين؟
+8297	A0	C	0	How is H1N1 influenza transmitted?	Blood;;Body fluids only;;Respiratory droplets (saliva);;Insect bites	H1N1 spreads mainly through respiratory droplets from coughing and sneezing.	إنفلونزا الخنازير: رذاذ تنفسي.	كيف تنتقل إنفلونزا H1N1؟
+8298	A0	B	1	What is a key procedure in occupational health nursing to protect workers' health and safety?	-	Identifying workplace health hazards is the basis for preventing occupational illness and injury.	الصحة المهنية: تحديد المخاطر.	وش الإجراء الأساسي في تمريض الصحة المهنية لحماية العمال؟
+8299	A2	B	0	What should a patient with a pacemaker avoid?	-	The strong magnetic field of an MRI can damage or disrupt most pacemakers.	منظم القلب: الرنين المغناطيسي.	وش لازم يتجنب مريض منظم ضربات القلب؟
+8300	A2	B	0	What should the nurse encourage after an intravenous pyelogram (IVP)?	Exercise;;Increased oral fluid intake;;Eating a large meal;;Fluid restriction	Fluids help the kidneys flush out the contrast dye and protect kidney function.	بعد الصبغة: سوائل كثيرة.	وش تشجع الممرضة بعد أشعة الحويضة بالصبغة؟
+8303	F1	C	0	What type of questions are answered with "yes" or "no"?	-	Closed-ended questions get short, specific answers like yes or no.	نعم أو لا = أسئلة مغلقة.	الأسئلة اللي جوابها نعم أو لا وش نوعها؟
+8304	D
+8305	A1	A	0	A nurse raises the head of the bed to 30 degrees for a client with ARDS. What is the reason?	-	Raising the head lowers abdominal pressure on the diaphragm so the lungs can expand more easily.	رفع الرأس: يخفف ضغط البطن على الحجاب.	ممرضة رفعت رأس سرير مريض ARDS 30 درجة. وش السبب؟
+8310	D
+8313	D
+8314	D
+8317	D
+8321	D
+8325	A2	B	0	Which lab finding indicates iron deficiency anemia?	-	Low serum ferritin shows depleted iron stores.	نقص الحديد: فيريتين منخفض.	أي نتيجة تحليل تدل على أنيميا نقص الحديد؟
+8327	D
+8330	X
+8331	A2	C	1	Which test is most effective for detecting metastasis from liver cancer?	-	CT scans of the chest, abdomen, and pelvis show spread to the lungs and other organs.	انتشار سرطان الكبد: أشعة مقطعية.	أي فحص أفضل لاكتشاف انتشار سرطان الكبد؟
+8335	X
+8337	A0	A	0	Which is an independent function of the primary health care nurse?	-	Taking a full history and nursing assessment is within the nurse's own scope; medical exams and referrals need others.	الوظيفة المستقلة: أخذ التاريخ والتقييم التمريضي.	أي وظيفة مستقلة لممرضة الرعاية الأولية؟
+8338	D
+8339	A2	D	0	What best reduces confusion and irritability in an asthmatic patient?	-	Confusion and irritability signal hypoxia, so oxygen is given. Sedatives are dangerous.	تشوش مريض الربو: أكسجين.	وش أفضل طريقة لتقليل التشوش والعصبية عند مريض ربو؟
