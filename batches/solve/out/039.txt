@@ -1,0 +1,40 @@
+5885	D
+5903	L3	A	0	A head nurse plans a study on nurse burnout. To ensure ethics, what must she guarantee?	Nurses know all study details before giving informed consent;;Participation is mandatory;;Results are shared by name;;Only the manager knows who took part	Ethical research needs voluntary, informed consent with full understanding of the study.	البحث: موافقة مستنيرة بعد معرفة التفاصيل.	رئيسة تمريض تخطط لدراسة عن الاحتراق الوظيفي. وش لازم تضمن عشان تكون أخلاقية؟
+5908	D
+5913	D
+5915	D
+5916	F6	C	0	A new unlicensed staff member inserts an IV without authorization or supervision. What is this?	Assault;;Battery;;Violation of practice standards (scope of practice);;Negligence	Performing a procedure outside one's authorized role violates practice standards and scope of practice.	تركيب كانيولا بدون صلاحية = مخالفة معايير الممارسة.	موظف جديد غير مرخص ركب كانيولا بدون إذن أو إشراف. وش يعتبر هذا؟
+5919	D
+5926	F6	D	0	A nurse did something that harmed a patient. Which ethical principle was violated?	Autonomy;;Beneficence;;Justice;;Nonmaleficence	Nonmaleficence means "do no harm."	الضرر = مخالفة عدم الإيذاء.	ممرضة سوت شي ضر المريض. أي مبدأ أخلاقي انتهك؟
+5941	F6	C	0	A nurse gives a medication to a patient who refused it. What legal issue is this?	-	Touching or treating a patient against their refusal is battery.	إعطاء دواء رغم الرفض = Battery.	ممرضة أعطت دواء لمريض رافضه. وش القضية القانونية؟
+5945	X
+5948	D
+5954	F6	A	0	Which scenario demonstrates the principle of autonomy?	-	Autonomy is the patient choosing a treatment after being informed.	المريض يقرر بعد التثقيف = استقلالية.	أي موقف يوضح مبدأ الاستقلالية؟
+5962	D
+5969	L2	C	0	A nurse notices more pressure injuries on the ward and reports it so corrective action can be taken. What does this represent?	-	Identifying a trend of harm and acting to prevent it is risk management.	رصد زيادة القرح والإبلاغ = إدارة المخاطر.	ممرضة لاحظت زيادة قرح الضغط وبلغت المديرة للتصحيح. وش هذا؟
+5980	F6	A	0	A nurse's intervention causes harm to a patient. Which ethical principle was violated?	Nonmaleficence;;Beneficence;;Autonomy;;Justice	Nonmaleficence is the duty to avoid causing harm.	إيذاء المريض = مخالفة عدم الإيذاء.	ممرضة سوت تدخل سبب ضرر للمريض. أي مبدأ انتهك؟
+5982	D
+5987	D
+5995	X
+6004	F6	A	0	A nursing student mocks a patient's cultural beliefs. What ethical principle is violated?	-	Mocking beliefs disrespects the patient's dignity and culture.	السخرية من المعتقدات = انتهاك الكرامة.	طالبة تمريض تسخر من معتقدات مريض الثقافية. أي مبدأ أخلاقي انتهكت؟
+6008	F6	C	0	A physician discusses a DNR with the family of a non-compliant patient, and the nurse feels uncomfortable with the decision. Which concept explains her reaction?	-	Moral distress arises when a nurse feels unable to act on what she believes is ethically right.	انزعاج الممرضة من القرار = ضيق أخلاقي.	الطبيب ناقش عدم الإنعاش مع أهل مريض غير ملتزم، والممرضة منزعجة وما تقبل القرار. وش يفسر رد فعلها؟
+6015	A0	C	1	Two weeks after discharge from surgery, a patient is suddenly confused. What might the home health nurse suspect?	-	New medications are a common reversible cause of sudden confusion, so they are reviewed first; infection is also considered.	تشوش مفاجئ بعد الخروج: أعراض دواء جديد.	مريض بعد أسبوعين من خروجه من العملية صار فجأة مشوش. وش تشك فيه ممرضة الزيارة المنزلية؟
+6019	D
+6022	X
+6034	F6	D	0	A nurse sees a co-worker documenting care that was not given. What is the priority action?	-	False documentation is a serious violation that must be reported to the nurse manager.	توثيق كاذب: نبلغ رئيسة التمريض.	ممرضة شافت زميلتها توثق رعاية ما سوتها. وش الأولوية؟
+6042	D
+6043	D
+6048	D
+6057	X
+6059	L1	C	0	During a team meeting, members are confused about their responsibilities. What should the nurse manager do?	-	Clarifying each member's role and responsibilities reduces confusion and conflict.	غموض الأدوار: نوضح مسؤولية كل واحد.	في اجتماع الفريق فيه لخبطة عن مسؤوليات الأعضاء. وش تسوي المديرة؟
+6063	D
+6065	F7	B	0	A nurse finds an unused dose of a scheduled narcotic dropped on the floor. What is the immediate priority?	-	A contaminated controlled drug is wasted and documented with a second nurse as witness, following the narcotic policy.	مخدر طاح: نتلفه ونوثق بشاهد.	ممرضة لقت جرعة مخدر طايحة على الأرض. وش الأولوية الفورية؟
+6072	D
+6075	D
+6076	D
+6077	D
+6078	X
+6082	D
+6083	D
+6084	D
+6097	D
