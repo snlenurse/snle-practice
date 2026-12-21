@@ -1,0 +1,40 @@
+2246	A2	A	0	Why is oxygen given to patients with sickle cell disease during a crisis?	-	Low oxygen makes red cells sickle and block vessels, so oxygen helps prevent further hypoxia and sickling.	الأكسجين في الأنيميا المنجلية: يمنع نقص الأكسجين والتمنجل.	ليش يُعطى الأكسجين لمرضى الأنيميا المنجلية؟
+2256	D
+2258	D
+2259	F2	A	0	The nurse is inserting a peripheral IV cannula. For which patient is a lower-extremity site especially risky?	Diabetes mellitus;;Renal failure;;COPD;;Heart failure	Poor circulation and slow healing in the legs of diabetic patients raise the risk of infection, ulcers, and thrombosis.	مريض السكري: نتجنب الكانيولا في الرجل.	الممرضة بتركب كانيولا. أي مريض يكون تركيبها في رجله خطر؟
+2260	A4	A	0	While the nurse removes abdominal sutures, the patient sneezes and the wound opens. What should the nurse do?	Cover the wound with sterile saline-moistened gauze and notify the surgeon;;Apply adhesive tape;;Re-suture the wound;;Apply firm pressure	A dehisced wound is covered with sterile, moist dressing to protect it, and the surgeon is informed. Nurses do not re-suture.	انفتاح الجرح: نغطيه بشاش معقم مبلل ونبلغ الجراح.	الممرضة تشيل غرز البطن والمريض عطس وانفتح الجرح. وش تسوي؟
+2261	F2	B	0	A nurse is wearing an N95 mask for airborne precautions, and it becomes wet. What should she do?	-	A wet respirator no longer filters properly, so it is replaced right away.	الكمام المبلول: نغيره.	الممرضة لابسة كمام N95 للاحتياطات الهوائية وتبلل. وش تسوي؟
+2269	F2	A	0	A nurse washes her hands with soap and water. Which action shows proper hand washing?	-	Firm rubbing with circular motions removes microorganisms. Hands are kept lower than the elbows so water flows from clean to dirty.	غسل اليدين: فرك بحركة دائرية.	الممرضة تغسل يدها بالماء والصابون. أي تصرف يدل على غسل صحيح؟
+2271	F2	C	0	A patient says he has followed all the preventive measures for a long-standing problem, but it has not improved. What is the most appropriate nursing action?	Ignore the complaint;;Inform the physician only;;Re-evaluate and revise the interventions;;Continue the same plan	In the evaluation phase, when goals are not met, the nurse reassesses and changes the plan of care.	ما فيه تحسن: نعيد التقييم ونعدّل الخطة.	مريض يقول إنه اتبع كل الإجراءات الوقائية لمشكلة قديمة لكن ما تحسن. وش الإجراء الأنسب؟
+2275	A4	B	0	A kidney transplant patient returns a few days after discharge with fever, tenderness over the graft, and edema. What should the nurse suspect?	Urinary tract infection;;Organ rejection;;Dehydration;;Hypoglycemia	Fever, graft tenderness, edema, and less urine are classic signs of acute rejection.	حرارة وألم بالكلية المزروعة ووذمة = رفض العضو.	مريض زراعة كلية رجع بعد أيام من خروجه عنده حرارة وألم ووذمة. وش تتوقع الممرضة؟
+2277	F6	C	0	The physician orders restraints PRN (as needed). What is the nurse's most appropriate action?	-	Restraint orders cannot be PRN. They need a specific, time-limited order, so the nurse contacts the physician.	القيود ما يصير لها أمر "عند الحاجة".	الطبيب كتب أمر قيود عند الحاجة (PRN). وش التصرف الأنسب للممرضة؟
+2281	F2	A	0	What is the main protective method to prevent TB transmission to staff?	N95 respirator masks;;Hand hygiene;;Surface disinfection;;Wearing gloves	TB spreads through the air, so N95 respirators (with airborne isolation) protect staff. Hand hygiene and surface cleaning do not stop airborne spread.	السل: كمام N95.	ما الطريقة الأساسية لمنع انتقال السل للطاقم؟
+2287	D
+2288	A4	C	0	A nurse is assessing a patient with a burn. What is the key step in determining the degree of the burn?	Check for a history of diabetes;;Assess the pain level;;Determine the depth of tissue damage;;Measure the size of the burned area	Burn degree (superficial, partial, full thickness) is based on how deep the damage goes. Size is used for fluid calculation.	درجة الحرق: حسب عمق التلف.	ممرضة تقيّم مريض حروق. ما الخطوة الأساسية لتحديد درجة الحرق؟
+2292	D
+2293	D
+2299	D
+2302	M2	B	0	Feeding management for a newborn with tracheoesophageal fistula includes:	-	Oral feeding risks aspiration into the lungs, so the baby is NPO and fed by gastrostomy or IV until surgical repair.	ناسور المريء: لا أكل بالفم، تغذية بالأنبوب حتى الإصلاح.	إدارة تغذية المولود المصاب بناسور رغامي مريئي تشمل:
+2305	M1	D	0	A pregnant woman has umbilical cord prolapse. What is the appropriate position?	-	Trendelenburg (or knee-chest) uses gravity to shift the presenting part off the cord and restore fetal blood flow.	هبوط الحبل السري: ترندلنبرغ.	امرأة حامل عندها هبوط الحبل السري. ما الوضعية المناسبة؟
+2307	M1	B	0	A new mother with active pulmonary TB, now on effective treatment, asks about breastfeeding. What should the nurse tell her?	-	TB is not passed through breast milk. Once on effective therapy, she can breastfeed while wearing a mask to reduce airborne spread.	السل والرضاعة: ترضع وهي لابسة كمام.	أم جديدة مصابة بالسل الرئوي النشط وتاخذ علاج فعّال، تسأل عن الرضاعة. وش تقول لها الممرضة؟
+2323	A2	B	0	A patient with folic acid deficiency asks about diet. Which food should be increased?	Processed foods;;Leafy green vegetables;;Alcohol;;Tea with meals	Leafy greens, legumes, and fortified grains are rich in folate. Alcohol lowers folate absorption.	نقص الفوليك: خضار ورقية.	مريض عنده نقص حمض الفوليك يسأل عن الأكل. أي طعام يزيده؟
+2326	A0	B	0	Which intervention helps most to reduce TB transmission in the community?	Isolation only;;Medication compliance;;Hand hygiene;;Wearing gloves	Taking the full course of medication makes the patient non-infectious and prevents drug resistance.	الالتزام بالعلاج يقلل انتشار السل.	أي تدخل يساعد أكثر في تقليل انتقال السل في المجتمع؟
+2328	X
+2329	A0	A	0	Which immunizations are recommended for older adults?	Pneumococcal and influenza;;Meningococcal;;Staphylococcal;;Rotavirus	Older adults are advised to get yearly flu shots and pneumococcal vaccine because these infections are more severe in them.	المسنين: لقاح الإنفلونزا والرئوي.	وش التطعيمات الموصى بها لكبار السن؟
+2333	A0	C	1	According to Saudi MOH precautions for H5N1 (avian influenza), what should the nurse do?	Wash hands only before entering the room;;Be careful with the patient's belongings;;Wear gloves and gown (with N95 and eye protection);;No precautions are needed	H5N1 needs standard, contact, and airborne precautions: gown, gloves, N95, and eye protection.	إنفلونزا الطيور: رداء وقفاز وN95.	حسب احتياطات وزارة الصحة السعودية لإنفلونزا الطيور H5N1، وش تسوي الممرضة؟
+2340	D
+2342	D
+2345	D
+2349	A1	C	0	What is the best position for NGT insertion in a mechanically ventilated patient?	-	A ventilated patient cannot sit fully upright, so semi-Fowler's (head raised 30-45 degrees) is used to reduce aspiration.	مريض على التنفس: شبه فاولر لتركيب الأنبوب.	ما أفضل وضعية لتركيب أنبوب أنفي معدي لمريض على جهاز التنفس؟
+2353	A4	A	0	What is the best position for spinal anesthesia?	-	Side-lying with knees drawn to the chest (or sitting bent forward) opens the spaces between the vertebrae.	التخدير النصفي: على الجنب مع ثني الركب للصدر.	ما أفضل وضعية لإعطاء التخدير النصفي؟
+2359	D
+2366	D
+2369	D
+2371	D
+2373	D
+2376	D
+2380	D
+2387	D
+2391	M2	C	0	What is the most common type of tracheoesophageal fistula?	Type A (esophageal atresia without fistula);;Type B (atresia with proximal fistula);;Type C (atresia with distal fistula);;Type D (atresia with proximal and distal fistulas)	Type C, esophageal atresia with a distal fistula, makes up about 85% of cases.	الأكثر شيوعًا: النوع C.	ما أكثر نوع شائع من الناسور الرغامي المريئي؟
+2393	D
+2401	D

@@ -1,0 +1,40 @@
+2164	F1	B	0	A small wound is 5 cm long with no bleeding. What should the nurse document?	-	Documentation must be accurate and objective, recording exactly what is seen: size and the absence of bleeding.	التوثيق: بالضبط اللي نشوفه (5 سم بدون نزيف).	جرح صغير طوله 5 سم وما فيه نزيف. وش توثق الممرضة؟
+2165	D
+2167	D
+2168	D
+2170	F2	A	0	Which procedure requires sterile gloves?	Vaginal examination during labor;;Oral assessment;;Bathing;;Taking vital signs	Examining the vagina during labor enters a body cavity near ruptured membranes, so sterile gloves are used to prevent infection.	الفحص المهبلي أثناء الولادة: قفاز معقم.	أي إجراء يحتاج قفازات معقمة؟
+2172	X
+2173	X
+2174	X
+2175	X
+2176	X
+2177	X
+2178	X
+2179	X
+2181	X
+2182	X
+2183	X
+2184	X
+2185	X
+2186	X
+2187	X
+2188	X
+2189	X
+2190	X
+2192	D
+2193	F2	A	0	A patient is suspected of having TB. What is the highest priority nursing action?	Isolate the patient in a private negative-pressure room;;Take a nasal swab;;Insert an NG tube;;Wait for test results before any precautions	Suspected TB is treated as infectious until proven otherwise, so airborne isolation comes first to protect others.	اشتباه سل: عزل في غرفة ضغط سلبي أول شي.	مريض مشتبه بإصابته بالسل. ما الإجراء التمريضي ذو الأولوية القصوى؟
+2196	F2	A	0	How is TB transmitted?	-	TB spreads through tiny airborne droplet nuclei released when an infected person coughs, sneezes, or talks.	السل ينتقل عن طريق الهواء.	كيف ينتقل مرض السل؟
+2198	D
+2201	F2	B	0	How long does it take to read a tuberculin skin test result?	-	The Mantoux test is read 48-72 hours after injection by measuring the induration.	اختبار السل يُقرأ بعد 48-72 ساعة.	كم يستغرق ظهور نتيجة اختبار السل الجلدي؟
+2203	F2	A	0	By which route is TB mainly transmitted?	Airborne (droplet nuclei);;Exposure to the mouth;;Physical contact;;Fecal-oral	TB is spread by inhaling airborne particles from an infected person's cough or sneeze.	السل: عن طريق الهواء.	ما الطريق الرئيسي لانتقال السل؟
+2206	A2	B	0	A patient develops muscle spasms and jaw stiffness after a wound infection. What is this condition?	Meningitis;;Tetanus (lockjaw);;Botulism;;Epilepsy	Tetanus toxin from Clostridium tetani causes muscle rigidity, painful spasms, and jaw lock (trismus).	تشنج وتيبس الفك بعد جرح = الكزاز.	مريض صار عنده تشنجات عضلية وتيبس في الفك بعد التهاب جرح. وش اسم الحالة؟
+2218	M4	B	0	What diet is best after tonsillectomy?	-	Soft, pureed foods and cool liquids are easy to swallow and do not scratch the healing throat.	بعد اللوزتين: أكل طري وسوائل.	وش النظام الغذائي المناسب بعد استئصال اللوزتين؟
+2220	F6	A	1	The doctor allows a wife to stay with her husband during CPR. What should the nurse tell her?	Stand in a set place out of the team's way, and a staff member will stay with you;;Do not cry or move at all;;Let's discuss the DNR order now;;You must leave the room	Family presence is allowed with a staff member supporting them, while they stay clear so the team can work.	وجود الأهل: تقف بمكان محدد مع مرافق.	الطبيب سمح للزوجة تكون مع زوجها أثناء الإنعاش. وش تقول لها الممرضة؟
+2221	F6	A	0	A doctor is examining a patient who is uncomfortable and exposed. What should the nurse do?	Cover the areas not being examined;;Stop the assessment and write a report;;Ignore the patient;;Rush to finish the assessment	Keeping unexamined areas covered protects the patient's privacy and dignity while the exam continues.	الخصوصية: نغطي الأجزاء اللي ما تنفحص.	الطبيب يفحص المريض وهو منزعج ومكشوف. وش تسوي الممرضة؟
+2225	F1	B	0	What is the most critical principle of documentation in the medical record?	-	Every entry must be signed and dated (and timed) so it is accountable and legally valid.	التوثيق: نوقع ونكتب التاريخ لكل إدخال.	ما أهم مبدأ في التوثيق بالسجل الطبي؟
+2230	F2	B	1	What is the most serious complication related to inserting a central line for TPN?	-	Pneumothorax can occur during subclavian insertion and is life-threatening. Infection is the most common complication later.	تركيب قسطرة TPN: أخطر مضاعفة استرواح صدري.	ما أخطر مضاعفة مرتبطة بتركيب القسطرة المركزية للتغذية الوريدية؟
+2233	A2	B	0	A 65-year-old woman has bright red blood in the stool, loss of appetite, fullness, fatigue, and a 5 kg weight loss. Her fecal occult blood test is positive. Which test is most appropriate next?	Barium enema;;Colonoscopy;;Upper endoscopy;;CT scan	Bright red blood points to the lower GI tract, and colonoscopy lets the doctor see and biopsy the whole colon.	دم أحمر بالبراز: منظار القولون.	امرأة عمرها 65 عندها دم أحمر بالبراز، وفقدان شهية، وإحساس بامتلاء، وتعب، ونزل وزنها 5 كيلو. فحص الدم الخفي إيجابي. أي فحص أنسب بعدها؟
+2235	A4	A	0	A 50-year-old woman after left pneumonectomy has bright red blood on her dressing. Which additional signs indicate an immediate problem?	-	Restlessness, hypotension, and tachycardia are signs of hemorrhage and shock.	نزيف + قلق وهبوط ضغط وتسرع نبض = صدمة.	امرأة عمرها 50 بعد استئصال الرئة اليسرى، فيه دم أحمر على الضماد. أي علامات إضافية تدل على مشكلة فورية؟
+2236	A4	D	0	A 78-year-old woman in skin traction for a hip fracture is on anticoagulants and compression stockings to prevent DVT. Which additional intervention is most appropriate?	-	Checking the calves for tenderness, warmth, and swelling detects DVT early despite prevention.	نفحص الساق للألم والحرارة (جلطة).	امرأة عمرها 78 على شد جلدي لكسر الورك، تاخذ مضاد تخثر وجوارب ضاغطة لمنع الجلطة. أي تدخل إضافي أنسب؟
+2237	L3	A	0	A nurse uses morning safety rounds to compare postoperative fall incidents. In PICOT, what does the "I" represent?	-	"I" is the intervention being tested, here the morning safety rounds.	I في PICOT = التدخل (الجولات الصباحية).	الممرضة تسوي جولات صباحية للمقارنة في حوادث السقوط بعد العمليات. في PICOT، وش يمثل حرف I؟
+2239	A4	D	0	A nurse is planning care for a client after heart transplant. Which intervention has the highest priority?	Apply sequential compression devices;;Help the client change positions slowly;;Encourage coughing and deep breathing;;Use careful hand hygiene and aseptic technique to prevent infection	Transplant patients take immunosuppressants, so infection is a leading cause of death; strict asepsis is the priority.	زراعة القلب: منع العدوى أولوية (مثبطات المناعة).	ممرضة العناية المركزة تخطط رعاية مريض بعد زراعة قلب. أي تدخل له الأولوية القصوى؟
