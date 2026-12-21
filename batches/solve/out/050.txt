@@ -1,0 +1,40 @@
+7644	A1	D	0	How should the head be positioned when intracranial pressure is increased?	Keep the bed flat;;Raise the head of the bed to 90 degrees;;Turn the head to one side;;Raise the head of the bed to 30 degrees with the head midline	A 30-degree elevation with the neck straight helps venous drainage from the brain and lowers ICP.	ارتفاع ضغط الدماغ: نرفع الرأس 30 درجة.	لما يرتفع الضغط داخل الجمجمة، كيف نضع الرأس؟
+7648	D
+7651	D
+7655	X
+7656	A1	D	0	A triage nurse places a disaster tag on a client. Which action requires immediate intervention?	Documenting the tag number;;Providing accurate documentation;;Leaving the tag attached to the client;;A provider removes the tag	Triage tags must stay on the patient so everyone knows the priority; removing one causes confusion and delays.	بطاقة الفرز ما تنشال.	ممرضة الفرز حطت بطاقة كارثة على مريض. أي تصرف يحتاج تدخل فوري؟
+7657	A1	D	0	Which clinical manifestation most indicates sepsis?	Bradycardia;;Hypothermia only;;Decreased respiratory rate;;Tachycardia	Tachycardia, with fever and tachypnea, is a key sign of sepsis.	تعفن الدم: تسرع النبض.	أي علامة تدل أكثر على تعفن الدم؟
+7674	A2	A	0	Which is an example of a cause of metabolic alkalosis?	Vomiting;;Diarrhea;;Renal failure;;Diabetic ketoacidosis	Vomiting removes stomach acid, causing metabolic alkalosis. The others cause acidosis.	الترجيع = قلوية استقلابية.	أي مثال على سبب للقلوية الاستقلابية؟
+7675	A1	B	0	Which patient should the nurse see first?	BP 190/110;;A patient unresponsive to verbal stimuli;;A patient with frequent premature contractions;;A patient with mild pain	Unresponsiveness threatens the airway and suggests serious brain or circulatory compromise.	المريض اللي ما يستجيب أول.	أي مريض تشوفه الممرضة أول؟
+7686	A4	C	0	A 48 kg young patient has burns to the whole left arm (9% TBSA). Using the Parkland formula, what is the 24-hour fluid requirement?	-	4 mL x 48 kg x 9% = 1728 mL.	4 × 48 × 9 = 1728 مل.	مريض وزنه 48 كجم عنده حروق بالذراع اليسرى كاملة. كم السوائل بمعادلة باركلاند؟
+7699	X
+7700	D
+7703	X
+7704	F2	C	1	An anemic patient has a right arm fracture. The nurse's IV in the left forearm infiltrated. Where should she insert the new cannula?	-	A new IV goes above (proximal to) the infiltrated site in the same arm; the fractured arm and legs are avoided.	الكانيولا الجديدة: أعلى من مكان التسرب بنفس اليد.	مريض أنيميا عنده كسر باليد اليمين، وكانيولا الساعد الأيسر تسربت. وين تركب الجديدة؟
+7707	X
+7714	D
+7722	M2	C	0	A newborn has small white pinpoint spots on the nose from retained sebaceous secretions. What are they called?	Patent ductus;;Lanugo;;Milia (whiteheads);;Mongolian spots	Milia are tiny white papules from blocked sebaceous glands and disappear on their own.	نقاط بيضاء على الأنف = الدخينات (Milia).	مولود عنده نقاط بيضاء صغيرة على الأنف بسبب انسداد الغدد الدهنية. وش اسمها؟
+7724	A0	B	0	A person exposed to smallpox has no symptoms but is isolated for 12-14 days. What period is this?	-	The incubation period is the time from exposure to symptoms; quarantine covers it.	بدون أعراض بعد التعرض = فترة الحضانة.	شخص تعرض للجدري وما عنده أعراض لكن معزول 12-14 يوم. وش اسم الفترة؟
+7726	D
+7727	D
+7728	M3	C	0	What is a major complication of thalassemia major?	Opioid addiction;;Bleeding;;Heart failure;;Renal failure	Repeated transfusions cause iron overload, which damages the heart and leads to heart failure.	الثلاسيميا: فشل القلب من زيادة الحديد.	وش من مضاعفات الثلاسيميا الكبرى؟
+7733	A2	A	0	A patient with heart failure suddenly develops pulmonary edema. Which lung sound will be heard?	Rales (crackles);;Rhonchi;;Wheezing;;Stridor	Fluid in the alveoli produces crackles (rales).	وذمة الرئة: خرخرة (Rales).	مريض فشل قلب فجأة صار عنده وذمة. أي صوت رئة نسمع؟
+7734	D
+7736	F6	A	0	The doctor decides on a DNR, but the competent patient refuses it. What should the nurse do?	-	A competent patient's wishes about resuscitation are respected according to hospital policy.	المريض رفض عدم الإنعاش: نحترم رغبته.	الطبيب قرر عدم إنعاش المريض والمريض رافض. وش تسوي الممرضة؟
+7738	D
+7739	X
+7740	D
+7743	D
+7746	F5	D	0	Which thermometer is the fastest and most hygienic?	-	A tympanic thermometer reads in seconds and uses a disposable probe cover.	الأسرع: ميزان الأذن.	أي ميزان حرارة أسرع وأنظف؟
+7747	F2	C	0	A lethargic patient with difficulty walking, reduced capillary refill, and urinary incontinence is at risk for:	-	Immobility, poor perfusion, and moisture from incontinence together raise the risk of skin breakdown.	قلة حركة وسلس: خطر تقرحات الجلد.	مريض صعب عليه المشي وخامل، وفيه بطء امتلاء شعري وسلس بولي. معرض لأي خطر؟
+7753	D
+7756	D
+7757	X
+7758	M0	D	0	Which organism causes most cervical cancer?	Herpes simplex virus;;HIV;;Chlamydia;;Human papillomavirus (HPV)	Persistent infection with high-risk HPV types causes nearly all cervical cancers.	سرطان عنق الرحم: فيروس الورم الحليمي.	وش الميكروب المسبب لأغلب سرطانات عنق الرحم؟
+7760	D
+7761	D
+7763	X
+7765	D
+7767	D
+7770	D
+7772	X
