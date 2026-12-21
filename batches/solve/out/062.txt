@@ -1,0 +1,40 @@
+8843	X
+8847	F4	B	0	What is the primary action of low-dose aspirin for cardiovascular prevention?	-	Aspirin blocks platelet aggregation, reducing clot formation in the arteries.	الأسبرين: مضاد للصفائح.	وش التأثير الأساسي للأسبرين بجرعة منخفضة للوقاية القلبية؟
+8852	D
+8855	D
+8866	A2	B	0	A nurse notices redness around a new AV fistula. What is the first action?	-	Redness may signal infection, which can destroy the access, so the physician is notified promptly.	احمرار حول الناسور: نبلغ الطبيب.	ممرضة لاحظت احمرار حول ناسور شرياني وريدي جديد. وش أول إجراء؟
+8880	D
+8884	F6	A	0	Coworkers verbally spread false information about another nurse. How is this legally defined?	-	Spoken false statements that damage someone's reputation are slander; written ones are libel.	الكذب الشفهي = قذف (Slander).	ممرضات ينشرون كلام كذب عن زميلة شفهيًا. وش التعريف القانوني؟
+8885	D
+8886	L1	C	1	Two physicians argue loudly in the hallway about a patient's treatment plan. What is the nurse's best initial action?	-	Addressing the conflict directly and privately with those involved is the first step before escalating.	خلاف الأطباء: نكلم كل واحد على انفراد.	طبيبين يتجادلون بصوت عالي بالممر عن خطة علاج مريض. وش أفضل تصرف مبدئي للممرضة؟
+8889	F6	A	0	A nurse posts written false statements about a colleague in a WhatsApp group. How is this legally defined?	-	Written false statements that harm a reputation are libel.	الكذب المكتوب = تشهير (Libel).	ممرضة نشرت كلام كذب مكتوب عن زميلتها بقروب واتساب. وش التعريف القانوني؟
+8891	F2	A	0	At what angle is the needle inserted for allergy skin (intradermal) testing?	-	Intradermal injections use a 5-15 degree angle, almost parallel to the skin.	داخل الجلد: زاوية 5-15 درجة.	بأي زاوية تدخل الإبرة لاختبار الحساسية الجلدي؟
+8892	D
+8896	D
+8897	D
+8901	X
+8902	A2	B	0	A patient's serum sodium is 130 mEq/L. What is this?	-	Normal sodium is 135-145 mEq/L, so 130 is hyponatremia.	130 = نقص الصوديوم.	صوديوم المريض 130. وش الحالة؟
+8910	F6	B	0	A nurse smells alcohol on a colleague's breath during the shift. What should she do?	-	Impairment threatens patient safety, so it is reported to the supervisor right away.	ريحة كحول من زميلة: نبلغ المشرفة.	ممرضة شمت ريحة كحول من زميلتها أثناء الشفت. وش تسوي؟
+8912	D
+8921	F6	C	0	A nurse tells a patient's father, a hospital director elsewhere, that he should hire her. What is this?	-	Using the nurse-patient relationship for personal gain is unprofessional conduct.	استغلال العلاقة مع المريض = سلوك غير مهني.	ممرضة قالت لأبو المريض، وهو مدير مستشفى ثاني، يوظفها عنده. وش يعتبر هذا؟
+8922	F1	B	0	A nurse tells a patient, "You will feel better as soon as you wake up," to comfort him. What is this?	-	Promising an outcome she cannot guarantee is false reassurance.	وعد بنتيجة = طمأنة كاذبة.	ممرضة قالت لمريض "بتحس أحسن أول ما تصحى" عشان تطمنه. وش هذا؟
+8923	F5	C	0	A nurse uses a cuff that is too small for the patient's arm. What reading is likely?	-	A small cuff needs more pressure to compress the artery, giving a falsely high reading.	كفة صغيرة = قراءة عالية كاذبة.	ممرضة استخدمت كفة ضغط صغيرة على يد المريض. وش القراءة المتوقعة؟
+8930	X
+8935	L3	B	0	Which book should a student study to learn the mechanisms of disease?	-	Pathophysiology explains how diseases develop and alter body functions.	آلية الأمراض: علم الفيزيولوجيا المرضية.	طالبة تبي تدرس آلية حدوث الأمراض. أي كتاب تقترح المدربة؟
+8937	L3	C	0	A student copies a paragraph from an article without citation. What is this?	-	Using others' words without credit is plagiarism.	النقل بدون توثيق = سرقة أدبية.	طالبة نقلت فقرة من مقال بدون ما توثق المصدر. وش يسمى؟
+8943	F1	B	0	A participant in a group session stays silent. What is the best nursing action?	-	Gently inviting and encouraging participation helps the person feel included without pressure.	المشارك الساكت: نشجعه بلطف.	مشارك بجلسة جماعية ساكت طول الوقت. وش أفضل تصرف؟
+8944	A2	B	0	Which finding is expected in Cushing's syndrome?	-	Excess cortisol redistributes fat, causing moon face, buffalo hump, and truncal obesity.	كوشينغ: وجه قمري وسمنة بالجذع.	أي علامة متوقعة بمتلازمة كوشينغ؟
+8956	A2	C	0	How does cranberry juice help prevent UTIs?	-	Cranberry compounds stop bacteria such as E. coli from sticking to the bladder wall.	التوت البري يمنع البكتيريا تلتصق.	كيف يساعد عصير التوت البري بمنع التهاب المسالك؟
+8960	F6	B	1	A patient asks the nurse about a colleague's qualifications. What should the nurse do?	-	Colleagues' personal details are not shared; the patient can ask the colleague directly.	مؤهلات الزميلة: يسألها مباشرة.	مريض يسأل الممرضة عن مؤهلات زميلتها. وش تسوي؟
+8965	F4	A	0	A patient asks why sublingual nitroglycerin is not swallowed. What is the correct explanation?	-	Swallowed nitroglycerin is mostly destroyed by first-pass liver metabolism before it can act.	لو انبلع يتكسر قبل ما يشتغل.	مريض يسأل ليش النيتروجلسرين تحت اللسان ما ينبلع. وش الشرح الصحيح؟
+8970	A3	B	0	A patient breaks dishes when upset. What type of expression is this?	Verbal expression;;Non-verbal expression;;Emotional regulation;;Cognitive processing	Expressing feelings through actions rather than words is non-verbal expression.	تكسير الصحون = تعبير غير لفظي.	مريض يكسر الصحون لما يتضايق. وش نوع التعبير؟
+8977	A1	A	0	A person collapses in the cafeteria and appears to have choked. What should the nurse do first?	Call for help;;Begin chest compressions;;Check for a pulse;;Give back blows	For an unresponsive person, the nurse first calls for help, then starts CPR and checks the mouth for the object.	انهار: نطلب المساعدة أول.	شخص طاح بالكافتيريا وشكله مختنق. وش أول شي تسويه الممرضة؟
+8983	A2	A	0	A patient has difficulty breathing when lying down. What is this called?	-	Orthopnea is shortness of breath when lying flat, typical of heart failure.	ضيق النفس عند الاستلقاء = Orthopnea.	مريض عنده صعوبة تنفس لما يستلقي. وش اسمها؟
+8999	D
+9006	D
+9007	D
+9016	D
+9023	A2	D	0	Which classic symptom is expected in diabetes mellitus?	Decreased appetite;;Weight gain;;Bradycardia;;Excessive thirst	High glucose causes osmotic diuresis, so patients have polyuria and polydipsia (thirst).	السكري: عطش شديد.	وش العرض الكلاسيكي لمرض السكري؟
+9034	D
+9039	D
+9040	D

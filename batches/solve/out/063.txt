@@ -1,0 +1,40 @@
+9042	D
+9049	A3	B	0	A patient feels the medical team lacks empathy for his suffering. What is the best response?	-	Acknowledging his feelings and inviting him to share more shows empathy and opens communication.	نعترف بمشاعره ونخليه يحكي أكثر.	مريض يحس إن الفريق الطبي ما يتعاطف مع معاناته. وش أفضل رد؟
+9054	A2	B	0	A patient is found unconscious with fruity (acetone) breath and an unknown history. What does the nurse suspect?	-	Fruity breath comes from ketones, typical of diabetic ketoacidosis.	ريحة فواكه = حماض كيتوني.	مريض لقوه فاقد الوعي وريحة نفسه زي الفواكه. وش تشتبه الممرضة؟
+9058	D
+9060	A2	B	1	A patient had a right-sided stroke with left-side neglect. Where should the nurse place objects at first?	-	Placing items on the unaffected (right) side lets the patient see and reach them; scanning toward the left is taught over time.	جلطة يمين: نحط الأغراض على الجهة السليمة (اليمين).	مريض عنده جلطة بالجهة اليمنى من الدماغ وإهمال للجهة اليسار. وين نحط أغراضه بالبداية؟
+9066	A2	A	0	A patient has DVT with severe leg pain. Which intervention helps relieve discomfort?	-	Elevating the leg reduces swelling and pain; massage is avoided because it may dislodge the clot.	الجلطة: رفع الرجل.	مريض عنده جلطة وريدية وألم شديد بالرجل. أي تدخل يخفف الألم؟
+9069	X
+9076	D
+9098	D
+9099	D
+9104	X
+9108	D
+9114	A2	C	1	A patient has bright red blood in the urine. Where is the problem most likely?	-	Bright red blood usually comes from the lower urinary tract, like the bladder; dark, smoky urine suggests kidney bleeding.	دم أحمر فاتح: غالبًا من المثانة.	مريض عنده دم أحمر فاتح بالبول. وين المشكلة غالبًا؟
+9122	F2	A	0	A patient has diarrhea, poor appetite, and GI upset. What is he at risk for?	-	Fluid lost in diarrhea, with poor intake, leads to dehydration.	الإسهال: خطر الجفاف.	مريض عنده إسهال وضعف شهية واضطراب معدة. معرض لأي خطر؟
+9136	A2	B	1	A patient has eye pain with yellow-green discharge. What should be advised?	-	Purulent discharge suggests bacterial conjunctivitis, treated with antibiotic eye drops as prescribed.	إفراز أخضر مصفر: قطرة مضاد حيوي.	مريض عنده ألم بالعين مع إفراز أصفر مخضر. وش ننصحه؟
+9150	X
+9153	A2	C	1	What usually causes acute paronychia (inflammation around the nail)?	-	Acute paronychia is usually a bacterial infection, often Staphylococcus; chronic cases may be fungal.	التهاب حول الظفر: بكتيري غالبًا.	وش سبب التهاب الجلد حول الظفر الحاد عادة؟
+9164	D
+9185	D
+9205	X
+9208	F6	D	1	A patient injured in a car accident keeps asking about his wife, who died, and he has not been told. What is the most appropriate nursing response?	-	The nurse avoids lying and arranges for the physician (with family) to break the news properly and supportively.	ما نكذب، والطبيب يبلغه بالخبر.	مريض بحادث يسأل عن زوجته اللي توفت بنفس الحادث وما أحد قاله. وش أنسب رد؟
+9216	A2	B	0	A patient is admitted in Addisonian crisis. What is the priority?	-	Adrenal crisis causes shock; rapid IV fluids and IV hydrocortisone are lifesaving.	أزمة أديسون: سوائل سريعة وهيدروكورتيزون.	مريض دخل بأزمة أديسون. وش الأولوية؟
+9226	D
+9227	D
+9231	D
+9232	D
+9250	A2	B	0	Which lab finding is expected in chronic renal failure?	-	Failing kidneys cannot clear waste, so serum creatinine rises.	الفشل الكلوي المزمن: كرياتينين مرتفع.	أي نتيجة تحليل متوقعة بالفشل الكلوي المزمن؟
+9258	A2	D	0	Which treatments may be included for kidney stones?	-	Stones are managed with pain control, increased fluids, and lithotripsy when needed.	حصوات الكلى: كل المذكور.	أي خيارات علاج ممكن تكون بخطة مريض حصوات الكلى؟
+9270	D
+9271	A1	C	0	Tension pneumothorax is air accumulation in which space?	-	Air trapped in the pleural cavity builds pressure that collapses the lung and shifts the trachea.	استرواح ضاغط: هواء بالتجويف الجنبي.	الاسترواح الصدري الضاغط هو تجمع هواء وين؟
+9283	F4	B	0	A patient is on long-term corticosteroids. Which signs should the nurse assess for?	-	Long-term steroids cause Cushing-like features: moon face, central obesity, striae, and high glucose.	الكورتيزون الطويل: أعراض كوشينغ.	مريض على كورتيزون لفترة طويلة. وش العلامات اللي تقيّمها الممرضة؟
+9284	F4	A	0	600 mL NS is ordered over 10 hours with a 20 gtt/mL set, and the IV is running at 15 gtt/min. What should the nurse do?	-	The correct rate is (600 x 20) / 600 = 20 gtt/min, so the drip is adjusted.	المطلوب 20 نقطة: نعدل السرعة.	مريض عليه 600 مل خلال 10 ساعات ومعامل التنقيط 20، والمحلول ماشي 15 نقطة. وش تسوي؟
+9291	F4	B	0	What class of drug is diclofenac?	-	Diclofenac is a non-steroidal anti-inflammatory drug (NSAID).	الديكلوفيناك: مسكن مضاد للالتهاب.	الديكلوفيناك من أي فئة أدوية؟
+9299	D
+9310	A2	B	0	A patient with an implanted pacemaker is scheduled for MRI. What is the nurse's priority?	-	Most pacemakers are not MRI-safe, so the provider is notified before the scan.	منظم القلب والرنين: نبلغ الطبيب.	مريض عنده منظم ضربات وعليه موعد رنين. وش أولوية الممرضة؟
+9312	X
+9313	A3	A	1	A patient shouts aggressively at the nurse because he has not received his dinner. What is the most appropriate response?	-	A calm tone that addresses his need helps de-escalate anger while keeping a safe distance.	مريض معصب: نهديه ونحل مشكلته.	مريض يصرخ على الممرضة لأنه ما جاه عشاه وواقف قريب منها بعدوانية. وش أنسب رد؟
+9327	D
+9334	L4	A	0	A patient needs admission but specific equipment is unavailable. What is the best action to meet his needs?	-	Borrowing equipment from another unit meets the need now without delaying care.	نستعير الجهاز من قسم ثاني.	مريض يحتاج دخول لكن جهاز معين غير متوفر. وش أنسب تصرف؟
+9339	A3	B	0	A patient on antipsychotics develops muscle rigidity. What is this most likely?	-	Dopamine blockade causes extrapyramidal effects such as drug-induced parkinsonism with rigidity.	تيبس مع مضادات الذهان = باركنسونية دوائية.	مريض على مضادات ذهان صار عنده تيبس بالعضلات. وش الأرجح؟
