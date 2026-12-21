@@ -1,0 +1,40 @@
+4359	D
+4361	D
+4373	F4	A	0	An elderly patient accidentally took a whole bottle of warfarin. What is the nurse's priority action?	-	Vitamin K is the antidote that reverses warfarin and lowers the risk of serious bleeding.	تسمم الوارفارين: فيتامين K.	مريض مسن بلع علبة وارفارين كاملة بالغلط. وش الإجراء الأولوي؟
+4383	F6	B	1	An end-stage cancer patient refuses chemotherapy, saying, "It's useless now." What is the nurse's best action?	Let him leave and come back any time;;Discuss the benefits and risks so his refusal is informed;;Call security to keep him for treatment;;Give the dose anyway	The nurse makes sure the refusal is informed by explaining benefits and risks, then respects his decision.	الرفض: نتأكد إنه قرار مبني على معلومات ونحترمه.	مريض سرطان بمرحلة نهائية رفض جرعة الكيماوي وقال "ما له فايدة". وش أفضل تصرف؟
+4390	F7	A	0	Which medication category contributes most to fall risk in older adults?	-	Sedatives and hypnotics cause drowsiness, dizziness, and poor balance, which greatly increase falls.	المهدئات والمنومات تزيد السقوط.	أي فئة أدوية تزيد خطر السقوط عند كبار السن أكثر؟
+4403	L2	A	0	A bar chart shows medication errors by type. What is the first step in improving care?	-	The type with the most errors is identified first so improvement efforts target the biggest problem.	أول خطوة: نحدد الخطأ الأعلى.	رسم بياني يوضح أخطاء الأدوية حسب النوع. وش أول خطوة للتحسين؟
+4407	F4	B	0	Before giving medication through an NGT, what must the nurse first verify?	-	Confirming tube position ensures the drug goes into the stomach, not the lungs.	قبل الدواء بالأنبوب: نتأكد من مكانه.	قبل إعطاء دواء بالأنبوب الأنفي المعدي، وش لازم تتأكد منه الممرضة أول؟
+4421	F4	C	0	What is the best time to give a daily dose of prednisone?	-	Early morning dosing mimics the natural cortisol peak and reduces adrenal suppression and insomnia.	البريدنيزون: الصبح بدري.	متى أفضل وقت لإعطاء جرعة البريدنيزون اليومية؟
+4422	F4	A	0	What does a black box warning on a medication mean?	-	It is the strongest FDA warning, alerting to serious or life-threatening adverse reactions.	الصندوق الأسود: تحذير من أعراض خطيرة.	وش معنى تحذير الصندوق الأسود على الدواء؟
+4423	D
+4424	D
+4426	F4	A	0	A medication is ordered at 0.1 mg/kg for a 20 kg patient. Stock is 10 mg/mL. How many mL?	0.2 mL;;2 mL;;20 mL;;0.02 mL	0.1 x 20 = 2 mg; 2 / 10 = 0.2 mL.	0.1 × 20 = 2 ملغ ÷ 10 = 0.2 مل.	دواء 0.1 ملغ/كجم لمريض وزنه 20 كجم، والتركيز 10 ملغ/مل. كم مل؟
+4432	D
+4433	X
+4448	D
+4453	M3	C	0	The nurse is about to give digoxin to a child. Which heart rate requires holding the dose?	-	In children, digoxin is usually held below about 70 bpm (infants below 90-110). A rate of 60 is too low.	طفل نبضه 60: نوقف الديجوكسين.	ممرضة بتعطي طفل ديجوكسين. أي نبض يستدعي إيقاف الجرعة؟
+4459	F4	A	0	The order is 1 g BID, and tablets are 500 mg. How many tablets per dose?	2;;3;;4;;1	1 g = 1000 mg; 1000 / 500 = 2 tablets each dose.	1000 ÷ 500 = 2 حبة.	الطلب 1 جرام مرتين باليوم والحبة 500 ملغ. كم حبة بالجرعة؟
+4462	D
+4464	D
+4469	F4	B	0	A patient with atrial fibrillation has an order for 0.25 mg of drug X. Tablets are 0.125 mg. Which dose is correct?	-	0.25 / 0.125 = 2 tablets per dose.	0.25 ÷ 0.125 = حبتين.	مريض رجفان أذيني عليه 0.25 ملغ من دواء X والحبة 0.125. أي جرعة صحيحة؟
+4470	F4	B	0	The order is 1 g, and each vial contains 500 mg. How many vials?	-	1 g = 1000 mg; 1000 / 500 = 2 vials.	1000 ÷ 500 = فيالين.	الطلب 1 جرام والفيال 500 ملغ. كم فيال؟
+4473	D
+4476	X
+4478	X
+4479	D
+4480	X
+4501	D
+4503	X
+4515	X
+4516	D
+4517	F4	A	0	The order is a 250 mg suppository every 6 hours. Available suppositories are 125 mg. How many suppositories in 24 hours?	-	Each dose needs 2 suppositories; every 6 hours = 4 doses; 4 x 2 = 8.	2 × 4 جرعات = 8.	طلب لبوس 250 ملغ كل 6 ساعات، والمتوفر 125 ملغ. كم لبوس في 24 ساعة؟
+4523	A2	A	0	How should the nurse administer insulin?	-	Insulin is given subcutaneously with rotation of sites to prevent lipohypertrophy. Massaging changes absorption.	الإنسولين: تحت الجلد مع تغيير المكان.	كيف تعطي الممرضة الإنسولين؟
+4527	X
+4530	D
+4535	X
+4541	F7	B	0	A nurse discovers a missed medication dose. What is the appropriate action?	-	The physician decides how to manage the missed dose, and the incident is documented. Doses are never doubled on one's own.	جرعة فايتة: نبلغ الطبيب ونوثق.	ممرضة اكتشفت جرعة دواء فايتة. وش الإجراء المناسب؟
+4544	F6	D	0	A patient refuses a prescribed medication. What should the nurse do?	-	The patient has the right to refuse; the nurse explores the reason, documents the refusal, and reports it to the doctor.	رفض الدواء: نبلغ الطبيب ونوثق.	مريض رفض ياخذ دواء موصوف. وش تسوي الممرضة؟
+4546	X
+4552	F7	B	0	Two days after admission, a nurse notices an omitted order for heparin 5000 units SC every 8 hours. Which statement describes appropriate follow-up?	-	The physician is told so the omission can be managed, and a variance (incident) report is completed.	أمر فايت: نبلغ الطبيب ونكتب تقرير.	بعد يومين من الدخول، ممرضة لاحظت إن أمر هيبارين ما تنفذ. أي عبارة تصف المتابعة الصحيحة؟
+4555	X

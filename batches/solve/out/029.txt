@@ -1,0 +1,40 @@
+4558	D
+4560	A2	B	0	A newly diagnosed diabetic takes his medication, exercises, and eats three meals a day, each followed by a sugar-sweetened dessert. His HbA1c is 6.9%. Which teaching takes priority?	Glucose monitoring;;Dietary requirements;;Exercise regimen;;Medication	He follows medication and exercise plans, but daily sugary desserts raise his glucose, so diet teaching is the priority.	حلويات كل يوم: نركز على التثقيف الغذائي.	مريض سكري جديد ملتزم بالأدوية والرياضة، لكن ياكل حلى بالسكر بعد كل وجبة. أي تثقيف أولوية؟
+4561	X
+4562	X
+4564	M1	B	0	Magnesium sulfate is prescribed for a woman with preeclampsia. What is its primary purpose?	-	Magnesium sulfate prevents eclamptic seizures. It is not used mainly to lower blood pressure.	المغنيسيوم: يمنع التشنجات.	سلفات المغنيسيوم انوصف لحامل عندها تسمم حمل. وش الهدف الأساسي منه؟
+4566	M1	A	1	When should a magnesium sulfate infusion be stopped?	-	A respiratory rate below 12 is a key sign of toxicity requiring the infusion to be stopped. Loss of reflexes and low urine output are also warnings.	نوقف المغنيسيوم إذا صار هبوط تنفس.	متى نوقف تسريب سلفات المغنيسيوم؟
+4568	X
+4569	F4	A	0	The order is heparin 1,000 units. Stock is 5,000 units in 5 mL. How many mL?	-	5,000 units / 5 mL = 1,000 units per mL, so 1 mL is given.	1000 وحدة = 1 مل.	الطلب هيبارين 1000 وحدة، والمتوفر 5000 وحدة في 5 مل. كم مل؟
+4570	D
+4571	D
+4573	F4	D	0	The drop factor of the IV tubing is changed from 20 to 30 gtt/mL. What should the nurse do?	Increase the rate without calculating;;Decrease the rate without calculating;;Keep the old drop rate;;Recalculate the infusion rate	The drops per minute depend on the drop factor, so a new tubing set needs a new calculation.	تغير معامل التنقيط: نعيد الحساب.	معامل التنقيط تغير من 20 إلى 30. وش تسوي الممرضة؟
+4574	D
+4575	F4	A	0	A patient on quinidine has dizziness, tinnitus, and blurred vision. What adverse effect do these show?	-	Cinchonism is quinidine toxicity, with tinnitus, headache, dizziness, and blurred vision.	كينيدين + طنين ودوخة = Cinchonism.	مريض على كينيدين صار عنده دوخة وطنين وزغللة. وش هذا العرض؟
+4577	F4	C	0	What is the main purpose of ondansetron (Zofran) after surgery?	-	Ondansetron blocks serotonin receptors to prevent and treat nausea and vomiting.	الأوندانسيترون: للغثيان والترجيع.	وش الهدف الأساسي من الأوندانسيترون بعد العملية؟
+4581	D
+4582	D
+4583	X
+4584	X
+4587	X
+4591	D
+4594	D
+4605	D
+4607	F4	C	0	After IV morphine, the client becomes drowsy with a respiratory rate of 8. What should the nurse do?	-	Naloxone reverses opioid respiratory depression; breathing is reassessed often because it wears off before morphine.	تنفس 8 بعد المورفين: نالوكسون.	بعد المورفين بالوريد صار المريض نعسان وتنفسه 8. وش تسوي الممرضة؟
+4609	F4	B	0	A drug is mixed as 500 mg in 250 mL D5NS. The dose is changed to 20 mg/hr. How many mL/hr?	-	500 / 250 = 2 mg per mL; 20 / 2 = 10 mL/hr.	2 ملغ/مل → 20 ملغ = 10 مل/ساعة.	دواء 500 ملغ مخفف في 250 مل، والجرعة تغيرت لـ20 ملغ/ساعة. كم مل/ساعة؟
+4610	D
+4613	D
+4614	F4	B	0	Which route of nitroglycerin gives a rapid effect?	Oral tablet swallowed;;Buccal (or sublingual);;IV push;;Subcutaneous	Buccal and sublingual nitroglycerin absorb through the mouth lining straight into the blood and act within minutes.	النيتروجلسرين السريع: تحت اللسان أو بين الخد واللثة.	أي طريقة لإعطاء النيتروجلسرين تعطي مفعول سريع؟
+4617	F4	A	0	Before giving digoxin, the nurse checks the apical pulse. At which rate should she withhold it and notify the doctor?	Heart rate 57;;Heart rate 120;;Heart rate 87;;Heart rate 75	Digoxin is held when the adult apical pulse is below 60.	أقل من 60 نوقف الديجوكسين.	قبل الديجوكسين الممرضة قاست النبض. عند أي رقم توقف الدواء وتبلغ الطبيب؟
+4618	D
+4619	D
+4622	F4	A	1	In an emergency, the doctor gives a verbal medication order. What should the nurse do?	-	The nurse writes the order down, reads it back to confirm, then gives it; the doctor signs it later.	الأمر الشفهي: نكتب ونعيد القراءة ثم نعطي.	في حالة طارئة الطبيب أعطى أمر دواء شفهي. وش تسوي الممرضة؟
+4623	D
+4626	D
+4627	F2	A	0	A nurse cares for a client with wound drainage. Before caring for another patient, what must she do?	-	Removing gloves and performing hand hygiene stops germs from being carried to the next patient.	بين المرضى: نشيل القفاز ونغسل اليدين.	ممرضة ترعى مريض عنده إفرازات جرح. قبل ما تروح لمريض ثاني وش لازم تسوي؟
+4633	M1	A	0	Which medication treats uterine subinvolution?	Methylergonovine (Methergine);;Oxytocin infusion only;;Tramadol IV;;Magnesium sulfate	Methergine causes sustained uterine contractions, helping the uterus contract and return to normal size.	بطء رجوع الرحم: ميثرجين.	أي دواء يعالج بطء رجوع الرحم لحجمه الطبيعي؟
+4634	F7	B	0	Which situation requires an occurrence variance report (OVR)?	-	A medication error such as a wrong dose is an incident that must be reported.	جرعة غلط = تقرير حادثة.	أي موقف يحتاج تقرير حادثة (OVR)؟
+4636	A2	A	0	An older adult on several medications reports dizziness when standing. What is this?	-	A drop in blood pressure on standing is orthostatic hypotension, common with polypharmacy in older adults.	دوخة عند الوقوف = هبوط ضغط انتصابي.	مريض مسن ياخذ أدوية كثير يدوخ لما يوقف. وش هذا؟
+4641	X
+4642	D
+4644	L3	C	0	Participants are randomly assigned to a drug or placebo group. What type of study is this?	-	Random assignment to an intervention or control group defines an experimental study (randomized controlled trial).	التوزيع العشوائي = دراسة تجريبية.	المشاركين انوزعوا عشوائيًا على دواء أو دواء وهمي. وش نوع الدراسة؟
