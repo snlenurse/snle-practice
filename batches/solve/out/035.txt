@@ -1,0 +1,40 @@
+5310	F5	A	0	Which route should the nurse avoid when taking the temperature of a patient with cardiac disease?	-	Rectal thermometers can stimulate the vagus nerve and cause bradycardia, so this route is avoided in cardiac patients.	مرضى القلب: نتجنب الحرارة من الشرج.	أي طريقة لقياس الحرارة تتجنبها الممرضة عند مريض قلب؟
+5312	X
+5315	X
+5317	D
+5318	M2	B	0	What is the most important assessment after circumcision?	-	The penis is very vascular, so bleeding is the main early complication to watch for.	بعد الختان: مراقبة النزيف.	وش أهم تقييم بعد الختان؟
+5319	F2	B	0	Before giving an NGT feeding, how should the nurse verify placement at the bedside?	-	Aspirating gastric contents and checking pH (5 or less) supports stomach placement. Air bubbling and auscultation are unreliable; X-ray confirms first placement.	التأكد من الأنبوب: سحب المحتوى وفحص الحموضة.	قبل التغذية بالأنبوب، كيف تتأكد الممرضة من مكانه بجانب السرير؟
+5322	F5	B	0	Where should the pulse be checked in an unconscious adult?	-	The carotid pulse is the most reliable and accessible in an unconscious or arrested adult.	فاقد الوعي: النبض السباتي.	وين نفحص النبض عند شخص بالغ فاقد الوعي؟
+5323	D
+5327	D
+5329	F7	B	0	Which temperature is within the recommended range for storing vaccines?	3 °C;;5 °C;;9 °C;;12 °C	Vaccines are stored at 2-8 °C; 5 °C sits in the middle of that range.	اللقاحات بين 2 و8 درجات.	أي درجة حرارة ضمن المدى الموصى به لحفظ اللقاحات؟
+5331	F5	A	0	What does the nurse observe during inspection?	-	Inspection uses sight (and smell) to check things like symmetry, color, shape, and movement.	الفحص بالنظر: التماثل واللون.	وش تلاحظ الممرضة أثناء الفحص بالنظر؟
+5335	F5	B	0	How far should a rectal thermometer be inserted in an adult?	1 cm;;3.5 cm (1.5 inches);;7 cm;;10 cm	In adults the thermometer goes in about 2.5-3.5 cm; in infants only about 1.5-2.5 cm.	الحرارة الشرجية للبالغ: 3.5 سم.	كم عمق إدخال ميزان الحرارة الشرجي عند البالغ؟
+5336	M2	D	0	In what order should the nurse measure a newborn's vital signs?	-	Respirations and heart rate are counted first while the baby is quiet; temperature taking may disturb the baby.	المولود: تنفس ثم نبض ثم حرارة.	بأي ترتيب تقيس الممرضة العلامات الحيوية للمولود؟
+5341	F4	B	0	Which assessment is the priority before giving morphine?	-	Morphine can depress breathing, so the respiratory rate is checked before every dose.	قبل المورفين: معدل التنفس.	أي تقييم أولوية قبل إعطاء المورفين؟
+5344	D
+5345	A2	D	1	A client with Raynaud phenomenon asks how to prevent episodes. Which instruction should be included?	Take warm baths only;;Take aspirin;;Wear gloves only when handling cold objects;;Avoid cold temperatures	Cold triggers vasospasm, so avoiding cold exposure (dressing warmly, using gloves) is the key preventive measure. Smoking and stress are also avoided.	رينو: نتجنب البرد.	ممرضة تعلم مريض عنده ظاهرة رينو كيف يمنع النوبات. أي تعليمات لازم تكون فيها؟
+5350	D
+5351	D
+5352	D
+5353	M1	B	1	A post-cesarean patient has normal vital signs except an abnormal respiratory rate, with SpO2 96%. What should the nurse do?	-	Saturation is adequate, so encouraging deep breathing and coughing helps expand the lungs after abdominal surgery.	بعد القيصرية والتشبع طبيعي: تنفس عميق.	مريضة بعد قيصرية علاماتها طبيعية إلا التنفس، والتشبع 96%. وش تسوي الممرضة؟
+5355	D
+5357	A2	D	0	A 40-year-old non-diabetic man has painful, cold, pale-blue feet, weak pedal pulses, and small finger ulcers with yellow staining (smoker). Which additional symptom is most likely?	-	This picture suggests Buerger's disease (thromboangiitis obliterans) in smokers, which causes cold sensitivity in the fingers and toes.	برجر: حساسية الأصابع للبرد.	رجل عمره 40 بدون سكري عنده ألم بالقدمين، والأصابع باردة وشاحبة، والنبض ضعيف، وتقرحات بالأصابع وتصبغ أصفر. أي عرض إضافي متوقع؟
+5405	X
+5406	F5	A	0	A patient has bluish nails and lips (cyanosis). What should the nurse check first?	-	Cyanosis signals poor oxygenation, so breathing (rate, effort, and SpO2) is assessed first.	زرقة: نقيّم التنفس أول.	مريض عنده زرقة بالأظافر والشفايف. وش أول شي تقيّمه الممرضة؟
+5410	A2	C	0	A patient is receiving peritoneal dialysis. Which assessment is most specific to this treatment?	-	Cloudy returned dialysate is an early sign of peritonitis, the main complication of peritoneal dialysis.	الغسيل البريتوني: صفاء السائل الراجع.	مريض على غسيل كلوي بريتوني. أي تقييم خاص بهذا العلاج؟
+5411	F5	B	0	Which finding shows adequate oxygenation?	-	An SpO2 of 95% or above is normal in most patients.	تشبع 95% فأكثر = أكسجين كافي.	أي علامة تدل على أكسجين كافي؟
+5413	D
+5417	D
+5419	F5	A	0	What does auscultation involve?	-	Auscultation is listening to body sounds, usually with a stethoscope.	السماع: بالسماعة.	وش يعني الفحص بالسماع؟
+5422	M2	B	0	What is the safest way for a mother to measure her newborn's temperature at home?	-	An axillary reading with a digital thermometer is safe and accurate enough for newborns; rectal readings risk injury.	المولود بالبيت: تحت الإبط بميزان رقمي.	وش أكثر طريقة آمنة تقيس فيها الأم حرارة مولودها بالبيت؟
+5424	D
+5436	F2	B	1	A patient has a temperature of 37.6 °C and is due for discharge later today. What should the nurse do?	-	37.6 °C is not a fever; the nurse keeps monitoring and reports if it rises further.	37.6 مو حرارة: نستمر بالمراقبة.	مريض حرارته 37.6 وموعد خروجه آخر اليوم. وش تسوي الممرضة؟
+5442	F5	B	0	A patient has burns on both arms and the face. Where is the best place to check the pulse?	Radial pulse;;Carotid pulse;;Brachial pulse;;Temporal pulse	The arms and face are burned, so the carotid in the neck is the most accessible central pulse.	حروق اليدين: النبض السباتي.	مريض عنده حروق بالذراعين والوجه. وين أفضل مكان لقياس النبض؟
+5461	X
+5464	F6	D	0	A patient is found unconscious without a pulse, and there is no DNR order. What should the nurse do?	Do not resuscitate because of his condition;;Wait for physician orders;;Call the family first;;Start CPR and call a code	Without a DNR order, full resuscitation is started immediately.	ما فيه أمر عدم إنعاش: نبدأ CPR فورًا.	مريض فاقد الوعي وما فيه نبض، وما عنده أمر عدم إنعاش. وش تسوي الممرضة؟
+5466	A1	B	0	A patient is in ventricular tachycardia with a pulse and is unstable. What is the priority?	-	VT with a pulse and instability is treated with synchronized cardioversion. Pulseless VT needs CPR and defibrillation.	تسرع بطيني مع نبض: صدمة متزامنة.	مريض عنده تسرع بطيني مع نبض وغير مستقر. وش الأولوية؟
+5470	D
+5479	D
+5484	F2	D	0	During a blood transfusion, the patient's temperature rises from 36.8 °C to 38.3 °C. What should the nurse do?	-	Fever may signal a transfusion reaction, so the blood is stopped, the line kept open with saline, and the doctor notified.	حرارة أثناء نقل الدم: نوقف النقل.	أثناء نقل الدم ارتفعت حرارة المريض من 36.8 لـ38.3. وش تسوي الممرضة؟
+5490	D

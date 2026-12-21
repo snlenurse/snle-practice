@@ -20,15 +20,15 @@
 5267	A2	A	0	A woman has bloating, ascites, right upper quadrant tenderness, 3+ leg edema, and weight gain. What is the most likely problem?	-	Right-sided heart failure backs blood up into the liver, causing hepatic congestion, ascites, and leg edema.	استسقاء وألم الكبد ووذمة = احتقان الكبد.	امرأة عندها انتفاخ واستسقاء وألم بأعلى البطن اليمين ووذمة بالرجلين وزيادة وزن. وش المشكلة الأرجح؟
 5268	D
 5269	D
-5271	F5	A	0	A client's BP is 140/80 mmHg. What is the pulse pressure?	-	Pulse pressure = systolic - diastolic = 140 - 80 = 60 mmHg.	140 - 80 = 60.	ضغط المريض 140/80. كم ضغط النبض؟
+5271	F5	A	0	A client's BP is 140/80 mmHg. What is the pulse pressure?	-	Pulse pressure = systolic - diastolic = 140 - 80 = 60 mmHg.	ضغط النبض = 140 - 80 = 60.	ضغط المريض 140/80. كم ضغط النبض؟
 5272	F2	B	0	A patient with a UTI has a temperature of 39.7 °C, feels cold, and is shivering. What is the best action?	-	A light blanket eases chills without trapping heat; heavy covers raise the temperature further.	رجفة مع حرارة: بطانية خفيفة.	مريض التهاب بولي حرارته 39.7 ويحس ببرد ويرجف. وش أفضل تصرف؟
 5273	D
 5277	D
 5280	X
 5281	D
-5282	F5	A	0	A patient's BP is 120/60 mmHg. What is the pulse pressure?	-	Pulse pressure = 120 - 60 = 60 mmHg.	120 - 60 = 60.	ضغط المريض 120/60. كم ضغط النبض؟
+5282	F5	A	0	A patient's BP is 120/60 mmHg. What is the pulse pressure?	-	Pulse pressure = 120 - 60 = 60 mmHg.	ضغط النبض = 120 - 60 = 60.	ضغط المريض 120/60. كم ضغط النبض؟
 5285	M2	C	0	After assessing a newborn, the nurse teaches kangaroo care. Which finding shows it is needed?	Heart rate 150;;Respiration 55;;Temperature 34.5 °C;;Weight 3.5 kg	A temperature of 34.5 °C is hypothermia; skin-to-skin contact warms the baby. The other values are normal.	حرارة 34.5: نحتاج رعاية الكنغر.	بعد تقييم المولود الممرضة علمت الأهل رعاية الكنغر. أي علامة تدل إنه يحتاجها؟
-5286	A2	B	0	After cardiac catheterization, what should the nurse assess first?	-	Distal pulses and the puncture site are checked first to detect bleeding or a blocked artery.	بعد القسطرة: النبض الطرفي ومكان القسطرة.	بعد القسطرة القلبية وش أول شي تقيّمه الممرضة؟
+5286	A2	B	0	After cardiac catheterization, what should the nurse assess first?	Assess blood pressure only;;Assess distal pulses and the puncture site;;Elevate the head of the bed;;Encourage walking	Distal pulses and the puncture site are checked first to detect bleeding or a blocked artery.	بعد القسطرة: النبض الطرفي ومكان القسطرة.	بعد القسطرة القلبية وش أول شي تقيّمه الممرضة؟
 5288	D
 5292	D
 5293	X
