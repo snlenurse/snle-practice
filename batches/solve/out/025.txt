@@ -1,0 +1,40 @@
+3436	D
+3438	F4	C	0	The nurse notes a difference between the prescribed dose and the pharmacy label. What should she do?	-	Any discrepancy is clarified before giving the drug: hold it and contact the physician (and pharmacy).	تعارض بالجرعة: نوقف الدواء ونبلغ الطبيب.	الممرضة لاحظت اختلاف بين الجرعة الموصوفة وملصق الصيدلية. وش تسوي؟
+3439	A3	D	1	Which side effect is common with chlorpromazine?	-	Chlorpromazine has strong anticholinergic effects such as dry mouth, constipation, and blurred vision; sedation and weight gain also occur.	الكلوربرومازين: جفاف الفم.	أي عرض جانبي شائع مع الكلوربرومازين؟
+3440	F4	B	0	In a patient with liver cirrhosis, which pharmacokinetic process is most affected?	-	The liver is the main site of drug metabolism, so cirrhosis slows breakdown and drugs can build up.	تليف الكبد يأثر على استقلاب الأدوية.	مريض تليف كبد. أي مرحلة من حركية الدواء تتأثر أكثر؟
+3441	X
+3444	X
+3445	D
+3446	D
+3447	M4	C	0	A 10-year-old in a leg cast for a tibia fracture needs more and more pain medication, and the distal pulse is now absent. What is the most appropriate immediate action?	Evaluate the extremity again later;;Apply ice to the cast;;Notify the doctor immediately;;Assess for edema	Increasing pain and a lost pulse signal compartment syndrome, a surgical emergency, so the doctor is notified at once.	ألم متزايد وغياب النبض = متلازمة الحيز، نبلغ الطبيب فورًا.	ولد عمره 10 بجبس على رجله لكسر الساق، يحتاج مسكنات أكثر وأكثر، والنبض الطرفي غائب. ما الإجراء الفوري؟
+3448	D
+3462	D
+3463	D
+3474	D
+3489	A1	B	0	A cardiac ICU patient has elevated CVP and PAWP with crackles and shortness of breath. What is the most appropriate intervention?	Increase IV fluids;;Give IV furosemide 40 mg as ordered;;Flush with saline;;Place the patient flat	High filling pressures and crackles mean fluid overload; a diuretic removes the excess fluid.	ضغوط عالية وكراكلز: فوروسيمايد.	مريض بعناية القلب عنده CVP وPAWP مرتفعة مع كراكلز وضيق نفس. ما التدخل الأنسب؟
+3513	D
+3520	X
+3567	A2	A	0	A patient with DKA is prescribed insulin, but the potassium is 3.0 mEq/L. What should the nurse do first?	-	Insulin moves potassium into cells and can drop it to dangerous levels, so potassium is replaced before insulin is started.	الحماض مع بوتاسيوم منخفض: نعطي بوتاسيوم أول.	مريض حماض كيتوني عليه إنسولين، لكن البوتاسيوم 3.0. وش أول شي تسويه الممرضة؟
+3569	F1	B	0	A diabetic patient asks when insulin teaching will begin. The nurse says, "Let's discuss your current situation first, then we'll talk about insulin." What type of response is this?	-	The nurse keeps the conversation on the patient's present condition, a focusing technique, before moving on.	هذا رد تركيز على الحاضر.	مريض سكري يسأل متى يبدأ تعليم الإنسولين، والممرضة ترد: "خلنا نتكلم عن وضعك الحالي أول". وش نوع هذا الرد؟
+3573	F4	B	0	A diabetic patient uses herbal remedies. What should the nurse advise?	-	Some herbs change blood sugar or interact with drugs, so the provider must know about them. Insulin is never stopped.	الأعشاب: نبلغ الطبيب عنها.	مريض سكري يستخدم أعشاب. وش تنصحه الممرضة؟
+3575	A2	B	0	A diabetic factory worker took his insulin in the morning but skipped breakfast. What complication is most likely?	-	Insulin without food lowers glucose too much, causing hypoglycemia.	إنسولين بدون فطور = هبوط سكر.	مريض سكري يشتغل بمصنع أخذ الإنسولين الصبح وما فطر. وش المضاعفة الأرجح؟
+3577	D
+3581	D
+3601	D
+3625	D
+3626	D
+3631	M2	B	0	A newborn placed near a cold window loses heat by which mechanism?	Conduction;;Radiation;;Convection;;Evaporation	Radiation is heat loss to a cooler nearby surface that the baby is not touching, such as a window.	جنب شباك بارد = إشعاع.	مولود موضوع جنب شباك بارد يفقد حرارته بأي طريقة؟
+3648	D
+3657	D
+3664	F7	B	1	A nurse finds that a medication was documented as given, but it is still in the patient's drawer. What is the correct action?	-	This is a documentation and medication error, so the nurse reports it to the supervisor, assesses the patient, and follows the error policy.	موثق إنه انعطى وهو موجود: نبلغ المشرفة.	ممرضة لقت دواء موثق إنه انعطى، لكنه للحين بدرج المريض. وش التصرف الصحيح؟
+3667	D
+3671	D
+3672	D
+3684	F4	D	0	A nurse is about to give digoxin to a patient with abnormal potassium and low magnesium. What should she do?	Give the medication as ordered;;Withhold it without telling anyone;;Look up the normal values first;;Withhold the dose and notify the physician	Electrolyte imbalances, especially low magnesium, raise the risk of digoxin toxicity, so the dose is held and the physician informed.	اختلال الأملاح: نوقف الديجوكسين ونبلغ الطبيب.	ممرضة بتعطي ديجوكسين لمريض عنده بوتاسيوم غير طبيعي ومغنيسيوم منخفض. وش تسوي؟
+3686	D
+3687	F4	A	0	A nurse is giving IV potassium chloride. Which action is correct?	-	Potassium is always diluted and infused slowly with a pump. IV push can cause fatal cardiac arrest.	البوتاسيوم: مخفف وببطء بمضخة، أبدًا دفعة.	ممرضة بتعطي كلوريد البوتاسيوم بالوريد. أي إجراء صحيح؟
+3690	D
+3692	F4	A	0	A nurse is giving furosemide. Which parameter is most important to monitor?	-	Furosemide removes fluid quickly and can cause hypotension, so blood pressure is closely watched along with potassium and output.	الفوروسيمايد: نراقب الضغط.	ممرضة تعطي فوروسيمايد. وش أهم شي تراقبه؟
+3694	D
+3700	D
+3704	D

@@ -1,0 +1,40 @@
+3352	D
+3353	D
+3356	F5	C	0	An ICU patient after an accident opens his eyes to voice, localizes pain, and has confused speech. What is the GCS?	10;;11;;12;;15	Eyes to voice = 3, localizes pain = 5, confused = 4. Total = 12.	عيون للصوت 3 + يحدد الألم 5 + مشوش 4 = 12.	مريض في العناية بعد حادث يفتح عيونه للصوت، ويحدد مكان الألم، وكلامه مشوش. كم مقياس غلاسكو؟
+3358	X
+3359	D
+3360	X
+3361	A2	A	1	A patient with mitral valve prolapse is ordered prophylactic antibiotics. What is the purpose?	To prevent infective endocarditis;;To prevent any general infection;;To treat rheumatic fever;;To lower blood pressure	Damaged valves can be infected by bacteria entering the blood during procedures, causing endocarditis. Current guidelines limit this to high-risk valve patients.	المضاد الوقائي: لمنع التهاب بطانة القلب.	مريض عنده تدلي الصمام التاجي والطبيب طلب مضاد حيوي وقائي. وش الهدف؟
+3362	A2	C	0	A patient has a low GFR, small kidneys (8 cm), and creatinine of 8.5 mg/dL. What is the appropriate treatment?	Nephrostomy;;Nephrectomy;;Hemodialysis;;High-protein diet	Small kidneys with very high creatinine mean end-stage kidney disease, which needs dialysis (or transplant).	فشل كلوي نهائي: غسيل كلوي.	مريض عنده انخفاض في معدل الترشيح، وكلى صغيرة 8 سم، والكرياتينين 8.5. وش العلاج المناسب؟
+3363	A2	B	0	A patient with meningitis has been treated. Which finding confirms the treatment was effective?	CBC ordered;;Negative Brudzinski's sign;;Rising WBC count;;Positive Kernig's sign	Brudzinski's sign shows meningeal irritation; when it becomes negative, the inflammation has settled.	علاج السحايا نجح: علامة برودزنسكي سلبية.	مريض التهاب سحايا أخذ العلاج. أي علامة تأكد إن العلاج نجح؟
+3364	A2	A	0	A patient with type 1 diabetes has tremors, sweating, and confusion. What is the most likely blood glucose level?	-	Shaking, sweating, and confusion are signs of hypoglycemia, a glucose below about 70 mg/dL (3.9 mmol/L).	رجفة وعرق وتشوش = هبوط السكر.	مريض سكري نوع 1 عنده رجفة وعرق وتشوش. وش مستوى السكر الأرجح؟
+3365	F4	A	0	The order is an analgesic 2 g every 6 hours. Tablets are 500 mg. How many grams per day?	8 g/day;;6 g/day;;10 g/day;;4 g/day	Every 6 hours = 4 doses a day; 4 x 2 g = 8 g.	2 جرام × 4 جرعات = 8 جرام.	طلب مسكن 2 جرام كل 6 ساعات والحبة 500 ملغ. كم جرام باليوم؟
+3366	A4	A	0	A patient is 4 hours before surgery. Which medication, if given, increases the risk of complications?	Heparin;;Oral beta blocker;;IV analgesic;;Prophylactic antibiotic	Heparin just before surgery raises the risk of serious bleeding. Beta blockers are usually continued.	قبل العملية: الهيبارين يزيد خطر النزيف.	مريض باقي 4 ساعات على عمليته. أي دواء لو انعطى يزيد خطر المضاعفات؟
+3367	X
+3376	F7	B	0	The nurse finds narcotics missing from the medication cart. What is the first action?	-	Missing controlled drugs are reported to the nurse supervisor at once, following the narcotic policy.	نقص المخدرات: نبلغ المشرفة فورًا.	الممرضة لاحظت نقص في الأدوية المخدرة بالعربة. وش أول إجراء؟
+3377	M0	D	0	A pregnant woman with no allergies tests positive for gonorrhea. Which medication should the nurse expect?	-	Ceftriaxone IM is the standard treatment and is safe in pregnancy. Tetracycline and ciprofloxacin are avoided in pregnancy.	السيلان بالحمل: سيفترياكسون.	حامل بدون حساسية فحصها إيجابي للسيلان. أي دواء تتوقعه الممرضة؟
+3381	F4	D	0	Vancomycin 500 mg IV is ordered, mixed in 200 mL normal saline. The nurse notes the patient has a penicillin allergy. What should she do?	-	Vancomycin is not a penicillin and is commonly used for penicillin-allergic patients, so it can be given as ordered.	الفانكومايسين مو بنسلين: نعطيه.	طلب فانكومايسين 500 ملغ بالوريد، والممرضة لاحظت إن المريض عنده حساسية بنسلين. وش تسوي؟
+3383	D
+3384	X
+3385	D
+3386	F4	C	0	Warfarin interacts with which substance?	-	Vitamin K reverses warfarin, so large changes in vitamin K intake (green leafy vegetables) change its effect.	الوارفارين يتأثر بفيتامين K.	الوارفارين يتفاعل مع أي مادة؟
+3388	D
+3393	X
+3396	D
+3398	F4	C	0	What is the proper way to open a glass ampule?	-	Wrapping the neck in gauze and snapping it away from the body protects the fingers and face from glass.	الأمبولة: نلفها بشاش ونكسرها بعيد عن الجسم.	وش الطريقة الصحيحة لفتح أمبولة زجاج؟
+3399	A2	B	0	What is the treatment for MRSA infection?	-	MRSA is resistant to methicillin and other penicillins, so vancomycin or similar drugs are used.	علاج MRSA: فانكومايسين.	وش علاج عدوى MRSA؟
+3400	A2	A	1	Which oral medication is used for long-term DVT treatment?	Warfarin (after initial heparin);;Aspirin;;Heparin only;;Clopidogrel	DVT is treated with anticoagulants: heparin first, then oral warfarin (or a newer oral anticoagulant) for months. Antiplatelets are not enough.	الجلطة الوريدية: هيبارين ثم وارفارين.	أي دواء فموي يُستخدم لعلاج الجلطة الوريدية على المدى الطويل؟
+3401	D
+3402	A3	D	0	Which drug is associated with extrapyramidal symptoms such as muscle spasms and upward eye deviation (oculogyric crisis)?	-	Haloperidol, a typical antipsychotic, blocks dopamine and commonly causes acute dystonia and other extrapyramidal effects.	الهالوبيريدول يسبب أعراض خارج هرمية.	أي دواء يسبب أعراض خارج هرمية مثل تشنج العضلات وانحراف العين للأعلى؟
+3408	M1	D	0	A pregnant woman complains of epigastric burning (heartburn). Which advice is appropriate?	-	Small meals every 2-3 hours avoid overfilling the stomach and reduce reflux. Fluids at bedtime and citrus make it worse.	حرقة المعدة بالحمل: وجبات صغيرة متكررة.	حامل تشكو من حرقة بأعلى البطن. أي نصيحة مناسبة؟
+3409	D
+3410	F2	C	1	Which patient is a candidate for a hypotonic IV solution?	Patient with angina;;Patient with hypotension;;Patient with diabetic ketoacidosis;;Patient with increased intracranial pressure	Hypotonic fluids (like 0.45% saline) rehydrate cells in hypertonic dehydration, such as DKA after initial resuscitation. They worsen hypotension and brain swelling.	المحلول ناقص التوتر: للحماض الكيتوني.	أي مريض مرشح لمحلول وريدي ناقص التوتر؟
+3411	M0	D	0	Which statement about clomiphene (Clomid) for ovulation induction is correct?	-	Clomid can cause several eggs to be released, raising the chance of twins or more.	كلوميد يزيد احتمال التوائم.	أي عبارة صحيحة عن دواء كلوميد لتحفيز الإباضة؟
+3412	D
+3413	F4	B	0	Which test monitors the effectiveness of warfarin and reflects the extrinsic clotting pathway?	-	Prothrombin time (PT/INR) measures the extrinsic pathway and is used to monitor warfarin. aPTT monitors heparin.	الوارفارين: PT/INR.	أي تحليل يراقب فعالية الوارفارين ويقيس المسار الخارجي للتخثر؟
+3414	D
+3416	F4	B	0	Which type of insulin should never be mixed with other insulins?	-	Long-acting insulin (glargine, detemir) is never mixed because mixing changes its steady action.	الإنسولين طويل المفعول ما ينخلط.	أي نوع إنسولين ما ينخلط أبدًا مع غيره؟
+3427	D
+3433	F4	A	0	A woman with arthritis took an over-the-counter drug 8 times a day and developed ringing in the ears. Which drug is most likely?	Aspirin;;Acetaminophen;;Naproxen;;Diclofenac	Tinnitus is a classic sign of salicylate (aspirin) toxicity.	طنين بالأذن = تسمم الأسبرين.	امرأة عندها التهاب مفاصل أخذت دواء بدون وصفة 8 مرات باليوم وصار عندها طنين. أي دواء الأرجح؟
+3434	M3	D	1	A child is diagnosed with measles. Which treatment is recommended to reduce complications?	Antipyretic only;;Oral antibiotics;;IV antibiotics;;Vitamin A	There is no antiviral for measles. WHO recommends vitamin A, which lowers complications and death; fever and fluids are managed supportively.	الحصبة: فيتامين A.	طفل تشخص بالحصبة. أي علاج يُنصح فيه لتقليل المضاعفات؟
+3435	M3	B	0	A child with measles needs a fever reducer. Which medication is safe to use?	Ibuprofen;;Paracetamol (acetaminophen);;Aspirin;;Codeine	Paracetamol is safe for fever. Aspirin is avoided in children with viral illness because of Reye syndrome.	الحصبة: باراسيتامول، مو أسبرين.	طفل مصاب بالحصبة ويحتاج خافض حرارة. أي دواء آمن؟
