@@ -1,0 +1,40 @@
+2036	X
+2037	A2	C	0	What is the position for colonoscopy?	-	Colonoscopy is done in the left Sims (left lateral) position, which follows the natural curve of the sigmoid colon.	المنظار القولوني: سيمز الأيسر.	ما الوضعية المناسبة لمنظار القولون؟
+2038	F2	B	0	What is the position for enema administration?	Supine;;Left side-lying (Sims);;Prone;;Sitting	Lying on the left side lets the fluid flow by gravity into the sigmoid and descending colon.	الحقنة الشرجية: على الجنب الأيسر.	ما وضعية إعطاء الحقنة الشرجية؟
+2039	D
+2040	F2	C	0	Which position helps a patient expel flatus (gas)?	Flat supine;;Side-lying;;Knee-chest;;Trendelenburg	The knee-chest position lets gas rise toward the rectum so it can be passed more easily.	طرد الغازات: وضعية الركبة-الصدر.	أي وضعية تساعد المريض على طرد الغازات؟
+2042	D
+2046	A4	C	0	A patient is recovering right after an uncomplicated cholecystectomy. Which tray would the nurse order first to advance the diet?	-	Diet after surgery starts with clear liquids such as broth and gelatin, then moves to low-fat foods as tolerated.	بعد العملية: نبدأ بالسوائل الصافية.	مريض يتعافى مباشرة بعد استئصال المرارة بدون مضاعفات. أي صينية أكل تطلبها الممرضة أول؟
+2047	M4	C	0	A child after appendectomy has wound dehiscence with tissue protruding. What should the nurse do first?	-	Protruding organs are covered with sterile saline-soaked dressings to keep them moist and protected. Never push them back.	خروج الأحشاء: نغطيها بشاش معقم مبلل.	طفل بعد استئصال الزائدة انفتح جرحه وطلع منه نسيج. وش أول شي تسويه الممرضة؟
+2048	A4	B	1	A patient after frontal craniotomy is on a soft diet. Which finding best shows neurological improvement?	-	Level of consciousness is the most sensitive sign of brain function, so being alert and following commands shows improvement.	تحسن بعد فتح الجمجمة: واعي ويتبع الأوامر.	مريض بعد فتح جمجمة في الفص الأمامي وعلى أكل طري. أي علامة تدل على التحسن العصبي؟
+2050	A4	A	0	A Foley catheter was removed at 11:30 AM. At 1:00 PM the patient feels the urge to urinate and voids 30 mL. What should the nurse assess for?	Urinary retention (check post-void residual);;UTI;;Cystitis;;Hematuria	Voiding only a small amount with an urge suggests the bladder is not emptying, so a bladder scan for residual urine is done.	تبوّل قليل بعد إزالة القسطرة = احتباس بولي.	قسطرة بولية انشالت الساعة 11:30، والساعة 1:00 المريض حس برغبة وتبوّل 30 مل بس. وش لازم تقيّم الممرضة؟
+2055	D
+2057	M4	C	0	A post-tonsillectomy patient is stable. What is the priority nursing care?	-	Hemorrhage is the main danger after tonsillectomy, so the nurse watches for frequent swallowing, fresh blood, and rising pulse.	بعد اللوزتين: مراقبة النزيف أولوية.	مريض بعد استئصال اللوزتين وحالته مستقرة. ما أولوية الرعاية التمريضية؟
+2061	F7	D	1	A patient is 2 days post-op. Which action best prevents falls?	-	Locking the bed wheels keeps the bed from moving as the patient gets in or out, a basic fall-prevention step with the bed in low position.	منع السقوط: قفل عجلات السرير.	مريض بعد العملية بيومين. أي إجراء يمنع السقوط أكثر؟
+2064	D
+2065	D
+2066	X
+2067	D
+2068	D
+2070	D
+2074	D
+2086	A1	C	1	A patient has pulmonary edema with frothy secretions. What is the first step?	-	Sitting the patient upright with legs down reduces venous return and eases breathing right away; oxygen and diuretics follow quickly.	وذمة رئوية: نجلّسه أول شي.	مريض وذمة رئوية وإفرازات رغوية. ما أول خطوة؟
+2088	D
+2095	M1	C	0	A pregnant woman in triage has abdominal pain, and the fetal heart rate is 70 bpm. What is the nurse's first action?	Call the doctor;;Report the finding;;Place her in the left lateral position;;Start oxytocin	Fetal bradycardia is first treated by turning the mother to her left side to relieve pressure on the vena cava and improve placental blood flow, then the doctor is notified.	بطء نبض الجنين: على الجنب الأيسر أول.	حامل في الفرز عندها ألم بطن، ونبض الجنين 70. ما أول إجراء للممرضة؟
+2129	A1	B	0	A patient with ARDS on a ventilator has a high-pressure alarm, SpO2 of 87%, and is struggling to sit up. What should the nurse do next?	-	With hypoxemia and distress, the nurse disconnects and bags the patient manually to ensure ventilation while finding the cause (secretions, kinking, biting).	إنذار الضغط العالي + نقص أكسجين: تنفس يدوي بالأمبو.	مريض ARDS على جهاز التنفس، إنذار الضغط العالي يصفّر، التشبع 87% والمريض يحاول يقعد. وش الخطوة التالية؟
+2133	A1	D	0	A 22-year-old patient who had emergency surgery and multiple transfusions 3 days ago is anxious, with RR 38 and SpO2 90% on 6 L nasal cannula. Which action is most appropriate?	-	These signs suggest ARDS. The nurse gives the highest oxygen possible (non-rebreather) and calls the physician, since intubation may be needed.	علامات ARDS: قناع بدون رجوع ونبلغ الطبيب.	مريض عمره 22 سوّى عملية طارئة ونقل دم كثير قبل 3 أيام، الآن قلقان وتنفسه 38 والتشبع 90% على 6 لتر. ما الإجراء الأنسب؟
+2136	A4	C	0	You are supervising a student nurse doing tracheostomy care. For which action should you intervene?	Suctioning the tracheostomy before care;;Removing old dressings and cleaning secretions;;Removing and cleaning the inner cannula using only clean (universal) precautions;;Replacing the inner cannula and cleaning the stoma	The inner cannula goes straight into the airway, so it is cleaned with sterile technique, not just clean precautions.	الأنبوب الداخلي: ينظف بتقنية معقمة.	تشرف على طالبة تمريض تسوي عناية بفتحة القصبة. أي تصرف لازم تتدخل فيه؟
+2137	A2	A	0	A nurse is caring for a patient with an anterior nosebleed. Which instruction is incorrect and should be changed?	Position the patient supine and turned on his side;;Apply direct pressure to the soft part of the nose;;Use standard body-fluid precautions;;Apply ice or cool compresses to the nose	The patient should sit up and lean forward so blood drains out and is not swallowed or aspirated. Pressure, ice, and precautions are correct.	نزيف الأنف: جلوس مع انحناء للأمام، مو استلقاء.	ممرضة ترعى مريض نزيف أنف أمامي. أي تعليمات غلط ولازم تتغير؟
+2141	X
+2144	D
+2146	D
+2148	M1	A	0	A relative stops a postpartum woman from bathing for 40 days, feeds her saturated fat, and limits her fluids. What should the nurse prioritize teaching?	Personal hygiene and balanced nutrition with enough fluids are safe and important;;Breastfeeding is not affected by these practices;;Rest and relaxation only;;Follow the relative's advice	Avoiding bathing raises infection risk, and low fluids reduce milk supply and cause constipation. Teaching hygiene and good nutrition respects culture while keeping her safe.	بعد الولادة: النظافة والتغذية والسوائل مهمة.	قريبة منعت امرأة بعد الولادة من الاستحمام 40 يوم، وأكّلتها دهون مشبعة وقللت سوائلها. وش أولوية التثقيف؟
+2149	D
+2150	F2	B	0	Reverse (protective) isolation is mainly used for which client?	-	Protective isolation shields patients with very low immunity, such as neutropenia, from germs in the environment.	العزل العكسي: لمرضى نقص المناعة (قلة العدلات).	العزل العكسي (الوقائي) يُستخدم أساسًا لأي مريض؟
+2151	D
+2152	D
+2153	D
+2155	F1	C	1	In SBAR reporting, under which letter does the nurse's own evaluation of the patient's status fall?	-	Assessment is the nurse's analysis of the problem based on findings. Situation is the reason for the call, and Background is the history.	تقييم الممرضة لحالة المريض = Assessment.	في التقرير بطريقة SBAR، تحت أي حرف يندرج تقييم الممرضة لحالة المريض؟
+2156	F2	B	0	When collecting a stool sample for ova and parasites, what is the correct nursing action?	Refrigerate the sample right away;;Send it to the lab immediately while still warm;;Add preservative yourself;;Mix it with sterile saline	Parasites die as the stool cools, so the sample is taken to the lab fresh and warm.	عينة البراز للطفيليات: ترسل فورًا وهي دافئة.	عند جمع عينة براز لفحص الطفيليات وبيوضها، ما الإجراء الصحيح؟
+2157	X
+2160	D
