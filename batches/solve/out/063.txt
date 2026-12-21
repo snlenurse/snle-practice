@@ -12,7 +12,7 @@
 9108	D
 9114	A2	C	1	A patient has bright red blood in the urine. Where is the problem most likely?	-	Bright red blood usually comes from the lower urinary tract, like the bladder; dark, smoky urine suggests kidney bleeding.	دم أحمر فاتح: غالبًا من المثانة.	مريض عنده دم أحمر فاتح بالبول. وين المشكلة غالبًا؟
 9122	F2	A	0	A patient has diarrhea, poor appetite, and GI upset. What is he at risk for?	-	Fluid lost in diarrhea, with poor intake, leads to dehydration.	الإسهال: خطر الجفاف.	مريض عنده إسهال وضعف شهية واضطراب معدة. معرض لأي خطر؟
-9136	A2	B	1	A patient has eye pain with yellow-green discharge. What should be advised?	-	Purulent discharge suggests bacterial conjunctivitis, treated with antibiotic eye drops as prescribed.	إفراز أخضر مصفر: قطرة مضاد حيوي.	مريض عنده ألم بالعين مع إفراز أصفر مخضر. وش ننصحه؟
+9136	A2	B	1	A patient has eye pain with yellow-green discharge. What should be advised?	Apply warm compresses only;;Use antibiotic eye drops as prescribed;;Flush with normal saline only;;Cover the eye with a patch	Purulent discharge suggests bacterial conjunctivitis, treated with antibiotic eye drops as prescribed.	إفراز أخضر مصفر: قطرة مضاد حيوي.	مريض عنده ألم بالعين مع إفراز أصفر مخضر. وش ننصحه؟
 9150	X
 9153	A2	C	1	What usually causes acute paronychia (inflammation around the nail)?	-	Acute paronychia is usually a bacterial infection, often Staphylococcus; chronic cases may be fungal.	التهاب حول الظفر: بكتيري غالبًا.	وش سبب التهاب الجلد حول الظفر الحاد عادة؟
 9164	D

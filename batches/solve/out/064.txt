@@ -1,0 +1,40 @@
+9342	X
+9355	D
+9356	A2	B	0	A patient has abdominal pain and hematuria. Which diagnostic test is most appropriate?	Upper endoscopy;;Colonoscopy;;Cystoscopy;;Barium swallow	Cystoscopy lets the doctor see inside the bladder and urethra to find the source of blood in the urine.	دم بالبول: منظار المثانة.	مريض عنده ألم بطن ودم بالبول. أي فحص أنسب؟
+9360	A2	B	0	Which manifestation is characteristic of both asthma and bronchitis?	-	Both narrow the airways, producing wheezing.	الربو والتهاب الشعب: صفير.	أي علامة مميزة للربو والتهاب الشعب الهوائية؟
+9369	A2	D	0	A patient has a productive cough and night sweats. What is the most likely diagnosis?	Pneumonia;;Bronchitis;;Asthma;;Tuberculosis	Chronic productive cough with night sweats (and weight loss) is classic for tuberculosis.	كحة وتعرق ليلي = السل.	مريض عنده كحة مع بلغم وتعرق بالليل. وش التشخيص الأرجح؟
+9377	D
+9379	D
+9382	X
+9387	D
+9391	D
+9397	A2	B	0	A patient has high blood pressure, pale skin, and delayed capillary refill. Which mechanism explains this?	-	Vasoconstriction increases peripheral vascular resistance, raising BP and reducing skin perfusion.	ضغط عالي وجلد شاحب: زيادة مقاومة الأوعية.	مريض عنده ضغط مرتفع وجلد شاحب وبطء امتلاء الشعيرات. وش الآلية المسؤولة؟
+9402	D
+9408	D
+9413	A2	B	0	A patient's potassium is 7 mEq/L. What is the priority intervention?	-	Severe hyperkalemia can cause fatal arrhythmias, so cardiac monitoring and urgent treatment come first.	بوتاسيوم 7: مراقبة القلب وعلاج فوري.	مريض البوتاسيوم عنده 7. وش التدخل الأولوي؟
+9414	D
+9420	D
+9438	D
+9439	D
+9440	X
+9445	D
+9458	X
+9459	D
+9465	F4	C	0	A patient with diabetes and hypertension has received gentamicin for 3 days for cellulitis. Which test is most important to monitor?	-	Gentamicin is nephrotoxic, and diabetes and hypertension raise kidney risk, so renal function is monitored.	الجنتاميسين: نراقب وظائف الكلى.	مريض سكري وضغط ياخذ جنتاميسين من 3 أيام لالتهاب جلد. وش أهم تحليل نراقبه؟
+9467	A4	B	0	A stroke patient is referred to occupational therapy. What is its main goal?	-	Occupational therapy helps patients regain the ability to perform activities of daily living.	العلاج الوظيفي: أنشطة الحياة اليومية.	مريض جلطة انحول للعلاج الوظيفي. وش هدفه الأساسي؟
+9468	D
+9472	F6	B	0	A patient refuses care from a specific nurse. What is the most appropriate response?	-	The patient's preference is respected and documented, and the assignment is changed if possible.	نحترم رغبة المريض ونوثق.	مريض رافض ممرضة معينة ترعاه. وش أنسب تصرف؟
+9478	D
+9486	A2	A	0	A patient reports interrupted breathing during sleep. What is the likely condition?	-	Repeated pauses in breathing during sleep, often with snoring, indicate obstructive sleep apnea.	انقطاع النفس بالنوم.	مريض يقول نفسه ينقطع وهو نايم. وش الحالة الأرجح؟
+9501	F2	C	0	A patient wakes several times at night to urinate. What is this called?	-	Nocturia is waking at night to pass urine.	التبول الليلي = Nocturia.	مريض يقوم كذا مرة بالليل يتبول. وش اسمها؟
+9504	D
+9505	D
+9508	A3	B	0	A patient says, "Please leave me alone." What is the most therapeutic response?	Say "Okay" and leave;;"I see you're upset. I want to help you.";;Call security;;"You must talk to me now."	Acknowledging feelings and offering help shows empathy while respecting the patient.	نعترف بزعله ونعرض المساعدة.	مريض قال "اتركوني لحالي". وش أفضل رد علاجي؟
+9514	D
+9518	A2	B	0	A patient shows signs of possible ketoacidosis (vomiting, polyuria). What is the first nursing action?	-	Checking blood glucose confirms hyperglycemia before treatment.	اشتباه حماض كيتوني: نقيس السكر أول.	مريض عنده علامات حماض كيتوني (ترجيع وتبول كثير). وش أول إجراء؟
+9521	A2	B	0	A man who smokes 20 cigarettes a day has a persistent cough. What is the most likely cause?	-	Chronic smoking irritates the airways, causing chronic bronchitis with a persistent productive cough.	التدخين + كحة مستمرة = التهاب شعب مزمن.	رجل يدخن 20 سيجارة باليوم وعنده كحة مستمرة. وش السبب الأرجح؟
+9522	D
+9526	D
+9539	A2	C	0	A patient on levothyroxine asks when to take it during Ramadan. What should the nurse advise?	-	Levothyroxine needs an empty stomach, so it is taken before Iftar or Suhoor, apart from food.	الثايروكسين برمضان: على معدة فاضية.	مريض ياخذ ليفوثيروكسين ويسأل متى ياخذه برمضان. وش تنصحه الممرضة؟
+9541	D
+9542	D
