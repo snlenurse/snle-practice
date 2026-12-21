@@ -358,6 +358,8 @@ function render() {
   if (v === 'auth') return authView();
   if (v === 'home') return homeView();
   if (v === 'section') return sectionView();
+  if (v === 'sections') return sectionsView();
+  if (v === 'about') return aboutView();
   if (v === 'rep') return repView();
   if (v === 'search') return searchView();
   if (v === 'sugg') return suggView();
@@ -440,12 +442,14 @@ function homeView() {
   <button class="ghost" id="gar">Customize & study plan › <span class="ar" style="font-size:12px">(خصّص)</span></button></div></section>
   <div class="ayah ar">﴿وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ ۝ وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ﴾<small>[النجم: 39-40]</small></div>
   ${(() => { const ip = pr.inprog, k = ip ? Object.keys(ip.ans || {}).length : 0; if (!k) return ''; const R = ip.s === 'r'; if (R ? ip.t >= REPT : !SEC[ip.s] || ip.t >= TESTS[ip.s]) return ''; const S = R ? { c: '#a16207', e: '⭐', en: 'Most Repeated' } : SEC[ip.s]; return `<button class="btn" id="resume" style="background:${S.c}">▶ Continue ${S.e} ${S.en} · Test ${ip.t + 1} (${k}/${PER}) <span class="ar">(${f ? 'كمّلي' : 'كمّل'} من حيث ${f ? 'وقفتي' : 'وقفت'})</span></button>`; })()}
+  <button class="row" id="about" style="background:#0f766e;color:#fff"><span class="e">ℹ️</span><span style="flex:1"><b>About the SNLE</b><span class="ar" style="color:#ccfbf1">(عن اختبار الهيئة: شكله، درجاته، التسجيل فيه، وكيف تستفيد من الموقع)</span></span>›</button>
   <button class="row" id="srch" style="background:#f3f4f6"><span class="e">🔍</span><span style="flex:1"><b>Search questions</b><span class="ar" style="color:#374151">(دوّر على أي سؤال أو موضوع وشوف إجابته)</span></span>›</button>
   ${installHTML()}
-  <h2>Sections</h2>
-  <div class="grid2">${SEC.map((s, i) => `<button class="sec" data-s="${i}" style="background:${s.c}"><span class="e">${s.e}</span><b>${s.en}</b><span class="ar" style="font-size:12px;text-align:left">${s.ar}</span><span class="m">${s.w}% · ${testsDone(i)} / ${TESTS[i]} tests</span></button>`).join('')}</div>
+  <button class="row" id="secs" style="background:linear-gradient(135deg,#1D4ED8,#C2410C 45%,#BE185D 75%,#15803D);color:#fff;align-items:flex-start"><span class="e">📚</span><span style="flex:1;display:flex;flex-direction:column;gap:6px"><b>Exam Sections <span style="font-size:13px;font-weight:700;opacity:.9">· 4 sections</span></b><span class="ar" style="color:#fff">(مراجعة شاملة لأقسام الاختبار الأربعة، ابدأ بأي قسم تبيه)</span>
+  <span style="display:flex;flex-wrap:wrap;gap:6px">${SEC.map((S, i) => `<span style="background:rgba(255,255,255,.22);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">${S.e} ${S.en.replace('Nursing ', '').replace(' Nursing', '').replace(' & Leadership', '')} ${S.w}%${i === 1 ? ' 🔥' : ''}</span>`).join('')}</span>
+  <span class="ar" style="font-size:12px;color:#fff">🔥 Adult هو الأكثر أسئلة في الاختبار</span></span>›</button>
   <button class="row" id="day" style="background:#ffe4e6"><span class="e">📅</span><span style="flex:1"><b>Daily Compilations</b><span class="ar" style="color:#881337">(التجميعات اليومية حسب التاريخ، تتحدث كل أسبوع)</span></span>›</button>
-  <button class="row" id="sim" style="background:#ede9fe"><span class="e">⏱️</span><span style="flex:1"><b>SNLE Simulation</b><span class="ar" style="color:#4c1d95">(محاكاة الاختبار: 200 سؤال، جزئين × 120 دقيقة)</span></span>›</button>
+  <button class="row" id="sim" style="background:#ede9fe"><span class="e">⏱️</span><span style="flex:1"><b>SNLE Simulation</b><span class="ar" style="color:#4c1d95">(محاكاة الاختبار: 200 سؤال، أو تجربة سريعة 20 سؤال تختبر فيها نفسك)</span></span>›</button>
   <button class="row" id="end" style="background:#cffafe"><span class="e">♾️</span><span style="flex:1"><b>Endless Practice</b><span class="ar" style="color:#164e63">(أسئلة مستمرة، أنت تختار الأقسام)</span></span>›</button>
   ${IMGQ.length ? `<button class="row" id="img" style="background:#e0f2fe"><span class="e">🖼️</span><span style="flex:1"><b>Exam Images · ${IMGQ.length}</b><span class="ar" style="color:#0c4a6e">(أهم الصور اللي تتكرر في الاختبار، مع أسئلتها والشرح)</span></span>›</button>` : ''}
   <button class="row" id="rep" style="background:#fef9c3"><span class="e">⭐</span><span style="flex:1"><b>Most Repeated</b><span class="ar" style="color:#713f12">(الأسئلة اللي تتكرر كثير في الاختبار)</span><span class="sub" style="font-size:12px;font-weight:700">${Object.keys(U.done.r || {}).length} / ${REPT} tests</span></span>›</button>
@@ -459,7 +463,8 @@ function homeView() {
   ${devHTML()}`;
   bindTheme();
   const ib = document.getElementById('img'); if (ib) ib.onclick = () => go('images');
-  app.querySelectorAll('[data-s]').forEach(b => b.onclick = () => go('section', { s: +b.dataset.s }));
+  document.getElementById('secs').onclick = () => go('sections');
+  document.getElementById('about').onclick = () => go('about');
   document.getElementById('out').onclick = async () => { await db.auth.signOut(); U = null; uid = null; go('auth', { mode: 'login' }); };
   document.getElementById('gar').onclick = () => go('garden');
   document.getElementById('day').onclick = () => go('daily');
@@ -471,6 +476,93 @@ function homeView() {
   document.getElementById('sug').onclick = () => go('sugg');
   bindInstall();
   document.getElementById('sav').onclick = () => go('saved');
+}
+
+function sectionsView() {
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:linear-gradient(135deg,#1D4ED8,#C2410C 45%,#BE185D 75%,#15803D)"><span style="font-size:30px">📚</span><b>Exam Sections</b><span class="ar" style="font-size:13px;text-align:left">(أقسام اختبار الهيئة الأربعة حسب دليل الهيئة)</span></div>
+  <div class="item"><span>💡</span><p class="ar" style="font-weight:600;text-align:right">هذي أقسام الاختبار الأربعة، وكل قسم فيه مراجعة شاملة لأسئلته. <b>مو لازم تبدأ بالترتيب</b>، ابدأ بأي قسم تبيه. واللي وقته ضيق يقدر يروح على طول لـ ⭐ Most Repeated أو 📅 Daily Compilations.</p></div>
+  <div class="grid2">${SEC.map((s, i) => `<button class="sec" data-s="${i}" style="background:${s.c}${i === 1 ? ';box-shadow:0 0 0 4px #fdba74' : ''}">${i === 1 ? '<span style="align-self:flex-start;background:#fff;color:#C2410C;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:800">🔥 Most questions <span class="ar">(الأكثر أسئلة)</span></span>' : ''}<span class="e">${s.e}</span><b>${s.en}</b><span class="ar" style="font-size:12px;text-align:left">${s.ar}</span><span style="font-size:22px;font-weight:800">${s.w}%<span style="font-size:12px;font-weight:700"> of the exam</span></span><span class="m">${testsDone(i)} / ${TESTS[i]} tests</span></button>`).join('')}</div>
+  <p class="note ar">النسب من دليل الهيئة، وأحيانًا يختلف توزيع الأسئلة من اختبار لاختبار، فذاكر كل الأقسام.</p>`;
+  document.getElementById('bk').onclick = () => go('home');
+  app.querySelectorAll('[data-s]').forEach(b => b.onclick = () => go('section', { s: +b.dataset.s }));
+}
+
+function aboutView() {
+  const it = (e, en, ar) => `<div class="item"><span>${e}</span><p>${en}${ar ? `<br><span class="ar sub" style="font-weight:500;display:block;text-align:right">${ar}</span>` : ''}</p></div>`;
+  const go2 = (id, e, en, ar, bg) => `<button class="row" data-go="${id}" style="background:${bg}"><span class="e">${e}</span><span style="flex:1"><b>${en}</b><span class="ar">${ar}</span></span>›</button>`;
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:#0f766e"><span style="font-size:30px">ℹ️</span><b>About the SNLE</b><span class="ar" style="font-size:13px;text-align:left">(الزبدة عن اختبار الهيئة لتخصص التمريض)</span></div>
+
+  <h2>What is it? <span class="ar sub">(وش هو الاختبار؟)</span></h2>
+  <div class="list">
+    ${it('🎓', 'Saudi Nursing Licensure Examination', 'اختبار هيئة التخصصات الصحية لتخصص التمريض، يقيس جاهزيتك لممارسة المهنة، وبعد ما تجتازه تقدر تاخذ التصنيف والترخيص. بعض الناس يسمونه "برومترك" على اسم الشركة اللي تقدّمه.')}
+  </div>
+
+  <h2>Exam format <span class="ar sub">(شكل الاختبار)</span></h2>
+  <div class="list">
+    ${it('📝', '200 multiple-choice questions', '200 سؤال اختيار من متعدد، وجزء بسيط منها أسئلة تجريبية ما تنحسب.')}
+    ${it('⏳', '2 parts × 100 questions · 120 minutes each', 'جزئين، كل جزء 100 سؤال وساعتين، وبينهم استراحة نص ساعة.')}
+    ${it('⚠️', 'Be back on time after the break', 'لو طلعت وقت الاستراحة ارجع قبل ما تخلص، لأن الجزء الثاني يبدأ تلقائيًا حتى لو ما رجعت. وتقدر تتخطى الاستراحة وتبدأ الجزء الثاني على طول.')}
+    ${it('↩️', 'You can go back to earlier questions', 'داخل نفس الجزء تقدر ترجع لأي سؤال قبل.')}
+    ${it('🧮', 'On-screen calculator, headphones and a writing board', 'فيه حاسبة على الشاشة، وسماعات عازلة للصوت، ولوح تكتب عليه.')}
+  </div>
+
+  <h2>Scores <span class="ar sub">(الدرجات)</span></h2>
+  <div class="list">
+    ${it('🎯', 'Pass mark: 500 · scale 200–800', 'درجة النجاح 500 من 800.')}
+    ${it('📈', 'You can retake to improve your score', 'الدرجة ما تفرق كثير في التوظيف، لكنها تفرق في الدراسات العليا وبرامج الهيئة. وبعد النجاح تقدر تعيد الاختبار عشان تحسّن درجتك.')}
+  </div>
+
+  <h2>Exam sections <span class="ar sub">(أقسام الاختبار)</span></h2>
+  <div class="list">
+    ${SEC.map((S, i) => it(S.e, `${S.en} · ${S.w}%${i === 1 ? ' 🔥' : ''}`, S.ar.replace(/[()]/g, '') + (i === 1 ? '، وهو الأكثر أسئلة' : ''))).join('')}
+    ${it('💡', 'Percentages can vary from exam to exam', 'هذي نسب الهيئة كفكرة عامة تساعدك في خطة المذاكرة، لكن فيه ناس يجيهم اختبار أغلبه إدارة أو نفسية مثلًا. فذاكر كل الأقسام، وركّز على اللي أنت ضعيف فيه.')}
+  </div>
+  <button class="ghost" data-go="sections" style="width:100%;min-height:48px">Open Exam Sections › <span class="ar">(افتح أقسام الاختبار)</span></button>
+
+  <h2>Exam periods & results <span class="ar sub">(فترات الاختبار والنتائج)</span></h2>
+  <div class="list">
+    ${it('📆', 'Every month has an exam period', 'كل شهر تقريبًا فيه فترة اختبار (من يوم كذا إلى يوم كذا)، وتلقاها في موقع الهيئة.')}
+    ${it('🗓️', 'Tip: book in the middle or near the end of the period', 'كل اللي اختبروا في نفس الفترة تطلع نتايجهم في نفس اليوم، فلو حجزت في نصها أو آخرها ما تنتظر النتيجة طويل، وتلحق تشوف تجميعات اللي اختبروا قبلك في نفس الفترة، لأن أسئلة كثير تتكرر.')}
+    ${it('📩', 'Results come by email', 'النتيجة توصلك على الإيميل بعد نهاية الفترة بأيام إلى كم أسبوع، وتقدر تشوفها في موقع الهيئة.')}
+  </div>
+
+  <h2>How to register <span class="ar sub">(خطوات التسجيل)</span></h2>
+  <div class="list">
+    ${it('1️⃣', 'Mumaris Plus (ممارس بلس)', 'تسجل في ممارس بلس، الموقع الرسمي لكل شي يخص الهيئة، وتفتح ملف. طلاب الامتياز يعبّون ورقة الأحقية ويسلمونها للكلية قبل.')}
+    ${it('2️⃣', 'Eligibility number (رقم الأحقية)', 'بعد فتح الملف ياخذ رقم الأحقية، وفيه تحجز الاختبار وتطلع نتيجتك. كل ملف له عدد محدد من المحاولات.')}
+    ${it('3️⃣', 'Book with Prometric', 'تحجز موعدك من موقع برومترك.')}
+    ${it('4️⃣', 'After passing', 'بعد النجاح وانتهاء الامتياز تسوي التسجيل والتصنيف المهني من ممارس بلس.')}
+    ${it('💰', 'Fees change from time to time', 'الرسوم تتغير، فشيك عليها في ممارس بلس قبل ما تدفع.')}
+  </div>
+
+  <h2>SCFHS practice exam <span class="ar sub">(الاختبار التجريبي من الهيئة)</span></h2>
+  <div class="list">
+    ${it('🧪', '100 questions · 2 hours with no break', 'الهيئة تقدّم اختبار تجريبي يشبه الحقيقي، بنفس نسب الأقسام. بعض الكليات تطلبه، ولغيرهم اختياري لمن يبي يقيس مستواه.')}
+  </div>
+
+  <h2>How to use this site <span class="ar sub">(كيف تستفيد من الموقع)</span></h2>
+  <div class="list">
+    ${go2('rep', '⭐', 'Short on time?', '(وقتك ضيق؟ ابدأ بالأسئلة الأكثر تكرارًا)', '#fef9c3')}
+    ${go2('daily', '📅', 'Latest compilations', '(آخر التجميعات حسب التاريخ، راجع آخر أسبوعين قبل اختبارك)', '#ffe4e6')}
+    ${go2('sections', '📚', 'Full review', '(تبي تأسس نفسك؟ ادخل أقسام الاختبار وراجع كل قسم)', '#dbeafe')}
+    ${go2('simintro', '⏱️', 'Test yourself', '(اختبر نفسك بمحاكاة كاملة أو تجربة سريعة 20 سؤال)', '#ede9fe')}
+  </div>
+
+  <h2>Tips <span class="ar sub">(نصائح)</span></h2>
+  <div class="list">
+    ${it('🧠', 'Understand, don\'t memorize', 'افهم سبب الإجابة ولا تحفظها، لأن الأسئلة تتغير صياغتها والفكرة نفسها. وكل مرض أو موضوع جديد يمر عليك، تعلّم عنه كل شي.')}
+    ${it('🗓️', 'Make a plan', 'حدد كم مدة تحتاج للمذاكرة (شهر، شهرين أو ثلاثة)، ووزّع الأقسام على الأيام، وعدّل الخطة لو احتجت.')}
+    ${it('🌿', 'Take care of yourself', 'خصص يوم راحة في الأسبوع، ونم زين. والإحساس بالضياع في أول أسبوع أو أسبوعين طبيعي جدًا.')}
+    ${it('🤲', 'If it doesn\'t go well the first time', 'كل شي بتوفيق من الله، وهي مو نهاية المشوار. حدد وين الخلل وابدأ من جديد.')}
+  </div>
+
+  <div class="item" style="margin-top:6px"><span>☎️</span><p>SCFHS: <a href="tel:920019393">920019393</a><br><span class="ar sub" style="font-weight:500">رقم هيئة التخصصات الصحية للاستفسار</span></p></div>
+  <a class="ghost" href="https://scfhs.org.sa/sites/default/files/2025-09/SNLE%20Applicant%20Guide%20.pdf" target="_blank" rel="noopener" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;padding:8px 14px;white-space:normal;text-decoration:none">📄 Official Applicant Guide ↗<span class="ar sub">(دليل المتقدم الرسمي من الهيئة)</span></a>
+  <p class="note ar">المعلومات مختصرة من ملف SNLE 101 للممرضة زكية هوساوي (@iZakiah) مع تحديثها من دليل الهيئة. بعض المعلومات ممكن تتغير، والمرجع الرسمي هو موقع الهيئة.</p>`;
+  document.getElementById('bk').onclick = () => go('home');
+  app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
 }
 
 function gardenView() {
@@ -612,7 +704,7 @@ function sectionView() {
   ${timedHTML()}
   <h2>Your path</h2><div class="path">${rows}</div>`;
   bindTimed();
-  document.getElementById('bk').onclick = () => go('home');
+  document.getElementById('bk').onclick = () => go('sections');
   const j = document.getElementById('jump'); if (j) j.onclick = () => document.getElementById('now')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { const t = +b.dataset.t; startQuiz({ kind: 'test', s, t, qs: SECQ[s].slice(t * PER, t * PER + PER), title: `${S.en} · Test ${t + 1}` }); });
 }
