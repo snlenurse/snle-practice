@@ -1,0 +1,40 @@
+6597	D
+6600	X
+6605	D
+6608	D
+6609	X
+6614	D
+6619	X
+6621	D
+6626	D
+6628	A0	A	0	Which case shows tertiary prevention in occupational health?	-	Rehabilitation after a workplace injury limits disability, which is tertiary prevention.	تأهيل العامل بعد الإصابة = وقاية ثالثية.	أي حالة توضح الوقاية الثالثية في الصحة المهنية؟
+6652	D
+6655	A0	C	0	Surveillance is used to discover health problems in a community. What is its priority focus?	Social surveillance;;Financial surveillance;;Incidence and prevalence of diseases;;Hospital staffing	Surveillance tracks disease occurrence, measured as incidence and prevalence, to detect and control problems.	الترصد: معدلات الحدوث والانتشار.	الترصد يستخدم لاكتشاف المشاكل الصحية بالمجتمع. وش أولويته؟
+6664	X
+6670	A0	D	0	A nurse educates pilgrims about mandatory vaccines before Hajj. Which statement best describes this?	-	Teaching about required vaccines such as meningococcal vaccine before exposure is primary prevention, so all statements apply.	كلها صحيحة: وقاية أولية ولقاحات إلزامية.	ممرضة تثقف الحجاج عن اللقاحات الإلزامية قبل الحج. أي عبارة توصف هذا التدخل؟
+6671	A0	B	0	A nurse volunteering at a homeless shelter wants to network with homeless clients. What is the most effective first strategy?	-	Homeless people often distrust services, so building trust and a therapeutic relationship comes first.	المشردين: بناء الثقة أول.	ممرضة متطوعة بملجأ مشردين لقت كثير منهم يحتاج رعاية. وش أفضل استراتيجية للتواصل معهم؟
+6673	A0	B	0	What is the primary goal of Hajj vaccination?	-	Vaccines protect pilgrims from infectious diseases that spread easily in mass gatherings.	تطعيم الحج: يمنع انتقال الأمراض بالتجمعات.	وش الهدف الأساسي من تطعيم الحج؟
+6674	X
+6684	X
+6685	A0	A	0	A study shows fewer deaths after a vaccination program began. What happened to the mortality rate?	Reduced;;Increased;;Not significant;;Unchanged	Fewer deaths after the program means the mortality rate decreased.	وفيات أقل = معدل وفيات انخفض.	دراسة قارنت الوفيات قبل وبعد برنامج تطعيم ولقت وفيات أقل بعده. وش صار لمعدل الوفيات؟
+6699	X
+6700	D
+6704	A0	A	0	How should a nurse begin communicating during a home visit?	-	Introducing herself and confirming the patient's identity builds trust and ensures the right person receives care.	الزيارة المنزلية: نتأكد من هوية المريض.	كيف تبدأ الممرضة التواصل في الزيارة المنزلية؟
+6709	A0	A	0	How is MERS-CoV mainly transmitted?	Direct contact (camels and close human contact);;Fecal-oral route;;Vector-borne;;Waterborne	MERS spreads through close contact with infected camels or people, mostly by respiratory secretions.	كورونا ميرس: تلامس مباشر.	كيف ينتقل فيروس كورونا ميرس أساسًا؟
+6714	X
+6718	D
+6722	D
+6728	X
+6730	D
+6734	D
+6743	D
+6750	D
+6751	D
+6755	F2	C	0	A patient has had constipation for three days. Which foods are most useful to relieve it?	-	High-fiber foods such as bran, figs, and prunes add bulk and draw water into the stool.	الإمساك: نخالة وتين وبرقوق.	مريض عنده إمساك من 3 أيام. أي أطعمة أفيد لعلاجه؟
+6756	A4	B	0	A 17-year-old has right lower quadrant pain rated 9 with rebound tenderness, HR 100. Which intervention has the highest priority?	Give oral pain relief and discharge;;Secure IV access;;Prepare for ultrasound;;Prepare for surgery	IV access is needed first for fluids, medications, and surgery; the patient stays NPO.	اشتباه زائدة: نركب كانيولا أول.	مراهق عمره 17 عنده ألم أسفل البطن يمين 9/10 مع ألم ارتدادي. أي تدخل له الأولوية؟
+6759	A2	C	0	A patient has 3 hours of left eye discomfort, blurred vision in that eye, raised intraocular pressure, and a sluggish pupil. What is most likely?	Detached retina;;Macular hole;;Glaucoma;;Conjunctivitis	Raised intraocular pressure with pain, blurred vision, and a sluggish pupil indicates acute glaucoma.	ارتفاع ضغط العين = الجلوكوما.	مريض عنده ألم بالعين اليسرى من 3 ساعات وزغللة، وضغط العين مرتفع والبؤبؤ بطيء. وش الأرجح؟
+6760	A1	B	1	ABG shows low pH, high PaCO2, and normal HCO3. Which signs and symptoms are expected?	Bradycardia only;;Headache, drowsiness, and vomiting;;Shallow rapid breathing and numbness;;Kussmaul respirations	Acute respiratory acidosis raises CO2, which dilates brain vessels, causing headache, confusion, drowsiness, and nausea.	حماض تنفسي: صداع ونعاس وترجيع.	غازات الدم: pH منخفض وCO2 مرتفع وHCO3 طبيعي. وش الأعراض المتوقعة؟
+6762	X
+6764	X
+6766	A3	C	1	Which side effect is characteristic of valproate (Depakote)?	-	Valproate commonly causes hair thinning or loss, along with GI upset, weight gain, and tremor.	الديباكين: تساقط الشعر.	وش العرض الجانبي المميز للديباكين؟
+6768	X

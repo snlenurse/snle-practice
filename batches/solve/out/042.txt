@@ -1,0 +1,40 @@
+6373	X
+6382	D
+6383	D
+6388	A0	B	0	A disease spreads across Africa, Latin America, and the Middle East, killing millions. How is it classified?	-	A disease spreading over several countries and continents is a pandemic.	انتشار بعدة قارات = جائحة.	مرض انتشر بأفريقيا وأمريكا اللاتينية والشرق الأوسط وقتل ملايين. كيف يصنف؟
+6395	X
+6401	D
+6412	D
+6419	D
+6422	D
+6426	A0	B	0	Which vaccine is especially important for adults over 65?	-	Yearly influenza vaccine (and pneumococcal vaccine) is recommended because older adults have more severe complications.	كبار السن: لقاح الإنفلونزا.	أي لقاح مهم بشكل خاص للكبار فوق 65؟
+6440	D
+6441	D
+6455	F1	A	0	After a visit, the school nurse asks the student for his opinion of the visit. What is this?	-	Asking for the student's view of the service is seeking feedback.	سؤال الطالب عن رأيه = تغذية راجعة.	طالب زار الممرضة المدرسية، وبعد الزيارة سألته عن رأيه. وش يعني هذا؟
+6466	A0	D	0	An epidemic is the occurrence of a disease that:	Is always present at expected levels;;Occurs in many countries at the same time;;Affects only immunocompromised people;;Occurs in excess of normal expectancy in a community	An epidemic is more cases than expected in a given area and time. Constant presence is endemic.	الوباء: أكثر من المتوقع بالمجتمع.	الوباء (Epidemic) هو حدوث مرض:
+6467	D
+6468	D
+6474	D
+6478	A0	B	1	When developing a community program, what should be considered?	The cost only;;The program's success in other communities;;The staff workload;;The time of the year	Evidence that a program worked in similar communities helps predict effectiveness; cost and the target group are also weighed.	نجاح البرنامج بمجتمعات ثانية.	لما نطور برنامج مجتمعي، وش نأخذ بالاعتبار؟
+6479	A0	B	0	A patient with Alzheimer's disease has bruises and injuries, and the caregiver denies any falls. What is the priority nursing diagnosis?	Impaired memory related to disease process;;Risk for injury related to impaired judgment and possible caregiver neglect;;Impaired physical mobility;;Disturbed sleep pattern	Impaired judgment and possible caregiver neglect put the patient at risk of injury.	ألزهايمر مع كدمات: خطر الإصابة.	مريض ألزهايمر عنده كدمات وإصابات، والمرافق ينكر إنه طاح. وش التشخيص التمريضي؟
+6480	A0	A	0	A community nurse finds people in an area at high risk of lead poisoning and refers them all for lab tests. What is this?	Screening;;Surveillance;;Assessment;;Treatment	Testing at-risk people without symptoms to find disease early is screening.	فحص الأشخاص المعرضين = كشف مبكر (Screening).	ممرضة مجتمع لقت ناس بمنطقة معرضين لتسمم الرصاص وحولتهم كلهم للتحاليل. وش هذا؟
+6482	L0	A	0	A community nurse records demographic details such as age and address. In informatics, this is:	Data;;Information;;Knowledge;;Wisdom	Raw, unprocessed facts are data. Organized and interpreted data become information.	البيانات الخام = Data.	ممرضة مجتمع تسجل بيانات ديموغرافية مثل العمر والعنوان. حسب المعلوماتية هذا يعتبر:
+6486	D
+6489	D
+6506	D
+6509	F2	A	0	During a staphylococcal outbreak, what should nurses do?	-	Hand hygiene before and after patient contact is the most important measure to stop staph spread.	تفشي المكورات العنقودية: نظافة اليدين.	أثناء تفشي المكورات العنقودية، وش لازم تسوي الممرضات؟
+6514	D
+6515	A0	B	0	Hajj meningococcal vaccination was introduced to prevent which type of disease occurrence?	Pandemic;;Epidemic;;Endemic;;Sporadic	Meningitis outbreaks during Hajj were epidemics, rises above the usual level, which vaccination aims to prevent.	تطعيم الحج: لمنع الأوبئة.	تطعيم الحمى الشوكية للحج انفرض لمنع أي نوع من حدوث المرض؟
+6518	D
+6523	X
+6538	D
+6541	D
+6545	D
+6566	D
+6568	D
+6571	A0	A	0	What is the most important teaching for a patient with conjunctivitis to prevent transmission?	-	Conjunctivitis spreads by hand and shared items, so hand hygiene and not sharing towels are key.	التهاب الملتحمة: نظافة اليدين وعدم مشاركة المناشف.	وش أهم تثقيف لمريض التهاب الملتحمة لمنع العدوى؟
+6581	D
+6586	D
+6587	D
+6588	X
+6594	A0	B	1	A community nurse instructs a couple about to marry on healthy living and their responsibilities. What is this?	Counseling;;Education;;Screening;;Treatment	Giving information to promote health is health education; premarital screening is a separate test.	تعليم المقبلين على الزواج = تثقيف صحي.	ممرضة مجتمع تعلم زوجين مقبلين على الزواج عن الحياة الصحية والمسؤوليات. وش يعتبر؟
