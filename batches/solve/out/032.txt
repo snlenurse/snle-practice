@@ -1,0 +1,40 @@
+4914	D
+4915	X
+4926	A4	D	0	What is the most appropriate comfort measure after rectal surgery?	Ice packs;;Heating pad;;Prone positioning;;Sitz bath	Warm sitz baths relieve pain and spasm, improve circulation, and keep the area clean.	بعد جراحة المستقيم: حمام مقعدي.	وش أنسب وسيلة راحة بعد عملية بالمستقيم؟
+4927	A1	A	1	What most commonly leads to central venous line infection?	Frequent blood withdrawal and line access;;Heparin flushes;;Giving antibiotics;;Using a transparent dressing	Every time the line is opened, germs can enter, so frequent access raises infection risk; hubs are scrubbed and access is limited.	كثرة فتح القسطرة تزيد العدوى.	وش أكثر سبب لعدوى القسطرة الوريدية المركزية؟
+4928	A4	A	1	Which medication is used to reduce cerebral edema, for example around a brain tumor?	Corticosteroids;;Antiepileptic drugs;;Antibiotics;;Antihypertensives	Corticosteroids such as dexamethasone reduce vasogenic edema; osmotic diuretics like mannitol are used for acute rises in ICP.	وذمة الدماغ: الكورتيزون (والمانيتول).	أي دواء يُستخدم لتقليل وذمة الدماغ مثل حول الورم؟
+4929	A2	B	0	What is the most important intervention for a patient with bronchitis?	Give antitubercular drugs;;Give bronchodilators;;Give antibiotics routinely;;Restrict fluids	Bronchodilators open the airways and ease breathing. Most acute bronchitis is viral, so antibiotics are not routine.	التهاب الشعب: موسعات الشعب.	وش أهم تدخل لمريض التهاب الشعب الهوائية؟
+4930	A2	B	0	What is the most important nursing intervention for a patient with psoriasis?	Give antiviral medications;;Apply topical medications as prescribed;;Provide emotional support only;;Keep the skin dry with alcohol	Topical treatments (steroids, vitamin D analogs, emollients) control the plaques; emotional support also matters.	الصدفية: أدوية موضعية.	وش أهم تدخل تمريضي لمريض الصدفية؟
+4931	D
+4936	D
+4939	D
+4940	D
+4947	X
+4952	X
+4953	F2	A	0	A patient develops signs of fluid overload during an IV infusion. What should the nurse do first?	Stop or slow the infusion immediately;;Increase the rate;;Switch the IV fluid;;Lay the patient flat	The fluid is stopped to prevent more volume, the patient is sat up, and the physician is notified.	زيادة السوائل: نوقف المحلول.	مريض ظهرت عليه علامات زيادة السوائل أثناء المحلول. وش أول شي؟
+4956	D
+4962	F4	B	0	When giving several medications through an NGT, when should the nurse flush with water?	-	Flushing between each drug and after the last prevents drug interactions and tube blockage.	أدوية متعددة بالأنبوب: نشطف بين كل دواء.	لما تعطي الممرضة أكثر من دواء بالأنبوب، متى تشطف بالماء؟
+4966	F2	B	0	How should TPN be started?	-	TPN is increased gradually while glucose and electrolytes are monitored to avoid hyperglycemia and refeeding problems.	التغذية الوريدية: نبدأ تدريجيًا.	كيف نبدأ التغذية الوريدية الكاملة؟
+4968	M3	B	0	What is the most effective way to teach parents to give insulin injections?	Watch a video;;Practice on an injection pad or orange, then return-demonstrate;;Read a leaflet;;Listen to a lecture	Hands-on practice with a return demonstration builds skill and lets the nurse correct technique.	تعليم الأهل: تدريب عملي ثم إعادة العرض.	وش أفضل طريقة نعلم الأهل يعطون الإنسولين؟
+4970	D
+4971	D
+4978	D
+4980	D
+4982	D
+4985	D
+4987	D
+4990	A3	C	0	Which instruction is correct for a patient taking an SSRI?	-	Taking SSRIs with food reduces nausea and GI upset. Tyramine restriction is for MAOIs.	SSRI: مع الأكل لتقليل اضطراب المعدة.	أي تعليمات صحيحة لمريض ياخذ مضاد اكتئاب SSRI؟
+5018	A2	D	0	Which medication is a first-line drug for active tuberculosis?	Amoxicillin;;Ciprofloxacin;;Azithromycin;;Isoniazid	Isoniazid is a first-line TB drug, used with rifampin, pyrazinamide, and ethambutol.	السل: أيزونيازيد.	أي دواء من الخط الأول لعلاج السل النشط؟
+5031	D
+5033	D
+5035	D
+5036	D
+5041	F4	D	0	Which medication form is given rectally?	-	Suppositories are designed to melt at body temperature in the rectum.	اللبوس عن طريق الشرج.	أي شكل دوائي يُعطى عن طريق الشرج؟
+5042	F4	C	0	Which medication can be bought without a prescription?	-	Paracetamol is available over the counter. Insulin, antibiotics, and warfarin need a prescription.	بدون وصفة: باراسيتامول.	أي دواء ينشرى بدون وصفة؟
+5045	F4	A	0	Which over-the-counter medication is generally safe unless the patient has a specific contraindication?	-	OTC NSAIDs like ibuprofen are safe for most people, but are avoided in ulcers, kidney disease, or bleeding risk.	NSAIDs آمنة غالبًا بدون وصفة.	أي دواء بدون وصفة آمن عمومًا إلا لو فيه مانع؟
+5047	F4	B	0	Which term describes how a drug is absorbed, distributed, metabolized, and excreted?	-	Pharmacokinetics is what the body does to the drug. Pharmacodynamics is what the drug does to the body.	حركية الدواء = Pharmacokinetics.	أي مصطلح يصف امتصاص وتوزيع واستقلاب وإخراج الدواء؟
+5048	D
+5061	X
+5062	D
+5066	D
+5086	A2	C	0	A client with type 1 diabetes is admitted. Which medication order should the nurse clarify?	-	Metformin is for type 2 diabetes; type 1 patients need insulin, so the order is questioned.	سكري نوع 1: الميتفورمين يحتاج توضيح.	مريض سكري نوع 1 دخل المستشفى. أي دواء لازم الممرضة توضحه مع الطبيب؟
