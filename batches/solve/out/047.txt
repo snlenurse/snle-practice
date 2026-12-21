@@ -1,0 +1,40 @@
+7182	A1	D	0	A patient has tachycardia and hypotension. What is the most likely cause?	Hypertensive crisis;;Bradycardia;;Hypervolemia;;Hypovolemic shock	Loss of circulating volume lowers BP, and the heart speeds up to compensate.	تسرع نبض وهبوط ضغط = صدمة نقص الحجم.	مريض عنده تسرع نبض وهبوط ضغط. وش السبب الأرجح؟
+7192	X
+7200	D
+7205	X
+7207	A2	C	0	A hypertensive patient has angina, and the ECG shows T-wave inversion without ST elevation. What is the most likely diagnosis?	Myocardial infarction;;Heart failure;;Myocardial ischemia;;Pericarditis	T-wave inversion reflects ischemia; ST elevation would point to an evolving infarction.	انقلاب موجة T = نقص تروية.	مريض ضغط عنده ذبحة، والتخطيط فيه انقلاب موجة T بدون ارتفاع ST. وش التشخيص الأرجح؟
+7212	A4	A	0	Which formula is typically used to calculate fluid resuscitation for burns?	-	The Parkland formula: 4 mL x weight (kg) x % TBSA burned over 24 hours, half in the first 8 hours.	سوائل الحروق: معادلة باركلاند.	أي معادلة تُستخدم عادة لحساب سوائل الإنعاش للحروق؟
+7215	A4	D	0	Which finding indicates a problem with a colostomy?	Pink, moist stoma;;Slight swelling after surgery;;Formed stool output;;Dark purple stoma	A dark purple or black stoma means poor blood supply (ischemia) and must be reported at once.	الفغرة البنفسجية الغامقة = نقص تروية.	أي علامة تدل على مشكلة بالفغرة القولونية؟
+7229	D
+7241	A2	A	1	A patient with chronic respiratory disease (such as COPD) has an ABG. What result is commonly expected?	Compensated respiratory acidosis;;Metabolic alkalosis;;Normal values;;Respiratory alkalosis	CO2 retention in chronic lung disease causes respiratory acidosis, which the kidneys compensate by retaining bicarbonate.	مرض تنفسي مزمن: حماض تنفسي معاوض.	مريض بمرض تنفسي مزمن سوى غازات دم. وش النتيجة المتوقعة؟
+7244	D
+7255	A1	B	0	A patient with head trauma drinks excessive fluids and urinates frequently. What is the likely diagnosis?	-	Head injury can damage the pituitary, causing ADH deficiency (diabetes insipidus) with large dilute urine and thirst.	إصابة رأس + عطش وبول كثير = سكري كاذب.	مريض إصابة رأس يشرب سوائل كثير ويتبول كثير. وش التشخيص الأرجح؟
+7260	A1	B	0	ABG shows pH 7.48, PaCO2 30 mmHg, HCO3 24. What is the interpretation?	-	High pH with low CO2 and normal bicarbonate is respiratory alkalosis.	pH عالي + CO2 منخفض = قلوية تنفسية.	غازات الدم: pH 7.48 وCO2 30 وHCO3 24. وش التفسير؟
+7269	D
+7270	D
+7271	X
+7292	A1	C	0	A wife asks to help care for her husband in the ICU. What is the most appropriate action?	-	Involving family in simple care like mouth care, skin care, and grooming supports them and the patient safely.	نخليها تساعد بأشياء بسيطة مثل تفريش الأسنان.	زوجة تطلب تساعد بالعناية بزوجها بالعناية المركزة. وش التصرف الأنسب؟
+7299	D
+7304	D
+7312	D
+7315	X
+7316	X
+7318	D
+7319	X
+7321	A4	D	0	An 82-year-old dehydrated man with a femur fracture has HCT 0.45 (normal 0.42-0.52). The family asks if he has lost blood. What is the best response?	-	Dehydration concentrates the blood, so a normal HCT can hide real blood loss.	الجفاف يخلي الهيماتوكريت يبين طبيعي.	رجل عمره 82 عنده جفاف وكسر بالفخذ، والهيماتوكريت 0.45 طبيعي. أهله يسألون هل نزف؟ وش الرد؟
+7326	A1	B	0	The ECG shows PVCs. What should the nurse monitor?	-	The nurse watches the cardiac rhythm and how often PVCs occur, since frequent or multifocal PVCs can lead to VT.	الانقباضات البطينية المبكرة: نراقب النظم وتكرارها.	تخطيط القلب يُظهر انقباضات بطينية مبكرة. وش تراقب الممرضة؟
+7336	D
+7343	D
+7348	D
+7362	D
+7372	A1	C	0	An intubated patient begins to cry. What is the most appropriate nursing action?	-	Intubated patients cannot speak, so nodding, writing, or picture boards let them express their feelings and needs.	المريض المنبب: تواصل غير لفظي.	مريض عليه أنبوب تنفس بدأ يبكي. وش أنسب تصرف؟
+7379	X
+7380	D
+7382	D
+7383	X
+7384	D
+7385	D
+7387	A1	B	0	How is tidal volume estimated for mechanical ventilation?	-	Lung-protective settings use 6-8 mL/kg of ideal body weight.	حجم النفس: 6-8 مل/كجم من الوزن المثالي.	كيف نحسب حجم النفس لجهاز التنفس؟
+7388	F5	A	0	A CCU nurse gathers data on an MI patient with breathing difficulty and bradycardia. Which database is best?	-	A focused database collects data about a specific current problem.	مشكلة محددة: قاعدة بيانات مركزة.	ممرضة العناية القلبية تجمع بيانات لمريض جلطة عنده ضيق تنفس وبطء نبض. أي قاعدة بيانات أنسب؟
+7391	D
+7392	A4	A	0	Which IV fluid is given first for a severe burn?	-	Lactated Ringer's is the preferred isotonic crystalloid for burn resuscitation (Parkland).	الحروق: رينجر لاكتات.	أي محلول وريدي يُعطى أول للحروق الشديدة؟
