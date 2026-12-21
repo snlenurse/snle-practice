@@ -1,0 +1,40 @@
+4645	D
+4646	D
+4649	D
+4652	F4	A	0	A patient is allergic to sulfa drugs. Which medication should be avoided?	-	Trimethoprim-sulfamethoxazole (TMP-SMX) contains a sulfonamide and can cause a reaction.	حساسية السلفا: نتجنب TMP-SMX.	مريض عنده حساسية من السلفا. أي دواء يتجنبه؟
+4653	D
+4654	F1	C	0	A patient asks about a drug, and the nurse changes the topic. What is this?	-	Changing the subject blocks the patient's concern, which is non-therapeutic communication.	تغيير الموضوع = تواصل غير علاجي.	مريض سأل عن دواء والممرضة غيرت الموضوع. وش هذا؟
+4655	D
+4659	F4	B	0	A patient is due for morphine every 3 hours. At 3 hours he still has pain, but his respiratory rate is 8. What should the nurse do?	-	A respiratory rate of 8 means opioid-induced respiratory depression, so the dose is held and the physician notified.	تنفس 8: نوقف المورفين.	مريض عليه مورفين كل 3 ساعات، وبعد 3 ساعات يتألم لكن تنفسه 8. وش تسوي الممرضة؟
+4661	D
+4662	A2	D	0	When should the nurse give an antiemetic to a patient receiving chemotherapy?	Only if vomiting starts;;During the session;;30 minutes after the session;;30-60 minutes before the session	Giving the antiemetic before chemotherapy prevents nausea, which is easier than treating it once it starts.	مضاد الترجيع: قبل الكيماوي بـ30-60 دقيقة.	مريض على علاج كيماوي. متى تعطي الممرضة مضاد الترجيع؟
+4666	D
+4667	D
+4668	D
+4669	F2	A	0	An IV medication has infiltrated. What is the correct action?	-	The infusion is stopped and the cannula removed to prevent further fluid leaking into tissue; the limb is elevated.	تسرب المحلول: نوقف ونشيل الكانيولا.	محلول وريدي تسرب تحت الجلد. وش الإجراء الصحيح؟
+4670	A4	B	1	A post-appendectomy patient develops fever. Which interventions are appropriate?	-	Fever after surgery may signal infection; IV fluids and antibiotics as ordered treat it, with the cause investigated.	حرارة بعد الزائدة: سوائل ومضاد حيوي حسب الأمر.	مريض بعد استئصال الزائدة صار عنده حرارة. وش التدخلات المناسبة؟
+4671	X
+4672	M4	B	0	After tonsillectomy, a child swallows frequently. What does this indicate?	Pain;;Bleeding;;Infection;;Normal healing	Frequent swallowing is an early sign of bleeding as the child swallows trickling blood.	بلع متكرر بعد اللوز = نزيف.	بعد استئصال اللوزتين، الطفل يبلع كثير. وش يدل؟
+4679	D
+4682	D
+4686	X
+4688	D
+4689	D
+4692	D
+4694	X
+4696	A1	B	0	A patient with cardiac tamponade has muffled heart sounds. Which finding should the nurse monitor?	Pulse and respiratory rate only;;Pulsus paradoxus (systolic drop over 10 mmHg on inspiration);;Bowel sounds;;Temperature	Pulsus paradoxus is a key sign of tamponade, along with muffled heart sounds, low BP, and distended neck veins.	الانصباب القلبي: النبض المتناقض.	مريض عنده انصباب تاموري وأصوات قلب مكتومة. وش تراقب الممرضة؟
+4698	D
+4699	D
+4700	F4	B	0	A patient's respiratory rate is 10, and morphine is due. What should the nurse do?	-	A low respiratory rate means the opioid is held to avoid further respiratory depression.	تنفس 10: نوقف المورفين.	مريض تنفسه 10 وموعد المورفين. وش تسوي الممرضة؟
+4702	A2	B	0	A patient with pneumonia stops the antibiotic when symptoms improve. Is this correct?	-	The full course must be finished to clear the infection and prevent resistance and relapse.	لازم يكمل كورس المضاد كامل.	مريض التهاب رئوي وقف المضاد لما تحسن. هل هذا صحيح؟
+4703	F4	B	0	A patient with rheumatoid arthritis takes an antimalarial (hydroxychloroquine). Which side effect must be monitored?	Tinnitus;;Visual changes (retinal toxicity);;Hair loss;;Weight gain	Hydroxychloroquine can damage the retina, so regular eye exams are needed.	الهيدروكسي كلوروكين: تغيرات بالنظر.	مريض روماتويد ياخذ دواء ملاريا. أي عرض جانبي لازم نراقبه؟
+4705	F4	B	0	A patient is on patient-controlled analgesia (PCA). Which finding requires immediate attention?	Nausea;;Respiratory rate of 8;;Mild drowsiness;;Heart rate of 90	A respiratory rate of 8 signals opioid respiratory depression and needs immediate action.	مضخة المسكن: تنفس 8 خطر.	مريض على مضخة مسكن يتحكم فيها. أي علامة تحتاج تدخل فوري؟
+4706	D
+4710	F4	B	0	A 28 kg child is ordered amoxicillin 50 mg/kg/day divided every 8 hours. What is each dose?	-	50 x 28 = 1,400 mg/day; every 8 hours = 3 doses; 1,400 / 3 = about 467 mg.	1400 ÷ 3 = 467 ملغ.	طفل وزنه 28 كجم عليه أموكسيسيلين 50 ملغ/كجم/يوم مقسم كل 8 ساعات. كم الجرعة الواحدة؟
+4712	D
+4714	L3	A	0	What does the placebo effect mean?	-	The placebo effect is improvement caused by the patient's belief or expectation, not by the active drug.	البلاسيبو: تحسن بسبب الاعتقاد.	وش معنى تأثير الدواء الوهمي (البلاسيبو)؟
+4715	D
+4718	D
+4719	F2	B	0	Fifteen minutes into a blood transfusion, a postoperative patient feels cold and short of breath. What should the nurse do first?	Wait and observe;;Stop the transfusion, keep the line open with saline, and notify the doctor;;Slow the rate and give an antihistamine;;Continue the transfusion	Chills and dyspnea suggest a transfusion reaction, so the blood is stopped right away and the doctor notified.	تفاعل نقل الدم: نوقف النقل ونبلغ.	بعد 15 دقيقة من نقل الدم، المريض حس ببرد شديد وضيق نفس. وش أول شي؟
+4722	D
+4732	D

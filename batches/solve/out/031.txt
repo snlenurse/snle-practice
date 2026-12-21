@@ -1,0 +1,40 @@
+4733	X
+4771	X
+4773	X
+4778	D
+4779	X
+4780	F4	B	0	The order is 500 mg, and tablets are 250 mg. How many tablets?	-	500 / 250 = 2 tablets.	500 ÷ 250 = حبتين.	الطلب 500 ملغ والحبة 250 ملغ. كم حبة؟
+4781	F4	A	0	The order is 250 mg, and tablets are 125 mg. How many tablets?	-	250 / 125 = 2 tablets.	250 ÷ 125 = حبتين.	الطلب 250 ملغ والحبة 125 ملغ. كم حبة؟
+4782	F7	A	0	A student nurse witnesses a medication error. What is the correct immediate action?	-	The student reports it right away to the clinical instructor, who follows the facility's error process.	طالبة شافت خطأ: تبلغ المدربة فورًا.	طالبة تمريض شافت خطأ دوائي. وش التصرف الصحيح الفوري؟
+4784	M3	D	0	What is the best way to teach a 12-year-old to self-inject insulin?	Let her inject immediately without teaching;;Have her watch a video only;;Give her written instructions only;;Demonstrate the technique, then have her return-demonstrate	A demonstration followed by return demonstration lets the nurse check the skill and correct mistakes.	تعليم الإنسولين: عرض ثم تطبيق منها.	وش أفضل طريقة نعلم بنت عمرها 12 تحقن نفسها إنسولين؟
+4791	F7	D	0	The computer system is down when a medication is due. What should the nurse do?	Delay the medication until the system works;;Skip the dose and tell the physician later;;Use another nurse's login on another computer;;Give it on time using the downtime paper record and document manually	Downtime procedures let care continue safely on paper; entries are added to the system once it is back.	النظام واقف: نستخدم الورق ونوثق يدوي.	النظام معطل وجا وقت دواء المريض. وش تسوي الممرضة؟
+4794	X
+4796	D
+4801	D
+4809	D
+4813	F4	C	0	Which principle should the nurse always follow when calculating drug doses?	-	Rechecking the calculation, and having another nurse verify high-risk doses, prevents dosing errors.	الحسابات: نتأكد ونخلي ممرضة ثانية تراجع.	وش المبدأ اللي لازم تتبعه الممرضة دائمًا لما تحسب جرعات الأدوية؟
+4814	D
+4819	F4	A	0	Which value must the nurse know before calculating an IV rate in drops per minute?	-	The drop factor (gtt/mL) of the tubing is needed to convert volume into drops.	لازم نعرف معامل التنقيط.	قبل حساب سرعة المحلول بالنقاط/دقيقة، وش لازم تعرف الممرضة؟
+4824	A2	A	0	A nurse cares for a patient with bacterial pneumonia. Which intervention is appropriate?	-	Antibiotics treat the infection. Fluids are encouraged, not restricted, to thin secretions.	الالتهاب الرئوي: مضاد حيوي حسب الأمر.	ممرضة ترعى مريض التهاب رئوي بكتيري. أي تدخل مناسب؟
+4833	D
+4840	F4	B	0	A new medication triggers an automatic alert for an interaction with a current drug. What is the priority?	-	The nurse holds the new drug and contacts the prescriber to decide whether to change the order.	تنبيه تداخل دوائي: نوقف ونبلغ الطبيب.	دواء جديد طلع له تنبيه تداخل مع دواء حالي. وش الأولوية؟
+4843	A3	A	0	What is the safest way to give medication to a psychiatric patient?	-	Watching the patient swallow prevents cheeking, hoarding, or misuse of medication.	المريض النفسي: نتأكد إنه بلع الدواء.	وش أكثر طريقة آمنة لإعطاء دواء لمريض نفسي؟
+4852	F4	B	1	A patient says a tablet is not his because the color has changed. What should the nurse do?	Check the medication list only;;Check the doctor's order (and verify with pharmacy) before giving it;;Tell him it is his medication;;Tell him the doctor wrote a new order	When a patient questions a drug, the nurse stops and rechecks the order and the drug before giving it; it may be a different brand or an error.	المريض شك بالدواء: نتأكد من الأمر قبل الإعطاء.	المريض قال هذا مو دوائي ليش تغير لونه؟ وش تسوي الممرضة؟
+4861	F4	A	1	A diabetic patient says his medication looks different. The nurse confirms the drug name has changed. What should she tell him?	-	The same drug can be sold under different trade (brand) names, which can change the name and look of the tablet.	الدواء له أكثر من اسم تجاري.	مريض سكري يقول دواءه مو نفسه، والممرضة تأكدت إن الاسم تغير. وش ترد عليه؟
+4862	D
+4863	X
+4874	D
+4876	A3	C	1	A psychiatric patient is taking a benzodiazepine. Which substance can reduce its effect?	Tobacco;;Alcohol;;Caffeine;;Water	Caffeine is a stimulant that counteracts the calming effect of benzodiazepines, so it is limited.	الكافيين يقلل مفعول البنزوديازيبين.	مريض نفسي ياخذ بنزوديازيبين. أي مادة تقلل مفعوله؟
+4881	D
+4882	X
+4885	M1	B	0	Two nurses are discussing increasing an oxytocin infusion. What is the priority action?	-	Oxytocin is a high-alert drug, so the rate is increased only per physician order and protocol with close monitoring.	الأوكسيتوسين: حسب الأمر والبروتوكول.	ممرضتين يتكلمون عن زيادة سرعة الأوكسيتوسين. وش الإجراء الأولوي؟
+4886	D
+4889	X
+4894	F4	D	0	What are over-the-counter (OTC) medicines?	Prescription drugs;;Hospital-only drugs;;Experimental drugs;;Medicines that can be bought without a prescription	OTC medicines are sold directly without a prescription, such as some pain relievers.	OTC: أدوية بدون وصفة.	وش هي الأدوية بدون وصفة (OTC)؟
+4898	X
+4899	A3	A	0	What is a common side effect of antipsychotic medications?	-	Many antipsychotics have anticholinergic effects such as dry mouth, constipation, and blurred vision.	مضادات الذهان: جفاف الفم.	وش العرض الجانبي الشائع لمضادات الذهان؟
+4900	A3	C	0	What is a common side effect of atypical antipsychotics?	-	Atypical antipsychotics often cause weight gain and metabolic changes such as high glucose and lipids.	مضادات الذهان غير النمطية: زيادة وزن.	وش العرض الجانبي الشائع لمضادات الذهان غير النمطية؟
+4901	A2	A	0	Which side effect of isoniazid should nurses monitor for?	Hepatotoxicity;;Ototoxicity;;Nephrotoxicity;;Cardiotoxicity	Isoniazid can damage the liver, so liver enzymes and signs like jaundice are monitored.	الأيزونيازيد: تسمم الكبد.	أي عرض جانبي للأيزونيازيد لازم تراقبه الممرضة؟
+4902	D
+4903	A3	A	1	What is a common side effect of mood-stabilizing drugs such as lithium?	-	Nausea and GI upset are common, especially early in lithium therapy; tremor and thirst also occur.	مثبتات المزاج: غثيان.	وش العرض الجانبي الشائع لمثبتات المزاج؟
+4913	D

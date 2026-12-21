@@ -28,7 +28,7 @@
 4617	F4	A	0	Before giving digoxin, the nurse checks the apical pulse. At which rate should she withhold it and notify the doctor?	Heart rate 57;;Heart rate 120;;Heart rate 87;;Heart rate 75	Digoxin is held when the adult apical pulse is below 60.	أقل من 60 نوقف الديجوكسين.	قبل الديجوكسين الممرضة قاست النبض. عند أي رقم توقف الدواء وتبلغ الطبيب؟
 4618	D
 4619	D
-4622	F4	A	1	In an emergency, the doctor gives a verbal medication order. What should the nurse do?	-	The nurse writes the order down, reads it back to confirm, then gives it; the doctor signs it later.	الأمر الشفهي: نكتب ونعيد القراءة ثم نعطي.	في حالة طارئة الطبيب أعطى أمر دواء شفهي. وش تسوي الممرضة؟
+4622	F4	A	1	In an emergency, the doctor gives a verbal medication order. What should the nurse do?	Write the order down, read it back to the doctor, then give it;;Repeat the order and give it without writing;;Have another nurse listen, then give it;;Refuse the verbal order	The nurse writes the order down, reads it back to confirm, then gives it; the doctor signs it later.	الأمر الشفهي: نكتب ونعيد القراءة ثم نعطي.	في حالة طارئة الطبيب أعطى أمر دواء شفهي. وش تسوي الممرضة؟
 4623	D
 4626	D
 4627	F2	A	0	A nurse cares for a client with wound drainage. Before caring for another patient, what must she do?	-	Removing gloves and performing hand hygiene stops germs from being carried to the next patient.	بين المرضى: نشيل القفاز ونغسل اليدين.	ممرضة ترعى مريض عنده إفرازات جرح. قبل ما تروح لمريض ثاني وش لازم تسوي؟
