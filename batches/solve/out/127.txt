@@ -1,0 +1,40 @@
+19381	F1	C	0	A mother asks about her child's diagnosis before the physician arrives. What is the best response?	-	The nurse supports her and explains nursing care, while the physician gives the diagnosis.	نطمنها ونشرح الرعاية لين يجي الطبيب.	أم تسأل عن تشخيص طفلها قبل وصول الطبيب. وش أفضل رد؟
+19391	A3	A	0	A mother blames herself after the death of her child. Which approach is appropriate?	-	Listening without judgment and offering counseling help her work through guilt and grief.	دعم نفسي واستشارة.	أم تلوم نفسها بعد وفاة طفلها. أي أسلوب مناسب؟
+19394	D
+19398	D
+19401	D
+19407	X
+19408	X
+19414	D
+19427	F1	A	0	A mother is upset that her 2-year-old's hands are restrained while an NG tube is in place. What should the nurse explain?	-	Restraints are the last choice, removed as soon as possible and checked often.	التقييد عشان ما يسحب الأنبوب.	أم متضايقة من تقييد يد طفلها مع أنبوب التغذية. وش نشرح لها؟
+19433	M1	A	0	A mother of nine is admitted after giving birth. What should the nurse assess first?	-	After many births, the uterus contracts poorly and bleeding is more likely.	كثيرة الولادة: خطر نزيف.	أم لتسعة أطفال بعد الولادة. وش نقيّم أول؟
+19436	D
+19438	D
+19441	D
+19442	M3	A	0	Why is a baby's weight measured regularly?	-	Weight plotted on a growth chart is the quickest sign of nutrition problems.	الوزن: متابعة النمو والتغذية.	ليش نقيس وزن الرضيع بانتظام؟
+19450	X
+19458	X
+19465	D
+19466	D
+19472	M3	B	0	-	-	Attention on a toy or story reduces the brain's focus on pain.	تشتيت الانتباه = Distraction.	الممرضة تعطي الطفل لعبة وقت إجراء مؤلم. وش اسم الأسلوب؟
+19475	D
+19483	F0	B	0	Which statement about bone healing in children is correct?	It takes longer than in adults;;It is faster than in adults;;It never remodels;;It always needs surgery	A thick, active periosteum heals children's bones quickly.	عظام الأطفال تلتئم أسرع.	أي جملة صحيحة عن التئام العظام عند الأطفال؟
+19484	D
+19489	M3	B	0	After a head injury, a child has clear fluid from the nose. How can the nurse check for CSF at the bedside?	-	CSF contains glucose, unlike nasal mucus; beta-2 transferrin testing confirms it.	سائل من الأنف: نفحص الجلوكوز.	طفل بعد إصابة راس ينزل من أنفه سائل. كيف نتأكد إنه CSF؟
+19490	D
+19492	X
+19493	D
+19495	M3	B	0	Which is a classic sign of untreated phenylketonuria in a child?	-	Phenylalanine products give a mousy, musty smell; fair skin and delay also occur.	PKU: ريحة عفنة للبول.	أي علامة مميزة لمرض PKU غير المعالج؟
+19497	D
+19498	D
+19500	D
+19501	D
+19508	D
+19509	D
+19514	M3	B	1	Which position may help an older child with acute otitis media and a draining ear?	-	Lying on the affected side lets fluid drain, and warmth may ease pain. Some children feel better sitting up.	ينام على الأذن المصابة لتصريف السائل.	طفل عنده التهاب أذن مع إفراز. أي وضعية تساعده؟
+19518	M3	B	0	What isolation is needed for a child with suspected meningococcal meningitis?	-	Droplet precautions continue until 24 hours of effective antibiotics.	سحايا المكورات: عزل رذاذ.	طفل مشتبه بسحايا المكورات. أي عزل؟
+19519	D
+19521	M4	A	0	An infant with hydrocephalus is getting worse rapidly. What is the priority?	-	Rising pressure needs urgent CSF drainage, usually by a shunt.	تدهور سريع: نجهزه للعملية.	رضيع استسقاء دماغ حالته تتدهور بسرعة. وش الأولوية؟
+19524	D
+19527	M3	B	0	About what percentage of children with cerebral palsy have some cognitive impairment?	10%;;About 50%;;80%;;100%	Many have normal intelligence, so ability is assessed individually.	تقريبا نصفهم.	كم نسبة أطفال الشلل الدماغي اللي عندهم ضعف إدراكي؟
+19529	D

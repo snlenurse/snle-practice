@@ -16,7 +16,7 @@
 18173	D
 18176	M2	A	0	An infant with a cephalohematoma is at increased risk of which problem?	Jaundice (hyperbilirubinemia);;Hypoglycemia;;Diarrhea;;Hearing loss	The trapped blood breaks down and releases bilirubin.	تجمع دم بالراس: خطر صفار.	رضيع عنده cephalohematoma. أي مشكلة يزيد خطرها؟
 18180	D
-18187	M2	A	0	A newborn is covered with thick vernix over the entire body. What does this suggest about gestational age?	-	Vernix is heaviest before 37 weeks, stays only in creases at term and is absent post-term.	Vernix كثيف = خديج.	مولود مغطى كله بطبقة vernix كثيفة. وش عمره الحملي؟
+18187	M2	A	0	A newborn is covered with thick vernix over the entire body. What does this suggest about gestational age?	Preterm;;Full term;;Post-term;;It cannot be estimated	Vernix is heaviest before 37 weeks, stays only in creases at term and is absent post-term.	Vernix كثيف = خديج.	مولود مغطى كله بطبقة vernix كثيفة. وش عمره الحملي؟
 18189	D
 18190	D
 18195	D
@@ -27,7 +27,7 @@
 18206	A3	A	0	A postpartum mother refuses to see her newborn and avoids talking. What should the nurse do?	-	Listening without judgment may reveal depression, fear or grief that needs help.	نشجعها تعبر عن مشاعرها.	أم رافضة تشوف مولودها وما تتكلم. وش تسوي الممرضة؟
 18207	D
 18211	X
-18214	F5	C	0	A patient's blood pressure is 142/88 mmHg. What is the pulse pressure?	34 mmHg;;44 mmHg;;54 mmHg;;64 mmHg	Pulse pressure = systolic − diastolic = 142 − 88 = 54; about 40 is normal.	142 - 88 = 54.	ضغط المريض 142/88. كم ضغط النبض؟
+18214	F5	C	0	A patient's blood pressure is 142/88 mmHg. What is the pulse pressure?	34 mmHg;;44 mmHg;;54 mmHg;;64 mmHg	Pulse pressure = systolic − diastolic = 142 − 88 = 54; about 40 is normal.	الانقباضي ناقص الانبساطي = 54.	ضغط المريض 142/88. كم ضغط النبض؟
 18221	X
 18226	M2	B	1	A newborn with meconium-stained fluid has visible secretions blocking the airway and is not breathing well. What is the initial action?	Give a bath;;Clear the mouth and nose;;Give vitamin K;;Start feeding	Clearing the blocked airway comes first, then ventilation. Current guidelines do not advise routine suctioning of vigorous babies.	عقي يسد مجرى الهواء: شفط ثم تهوية.	مولود بسائل فيه عقي وما يتنفس زين ومجرى الهواء مسدود. وش أول إجراء؟
 18231	D

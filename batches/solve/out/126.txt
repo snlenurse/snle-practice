@@ -1,0 +1,40 @@
+19054	D
+19059	D
+19065	X
+19067	D
+19071	D
+19091	D
+19103	M3	A	0	What is the priority action for a child with a nosebleed?	-	Leaning forward keeps blood out of the throat; pressure is held for about 10 minutes.	نزيف الأنف: نضغط ويميل لقدام.	طفل عنده نزيف أنف. وش أول إجراء؟
+19104	D
+19105	M3	B	0	A child has a fever of 40°C. What advice helps reduce it?	-	Light clothes let heat escape; fluids and an antipyretic are also given.	حرارة: ملابس خفيفة وسوائل.	طفل حرارته 40. وش ننصح الأم؟
+19111	X
+19118	D
+19130	D
+19141	D
+19152	D
+19169	D
+19179	D
+19199	D
+19200	D
+19207	D
+19209	D
+19213	M4	B	0	Which finding is expected in a child with Wilms tumor?	-	The kidney tumor can release renin and raise blood pressure. The abdomen must not be palpated.	ورم ويلمز: ضغط عالي وممنوع جس البطن.	أي علامة متوقعة لطفل عنده ورم ويلمز؟
+19216	A1	B	1	A child arrives unconscious after a head injury and is breathing. What is the first action?	-	A neck injury is assumed until excluded, so the spine is protected while the airway is kept open. If breathing is poor, the airway comes first.	إصابة راس: تثبيت الرقبة مع مجرى الهواء.	طفل فاقد الوعي بعد إصابة راس ويتنفس. وش أول إجراء؟
+19224	D
+19229	A0	C	0	A school nurse visits an absent child with asthma and sends him to an asthma nurse. Which role is she performing?	-	Connecting a patient with another service is the referral role.	تحويله لخدمة ثانية = Referral.	ممرضة المدرسة زارت طفل ربو وحولته لممرضة ربو. أي دور؟
+19233	D
+19249	D
+19259	D
+19261	X
+19270	M3	B	0	What should the mother of a child with hypothyroidism watch for?	-	Low thyroid hormone slows growth and development; the others suggest too much hormone.	خمول الدرقية: تأخر نمو.	وش تراقب أم طفل عنده خمول الدرقية؟
+19284	D
+19285	D
+19292	M3	A	0	A child with rheumatic fever and carditis comes for follow-up. Which test is essential?	-	Echocardiography shows valve damage and heart function over time.	التهاب القلب: إيكو.	طفل حمى روماتيزمية مع التهاب قلب. أي فحص أساسي بالمتابعة؟
+19300	X
+19319	D
+19332	D
+19349	F3	C	0	A couple whose first child has a genetic disorder is worried about having another. What should the nurse do?	-	Genetic counseling explains the risk and options so the couple can decide for themselves.	مرض وراثي: استشارة وراثية.	زوجين طفلهم الأول عنده مرض وراثي وقلقانين. وش تسوي الممرضة؟
+19352	D
+19353	D
+19365	M2	B	0	A baby is brought to the clinic with yellow skin. What should be done first?	Reassure the mother and send them home;;Check the bilirubin level;;Check the mother's hemoglobin;;Stop feeding	Skin color alone is not reliable, so bilirubin guides treatment.	صفار: نقيس البيليروبين.	رضيع جاء العيادة وعنده صفار. وش أول إجراء؟
+19379	D

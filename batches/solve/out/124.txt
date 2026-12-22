@@ -1,0 +1,40 @@
+18672	D
+18675	M3	B	0	A full-term infant weighed 3 kg at birth. What is the expected weight at 12 months?	7 kg;;9 kg;;12 kg;;15 kg	Birth weight triples by one year: 3 × 3 = 9 kg.	عمر سنة: ثلاثة أضعاف وزن الولادة.	رضيع وزنه عند الولادة 3 كيلو. كم متوقع بعمر سنة؟
+18676	A0	D	0	A 5-year-old with a worsening cough and fever lives in a crowded house with a large family. What is her greatest risk factor?	-	Close contact lets respiratory germs pass easily between family members.	الازدحام ينقل عدوى التنفس.	طفلة عندها كحة وحرارة وتعيش ببيت مزدحم. وش أكبر عامل خطر؟
+18677	D
+18678	D
+18679	D
+18680	M3	C	0	What should a mother avoid giving as the main drink to her 10-month-old baby?	Breast milk;;Infant formula;;Cow's milk;;Small sips of water	Cow's milk before 12 months can cause iron deficiency and strain the kidneys.	قبل عمر سنة: ممنوع حليب البقر.	وش ما تعطي الأم رضيعها عمر 10 شهور كحليب أساسي؟
+18684	D
+18686	D
+18687	D
+18688	D
+18689	M3	C	0	A child has severe diarrhea. Which acid-base imbalance is expected?	-	Diarrhea loses bicarbonate, while vomiting alone loses acid and causes alkalosis.	إسهال شديد: حماض استقلابي.	طفل عنده إسهال شديد. أي اختلال حمضي متوقع؟
+18694	L3	B	0	A study will collect data from hospitalized children. Which consent is required?	-	Parents or guardians give written permission, and older children also give their assent.	بحث على الأطفال: موافقة الأهل.	بحث يجمع بيانات من أطفال منومين. أي موافقة نحتاج؟
+18697	M1	A	0	A mother who had mastitis with her first baby asks how to prevent it this time. What is the best response?	-	Frequent emptying stops milk from collecting, which is the main cause of infection.	الوقاية من التهاب الثدي: رضاعة حسب الطلب.	أم سبق وجاها التهاب بالثدي تسأل كيف تمنعه. وش نقول؟
+18700	M3	A	0	Which child needs a daily weight in the plan of care?	One receiving total parenteral nutrition;;One receiving oxygen;;One receiving an IV antibiotic;;One receiving chest physiotherapy	Weight shows whether nutrition and fluid balance are right during TPN.	مع TPN: وزن يومي.	أي طفل يحتاج وزن يومي؟
+18703	M3	B	0	Which body measurement is a quick indicator of malnutrition in a 9-month-old?	Head circumference;;Mid-upper arm circumference;;Chest circumference;;Foot length	Under 11.5 cm in children 6–59 months indicates severe malnutrition.	محيط الذراع يكشف سوء التغذية.	أي قياس يكشف سوء التغذية بسرعة لرضيع 9 شهور؟
+18706	A0	C	0	Two single parents marry, and one already has a child. What type of family is this?	Nuclear;;Extended;;Blended;;Single-parent	A blended (step) family joins children from earlier relationships.	زواج مع أطفال سابقين = Blended.	شخصين تزوجوا وواحد عنده طفل من قبل. وش نوع الأسرة؟
+18707	D
+18708	D
+18709	D
+18710	D
+18712	M4	B	0	-	-	CSF builds up when it is overproduced, blocked or poorly absorbed.	استسقاء الدماغ: خلل بين الإفراز والامتصاص.	وش يسبب استسقاء الدماغ؟
+18714	D
+18716	X
+18719	D
+18722	X
+18723	D
+18725	D
+18729	M3	A	0	A child with acute lymphocytic leukemia has low hemoglobin, WBCs and platelets. Which is a major risk?	-	Too few normal white cells leave the child open to life-threatening infection; bleeding is also watched.	لوكيميا وWBC ناقصة: خطر عدوى.	طفل لوكيميا كل خلايا دمه ناقصة. أي خطر أساسي؟
+18730	D
+18731	D
+18733	X
+18734	D
+18735	D
+18736	D
+18737	X
+18738	D
+18739	D
+18743	F4	C	0	A child weighing 8 kg needs oral rehydration solution at 75 mL/kg. What is the total amount?	300 mL;;450 mL;;600 mL;;800 mL	8 × 75 = 600 mL, given over 4 hours for some dehydration.	8 × 75 = 600 مل.	طفل وزنه 8 كيلو يحتاج محلول معالجة الجفاف 75 مل/كيلو. كم المجموع؟
+18748	D

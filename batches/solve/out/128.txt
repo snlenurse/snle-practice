@@ -1,0 +1,40 @@
+19530	A3	B	0	A nurse visits parents who recently lost their infant. What is the priority?	-	Being present and listening supports healthy grieving; future plans are discussed only when they are ready.	نخليهم يعبرون عن حزنهم.	ممرضة تزور أهل فقدوا رضيعهم. وش الأولوية؟
+19531	M3	B	0	Which respiratory rate is normal for a 2-year-old?	10;;24;;50;;70	The normal toddler range is about 20–30 breaths per minute.	تنفس عمر سنتين: 20-30.	كم معدل التنفس الطبيعي لطفل سنتين؟
+19533	D
+19541	M3	B	0	What should a nurse tell parents about expected reactions after the BCG vaccine?	Report any redness immediately;;Mild local swelling can be normal;;Give antibiotics;;Avoid bathing for a week	A small swelling appears after 2–6 weeks, may ulcerate slightly and leaves a scar.	بعد BCG: تورم بسيط طبيعي.	وش نقول للأهل عن المتوقع بعد تطعيم BCG؟
+19542	D
+19543	D
+19549	M3	B	0	What should the nurse teach the mother of an infant with a small PDA?	-	Small defects often close in the first year; follow-up checks growth and heart size.	PDA صغير: متابعة، غالبا يقفل.	وش نعلم أم رضيع عنده PDA صغير؟
+19556	D
+19561	M3	C	1	A nurse must give a 3 mL intramuscular injection to a 5-year-old. Which site is preferred?	-	The ventrogluteal muscle is thick and away from major nerves. Volumes above 2 mL in children are often divided according to policy.	حجم كبير لعمر 5: Ventrogluteal.	إبرة عضل 3 مل لطفل عمره 5. أي مكان أفضل؟
+19567	F6	A	0	A nurse wants to share a baby's photo with colleagues. What must she obtain first?	Written consent from the parent;;A colleague's opinion;;The visitor's permission;;No consent is needed	A photo is private health information; hospital policy must also allow it.	صورة الطفل: موافقة الأهل.	ممرضة تبي تشارك صورة رضيع. وش لازم تاخذ أول؟
+19572	F3	A	0	How should a nurse teach a child to inject insulin?	-	Parents support and supervise while the child learns with repeated practice.	تعليم الإنسولين: الطفل مع أهله.	كيف نعلم الطفل يعطي نفسه الإنسولين؟
+19580	X
+19593	D
+19595	D
+19596	D
+19598	M3	D	0	Which statement about rotavirus is true?	-	It spreads by the fecal-oral route, and the oral vaccine is given in the first months.	الروتا: كل ما ذكر.	أي جملة صحيحة عن فيروس الروتا؟
+19601	D
+19603	L2	C	0	A pediatric unit has frequent IV infiltration. What is the best improvement?	-	Training with competency checks corrects the cause of a repeated practice problem.	مشكلة متكررة: تدريب وتقييم كفاءة.	قسم أطفال يتكرر فيه تسرب المحاليل. وش أفضل حل؟
+19605	A3	B	0	A postpartum mother says, "Someone stole my baby and wants to kill me." What is the priority?	-	Delusions after birth suggest postpartum psychosis, an emergency for mother and baby.	ضلالات بعد الولادة: تقييم السلامة فورا.	أم بعد الولادة تقول أحد سرق طفلي ويبي يقتلني. وش الأولوية؟
+19606	D
+19614	M1	C	0	A baby of a mother with gestational diabetes is born weighing 4800 g. What is a major risk during birth?	High blood glucose;;Low birth weight;;Birth trauma such as shoulder dystocia;;Prematurity	A very large baby can injure the brachial plexus or clavicle; hypoglycemia follows after birth.	طفل كبير: إصابة وقت الولادة.	مولود وزنه 4800 لأم سكر حمل. وش الخطر وقت الولادة؟
+19618	X
+19620	X
+19630	X
+19637	D
+19645	D
+19654	D
+19659	D
+19670	D
+19671	D
+19676	M3	B	0	How should the urine output of an 11-month-old be measured?	Insert a catheter;;Weigh the diapers;;Ask the mother;;Count feeds	The dry weight is subtracted from the wet weight; 1 gram equals 1 mL.	بول الرضيع: وزن الحفاظ.	كيف نقيس بول رضيع 11 شهر؟
+19677	D
+19678	D
+19690	D
+19726	X
+19733	D
+19735	D
+19736	X
+19741	D
+19742	X

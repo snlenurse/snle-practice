@@ -1,0 +1,40 @@
+18615	D
+18616	M3	B	0	What best reduces fear in a 5-year-old before an intramuscular injection?	-	Preschoolers understand through play, so practicing on a doll gives a sense of control.	عمر 5: يلعب بالدمية أول.	طفل عمره 5 بياخذ إبرة. وش يخفف خوفه؟
+18618	D
+18619	M3	B	0	Which anatomical feature makes toddlers prone to otitis media?	-	Germs pass easily from the throat to the middle ear through a short, wide, horizontal tube.	قناة أوستاكي قصيرة وعريضة.	وش الصفة التشريحية اللي تخلي الأطفال معرضين لالتهاب الأذن؟
+18620	D
+18622	M3	D	0	A mother says her thriving baby often spits up small amounts of breast milk. What is the best advice?	Stop breastfeeding;;Feed only when he is very hungry;;Place him on his stomach to sleep;;Burp him and hold him upright after feeds	Small spit-ups are normal in a baby who is growing well; back sleeping remains the safe position.	ترجيع بسيط: نكرعه ونرفعه بعد الرضاعة.	أم تقول رضيعها يرجع شوي حليب ووزنه زين. وش ننصحها؟
+18623	M3	D	0	A student nurse reports that a 4-month-old has a heart rate of 165 bpm. What should the supervising nurse do?	-	Crying or an error can raise the reading, so it is confirmed before calling the physician.	قراءة غير طبيعية: نعيد القياس ونقيّم.	طالبة تمريض تقول نبض رضيع 4 شهور 165. وش تسوي المشرفة؟
+18624	D
+18625	D
+18626	X
+18627	D
+18628	D
+18633	F4	A	0	Why is indomethacin given to an infant with patent ductus arteriosus?	-	Prostaglandins keep the ductus open; indomethacin blocks them so it closes.	إندوميثاسين: يقفل القناة الشريانية.	ليش نعطي إندوميثاسين لرضيع عنده PDA؟
+18635	M3	B	0	By what age does an infant usually double the birth weight?	-	Weight doubles by about 5–6 months and triples by 12 months.	يتضاعف الوزن بعمر 6 شهور.	بأي عمر يتضاعف وزن الولادة؟
+18636	D
+18637	F4	B	0	What must the nurse check before giving digoxin to an infant?	-	The apical pulse is counted for a full minute; the dose is held if it is below 90–110 bpm.	الديجوكسين: نقيس نبض القلب دقيقة.	وش نقيس قبل إعطاء الديجوكسين لرضيع؟
+18638	X
+18639	M3	C	0	A child with bacterial meningitis has a seizure. What should the nurse do?	-	Safety and oxygen come first; restraining can cause fractures.	تشنج: نبعد الأشياء ونعطي أكسجين.	طفل سحايا يتشنج. وش تسوي الممرضة؟
+18640	D
+18642	D
+18643	F6	A	1	A severely injured child is brought by a stranger and needs blood immediately. What should be done?	-	In a life-threatening emergency, treatment proceeds under implied consent while the parents are being contacted, according to hospital policy.	خطر على الحياة: نبدأ العلاج ونتواصل مع الأهل.	طفل مصاب جابه شخص غريب ويحتاج دم فورا. وش نسوي؟
+18644	M3	A	0	A child with croup has a respiratory rate of 50 and a temperature of 38.5°C. What is the nursing priority?	Monitor respiratory status closely;;Give a full meal;;Examine the throat with a tongue blade;;Send the child to play	The swollen airway can close suddenly; increasing stridor and retractions are danger signs.	كروب: نراقب التنفس.	طفل كروب تنفسه 50 وحرارته 38.5. وش الأولوية؟
+18645	M3	B	0	A child in the ER has bruises of different colors and does not speak to anyone. What should the nurse suspect?	Fear of hospitals only;;Physical abuse;;Hearing loss;;Food allergy	Bruises of different ages with withdrawal are signs of abuse and must be reported.	كدمات بألوان مختلفة وصامت = عنف.	طفل عليه كدمات بألوان مختلفة وما يتكلم. وش نشتبه؟
+18646	M3	C	0	How should the nurse communicate with a child who may have been abused?	-	A gentle, unhurried manner builds trust; pressing questions can frighten the child.	لطف وهدوء مع الطفل.	كيف نتكلم مع طفل نشك إنه تعرض لعنف؟
+18647	D
+18649	D
+18650	D
+18651	D
+18652	D
+18653	M3	B	0	A mother asks how to feed her child with cerebral palsy safely. What should the nurse recommend?	-	Sitting upright with head support lowers the risk of choking.	شلل دماغي: ياكل وهو جالس.	أم تسأل كيف تأكل طفلها اللي عنده شلل دماغي. وش ننصحها؟
+18655	X
+18656	M3	B	0	Why is blood pressure checked often in a child with acute glomerulonephritis?	-	Fluid and sodium retention can raise pressure enough to cause seizures.	التهاب الكبيبات: خطر ارتفاع الضغط.	ليش نقيس ضغط طفل التهاب الكبيبات كثير؟
+18657	D
+18660	D
+18661	D
+18662	D
+18663	M3	A	0	What are the priorities for a 6-year-old with a painful sickle cell crisis?	-	Fluids reduce sickling and analgesia relieves severe pain.	نوبة المنجلية: سوائل ومسكن.	طفل 6 سنوات بنوبة ألم منجلية. وش الأولويات؟
+18666	D
+18667	F3	C	0	What must a child with celiac disease avoid?	-	Wheat, barley and rye contain gluten, which damages the bowel; rice and corn are safe.	سيلياك: ممنوع القمح.	وش يتجنب طفل عنده سيلياك؟
+18669	F6	C	1	An elderly patient has a DNR order. Two of his children agree, but the third asks to continue treatment. What should the nurse do?	Ignore the third child;;Cancel the order herself;;Arrange a discussion with the family and team about the DNR and the patient's needs;;Stop all care	Clear discussion resolves misunderstanding. Comfort care continues, because DNR does not mean no care.	خلاف على DNR: نرتب نقاش مع الأهل والفريق.	مريض عليه DNR وواحد من عياله رافض. وش تسوي الممرضة؟

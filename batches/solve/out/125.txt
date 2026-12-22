@@ -1,0 +1,40 @@
+18749	M3	B	0	What is important when examining a 10-year-old child?	-	School-age children are modest, so private areas are examined last with an explanation.	عمر المدرسة: الأعضاء الخاصة آخر شي.	وش مهم عند فحص طفل عمره 10؟
+18751	M0	A	1	A woman with a large uterine fibroid has no children. What should the nurse consider when planning care?	Her wish for future pregnancy and family planning;;Only her diet;;Only her work schedule;;Her hair color	Treatment choice depends on fertility wishes, since hysterectomy ends childbearing. Bleeding and pain are managed too.	ألياف وبدون أطفال: نراعي رغبة الحمل.	مريضة عندها ألياف كبيرة وما عندها أطفال. وش نراعي؟
+18752	M3	A	0	What is the priority instruction for a mother whose child has chickenpox?	-	The child is contagious until all lesions crust; aspirin is never given because of Reye syndrome.	جدري مائي: عزل لين تنشف الحبوب، وبدون أسبرين.	أم طفلها عنده جدري مائي. وش أهم تعليم؟
+18753	D
+18754	D
+18760	D
+18776	D
+18783	X
+18789	D
+18796	X
+18798	D
+18801	M3	A	0	A 2-year-old is in intensive care and the mother cannot stay. What best comforts the child?	-	A familiar object gives security and eases separation anxiety.	لعبته المفضلة تطمنه.	طفل سنتين بالعناية وأمه ما تقدر تبقى. وش يريحه؟
+18802	D
+18804	X
+18820	D
+18821	D
+18823	D
+18845	F3	C	0	How can parents best reduce painful crises in a 4-year-old with sickle cell anemia?	-	Good hydration keeps blood less thick and reduces sickling.	المنجلية: سوائل كثيرة.	كيف يقلل الأهل نوبات الألم لطفل عنده منجلية؟
+18846	M3	B	0	A 4-year-old has local swelling, pain and itching after a bee sting and is breathing normally. What is appropriate?	Prepare for intubation;;Remove the stinger and apply a cold compress;;Give an antipyretic only;;Apply heat	Local reactions need simple care; epinephrine is given if breathing or blood pressure is affected.	لسعة موضعية: نشيل الإبرة وكمادات باردة.	طفلة لسعتها نحلة وعندها تورم موضعي وتتنفس طبيعي. وش نسوي؟
+18847	D
+18852	D
+18860	D
+18874	F2	A	0	Which description fits a stage 1 pressure injury?	-	The skin is still closed but does not turn white when pressed.	مرحلة أولى: احمرار والجلد سليم.	أي وصف ينطبق على قرحة الفراش مرحلة أولى؟
+18884	M3	B	0	A 7-year-old has recurrent pain crises, fatigue and pallor. Which condition is most likely?	-	Pain crises are typical of sickle cell disease; fetal hemoglobin protects babies in the first months.	نوبات ألم وشحوب = منجلية.	طفل 7 سنوات عنده نوبات ألم وشحوب متكررة. وش الحالة؟
+18889	D
+18891	D
+18894	X
+18904	D
+18909	D
+18911	M2	B	0	A mother says her newborn's umbilical cord is oozing with a foul smell. What should the nurse advise?	-	This suggests omphalitis, which can lead to sepsis within hours.	سرة فيها صديد وريحة: طوارئ.	سرة المولود فيها إفراز وريحة كريهة. وش ننصح الأم؟
+18912	M3	A	0	Which behavior suggests ear pain from acute otitis media in an infant?	Rolling the head from side to side and pulling the ear;;Sleeping calmly;;Clapping hands;;Sucking the toes	Babies cannot describe pain, so head rolling and ear pulling are clues.	يحرك راسه ويسحب أذنه = ألم أذن.	أي تصرف يدل على ألم الأذن عند الرضيع؟
+18913	M3	A	0	Which sign shows that treatment for dehydration has worked in an infant?	-	Tears, moist mouth and more wet diapers mean fluid has been restored.	رجعت الدموع = تحسن الجفاف.	أي علامة تدل إن علاج جفاف الرضيع نجح؟
+18929	F6	C	0	A child with advanced cancer asks, "Am I going to die?" The family has asked staff not to tell. What should the nurse do?	-	The child needs honest support, so the team and family plan together how to answer.	نناقش الموضوع مع الفريق والأهل.	طفل سرطان يسأل: بموت؟ والأهل طالبين ما نقول. وش تسوي الممرضة؟
+18931	D
+18935	D
+18951	D
+18952	D
+18974	X
+19010	D
+19029	X
