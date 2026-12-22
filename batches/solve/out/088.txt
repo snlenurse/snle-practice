@@ -1,0 +1,40 @@
+13219	F4	B	0	Which medication group is first-line for obsessive-compulsive disorder?	Antibiotics;;SSRIs;;Antipsychotics alone;;Stimulants	SSRIs reduce obsessions, and work best with exposure and response prevention therapy.	الوسواس القهري: SSRIs.	أي مجموعة أدوية خط أول للوسواس القهري؟
+13220	D
+13221	D
+13222	A3	B	0	What is the most important early nursing intervention for a patient who has just stopped heavy substance use?	Promote independence;;Monitor for withdrawal symptoms;;Provide job training;;Encourage visitors	Withdrawal, especially from alcohol and benzodiazepines, can cause seizures and death.	بعد التوقف: نراقب أعراض الانسحاب.	وش أهم تدخل مبكر لمريض توقف للتو عن الإدمان؟
+13224	F4	D	0	What is the main benefit of antipsychotic medications?	Improve memory;;Prevent seizures;;Treat infection;;Reduce hallucinations and delusions	They act mainly on dopamine to control psychotic symptoms.	مضادات الذهان: تقلل الهلاوس والضلالات.	وش الفائدة الأساسية لمضادات الذهان؟
+13231	F1	A	0	What should the nurse do before using therapeutic touch?	Ask the patient's permission;;Assume everyone accepts touch;;Touch the head first;;Avoid eye contact	Touch has different meanings across cultures and people, so permission is asked first.	نستأذن قبل اللمس.	وش تسوي الممرضة قبل اللمس العلاجي؟
+13232	L2	D	1	Which statement best represents a hospital's vision?	Provide the quality of care we would want for ourselves;;Treat everyone with privacy and fairness;;Improve the responsiveness of our services;;Help local people live longer, healthier lives	A vision is a broad future picture; the others describe values and goals.	الرؤية: صورة المستقبل.	أي جملة تمثل رؤية المستشفى؟
+13235	A3	C	0	A patient says, "I need to take my medication to avoid relapse," and the nurse replies, "That is correct." Which technique is this?	Focusing;;Exploring;;Validating the patient's statement;;Reflecting	The nurse confirms that the patient's understanding is right.	تأكيد كلام المريض = Validating.	مريض قال لازم آخذ دوائي عشان ما أنتكس، وردت: صحيح. أي أسلوب؟
+13246	F4	A	0	Which food should a client taking an MAOI avoid?	Aged cheese;;Fresh bread;;Rice;;Fresh chicken	Aged cheese is high in tyramine, which can cause hypertensive crisis with MAOIs.	مع MAOI ممنوع الجبن المعتق.	أي أكل يتجنبه مريض ياخذ MAOI؟
+13251	D
+13254	A2	B	0	Which person has a preventable risk factor for dementia?	A man who uses his hearing aid;;A man with repeated head injuries from accidents;;A child learning to use an insulin pump;;A woman who walks daily	Head injury raises dementia risk and can be reduced by seat belts and helmets.	إصابات الرأس تزيد خطر الخرف.	أي شخص عنده عامل خطر للخرف نقدر نمنعه؟
+13259	D
+13263	D
+13264	D
+13265	D
+13271	A1	A	0	A patient with acute myocardial infarction has tachycardia, palpitations, jugular vein distention and fatigue. Which nursing diagnosis is most appropriate?	Decreased cardiac output;;Risk for infection;;Impaired skin integrity;;Impaired activity tolerance	The damaged heart pumps poorly, so blood backs up and the heart beats faster to compensate.	ضعف ضخ القلب = نقص النتاج القلبي.	مريض جلطة قلب عنده تسارع نبض وانتفاخ أوردة الرقبة وتعب. أي تشخيص تمريضي أنسب؟
+13286	X
+13293	D
+13294	F1	C	0	A patient asks a question and the nurse talks about something else. What is this called?	Clarifying;;Exploring;;Changing the subject;;Focusing	Changing the subject is a nontherapeutic block that ignores the patient's concern.	تغيير الموضوع: أسلوب غير علاجي.	المريض سأل والممرضة تكلمت عن شي ثاني. وش يسمى؟
+13298	A3	B	0	-	-	Short, frequent, quiet contact builds trust without overwhelming a withdrawn patient.	جلسات قصيرة متكررة تبني الثقة.	مريض اكتئاب شديد منعزل. وش الأولوية؟
+13302	D
+13304	D
+13307	X
+13312	F7	B	0	A patient is being transferred to the ward after general anesthesia. Which nursing action is the priority for safety?	Dress the patient in loose clothes;;Keep the side rails up;;Give morphine routinely;;Offer food	Drowsiness after anesthesia makes falling from the stretcher likely.	بعد التخدير: حواجز السرير مرفوعة.	مريض ينتقل للقسم بعد تخدير عام. وش أولوية السلامة؟
+13314	A4	B	0	A man is suspected of developing tetany after subtotal thyroidectomy. Which symptom best indicates it?	Frequent swallowing;;Pain and cramps in the hands and feet;;Tension on the suture line;;Bleeding on the back of the dressing	Accidental parathyroid injury lowers calcium, causing tingling and spasms of the hands and feet.	بعد الدرقية: تشنج اليدين = نقص كالسيوم.	رجل بعد استئصال الدرقية نشك بتكزز. أي عرض يدل عليه؟
+13317	D
+13322	F4	B	0	A woman with stage 3 breast cancer asks about the purpose of chemotherapy. What should the nurse say?	It removes the need for surgery;;It destroys cancer cells and helps prevent spread;;It guarantees no recurrence;;It only relieves pain	Chemotherapy travels through the blood to kill cancer cells throughout the body.	الكيماوي: يقتل الخلايا ويمنع الانتشار.	مريضة سرطان ثدي مرحلة ثالثة تسأل عن هدف الكيماوي. وش نقول؟
+13323	A4	C	0	A 43-year-old man has abdominal pain near the navel with guarding and marked lower quadrant tenderness. What is the immediate goal of care?	Teach splinting during coughing;;Give a laxative;;Assess the pain and report immediately;;Position on the left side	Guarding and tenderness suggest appendicitis or peritonitis, which needs urgent surgical review.	تصلب وألم أسفل البطن: نقيّم ونبلغ فورا.	رجل عنده ألم حول السرة وتصلب وألم أسفل البطن. وش الهدف الفوري؟
+13326	D
+13328	A4	C	0	A scrub nurse asks whether a three-minute surgical hand scrub is enough for the first case of the day. What should the circulating nurse do?	Say three minutes is only for between cases;;Tell her to scrub for exactly ten minutes;;Check that she is following the OR policy for surgical hand scrub;;Ask another nurse to scrub	Scrub time depends on the product and the hospital policy.	مدة الغسل الجراحي حسب سياسة العمليات.	ممرضة تعقيم تسأل هل 3 دقايق غسل تكفي لأول حالة. وش ترد الزميلة؟
+13330	D
+13331	X
+13332	X
+13333	X
+13335	D
+13339	A4	D	1	A 30-year-old woman with confirmed varicose veins asks about the surgical procedure. Which one is it?	Amputation;;Sclerotherapy;;Thermal ablation;;Vein ligation and stripping	Ligation and stripping is the surgical option; sclerotherapy and ablation are minimally invasive and now often preferred.	الدوالي: العملية ربط وسحب الوريد.	مريضة دوالي تسأل عن العملية الجراحية. وش هي؟
+13343	F3	C	0	A nurse comes to teach colostomy care, but the patient does not want to participate because the roommate has visitors. What should the nurse do?	Record the patient as noncompliant;;Say that discharge will be delayed;;Plan a time that suits both the patient and the nurse;;Pull the curtain and start teaching	Learning needs readiness and privacy, so another time is arranged.	نحدد وقت يناسب المريض.	مريض ما يبي تعليم الكولوستومي لأن فيه زوار بالغرفة. وش تسوي الممرضة؟
+13344	D
+13347	A2	A	0	A patient told that his HIV test is positive refuses to believe the result. Which short-term nursing goal is most appropriate?	Reduce anxiety;;Teach everything about the disease;;Refer him to another facility;;Discharge him	He is in shock and denial and cannot absorb teaching until his anxiety is lower.	صدمة وإنكار: نخفف القلق أول.	مريض طلع تحليله HIV إيجابي ورافض يصدق. أي هدف قصير المدى أنسب؟
+13353	D

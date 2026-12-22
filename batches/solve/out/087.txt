@@ -1,0 +1,40 @@
+13118	D
+13119	D
+13122	A3	A	0	A patient in a manic episode interrupts the group and talks loudly. What is the nurse's best action?	Ask the patient to lower the voice and sit near the nurse;;Ignore the behavior;;Cancel the group;;Restrain the patient	Calm, clear limits with the nurse nearby control the behavior in the least restrictive way.	حدود واضحة وهدوء.	مريض هوس يقاطع المجموعة ويتكلم بصوت عالي. وش أفضل تصرف؟
+13123	D
+13127	D
+13128	D
+13131	A3	A	0	-	-	Hopelessness and worthlessness are strong warning signs of suicide, so ask directly.	يأس وانعدام قيمة: نسأل عن الانتحار.	مريض يحس إنه بلا قيمة وبلا أمل. وش نقيّم بعدها؟
+13132	D
+13133	X
+13134	X
+13141	A3	B	0	A psychiatric patient ready for discharge refuses to leave the hospital. What is the most appropriate action?	Call security;;Refer to the social worker and support team;;Force the patient out;;Document and ignore	The refusal may reflect fear, lack of a home or poor support, which the team can assess.	نحوله للأخصائي الاجتماعي.	مريض نفسي جاهز للخروج ورافض يطلع. وش أنسب تصرف؟
+13142	X
+13146	X
+13149	A3	D	0	Which manifestation may be seen in schizophrenia?	-	Schizophrenia can include ideas of reference, agitation and hallucinations.	الفصام: كل ما ذكر.	أي من هذي الأعراض ممكن نشوفه بالفصام؟
+13152	A3	A	1	A patient with schizophrenia says, "Sea, airport, bus." Which term describes this speech?	Word salad;;Neologism;;Echolalia;;Clang association	Word salad is a mix of unrelated words without meaning. If full sentences only lack connection, it is loose association.	كلمات بدون رابط = Word salad.	مريض فصام يقول: بحر، مطار، باص. وش اسم هذا الكلام؟
+13155	X
+13157	D
+13158	A3	B	0	Which teaching approach is best for a patient with schizophrenia?	Complex medical explanations;;Simple, clear, structured instructions;;Long group discussions;;Written articles only	Short, concrete instructions suit limited attention and disorganized thinking.	الفصام: تعليمات بسيطة وواضحة.	أي أسلوب تعليم أفضل لمريض الفصام؟
+13160	D
+13162	A3	B	0	What is the best response to a patient with PTSD who is having a flashback?	Ask for full details of the trauma;;Reassure the patient of safety and reorient to the present;;Ask about family history;;Leave the patient alone	During a flashback, the patient relives the event, so grounding and safety come first.	نطمنه إنه بأمان ونرجعه للحاضر.	مريض PTSD يعيش لحظة الصدمة من جديد. وش أفضل تصرف؟
+13168	D
+13170	A3	C	1	During an interview, a psychiatric patient moves too close to the nurse. What should she do?	Shout and push the patient;;Change the topic;;Stay calm and step back to keep a safe distance;;Turn her back and leave	Keeping calm and restoring distance protects both people without provoking the patient. A polite verbal limit can follow.	نتراجع بهدوء ونحافظ على مسافة.	مريض نفسي يقرب زيادة من الممرضة وقت الكلام. وش تسوي؟
+13171	D
+13172	D
+13180	X
+13181	D
+13186	D
+13187	D
+13189	D
+13191	D
+13196	D
+13198	D
+13203	A3	D	0	What is bipolar disorder?	Persistent low mood only;;Repeated anxiety episodes;;Loss of memory;;Episodes of mania or hypomania alternating with depression	Mood swings between high and low episodes that last days to weeks.	ثنائي القطب: هوس واكتئاب.	وش هو اضطراب ثنائي القطب؟
+13211	D
+13212	A3	A	0	What is the first priority for a severely underweight patient with anorexia nervosa?	Restore nutrition and correct electrolytes;;Discuss body image;;Family therapy;;Exercise program	Electrolyte problems and malnutrition threaten the heart; therapy follows medical stability.	فقدان الشهية الشديد: التغذية والأملاح أول.	وش الأولوية لمريضة فقدان شهية عصبي بوزن منخفض جدا؟
+13213	A3	C	0	Which nonpharmacological intervention helps a patient with an anxiety disorder?	Caffeine;;Avoiding sleep;;Relaxation techniques;;Social isolation	Deep breathing and muscle relaxation lower body tension and give a sense of control.	القلق: تمارين استرخاء.	أي تدخل بدون أدوية يساعد مريض القلق؟
+13214	F4	B	0	Which medication group is the mainstay for bipolar disorder?	Antihistamines;;Mood stabilizers;;Antibiotics;;Stimulants	Mood stabilizers such as lithium and valproate prevent both mania and depression.	ثنائي القطب: مثبتات المزاج.	أي مجموعة أدوية أساسية لثنائي القطب؟
+13216	A2	B	0	What is the priority nursing intervention for a patient with delirium?	Teach new skills;;Maintain safety while the cause is treated;;Leave the patient alone;;Give complex instructions	Delirium is sudden and reversible, and confused patients can fall or pull out lines.	الهذيان: السلامة وعلاج السبب.	وش أولوية التمريض لمريض الهذيان؟
+13217	D
+13218	A3	A	0	What is the most important nursing assessment for a patient with major depression?	Suicide risk;;Food preferences;;Hobbies;;Reading level	Safety comes first, because depression raises the risk of suicide.	الاكتئاب: نقيّم خطر الانتحار.	وش أهم تقييم لمريض الاكتئاب الشديد؟

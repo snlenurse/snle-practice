@@ -1,0 +1,40 @@
+13420	A1	A	0	A patient with a tracheostomy suddenly has difficulty breathing. What should the nurse do first?	Suction the airway;;Increase IV fluids;;Raise the legs;;Apply ice	Secretions are the most common cause of sudden blockage.	تراك وضيق تنفس مفاجئ: شفط.	مريض تراك جاه ضيق تنفس فجأة. وش أول شي؟
+13422	A4	C	1	What should the nurse advise a patient after hemorrhoidectomy?	Stay in bed for 1 week;;Drink less water;;Avoid heavy lifting for several weeks;;Eat a low-fiber diet	Lifting and straining raise pressure and can cause bleeding. The exact period varies by surgeon.	بعد البواسير: لا تشيل ثقيل.	وش ننصح المريض بعد عملية البواسير؟
+13423	A4	A	0	A patient has neck swelling and stridor after thyroidectomy. What is the first nursing action?	Assess the airway and call for help;;Give an analgesic;;Elevate the legs;;Offer water	A hematoma or edema can close the airway within minutes.	تورم رقبة وصرير: مجرى الهواء أول.	مريض بعد الدرقية عنده تورم رقبة وصرير. وش أول إجراء؟
+13424	D
+13425	D
+13426	A4	B	0	After thyroidectomy, how should the nurse check for hidden bleeding?	Weigh the patient;;Check behind the neck;;Check the feet;;Look only at the front of the dressing	Blood drains by gravity to the back of the neck and may not show on the dressing.	نزيف الدرقية: نشوف ورا الرقبة.	بعد عملية الدرقية، كيف نتأكد إنه ما فيه نزيف مخفي؟
+13428	A4	C	0	A scrub nurse is counting sponges before closure when the surgeon asks for sutures. What should she do?	Ignore the surgeon;;Give the sutures and finish counting later;;Tell the surgeon that the count is not finished yet;;Stop counting completely	A correct count before closure prevents leaving items inside the patient.	العد أول وبعدها الإغلاق.	ممرضة تعقيم تعد الشاش والجراح طلب خيوط. وش تسوي؟
+13429	D
+13430	D
+13431	X
+13434	A1	B	0	A patient's central venous pressure is 1 mmHg and Hb is 9.8 g/dL. What should be given first?	Packed red cells;;IV normal saline;;A diuretic;;Dopamine	Normal CVP is about 2–8 mmHg; a low value means low volume, so fluid is replaced first.	CVP منخفض = نقص سوائل.	مريض CVP عنده 1 والهيموجلوبين 9.8. وش نعطي أول؟
+13435	A4	A	0	Which finding suggests a complication of Buck's traction?	Swelling and numbness of the toes;;Less muscle spasm;;Warm pink toes;;Strong pedal pulse	Swelling and numbness mean pressure on nerves or vessels, so neurovascular checks are regular.	شد بك: تورم وتنميل الأصابع.	أي علامة تدل على مضاعفة لشد Buck؟
+13437	F3	A	0	Which health education is appropriate after an appendectomy?	Resume activity gradually and avoid heavy lifting;;Stay in bed for a month;;Lift weights after 2 days;;Remove the stitches at home	Gradual activity prevents clots while the abdominal wound heals.	بعد الزايدة: حركة تدريجية وبدون شيل ثقيل.	أي تثقيف مناسب بعد استئصال الزايدة؟
+13438	X
+13439	D
+13440	D
+13442	D
+13443	A4	C	0	-	-	Direct pressure controls bleeding right away; then the surgeon is informed.	دم من الجرح: نضغط عليه أول.	شفت دم جديد من موقع الجراحة. وش تسوي أول؟
+13444	A4	D	0	A patient has a multinodular goiter compressing the trachea and esophagus, with difficulty swallowing and breathing. What is the preferred treatment?	Iodine;;Thyroid hormone;;Radioactive iodine;;Surgical removal of the abnormal thyroid	Compression symptoms threaten the airway and need surgical relief.	دراق ضاغط على القصبة: عملية.	مريض دراق عقدي ضاغط على القصبة والمريء. وش العلاج الأفضل؟
+13445	D
+13448	A4	B	0	Which patient is at highest risk of electrolyte imbalance?	Patient with a sigmoid colostomy;;Patient with an ileostomy;;Patient with a gastrostomy who tolerates feeding;;Patient with a healed wound	Ileostomy output is liquid and rich in sodium, potassium and water.	الإليوستومي: فقد سوائل وأملاح.	أي مريض أعلى خطر لاختلال الأملاح؟
+13453	L1	C	0	A patient with diabetes has a foot ulcer. Which specialist should join the multidisciplinary team?	Psychiatrist;;Dermatologist for hair loss;;Podiatrist;;Cardiac surgeon	A podiatrist removes dead tissue, relieves pressure and prevents amputation.	قرحة قدم سكري: أخصائي القدم.	مريض سكري عنده قرحة بالقدم. أي أخصائي نضيفه للفريق؟
+13454	D
+13455	F6	A	1	-	-	Surgery cannot legally begin without valid consent, except in a life-threatening emergency. The others are also part of preparation.	قبل أي عملية: موافقة مستنيرة.	وش أهم متطلب قبل أي عملية؟
+13460	F3	D	0	A woman receiving chemotherapy reports a sore throat. Which food is most appropriate?	Raw fruit and vegetables;;Raw seafood;;Dried fruit and nuts;;Pasteurized soft cheese	Soft pasteurized food is gentle on the throat and safe when immunity is low.	كيماوي والتهاب حلق: أكل طري مبستر.	مريضة كيماوي عندها التهاب حلق. أي أكل أنسب؟
+13464	A4	A	0	What is a percutaneous nephrolithotomy?	Removing a kidney stone through a small skin incision;;Breaking stones with external sound waves;;Removing the whole kidney;;Removing stones from the bladder	A scope enters the kidney through the back; external shock waves are ESWL.	PNL: إزالة الحصى بفتحة صغيرة بالجلد.	وش هي عملية percutaneous nephrolithotomy؟
+13468	A2	A	0	A 65-year-old woman with mitral stenosis is admitted for valve replacement. Which childhood illness did she most likely have?	-	Untreated streptococcal pharyngitis can cause rheumatic fever, which scars the mitral valve.	تضيق الميترالي: التهاب حلق عقدي بالطفولة.	مريضة عندها تضيق الصمام الميترالي. أي مرض بالطفولة غالبا أصابها؟
+13500	D
+13503	A2	C	0	A patient with diabetes has numbness and burning pain in the feet. Which specialist is most appropriate?	Cardiologist;;Ophthalmologist;;Neurologist;;Dermatologist	These symptoms indicate diabetic peripheral neuropathy.	تنميل القدم: طبيب أعصاب.	مريض سكري عنده تنميل وحرقان بالقدم. أي طبيب أنسب؟
+13504	A4	B	0	-	-	Fever with raised white cells after surgery indicates infection, and diabetes slows healing.	حرارة وWBC عالي = التهاب.	مريض سكري بعد البتر عنده حرارة وارتفاع WBC. وش نشتبه؟
+13515	D
+13522	D
+13528	A4	B	0	-	-	Anticoagulants slow clotting, so gums, urine, stool and the wound are checked for blood.	مميع بعد العملية: نراقب النزيف.	مريض على مميع بعد عملية. وش أهم شي نراقبه؟
+13529	D
+13531	A4	C	0	Where is a chest tube for draining fluid commonly inserted?	Midline of the chest;;2nd intercostal space at the sternum;;5th–6th intercostal space, midaxillary line;;8th–9th intercostal space beside the spine	Fluid collects low, so the tube is placed lower at the side; tubes for air are placed higher.	أنبوب الصدر للسوائل: الفراغ 5-6.	وين ينحط أنبوب الصدر لتصريف السوائل؟
+13534	A4	B	1	Which postoperative client should the nurse see first?	Stable client 6 hours after appendectomy;;Client 1 hour after breast surgery with pain;;Client ready for discharge;;Client waiting for lab results	The most recent surgery with a new complaint carries the highest risk of bleeding and instability.	الأحدث عملية وعندها ألم: الأولوية.	أي مريض بعد عملية نشوفه أول؟
+13541	A4	A	1	Which stoma finding after surgery should cause concern?	Leakage of stool around the appliance onto the skin;;Pink-red color;;Slight swelling;;Minimal discharge	Leakage damages the skin and means that the appliance does not fit. Dark or pale color is even more urgent.	تسريب حول الكيس: يضر الجلد.	أي ملاحظة على الستوما بعد العملية تقلقنا؟
+13544	A4	B	0	-	-	Deep breaths open the alveoli and prevent atelectasis and pneumonia.	السبايروميتر: يمنع مضاعفات الرئة.	وش هدف جهاز incentive spirometer بعد عملية البطن؟
+13550	A4	B	1	A patient has warmth and swelling after knee arthroplasty. What should the nurse do first?	Notify the doctor without assessing;;Assess for tenderness, pain and calf signs;;Apply a warm compress;;Encourage ambulation	Assessment comes first to detect infection or DVT; then the doctor is informed.	نقيّم الألم والعلامات ثم نبلغ.	مريض بعد مفصل الركبة عنده حرارة وتورم. وش أول شي؟
+13553	F6	D	1	A patient who signed surgical consent changes his mind just before surgery. What should the nurse do?	Proceed anyway;;Tell him it is too late;;Ignore it;;Stop the preparation and inform the surgeon	Consent can be withdrawn at any time; the surgeon then explains the risks and options.	من حق المريض يسحب موافقته: نبلغ الجراح.	مريض وقع على العملية وغير رأيه بآخر لحظة. وش تسوي الممرضة؟
