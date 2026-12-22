@@ -1,0 +1,40 @@
+14923	M1	C	0	A postpartum woman says, "I am exhausted, hopeless and can't do anything." What should the nurse ask next?	"Do you eat well?";;"Is there a family member you can talk to?";;"Do you have thoughts of harming yourself or your baby?";;"Do you want another baby?"	Hopelessness after birth calls for direct screening for danger to mother and baby.	يأس بعد الولادة: نسأل عن إيذاء النفس أو الطفل.	أم بعد الولادة تقول أنا يائسة وما أقدر أسوي شي. وش نسألها بعدها؟
+14924	M1	B	1	A boggy uterus becomes firm after massage, but the woman has passed a large amount of blood. What is the next action?	Start iron tablets;;Check vital signs;;Keep massaging continuously;;Let her walk	Vital signs show the effect of the blood loss and guide the report to the physician, which follows at once.	بعد ما تماسك الرحم: العلامات الحيوية ثم نبلغ.	الرحم تماسك بعد التدليك والأم نزفت كثير. وش الخطوة الجاية؟
+14926	M1	B	0	Where is the uterine fundus at 40 weeks of pregnancy?	At the umbilicus;;Slightly below the xiphoid process after lightening;;At the symphysis pubis;;It cannot be felt	The fundus reaches the xiphoid at 36 weeks, then drops as the baby's head engages.	أسبوع 40: ينزل شوي عن 36.	وين يكون قاع الرحم بالأسبوع 40؟
+14927	M1	A	0	Which low-dose medication may a pregnant woman be given to reduce clotting and the risk of preeclampsia?	-	Low-dose aspirin is used in pregnancy; warfarin can harm the fetus.	أسبرين جرعة خفيفة بالحمل، والوارفارين ممنوع.	أي دواء بجرعة خفيفة ممكن تاخذه الحامل للوقاية من التجلط؟
+14928	M1	C	0	A pregnant woman has abdominal pain and the fetal heart rate is 70 bpm. What should the nurse do first?	Call the doctor and wait;;Write the report;;Turn her to the left side;;Give her food	Left lateral position quickly improves blood flow to the fetus, and help is called at the same time.	نبض الجنين 70: على الجنب اليسار.	حامل عندها ألم ونبض الجنين 70. وش أول إجراء؟
+14929	D
+14930	M1	C	0	Which drug is given to a pregnant woman having eclamptic seizures?	Diazepam;;Phenytoin;;Magnesium sulfate;;Midazolam	Magnesium sulfate is the drug of choice to stop and prevent eclamptic seizures.	تشنج الحمل: مغنيسيوم سلفات.	أي دواء ينعطى لحامل عندها تشنج بسبب تسمم الحمل؟
+14932	M1	A	0	Which is a symptom of hypoglycemia in a pregnant woman?	Blurred vision;;Dry mouth;;Polyuria;;Fruity breath	Low glucose affects the brain, causing blurred vision, sweating and shakiness; the others indicate high glucose.	هبوط السكر: تشوش نظر ورجفة.	أي عرض لهبوط السكر عند الحامل؟
+14933	D
+14937	D
+14939	D
+14942	X
+14943	D
+14944	M1	B	0	A pregnant woman cries easily without a clear cause. What is this called?	Depression;;Mood swings;;Ambivalence;;Psychosis	Hormone changes make emotions shift quickly; ambivalence is mixed feelings about the pregnancy itself.	بكاء بدون سبب = تقلب مزاج.	حامل تبكي بسهولة بدون سبب. وش يسمى؟
+14945	D
+14946	X
+14947	L1	C	0	One nurse provides all care for six assigned patients during the shift. Which nursing care delivery system is this?	Functional nursing;;Team nursing;;Total patient care;;Case management	In total patient care, one nurse does everything for the assigned patients; functional nursing divides tasks.	ممرضة تسوي كل الرعاية = Total patient care.	ممرضة تقدم كل الرعاية لستة مرضى بالشفت. أي نظام هذا؟
+14948	X
+14950	M1	D	0	How can a mother monitor her baby's well-being at home every day?	Blood tests;;Weighing herself hourly;;Nonstress test;;Counting fetal kicks	About 10 movements in 2 hours is reassuring; fewer should be reported.	بالبيت: عد حركات الجنين.	كيف تتابع الأم صحة جنينها بالبيت يوميا؟
+14951	D
+14952	D
+14953	X
+14954	M1	C	0	What is the most common cause of spontaneous abortion before 12 weeks?	Maternal stress;;Infection;;Fetal chromosomal abnormalities;;Exercise	About half of early losses are due to chromosomal errors, so the mother is not to blame.	إجهاض مبكر: خلل كروموسومات الجنين.	وش أشهر سبب للإجهاض التلقائي قبل 12 أسبوع؟
+14955	M1	B	0	Which term describes the relation of the presenting part to a specific quadrant of the maternal pelvis?	-	Position is written with letters such as LOA; lie compares the spines of mother and baby.	علاقة الجزء النازل بحوض الأم = Position.	أي مصطلح يوصف علاقة الجزء النازل من الجنين بجهة حوض الأم؟
+14957	M1	A	0	What is a long-term benefit of breastfeeding for the baby?	Lower risk of obesity and diabetes;;More ear infections;;Faster weight gain than formula;;No need for vaccines	Breast milk also provides antibodies that protect against infections.	الرضاعة تقلل السمنة والسكري.	وش فائدة الرضاعة الطبيعية للطفل على المدى البعيد؟
+14958	M1	C	0	-	-	The non-pregnant uterus weighs about 60 g and reaches about 1000 g at term.	الرحم بدون حمل: 60 جرام.	كم وزن الرحم تقريبا بدون حمل؟
+14961	D
+14963	M1	B	0	What is the period that begins right after delivery called?	Neonatal period;;Puerperium;;Antepartum;;Intrapartum	The puerperium is the 6 weeks after birth, when the body returns to its pre-pregnant state.	بعد الولادة مباشرة = النفاس.	وش تسمى الفترة اللي تبدأ بعد الولادة مباشرة؟
+14964	M1	B	1	Which nursing diagnosis applies after any type of abortion and guides early monitoring?	Impaired mobility;;Risk for infection;;Constipation;;Impaired vision	Open tissue and retained products can become infected. Bleeding is watched first, and grief is also supported.	بعد الإجهاض: خطر العدوى والنزيف.	أي تشخيص تمريضي مهم بعد أي نوع إجهاض؟
+14966	M1	D	0	What is the most important check after the placenta is delivered?	-	Retained pieces stop the uterus from contracting and cause hemorrhage.	نتأكد إن المشيمة والأغشية كاملة.	وش أهم شي نتأكد منه بعد نزول المشيمة؟
+14967	D
+14969	D
+14970	D
+14971	M1	B	1	During a postpartum assessment, the nurse finds large clots in the lochia. What is the most appropriate action?	-	Large clots may mean uterine atony or retained tissue. Clots smaller than a plum can be normal, so the fundus is checked as well.	جلطات كبيرة بعد الولادة: نبلغ الطبيب.	الممرضة لقت جلطات كبيرة بإفرازات الأم بعد الولادة. وش أنسب إجراء؟
+14972	D
+14973	D
+14975	D
+14978	D
+14981	M1	B	0	Which postpartum order should the nurse question for a woman who had preeclampsia?	Magnesium sulfate;;Methylergonovine;;Paracetamol;;Oxytocin	Methylergonovine constricts vessels and can raise blood pressure dangerously.	ضغط الحمل: ممنوع Methergine.	أي أوردر لازم تستفسر عنه الممرضة لأم كان عندها تسمم حمل؟
+14983	M1	A	1	What should the nurse especially check on the third postpartum day?	Milk flow and breast engorgement;;Uterine prolapse;;Return of menstruation;;Complete involution of the uterus	Milk usually comes in on days 2–4, so the breasts are assessed. The uterus takes about 6 weeks to involute.	اليوم الثالث: نزول الحليب.	وش نفحص خصوصا باليوم الثالث بعد الولادة؟

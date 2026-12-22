@@ -1,0 +1,40 @@
+14785	D
+14786	D
+14789	M1	A	0	On the fourth day after a cesarean, a mother has a positive Homans' sign. Where is the pain felt?	-	Calf pain on bending the foot upward suggests deep vein thrombosis, although the test is not reliable alone.	علامة هومان: ألم بالساق الخلفية.	أم باليوم الرابع بعد القيصرية وعلامة هومان إيجابية. وين الألم؟
+14790	M1	A	0	A pregnant woman's previous baby had a cleft lip and palate. Which foods best help prevent recurrence?	-	Green vegetables and citrus are rich in folate, which lowers the risk of clefts and neural tube defects.	فوليك أسيد: خضار ورقية وحمضيات.	حامل ولدها السابق عنده شفة أرنبية. أي أكل يساعد بمنع التكرار؟
+14791	M1	B	0	During oxytocin induction at 41 weeks, a woman has 5–6 strong contractions in 10 minutes. What is the best nursing action?	-	More than 5 contractions in 10 minutes is tachysystole, which reduces fetal oxygen.	تقلصات زايدة مع أوكسيتوسين: نوقفه.	حامل على أوكسيتوسين عندها 5-6 تقلصات قوية بـ10 دقايق. وش أفضل تصرف؟
+14792	M1	C	0	A pregnant woman has leg pain from varicose veins. What should the nurse advise?	Sit with legs crossed;;Stand for long periods;;Wear well-fitting compression stockings and elevate the legs;;Massage the veins firmly	Compression and elevation help blood return and reduce pain and swelling.	دوالي الحمل: شراب ضاغط ورفع الرجلين.	حامل عندها ألم من دوالي الساقين. وش ننصحها؟
+14794	D
+14796	M1	C	0	A gravida 8, para 8 woman has just delivered a 4.5 kg infant. Which complication is most likely?	-	Many births and a large baby overstretch the uterus, so it contracts poorly.	ولادات كثيرة وطفل كبير: نزيف.	أم ولادتها الثامنة وطفلها 4.5 كيلو. أي مضاعفة متوقعة؟
+14802	D
+14803	M1	A	0	A nurse stops a magnesium sulfate infusion for a woman with preeclampsia. Which finding most likely prompted this?	-	Loss of reflexes is an early sign of magnesium toxicity, before breathing stops. The antidote is calcium gluconate.	اختفاء المنعكسات = سمية مغنيسيوم.	ممرضة وقفت المغنيسيوم لحامل تسمم حمل. أي علامة غالبا السبب؟
+14804	M1	B	0	What is the main reason for giving magnesium sulfate in severe preeclampsia?	Vasodilation;;Prevention of seizures;;Diuresis;;Pain relief	It calms the nervous system; other drugs are used to lower blood pressure.	المغنيسيوم: يمنع التشنجات.	ليش نعطي مغنيسيوم سلفات بتسمم الحمل الشديد؟
+14805	M1	B	0	A CTG at 38 weeks in labor shows a fetal heart rate of 150 bpm with good variability and no decelerations. What does this mean?	-	A normal rate with moderate variability shows a well-oxygenated fetus (category I).	نبض 150 وتغير جيد = جنين بخير.	تخطيط الجنين 150 مع variability جيد وبدون هبوط. وش يعني؟
+14806	M1	B	0	A woman in labor suddenly has severe abdominal pain, vaginal bleeding and a tense uterus. Which emergency is this?	-	A hard, painful uterus with bleeding points to abruption; previa bleeding is painless.	ألم + نزيف + رحم صلب = انفصال مشيمة.	حامل بالطلق جاها ألم شديد مفاجئ ونزيف ورحمها صلب. أي حالة طارئة؟
+14807	M1	D	0	Which condition is a woman at higher risk of because it is her first pregnancy?	Gestational diabetes;;Placenta previa;;Uterine rupture;;Preeclampsia	First pregnancy is a known risk factor for preeclampsia.	أول حمل: خطر تسمم الحمل.	أي حالة يزيد خطرها لأنه أول حمل؟
+14808	D
+14810	D
+14811	M1	C	0	Which finding suggests concealed hemorrhage in abruptio placentae?	-	Blood trapped behind the placenta makes the uterus hard, and the fundal height may rise.	بطن صلب كاللوح = نزيف مخفي.	أي علامة تدل على نزيف مخفي مع انفصال المشيمة؟
+14813	M1	B	0	A pudendal block during birth relieves pain in which area?	-	It numbs the perineum, vulva and lower vagina but not contraction pain.	Pudendal: يخدر العجان.	تخدير pudendal وقت الولادة يخفف الألم بأي منطقة؟
+14815	D
+14816	D
+14817	X
+14818	M1	B	0	The CTG of a woman in labor shows recurrent variable decelerations. What is the nurse's first action?	Give oxytocin;;Turn the woman onto her side;;Prepare for immediate cesarean;;Encourage pushing	Variable decelerations come from cord compression, and changing position relieves it.	هبوط متغير: نغير الوضعية.	تخطيط الجنين يبين variable decelerations متكررة. وش أول إجراء؟
+14819	D
+14820	M1	B	0	In the second stage of labor, the fetal heart rate is 150 bpm with moderate variability. What should the nurse do?	Prepare for emergency cesarean;;Continue monitoring and encourage pushing;;Give tocolytics;;Stop the labor	The tracing is normal, so labor is supported.	تخطيط طبيعي: نكمل ونشجع الدفع.	بالمرحلة الثانية ونبض الجنين 150 طبيعي. وش تسوي الممرضة؟
+14822	D
+14823	D
+14824	D
+14829	M1	C	0	What is the main risk to the fetus when the mother smokes?	-	Nicotine and carbon monoxide reduce placental blood flow and oxygen.	تدخين الحامل: وزن مولود قليل.	وش أهم خطر على الجنين إذا الأم تدخن؟
+14830	D
+14834	D
+14835	D
+14836	D
+14837	D
+14838	D
+14839	X
+14840	D
+14842	D
+14849	M1	B	0	-	-	Extra glucose crosses the placenta, so the fetus makes more insulin and grows larger.	سكر الحمل: طفل كبير الحجم.	أي جملة تدل إن حامل سكر الحمل فاهمة حالتها؟
+14851	M1	B	0	-	-	Vaginal examination can cause massive bleeding in previa, so monitoring comes first.	مشيمة منزاحة: علامات حيوية ومراقبة، بدون فحص مهبلي.	حامل عندها مشيمة منزاحة وجت بنزيف. وش الأولوية؟
+14852	M1	B	0	A woman with preeclampsia develops blurred vision and confusion. What does this suggest?	Normal pregnancy change;;Impending eclampsia;;Anxiety;;Hypoglycemia	Cerebral irritation signs warn that a seizure may follow soon.	تشوش نظر ووعي: تشنج قريب.	حامل تسمم حمل صار عندها تشوش بالنظر والوعي. وش يدل؟

@@ -1,0 +1,40 @@
+14853	D
+14854	M1	B	1	Besides hCG, high levels of which hormone are linked to hyperemesis gravidarum?	-	Rising hCG and estrogen in early pregnancy are linked to severe nausea.	ترجيع الحمل: HCG وإستروجين.	غير HCG، أي هرمون مرتفع يرتبط بترجيع الحمل الشديد؟
+14855	D
+14857	D
+14858	M1	B	0	A primipara in active labor has strong contractions but slow progress. What should the nurse do first?	Start oxytocin;;Assess cervical dilation and effacement;;Rupture the membranes;;Tell her to push hard	Assessment confirms the delay and its cause before any treatment.	نقيّم التوسع أول.	بكرية بالطلق النشط والتقلصات قوية بس التقدم بطيء. وش أول إجراء؟
+14859	M1	A	0	A mother with mastitis asks if breastfeeding will harm her baby. What is the correct answer?	It will not harm the newborn;;She must stop for a month;;She must boil the milk;;The baby will get mastitis	Feeding is safe and helps clear the blocked milk.	التهاب الثدي: الرضاعة آمنة.	أم عندها التهاب بالثدي تسأل هل الرضاعة تضر الطفل؟
+14860	D
+14862	D
+14863	D
+14865	D
+14867	D
+14871	D
+14872	D
+14874	D
+14875	M1	C	0	After fundal massage, the uterus is still displaced to the right. What should the nurse do next?	Encourage breastfeeding;;Give iron;;Help the mother empty her bladder;;Elevate her legs	A full bladder pushes the uterus up and to the side and stops it from contracting.	رحم مايل لليمين = مثانة ممتلية.	بعد تدليك الرحم لقيناه مايل لليمين. وش الخطوة الجاية؟
+14879	D
+14880	D
+14881	M1	C	0	-	-	From 20 weeks, the fundal height in centimeters roughly equals the weeks of pregnancy.	عند السرة = 20 أسبوع.	بأي أسبوع يكون قاع الرحم عند السرة؟
+14882	M1	D	0	Which routine intervention during labor is considered unnecessary by current evidence?	Monitoring the fetal heart;;Emotional support;;Pain relief on request;;Routine enema	Enemas cause discomfort without lowering infection or shortening labor.	الحقنة الشرجية الروتينية ما لها فائدة.	أي إجراء روتيني بالولادة يعتبر غير ضروري حسب الأدلة؟
+14885	M1	B	1	Where safe formula is available, what is a mother with HIV advised about breastfeeding?	Continue as normal;;Avoid breastfeeding;;Give only water;;Breastfeed at night only	HIV can pass through breast milk. WHO supports breastfeeding with antiretroviral therapy where formula is unsafe.	أم HIV: حليب صناعي إذا كان آمن ومتوفر.	أم مصابة HIV والحليب الصناعي متوفر. وش ننصحها؟
+14886	D
+14887	M1	A	0	A pregnant woman with preeclampsia had visual changes, headache and brisk reflexes, which then improved. Which measure most likely helped?	Resting on her side;;Drinking one cup of water a day;;Bright lights;;Walking every 30 minutes	Lying on the side takes pressure off the vena cava, improving kidney and placental blood flow.	تسمم الحمل: الراحة على الجنب.	حامل تسمم حمل تحسنت أعراضها. أي شي غالبا ساعدها؟
+14888	D
+14889	D
+14890	X
+14892	D
+14893	D
+14894	M1	A	1	How often is the fetal heart checked during the second stage of labor?	-	Many guidelines advise every 5 minutes while pushing; some accept every 15 minutes for low-risk women.	المرحلة الثانية: كل 5 دقايق.	كل كم دقيقة نسمع نبض الجنين بالمرحلة الثانية؟
+14896	D
+14902	D
+14904	D
+14905	D
+14906	M1	C	0	Which statement about the amniotic fluid is correct?	-	The fluid cushions the baby, keeps the temperature stable and allows movement; nutrition comes through the placenta.	السائل الأمنيوسي: حماية وحرارة ثابتة.	أي جملة صحيحة عن السائل الأمنيوسي؟
+14912	D
+14914	D
+14915	X
+14917	X
+14918	M1	D	0	A breastfeeding mother weighs 46 kg, is 164 cm tall and eats 1800 kcal a day. Which nursing diagnosis fits best?	Excess fluid volume;;Impaired parenting;;Risk for infection;;Imbalanced nutrition: less than body requirements	Her BMI is about 17, and breastfeeding needs roughly 330–500 extra kcal a day.	وزنها قليل وترضع: تغذية أقل من الاحتياج.	أم مرضعة وزنها 46 وطولها 164 وتاكل 1800 سعرة. أي تشخيص تمريضي يناسبها؟
+14920	D
+14922	D

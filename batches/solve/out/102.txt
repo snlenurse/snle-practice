@@ -1,0 +1,40 @@
+14984	D
+14986	X
+14987	M1	D	0	What are the tiny, raised, branching vessels on the face, neck and chest during pregnancy called?	-	High estrogen dilates small vessels (spider veins), which fade after birth.	شعيرات عنكبوتية بالحمل = Telangiectasia.	وش اسم الشعيرات الدموية الصغيرة على وجه وصدر الحامل؟
+14988	M1	B	0	-	-	Tetanus vaccine is inactivated and protects the newborn; the others are live vaccines.	الحمل: تطعيم الكزاز آمن.	أي تطعيم آمن للحامل؟
+14990	M1	D	0	Which is a risk factor for hypertension in pregnancy?	Obesity;;Age under 20 or over 40;;Hypertension in a previous pregnancy;;All of these	Each factor raises the risk of gestational hypertension and preeclampsia.	عوامل ضغط الحمل: كل ما ذكر.	أي عامل يزيد خطر ارتفاع الضغط بالحمل؟
+14992	M1	C	0	Two hours after birth, the uterus is midline and firmly contracted, but blood flows constantly. What is the most likely cause?	Full bladder;;Uterine atony;;Birth canal laceration;;Normal lochia	A firm uterus rules out atony, so steady bright bleeding suggests a tear.	رحم متماسك ونزيف مستمر = تمزق.	أم بعد الولادة بساعتين رحمها متماسك والنزيف مستمر. وش السبب؟
+14993	D
+14994	D
+14996	D
+15000	M1	A	0	A woman in her ninth month with a normal pre-pregnancy weight has gained 15 kg and wants to diet. What is the best response?	This weight gain is normal;;Stop eating carbohydrates;;Start a diet program now;;You should gain 10 kg more	The recommended gain for normal BMI is 11.5–16 kg, and dieting in pregnancy is not advised.	زيادة 11.5-16 كيلو طبيعية.	حامل بالشهر التاسع زاد وزنها 15 كيلو وتبي رجيم. وش أفضل رد؟
+15001	D
+15005	X
+15007	D
+15010	L1	D	1	Which care delivery model best gives continuity and holistic care, with one nurse responsible from admission to discharge?	Total patient care;;Functional nursing;;Team nursing;;Primary nursing	The primary nurse plans care for the whole stay; total patient care covers only one shift.	استمرارية من الدخول للخروج = Primary nursing.	أي نموذج رعاية يعطي استمرارية مع ممرضة مسؤولة من الدخول للخروج؟
+15011	M1	A	1	Two hours after birth, a woman has a distended bladder, a displaced uterus and clots. She is able to walk. What is the priority?	Help her to the bathroom to void;;Insert a catheter immediately;;Give antibiotics;;Let her sleep	Emptying the bladder lets the uterus contract, and natural voiding is tried before a catheter. A boggy uterus is massaged at once.	مثانة ممتلية: نساعدها تتبول أول.	أم بعد ساعتين مثانتها ممتلية ورحمها مايل وتقدر تمشي. وش الأولوية؟
+15012	M1	A	0	A 15-year-old in labor wants a vaginal birth, but her mother asks for a cesarean. What should the nurse do?	Help the patient discuss her wishes with the physician;;Follow the mother's wishes;;Tell the patient to stay quiet;;Schedule the cesarean	The nurse advocates for the patient, so her wishes and the medical facts are discussed together.	ندافع عن رغبة المريضة.	مراهقة حامل تبي ولادة طبيعية وأمها تبي قيصرية. وش تسوي الممرضة؟
+15013	M1	A	0	-	-	The old cesarean scar can open during contractions; sudden pain and fetal bradycardia are warnings.	ولادة طبيعية بعد قيصرية: خطر تمزق الرحم.	حامل عندها قيصرية سابقة وتبي ولادة طبيعية. أي خطر نشرح لها؟
+15014	D
+15015	D
+15016	M1	B	0	What is the nursing priority during active labor?	-	The fetal heart shows how the baby tolerates contractions; comfort and support continue alongside.	الطلق النشط: نبض الجنين.	وش أولوية التمريض بالطلق النشط؟
+15017	M1	A	0	What must happen before a fetal scalp electrode can be placed?	Rupture of the membranes;;Full cervical dilation;;Delivery of the head;;Epidural anesthesia	The electrode attaches to the scalp, so membranes must be open and the cervix at least 2 cm dilated.	لازم الكيس يكون مفتوح.	وش لازم يصير قبل تركيب قطب فروة رأس الجنين؟
+15018	D
+15019	D
+15021	D
+15022	F6	A	0	A procedure on a pregnant woman is decided by her husband without asking her. Which ethical principle is violated?	-	Autonomy is the right of a competent person to decide about her own body.	حق المريضة تقرر = Autonomy.	زوج قرر إجراء لزوجته الحامل بدون سؤالها. أي مبدأ أخلاقي انتهك؟
+15024	M1	D	0	A woman at 15 weeks of pregnancy has a BP of 210/110 mmHg. What is the most likely diagnosis?	Gestational hypertension;;Preeclampsia;;HELLP syndrome;;Chronic hypertension	High pressure before 20 weeks existed before the pregnancy.	ضغط قبل 20 أسبوع = مزمن.	حامل 15 أسبوع ضغطها 210/110. وش التشخيص؟
+15039	F6	A	1	A woman needs an emergency cesarean but cannot give consent, and no relative can be reached. Who authorizes it?	Hospital administration with the treating physicians;;The nursing supervisor alone;;The social worker;;Any visitor	Life-saving surgery proceeds without delay, with physicians documenting the emergency according to policy.	طوارئ بدون أهل: الإدارة مع الأطباء.	حامل تحتاج قيصرية طارئة وما فيه أحد يوقع. مين يعطي الإذن؟
+15048	D
+15049	X
+15051	D
+15060	D
+15072	D
+15076	D
+15082	D
+15086	M1	C	0	A mother talks about breastfeeding. Which statement shows a need for more teaching?	It provides immunity to the baby;;It helps with bonding;;It completely prevents pregnancy;;It is easy to digest	Breastfeeding delays ovulation but is not fully reliable, so contraception is discussed.	الرضاعة ما تمنع الحمل تماما.	أي جملة عن الرضاعة تدل إن الأم تحتاج تعليم أكثر؟
+15121	M1	B	0	Which factor can cause uterine atony after delivery?	Early breastfeeding;;Prolonged labor;;Empty bladder;;Small baby	A tired uterine muscle cannot contract well after many hours of labor.	ولادة طويلة: رحم رخو.	أي عامل يسبب ارتخاء الرحم بعد الولادة؟
+15135	X
+15143	D
+15173	M1	B	0	-	-	Contractions that are too frequent squeeze the vessels and cut fetal oxygen.	تقلصات سريعة: تأثر نبض الجنين.	حامل على أوكسيتوسين صارت تقلصاتها سريعة ووقفناه. وش السبب الأساسي؟
+15184	D
