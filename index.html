@@ -504,6 +504,8 @@ function render() {
   const v = view.name;
   document.documentElement.classList.toggle('icu', v === 'game');
   if (v !== 'game') monStop();
+  if (v === 'home' && location.hash === '#shift') return go('shift');   // تجربة لعبة شفت ممرض، ما لها زر للحين
+  if (v === 'shift') return shiftView();
   if (v === 'auth') return authView();
   if (v === 'home') return homeView();
   if (v === 'section') return sectionView();
@@ -525,6 +527,23 @@ function render() {
   if (v === 'daily') return dailyView();
   if (v === 'dgroup') return dgroupView();
   if (v === 'images') return imagesView();
+}
+/* لعبة «شفت ممرض»: ملفاتها في shift/ وما تتحمل إلا إذا دخلها اللاعب */
+let shiftJob = null;
+const addTag = (tag, a) => new Promise((ok, no) => { const e = Object.assign(document.createElement(tag), a); e.onload = ok; e.onerror = () => { e.remove(); no(new Error('load')); }; document.head.append(e); });
+function shiftLoad() {
+  if (!shiftJob) shiftJob = Promise.all([
+    addTag('link', { rel: 'stylesheet', href: 'shift/shift.css' }),
+    addTag('link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Lalezar&family=Readex+Pro:wght@400;600;700&display=swap' }).catch(() => {}),
+    addTag('script', { src: 'shift/scenes.js' }).then(() => addTag('script', { src: 'shift/shift.js' })),
+  ]).catch(e => { shiftJob = null; throw e; });
+  return shiftJob;
+}
+function shiftView() {
+  const out = () => { history.replaceState(null, '', location.pathname + location.search); go('home'); };
+  app.innerHTML = '<p class="ar" style="text-align:center">نجهز الشفت…</p>';
+  shiftLoad().then(() => { if (view.name === 'shift') Shift.open({ name: nm(), gender: U.gender, uid, onExit: out }); })
+    .catch(() => { if (view.name === 'shift') { toast('⚠️ ما قدرنا نفتح اللعبة، تأكد من الإنترنت'); out(); } });
 }
 function go(name, extra) { view = Object.assign({ name }, extra || {}); render(); scrollTo(0, 0); }
 
