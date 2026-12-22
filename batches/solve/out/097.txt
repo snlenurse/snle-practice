@@ -1,0 +1,40 @@
+14569	M0	D	0	Which hormone surge causes release of the ovum from the ovary?	FSH;;Progesterone;;Prolactin;;LH	FSH grows the follicle, and the LH surge triggers ovulation 24–36 hours later.	التبويض: ارتفاع LH.	أي هرمون يسبب خروج البويضة من المبيض؟
+14586	M0	C	0	Which woman has priority for a Pap smear?	A 20-year-old, newly married;;A 30-year-old, last tested 2 years ago;;A 40-year-old, last tested 6 years ago;;A 67-year-old with regular normal tests	Screening is due every 3 years (5 with HPV testing), so she is overdue.	آخر مسحة من 6 سنوات: لها الأولوية.	أي امرأة لها أولوية بمسحة عنق الرحم؟
+14592	M0	D	1	A woman with a history of depression and chronic disease asks about contraception. Which is the best option?	Combined pills;;Hormonal injection;;Hormonal implant;;Copper IUD	A copper IUD contains no hormones, so it does not affect mood or interact with medications. The final choice depends on her disease.	اكتئاب ومرض مزمن: لولب نحاسي.	امرأة عندها تاريخ اكتئاب ومرض مزمن تسأل عن منع الحمل. وش الأفضل؟
+14593	D
+14594	M1	C	0	A woman with no period for 2 months has abdominal pain and an adnexal mass. What is the most likely diagnosis?	-	Missed periods, one-sided pain and a mass suggest a tubal pregnancy, which can rupture.	تأخر دورة + ألم + كتلة = حمل خارج الرحم.	امرأة دورتها متأخرة شهرين مع ألم بطن وكتلة. وش التشخيص الأرجح؟
+14596	X
+14600	D
+14603	M1	A	0	A woman in the first stage of labor is 5 cm dilated and has back pain. Which nonpharmacological measure helps?	Walking and changing position;;Lying flat on her back;;Holding her breath;;Pushing early	Movement and upright positions shift the baby's head off the sacrum and help labor progress.	ألم الظهر بالطلق: مشي وتغيير وضعية.	حامل بالمرحلة الأولى توسعها 5 سم وعندها ألم ظهر. وش يساعد بدون أدوية؟
+14605	D
+14608	D
+14609	D
+14613	M0	D	0	A woman refuses contraception because she believes it causes infertility. Which nursing diagnosis is correct?	Impaired family support;;Noncompliance;;Ineffective childbearing;;Deficient knowledge	Her refusal comes from a wrong belief that correct information can change.	معلومة غلط = نقص معرفة.	امرأة رافضة منع الحمل لأنها تحسبه يسبب عقم. وش التشخيص التمريضي؟
+14616	D
+14617	D
+14618	D
+14619	D
+14620	D
+14621	D
+14623	M0	A	0	A 65-year-old smoker leaks urine when she coughs. Which risk factor has weakened her pelvic floor muscles?	Chronic coughing;;Low-fat diet;;Daily walking;;Adequate sleep	Repeated coughing raises abdominal pressure on the pelvic floor; past births add to it.	كحة مزمنة تضعف عضلات الحوض.	مدخنة عمرها 65 يتسرب بولها مع الكحة. أي عامل ضعف عضلات الحوض؟
+14624	D
+14627	X
+14632	D
+14635	X
+14638	M1	A	0	A mother has vulvar swelling after a vaginal birth. What is the first nursing action?	-	Ice in the first 24 hours constricts vessels, reducing swelling and pain.	تورم أول 24 ساعة: كمادات ثلج.	أم عندها تورم بعد الولادة الطبيعية. وش أول إجراء؟
+14646	M1	A	0	A mother with mastitis in the right breast wants to feed only from the left. What should the nurse say?	Feeding from both breasts is safe;;Feed from the left only;;Feed from the right only;;Stop breastfeeding completely	Emptying the affected breast speeds recovery, and the milk does not harm the baby.	التهاب الثدي: ترضع من الجهتين.	أم عندها التهاب بالثدي اليمين وتبي ترضع من اليسار بس. وش نقول لها؟
+14648	D
+14653	M1	B	0	Which patient should be seen first in the ER?	Stable pregnant woman for a checkup;;Woman with placenta previa who is bleeding;;Patient with a minor headache;;Patient with cold symptoms	Bleeding from previa can quickly threaten mother and fetus; no vaginal examination is done.	مشيمة منزاحة ونزيف: الأولوية.	أي مريضة نشوفها أول بالطوارئ؟
+14654	D
+14659	M2	B	0	A 4300 g infant is born to a mother with uncontrolled gestational diabetes. What is the infant most at risk of immediately after birth?	-	The baby keeps making high insulin after the mother's glucose supply stops.	مولود أم سكرية: هبوط سكر.	مولود وزنه 4300 جرام لأم سكر حمل غير منضبط. وش أكثر خطر بعد الولادة مباشرة؟
+14664	M1	A	0	After a rapid labor, a mother has a boggy uterus and heavy lochia. The fundus remains soft after massage and bladder emptying. What is the next action?	-	Uterine atony that does not respond to massage needs medication such as oxytocin right away.	رحم رخو ما استجاب للتدليك: نبلغ الطبيب.	أم رحمها رخو ونزيفها كثير رغم التدليك وتفريغ المثانة. وش الخطوة الجاية؟
+14668	M1	D	0	What causes hemodilution (physiologic anemia) in pregnancy?	Loss of red blood cells;;Decreased red cell production;;Increased white cells;;Greater increase in plasma volume than red cells	Plasma rises by about 45% but red cells by about 25%, so blood is diluted.	زيادة البلازما أكثر من الكريات.	وش سبب تخفف الدم بالحمل؟
+14671	F2	A	0	How should a urine specimen be collected from a patient with an indwelling catheter?	Clamp briefly, then withdraw urine from the sampling port with a sterile syringe;;Take it from the drainage bag;;Disconnect the catheter;;Remove the catheter first	Fresh urine from the disinfected port is sterile; urine in the bag is old and contaminated.	عينة من فتحة القسطرة بسرنجة معقمة.	كيف ناخذ عينة بول من مريض عليه قسطرة؟
+14673	D
+14674	L3	C	0	Twelve women with endometrial cancer were matched with 12 women without disease, and all were asked about past estrogen use. Which study design is this?	-	It starts with the disease and looks back for exposure.	مرضى وأصحاء ونسأل عن الماضي = Case-control.	12 مريضة سرطان رحم مع 12 سليمة وسألوهن عن استخدام الإستروجين. وش التصميم؟
+14677	M1	C	0	A woman at 36 weeks has irregular, painless contractions. What are they called?	Hegar's sign;;Chadwick's sign;;Braxton Hicks contractions;;True labor	Braxton Hicks contractions are irregular, ease with rest and do not dilate the cervix.	تقلصات غير منتظمة = براكستون هيكس.	حامل 36 أسبوع عندها تقلصات غير منتظمة وبدون ألم. وش اسمها؟
+14681	X
+14682	M1	B	0	Besides supplying food and oxygen, what is another function of the placenta?	Cushioning the baby;;Producing hormones such as hCG;;Producing contractions;;Making fetal urine	The placenta makes hCG, estrogen and progesterone; amniotic fluid cushions the baby.	المشيمة: تفرز هرمونات مثل HCG.	غير الأكل والأكسجين، وش وظيفة المشيمة؟
+14683	D
+14691	M1	B	0	At her first antenatal visit, a woman's husband is found to have sickle cell trait. What is the most appropriate plan?	Give iron injections;;Test the mother and discuss the chance of passing it on;;Terminate the pregnancy;;Ignore it, because he has no symptoms	If both parents have the trait, each child has a 25% chance of disease, so counseling comes first.	الأب حامل للمنجلية: نفحص الأم ونوضح الاحتمال.	حامل وزوجها حامل لجين المنجلية. وش أنسب خطة؟
+14693	M1	C	0	A mother has no urge to urinate a few hours after a normal delivery. Which intervention should be tried first?	Teach Kegel exercises;;Insert a catheter immediately;;Pour warm water over the vulva;;Restrict fluids	Warm water relaxes the sphincter and stimulates voiding, avoiding a catheter.	موية دافية تساعد على التبول.	أم بعد الولادة الطبيعية ما تحس برغبة بالتبول. وش نجرب أول؟

@@ -1,0 +1,40 @@
+14434	D
+14436	X
+14439	D
+14445	D
+14449	X
+14453	D
+14460	D
+14461	D
+14467	D
+14472	D
+14475	D
+14476	M0	B	0	Which symptom is common before and during menstruation?	-	Hormone changes affect mood; cramps, bloating and tiredness are also common.	الدورة: تقلب المزاج.	أي عرض شائع مع الدورة الشهرية؟
+14477	M0	C	0	A mother asks for contraceptive pills. What should the nurse assess first?	Hair color;;Shoe size;;Blood pressure;;Hearing	Estrogen can raise blood pressure and clot risk, so hypertension must be excluded.	قبل حبوب المنع: نقيس الضغط.	أم تبي حبوب منع حمل. وش نقيّم أول؟
+14478	D
+14486	X
+14487	D
+14488	D
+14489	X
+14490	M0	B	0	A woman took antibiotics for 2 weeks for a UTI. What should the nurse ask about?	Skin color;;Vaginal discharge or itching;;Hearing changes;;Constipation	Antibiotics kill normal vaginal flora and allow a yeast infection to grow.	بعد المضاد: نسأل عن حكة وإفرازات.	مريضة أخذت مضاد حيوي أسبوعين لالتهاب بول. عن وش نسألها؟
+14493	D
+14500	F3	A	0	A woman with repeated vaginal infections asks how to prevent them. Which advice is most appropriate?	Stop douching and perfumed sprays;;Wash from back to front;;Wear tight nylon underwear;;Use scented pads daily	Douches and perfumes disturb the normal flora that protects the vagina.	وقف الدش المهبلي والمعطرات.	امرأة تتكرر عندها التهابات مهبلية وتسأل عن الوقاية. وش أنسب نصيحة؟
+14501	D
+14508	D
+14509	D
+14510	D
+14514	D
+14525	D
+14527	D
+14528	D
+14530	D
+14531	X
+14532	D
+14543	D
+14546	D
+14548	D
+14552	F4	B	0	What should the nurse monitor in a patient receiving mannitol for increased intracranial pressure?	Serum lipids;;Serum electrolytes and osmolality;;Hemoglobin A1c;;Vitamin D	Mannitol causes a large water loss that can upset sodium and potassium.	المانيتول: نراقب الأملاح.	مريض على مانيتول لارتفاع ضغط الدماغ. وش نراقب؟
+14554	M0	B	0	When should a woman begin cervical screening with Pap tests?	After menopause;;At age 21;;After age 40;;After her first pregnancy	Guidelines start screening at 21, then every 3 years if results are normal.	مسحة عنق الرحم: من عمر 21.	متى تبدأ المرأة فحص مسحة عنق الرحم؟
+14558	M0	D	0	Which cancers become less likely with combined oral contraceptive use?	Breast and cervical;;Breast and liver;;Cervical and lung;;Ovarian and endometrial	Less ovulation protects the ovaries, and progestin protects the uterine lining.	الحبوب تقلل سرطان المبيض وبطانة الرحم.	أي سرطانات تقل مع حبوب المنع المركبة؟
+14559	M0	A	0	Which cancers have a slightly higher risk with long-term oral contraceptive use?	Breast and cervical;;Ovarian and endometrial;;Colon and ovarian;;Endometrial and skin	The added risk is small and falls after stopping the pills.	الحبوب تزيد شوي سرطان الثدي وعنق الرحم.	أي سرطانات يزيد خطرها شوي مع الاستخدام الطويل لحبوب المنع؟
+14565	D

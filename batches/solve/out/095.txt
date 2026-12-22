@@ -1,0 +1,40 @@
+14215	D
+14216	M1	D	0	A pregnant woman says she was never vaccinated against rubella. What is the best advice?	Rubella is harmless to the fetus;;Get the vaccine now;;Become pregnant right after the vaccine;;Get the vaccine after delivery, before discharge	MMR is a live vaccine and is not given in pregnancy; it is given postpartum, and pregnancy is avoided for 1 month.	تطعيم الحصبة الألمانية: بعد الولادة مو بالحمل.	حامل ما أخذت تطعيم الحصبة الألمانية. وش أفضل نصيحة؟
+14217	M0	B	0	Which problem is commonly associated with polycystic ovary syndrome?	Early menopause;;Infertility;;Weight loss;;Low androgen levels	Irregular ovulation makes conception difficult; acne, hirsutism and irregular periods also occur.	تكيس المبايض: تأخر حمل.	أي مشكلة مرتبطة بتكيس المبايض؟
+14218	D
+14219	X
+14221	D
+14222	A3	C	0	A client dying of ovarian cancer says, "If I can just live to attend my daughter's graduation, I'll be ready to die." Which phase of coping is this?	-	Bargaining is trying to postpone the loss with a deal or condition.	"بس لو أعيش لين التخرج" = مساومة.	مريضة سرطان بمراحلها الأخيرة قالت: لو أعيش لين تخرج بنتي أكون جاهزة. أي مرحلة؟
+14223	D
+14224	M0	B	0	Which measure best reduces menstrual pain?	Eating chocolate;;Heat, analgesics and exercise;;Drinking coffee;;Complete bed rest	Heat relaxes the uterus, and NSAIDs lower the prostaglandins that cause cramps.	ألم الدورة: حرارة ومسكن وحركة.	وش أفضل شي يخفف ألم الدورة؟
+14225	A0	B	1	Treating a pregnant woman diagnosed with syphilis is which level of prevention?	Primary;;Secondary;;Tertiary;;Primordial	Early detection and treatment of an existing disease is secondary prevention. For the fetus, it also acts as primary prevention.	اكتشاف وعلاج مبكر = وقاية ثانوية.	علاج حامل مصابة بالزهري يعتبر أي مستوى وقاية؟
+14226	M0	A	1	What is the most common cause of weak pelvic floor muscles in women?	Pregnancy and childbirth;;Low-salt diet;;Walking daily;;Kegel exercises	Pregnancy and vaginal birth stretch the pelvic floor. Menopause, obesity and chronic cough also contribute.	ضعف عضلات الحوض: الحمل والولادة.	وش أشهر سبب لضعف عضلات الحوض عند النساء؟
+14227	D
+14228	M1	B	0	What is the vaginal discharge called during the first 3–4 days after delivery?	-	Lochia rubra is bright red, followed by serosa (pink-brown) and then alba (white).	أول أيام بعد الولادة: Lochia rubra.	وش اسم الإفرازات أول 3-4 أيام بعد الولادة؟
+14229	M1	C	0	What is the whitish-yellow discharge that appears about 10 days after delivery?	-	Lochia alba contains mostly white cells and mucus and may last up to 6 weeks.	بعد 10 أيام: Lochia alba.	وش اسم الإفرازات البيضاء المصفرة بعد 10 أيام من الولادة؟
+14232	D
+14236	M0	B	0	-	-	Estrogen causes nausea and breast tenderness, which usually ease after 2–3 months.	الحبوب المركبة: غثيان وألم بالثدي.	أي أثر جانبي شائع لحبوب المنع المركبة؟
+14237	M0	C	0	Which describes secondary infertility?	Infertility caused only by the man;;A couple who have never conceived;;Inability to conceive after a previous pregnancy;;Infertility lasting more than 3 years	Primary infertility means that the woman has never been pregnant.	تأخر حمل بعد حمل سابق = ثانوي.	وش هو العقم الثانوي؟
+14238	M0	A	0	A 50-year-old woman has amenorrhea, vaginal dryness, hot flashes and night sweats. Which test supports the diagnosis?	-	These are menopausal symptoms; FSH rises when the ovaries stop responding.	أعراض سن اليأس: تحليل FSH.	امرأة عمرها 50 عندها انقطاع دورة وهبات حارة وتعرق ليلي. أي تحليل يدعم التشخيص؟
+14239	D
+14242	F4	C	0	A woman with uterine fibroids is prescribed a GnRH agonist. Which side effect should she expect?	Weight loss;;Heavy periods;;Menopausal symptoms;;Hair growth	GnRH agonists lower estrogen, causing hot flashes, dryness and bone loss if used for long.	GnRH: أعراض تشبه سن اليأس.	امرأة عندها ألياف رحم وانصرف لها GnRH agonist. أي أثر جانبي متوقع؟
+14243	D
+14244	D
+14250	D
+14283	D
+14298	M0	C	0	A couple wants long-term contraception that will not affect mood. Which is the best option?	-	The copper IUD is hormone-free and lasts up to 10 years.	لولب نحاسي: بدون هرمونات.	زوجين يبون منع حمل طويل ما يأثر على المزاج. وش أفضل خيار؟
+14309	M0	B	0	Which condition is an absolute contraindication to IUD insertion?	-	Inserting an IUD in pregnancy can cause miscarriage and infection, so pregnancy is excluded first.	الحمل يمنع تركيب اللولب.	أي حالة تمنع تركيب اللولب نهائيا؟
+14318	M0	C	0	Which statement about condoms is correct?	-	Condoms come in many types, are easy to obtain and protect against STIs.	الواقي: أنواع ومقاسات مختلفة.	أي جملة صحيحة عن الواقي الذكري؟
+14332	D
+14337	D
+14342	M1	B	0	A patient's last menstrual period began on March 14, 2016. What is the expected date of delivery by Naegele's rule?	January 27, 2017;;December 21, 2016;;December 28, 2016;;November 21, 2016	March minus 3 months is December, and 14 plus 7 is 21.	مارس ناقص 3 = ديسمبر، 14+7 = 21.	آخر دورة 14 مارس 2016. متى موعد الولادة بقاعدة نيجل؟
+14364	X
+14365	L3	B	0	In 2005, researchers used old records to compare breast cancer rates in women who did or did not receive chest radiation in the 1940s. Which design is this?	Prospective cohort;;Retrospective cohort;;Case-control;;Cross-sectional	Groups are defined by past exposure and the outcome has already occurred when the study starts.	تعرض بالماضي من السجلات = Retrospective cohort.	باحثين استخدموا سجلات قديمة لمقارنة سرطان الثدي بين من تعرضن للإشعاع ومن لا. وش التصميم؟
+14373	D
+14374	D
+14379	D
+14382	M0	C	0	A woman had an abnormal Pap smear. How often should follow-up testing be done?	-	Abnormal results need closer follow-up than the routine 3 years, to catch progression early.	مسحة غير طبيعية: نعيدها كل 6-12 شهر.	امرأة طلعت مسحتها غير طبيعية. كل كم تعيد الفحص؟
+14401	X
+14413	D
+14421	D
+14424	D
