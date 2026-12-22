@@ -1,0 +1,302 @@
+{
+ "412": {
+  "o": [
+   "Increase calcium intake and weight-bearing exercise.",
+   "Increase calcium intake and avoid exercise.",
+   "Decrease calcium intake and increase weight-bearing exercise.",
+   "Decrease calcium intake and avoid exercise."
+  ]
+ },
+ "991": {
+  "a": 1,
+  "w": 1,
+  "x": "HIV antibodies usually become detectable about 3–12 weeks after infection; sources often quote 4–6 weeks, so 6 weeks is the closest answer.",
+  "xa": "الأجسام المضادة لـ HIV تظهر غالبًا بين 3 و12 أسبوع، والأقرب 6 أسابيع."
+ },
+ "2261": {
+  "o": [
+   "Continue wearing it",
+   "Replace the mask",
+   "Dry it with tissue",
+   "Double-mask over it"
+  ]
+ },
+ "2572": {
+  "x": "The acute pain statement follows NANDA PES format with a nursing problem, cause, and evidence; medical diagnoses, needs statements, and 'risk' diagnoses with 'as evidenced by' are incorrect."
+ },
+ "3928": {
+  "o": [
+   "Increased blood glucose levels.",
+   "Serious cardiac dysrhythmias (e.g., prolonged QT interval).",
+   "Urinary retention.",
+   "Increased intracranial pressure (ICP)."
+  ]
+ },
+ "4302": {
+  "o": [
+   "Administer the medication",
+   "Report to the supervisor before giving",
+   "Ignore the order",
+   "Change the dose herself"
+  ]
+ },
+ "4523": {
+  "o": [
+   "Rotate injection sites and use subcutaneous technique",
+   "Give IM",
+   "Massage after injecting",
+   "Inject in same site every time"
+  ]
+ },
+ "4541": {
+  "o": [
+   "Administer double the next dose",
+   "Notify the physician and document the incident",
+   "Ignore it if the patient is stable",
+   "Give the dose from another patient’s supply"
+  ]
+ },
+ "4714": {
+  "o": [
+   "Response due to patient belief",
+   "Medication effect",
+   "Toxic reaction",
+   "Side effect"
+  ]
+ },
+ "4885": {
+  "o": [
+   "Double the dose quickly",
+   "Follow physician order and protocol",
+   "Ignore protocol",
+   "Stop infusion immediately"
+  ]
+ },
+ "4899": {
+  "o": [
+   "Dry mouth",
+   "Hypertension",
+   "Diarrhea",
+   "Hair loss"
+  ]
+ },
+ "5248": {
+  "o": [
+   "Adjust the temperature in the patient's room",
+   "Check the foley tubing for kinks or obstruction",
+   "Notify the physician about the change in status",
+   "Administer the ordered acetaminophen (Tylenol)"
+  ]
+ },
+ "5272": {
+  "o": [
+   "Provide a hot drink",
+   "Cover the patient with light blanket",
+   "Start the air conditioning system",
+   "Turn off lights and close curtains"
+  ]
+ },
+ "5565": {
+  "o": [
+   "Fowler’s position",
+   "Supine",
+   "Side-lying",
+   "Sitting upright"
+  ]
+ },
+ "6128": {
+  "o": [
+   "Delegate tasks within scope of practice",
+   "Delegate all assessments",
+   "Never delegate",
+   "Delegate only to physicians"
+  ]
+ },
+ "6571": {
+  "o": [
+   "Proper hand hygiene and avoid sharing personal items / towels",
+   "Apply warm pads",
+   "Wash face two times a day",
+   "Take more fluids"
+  ]
+ },
+ "6755": {
+  "o": [
+   "Cheese, pasta and eggs",
+   "Rice, eggs, and lean meat",
+   "Bran(Oats), figs, prune",
+   "Cabbage, bananas and apple"
+  ]
+ },
+ "6778": {
+  "o": [
+   "Arrhythmias",
+   "Multiple P waves",
+   "Prominent U waves",
+   "Depressed ST segment"
+  ]
+ },
+ "8059": {
+  "o": [
+   "Can you hold your breath well or not?",
+   "Do you have any accessories on or are you wearing any accessories?",
+   "Ask her if she is pregnant",
+   "Can you raise your hand to perform a certain action?"
+  ]
+ },
+ "8115": {
+  "o": [
+   "Tongue depressor",
+   "Flashlight",
+   "Smell test",
+   "Vision chart"
+  ]
+ },
+ "8125": {
+  "o": [
+   "Ask question",
+   "Introduce another topic",
+   "Stay with client and be silent",
+   "Terminate session immediately"
+  ]
+ },
+ "8272": {
+  "o": [
+   "Deficiency of ADH (Antidiuretic Hormone)",
+   "Deficiency of insulin",
+   "Deficiency of glucagon",
+   "Deficiency of cortisol"
+  ]
+ },
+ "9815": {
+  "x": "Brudzinski's sign is positive when flexing the neck causes involuntary flexion of the hips and knees; inability to extend the knee with the hip flexed is Kernig's sign."
+ },
+ "10394": {
+  "o": [
+   "Quiet environment",
+   "Noisy environment",
+   "Bright lights",
+   "Crowded areas"
+  ]
+ },
+ "11981": {
+  "q": "Which of the following is an advantage of using electronic patient records?"
+ },
+ "12886": {
+  "x": "Schizotypal personality disorder features odd beliefs, magical thinking and ideas of reference without true psychosis; lack of interest in relationships suggests schizoid, and unstable relationships with self-harm suggest borderline personality."
+ },
+ "12887": {
+  "x": "ECT passes a controlled current through the brain under general anesthesia and a muscle relaxant to produce a brief therapeutic seizure; magnetic pulses describe TMS, and an implanted chest device describes vagus nerve stimulation."
+ },
+ "13298": {
+  "q": "A patient with major depression is withdrawn and isolated. What is the nurse’s priority action?"
+ },
+ "13514": {
+  "o": [
+   "Structure",
+   "Process",
+   "Outcome",
+   "Input"
+  ]
+ },
+ "13636": {
+  "o": [
+   "Proceed with the second procedure under implied consent.",
+   "Complete only the consented repair and obtain new written consent from the patient for the second procedure.",
+   "Call the patient's family to get verbal consent over the phone.",
+   "Continue the surgery and get consent from the patient later."
+  ],
+  "a": 1,
+  "x": "A non-emergency procedure needs the competent patient's own informed consent; family cannot consent for a competent adult, so the surgeon finishes the planned repair and obtains new written consent from the patient.",
+  "xa": "العملية الثانية غير طارئة تحتاج موافقة مكتوبة جديدة من المريض نفسه، مو من الأهل.",
+  "w": 1
+ },
+ "14065": {
+  "o": [
+   "Peripheral lung fields",
+   "Over trachea",
+   "Lower lobes",
+   "Posterior bases"
+  ]
+ },
+ "14116": {
+  "w": 1
+ },
+ "16362": {
+  "o": [
+   "On cornea",
+   "Into conjunctival sac",
+   "Outer canthus",
+   "Eyelid"
+  ]
+ },
+ "18656": {
+  "o": [
+   "Tachycardia",
+   "Hypertension is serious complication",
+   "Hypotension",
+   "Dehydration"
+  ]
+ },
+ "18801": {
+  "o": [
+   "Favorite toy",
+   "New book",
+   "Food",
+   "Phone"
+  ]
+ },
+ "20104": {
+  "o": [
+   "Bowel and bladder dysfunction",
+   "Excessive crying",
+   "High fever",
+   "Rapid growth"
+  ]
+ },
+ "20291": {
+  "w": 1,
+  "x": "HIV antibodies usually become detectable about 3–12 weeks after infection; sources often quote 4–6 weeks, so 6 weeks is the closest answer.",
+  "xa": "الأجسام المضادة لـ HIV تظهر غالبًا بين 3 و12 أسبوع، والأقرب 6 أسابيع."
+ },
+ "20455": {
+  "o": [
+   "Notify the physician",
+   "Rest read book",
+   "Walk with parents",
+   "Talk with same group age child"
+  ]
+ },
+ "20516": {
+  "o": [
+   "Supine and flat on the non-operative side.",
+   "Prone with the head of the bed elevated 45 degrees.",
+   "Sitting upright in a high-Fowler’s position.",
+   "Semi-Fowler’s position on the operative side."
+  ]
+ },
+ "21030": {
+  "o": [
+   "Infection",
+   "Phantom limb pain",
+   "Normal healing",
+   "Circulation problem"
+  ]
+ },
+ "22309": {
+  "o": [
+   "Cross-Sectional Study",
+   "Systematic review",
+   "Discussion of results",
+   "Referencing"
+  ]
+ },
+ "22598": {
+  "o": [
+   "Clinical judgment",
+   "Evidence-based practice",
+   "Research methodology",
+   "Quality improvement"
+  ]
+ }
+}

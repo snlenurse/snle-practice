@@ -245,7 +245,86 @@ const DEV_X = 'https://x.com/mmmmmmmmmmmsl';
 const devHTML = () => `<a class="dev" href="${DEV_X}" target="_blank" rel="noopener"><span class="ar">المطوّر</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>@mmmmmmmmmmmsl</span></a>`;
 
 let IMGQ = [];
-let Q = [], byId = new Map(), SECQ = [[], [], [], []], TESTS = [0, 0, 0, 0], REPQ = [], REPT = 0;
+let META = null, byId = new Map(), TESTS = [0, 0, 0, 0], REPT = 0;
+
+/* ---------- questions: small files, loaded only when needed ---------- */
+const CH = 500;   // أسئلة كل ملف
+const SUB = {   // التقسيمات التفصيلية حسب دليل الهيئة. المفاتيح محفوظة في تقدم المستخدمين، لا تغيّرها
+  fund: ['Fundamentals of Nursing', 'أساسيات التمريض', '🩹'], pharm: ['Pharmacology', 'الأدوية', '💊'], assess: ['Physical Assessment', 'التقييم الجسدي', '🩺'], prof: ['Professionalism', 'المهنية والأخلاقيات', '⚖️'],
+  edu: ['Health Education', 'التثقيف الصحي', '🗣️'], comm: ['Communication & IT', 'التواصل والتقنية', '💬'], safe: ['Quality & Safety', 'الجودة والسلامة', '🛡️'], basic: ['Basic Sciences', 'العلوم الأساسية', '🔬'],
+  med: ['Medical Nursing', 'الباطنة والتنويم', '🛏️'], surg: ['Surgical Nursing', 'الجراحة', '🩻'], crit: ['Critical Care', 'العناية الحرجة', '🚨'], psy: ['Psychiatric Nursing', 'الصحة النفسية', '🧠'], com: ['Community Nursing', 'صحة المجتمع', '🏘️'],
+  mat: ['Maternity', 'الأمومة والنساء والولادة', '🤰'], child: ['Child', 'الأطفال وحديثي الولادة', '🧒'],
+  team: ['Leadership & Teams', 'القيادة وفرق العمل', '👥'], res: ['Research & Evidence', 'البحث والممارسة المبنية على الدليل', '🔎'], reso: ['Resources', 'الموارد', '📦'], info: ['Nursing Informatics', 'المعلوماتية التمريضية', '💻'], qual: ['Quality & Safe Care', 'الجودة والرعاية الآمنة', '✅']
+};
+const subSec = k => META.subs.findIndex(a => a.includes(k));
+function unit(k) {   // قسم كامل (0-3) أو قسم تفصيلي
+  const main = k in SEC, s = main ? +k : subSec(k), S = SEC[s], x = SUB[k];
+  return { k: String(k), main, s, S, e: main ? S.e : x[2], en: main ? S.en : x[0], ar: main ? S.ar : `(${x[1]})`, n: META.K[k].n, tests: Math.ceil(META.K[k].n / PER) };
+}
+function mix(q) {   // ترتيب الخيارات: ثابت لكل سؤال، عشان الجواب ما يكون دايم في نفس المكان
+  if (q._p) return q;
+  const o = q.o, nums = o.map(t => { const m = String(t).replace(/(\d),(\d{3})/g, '$1$2').match(/\d+(\.\d+)?/); return m ? +m[0] : NaN; });
+  const up = nums.every((v, i) => !i || v > nums[i - 1]), down = nums.every((v, i) => !i || v < nums[i - 1]);
+  let p = o.map((_, i) => i);
+  if (!(up || down) && !o.some(t => /\b(above|all of|none of|both|neither|[A-D] (and|&|or) [A-D])\b/i.test(t))) {
+    let h = hashStr('mix' + q.id);
+    for (let i = p.length - 1; i > 0; i--) { h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0; h = (h ^ (h >>> 13)) >>> 0; const j = h % (i + 1); [p[i], p[j]] = [p[j], p[i]]; }
+  }
+  q._p = p; q.o = p.map(i => o[i]); q.a = p.indexOf(q.a);
+  return q;
+}
+const files = new Map();
+async function rawGet(url) {
+  let c = null; try { c = await caches.open('snle-q'); const hit = await c.match(url); if (hit) return await hit.json(); } catch (e) {}
+  const r = await fetch(url); if (!r.ok) throw new Error(url + ' ' + r.status);
+  if (c) { const cp = r.clone(); c.put(url, cp).catch(() => {}); }
+  return r.json();
+}
+function getFile(name, h) {
+  const url = `q/${name}.json?v=${h}`;
+  if (!files.has(url)) files.set(url, rawGet(url).then(d => {
+    const reg = q => { mix(q); if (!byId.has(q.id)) byId.set(q.id, q); return byId.get(q.id); };
+    if (Array.isArray(d)) return d[0] && d[0].o ? d.map(reg) : d;
+    for (const k in d) d[k] = d[k].map(reg); return d;
+  }).catch(e => { files.delete(url); throw e; }));
+  return files.get(url);
+}
+const chunk = (k, i) => getFile(`${k}-${i}`, META.K[k].c[i]);
+const testQs = async (k, t) => { const a = await chunk(k, Math.floor(t * PER / CH)), at = t * PER % CH; return a.slice(at, at + PER); };
+let busyN = 0;
+async function busy(job, retry) {   // شاشة تحميل قصيرة، مع زر إعادة لو انقطع النت
+  const me = ++busyN, v = view;
+  clearInterval(timerId);
+  const wait = setTimeout(() => { if (me === busyN && view === v) { app.innerHTML = '<p class="ar" style="text-align:center;margin-top:30vh">جاري تحميل الأسئلة… ⏳ <span id="pc"></span></p>'; scrollTo(0, 0); } }, 150);
+  try { const r = await job; clearTimeout(wait); return me === busyN && view === v ? r : null; }
+  catch (e) {
+    console.error(e); clearTimeout(wait); if (me !== busyN || view !== v) return null;
+    app.innerHTML = '<div class="warn ar" style="margin-top:20vh">⚠️ ما قدرنا نحمّل الأسئلة. تأكد من الإنترنت وجرّب مرة ثانية.</div><button class="btn" id="rt">Try again <span class="ar">(إعادة)</span></button><button class="ghost" id="hm" style="min-height:48px">Home <span class="ar">(الرئيسية)</span></button>';
+    document.getElementById('rt').onclick = retry; document.getElementById('hm').onclick = () => go('home');
+    return null;
+  }
+}
+async function openTest(k, t) { const u = unit(k), qs = await busy(testQs(k, t), () => openTest(k, t)); if (qs) startQuiz({ kind: 'test', s: u.main ? u.s : k, t, qs, title: `${u.en} · Test ${t + 1}` }); }
+function allQs(onp) {   // كل الأسئلة (للبحث فقط)
+  const jobs = [0, 1, 2, 3].flatMap(s => META.K[s].c.map((_, i) => chunk(s, i))); let n = 0;
+  jobs.forEach(j => j.then(() => { n++; onp && onp(Math.round(n / jobs.length * 100)); }, () => {}));
+  return Promise.all(jobs).then(a => a.flat());
+}
+async function sample(mix4) {   // أسئلة عشوائية بنسب الأقسام، وداخل كل قسم حسب حجم تقسيماته
+  const out = await Promise.all(mix4.map(async (m, s) => {
+    if (!m) return [];
+    const ks = META.subs[s], n = ks.map(k => META.K[k].n), tot = META.K[s].n, ex = n.map(v => m * v / tot), q = ex.map(Math.floor);
+    let left = m - q.reduce((a, b) => a + b, 0);
+    ex.map((v, i) => [v - q[i], i]).sort((a, b) => b[0] - a[0]).forEach(([, i]) => { if (left > 0) { q[i]++; left--; } });
+    const got = await Promise.all(ks.map(async (k, i) => {
+      if (!q[i]) return []; const full = Math.max(1, Math.floor(n[i] / CH)); let a = [];
+      for (const c of shuffle([...Array(full).keys()])) { a = a.concat(await chunk(k, c)); if (a.length >= q[i]) break; }
+      return shuffle(a).slice(0, q[i]);
+    }));
+    return got.flat();
+  }));
+  return shuffle(out.flat());
+}
 let U = null, uid = null, view = { name: 'auth', mode: 'signup' }, quiz = null, timerId = null, saveT = null;
 
 const dayKey = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
@@ -428,6 +507,7 @@ function render() {
   if (v === 'auth') return authView();
   if (v === 'home') return homeView();
   if (v === 'section') return sectionView();
+  if (v === 'unit') return unitView();
   if (v === 'sections') return sectionsView();
   if (v === 'game') return gameView();
   if (v === 'dintro') return dailyIntro();
@@ -440,7 +520,6 @@ function render() {
   if (v === 'quiz') return quizView();
   if (v === 'result') return resultView();
   if (v === 'simintro') return simIntro();
-  if (v === 'endless') return endlessPick();
   if (v === 'saved') return savedView();
   if (v === 'garden') return gardenView();
   if (v === 'daily') return dailyView();
@@ -503,7 +582,7 @@ function authView() {
 function homeView() {
   const st = streakInfo(U), f = F(), td = totalDone(), all = TESTS.reduce((a, b) => a + b, 0);
   const greet = st.n ? `هلا ${esc(nm())}! ${f ? 'مكمّلة' : 'مكمّل'} ${st.n} ${st.n === 1 ? 'يوم' : 'أيام'} ورا بعض 👏` : `هلا ${esc(nm())}! ${f ? 'خلّصي' : 'خلّص'} اختبار اليوم وابدأ الستريك 🔥`;
-  const pr = P(), pl = studyPlan(), withX = Q.filter(q => q.x).length;
+  const pr = P(), pl = studyPlan();
   let planLine = `<span class="ar" style="font-size:12px;text-align:left">📅 ${f ? 'حددي' : 'حدد'} موعد اختبارك وتطلع لك خطة مذاكرة</span>`;
   if (pl && pl.past) planLine = `<span class="ar" style="font-size:12px;text-align:left">📅 موعد اختبارك فات، ${f ? 'حدّثيه' : 'حدّثه'} من هنا</span>`;
   else if (pl && pl.examDay) planLine = `<span class="ar" style="font-size:12px;text-align:left">🤲 اليوم اختبارك! الله يوفقك ويسهّل عليك</span>`;
@@ -515,7 +594,7 @@ function homeView() {
   ${planLine}
   <button class="ghost" id="gar">Customize & study plan › <span class="ar" style="font-size:12px">(خصّص)</span></button></div></section>
   <div class="ayah ar">﴿وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ ۝ وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ﴾<small>[النجم: 39-40]</small></div>
-  ${(() => { const ip = pr.inprog, k = ip ? Object.keys(ip.ans || {}).length : 0; if (!k) return ''; const R = ip.s === 'r'; if (R ? ip.t >= REPT : !SEC[ip.s] || ip.t >= TESTS[ip.s]) return ''; const S = R ? { c: '#a16207', e: '⭐', en: 'Most Repeated' } : SEC[ip.s]; return `<button class="btn" id="resume" style="background:${S.c}">▶ Continue ${S.e} ${S.en} · Test ${ip.t + 1} (${k}/${PER}) <span class="ar">(${f ? 'كمّلي' : 'كمّل'} من حيث ${f ? 'وقفتي' : 'وقفت'})</span></button>`; })()}
+  ${(() => { const ip = pr.inprog, k = ip ? Object.keys(ip.ans || {}).length : 0; if (!k) return ''; const R = ip.s === 'r'; if (R ? ip.t >= REPT : !META.K[ip.s] || ip.t >= unit(ip.s).tests) return ''; const u = R ? null : unit(ip.s), S = R ? { c: '#a16207', e: '⭐', en: 'Most Repeated' } : { c: u.S.c, e: u.e, en: u.en }; return `<button class="btn" id="resume" style="background:${S.c}">▶ Continue ${S.e} ${S.en} · Test ${ip.t + 1} (${k}/${PER}) <span class="ar">(${f ? 'كمّلي' : 'كمّل'} من حيث ${f ? 'وقفتي' : 'وقفت'})</span></button>`; })()}
   <button class="row" id="about" style="background:#0f766e;color:#fff"><span style="flex:none;width:58px;height:58px;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;padding:4px"><img src="img/scfhs.jpg" alt="SCFHS logo" style="width:100%;height:auto"></span><span style="flex:1"><b>About the SNLE</b><span class="ar" style="color:#ccfbf1">(عن اختبار الهيئة: شكله، درجاته، التسجيل فيه، وكيف تستفيد من الموقع)</span></span>›</button>
   ${gameCardHTML()}
   <button class="row" id="secs" style="background:linear-gradient(135deg,#1D4ED8,#C2410C 45%,#BE185D 75%,#15803D);color:#fff;align-items:flex-start"><span class="e">📚</span><span style="flex:1;display:flex;flex-direction:column;gap:6px"><b>Exam Sections <span style="font-size:13px;font-weight:700;opacity:.9">· 4 sections</span></b><span class="ar" style="color:#fff">(مراجعة شاملة لأقسام الاختبار الأربعة، ابدأ بأي قسم تبيه)</span>
@@ -533,7 +612,7 @@ function homeView() {
   <h2>Sources <span class="ar sub">(المصادر)</span></h2>
   <div class="src">${SOURCES.map(x => x.u ? `<a href="${esc(x.u)}" target="_blank" rel="noopener"><span>📚</span><span style="flex:1">${esc(x.n)}<br><span class="ar sub" style="font-weight:400">${esc(x.d)}</span></span>↗</a>` : `<div><span>📚</span><span style="flex:1">${esc(x.n)}<br><span class="ar sub" style="font-weight:400">${esc(x.d)}</span></span></div>`).join('')}</div>
   <p class="note ar">✍️ الشرح مكتوب باجتهاد شخصي وبصياغة خاصة بالموقع، ونراجعه باستمرار. ولو لقيت ملاحظة على أي سؤال، اكتبها في الاقتراحات 🤍</p>
-  <p class="note ar">📚 أسئلة الموقع الحين: <b>${Q.length.toLocaleString('en')}</b> سؤال · وتتحدث كل نهاية أسبوع 🔄</p>
+  <p class="note ar">📚 أسئلة الموقع الحين: <b>${META.n.toLocaleString('en')}</b> سؤال · وتتحدث كل نهاية أسبوع 🔄</p>
   ${devHTML()}`;
   bindTheme();
   const ib = document.getElementById('img'); if (ib) ib.onclick = () => go('images');
@@ -545,7 +624,7 @@ function homeView() {
   document.getElementById('sim').onclick = () => go('simintro');
   const gd = document.getElementById('gdone'); if (gd) gd.onclick = () => go('dboard');
   const gc = document.getElementById('gcard'); if (gc) gc.onclick = () => gc.dataset.m === 'daily' ? go('dintro') : startGame('lvl');
-  const rs = document.getElementById('resume'); if (rs) rs.onclick = () => { const ip = pr.inprog; if (ip.s === 'r') return startRep(ip.t); startQuiz({ kind: 'test', s: ip.s, t: ip.t, qs: SECQ[ip.s].slice(ip.t * PER, ip.t * PER + PER), title: `${SEC[ip.s].en} · Test ${ip.t + 1}` }); };
+  const rs = document.getElementById('resume'); if (rs) rs.onclick = () => { const ip = pr.inprog; ip.s === 'r' ? startRep(ip.t) : openTest(ip.s, ip.t); };
   document.getElementById('rep').onclick = () => go('rep');
   document.getElementById('srch').onclick = () => go('search');
   document.getElementById('sug').onclick = () => go('sugg');
@@ -558,19 +637,12 @@ let game = null, actx = null;
 const gday = (k = 0) => new Date(Date.now() + k * 864e5).toLocaleDateString('en-CA', { timeZone: 'Asia/Riyadh' });   // يوم التحدي بتوقيت السعودية لكل الناس
 const LVL_MIX = [2, 4, 3, 1];   // نفس نسب الاختبار
 const BEDS = ['Bed 1', 'Bed 4', 'Room 7', 'ER · Bay 2', 'ICU · Bed 3', 'Ward B · Bed 9', 'Room 12', 'Bed 6', 'L&D · Room 2', 'Bed 11'];
-let SCEN = null;
-function scenPool() {
-  if (SCEN) return SCEN;
-  const kw = /\b(patient|client|nurse|child|mother|woman|man|infant|newborn|toddler|baby)\b/i;
-  SCEN = [[], [], [], []];
-  Q.forEach(q => { if (q.x && q.o && q.o.length >= 3 && q.q.length >= 90 && q.q.length <= 420 && kw.test(q.q)) SCEN[q.s].push(q); });
-  SCEN.forEach(a => a.sort((x, y) => x.id - y.id));
-  return SCEN;
-}
 function hashStr(t) { let h = 2166136261; for (const c of t) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
-function dailyQs(d) {   // نفس الأسئلة لكل الناس في نفس اليوم
-  const pool = scenPool(), h = hashStr('snle' + d), secs = [[1, 2, 0], [2, 1, 3], [1, 0, 2], [0, 1, 2], [1, 3, 2], [2, 0, 1], [1, 2, 3]][h % 7];
-  return secs.map((s, i) => pool[s][(h >>> (i * 3)) % pool[s].length]).filter(Boolean);
+async function dailyQs(d) {   // نفس الأسئلة لكل الناس في نفس اليوم (مجهزة مسبقًا في publish.py)
+  const m = d.slice(0, 7), f = META.dc[m] ? await getFile('dc-' + m, META.dc[m]) : {};
+  if (f[d]) return f[d];
+  const g = await getFile('game', META.game), h = hashStr('snle' + d);
+  return [1, 2, 0].map((s, i) => { const p = g.filter(q => q.s === s); return p[(h >>> (i * 3)) % p.length]; });
 }
 const dcState = () => P().dc || {};
 const TESTER = '22f517f0-9ea8-4dca-86df-e4fb116d4a62';   // حساب المطوّر للتجربة: 3 محاولات باليوم
@@ -584,12 +656,10 @@ function gameCardHTML() {
     return `<button class="row" id="gdone" style="background:#334155;color:#e2e8f0;opacity:.92"><span class="e" style="filter:grayscale(.4)">✅</span><span style="flex:1"><b>Daily Challenge done · ${dc.sc}/${dc.of} ${st > 1 ? '🔥' + st : ''}</b><span class="ar" style="color:#cbd5e1">(${F() ? 'خلّصتي' : 'خلّصت'} تحدي اليوم 👏 المرضى الجدد يوصلون بعد ${hrs} تقريبًا · ${F() ? 'اضغطي وشوفي' : 'اضغط وشوف'} ترتيبك)</span></span><span style="font-size:13px;font-weight:800">🏆</span></button>`; }
   return `<button class="row" id="gcard" data-m="daily" style="background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff"><span class="e">🚑</span><span style="flex:1"><b>Daily Challenge · 3 patients ${st ? '🔥' + st : ''}</b><span class="ar" style="color:#ccfbf1">(تحدي اليوم: 3 حالات جديدة كل يوم، ${st ? 'لا تقطع الستريك!' : 'ابدأ الستريك'}${tries ? ` · 🧪 محاولة ${tries + 1} من ${maxTries()} للتجربة` : ''})</span></span>›</button>`;
 }
-function startGame(m) {
+async function startGame(m) {
   if (!P().mute) sfx('beep');   // أول ضغطة تفتح الصوت في الجوال
-  let qs;
-  if (m === 'lvl') { const pool = scenPool(); qs = LVL_MIX.flatMap((n, s) => shuffle(pool[s]).slice(0, n)); qs = shuffle(qs); }
-  else qs = dailyQs(gday());
-  if (!qs.length) return;
+  const qs = await busy(m === 'lvl' ? getFile('game', META.game).then(g => shuffle(LVL_MIX.flatMap((n, s) => shuffle(g.filter(q => q.s === s)).slice(0, n)))) : dailyQs(gday()), () => startGame(m));
+  if (!qs || !qs.length) return;
   game = { m, qs, i: 0, hearts: 3, res: [], picked: null, ar: false, mood: 2, t0: Date.now() };
   go('game');
 }
@@ -889,13 +959,12 @@ function gardenView() {
   app.querySelectorAll('[data-plant]').forEach(b => b.onclick = () => { pr.plant = b.dataset.plant; saveUser(); render(); });
   app.querySelectorAll('[data-pot]').forEach(b => b.onclick = () => { pr.pot = b.dataset.pot; saveUser(); render(); });
   document.getElementById('ex').onchange = e => { pr.exam = e.target.value || null; saveUser(); render(); };
-  const gt = document.getElementById('gotoday'); if (gt) gt.onclick = () => go('section', { s: pl.cur.s });
+  const gt = document.getElementById('gotoday'); if (gt) gt.onclick = () => go('unit', { k: String(pl.cur.s) });
 }
 
 /* ---------- daily compilations: past months whole, current month in weeks ---------- */
 function dailyGroups() {
-  const by = new Map();
-  Q.forEach(q => { if (q.d) { if (!by.has(q.d)) by.set(q.d, []); by.get(q.d).push(q); } });
+  const by = new Map(META.days.map(x => [x[0], x]));
   const cur = today().slice(0, 7), groups = new Map();
   [...by.keys()].sort().reverse().forEach(d => {
     let key, label, ar;
@@ -904,7 +973,7 @@ function dailyGroups() {
       key = cur + '-W' + w; label = `Week ${w} · ${(w - 1) * 7 + 1}–${Math.min(w * 7, last)} ${fmtD(d, { month: 'short' })}`; ar = `الأسبوع ${w}`;
     } else { key = d.slice(0, 7); label = fmtD(d, { month: 'long', year: 'numeric' }); ar = 'الشهر كامل'; }
     if (!groups.has(key)) groups.set(key, { key, label, ar, days: [] });
-    groups.get(key).days.push({ d, qs: by.get(d) });
+    groups.get(key).days.push({ d, n: by.get(d)[1], f: by.get(d)[2], at: by.get(d)[3] });
   });
   return [...groups.values()];
 }
@@ -914,22 +983,26 @@ function dailyView() {
   <div class="hero" style="background:#be123c"><span style="font-size:30px">📅</span><b>Daily Compilations</b><span class="ar" style="font-size:13px;text-align:left">(التجميعات اليومية: كل يوم وأسئلته مع الشرح · تتحدث كل أسبوع 🔄)</span></div>
   ${latest ? `<p class="sub" style="margin:0">Last update: <b>${fmtD(latest)}</b></p>` : ''}
   ${ayahHTML(dayNum() + 6)}
-  <div class="list">${gs.map((g, i) => `<button class="row" data-g="${i}" style="background:${g.key.includes('W') ? '#ffe4e6' : 'var(--card)'};color:var(--ink)"><span class="e">${g.key.includes('W') ? '🗓️' : '📦'}</span><span style="flex:1"><b>${g.label}</b><span class="ar sub">(${g.ar} · ${g.days.length} ${g.days.length === 1 ? 'يوم' : 'أيام'} · ${g.days.reduce((a, x) => a + x.qs.length, 0).toLocaleString('en')} سؤال)</span></span>›</button>`).join('')}</div>
+  <div class="list">${gs.map((g, i) => `<button class="row" data-g="${i}" style="background:${g.key.includes('W') ? '#ffe4e6' : 'var(--card)'};color:var(--ink)"><span class="e">${g.key.includes('W') ? '🗓️' : '📦'}</span><span style="flex:1"><b>${g.label}</b><span class="ar sub">(${g.ar} · ${g.days.length} ${g.days.length === 1 ? 'يوم' : 'أيام'} · ${g.days.reduce((a, x) => a + x.n, 0).toLocaleString('en')} سؤال)</span></span>›</button>`).join('')}</div>
   <p class="note ar">الأسئلة اللي إجابتها للحين مو مؤكدة بتنضاف هنا بعد مراجعتها.</p>`;
   document.getElementById('bk').onclick = () => go('home');
   app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => go('dgroup', { g: gs[+b.dataset.g].key }));
 }
 function dgroupView() {
   const g = dailyGroups().find(x => x.key === view.g); if (!g) return go('daily');
-  const back = { name: 'dgroup', g: g.key }, all = g.days.flatMap(x => x.qs);
+  const back = { name: 'dgroup', g: g.key }, all = g.days.reduce((a, x) => a + x.n, 0), pack = i => getFile('d-' + i, META.packs[i]);
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Daily Compilations</button></div>
-  <div class="hero" style="background:#be123c"><span style="font-size:13px;font-weight:700">📅 ${all.length.toLocaleString('en')} questions</span><b>${g.label}</b><span class="ar" style="font-size:13px;text-align:left">(${g.ar})</span></div>
+  <div class="hero" style="background:#be123c"><span style="font-size:13px;font-weight:700">📅 ${all.toLocaleString('en')} questions</span><b>${g.label}</b><span class="ar" style="font-size:13px;text-align:left">(${g.ar})</span></div>
   <button class="btn" id="rnd" style="background:#be123c">Random 20 from ${g.key.includes('W') ? 'this week' : 'this month'} <span class="ar">(20 سؤال عشوائي)</span></button>
-  <div class="list">${g.days.map((x, i) => `<div class="drow"><b>${fmtD(x.d, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })} <span class="sub">· ${x.qs.length} questions</span></b>
-    <div class="chips">${Array.from({ length: Math.ceil(x.qs.length / PER) }, (_, k) => `<button data-d="${i}" data-k="${k}" style="border-color:#be123c;color:#be123c">Part ${k + 1}</button>`).join('')}</div></div>`).join('')}</div>`;
+  <div class="list">${g.days.map((x, i) => `<div class="drow"><b>${fmtD(x.d, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })} <span class="sub">· ${x.n} questions</span></b>
+    <div class="chips">${Array.from({ length: Math.ceil(x.n / PER) }, (_, k) => `<button data-d="${i}" data-k="${k}" style="border-color:#be123c;color:#be123c">Part ${k + 1}</button>`).join('')}</div></div>`).join('')}</div>`;
   document.getElementById('bk').onclick = () => go('daily');
-  document.getElementById('rnd').onclick = () => startQuiz({ kind: 'daily', back, qs: prefer(all, PER), title: g.label });
-  app.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { const x = g.days[+b.dataset.d], k = +b.dataset.k; startQuiz({ kind: 'daily', back, qs: x.qs.slice(k * PER, k * PER + PER), title: `${fmtD(x.d, { day: 'numeric', month: 'short' })} · Part ${k + 1}` }); });
+  const rnd = async () => {
+    let n = Math.floor(Math.random() * all), f = g.days[0].f; for (const x of g.days) { if (n < x.n) { f = x.f; break; } n -= x.n; }
+    const ds = new Set(g.days.map(x => x.d)), a = await busy(pack(f), rnd); if (a) startQuiz({ kind: 'daily', back, qs: shuffle(a.filter(q => ds.has(q.d))).slice(0, PER), title: g.label });
+  };
+  document.getElementById('rnd').onclick = rnd;
+  app.querySelectorAll('[data-d]').forEach(b => b.onclick = async function part() { const x = g.days[+b.dataset.d], k = +b.dataset.k, a = await busy(pack(x.f), part); if (a) startQuiz({ kind: 'daily', back, qs: a.slice(x.at, x.at + x.n).slice(k * PER, k * PER + PER), title: `${fmtD(x.d, { day: 'numeric', month: 'short' })} · Part ${k + 1}` }); });
 }
 
 function plantSVG(lvl) {
@@ -944,7 +1017,7 @@ function plantSVG(lvl) {
   <path d="M62 166 L158 166 L146 216 L74 216 Z" fill="#C2410C"/><rect x="56" y="156" width="108" height="16" rx="6" fill="#9A3412"/></svg>`;
 }
 
-const startRep = t => startQuiz({ kind: 'rep', s: 'r', t, back: { name: 'rep' }, qs: REPQ.slice(t * PER, t * PER + PER), title: `⭐ Most Repeated · Test ${t + 1}` });
+async function startRep(t) { const a = await busy(getFile('rep', META.rep.h), () => startRep(t)); if (a) startQuiz({ kind: 'rep', s: 'r', t, back: { name: 'rep' }, qs: a.slice(t * PER, t * PER + PER), title: `⭐ Most Repeated · Test ${t + 1}` }); }
 function repView() {
   const done = U.done.r || {}, dn = Object.keys(done).length, pct = REPT ? Math.round(dn / REPT * 100) : 0;
   const ip = P().inprog, ipN = ip && ip.s === 'r' ? Object.keys(ip.ans || {}).length : 0;
@@ -955,7 +1028,7 @@ function repView() {
     btns += `<button data-t="${i}" style="border-color:#a16207;${isDone ? 'background:#a16207;color:#fff' : now ? 'background:#fef9c3;color:#713f12' : 'color:#713f12'}">${isDone ? '✓ ' : now ? '▶ ' : ''}Test ${i + 1}${isDone ? ' · ' + done[i] + '%' : ''}${half ? ' · ⏸ ' + ipN + '/' + PER : ''}</button>`;
   }
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
-  <div class="hero" style="background:#a16207"><span style="font-size:13px;font-weight:700">⭐ ${REPQ.length.toLocaleString('en')} questions · ${PER} per test</span><b>Most Repeated</b><span class="ar" style="font-size:13px;text-align:left">(الأسئلة اللي تتكرر كثير في الاختبار)</span></div>
+  <div class="hero" style="background:#a16207"><span style="font-size:13px;font-weight:700">⭐ ${META.rep.n.toLocaleString('en')} questions · ${PER} per test</span><b>Most Repeated</b><span class="ar" style="font-size:13px;text-align:left">(الأسئلة اللي تتكرر كثير في الاختبار)</span></div>
   <div class="bar"><i style="width:${pct}%;background:#a16207"></i></div><b style="font-size:14px;text-align:center">${dn} of ${REPT} tests · ${pct}%</b>
   ${timedHTML()}
   <div class="chips">${btns}</div>`;
@@ -964,9 +1037,24 @@ function repView() {
   app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => startRep(+b.dataset.t));
 }
 
-function sectionView() {
-  const s = view.s, S = SEC[s], f = F(), n = esc(nm()), total = TESTS[s];
-  const done = U.done[s] || {}, dn = Object.keys(done).length;
+function sectionView() {   // القسم كامل فوق، والتقسيمات التفصيلية تحت
+  const s = view.s, S = SEC[s], f = F(), n = esc(nm()), ks = META.subs[s];
+  const card = k => { const u = unit(k), dn = Math.min(u.tests, testsDone(k)), pct = Math.round(dn / u.tests * 100);
+    return `<button class="row" data-u="${k}" style="${u.main ? `background:${S.c};color:#fff` : `background:var(--card);color:var(--ink);border:2px solid var(--line)`}"><span class="e">${u.e}</span><span style="flex:1;display:flex;flex-direction:column;gap:4px"><b>${u.main ? 'All ' + u.en : u.en}</b><span class="ar" style="${u.main ? 'color:#fff' : ''}">${u.main ? '(القسم كامل: كل المواضيع مع بعض، مثل الاختبار)' : u.ar}</span><span class="bar sm" style="display:block"><i style="display:block;width:${pct}%;background:${u.main ? '#fff' : S.c}"></i></span><span style="font-size:12px;font-weight:700">${dn} / ${u.tests} tests · ${u.n.toLocaleString('en')} questions</span></span>›</button>`; };
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Sections</button><span class="sub">👤 ${n}</span></div>
+  <div class="hero" style="background:${S.c}"><span style="font-size:13px;font-weight:700">${S.e} ${S.w}% of the exam</span><b>${S.en}</b><span class="ar" style="font-size:13px;text-align:left">${S.ar}</span></div>
+  <h2>Full section <span class="ar sub">(القسم بشكل عام)</span></h2>
+  ${card(String(s))}
+  <h2>By topic <span class="ar sub">(تقسيمات القسم)</span></h2>
+  <div class="item"><span>💡</span><p class="ar" style="font-weight:600;text-align:right">${f ? 'تبين تختبرين' : 'تبي تختبر'} نفسك في القسم كله؟ ${f ? 'ادخلي' : 'ادخل'} على اللي فوق. و${f ? 'تبين تركزين' : 'تبي تركز'} على موضوع واحد بس؟ ${f ? 'اختاريه' : 'اختره'} من هنا.<br><span class="sub" style="font-weight:500">نفس أسئلة القسم الكامل لكن مرتبة حسب الموضوع، وتقدمها ينحسب لحاله.</span></p></div>
+  <div class="list">${ks.map(card).join('')}</div>`;
+  document.getElementById('bk').onclick = () => go('sections');
+  app.querySelectorAll('[data-u]').forEach(b => b.onclick = () => go('unit', { k: b.dataset.u }));
+}
+
+function unitView() {
+  const k = view.k, u = unit(k), s = u.s, S = u.S, f = F(), n = esc(nm()), total = u.tests;
+  const done = U.done[k] || {}, dn = Object.keys(done).length;
   const pct = Math.round(dn / total * 100);
   const lvl = pct >= 100 ? 4 : pct >= 60 ? 3 : pct >= 30 ? 2 : pct > 0 ? 1 : 0;
   const names = ['Seed planted 🌰', 'Sprout 🌱', 'Growing plant 🌿', 'Leafy plant 🪴', 'In full bloom 🌸'];
@@ -974,7 +1062,7 @@ function sectionView() {
   let next = 0; while (String(next) in done) next++;
   const sides = ['flex-start', 'center', 'flex-end', 'center'];
   let rows = '';
-  const ip = P().inprog, ipN = ip && ip.s === s ? Object.keys(ip.ans || {}).length : 0;
+  const ip = P().inprog, ipN = ip && String(ip.s) === String(k) ? Object.keys(ip.ans || {}).length : 0;
   for (let i = 0; i < total; i++) {
     const t = i + 1, isDone = String(i) in done, now = i === next, half = ipN && ip.t === i;
     const bg = isDone ? S.c : now ? S.soft : 'var(--card)', fg = isDone ? '#fff' : now ? S.c : 'var(--mut)', edge = isDone || now ? S.c : 'var(--line)';
@@ -983,26 +1071,26 @@ function sectionView() {
     else if (t % 10 === 0 && t < total) rows += ayahHTML(s * 7 + t / 10 + dayNum());
     else if (t % 5 === 0 && t < total) rows += `<div class="cheer ar">${(t / 5) % 4 === 1 ? phrases()[(s + t + dayNum()) % phrases().length] : cheers[(t / 5) % cheers.length]}</div>`;
   }
-  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Sections</button><span class="sub">👤 ${n}</span></div>
-  <div class="hero" style="background:${S.c}"><span style="font-size:13px;font-weight:700">${S.e} ${S.w}% of the exam · ${SECQ[s].length.toLocaleString('en')} questions</span><b>${S.en}</b><span class="ar" style="font-size:13px;text-align:left">${S.ar}</span></div>
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ ${S.en}</button><span class="sub">👤 ${n}</span></div>
+  <div class="hero" style="background:${S.c}"><span style="font-size:13px;font-weight:700">${u.e} ${u.main ? S.w + '% of the exam · ' : ''}${u.n.toLocaleString('en')} questions</span><b>${u.main ? 'All ' + u.en : u.en}</b><span class="ar" style="font-size:13px;text-align:left">${u.ar}</span></div>
   <div class="plant">${plantSVG(lvl)}<b style="font-size:18px">${names[lvl]}${lvl === 4 ? ' · Section complete!' : ''}</b><span class="ar" style="font-size:13px">(نبتتك تكبر مع كل اختبار ${f ? 'تخلّصينه' : 'تخلّصه'}، وتزهر لما ${f ? 'تختمين' : 'تختم'} القسم)</span>
   <div class="bar"><i style="width:${pct}%"></i></div><b style="font-size:14px">${dn} of ${total} tests · ${pct}%</b></div>
   ${dn ? `<button class="ghost" id="jump" style="min-height:48px">Go to my next test ▶ <span class="ar">(روح لاختباري الجاي)</span></button>` : ''}
   ${timedHTML()}
   <h2>Your path</h2><div class="path">${rows}</div>`;
   bindTimed();
-  document.getElementById('bk').onclick = () => go('sections');
+  document.getElementById('bk').onclick = () => go('section', { s });
   const j = document.getElementById('jump'); if (j) j.onclick = () => document.getElementById('now')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { const t = +b.dataset.t; startQuiz({ kind: 'test', s, t, qs: SECQ[s].slice(t * PER, t * PER + PER), title: `${S.en} · Test ${t + 1}` }); });
+  app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => openTest(k, +b.dataset.t));
 }
 
-const prefer = (pool, n) => shuffle(pool.filter(q => q.x)).concat(shuffle(pool.filter(q => !q.x))).slice(0, n);   // questions with explanations first
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 function startQuiz(c) {
   if (!c.qs.length) return;
   quiz = Object.assign({ i: 0, ans: {}, sim: false }, c);
   const ip = P().inprog;
-  if ((c.kind === 'test' || c.kind === 'rep') && ip && ip.s === c.s && ip.t === c.t) { quiz.ans = Object.assign({}, ip.ans); quiz.i = Math.min(ip.i || 0, c.qs.length - 1); }
+  if ((c.kind === 'test' || c.kind === 'rep') && ip && ip.s === c.s && ip.t === c.t) { quiz.ans = {}; for (const j in ip.ans) quiz.ans[j] = ip.p ? ip.ans[j] : c.qs[j]._p.indexOf(ip.ans[j]);   // تحويل الإجابات المحفوظة قبل تغيير ترتيب الخيارات
+    quiz.i = Math.min(ip.i || 0, c.qs.length - 1); }
   if ((c.kind === 'test' || c.kind === 'rep') && P().timed) quiz.mins = Math.max(1, c.qs.length - Object.keys(quiz.ans).length);
   if (quiz.mins) quiz.end = Date.now() + quiz.mins * 60000;
   go('quiz');
@@ -1010,7 +1098,7 @@ function startQuiz(c) {
 
 function keepProg() {   // حفظ تلقائي داخل الاختبار
   const z = quiz; if (z.kind !== 'test' && z.kind !== 'rep') return;
-  P().inprog = { s: z.s, t: z.t, i: z.i, ans: z.ans }; saveUser(true);
+  P().inprog = { s: z.s, t: z.t, i: z.i, ans: z.ans, p: 1 }; saveUser(true);
 }
 function quizView() {
   const z = quiz, q = z.qs[z.i], S = SEC[q.s], picked = z.ans[z.i], shown = picked !== undefined && !z.sim;
@@ -1029,8 +1117,8 @@ function quizView() {
   <div class="opts">${opts}</div>
   ${shown ? `<div class="why"><b>${picked === q.a ? '✓ Correct! <span class="ar">(إجابة صحيحة)</span>' : `✗ The answer is ${'ABCD'[q.a]} <span class="ar">(هذي الإجابة الصحيحة)</span>`}</b>${q.w ? `<span class="ar" style="font-size:13px;background:#fef3c7;color:#92400e;border-radius:8px;padding:4px 8px">⚠️ هذه الإجابة الأقرب للصحة لاختلاف المصادر</span>` : ''}${q.x ? `<span>${esc(q.x)}</span>` : ''}${q.xa ? `<span class="ar" style="font-size:14px">${esc(q.xa)}</span>` : (q.x ? '' : '<span class="ar" style="font-size:14px;text-align:left">(الشرح قيد الإضافة)</span>')}${q.t ? `<span style="font-size:13px;opacity:.85;margin-top:4px">📖 Topic: <b style="display:inline">${esc(q.t)}</b> <span class="ar">(${'ابحث عنه في كتابك للمزيد'})</span></span>` : ''}</div>` : ''}
   ${shown && (z.i + 1) % 10 === 0 ? ((z.i + 1) % 20 === 0 ? ayahHTML(z.i + dayNum()) : motiveHTML(z.i + dayNum())) : ''}
-  <div class="nav"><button class="ghost" id="pv" ${z.i && !(z.full && z.i === 100) ? '' : 'disabled'}>‹ Back</button><button class="btn" id="nx" style="background:${S.c}">${last ? (z.kind === 'endless' && !z.n ? 'More questions ›' : 'Finish ✓') : 'Next ›'}</button></div>`;
-  document.getElementById('bk').onclick = () => { if (z.sim && !confirm('Leave the simulation? Your answers will be lost. (تبي تطلع؟ إجاباتك بتروح)')) return; go(z.back ? z.back.name : z.kind === 'test' ? 'section' : 'home', z.back || (z.kind === 'test' ? { s: z.s } : {})); };
+  <div class="nav"><button class="ghost" id="pv" ${z.i && !(z.full && z.i === 100) ? '' : 'disabled'}>‹ Back</button><button class="btn" id="nx" style="background:${S.c}">${last ? 'Finish ✓' : 'Next ›'}</button></div>`;
+  document.getElementById('bk').onclick = () => { if (z.sim && !confirm('Leave the simulation? Your answers will be lost. (تبي تطلع؟ إجاباتك بتروح)')) return; go(z.back ? z.back.name : z.kind === 'test' ? 'unit' : 'home', z.back || (z.kind === 'test' ? { k: String(z.s) } : {})); };
   document.getElementById('sv').onclick = () => { U.saved = U.saved.includes(q.id) ? U.saved.filter(x => x !== q.id) : U.saved.concat(q.id); saveUser(); render(); };
   app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { if (!z.sim && z.ans[z.i] !== undefined) return; z.ans[z.i] = +b.dataset.k; keepProg(); render(); });
   document.getElementById('trb').onclick = () => { z.tr = z.tr || {}; z.tr[z.i] = !z.tr[z.i]; render(); };
@@ -1038,7 +1126,6 @@ function quizView() {
   document.getElementById('nx').onclick = () => {
     if (!last) { z.i++; keepProg(); render(); scrollTo(0, 0); return; }
     if (z.full && z.part === 1) { toBreak(); return; }
-    if (z.kind === 'endless' && !z.n) { z.qs = z.qs.concat(prefer(z.pool, 20)); z.i++; render(); return; }
     finish();
   };
   if (z.end) { const tick = () => { const left = Math.max(0, z.end - Date.now()), el = document.getElementById('tm'); if (el) el.textContent = '⏱ ' + Math.floor(left / 60000) + ':' + String(Math.floor(left / 1000) % 60).padStart(2, '0'); if (!left) { if (z.full && z.part === 1) toBreak(); else finish(); } }; tick(); timerId = setInterval(tick, 1000); }
@@ -1055,7 +1142,6 @@ function toBreak() {
   timerId = setInterval(() => { const l = Math.max(0, until - Date.now()), el = document.getElementById('bt'); if (el) el.textContent = Math.floor(l / 60000) + ':' + String(Math.floor(l / 1000) % 60).padStart(2, '0'); if (!l) go2(); }, 1000);
 }
 function finish() {
-  if (quiz.kind === 'endless') { const k = quiz.qs.filter((q, i) => quiz.ans[i] !== undefined); const a = {}; let j = 0; quiz.qs.forEach((q, i) => { if (quiz.ans[i] !== undefined) a[j++] = quiz.ans[i]; }); if (k.length) { quiz.qs = k; quiz.ans = a; } }
   const z = quiz, right = z.qs.filter((q, k) => z.ans[k] === q.a).length, pct = Math.round(right / z.qs.length * 100);
   U.days = Array.from(new Set(U.days.concat(today())));
   if (z.kind === 'test') { const pr = P(); pr.today = pr.today && pr.today.d === today() ? { d: today(), n: pr.today.n + 1 } : { d: today(), n: 1 }; U.done[z.s] = U.done[z.s] || {}; U.done[z.s][z.t] = Math.max(pct, U.done[z.s][z.t] || 0); delete pr.inprog; }
@@ -1068,18 +1154,17 @@ function resultView() {
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ ${z.back ? 'Back' : z.kind === 'test' ? 'Back to section' : 'Home'}</button></div>
   <div class="big">${z.pct}%</div><p style="text-align:center;margin:0;font-weight:700">${z.right} of ${z.qs.length} correct</p>
   <div class="cheer ar">${msg}</div>
-  ${z.kind === 'test' ? `<div style="display:flex;flex-direction:column;gap:8px;margin:12px 0">${z.t + 1 < TESTS[z.s] ? `<button class="btn" id="nxt" style="background:${SEC[z.s].c}">Next test ▶ Test ${z.t + 2} <span class="ar">(الاختبار اللي بعده)</span></button>` : z.s + 1 < SEC.length ? `<button class="btn" id="nxs" style="background:${SEC[z.s + 1].c}">Next section ▶ ${SEC[z.s + 1].e} ${SEC[z.s + 1].en} <span class="ar">(القسم اللي بعده)</span></button>` : ''}<button class="btn" id="lst" style="background:var(--bg);color:var(--ink);border:2px solid var(--line)">☰ Back to tests list <span class="ar">(الرجوع للقائمة)</span></button></div>` : ''}
+  ${z.kind === 'test' ? `<div style="display:flex;flex-direction:column;gap:8px;margin:12px 0">${z.t + 1 < unit(z.s).tests ? `<button class="btn" id="nxt" style="background:${unit(z.s).S.c}">Next test ▶ Test ${z.t + 2} <span class="ar">(الاختبار اللي بعده)</span></button>` : z.s in SEC && z.s + 1 < SEC.length ? `<button class="btn" id="nxs" style="background:${SEC[z.s + 1].c}">Next section ▶ ${SEC[z.s + 1].e} ${SEC[z.s + 1].en} <span class="ar">(القسم اللي بعده)</span></button>` : ''}<button class="btn" id="lst" style="background:var(--bg);color:var(--ink);border:2px solid var(--line)">☰ Back to tests list <span class="ar">(الرجوع للقائمة)</span></button></div>` : ''}
   ${z.kind === 'rep' && z.t + 1 < REPT ? `<button class="btn" id="nxr" style="background:#a16207;margin:12px 0">Next test ▶ Test ${z.t + 2} <span class="ar">(الاختبار اللي بعده)</span></button>` : ''}
   ${good ? ayahHTML(dayNum() + z.pct) : motiveHTML(dayNum() + z.pct)}
   ${z.sim ? `<p class="sub" style="text-align:center">The real SNLE gives a scaled score from 200 to 800 (pass is 500). This simulation shows a simple percentage.</p>` : ''}
   ${z.full ? `<p class="sub" style="text-align:center">By section: ${SEC.map((S, i) => { const k = z.qs.map((q, j) => [q, j]).filter(([q]) => q.s === i); const r = k.filter(([q, j]) => z.ans[j] === q.a).length; return S.e + ' ' + Math.round(r / Math.max(1, k.length) * 100) + '%'; }).join(' · ')}</p>` : ''}
   <h2>Review</h2><div class="list">${z.qs.map((q, k) => `<div class="item"><span>${z.ans[k] === q.a ? '✅' : '❌'}</span><p>${esc(q.q)}<br><span class="sub" style="font-weight:600">Answer: ${'ABCD'[q.a]}. ${esc(q.o[q.a])}</span></p></div>`).join('')}</div>`;
-  document.getElementById('bk').onclick = () => go(z.back ? z.back.name : z.kind === 'test' ? 'section' : 'home', z.back || (z.kind === 'test' ? { s: z.s } : {}));
-  const runTest = (s, t) => startQuiz({ kind: 'test', s, t, qs: SECQ[s].slice(t * PER, t * PER + PER), title: `${SEC[s].en} · Test ${t + 1}` });
-  const nx = document.getElementById('nxt'); if (nx) nx.onclick = () => runTest(z.s, z.t + 1);
+  document.getElementById('bk').onclick = () => go(z.back ? z.back.name : z.kind === 'test' ? 'unit' : 'home', z.back || (z.kind === 'test' ? { k: String(z.s) } : {}));
+  const nx = document.getElementById('nxt'); if (nx) nx.onclick = () => openTest(z.s, z.t + 1);
   const nr = document.getElementById('nxr'); if (nr) nr.onclick = () => startRep(z.t + 1);
-  const ns = document.getElementById('nxs'); if (ns) ns.onclick = () => runTest(z.s + 1, 0);
-  const ls = document.getElementById('lst'); if (ls) ls.onclick = () => go('section', { s: z.s });
+  const ns = document.getElementById('nxs'); if (ns) ns.onclick = () => openTest(z.s + 1, 0);
+  const ls = document.getElementById('lst'); if (ls) ls.onclick = () => go('unit', { k: String(z.s) });
 }
 
 function simIntro() {
@@ -1096,40 +1181,9 @@ function simIntro() {
   <button class="ghost" id="go" style="min-height:50px">Quick try · 20 questions, 24 min <span class="ar">(تجربة سريعة)</span></button>
   <p class="note">Questions are picked by the official section percentages. The real exam may also include unscored trial questions.</p>`;
   document.getElementById('bk').onclick = () => go('home');
-  const pick = mix => mix.flatMap((m, s) => prefer(SECQ[s], m));
-  document.getElementById('go').onclick = () => startQuiz({ kind: 'sim', sim: true, mins: 24, qs: shuffle(pick([4, 8, 6, 2])), title: 'Quick simulation' });
-  document.getElementById('full').onclick = () => startQuiz({ kind: 'sim', sim: true, full: true, mins: 120, part: 1, qs: shuffle(pick([40, 80, 60, 20])), title: 'Simulation · Part 1' });
-}
-
-function endlessPick() {
-  const pe = P().endless || {}, f = F();
-  const on = view.on || pe.on || [1, 1, 1, 1], n = view.n ?? pe.n ?? 0, m = view.m ?? pe.m ?? 0;
-  const cnt = [10, 20, 40, 60, 100, 0], mins = [0, 10, 20, 30, 60];
-  const chip = (attr, v, sel, label, c) => `<button ${attr}="${v}" aria-pressed="${sel}" style="border-color:${c};color:${sel ? '#fff' : c};background:${sel ? c : 'var(--bg)'}">${label}</button>`;
-  const pool = Q.filter(q => on[q.s]);
-  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
-  <div class="hero" style="background:#0e7490"><span style="font-size:30px">♾️</span><b>Endless Practice</b><span class="ar" style="font-size:13px;text-align:left">(${f ? 'اختاري' : 'اختر'} الأقسام وعدد الأسئلة والوقت، أو ${f ? 'خليها' : 'خلها'} مفتوحة)</span></div>
-  <h2>Sections <span class="ar sub">(الأقسام)</span></h2>
-  <div class="chips">${SEC.map((s, i) => chip('data-i', i, !!on[i], `${s.e} ${s.en}`, s.c)).join('')}</div>
-  <h2>Questions <span class="ar sub">(عدد الأسئلة)</span></h2>
-  <div class="chips">${cnt.map(v => chip('data-n', v, n === v, v ? v : '♾️ <span class="ar">مفتوح</span>', '#0e7490')).join('')}<input class="num" id="nn" type="number" min="1" max="2000" inputmode="numeric" placeholder="عدد" aria-label="Custom number of questions" value="${n && !cnt.includes(n) ? n : ''}"></div>
-  <h2>Time <span class="ar sub">(الوقت بالدقايق)</span></h2>
-  <div class="chips">${mins.map(v => chip('data-m', v, m === v, v ? v + ' min' : '<span class="ar">بدون وقت</span>', '#7c3aed')).join('')}<input class="num" id="mm" type="number" min="1" max="600" inputmode="numeric" placeholder="دقايق" aria-label="Custom minutes" value="${m && !mins.includes(m) ? m : ''}"></div>
-  <div class="item"><span>📝</span><p class="ar" style="text-align:left">${n ? `${n} سؤال` : 'أسئلة مفتوحة ما تخلص'} · ${m ? `${m} دقيقة` : 'بدون وقت'} · ${pool.length.toLocaleString('en')} سؤال في الأقسام اللي ${f ? 'اخترتيها' : 'اخترتها'}<br><span class="sub" style="font-weight:400">${m ? 'إذا خلص الوقت تطلع لك النتيجة على اللي حليته.' : 'الإجابة والشرح يطلعون بعد كل سؤال.'}</span></p></div>
-  <p class="err" id="err" role="alert"></p>
-  <button class="btn" id="go" style="background:#0e7490">Start <span class="ar">(ابدأ)</span></button>`;
-  const st = o => go('endless', Object.assign({ on, n, m }, o));
-  document.getElementById('bk').onclick = () => go('home');
-  app.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { const x = on.slice(); x[+b.dataset.i] = x[+b.dataset.i] ? 0 : 1; st({ on: x }); });
-  app.querySelectorAll('[data-n]').forEach(b => b.onclick = () => st({ n: +b.dataset.n }));
-  app.querySelectorAll('[data-m]').forEach(b => b.onclick = () => st({ m: +b.dataset.m }));
-  document.getElementById('nn').onchange = e => { const v = Math.round(+e.target.value); st({ n: v > 0 ? Math.min(2000, v) : 0 }); };
-  document.getElementById('mm').onchange = e => { const v = Math.round(+e.target.value); st({ m: v > 0 ? Math.min(600, v) : 0 }); };
-  document.getElementById('go').onclick = () => {
-    if (!pool.length) { document.getElementById('err').textContent = 'Choose at least one section (اختر قسم واحد على الأقل)'; return; }
-    P().endless = { on, n, m }; saveUser();
-    startQuiz({ kind: 'endless', back: { name: 'endless' }, pool, n, mins: m, qs: prefer(pool, n || 20), title: '♾️ Endless' });
-  };
+  const sim = async (mx, o) => { const qs = await busy(sample(mx), () => sim(mx, o)); if (qs) startQuiz(Object.assign({ kind: 'sim', sim: true, qs }, o)); };
+  document.getElementById('go').onclick = () => sim([4, 8, 6, 2], { mins: 24, title: 'Quick simulation' });
+  document.getElementById('full').onclick = () => sim([40, 80, 60, 20], { full: true, mins: 120, part: 1, title: 'Simulation · Part 1' });
 }
 
 function imagesView() {
@@ -1156,10 +1210,11 @@ function bindTimed() { const t = document.getElementById('timed'); if (t) t.onch
 
 /* ---------- search ---------- */
 const norm = t => String(t || '').toLowerCase().replace(/[\u064B-\u0652]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي');
+let ALL = null;
 function findQs(text) {
   const words = norm(text).split(/\s+/).filter(w => w.length > 1); if (!words.length) return [];
   const out = [];
-  for (const q of Q) {
+  for (const q of ALL) {
     const hay = q._h || (q._h = norm([q.q, q.o.join(' '), q.qa, q.t, q.x, q.xa].join(' ')));
     if (words.every(w => hay.includes(w))) { out.push(q); if (out.length >= 200) break; }
   }
@@ -1170,6 +1225,7 @@ function mark(t, words) {
   return h;
 }
 function searchView() {
+  if (!ALL) { const p = allQs(v => { const el = document.getElementById('pc'); if (el) el.textContent = v + '%'; }); busy(p, render).then(a => { if (a) { ALL = a; render(); } }); return; }
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
   <div class="hero" style="background:#374151"><span style="font-size:30px">🔍</span><b>Search questions</b><span class="ar" style="font-size:13px;text-align:left">(اكتب كلمة من السؤال أو اسم موضوع أو دواء)</span></div>
   <input class="srch" id="sq" type="search" placeholder="e.g. digoxin, preeclampsia, airway…" value="${esc(view.q || '')}" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Search">
@@ -1223,7 +1279,14 @@ function bindInstall() {
 }
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 
+async function savedLoad() {
+  if (U.saved.every(id => byId.has(id))) return;
+  const ids = await getFile('ids', META.ids), need = new Set(U.saved.filter(id => !byId.has(id))), jobs = new Set();
+  ids.forEach((a, s) => a.forEach((id, i) => { if (need.has(id)) jobs.add(s + ':' + Math.floor(i / CH)); }));
+  await Promise.all([...jobs].map(j => chunk(...j.split(':'))));
+}
 function savedView() {
+  if (!view.ok) { busy(savedLoad().then(() => 1), render).then(r => { if (r) { view.ok = 1; render(); } }); return; }
   const qs = U.saved.map(id => byId.get(id)).filter(Boolean);
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
   <div class="hero" style="background:#15803d"><span style="font-size:30px">🔖</span><b>Saved Questions</b><span class="ar" style="font-size:13px;text-align:left">(الأسئلة اللي حفظتها)</span></div>
@@ -1236,11 +1299,15 @@ function savedView() {
 /* ---------- boot ---------- */
 (async () => {
   try {
-    const [d, im] = await Promise.all([fetch('questions.json').then(r => r.json()), fetch('images.json').then(r => r.json()).catch(() => null)]);
-    IMGQ = (im && im.qs) || []; IMGQ.forEach(q => byId.set(q.id, q));
-    Q = d; Q.forEach(q => { byId.set(q.id, q); SECQ[q.s].push(q); });
-    TESTS = SECQ.map(a => Math.ceil(a.length / PER));
-    REPQ = Q.filter(q => q.r);   // file order: new questions are appended at the end so old tests keep their questions REPT = Math.ceil(REPQ.length / PER);
+    const [d, im] = await Promise.all([fetch('q/meta.json', { cache: 'no-cache' }).then(r => r.json()), fetch('images.json').then(r => r.json()).catch(() => null)]);
+    META = d; TESTS = [0, 1, 2, 3].map(s => Math.ceil(META.K[s].n / PER)); REPT = Math.ceil(META.rep.n / PER);
+    IMGQ = ((im && im.qs) || []).map(mix); IMGQ.forEach(q => byId.set(q.id, q));
+    setTimeout(async () => {   // نحذف النسخ القديمة من ذاكرة المتصفح
+      try {
+        const ok = new Set([...Object.entries(META.K).flatMap(([k, u]) => u.c.map((h, i) => `${k}-${i}.json?v=${h}`)), ...META.packs.map((h, i) => `d-${i}.json?v=${h}`), ...Object.entries(META.dc).map(([m, h]) => `dc-${m}.json?v=${h}`), 'rep.json?v=' + META.rep.h, 'ids.json?v=' + META.ids, 'game.json?v=' + META.game]);
+        const c = await caches.open('snle-q'); for (const r of await c.keys()) if (!ok.has(r.url.split('/').pop())) c.delete(r);
+      } catch (e) {}
+    }, 4000);
   } catch (e) { app.innerHTML = '<p class="ar">ما قدرنا نحمّل الأسئلة. حدّث الصفحة.</p>'; return; }
   try {
     const { data } = await db.auth.getSession();
