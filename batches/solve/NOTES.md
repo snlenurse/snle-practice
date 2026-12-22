@@ -9,4 +9,4 @@
 - `python3 batches/solve/check.py NNN` validates a batch; `python3 batches/solve/merge.py` appends solved questions to the END of questions.json (never re-sort: tests are positional).
 
 ## PROGRESS
-- Batches 000-074 solved, merged and pushed. Continue from 075. After each batch: check.py, merge.py, commit, push.
+- Batches 000-077 solved, merged and pushed. Continue from 078. After each batch: check.py, merge.py, commit, push.

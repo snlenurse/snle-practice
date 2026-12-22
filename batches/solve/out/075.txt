@@ -1,0 +1,40 @@
+11303	D
+11311	F5	B	1	Which pain tool can be used for an unconscious patient who shows leg movements but cannot speak?	Numerical scale;;FLACC (behavioral) scale;;Verbal descriptor scale;;Visual analog scale	FLACC scores face, legs, activity, cry and consolability. In intensive care, behavioral tools such as CPOT are preferred.	المريض ما يتكلم: مقياس سلوكي مثل FLACC.	مريض فاقد الوعي ويحرك رجوله. كيف نقيّم ألمه؟
+11312	F2	B	0	When can an unstageable pressure injury be staged?	After turning the patient;;After debridement removes the slough or eschar;;After applying moisture;;After waiting 24 hours	Slough and eschar hide the wound depth, so they must be removed to see the stage.	نحدد المرحلة بعد إزالة النسيج الميت.	متى نقدر نحدد مرحلة قرحة فراش غير مصنفة؟
+11317	L3	B	0	Which measure shows the most common reason students gave for leave of absence?	Median;;Mode;;Mean;;Standard deviation	The mode is the value that occurs most often.	الأكثر تكرارا = Mode.	أي مقياس يبين السبب الأكثر تكرارا لغياب الطلاب؟
+11323	D
+11328	M3	B	0	Which vaccines are given at 12 months of age?	BCG;;MMR and pneumococcal;;Rotavirus;;Hepatitis B birth dose	MMR and the pneumococcal booster are given at one year in the Saudi schedule.	عمر سنة: MMR والمكورات الرئوية.	أي تطعيمات تنعطى بعمر سنة؟
+11336	A2	A	0	Which symptom is common in adults with vitamin D deficiency?	-	Low vitamin D reduces calcium absorption, causing muscle weakness and bone pain.	نقص فيتامين د: ضعف عضلات وألم عظام.	أي عرض شائع لنقص فيتامين د عند البالغين؟
+11343	F2	B	0	What can result from leaving a tourniquet on too long?	Bleeding;;Nerve and tissue damage;;Infection;;No harm	Prolonged pressure cuts off blood flow and compresses nerves.	التورنيكيه لفترة طويلة: تلف أعصاب وأنسجة.	وش يصير لو تركنا التورنيكيه فترة طويلة؟
+11344	D
+11346	D
+11351	D
+11356	A4	D	0	Which finding is characteristic of an abdominal aortic aneurysm?	Leg swelling and warmth;;Headache and dizziness;;Productive cough;;Pulsating abdominal mass with back pain	The widened aorta can be felt as a pulsating mass. It should not be palpated deeply.	تمدد الأبهر البطني: كتلة تنبض.	أي علامة مميزة لتمدد الأبهر البطني؟
+11357	D
+11359	D
+11362	D
+11366	F0	B	1	Which two glands beside the female urethra provide lubrication?	Bartholin glands;;Skene glands;;Adrenal glands;;Sebaceous glands	Skene glands open beside the female urethra; Bartholin glands open at the vaginal entrance. In males, the equivalent is Cowper's glands.	جنب الإحليل عند الأنثى: Skene.	أي غدتين جنب إحليل الأنثى مسؤولة عن الترطيب؟
+11368	A0	D	0	Which two vaccines are mainly recommended for elderly people?	MMR and varicella;;Hepatitis A and B;;BCG and polio;;Influenza and pneumococcal	Older adults are at high risk of severe influenza and pneumonia.	كبار السن: الإنفلونزا والمكورات الرئوية.	أي تطعيمين أساسيين لكبار السن؟
+11369	A2	D	0	Which test confirms sickle cell disease?	C-reactive protein;;Prothrombin time;;Bilirubin level;;Hemoglobin electrophoresis	Electrophoresis identifies hemoglobin S; the sickling test is only a screen.	تأكيد المنجلية: فصل الهيموجلوبين.	أي تحليل يؤكد الأنيميا المنجلية؟
+11376	D
+11383	A2	D	0	Which describes the urine in nephrotic syndrome?	Clear and dilute;;Bright yellow;;Bright red with clots;;Dark and frothy	Large amounts of protein make the urine foamy.	المتلازمة الكلوية: بول رغوي.	كيف يكون البول بالمتلازمة الكلوية؟
+11389	D
+11393	D
+11397	A2	B	0	-	-	Glucose attaches to hemoglobin for the life of the red cell, so HbA1c reflects about 3 months.	السكر التراكمي: متوسط 3 شهور.	وش يقيس تحليل السكر التراكمي HbA1c؟
+11398	F4	A	0	How do inhaled corticosteroids help a patient with asthma?	Reduce airway inflammation, edema and mucus;;Directly relax bronchial muscle within minutes;;Block histamine receptors;;Kill bacteria in the airway	They control inflammation and prevent attacks; they are not for quick relief.	بخاخ الكورتيزون: يقلل الالتهاب.	كيف يساعد بخاخ الكورتيزون مريض الربو؟
+11403	A0	B	0	What does affordability mean when assessing a patient's access to healthcare?	-	Affordability is whether the patient can pay for the services needed.	القدرة على دفع تكاليف العلاج.	وش معنى القدرة على تحمل تكلفة الرعاية الصحية؟
+11407	D
+11408	F3	D	0	Which advice should be given to a patient with high cholesterol?	Eat fried food in moderation daily;;Avoid all physical activity;;Increase red meat;;Eat low saturated fat and high fiber, and exercise regularly	Less saturated fat, more fiber and exercise lower LDL and raise HDL.	الكوليسترول: دهون أقل وألياف ورياضة.	وش ننصح مريض الكوليسترول العالي؟
+11410	D
+11417	A2	C	0	Which heart condition is a complication of COPD?	Cardiac tamponade;;Endocarditis;;Cor pulmonale;;Aortic stenosis	Chronic low oxygen raises pulmonary artery pressure, which strains and enlarges the right ventricle.	COPD: فشل الجهة اليمنى من القلب.	أي مشكلة قلب تعتبر مضاعفة لمرض COPD؟
+11421	D
+11423	D
+11424	D
+11428	X
+11429	A2	C	0	What is the most common long-term complication of rheumatic fever?	Skin scarring;;Convulsions;;Heart valve damage;;Kidney stones	Repeated inflammation scars the valves, especially the mitral valve.	على المدى البعيد: تلف صمامات القلب.	وش أشهر مضاعفة بعيدة المدى للحمى الروماتيزمية؟
+11432	D
+11435	L0	A	0	What is a goal of using information technology in health transformation?	Improve quality of care and decision-making;;Reduce costs only;;Increase paperwork;;Replace healthcare workers	Shared, accurate data supports safer care and better decisions.	التقنية: جودة وقرارات أفضل.	وش هدف التقنية بالتحول الصحي؟
+11441	L3	B	0	What is a research poster presentation?	A full manuscript;;A visual summary of the study;;A list of references;;An oral lecture	A poster presents the main points of a study using short text, charts and images.	البوستر: ملخص بصري للدراسة.	وش هو عرض البوستر بالبحث العلمي؟
+11448	D
+11451	X
+11461	F0	D	0	What is scoliosis?	Exaggerated outward curve of the upper back;;Exaggerated inward curve of the lower back;;Compression of the vertebrae;;Lateral curvature of the spine	Scoliosis is a sideways curve; the others are kyphosis, lordosis and compression fracture.	الجنف: انحناء جانبي.	وش هو الـ Scoliosis؟
