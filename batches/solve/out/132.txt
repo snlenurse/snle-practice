@@ -1,0 +1,40 @@
+20147	D
+20148	X
+20149	D
+20150	X
+20151	A3	B	0	Which nursing approach is best for a hospitalized child with autism spectrum disorder?	Change caregivers often;;Keep a structured, predictable routine;;Use loud group activities;;Force eye contact	Routine and few new people reduce distress from change.	التوحد: روتين ثابت.	أي أسلوب أفضل لطفل توحد منوم؟
+20152	X
+20153	X
+20154	A0	C	0	A school nurse learns that a child is being bullied. What is the most important action?	Tell the child to ignore it;;Move the child to another city;;Take action to stop the bullying and protect the child;;Punish the child	Safety comes first, and the school and parents then help build coping skills.	التنمر: نوقفه ونحمي الطفل.	ممرضة المدرسة عرفت إن طفل يتعرض للتنمر. وش أهم إجراء؟
+20155	D
+20156	X
+20158	D
+20159	X
+20160	X
+20161	X
+20162	X
+20163	M3	B	0	What gives the best outcome for a child with developmental delay?	Wait until school age;;Early intervention services;;Restrict play;;Complete bed rest	The young brain adapts well, so early therapy brings the greatest gains.	تأخر النمو: تدخل مبكر.	وش يعطي أفضل نتيجة لطفل عنده تأخر نمو؟
+20164	A0	A	0	What is the first priority for a child exposed to domestic violence?	Ensure the child's safety;;Teach study skills;;Arrange sports;;Discuss diet	No other help works until the child is safe; the case is reported according to law.	عنف أسري: سلامة الطفل أول.	وش الأولوية لطفل يتعرض لعنف أسري؟
+20165	X
+20166	X
+20167	D
+20168	X
+20169	A3	B	0	How can the nurse best help a grieving child?	Avoid the subject;;Encourage the child to express feelings through talk, play or drawing;;Say the person is sleeping;;Tell the child to be strong	Honest words and expression prevent fear and confusion; "sleeping" can make a child afraid of sleep.	حزن الطفل: يعبر بالكلام واللعب.	كيف نساعد طفل حزين على فقد أحد؟
+20170	M3	C	0	Which measure prevents spread of hepatitis A from an infected child?	Special diet;;Dim lights;;Careful hand washing and hygiene after toilet use;;Bed rest	The virus leaves the body in stool, so hands and surfaces carry it.	كبد A: غسل اليدين بعد الحمام.	وش يمنع انتشار التهاب الكبد A من طفل مصاب؟
+20171	D
+20172	D
+20173	M3	B	0	What is the most urgent treatment for a child with bacterial meningitis?	Oral vitamins;;IV antibiotics without delay;;Cough syrup;;Physiotherapy	Each hour of delay raises the risk of brain damage, deafness and death.	سحايا بكتيرية: مضاد وريدي فورا.	وش أكثر علاج مستعجل لطفل سحايا بكتيرية؟
+20174	X
+20175	X
+20176	X
+20177	A1	A	0	A child has swallowed an unknown substance. After checking airway and breathing, what should the nurse do?	Identify the substance and contact poison control;;Induce vomiting at once;;Give milk to every child;;Send the child to sleep	Treatment depends on the substance; vomiting a corrosive burns the esophagus again.	تسمم: نعرف المادة وبدون ترجيع.	طفل بلع مادة مجهولة. بعد التأكد من التنفس، وش نسوي؟
+20178	X
+20179	D
+20180	A3	A	0	Which approach helps a child with separation anxiety disorder?	Gradual separation with short, predictable absences;;Leaving secretly;;Keeping the child home from school;;Sudden long separation	Short, planned separations teach the child that the parent returns.	قلق الانفصال: فراق تدريجي.	أي أسلوب يساعد طفل اضطراب قلق الانفصال؟
+20181	X
+20182	M4	B	0	What should be monitored closely in a child with short bowel syndrome?	Hearing;;Fluid and electrolyte balance;;Skin color changes with sun;;Reflexes only	Too little bowel remains to absorb water and nutrients, so TPN is often needed.	أمعاء قصيرة: نراقب السوائل والأملاح.	وش نراقب عند طفل متلازمة الأمعاء القصيرة؟
+20183	X
+20184	D
+20185	D
+20186	D
+20187	M4	B	0	Which complication is the nurse most careful to detect in a child with vesicoureteral reflux?	Constipation;;Urinary tract infection;;Skin rash;;Joint pain	Urine flowing back to the kidneys carries bacteria that can scar them.	ارتجاع البول: خطر التهاب بول.	أي مضاعفة ننتبه لها عند طفل ارتجاع البول؟

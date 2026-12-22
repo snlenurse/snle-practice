@@ -1,0 +1,40 @@
+20370	M4	A	0	Which action shows that a mother knows how to feed her baby with a cleft lip and palate?	-	The baby swallows a lot of air, so burping often prevents vomiting; the baby is fed upright.	شفة وحنك مشقوق: تكريع متكرر.	أي تصرف يدل إن الأم تعلمت إرضاع طفل الشفة والحنك المشقوق؟
+20374	D
+20377	X
+20379	D
+20385	M4	B	0	What preoperative care is important for a child with a tracheoesophageal fistula?	Give oral feeds;;Suction secretions regularly and keep NPO;;Lay the child flat;;Give thickened milk	Secretions collect in the upper pouch and can be aspirated; the head is kept raised.	ناسور المريء: شفط وصيام ورفع الراس.	وش مهم قبل عملية ناسور القصبة والمريء؟
+20386	M4	B	1	A child discharged after tonsillectomy has ear pain at home. What is the most common cause?	Ear infection;;Referred pain from the throat;;Hearing loss;;Septicemia	The same nerve serves the throat and the ear, so mild ear pain is expected. Some collections answer "infection," which is considered if there is fever.	ألم الأذن بعد اللوز: ألم منقول.	طفل بعد اللوز عنده ألم بأذنه. وش أشهر سبب؟
+20389	D
+20392	M4	A	0	Which finding best shows the amount of fluid an infant has lost?	Weight loss;;Crying;;Hair dryness;;Skin color	One kilogram lost equals about one liter of fluid.	فقد السوائل: ننظر للوزن.	أي علامة أفضل لتقدير السوائل اللي فقدها الرضيع؟
+20394	M4	B	0	-	-	Ultrasound shows the target sign and avoids radiation; an enema then treats it.	انغلاف الأمعاء: سونار.	وش الفحص المفضل لتشخيص انغلاف الأمعاء؟
+20395	D
+20398	D
+20403	D
+20407	D
+20408	D
+20410	D
+20411	D
+20412	M4	B	0	Which sign shows that an infant with a tracheoesophageal fistula needs suction?	Crying;;Choking and cyanosis;;Sleeping;;Good sucking	These show that secretions are entering the airway.	اختناق وزرقة: يحتاج شفط.	أي علامة تدل إن رضيع الناسور يحتاج شفط؟
+20417	D
+20424	D
+20425	F4	C	0	Fifteen minutes after IV cyclosporine starts, a child has difficulty breathing, clammy skin and restlessness. What is the first action?	-	This is anaphylaxis; stopping the drug comes first, followed at once by airway care and epinephrine.	حساسية من الدواء الوريدي: نوقفه أول.	طفل بعد ربع ساعة من سايكلوسبورين صار عنده ضيق تنفس. وش أول إجراء؟
+20432	M4	A	0	What is the purpose of surgery for Hirschsprung disease?	Remove the bowel segment without nerve cells to relieve obstruction;;Lengthen the bowel;;Remove the stomach;;Prevent infection only	Healthy bowel is pulled down to the anus so stool can pass.	هيرشبرونق: نشيل الجزء بدون أعصاب.	وش هدف عملية هيرشبرونق؟
+20434	M4	A	0	A child is still drowsy after tonsillectomy. Which position is most appropriate?	-	Blood and saliva drain out instead of entering the airway.	بعد اللوز: على الجنب.	طفل نعسان بعد اللوز. أي وضعية أنسب؟
+20437	D
+20438	D
+20440	D
+20442	D
+20443	F7	C	0	A nurse's surgical mask becomes wet while she cares for a patient. What should she do?	-	A wet mask no longer filters germs; hands are cleaned before putting on a new one.	كمامة مبللة: نغيرها فورا.	كمامة الممرضة تبللت وقت الرعاية. وش تسوي؟
+20444	X
+20445	M4	B	0	What is the purpose of a myringotomy in a child with recurrent ear infections?	-	A small cut in the eardrum relieves pressure and restores hearing.	شق الطبلة: تصريف السائل.	وش هدف عملية myringotomy؟
+20447	M4	B	0	Which is NOT a type of spina bifida?	-	Hemophilia is a bleeding disorder.	الهيموفيليا مرض نزف.	أي خيار مو من أنواع السنسنة المشقوقة؟
+20448	M4	B	0	What is an advantage of a fiberglass cast over a plaster cast?	-	It is dry within about 30 minutes and lighter; plaster takes 24–48 hours but molds better.	جبس الفايبر: ينشف بسرعة.	وش ميزة جبس الفايبرجلاس؟
+20451	D
+20453	D
+20454	M4	B	0	A mother tries to calm her child before appendectomy. Which statement should the nurse correct?	"I will be near you.";;"You are having surgery because you were bad.";;"The doctor will help your tummy.";;"You can hold your toy."	Children may think illness is punishment, which increases fear and guilt.	العملية مو عقاب.	أم تهدي طفلها قبل الزايدة. أي جملة نصححها؟
+20455	M4	A	1	A child has severe, increasing pain after an appendectomy despite analgesia. What is the most appropriate action?	-	Worsening pain may mean a complication such as an abscess. For expected pain, ordered analgesia comes first.	ألم يزيد رغم المسكن: نبلغ الطبيب.	طفل بعد الزايدة ألمه شديد ويزيد رغم المسكن. وش التصرف؟
+20457	D
+20460	D
+20464	D
+20465	X
+20467	D

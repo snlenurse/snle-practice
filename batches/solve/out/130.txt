@@ -1,0 +1,40 @@
+19885	L1	B	0	While a nurse is caring for a stable patient, a father says his child has severe abdominal pain in the next room. What should she do?	Ask him to wait until the shift ends;;Make sure her patient is safe, then go to assess the child;;Ignore him;;Tell him to give a painkiller	New severe pain needs prompt assessment, while the first patient must not be left unsafe.	نأمن المريض الأول ونروح للطفل.	الممرضة مع مريض مستقر وأب يقول طفله عنده ألم بطن شديد. وش تسوي؟
+19889	D
+19891	D
+19893	D
+19895	A0	B	0	What is the infant mortality rate?	Deaths in the first year per 100 live births;;Deaths in the first year per 1,000 live births;;Deaths in the first year per 10,000 live births;;Deaths under 5 years per 1,000 population	It reflects the quality of maternal, child and community health.	وفيات أول سنة لكل 1000 مولود حي.	وش هو معدل وفيات الرضع؟
+19898	M3	A	0	Which vaccines are given at 4 months of age?	-	MMR and varicella are live vaccines given from 12 months.	عمر 4 شهور: DTaP وشلل وHib وكبد B.	أي تطعيمات بعمر 4 شهور؟
+19901	D
+19902	X
+19905	D
+19906	D
+19908	M3	A	0	Which diet does a child with marasmus need after the first stabilization phase?	High protein and high calories;;Low protein and low calories;;Fluids only;;Fat only	Marasmus is lack of all nutrients, so feeding is increased gradually to avoid refeeding syndrome.	مراسموس: سعرات وبروتين بالتدريج.	أي نظام غذائي يحتاجه طفل المراسموس بعد الاستقرار؟
+19912	D
+19916	F6	C	0	A mother says, "Don't tell my child he has leukemia." What should the nurse do?	-	Exploring her fears opens the way to a plan that supports both mother and child.	نناقش مشاعر الأم وأسبابها.	أم قالت: لا تقولون لولدي عنده لوكيميا. وش تسوي الممرضة؟
+19917	D
+19921	X
+19922	F3	A	0	What is the most important home safety teaching for mothers of children aged 1–4 years?	Keep medicines and sharp objects out of reach;;Teach road crossing alone;;Allow use of the stove;;Leave the child alone in the bath	Toddlers explore with their hands and mouth, so poisoning and injury are common.	عمر 1-4: نبعد الأدوية والحادة.	وش أهم تعليم سلامة لأمهات أطفال 1-4 سنوات؟
+19923	M3	B	0	Which action shows that a new nurse can correctly weigh an 18-month-old?	Using an adult scale alone;;Using a calibrated infant scale;;Guessing from the clothes size;;Asking the mother	An infant scale measures small changes accurately, which matters for drug doses.	وزن الطفل: ميزان أطفال.	أي تصرف يبين إن الممرضة الجديدة تعرف توزن طفل 18 شهر؟
+19927	M3	A	0	A well-looking child has sudden petechiae and bruises on the legs after a viral illness. Which disorder is most likely?	-	In ITP, antibodies destroy platelets; leukemia would also cause fatigue, fever and pallor.	نقط وكدمات بعد فيروس = ITP.	طفل حالته زينة وطلعت عليه نقط وكدمات بعد التهاب فيروسي. وش الاضطراب؟
+19928	F3	A	0	What should the nurse teach an adolescent about testicular self-examination?	-	Warm water relaxes the scrotum, making lumps easier to feel; any lump is reported.	فحص الخصية: كل شهر بعد شاور دافي.	وش نعلم المراهق عن فحص الخصية الذاتي؟
+19929	F3	A	0	Which statement by a toddler's parents shows understanding of safety?	-	Small toys can block a toddler's airway.	ألعاب صغيرة: خطر اختناق.	أي جملة من أهل طفل صغير تدل على فهم السلامة؟
+19930	D
+19943	M3	C	0	A child has weight loss, irritability and difficulty sleeping. What is the most likely diagnosis?	-	Excess thyroid hormone speeds metabolism and overstimulates the nervous system.	نقص وزن وعصبية وأرق = فرط الدرقية.	طفل عنده نقص وزن وعصبية وقلة نوم. وش التشخيص؟
+19960	D
+19961	M3	D	0	What does a child with marasmus lack?	Vitamins only;;Minerals only;;Fats only;;Calories and protein together	Severe energy lack causes wasting; kwashiorkor is mainly protein lack with edema.	مراسموس: نقص سعرات وبروتين.	وش ينقص طفل المراسموس؟
+19962	M4	B	0	A child with a shunt for hydrocephalus develops increased intracranial pressure. What is the most likely cause?	-	A blocked or kinked shunt stops CSF drainage and needs urgent revision.	شنت + ضغط عالي = انسداد الأنبوب.	طفل عنده شنت وارتفع ضغط الدماغ. وش السبب الأرجح؟
+19963	D
+19964	D
+19967	D
+19969	D
+19973	X
+19978	M1	B	0	A pregnant woman is worried about her baby's health. What should the nurse do?	-	Listening first shows what worries her, so information can be given to fit.	نخليها تعبر عن مخاوفها.	حامل قلقانة على صحة جنينها. وش تسوي الممرضة؟
+19982	L3	C	0	Two age groups have the same incidence of a disease, but prevalence is higher in 5-year-olds than in 10-year-olds. What does this mean?	-	Prevalence depends on incidence and duration, so equal incidence with higher prevalence means longer duration.	نفس الحدوث وانتشار أعلى = مدة أطول.	مرض له نفس معدل الحدوث لكن الانتشار أعلى بعمر 5. وش يعني؟
+19984	M4	A	0	Which position prevents further injury in an infant with multiple trauma?	-	Lying flat with the neck and spine in line protects the spinal cord until injury is excluded.	إصابات متعددة: على الظهر مع تثبيت الرقبة.	أي وضعية تحمي رضيع عنده إصابات متعددة؟
+19985	D
+19995	X
+20001	D
+20005	D
+20008	D
+20012	X
+20027	D

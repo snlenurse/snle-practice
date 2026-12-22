@@ -1,0 +1,40 @@
+20188	M3	C	0	A child with epiglottitis is drooling and leaning forward. What is the priority?	Examine the throat with a tongue blade;;Give oral fluids;;Prepare for intubation and keep the child calm;;Lay the child flat	The swollen epiglottis can close the airway suddenly, and throat examination may trigger this.	التهاب لسان المزمار: نجهز للتنبيب وما نفحص الحلق.	طفل عنده epiglottitis ويسيل لعابه. وش الأولوية؟
+20200	X
+20201	D
+20205	D
+20208	X
+20210	F5	A	0	About how deep is the thermometer inserted for a rectal temperature in a young child?	2 cm;;5 cm;;7 cm;;10 cm	Going deeper can injure the rectum; about 1.5 cm is used for small infants.	حرارة شرجية للطفل: 2 سم تقريبا.	كم ندخل مقياس الحرارة الشرجي عند الطفل؟
+20214	D
+20216	D
+20218	D
+20228	D
+20238	M3	A	0	Which is a physical effect of child neglect?	-	Poor nutrition and little stimulation slow motor growth; low self-esteem and depression are emotional effects.	الإهمال جسديا: تأخر حركي.	أي أثر جسدي لإهمال الطفل؟
+20249	M1	C	0	Which maternal finding raises the risk of a baby with a brain or spinal cord defect?	White cells in urine;;Mild anemia;;Folic acid deficiency;;Low-salt diet	Folic acid is needed for neural tube closure in the first 28 days of pregnancy.	نقص الفوليك: خطر عيوب الدماغ والحبل الشوكي.	أي حالة عند الأم تزيد خطر عيوب دماغ الجنين؟
+20250	X
+20252	D
+20254	M3	A	0	Which problem should be watched for in infants with Down syndrome?	Heart failure from congenital heart defects;;COPD;;Cystic fibrosis;;Hemophilia	About half have heart defects such as AV canal, so echocardiography is routine.	داون: عيوب قلب وفشل قلب.	أي مشكلة نراقبها عند رضع متلازمة داون؟
+20257	D
+20262	D
+20267	D
+20270	M2	A	0	Which tests check a newborn for developmental dysplasia of the hip?	-	Barlow dislocates an unstable hip and Ortolani puts it back; Galeazzi is used in older infants.	خلع الورك: أورتولاني وبارلو.	أي فحوصات تكشف خلع الورك عند المولود؟
+20271	X
+20274	D
+20277	X
+20284	M3	D	0	What is the main reason for reporting a child with suspicious bruises?	Insurance requirements;;To complete paperwork;;To punish the parents;;To protect the child from further harm	Nurses are mandatory reporters, and suspicion alone is enough.	البلاغ: لحماية الطفل.	وش السبب الأساسي للتبليغ عن طفل عليه كدمات مشبوهة؟
+20286	X
+20309	X
+20310	D
+20314	A3	A	0	According to Erikson, through which process does psychosocial development mainly occur?	-	Each of the eight stages is a conflict worked out through relationships with others.	إريكسون: التنشئة الاجتماعية.	حسب إريكسون، كيف يصير النمو النفسي الاجتماعي؟
+20315	D
+20323	D
+20325	D
+20326	F3	A	0	A mother fears that her 6-month-old will get meningitis like his brother. What should the nurse tell her?	Vaccines such as Hib and pneumococcal lower the risk;;Vaccines prevent every type;;The disease will never come;;Nothing can help	This is honest and practical; close contacts may also need preventive antibiotics.	التطعيم يقلل الخطر.	أم خايفة رضيعها يجيه سحايا مثل أخوه. وش نقول لها؟
+20328	D
+20330	D
+20349	A3	A	0	Which is a predisposing factor for autism?	Family history;;Poor parenting;;Watching cartoons;;Routine vaccines	Genes play a strong role; large studies show no link with vaccines or parenting.	التوحد: تاريخ عائلي.	أي عامل مهيئ للتوحد؟
+20350	M3	C	0	A dehydrated young child refuses oral rehydration solution after one sip. What should the nurse do?	Offer a full cup once;;Force the drink;;Give small amounts often by spoon or syringe;;Stop oral fluids	5–10 mL every few minutes is tolerated even with vomiting.	محلول الجفاف: كميات صغيرة متكررة.	طفل جاف رفض محلول معالجة الجفاف. وش تسوي الممرضة؟
+20351	D
+20352	D
+20365	M4	B	0	After tonsillectomy, a child vomits bright red blood. What is the first nursing action?	-	Turning prevents aspiration; the surgeon is then called at once.	دم بعد اللوز: على جنبه أول.	طفل بعد اللوز رجع دم أحمر. وش أول إجراء؟
+20368	D
+20369	M4	A	0	Which statement shows that parents understand care after cleft lip repair?	"We will use elbow restraints as taught.";;"We will let him lie on his stomach.";;"We will give him a straw.";;"We will rub lotion on the stitches."	Restraints keep hands off the stitches; they are removed regularly to exercise the arms.	بعد الشفة الأرنبية: مثبت الكوع.	أي جملة تدل إن الأهل فاهمين العناية بعد عملية الشفة؟

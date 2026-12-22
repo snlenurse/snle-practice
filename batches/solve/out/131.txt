@@ -1,0 +1,40 @@
+20028	X
+20029	X
+20030	D
+20045	D
+20046	D
+20050	D
+20058	F3	C	0	How can mothers help prevent hypoglycemia in children with diabetes?	-	Regular meals and snacks match insulin action, with extra food before exercise.	منع الهبوط: وجبات صغيرة متكررة.	كيف تمنع الأم هبوط السكر عند طفلها السكري؟
+20061	D
+20063	M3	C	0	Which activity shows fine motor skill in a child?	Riding a bicycle;;Walking;;Holding a cup;;Jumping	Fine motor skills use the small muscles of the hands; the others are gross motor.	مسك الكوب = حركة دقيقة.	أي نشاط يعتبر حركة دقيقة Fine motor؟
+20071	D
+20072	D
+20077	X
+20081	D
+20086	D
+20088	M3	D	0	How can separation anxiety be reduced in a hospitalized child?	Increase the number of staff;;Limit parental visits;;Change the nurse daily;;Allow a parent to stay and bring a favorite item	The presence of a parent is the strongest comfort for a young child.	قلق الانفصال: نسمح للأهل يبقون.	كيف نقلل قلق الانفصال عند الطفل المنوم؟
+20091	F5	C	0	Which breathing pattern becomes deeper and faster, then decreases gradually to apnea?	-	It is seen in heart failure, brain injury and near the end of life; Kussmaul is constantly deep and fast.	يزيد ثم يقل ثم يوقف = Cheyne-Stokes.	أي نمط تنفس يزيد ثم يقل ثم يتوقف؟
+20092	D
+20094	X
+20096	X
+20098	D
+20099	D
+20104	M4	A	0	Which problem is common in a child with myelomeningocele?	-	Nerves below the defect are damaged, so catheterization and bowel programs are often needed.	القيلة النخاعية: مشاكل بول وبراز.	أي مشكلة شائعة عند طفل القيلة النخاعية؟
+20105	D
+20106	M4	D	0	Which assessment is essential for an infant with hydrocephalus?	Shoe size;;Hair growth;;Number of teeth;;Daily head circumference	A fast increase in head size shows rising CSF pressure.	استسقاء الدماغ: نقيس محيط الراس يوميا.	أي تقييم أساسي لرضيع استسقاء الدماغ؟
+20114	D
+20115	D
+20123	D
+20125	D
+20126	F4	D	0	How is the BCG vaccine given?	Subcutaneous;;Intramuscular;;Intravenous;;Intradermal	It is injected just under the surface of the skin of the left upper arm, forming a small bleb.	تطعيم BCG: داخل الجلد.	كيف ينعطى تطعيم BCG؟
+20128	M3	B	0	Which motor skill is expected in a 6-month-old infant?	Walking alone;;Rolling over;;Climbing stairs;;Building a tower of blocks	By 6 months, babies roll both ways and sit with support; crawling comes at 8–9 months.	عمر 6 شهور: يتقلب.	أي مهارة حركية متوقعة بعمر 6 شهور؟
+20129	D
+20131	D
+20133	D
+20135	D
+20140	X
+20142	M3	B	0	What is the main treatment for active Crohn's disease in a child?	High-fiber raw diet;;Anti-inflammatory and immunosuppressive medications as ordered;;Antihistamines;;Bed rest only	Controlling inflammation relieves symptoms and protects growth.	كرون: أدوية مضادة للالتهاب.	وش العلاج الأساسي لكرون النشط عند الطفل؟
+20143	X
+20144	X
+20145	M3	A	0	What should be monitored most closely in a child with Reye's syndrome?	Signs of increased intracranial pressure;;Tooth eruption;;Skin moles;;Hair loss	Brain swelling and liver failure follow a viral illness, often after aspirin use.	راي: نراقب ضغط الدماغ.	وش نراقب أكثر عند طفل متلازمة راي؟
+20146	D

@@ -1,0 +1,40 @@
+19755	D
+19756	M4	B	0	Milk comes out of a baby's nose during breastfeeding. What should the nurse do first?	-	Raising the head prevents choking; if it repeats, the palate is examined for a cleft.	حليب من الأنف: نرفع الراس ونفحص الحنك.	رضيع ينزل الحليب من أنفه وقت الرضاعة. وش أول إجراء؟
+19761	D
+19764	D
+19765	M3	A	0	A child is confirmed to have rubella (German measles). What is the main treatment?	Antipyretic and rest;;IV antibiotics;;Surgery;;Antifungals	Rubella is a mild viral illness, so care is supportive; pregnant women must be kept away.	الحصبة الألمانية: خافض حرارة وراحة.	طفل عنده حصبة ألمانية. وش العلاج الأساسي؟
+19779	X
+19780	D
+19781	D
+19786	M3	A	0	What is the best nursing approach for a child with Down syndrome?	-	Simple steps, repetition and praise help the child reach the highest ability.	متلازمة داون: نشجع الاستقلالية.	وش أفضل أسلوب مع طفل متلازمة داون؟
+19788	M3	C	0	A child with HIV has a tuberculin skin test of 6.5 mm. How is this interpreted?	Negative;;Invalid;;Positive;;Normal after any vaccine	In people with HIV, 5 mm or more is positive; further tests separate latent from active disease.	مع HIV: من 5 ملم إيجابي.	طفل HIV واختبار السل عنده 6.5 ملم. كيف نفسره؟
+19793	D
+19794	M3	A	0	Which sign is most likely in a child with acute glomerulonephritis?	-	Inflamed glomeruli leak red cells, giving cola-colored urine with edema and high pressure.	التهاب الكبيبات: دم بالبول.	أي علامة متوقعة لطفل عنده التهاب كبيبات حاد؟
+19795	M4	A	0	Which laboratory finding is expected in a child with appendicitis?	-	White cells, mainly neutrophils, rise with acute inflammation.	الزايدة: WBC مرتفع.	أي نتيجة تحليل متوقعة لطفل عنده زايدة؟
+19797	X
+19798	D
+19801	F3	C	0	Which statement by parents of a child with diabetes shows a need for more teaching?	We check blood sugar regularly;;We give insulin as prescribed;;We change insulin doses by ourselves without any plan;;We carry a source of sugar	Unplanned changes can cause severe hypoglycemia or ketoacidosis.	تغيير جرعة الإنسولين بدون خطة خطر.	أي جملة من أهل طفل سكري تحتاج تعليم أكثر؟
+19803	X
+19805	D
+19806	D
+19810	M3	C	0	What urine color is expected in a child with severe vomiting and dehydration?	Clear;;Pale yellow;;Dark amber;;Bright red	The kidneys save water, so the urine becomes concentrated and dark.	جفاف: بول غامق.	طفل عنده ترجيع وجفاف. وش لون بوله المتوقع؟
+19811	X
+19815	A0	B	0	A rural community has frequent measles cases among children. What should the nurse do?	-	Vaccination raises community immunity and stops spread.	حصبة متكررة: حملة تطعيم.	قرية يتكرر فيها الحصبة عند الأطفال. وش تسوي الممرضة؟
+19816	D
+19822	F5	D	0	What does the nurse assess with the back (dorsal surface) of the hand?	Pulse;;Vibration;;Organ size;;Skin temperature	Skin on the back of the hand is thin and senses temperature best.	ظهر اليد: حرارة الجلد.	وش نقيّم بظهر اليد؟
+19824	X
+19832	D
+19834	D
+19836	X
+19839	D
+19841	D
+19843	D
+19844	D
+19846	D
+19848	D
+19850	A0	D	0	How can obesity best be prevented among school children?	Medication;;Surgery;;Skipping meals;;Healthy eating and daily physical activity	Balanced meals, less sugary drinks and an hour of activity a day prevent excess weight.	سمنة الأطفال: أكل صحي ونشاط يومي.	كيف نمنع السمنة عند طلاب المدارس؟
+19857	M3	C	1	About how long does a fracture take to heal in a 13-year-old?	2–4 weeks;;4–5 weeks;;8–12 weeks;;6 months	Healing slows with age: about 2–4 weeks in toddlers, 6–8 weeks in school age and 8–12 weeks in adolescents. Smaller bones heal sooner.	المراهق: 8-12 أسبوع.	كم ياخذ التئام الكسر بعمر 13؟
+19862	M3	B	0	How much weight should an infant gain during the first 5 months?	50 g per week;;150–200 g per week;;1 kg per week;;3 kg per month	This steady gain doubles the birth weight by about 5 months.	أول 5 شهور: 150-200 جرام بالأسبوع.	كم يزيد وزن الرضيع أول 5 شهور؟
+19868	D
+19870	D
+19878	M4	A	0	Which action is contraindicated in a child with Wilms tumor?	Pressing on the abdomen;;Measuring blood pressure;;Monitoring urine;;Preparing for surgery	Palpation can rupture the tumor capsule and spread cancer cells.	ورم ويلمز: ممنوع جس البطن.	أي تصرف ممنوع مع طفل ورم ويلمز؟
