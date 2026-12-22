@@ -1,0 +1,40 @@
+16946	D
+16947	M1	B	0	Which nutrition recommendation is most important in early pregnancy?	-	Folic acid of 400 mcg daily, started before conception, prevents neural tube defects.	فوليك أسيد 400 ميكروجرام يوميا.	أي توصية غذائية أهم ببداية الحمل؟
+16961	M1	C	0	Which examination finding is most characteristic of ectopic pregnancy?	-	A tender mass beside the uterus with pain and light bleeding suggests a tubal pregnancy.	كتلة جنب الرحم = حمل خارج الرحم.	أي علامة بالفحص مميزة للحمل خارج الرحم؟
+16969	D
+16982	X
+16992	M1	B	1	Which measure is recommended for a woman with preeclampsia?	Strict salt-free diet;;Rest on the left side in a quiet environment;;Fluid restriction to 500 mL;;Heavy exercise	Side-lying rest improves placental flow and lowers stimulation. Strict bed rest is no longer routinely advised, and monitoring continues.	تسمم الحمل: راحة على الجنب الأيسر.	أي إجراء ننصح به لحامل تسمم حمل؟
+17000	D
+17002	M1	B	0	Which medication is commonly used to induce a medical abortion?	-	Misoprostol softens the cervix and causes contractions. It is used only under medical supervision.	Misoprostol: يحفز الإجهاض الطبي.	أي دواء يستخدم للإجهاض الطبي؟
+17008	M1	B	0	What delays the return of the uterus to its nonpregnant size?	-	A full bladder lifts the uterus and stops it from contracting; the others help.	مثانة ممتلية تأخر رجوع الرحم.	وش يأخر رجوع الرحم لحجمه الطبيعي؟
+17011	D
+17017	M1	C	0	A mother explains the antepartum period. Which statement is correct?	It is the first three months;;It is the second three months;;It is the whole pregnancy until labor starts;;It is the time after birth	Antepartum means before birth; intrapartum is during labor and postpartum is after it.	Antepartum = كل فترة الحمل.	أي جملة صحيحة عن فترة antepartum؟
+17018	M1	A	0	Which describes puerperal infection?	Fever of 38°C or more on two days between days 2 and 10 after birth;;Fever only in the first hour;;Fever during pregnancy;;Low temperature after birth	A mild rise in the first 24 hours is usually from dehydration.	حمى النفاس: 38 وفوق من اليوم 2 إلى 10.	أي وصف ينطبق على عدوى النفاس؟
+17019	D
+17021	D
+17025	D
+17029	D
+17031	D
+17045	D
+17047	M1	D	0	Which finding indicates false labor?	Cervical dilation and effacement;;Contractions that get stronger;;Bloody show;;Irregular contractions that ease with walking	In true labor, contractions become regular and the cervix changes.	طلق كاذب: غير منتظم ويخف مع المشي.	أي علامة تدل على الطلق الكاذب؟
+17059	M1	B	1	Why can postpartum hemorrhage lead to infection?	It raises blood pressure;;Collected blood and tissue are a good medium for bacteria;;It increases white cells;;It speeds wound healing	Bacteria grow well in clots and retained tissue. Blood loss also weakens the mother's defenses.	الدم المتجمع بيئة للبكتيريا.	ليش نزيف ما بعد الولادة ممكن يسبب عدوى؟
+17061	D
+17067	D
+17076	X
+17079	D
+17082	D
+17083	D
+17086	D
+17090	D
+17097	D
+17099	D
+17102	D
+17106	D
+17107	D
+17108	D
+17111	D
+17113	X
+17119	X
+17122	X
+17128	D
+17130	X

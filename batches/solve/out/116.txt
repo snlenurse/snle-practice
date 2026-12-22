@@ -1,0 +1,40 @@
+17523	M2	A	0	A mother sees a brick-red stain in her newborn's diaper in the first days. What is the most likely cause?	Uric acid crystals;;Bleeding from the kidney;;Medication taken by the mother;;Medication given to the baby	Urate crystals are common in concentrated early urine; if they continue, the baby needs more feeding.	بقعة برتقالية بأول أيام: بلورات يورات.	أم لقت بقعة حمراء طوبية بحفاظ المولود. وش السبب؟
+17529	D
+17530	D
+17534	D
+17542	M2	D	0	A neonate in the NICU has persistent hypoglycemia despite feeding. What is the priority?	-	IV dextrose raises glucose quickly and prevents seizures and brain injury.	هبوط سكر مستمر: دكستروز وريدي.	مولود بالعناية وهبوط السكر مستمر. وش الأولوية؟
+17547	M2	B	0	How should the nurse check skin turgor in a neonate?	-	The abdominal skin is gently pinched; slow return suggests dehydration.	مرونة جلد المولود: نقرص البطن.	كيف نفحص مرونة الجلد عند المولود؟
+17551	M2	C	0	A ventilated neonate with a diaphragmatic hernia must be transferred. Which device is most appropriate?	-	It gives steady controlled breaths; bag-mask ventilation or CPAP pushes air into the stomach.	نقل مولود على تنفس: جهاز متنقل.	مولود على جهاز تنفس وعنده فتق حجاب ونبي ننقله. أي جهاز أنسب؟
+17552	M4	C	1	A nurse sees redness and a very small amount of bloody drainage after a circumcision. What should she do?	-	A small amount is expected and is recorded. Active bleeding needs gentle pressure and a call to the provider.	دم بسيط جدا بعد الختان: نوثق ونراقب.	بعد الختان فيه احمرار ودم بسيط جدا. وش تسوي الممرضة؟
+17556	X
+17588	D
+17615	D
+17618	M2	C	0	Which symptom in a newborn discharged from the NICU needs an immediate hospital visit?	-	Fever of 38°C or more in the first 3 months may mean serious infection.	حرارة عند المولود: طوارئ.	أي عرض لمولود طلع من العناية يحتاج مستشفى فورا؟
+17619	D
+17623	M2	C	0	A newborn has fine hair (lanugo) on the back and shoulders. What does this mean?	-	It is more common in preterm babies and falls out within weeks.	شعر ناعم على الظهر طبيعي.	مولود عليه شعر ناعم على الظهر. وش يعني؟
+17629	D
+17639	D
+17661	D
+17669	D
+17672	D
+17682	M2	A	0	A newborn is suspected of having sepsis. Which temperature change is most typical?	Low or unstable temperature;;Always a very high fever;;Normal temperature only;;Fever only at night	Newborns often cannot raise a fever, so hypothermia is a warning sign.	تسمم دم المولود: حرارة منخفضة.	مولود مشتبه بتسمم الدم. أي تغير حرارة أشهر؟
+17683	D
+17685	D
+17689	D
+17695	D
+17696	M2	A	0	A newborn of a mother with uncontrolled diabetes is jittery and lethargic. After confirming low glucose, what is the priority?	Give glucose as ordered;;Start chest compressions;;Give insulin;;Give a bath	These are signs of hypoglycemia; symptomatic babies need IV dextrose.	رجفة وخمول: هبوط سكر، نعطي جلوكوز.	مولود أم سكرية يرتجف وخامل وسكره منخفض. وش الأولوية؟
+17704	X
+17713	M2	B	0	Which serious complication can result from untreated severe jaundice in a newborn?	Liver cirrhosis;;Kernicterus;;Kidney stones;;Asthma	Very high bilirubin enters the brain and causes permanent damage.	صفار شديد بدون علاج: Kernicterus.	أي مضاعفة خطيرة للصفار الشديد غير المعالج؟
+17720	M2	C	0	What type of disorder is phenylketonuria (PKU)?	-	The body cannot break down phenylalanine; a special diet prevents intellectual disability.	PKU: مرض استقلابي.	وش نوع مرض الفينيل كيتون PKU؟
+17731	M4	B	0	A newborn has spina bifida (myelomeningocele). Which complication should the nurse anticipate?	-	CSF flow is often blocked, so head circumference is measured daily.	السنسنة المشقوقة: استسقاء دماغ.	مولود عنده سنسنة مشقوقة. أي مضاعفة نتوقع؟
+17734	X
+17754	X
+17774	D
+17781	D
+17788	M2	D	0	A newborn becomes cyanotic with low oxygen saturation during suctioning. What should the nurse do?	Continue until no secretions remain;;Change to a larger catheter;;Give a feed;;Stop suctioning and give oxygen	Suction removes air too; each pass in a newborn is limited to about 5 seconds.	زرقة وقت الشفط: نوقف ونعطي أكسجين.	مولود ازرق وقت الشفط. وش تسوي الممرضة؟
+17789	X
+17793	D
+17802	M2	C	0	A newborn needs frequent heel sticks for glucose. Which intervention best reduces pain?	-	Sucrose 2 minutes before, with swaddling, activates natural pain relief.	قبل الوخز: محلول سكر بالفم.	مولود يحتاج وخز متكرر للسكر. وش يخفف ألمه؟
+17817	D
+17830	M3	B	0	A newborn with tetralogy of Fallot tires and cannot feed by breast or bottle. What is the appropriate intervention?	-	Tube feeding gives calories without using energy and oxygen for sucking.	رضيع يتعب من الرضاعة: أنبوب معدي.	مولود رباعية فالو يتعب وما يقدر يرضع. وش التدخل؟
+17835	D

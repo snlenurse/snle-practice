@@ -1,0 +1,40 @@
+17133	D
+17136	D
+17140	D
+17142	D
+17146	D
+17158	X
+17161	D
+17164	D
+17166	D
+17173	D
+17179	M4	D	0	Which is an early sign of increased intracranial pressure in a 3-year-old after craniotomy?	-	The fontanels are closed at this age, so the child reports headache; the other signs are seen in infants.	عمر 3 سنوات: صداع، اليافوخ مقفل.	طفل عمره 3 سنوات بعد جراحة دماغ. وش العلامة المبكرة لارتفاع ضغط الدماغ؟
+17181	X
+17185	F3	C	0	A 17-year-old mother has anemia and bleeding after delivery. Which type of health education is best?	Mass media;;Group education;;Individual education;;Posters	Her needs are specific and private, so one-to-one teaching fits best.	حالة خاصة: تعليم فردي.	أم عمرها 17 عندها أنيميا ونزيف بعد الولادة. أي نوع تثقيف أنسب؟
+17187	M2	D	0	A newborn's Apgar score is 7 at 1 minute and 9 at 5 minutes. What does this suggest?	Need for intubation;;A genetic defect;;Need for transfusion;;The infant is becoming stable	A rising score shows a good adjustment to life outside the uterus.	أبقار يرتفع = المولود يستقر.	مولود أبقاره 7 ثم 9. وش يدل؟
+17192	D
+17193	D
+17194	D
+17196	D
+17202	M4	A	1	A newborn has a congenital diaphragmatic hernia. What is the priority before surgery?	Stabilize breathing: elevate the head and insert an orogastric tube to decompress the stomach;;Start oral feeding;;Place the infant prone;;Bag-mask ventilation with high pressure	Stomach contents in the chest press on the lungs. Collections answer "prepare for surgery," which follows stabilization.	فتق الحجاب: نفرغ المعدة وندعم التنفس.	مولود عنده فتق بالحجاب الحاجز. وش الأولوية قبل العملية؟
+17203	M4	A	0	-	-	The foreskin may be needed to rebuild the urethra during repair.	الإحليل التحتي: بدون ختان قبل العملية.	مولود عنده hypospadias. وش يتجنب الأهل قبل العملية؟
+17205	D
+17207	D
+17212	M3	C	0	Parents say their child with ADHD is always moving. What should the nurse advise?	Keep the child in his room;;Punish every movement;;Include physical activities in the daily routine;;Give sugary snacks	Exercise uses extra energy and improves attention, along with a structured day.	فرط الحركة: نشاط بدني منظم.	أهل طفل ADHD يشتكون من كثرة حركته. وش ننصحهم؟
+17213	M2	C	0	A full-term newborn, 2 hours old, has bluish hands and feet but is active. What should the nurse check first?	Blood type;;Blood pressure in the legs;;Temperature;;Hearing	Peripheral cyanosis is common and worsens with cold, so warmth is checked. Central cyanosis would be an emergency.	زرقة الأطراف: نقيس الحرارة.	مولود عمره ساعتين أطرافه مزرقة ونشيط. وش نتأكد منه أول؟
+17215	M2	C	0	How can infection best be prevented in a preterm neonate in the NICU?	Give all vaccines at birth;;Allow many visitors;;Strict hand hygiene with gloves and gown when needed;;Daily antibiotics	Preterm infants have immature immunity, and hands are the main carrier of germs.	الخديج: غسل اليدين بدقة.	كيف نمنع العدوى للخديج بالعناية؟
+17220	D
+17221	M2	A	0	A newborn is in a crib close to a cold window. Which type of heat loss occurs?	Radiation;;Convection;;Conduction;;Evaporation	Radiation is heat lost to a cooler surface nearby without contact; convection is through moving air.	قرب شباك بارد بدون لمس = إشعاع.	مولود سريره قريب من شباك بارد. أي نوع فقد حرارة؟
+17223	M2	D	0	Which organism most commonly causes septicemia with respiratory distress and low BP in the first 12 hours of life?	-	Group B Streptococcus is passed from the birth canal, so mothers are screened at 35–37 weeks.	تسمم دم مبكر: GBS.	أي بكتيريا تسبب تسمم الدم عند المولود أول 12 ساعة؟
+17227	D
+17229	D
+17235	M2	B	0	Which newborn reflex helps with latching on during breastfeeding?	-	Touching the cheek makes the baby turn the head and open the mouth.	منعكس Rooting: يلتفت ويفتح فمه.	أي منعكس يساعد المولود يمسك الثدي؟
+17236	M2	D	0	A newborn has leathery, cracked, dry skin with no lanugo or vernix. What is the likely gestational age?	Under 30 weeks;;35 weeks;;39 weeks;;Over 41 weeks	Post-term babies lose vernix and their skin peels.	جلد متشقق بدون vernix = متأخر الولادة.	مولود جلده متشقق وبدون lanugo أو vernix. كم عمره الحملي؟
+17241	F4	B	0	A child weighs 50 kg. What is the daily maintenance fluid requirement?	1500 mL;;2100 mL;;2500 mL;;5000 mL	Holliday-Segar: 1000 + 500 + (30 kg × 20) = 2100 mL.	1000 + 500 + 600 = 2100 مل.	طفل وزنه 50 كيلو. كم يحتاج سوائل باليوم؟
+17243	D
+17244	M2	C	0	A 30-week preterm baby develops grunting, tachypnea and nasal flaring. What is the cause?	-	Without enough surfactant, the alveoli collapse at each breath (RDS).	خديج مع ضيق نفس: نقص surfactant.	خديج 30 أسبوع عنده أنين وتسارع تنفس. وش السبب؟
+17246	D
+17247	D
+17248	M3	B	0	-	-	Without vitamin D, calcium is poorly absorbed and bones become soft and bowed.	الكساح: نقص فيتامين د.	طفل عنده كساح. أي فيتامين ناقص؟
+17249	M4	B	0	Which signs should parents report as ventriculoperitoneal shunt malfunction?	-	A blocked shunt raises intracranial pressure, causing vomiting, sleepiness and irritability.	انسداد الشنت: ترجيع وخمول.	أي علامات يبلغ عنها الأهل لانسداد شنت الدماغ؟
+17250	D

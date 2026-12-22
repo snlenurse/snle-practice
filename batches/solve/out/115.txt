@@ -1,0 +1,40 @@
+17310	M2	C	0	Which body system is functionally immature in a newborn and needs special nursing care right after birth?	Cardiac;;Skeletal;;Thermoregulation;;Hearing	Newborns have a large surface, little fat and cannot shiver, so they cool quickly.	المولود: تنظيم الحرارة غير ناضج.	أي جهاز غير ناضج عند المولود ويحتاج عناية؟
+17311	M2	B	0	A newborn has a flat nose, low-set ears, upward-slanting eyes and a single palmar crease. What is the possible diagnosis?	-	These are classic features of trisomy 21; the heart is checked for defects.	خط واحد بالكف وعيون مايلة = داون.	مولود أنفه مسطح وأذانه نازلة وخط واحد بكفه. وش التشخيص؟
+17312	M4	C	0	A baby has chronic constipation with foul, ribbon-like stools. Which question should the nurse ask the mother?	How many toys does he have?;;Does he sleep on his side?;;Was his first stool delayed after birth?;;Does he have eczema?	Delayed meconium with ribbon-like stools suggests Hirschsprung disease.	براز شريطي: نسأل عن تأخر العقي.	طفل عنده إمساك مزمن وبراز شريطي. أي سؤال نسأل الأم؟
+17315	D
+17316	D
+17317	D
+17318	D
+17319	D
+17323	D
+17324	D
+17326	D
+17342	D
+17345	X
+17354	X
+17364	D
+17369	M2	B	0	A newborn of a diabetic mother is at risk of hypoglycemia. How can the nurse help prevent it?	Give insulin;;Start early feeding;;Do nothing for 6 hours;;Give a cold bath	Feeding within the first hour gives glucose while the baby's insulin is still high.	مولود أم سكرية: رضاعة مبكرة.	مولود أم سكرية معرض لهبوط السكر. كيف نمنعه؟
+17370	M3	B	0	A child who was toilet trained has had incontinence for two days, with white cells in the urine. What is the cause?	Psychological abuse;;Urinary tract infection;;Genital defect;;Diabetes insipidus	New wetting with white cells in urine points to infection.	تبول لاإرادي جديد + WBC = التهاب بول.	طفل صار يتبول على نفسه من يومين وWBC بالبول. وش السبب؟
+17371	D
+17373	D
+17376	D
+17377	D
+17387	M2	B	0	A newborn is admitted because the mother had a fever before delivery. Which finding most suggests neonatal sepsis?	-	Signs are subtle: poor feeding, sleepiness and unstable (often low) temperature.	تسمم دم المولود: رضاعة ضعيفة.	مولود أمه كان عندها حرارة. أي علامة تدل على تسمم الدم؟
+17388	X
+17390	D
+17391	X
+17409	D
+17422	D
+17426	M4	D	0	A newborn has only one descended testis. What is this condition called?	Hypospadias;;Epispadias;;Hydrocele;;Cryptorchidism	Most descend by 6 months; surgery is done later if not, to protect fertility.	خصية ما نزلت = Cryptorchidism.	مولود عنده خصية وحدة نازلة. وش اسم الحالة؟
+17432	M2	B	0	An infant is admitted with severe dehydration. What is the first action?	Insert a feeding tube;;Insert an IV line for rehydration;;Give solid food;;Wait for lab results	Severe dehydration threatens shock, so an isotonic IV bolus is started; oral fluids suit mild cases.	جفاف شديد: خط وريدي.	رضيع عنده جفاف شديد. وش أول إجراء؟
+17433	X
+17445	D
+17457	D
+17460	D
+17464	D
+17472	D
+17478	D
+17486	D
+17490	M4	B	0	A mother asks about care after her newborn's circumcision. What is the priority instruction?	-	A spot larger than a coin or steady bleeding should be reported.	بعد الختان: نشوف الحفاظ إذا فيه دم.	أم تسأل عن العناية بعد الختان. وش أهم تعليم؟
+17502	D
+17522	M4	C	0	A mother reports mild redness at the circumcision site without bleeding. What should the nurse advise?	-	Mild redness and a yellow film are normal healing; pus or spreading redness is not.	احمرار بسيط بعد الختان طبيعي.	أم لاحظت احمرار بسيط مكان الختان بدون دم. وش ننصحها؟

@@ -1,0 +1,40 @@
+16792	D
+16794	F5	C	0	Which set contains anthropometric measurements used in nutrition assessment?	Hemoglobin and albumin;;Diet recall and appetite;;BMI, wrist circumference and skinfold thickness;;Blood pressure and pulse	Anthropometric means body measurements; laboratory and diet data are separate parts of the assessment.	قياسات الجسم: BMI والرسغ وثنية الجلد.	أي مجموعة تعتبر قياسات أنثروبومترية؟
+16797	D
+16810	M1	A	0	What happens to hormone levels after delivery of the placenta?	Estrogen and progesterone fall;;Estrogen and progesterone rise;;hCG rises;;No change occurs	The placenta made these hormones; their fall lets prolactin start milk production.	بعد المشيمة: إستروجين وبروجستيرون ينزلون.	وش يصير للهرمونات بعد نزول المشيمة؟
+16811	M1	A	0	What delays uterine involution?	-	Retained tissue keeps the uterus from contracting fully; the others help involution.	بقايا مشيمة تأخر رجوع الرحم.	وش يأخر رجوع الرحم لحجمه؟
+16813	D
+16821	D
+16824	D
+16825	M0	A	0	-	-	A healthy nonpregnant uterus is soft to firm, painless and pear-sized; tenderness or nodules need investigation.	رحم طبيعي: غير مؤلم وحجمه عادي.	أي نتيجة طبيعية بفحص الحوض؟
+16828	X
+16829	D
+16830	D
+16833	D
+16835	D
+16836	M1	B	0	What is an important benefit of skin-to-skin contact right after birth?	It replaces vitamin K;;It helps early breastfeeding and keeps the baby warm;;It delays bonding;;It prevents jaundice completely	Contact in the first hour steadies the baby's temperature and triggers rooting and sucking.	جلد لجلد: رضاعة مبكرة ودفء.	وش فائدة ملامسة الجلد للجلد بعد الولادة؟
+16839	D
+16842	D
+16845	M1	A	0	How long does a normal labor contraction last?	30–90 seconds;;5–10 seconds;;3–5 minutes;;Over 10 minutes	Contractions longer than 90 seconds reduce fetal oxygen and must be reported.	التقلص الطبيعي: 30-90 ثانية.	كم يستمر التقلص الطبيعي بالولادة؟
+16846	X
+16847	M0	B	0	What is the main function of the endometrium?	Pushing the fetus out;;Receiving and nourishing the implanted embryo;;Preventing tumors;;Producing ova	The endometrium is the inner lining; the muscle layer (myometrium) does the pushing.	بطانة الرحم: انغراس الجنين.	وش وظيفة بطانة الرحم؟
+16857	D
+16858	D
+16862	X
+16864	X
+16869	D
+16870	M1	A	0	What is the main use of oxytocin during labor?	To induce or strengthen contractions;;To relieve pain;;To prevent infection;;To lower blood pressure	After birth, oxytocin is also used to prevent hemorrhage.	أوكسيتوسين: يحفز التقلصات.	وش الاستخدام الأساسي للأوكسيتوسين بالولادة؟
+16874	M1	B	0	A woman at 32 weeks has premature rupture of membranes. What is the priority?	-	The cord may prolapse or be compressed when fluid is lost, which shows in the heart rate.	نزول الموية: نبض الجنين أول.	حامل 32 أسبوع نزلت مويتها. وش الأولوية؟
+16875	D
+16882	D
+16890	D
+16893	D
+16896	M1	C	0	What should the nurse include when teaching the benefits of breastfeeding?	It guarantees no pregnancy;;It means less feeding at night;;It lowers the baby's risk of gut and respiratory infections;;It must be stopped at 3 months	Antibodies in breast milk protect the baby's gut and airways.	الرضاعة: تقلل التهابات المعدة والصدر.	وش نذكر بتعليم فوائد الرضاعة؟
+16900	M1	D	0	Which assessments are essential during magnesium sulfate infusion?	Blood pressure only;;Fetal heart rate only;;Temperature only;;Reflexes, respiratory rate and urine output	Toxicity shows as lost reflexes, breathing below 12 and urine under 30 mL/hr.	مغنيسيوم: منعكسات وتنفس وبول.	أي تقييم أساسي وقت إعطاء المغنيسيوم؟
+16901	M1	A	0	How does the nurse make sure she is hearing the fetal heart and not the mother's?	She feels the mother's pulse at the same time;;She counts for 5 seconds;;She asks the mother;;She checks the blood pressure	If the rate heard matches the mother's pulse, it is not the fetal heart.	نجس نبض الأم بنفس الوقت.	كيف نتأكد إن الصوت نبض الجنين مو الأم؟
+16906	D
+16908	D
+16924	D
+16925	F3	B	0	Which method is most effective for teaching a mother to breastfeed?	Video only;;Demonstration with practice;;Lecture;;Leaflet only	A physical skill is best learned by seeing it and then doing it with guidance.	تعليم الرضاعة: تطبيق عملي.	وش أفضل طريقة لتعليم الأم الرضاعة؟
+16928	D
+16943	D

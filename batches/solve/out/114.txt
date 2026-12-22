@@ -1,0 +1,40 @@
+17254	D
+17258	D
+17259	D
+17260	D
+17261	M2	C	0	A newborn has a flat nasal bridge and upward-slanting eyes. What is the most likely diagnosis?	-	These features, with low-set ears and a single palmar crease, suggest trisomy 21.	أنف مسطح وعيون مايلة = داون.	مولود أنفه مسطح وعيونه مايلة لفوق. وش التشخيص؟
+17262	M3	C	0	What should the nurse tell the mother of a newborn with a small ventricular septal defect?	The baby will be blue while sleeping;;Breastfeeding is not allowed;;The defect may close by itself;;Arm and leg pressures will differ	Many small VSDs close in the first years, and the baby is followed regularly.	فتحة VSD صغيرة ممكن تقفل لحالها.	وش نقول لأم مولود عنده فتحة VSD صغيرة؟
+17263	D
+17264	D
+17270	X
+17271	M2	B	0	What feeding advice is given for a newborn under phototherapy?	-	Frequent breastfeeding replaces fluid loss and helps pass bilirubin in stool.	ضوء الصفار: رضاعة كل ساعتين.	مولود تحت الضوء للصفار. وش ننصح بالرضاعة؟
+17272	M2	D	0	By which route is surfactant given to a premature newborn with respiratory distress syndrome?	Intravenous;;Subcutaneous;;Intramuscular;;Endotracheal	It is placed directly in the lungs through the tube to keep alveoli open.	Surfactant: عن طريق الأنبوب الرغامي.	كيف ينعطى surfactant للخديج؟
+17273	M2	C	0	Which muscle is best for an intramuscular injection in a 30-day-old infant?	-	This thigh muscle is well developed and away from major nerves and vessels.	الرضيع: عضلة الفخذ الخارجية.	أي عضلة أنسب لإبرة رضيع عمره شهر؟
+17274	M3	A	0	Which sign is typical in a 2-year-old with unrepaired tetralogy of Fallot?	-	Long-term low oxygen causes clubbing; cyanotic (tet) spells also occur.	رباعية فالو: تضخم أطراف الأصابع.	أي علامة مميزة لطفل عنده رباعية فالو؟
+17276	M3	B	0	-	-	A tense fontanel at rest and a high-pitched cry are warning signs; dehydration makes it sunken.	يافوخ مشدود = ضغط دماغ عالي.	رضيع عمره أسبوعين يبكي كثير ويافوخه مشدود. وش يدل؟
+17277	M4	B	0	What is the priority of care after myelomeningocele repair in a newborn?	-	The wound is close to the spinal cord, and infection can cause meningitis; the baby lies prone.	بعد عملية القيلة: نمنع العدوى.	وش الأولوية بعد عملية القيلة النخاعية للمولود؟
+17278	M2	D	0	Which intervention has the highest priority for a stable neonate right after birth?	Check blood glucose;;Give the first bath;;Give vitamin K;;Dry the baby and cover the head with a cap	The head is large and loses much heat; preventing cold stress comes first.	بعد الولادة: تجفيف وطاقية.	أي إجراء له الأولوية للمولود بعد الولادة؟
+17280	M4	A	0	-	-	Newborns have low clotting factors, so the site is checked often in the first hours.	بعد الختان مباشرة: نراقب النزيف.	مولود بعد الختان. أي خطر مباشر نراقبه؟
+17281	M2	D	0	What is the expected stool color on the first day of life?	Yellow;;White;;Red;;Dark greenish-black	Meconium is dark, sticky and greenish-black, then changes to yellow.	أول يوم: عقي أخضر غامق.	وش لون براز المولود المتوقع أول يوم؟
+17282	X
+17283	D
+17284	D
+17286	M2	D	0	A nurse reports that a newborn has syndactyly. What does this mean?	Fistula;;Large head;;Extra fingers or toes;;Fingers or toes joined together	Syndactyly is webbing; polydactyly is extra digits.	Syndactyly: أصابع ملتصقة.	الممرضة قالت المولود عنده syndactyly. وش يعني؟
+17287	D
+17288	M4	D	0	Which finding is expected in an 8-month-old with Hirschsprung disease?	-	Stool cannot pass the segment without nerves, causing constipation, distension and poor growth.	هيرشبرونق: إمساك وضعف نمو.	أي علامة متوقعة لرضيع 8 شهور عنده هيرشبرونق؟
+17289	X
+17290	X
+17291	D
+17292	D
+17294	D
+17296	M2	A	0	Which care helps prevent intraventricular hemorrhage in a very preterm newborn?	Keep the head midline and handle gently;;Suction frequently;;Keep the head low;;Give rapid IV boluses	Fragile brain vessels bleed with sudden pressure changes, so handling is minimal.	الخديج: الراس بالوسط وتعامل هادي.	كيف نمنع نزيف بطينات الدماغ عند الخديج؟
+17298	D
+17300	D
+17301	D
+17302	D
+17303	D
+17304	D
+17305	M2	D	0	A 40-week newborn is admitted with probable meconium aspiration syndrome. What is the priority problem?	-	Meconium blocks and inflames the airways, so oxygen exchange fails.	استنشاق العقي: ضعف تبادل الغازات.	مولود مشتبه فيه استنشاق عقي. وش المشكلة الأولوية؟
+17307	M4	C	0	An infant with pyloric stenosis is dehydrated. What should the nurse do first?	Induce vomiting;;Give a large feed;;Keep NPO and start IV rehydration as ordered;;Give a laxative	Fluids and electrolytes, especially potassium and chloride, are corrected before surgery.	تضيق البواب وجفاف: صايم وسوائل وريدية.	رضيع عنده تضيق البواب وجفاف. وش نسوي أول؟
+17308	X
+17309	M2	B	0	What does the national neonatal screening program in Saudi Arabia look for?	Malnutrition;;Congenital metabolic and endocrine diseases;;Vision problems of aging;;Food allergy	A heel blood sample detects diseases such as congenital hypothyroidism and PKU before symptoms.	فحص المواليد: أمراض وراثية وغدد.	عن وش يبحث فحص المواليد بالسعودية؟
