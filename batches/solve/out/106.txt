@@ -1,0 +1,40 @@
+15826	M1	A	0	A woman in the first stage of labor has 90% effacement and frequent contractions. What should the nurse assess next?	-	Each contraction briefly reduces oxygen to the fetus, so the heart rate is checked regularly.	بالطلق: نقيّم نبض الجنين.	حامل بالمرحلة الأولى وتقلصاتها متكررة. وش نقيّم بعدها؟
+15827	D
+15843	D
+15848	X
+15851	D
+15860	D
+15875	D
+15877	D
+15891	D
+15902	D
+15913	D
+15923	D
+15931	D
+15932	X
+15951	X
+15967	M1	B	0	Which advice is most important for a pregnant woman with recurrent urinary tract infections?	-	Fluids and frequent voiding flush bacteria; untreated infection can cause pyelonephritis and preterm labor.	التهاب بول متكرر: سوائل وتبول متكرر.	حامل يتكرر عندها التهاب البول. وش أهم نصيحة؟
+15980	D
+15983	D
+15991	M1	A	0	A primigravida in active first-stage labor has severe pain. Which method gives the best relief?	Epidural anesthesia;;Spinal anesthesia;;General anesthesia;;Local infiltration	An epidural relieves contraction pain while she stays awake; a spinal is mostly for cesarean.	ألم الطلق النشط: إبيدورال.	بكرية بالطلق النشط وألمها شديد. أي طريقة أفضل للتخفيف؟
+15997	X
+16016	D
+16021	D
+16057	M1	D	0	A woman at 7 weeks describes changes expected in pregnancy. Which statement shows correct understanding?	"My skin pigmentation will decrease.";;"My blood pressure will rise at the end of pregnancy.";;"My heart rate will fall.";;"The curve in my lower back will increase."	Lordosis balances the growing uterus; a rise in blood pressure is never considered normal.	زيادة تقوس الظهر طبيعي بالحمل.	حامل 7 أسابيع تتكلم عن تغيرات الحمل. أي جملة صحيحة؟
+16062	D
+16064	D
+16069	D
+16072	D
+16104	M1	A	0	A woman in labor has a persistent fetal heart rate of 180 bpm. What should the nurse do?	Notify the physician after repositioning her;;Consider it normal;;Record it at the end of the shift;;Give oxytocin	The normal rate is 110–160; persistent tachycardia may mean maternal fever, infection or hypoxia.	نبض 180: نغير الوضعية ونبلغ.	حامل بالطلق ونبض الجنين 180 باستمرار. وش تسوي الممرضة؟
+16110	M1	B	0	-	-	In the second stage, the cervix is fully dilated, so pushing with the urge helps birth.	المرحلة الثانية: نشجع الدفع.	حامل بالمرحلة الثانية تحس برغبة قوية بالدفع. وش تسوي الممرضة؟
+16127	M1	B	0	Which advice best prevents DVT for a pregnant woman on a long flight?	-	Compression and walking keep leg blood moving; drinking water also helps.	سفر طويل: شراب ضاغط ومشي كل ساعة.	حامل بتسافر رحلة طويلة. وش أهم نصيحة ضد الجلطات؟
+16138	D
+16139	M1	B	0	Which assessment comes first in a woman with threatened abortion?	-	The amount and color of bleeding show the severity and whether the condition is progressing.	إجهاض مهدد: نقيّم النزيف.	حامل بإجهاض مهدد. وش أول تقييم؟
+16147	X
+16151	D
+16153	D
+16177	D
+16179	D
+16196	D
+16203	M1	A	0	What is the nurse's priority after the placenta is delivered?	Assess the fundus and bleeding;;Let the mother walk;;Give a full bath;;Start solid food	The first hour carries the highest risk of hemorrhage.	بعد نزول المشيمة: نراقب النزيف.	وش أولوية الممرضة بعد نزول المشيمة؟
+16207	D

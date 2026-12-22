@@ -1,0 +1,40 @@
+15201	M1	A	1	A mother in the delivery room has a hemoglobin of 6 g/dL. What should the nurse watch most closely?	Any bleeding, because she tolerates blood loss poorly;;High blood pressure;;Weight gain;;High blood glucose	With severe anemia, even normal blood loss at birth can cause shock. Infection risk is also higher afterwards.	هيموجلوبين 6: أي نزيف خطير عليها.	أم بغرفة الولادة هيموجلوبينها 6. وش نراقب أكثر شي؟
+15209	D
+15219	D
+15222	D
+15228	M1	D	0	A mother with sickle cell disease is in labor. What should the nurse do?	-	Dehydration, low oxygen and stress trigger sickling, so all of these protect mother and baby.	منجلية بالولادة: سوائل وأكسجين ومراقبة الجنين.	أم عندها أنيميا منجلية بالطلق. وش تسوي الممرضة؟
+15240	M1	A	0	After a nonreactive nonstress test, a contraction stress test is reported as negative. How should this be interpreted?	Normal result;;Abnormal result;;High risk of fetal death;;Need for a cesarean	Negative means no late decelerations with contractions, so the fetus tolerates them well.	اختبار التقلصات سلبي = طبيعي.	اختبار إجهاد التقلصات CST طلع سلبي. وش يعني؟
+15245	D
+15247	M1	C	0	A nurse documents G5 T3 A1 L3. What does T3 mean?	Three pregnancies in total;;Three abortions;;Three term births;;Three living children	GTPAL: Gravida, Term, Preterm, Abortions, Living.	حرف T = ولادات مكتملة.	الممرضة وثقت G5 T3 A1 L3. وش معنى T3؟
+15248	M1	C	0	Which vaccine can safely be given in late pregnancy?	Measles;;Rubella;;Inactivated influenza;;Varicella	Inactivated vaccines are safe; measles, rubella and varicella are live.	الحمل: تطعيم الإنفلونزا الميت آمن.	أي تطعيم آمن بآخر الحمل؟
+15249	F4	B	0	What is the main effect of Lactated Ringer's given to a dehydrated patient?	-	It is isotonic, so it stays mostly in the vessels and tissues outside the cells.	رينجر لاكتيت: يزيد السوائل خارج الخلايا.	وش التأثير الأساسي لمحلول رينجر لاكتيت لمريض جفاف؟
+15251	D
+15252	D
+15258	M1	A	0	In the GTPAL system, what does P represent?	Preterm births;;Pregnancies;;Postpartum visits;;Placenta type	P counts births between 20 and 36 completed weeks; gravida counts pregnancies.	GTPAL: حرف P = ولادات مبكرة.	بنظام GTPAL، وش يعني حرف P؟
+15259	X
+15260	M1	D	0	Thirty minutes after birth, a woman is pale and sweating with a BP of 78/42 mmHg from postpartum hemorrhage. What is the priority intervention?	Give iron tablets;;Let her sit up;;Offer oral fluids;;Massage the fundus and call for help	Most hemorrhage is from uterine atony, so massage treats the cause while IV fluids and oxytocin are started.	نزيف بعد الولادة: تدليك الرحم ونطلب مساعدة.	أم بعد الولادة بنص ساعة شاحبة وضغطها 78/42 من النزيف. وش الأولوية؟
+15261	D
+15265	D
+15267	M1	D	0	Which topic should be the main focus of a prenatal class at 39 weeks?	Early pregnancy nausea;;Folic acid before conception;;Choosing a contraceptive before pregnancy;;Signs of labor and when to come to the hospital	Birth is close, so she must recognize contractions, ruptured membranes and bleeding.	أسبوع 39: علامات الولادة.	وش أهم موضوع بدرس حوامل بالأسبوع 39؟
+15270	M1	A	0	Which hormonal change is expected after a miscarriage?	-	Pregnancy hormones fall, so the pituitary releases FSH again to restart the cycle.	بعد الإجهاض: بروجستيرون ينزل وFSH يرتفع.	أي تغير هرموني متوقع بعد الإجهاض؟
+15271	M1	D	0	Cleft lip and palate in infants is linked to a deficiency of which nutrient?	-	Folic acid is needed for early facial and neural tube development.	الشفة الأرنبية: نقص فوليك أسيد.	الشفة الأرنبية مرتبطة بنقص أي عنصر؟
+15274	M1	D	0	When does gestational diabetes most commonly appear?	-	Placental hormones raise insulin resistance after mid-pregnancy, so screening is at 24–28 weeks.	سكر الحمل: من الثلث الثاني للثالث.	متى يظهر سكر الحمل غالبا؟
+15275	D
+15278	D
+15279	D
+15281	M0	A	0	What should a nurse advise a 32-year-old woman to prevent uterine prolapse?	Kegel exercises;;Bed rest;;Hormonal therapy;;Heavy lifting	Kegel exercises strengthen the pelvic floor that supports the uterus.	الوقاية من هبوط الرحم: كيجل.	وش ننصح امرأة عمرها 32 للوقاية من هبوط الرحم؟
+15283	M1	C	0	A pregnant woman is having a seizure. Which action is contraindicated?	-	Lying on the back compresses the vena cava and risks aspiration, so she is turned to the left side.	تشنج الحامل: على جنبها مو على ظهرها.	حامل تتشنج. أي تصرف ممنوع؟
+15286	M1	B	0	At 10 weeks, the lower part of the uterus feels soft on bimanual examination. What is this sign called?	-	Hegar's is softening of the lower uterine segment; Goodell's is cervix softening; Chadwick's is bluish color.	ليونة أسفل الرحم = Hegar.	بالأسبوع 10 أسفل الرحم لين بالفحص. وش اسم العلامة؟
+15287	D
+15288	D
+15293	D
+15295	D
+15299	M1	B	0	Which nursing intervention helps prevent hemorrhage immediately after birth?	-	Massage keeps the uterus contracted and closes the vessels at the placental site.	منع النزيف: تدليك الرحم.	أي تدخل يمنع النزيف مباشرة بعد الولادة؟
+15300	D
+15302	D
+15304	X
+15305	D
+15307	D
+15310	D
+15313	D
+15315	M1	C	0	Which sign during pregnancy should be reported immediately?	-	Bleeding may mean miscarriage, previa or abruption; severe headache should also be reported.	نزيف بالحمل: بلاغ فوري.	أي علامة بالحمل لازم تبلغ عنها فورا؟

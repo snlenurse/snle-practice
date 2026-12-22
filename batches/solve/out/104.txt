@@ -1,0 +1,40 @@
+15316	D
+15320	D
+15324	M1	B	0	Which lochia finding should bring a postpartum woman to the hospital immediately?	-	A foul smell indicates uterine infection (endometritis); the others are normal changes.	رائحة كريهة = عدوى.	أي علامة بإفرازات النفاس تخليها تجي المستشفى فورا؟
+15343	D
+15349	D
+15359	D
+15364	D
+15370	M1	A	0	A patient with gestational diabetes says, "I should not exercise." What does this show?	-	Moderate exercise such as walking lowers blood glucose and is encouraged unless contraindicated.	سكر الحمل: المشي مفيد.	حامل سكر حمل تقول: ما لازم أتمرن. وش يدل كلامها؟
+15371	D
+15372	D
+15381	D
+15382	M1	D	0	Which two parameters are most important to monitor in preeclampsia?	Heart rate and glucose;;Temperature and weight only;;Hearing and vision;;Blood pressure and urine protein	They define the disease and show whether it is getting worse.	تسمم الحمل: ضغط وبروتين البول.	وش أهم شيئين نراقبهم بتسمم الحمل؟
+15383	M1	A	0	Which condition predisposes a woman to pregnancy-induced hypertension?	Maternal age under 20;;Low-salt diet;;Regular walking;;Age of 28 years	Very young mothers and those over 35–40 have a higher risk.	عمر أقل من 20: خطر ضغط الحمل.	أي عامل يزيد خطر ضغط الحمل؟
+15386	X
+15400	M1	A	0	A postpartum woman with recent hemorrhage needs to use the bathroom. What should the nurse do?	Give her a bedpan;;Let her walk alone;;Ask her to wait;;Restrict fluids	After blood loss she may faint on standing, so she stays in bed until stable.	بعد نزيف: نستخدم bedpan خوف الإغماء.	أم بعد نزيف تبي الحمام. وش تسوي الممرضة؟
+15406	D
+15413	M1	B	1	Which compress relieves pain and swelling of breast engorgement between feedings?	Hot compress all day;;Cold compress;;No compress;;Alcohol pads	Cold reduces swelling after feeding. A warm compress is used just before feeding to help milk flow.	احتقان الثدي: بارد بين الرضعات ودافي قبلها.	أي كمادات تخفف ألم احتقان الثدي بين الرضعات؟
+15415	D
+15416	D
+15425	M1	A	0	A mother asks how to prevent breast engorgement. What is the best teaching?	-	Feeding whenever the baby is hungry (8–12 times a day) keeps the breasts emptied.	منع الاحتقان: رضاعة حسب الطلب.	أم تسأل كيف تمنع احتقان الثدي. وش نعلمها؟
+15435	D
+15461	D
+15471	D
+15481	M1	A	0	A woman on the second day after birth asks why she still has moderate red bleeding. What is the correct answer?	It is normal lochia;;It is a sign of infection;;It is hemorrhage;;The placenta is retained	Lochia rubra lasts 3–4 days; soaking a pad in an hour is abnormal.	دم أحمر باليوم الثاني طبيعي.	أم باليوم الثاني تسأل ليش باقي نزيف متوسط. وش الجواب؟
+15482	X
+15487	D
+15489	D
+15496	D
+15498	M1	B	0	-	-	Ginger acts on the gut and brain receptors to calm nausea safely in early pregnancy.	الزنجبيل يخفف الغثيان.	ليش الزنجبيل مفيد لغثيان الحمل؟
+15499	D
+15507	D
+15508	M1	B	0	When is abortion permitted in Saudi Arabia?	It is never permitted;;To protect the mother's life when it is in serious danger;;Whenever the family asks;;To choose the baby's sex	It requires a decision by an approved medical committee, with consent, when the mother's life is threatened.	الإجهاض بالسعودية: لإنقاذ حياة الأم وبلجنة طبية.	متى يسمح بالإجهاض بالسعودية؟
+15510	D
+15524	D
+15527	D
+15529	M1	B	0	During active labor, the fetal heart rate stays at 170 bpm. What is the priority noninvasive intervention?	-	Fetal tachycardia may show low oxygen, and position change with oxygen improves placental flow before the physician is called.	نبض 170 مستمر: جنب يسار وأكسجين.	بالطلق النشط نبض الجنين ثابت على 170. وش التدخل الأولوي؟
+15533	X
+15535	M1	A	0	Which factor is a major risk for hypertension in pregnancy?	-	Women with earlier hypertension have a high chance of recurrence or superimposed preeclampsia.	ضغط سابق: أهم عامل خطر.	أي عامل خطر رئيسي لضغط الحمل؟
+15536	M1	B	0	A woman with complete placenta previa is scheduled for a cesarean. What is the nursing priority?	Diet teaching;;Prepare for possible hemorrhage and surgery;;Encourage walking;;Vaginal examination	Previa can bleed massively, so IV access and cross-matched blood must be ready.	مشيمة منزاحة: نجهز للنزيف والعملية.	حامل مشيمة منزاحة وبتسوي قيصرية. وش الأولوية؟
+15538	D

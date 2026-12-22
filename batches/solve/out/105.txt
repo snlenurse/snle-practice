@@ -1,0 +1,40 @@
+15545	D
+15575	X
+15578	D
+15590	D
+15609	D
+15618	D
+15619	D
+15624	M1	C	0	A woman at 34 weeks has a systolic blood pressure of 190 mmHg. How is this classified?	Normal;;Mild hypertension;;Severe hypertension;;Hypotension	In pregnancy, 160/110 mmHg or higher is severe and needs urgent treatment.	بالحمل: 160/110 وفوق شديد.	حامل 34 أسبوع ضغطها الانقباضي 190. وش تصنيفه؟
+15635	D
+15640	D
+15642	D
+15643	D
+15646	D
+15655	D
+15658	D
+15667	X
+15671	X
+15672	X
+15673	D
+15674	D
+15681	M1	B	0	-	-	Dry carbohydrates settle the empty stomach before moving.	غثيان الصباح: بسكويت ناشف قبل القيام.	حامل عندها غثيان الصبح. وش أنسب نصيحة؟
+15687	D
+15691	D
+15703	D
+15707	D
+15723	M1	B	1	A pregnant woman has a fasting blood glucose of 6.0 mmol/L. What is the best initial intervention?	-	Fasting glucose of 5.1 mmol/L or more suggests gestational diabetes, which is first managed with diet and exercise. The laboratory's general range can be misleading in pregnancy.	سكر الحمل: نبدأ بالأكل والرياضة.	حامل سكرها صايم 6.0. وش أفضل تدخل بالبداية؟
+15735	X
+15745	M1	B	0	A pregnant woman with a history of preterm labor asks whether sexual intercourse is safe. What should the nurse say?	It is always safe;;It should be avoided until the doctor advises;;It is recommended daily;;It prevents preterm labor	Prostaglandins in semen and orgasm can stimulate contractions.	ولادة مبكرة سابقة: تتجنب الجماع حسب الطبيب.	حامل عندها ولادة مبكرة سابقة تسأل عن الجماع. وش نقول؟
+15759	D
+15762	M1	B	0	Why should a pregnant woman avoid lying flat on her back after mid-pregnancy?	-	The uterus presses on the vena cava, lowering blood return and oxygen to the baby.	النوم على الظهر يقلل الدم والأكسجين للجنين.	ليش الحامل تتجنب النوم على ظهرها بعد نص الحمل؟
+15765	D
+15766	D
+15767	D
+15768	D
+15769	M1	B	1	A woman in active labor is dilated to 7 cm. How often are contractions expected?	Every 10 minutes;;About every 2–3 minutes;;Every 20 minutes;;Every hour	In late active labor, contractions come every 2–3 minutes and last about 60 seconds. Collections give 2 or 3 minutes.	توسع 7 سم: تقلصات كل 2-3 دقايق.	حامل بالطلق توسعها 7 سم. كل كم تجي التقلصات؟
+15770	D
+15776	M1	A	0	A woman is 20 weeks pregnant with twins. Which assessment is the priority at this visit?	-	Twins have a higher risk of growth restriction, so growth is followed closely.	توأم: نتابع نمو الأجنة.	حامل بتوأم 20 أسبوع. أي تقييم له الأولوية؟
+15794	M1	B	0	Why is a pregnant woman at increased risk of falls?	-	The growing uterus moves the center of gravity forward, and ligaments become loose.	تغير مركز الثقل يزيد السقوط.	ليش الحامل معرضة للسقوط أكثر؟
+15800	D
+15822	D
