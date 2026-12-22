@@ -1,0 +1,40 @@
+11974	D
+11978	A2	B	0	A patient has low urine output. How is oliguria defined in adults?	No urine at all;;Less than 400 mL of urine in 24 hours;;More than 3 L of urine in 24 hours;;Painful urination	Oliguria is under 400 mL/day; anuria is almost no urine and polyuria is excessive urine.	قلة البول: أقل من 400 مل باليوم.	وش تعريف قلة البول Oliguria عند البالغ؟
+11981	L0	C	0	-	-	Authorized staff can see up-to-date records quickly from different places.	الملف الإلكتروني: وصول أسهل للبيانات.	أي ميزة من مزايا الملف الإلكتروني؟
+11984	A2	C	0	Which condition is typically associated with a chronic cough producing sputum?	Emphysema;;Pleurisy;;Chronic bronchitis;;Pneumothorax	Inflamed bronchi make excess mucus, causing a productive cough for months.	كحة وبلغم مزمن = التهاب شعب مزمن.	أي حالة مرتبطة بكحة مزمنة مع بلغم؟
+11985	F5	B	0	-	-	Objective data are observed or measured by the nurse; the others are reported.	اللي تشوفه الممرضة = Objective.	أي معلومة تعتبر Objective data؟
+11986	F2	C	0	Which step of the nursing process is matched incorrectly?	Assess: identify the problem;;Plan: set goals;;Intervene: gather relevant information;;Evaluate: review outcomes	Gathering information belongs to assessment; intervention is carrying out the plan.	جمع المعلومات = تقييم مو تنفيذ.	أي خطوة من عملية التمريض وصفها غلط؟
+11991	A0	B	0	What is the leading cause of serious injury among high school students?	-	New, risk-taking drivers and not wearing seat belts make motor vehicle crashes the main cause.	المراهقين: حوادث السيارات.	وش السبب الأول لإصابات طلاب الثانوي؟
+11992	F5	C	0	Which tools are most appropriate for assessing light touch and pain sensation?	Tuning fork and reflex hammer;;Reflex hammer only;;Cotton wisp and pin;;Stethoscope and thermometer	Cotton tests light touch and a pin tests superficial pain.	الإحساس: قطن ودبوس.	أي أدوات أنسب لفحص اللمس الخفيف والألم؟
+11997	X
+11998	F6	D	0	Which religious group commonly refuses blood transfusions?	Catholics;;Muslims;;Jews;;Jehovah's Witnesses	A competent adult's refusal is respected, and alternatives are discussed with the physician.	شهود يهوه يرفضون نقل الدم.	أي فئة دينية ترفض نقل الدم غالبا؟
+11999	F6	B	0	Which statement describes a system in general systems theory?	A system cannot react to its environment;;Boundaries separate systems from each other and from the environment;;All systems are closed;;A system is independent of its subsystems	Open systems exchange energy and information across their boundaries.	كل نظام له حدود تفصله.	أي جملة تصف النظام بنظرية الأنظمة؟
+12000	F6	D	0	Which statement describes a theory?	It contains absolute proof;;It is a single concept;;It cannot be tested or changed;;It is a group of concepts that form a pattern of reality	A theory links concepts to explain events, and it can be tested and revised.	النظرية: مجموعة مفاهيم مترابطة.	أي جملة تصف النظرية؟
+12001	A2	B	0	Which statement best describes myopia?	Reading material must be held far away;;Near objects are clear, but distant objects are blurred;;Distant objects are clear, but near objects are blurred;;Light focuses at several points because of an irregular cornea	In myopia, light focuses in front of the retina, so distance vision is blurred.	قصر النظر: القريب واضح والبعيد مشوش.	وش أفضل وصف لقصر النظر؟
+12003	F6	C	0	-	-	It studies the parts, how they interact, and how they form a whole.	نظرية الأنظمة العامة.	أي نظرية تفكك الكل لأجزاء وتدرس كيف تشتغل مع بعض؟
+12004	F5	A	1	Which assessment best shows the effect of using an incentive spirometer?	Lung sounds;;Heart rate;;Pupil size;;Bowel sounds	Clearer breath sounds at the bases show that the alveoli are expanding. Oxygen saturation also improves.	جهاز التنفس التحفيزي: نسمع الرئة.	أي تقييم يبين فائدة جهاز spirometer؟
+12006	M1	A	0	Which action helps the mother during the taking-in phase after birth?	Let her talk about her birth experience;;Expect her to care for the baby alone;;Give long educational material;;Plan her return to work	In the first 1–2 days, she is passive and needs rest and a chance to talk about the birth.	Taking-in: نخليها تحكي تجربتها.	أي تصرف يساعد الأم بمرحلة taking-in؟
+12008	D
+12009	F0	B	0	Which cranial nerves are the glossopharyngeal and vagus nerves?	VII and VIII;;IX and X;;XI and XII;;V and VII	They are tested together by the gag reflex and swallowing.	العصبين 9 و10.	وش أرقام العصبين اللساني البلعومي والمبهم؟
+12013	F0	A	0	-	-	The frontal lobe controls thinking, judgment, planning and personality.	التفكير: الفص الأمامي.	أي جزء بالدماغ مسؤول عن القدرات المعرفية؟
+12022	F4	D	0	Which patient should not receive live vaccines?	Patient with controlled diabetes;;Patient with hypertension;;Healthy adult;;Patient with severe immunosuppression	A weak immune system may let the live virus cause disease.	ناقص المناعة: ممنوع اللقاح الحي.	أي مريض ممنوع عنه اللقاح الحي؟
+12030	D
+12040	D
+12043	M3	C	0	Which finding is key in acute otitis media in a child?	Chronic cough;;White patches on the tongue;;Bulging, red tympanic membrane;;Swollen tonsils	Fluid and pressure behind the eardrum make it red and bulging.	التهاب الأذن الوسطى: طبلة حمراء منتفخة.	أي علامة أساسية لالتهاب الأذن الوسطى الحاد عند الطفل؟
+12056	D
+12084	D
+12089	D
+12093	D
+12095	D
+12098	D
+12101	A0	B	1	-	-	WHO estimates that measles vaccination has saved more lives than any other vaccine.	تطعيم الحصبة أنقذ أكثر أرواح.	أي تطعيم كان له أكبر أثر بتقليل الوفيات عالميا؟
+12107	D
+12111	D
+12113	D
+12126	D
+12129	F2	A	0	Which vitamin is most important for vision?	-	Vitamin A is needed by the retina; deficiency causes night blindness.	فيتامين A للنظر.	أي فيتامين أهم للنظر؟
+12132	F2	B	0	-	-	Vitamin C keeps iron in a form that is easily absorbed.	الحديد مع فيتامين C.	أي فيتامين ناخذه مع الحديد لزيادة الامتصاص؟
+12134	D
+12140	A1	A	0	An adult in the cafeteria is choking and cannot speak or cough. What is the first intervention?	Abdominal thrusts (Heimlich maneuver);;Call the family;;Give water;;Lay the person flat	Being unable to speak means the airway is blocked. Many guidelines give 5 back blows alternating with 5 thrusts.	غصة وما يقدر يتكلم: مناورة هيملك.	شخص غص بالكافتيريا وما يقدر يتكلم. وش أول تدخل؟
+12145	D
+12150	F5	A	0	Which finding best helps assess hydration status?	Moisture of the mucous membranes;;Hair color;;Pupil size;;Bowel sounds	Dry mucous membranes are an early sign of dehydration.	الجفاف: نشوف رطوبة الفم.	أي علامة تساعد أكثر بتقييم الترطيب؟

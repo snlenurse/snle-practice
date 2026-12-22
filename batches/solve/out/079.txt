@@ -1,0 +1,40 @@
+11742	D
+11745	D
+11746	D
+11750	A1	A	1	Which laboratory result most needs urgent attention?	Prothrombin time 24 seconds;;Hemoglobin 10 g/dL;;Platelet count 150,000/mm³;;Lactate 1 mmol/L	A PT of 24 seconds is about double normal, so bleeding risk is high.	PT ضعف الطبيعي: خطر نزيف.	أي نتيجة تحليل تحتاج تدخل عاجل؟
+11755	F2	A	0	Which sign means that cold compresses for fever should be stopped?	-	Shivering produces heat and raises body temperature and oxygen use.	رجفة: نوقف الكمادات الباردة.	أي علامة توقف عندها الكمادات الباردة؟
+11760	D
+11761	D
+11763	D
+11768	D
+11772	F1	A	0	What should the nurse do when using an interpreter?	Watch the patient's verbal and nonverbal communication;;Speak and look only at the interpreter;;Use complex medical terminology;;Ask the interpreter to summarize freely	The nurse faces and speaks to the patient, uses simple words and observes body language.	مع المترجم: عيوننا على المريض.	وش تسوي الممرضة وقت استخدام مترجم؟
+11773	D
+11777	X
+11788	A1	A	0	-	-	Stridor means the upper airway is partly blocked and may close completely.	صرير Stridor: خطر انسداد مجرى الهواء.	أي صوت تنفس يحتاج تدخل فوري؟
+11796	D
+11797	D
+11806	A0	A	0	Which client has the highest risk of type 2 diabetes?	A 45-year-old with obesity;;A 23-year-old athlete;;A 20-year-old with normal weight;;A 30-year-old who walks daily	Risk rises with age and excess weight; screening starts at 35–45 years.	العمر والسمنة يزيدون خطر السكري.	أي شخص أعلى خطر للسكري النوع الثاني؟
+11809	A2	D	0	Which findings are characteristic of nephrotic syndrome?	Hematuria and oliguria;;Fever and flank pain;;Weight loss and polyuria;;Heavy proteinuria, low albumin and edema	Protein lost in urine lowers blood albumin, so fluid leaks into the tissues.	متلازمة كلوية: بروتين بالبول وتورم.	أي علامات مميزة للمتلازمة الكلوية؟
+11810	A1	D	0	Which sign is most indicative of tension pneumothorax?	Equal breath sounds;;Dullness on percussion;;Clear chest X-ray;;Tracheal deviation to the opposite side	Pressure pushes the trachea and heart away; needle decompression is needed at once.	انحراف القصبة = استرواح ضاغط.	أي علامة تدل على استرواح الصدر الضاغط؟
+11812	D
+11827	A2	C	0	-	-	Lumbar puncture with CSF analysis and culture confirms the organism.	تأكيد السحايا: سحب سائل الظهر.	أي فحص يؤكد التهاب السحايا البكتيري؟
+11830	A2	B	1	Which test is commonly used to detect metastasis from liver cancer?	Ultrasound;;CT scan;;X-ray;;ECG	CT shows spread to the lungs, nodes and other organs in one study; MRI is also used for the liver itself.	انتشار سرطان الكبد: أشعة مقطعية.	أي فحص يكشف انتشار سرطان الكبد؟
+11835	F2	A	0	-	-	Fiber adds bulk, and fluid keeps stool soft.	الإمساك: ألياف وسوائل.	أي نصيحة غذائية لمريض الإمساك؟
+11842	D
+11878	F3	C	0	-	-	Saturated and trans fats raise LDL cholesterol.	الكوليسترول: يبعد عن المقلي والدهون.	أي أكل يتجنبه مريض الكوليسترول العالي؟
+11879	F2	B	0	-	-	Vitamin B12 is found naturally only in animal foods.	فيتامين B12: من المنتجات الحيوانية.	أي مصدر أغنى بفيتامين B12؟
+11885	F6	B	0	Which group cannot usually give legal consent for treatment?	Adults;;Minors (teenagers under legal age);;Elderly people;;Married women	A parent or guardian consents for minors. Competent adults of any age or marital status decide for themselves.	القاصر: الموافقة من ولي الأمر.	أي فئة ما تقدر توقع موافقة العلاج؟
+11887	D
+11898	D
+11899	F2	C	0	Which is NOT a feature of a stage 2 pressure injury?	Serum-filled blister;;Red-pink shallow wound bed;;Visible subcutaneous fat;;Partial-thickness skin loss	Visible fat means full-thickness loss, which is stage 3.	ظهور الدهون = مرحلة ثالثة.	أي خيار مو من صفات قرحة الفراش مرحلة ثانية؟
+11905	F5	B	0	Which blood pressure is normal for an adult?	88/50 mmHg;;111/72 mmHg;;136/82 mmHg;;145/95 mmHg	Normal is below 120/80 mmHg and not low enough to cause symptoms.	الضغط الطبيعي: أقل من 120/80.	أي قراءة ضغط طبيعية للبالغ؟
+11907	D
+11928	D
+11947	X
+11949	F4	B	0	Which signs are typical of IV infiltration?	Warmth, redness and pain;;Coolness, pallor and swelling;;Bleeding and fever;;Bruising only	Fluid outside the vein cools and swells the tissue; warmth and redness suggest phlebitis.	التسرب: بارد وشاحب ومتورم.	أي علامات تدل على تسرب المحلول Infiltration؟
+11950	A2	D	0	Which of these is a liver function test?	Creatinine;;BUN;;Urine specific gravity;;ALT	ALT is released when liver cells are damaged; the others assess the kidneys.	وظائف الكبد: ALT.	أي تحليل من وظائف الكبد؟
+11954	D
+11961	D
+11964	D
+11965	D
+11969	A2	A	0	Which is a common complication of cardiovascular disease?	-	A weakened heart muscle cannot pump enough blood, leading to heart failure.	مضاعفة أمراض القلب: فشل القلب.	أي مضاعفة شائعة لأمراض القلب؟

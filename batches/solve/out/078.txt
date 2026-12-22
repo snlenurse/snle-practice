@@ -1,0 +1,40 @@
+11605	A2	C	0	What is the most important treatment to slow joint damage in rheumatoid arthritis?	Bed rest;;Antibiotics;;Anti-inflammatory and disease-modifying drugs as ordered;;Calcium only	Early DMARDs with anti-inflammatory drugs reduce immune inflammation and protect the joints.	الروماتويد: أدوية تهدي المناعة والالتهاب.	وش أهم علاج يبطئ تلف المفاصل بالروماتويد؟
+11606	A2	B	0	What is the most important intervention for a patient with a bacterial sexually transmitted infection?	Bed rest;;Antibiotics for the patient and partner;;Antifungals;;Fluid restriction	Treating the partner at the same time prevents reinfection.	العدوى الجنسية البكتيرية: علاج المريض والشريك.	وش أهم تدخل لعدوى بكتيرية منقولة جنسيا؟
+11607	A2	B	0	Which measure helps relieve sinusitis?	Fluid restriction;;Warm compresses and steam inhalation;;Lying flat;;Cold dry air	Warmth and moisture thin secretions and promote drainage.	الجيوب الأنفية: بخار وكمادات دافية.	وش يخفف التهاب الجيوب الأنفية؟
+11608	F3	B	0	Which teaching is most important for a patient with systemic lupus erythematosus?	Sunbathe daily;;Protect the skin from the sun;;Stop steroids when well;;Avoid all activity	Ultraviolet light triggers skin rash and general flares.	الذئبة: واقي شمس وتغطية.	وش أهم تعليم لمريض الذئبة الحمراء؟
+11609	A2	C	0	What is the most important nursing intervention for a patient with thrombocytopenia?	Give IM injections;;Encourage flossing;;Monitor for bleeding;;Give aspirin for pain	Low platelets slow clotting, so injections, aspirin and trauma are avoided.	صفائح ناقصة: نراقب النزيف.	وش أهم تدخل لمريض صفائحه ناقصة؟
+11610	X
+11612	D
+11614	A4	D	0	What is the most characteristic sign of appendicitis?	Fever;;Nausea;;Loss of appetite;;Right lower quadrant pain	Pain moves from the umbilicus to McBurney's point in the right lower quadrant.	الزايدة: ألم أسفل يمين البطن.	وش أكثر علامة مميزة لالتهاب الزايدة؟
+11619	M3	D	0	Which standard growth charts are used for young children worldwide?	Denver;;Ballard;;Tanner;;WHO	WHO charts plot weight, height and head size; Denver assesses development and Tanner puberty.	منحنيات النمو: WHO.	أي منحنيات نمو قياسية نستخدمها للأطفال؟
+11622	D
+11632	F4	B	0	What does aspirin do in myocardial infarction?	-	Aspirin stops platelets from sticking together, which keeps the clot from growing.	الأسبرين: يمنع تجمع الصفائح.	وش يسوي الأسبرين بجلطة القلب؟
+11635	D
+11647	D
+11650	F5	B	0	What is the main purpose of taking a patient's history?	To fill the patient file;;To help reach the correct diagnosis;;To shorten the physical exam;;To replace laboratory tests	Symptoms and past history guide the examination and tests toward the diagnosis.	التاريخ المرضي يساعد بالتشخيص.	وش الهدف الأساسي من أخذ التاريخ المرضي؟
+11655	F4	A	0	How does vitamin K help stop bleeding?	It helps the liver make prothrombin and other clotting factors;;It increases platelet production;;It dilates blood vessels;;It reduces clotting factors	Factors II, VII, IX and X depend on vitamin K; it is also the antidote for warfarin.	فيتامين K: يصنع عوامل التخثر.	كيف يساعد فيتامين K بإيقاف النزيف؟
+11656	D
+11663	D
+11664	F4	B	0	Which medication removes excess iron in patients with beta-thalassemia?	Ferrous sulfate;;Deferasirox;;Heparin;;Folic acid	Deferasirox is an iron chelator used because repeated transfusions overload the body with iron.	إزالة الحديد الزايد: Deferasirox.	أي دواء يشيل الحديد الزايد عند مريض الثلاسيميا؟
+11665	D
+11666	D
+11667	F4	B	0	What type of vaccine is the injectable polio vaccine (IPV)?	Live attenuated;;Inactivated (killed);;Toxoid;;Conjugate	IPV contains killed virus; the oral drops (OPV) are live attenuated.	إبرة الشلل: ميت، والنقط: حي مضعف.	وش نوع تطعيم شلل الأطفال بالإبرة IPV؟
+11669	D
+11673	D
+11685	X
+11687	D
+11689	F2	D	0	What should a patient do before a midstream urine collection?	Restrict fluids;;Take antibiotics;;Fast overnight;;Clean the genital area	Cleaning first keeps skin bacteria from contaminating the sample.	قبل عينة البول: تنظيف المنطقة.	وش يسوي المريض قبل جمع عينة بول من منتصف التبول؟
+11692	F4	D	0	What should the nurse do first if a patient develops allergic symptoms to a medication?	Reduce the dose;;Continue treatment;;Record it at the end of the shift;;Stop the medication and assess the patient	Stopping the drug prevents a mild reaction from becoming anaphylaxis.	حساسية من الدواء: نوقفه أول.	مريض جته حساسية من الدواء. وش أول تصرف؟
+11696	D
+11703	X
+11707	L3	B	1	Which design examines the relationship between patient satisfaction and culture?	Case report;;Correlational study;;Randomized controlled trial;;Experimental study	A correlational study measures whether two variables are related, without any intervention. It is often done cross-sectionally.	علاقة بين متغيرين = Correlational.	أي تصميم يدرس العلاقة بين رضا المريض والثقافة؟
+11708	D
+11713	L1	A	0	What is the main function of a patient classification system?	Match nursing care and staffing to patients' needs;;Group patients by room number;;Set hospital prices;;Schedule doctors' clinics	Patients are grouped by how much care they need, which guides staffing.	تصنيف المرضى: توزيع الرعاية حسب الاحتياج.	وش وظيفة نظام تصنيف المرضى؟
+11716	D
+11717	D
+11718	F6	A	1	A nurse gives a family information so they can make healthcare decisions. What does this represent?	Enabling;;Advocating;;Delegating;;Coercing	Enabling gives people the knowledge and ability to act for themselves; advocating is speaking on their behalf.	نعطيهم المعلومة ليقررون = Enabling.	ممرضة تعطي الأهل معلومات عشان يقررون. وش يمثل؟
+11719	L3	A	0	A theorist starts from a specific idea and then draws conclusions about general ideas. Which method is this?	-	Induction moves from specific to general; deduction moves from general to specific.	من الخاص للعام = Inductive.	منظّر يبدأ من فكرة محددة ويوصل لاستنتاج عام. أي طريقة هذه؟
+11727	A0	B	0	At what age is the human papillomavirus (HPV) vaccine routinely recommended?	Only after age 50;;9–26 years;;At birth;;Only after marriage	It works best before exposure to the virus, ideally at 11–12 years.	تطعيم HPV: من 9 إلى 26 سنة.	بأي عمر ينصح بتطعيم HPV؟
+11733	F6	C	0	-	-	An advocate protects the patient's rights and voices the patient's wishes.	المدافعة عن حقوق المريض = Advocate.	متى تكون الممرضة مدافعة عن المريض؟
+11737	D
+11739	F4	A	0	Which veins should the nurse avoid when inserting an IV?	Veins over joints or bony prominences;;Dorsal hand veins;;Cephalic vein;;Forearm veins	Movement and thin tissue there cause pain and dislodge the cannula.	الكانيولا: نبعد عن المفاصل والعظم.	أي أوردة نتجنبها وقت تركيب الكانيولا؟
