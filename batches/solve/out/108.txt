@@ -1,0 +1,40 @@
+16389	F3	A	0	What is the best method for discharge teaching after a normal delivery?	Verbal and written instructions together;;A website only;;Verbal only;;Pictures only	Tired mothers forget spoken information, so written instructions support it.	تعليم الخروج: شفهي ومكتوب.	وش أفضل طريقة لتعليم الأم قبل الخروج؟
+16398	D
+16410	D
+16411	D
+16413	X
+16417	D
+16419	D
+16422	D
+16426	D
+16439	D
+16448	D
+16450	M1	D	0	Bleeding continues after fundal massage in a woman whose bladder is distended. What is the next action?	-	A full bladder keeps the uterus from contracting; if bleeding persists after voiding, the physician is called.	نزيف ومثانة ممتلية: تفريغ المثانة.	النزيف مستمر بعد تدليك الرحم والمثانة ممتلية. وش الخطوة الجاية؟
+16451	D
+16452	D
+16457	X
+16462	X
+16465	D
+16467	D
+16470	D
+16472	D
+16474	D
+16476	D
+16480	X
+16481	M1	A	1	Which type of light food is suggested for a low-risk woman in the latent phase of labor?	-	Light carbohydrates give energy for labor and are easy to digest. Hospital policy may limit solid food in active labor.	بداية الطلق: كربوهيدرات خفيفة.	أي نوع أكل خفيف مناسب ببداية الطلق؟
+16485	X
+16486	D
+16487	D
+16495	D
+16504	D
+16505	D
+16506	F7	C	0	Which advice improves home safety for a pregnant woman?	Keep loose wires on the floor;;Walk in the dark at night;;Use nonslip bath mats;;Wear high heels	Balance changes in pregnancy make bathroom falls common.	الحمل: سجاد حمام ما ينزلق.	أي نصيحة تزيد سلامة الحامل بالبيت؟
+16508	D
+16515	D
+16517	X
+16522	D
+16523	M1	C	1	A multipara was 7 cm dilated 2 hours ago and now feels the need for a bowel movement. What should the nurse do?	Help her walk to the bathroom;;Give her a bedpan;;Perform a vaginal examination;;Ask her to wait	This urge often means that the head is pressing on the rectum and birth is near. Some collections answer "bedpan."	رغبة بالتبرز وتوسع متقدم: نفحص التوسع.	أم متكررة الولادة توسعها كان 7 من ساعتين وتبي تتبرز. وش تسوي الممرضة؟
+16525	D
+16526	D
+16527	M1	A	0	-	-	About 12 g/dL is healthy; below 11 g/dL in the first or third trimester is anemia.	هيموجلوبين الحمل: 11 وفوق.	كم الهيموجلوبين الطبيعي تقريبا بالحمل؟
+16533	D

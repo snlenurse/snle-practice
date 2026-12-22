@@ -1,0 +1,40 @@
+16535	D
+16537	D
+16538	D
+16542	X
+16544	D
+16548	F4	B	0	A patient complains of headache after taking nitroglycerin. What should the nurse do?	Stop the drug permanently;;Explain that it is an expected effect and offer an analgesic as ordered;;Send the patient to surgery;;Ignore the patient	Nitroglycerin widens vessels, including those in the head; paracetamol helps and the effect lessens with time.	نيتروجليسرين يسبب صداع متوقع.	مريض عنده صداع بعد النيتروجليسرين. وش تسوي الممرضة؟
+16558	D
+16562	D
+16568	X
+16569	X
+16570	D
+16571	D
+16578	D
+16579	D
+16581	M1	C	0	Five hours after birth, a mother has cramping while breastfeeding. What should the nurse tell her?	Stop breastfeeding;;It is an emergency;;It is normal, and a pain reliever can help;;Take antibiotics	Suckling releases oxytocin, which contracts the uterus (afterpains) and reduces bleeding.	مغص مع الرضاعة: طبيعي.	أم بعد الولادة بـ5 ساعات عندها مغص مع الرضاعة. وش نقول لها؟
+16583	D
+16586	D
+16590	X
+16594	D
+16597	M1	B	0	How does the insulin need of a woman with type 1 diabetes change right after delivery?	It increases;;It decreases;;It stays the same;;Insulin is stopped for life	Placental hormones that block insulin disappear, so doses are lowered to prevent hypoglycemia.	بعد الولادة: جرعة الإنسولين تقل.	أم سكري نوع أول، كيف تتغير حاجتها للإنسولين بعد الولادة؟
+16599	X
+16601	M1	A	0	A breastfeeding mother has one red, hot, painful breast area and fever. What is the most likely diagnosis?	-	Mastitis is usually one-sided with fever; engorgement affects both breasts without high fever.	ثدي واحد أحمر مع حرارة = التهاب.	أم مرضعة عندها منطقة حمراء مؤلمة بثدي واحد مع حرارة. وش التشخيص؟
+16606	D
+16608	M1	B	0	Fibrinogen rises in pregnancy. This increases the risk of which condition?	-	Pregnancy is a hypercoagulable state that protects against bleeding but favors clots.	زيادة الفيبرينوجين: خطر جلطات.	الفيبرينوجين يرتفع بالحمل. وش الخطر اللي يزيد؟
+16616	D
+16617	X
+16620	D
+16621	D
+16625	X
+16626	D
+16627	X
+16632	D
+16633	D
+16635	D
+16637	M1	B	1	A woman at 12 weeks has vaginal bleeding after a car accident, and her cervix is open. What is the most likely diagnosis?	Placenta previa;;Inevitable abortion;;Abruptio placentae;;Threatened abortion	Before 20 weeks, bleeding with an open cervix is inevitable abortion. With a closed cervix, it would be threatened.	قبل 20 أسبوع وعنق مفتوح = إجهاض حتمي.	حامل 12 أسبوع عندها نزيف بعد حادث وعنق الرحم مفتوح. وش التشخيص؟
+16641	D
+16644	M1	D	0	Which self-check should a high-risk pregnant woman NOT do at home?	Blood pressure;;Weight;;Fetal kick count;;Cervical dilation	Checking the cervix can cause infection or rupture of membranes; only trained staff do it.	ما تفحص عنق الرحم بنفسها.	أي فحص ما تسويه الحامل بنفسها بالبيت؟
+16646	M1	A	0	A pregnant woman is worried because she has felt no fetal movement since last night. What should the nurse do first?	Check the fetal heart rate;;Send her home to rest;;Give a sedative;;Schedule a visit next week	Reduced movement can signal fetal distress, so the heart is checked immediately.	ما فيه حركة: نسمع نبض الجنين.	حامل ما حست بحركة الجنين من البارح. وش أول إجراء؟
+16647	D
+16653	D

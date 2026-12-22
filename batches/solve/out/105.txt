@@ -27,7 +27,7 @@
 15735	X
 15745	M1	B	0	A pregnant woman with a history of preterm labor asks whether sexual intercourse is safe. What should the nurse say?	It is always safe;;It should be avoided until the doctor advises;;It is recommended daily;;It prevents preterm labor	Prostaglandins in semen and orgasm can stimulate contractions.	ولادة مبكرة سابقة: تتجنب الجماع حسب الطبيب.	حامل عندها ولادة مبكرة سابقة تسأل عن الجماع. وش نقول؟
 15759	D
-15762	M1	B	0	Why should a pregnant woman avoid lying flat on her back after mid-pregnancy?	-	The uterus presses on the vena cava, lowering blood return and oxygen to the baby.	النوم على الظهر يقلل الدم والأكسجين للجنين.	ليش الحامل تتجنب النوم على ظهرها بعد نص الحمل؟
+15762	M1	B	0	Why should a pregnant woman avoid lying flat on her back after mid-pregnancy?	Maternal weight gain;;Low oxygen supply to the baby;;Increase in fetal movement;;Faster labor	The uterus presses on the vena cava, lowering blood return and oxygen to the baby.	النوم على الظهر يقلل الدم والأكسجين للجنين.	ليش الحامل تتجنب النوم على ظهرها بعد نص الحمل؟
 15765	D
 15766	D
 15767	D

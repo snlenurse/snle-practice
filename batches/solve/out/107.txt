@@ -1,0 +1,40 @@
+16208	D
+16211	D
+16231	D
+16237	D
+16238	D
+16239	D
+16246	F7	A	0	Which condition most increases a patient's risk of falling?	Stroke (CVA);;Mild skin rash;;Hypothyroidism on treatment;;Seasonal allergy	Stroke causes weakness, poor balance and vision loss on one side.	الجلطة الدماغية: خطر سقوط.	أي حالة تزيد خطر السقوط أكثر؟
+16252	D
+16258	M1	B	0	A breastfeeding mother has had a fever for three days. What is the most appropriate instruction?	-	Most infections do not pass through milk, and the baby receives protective antibodies; the cause of the fever must be treated.	حرارة الأم: تكمل الرضاعة وتراجع الطبيب.	أم مرضعة عندها حرارة من 3 أيام. وش أنسب نصيحة؟
+16268	D
+16269	D
+16273	D
+16276	X
+16280	D
+16283	X
+16287	D
+16290	A2	A	0	What is the most likely cause of a thrombotic stroke?	-	A clot forms on an atherosclerotic plaque inside a brain artery; a clot that travels from the heart causes an embolic stroke.	جلطة thrombotic: تصلب شرايين.	وش أكثر سبب للجلطة الدماغية من نوع thrombotic؟
+16291	D
+16296	M1	B	0	At 8 weeks, the cervix and vagina look bluish-violet. What is this sign called?	-	Increased blood flow to the area gives the bluish color.	لون مزرق لعنق الرحم = Chadwick.	بالأسبوع 8 لون عنق الرحم مزرق. وش اسم العلامة؟
+16298	F6	A	0	A nurse looks up a patient's obstetric history on the patient's social media. What is the biggest concern?	Breach of privacy and confidentiality;;Slow internet;;Language barriers;;High cost	Health information is taken from the patient and the record, not from private accounts.	خصوصية المريضة.	ممرضة تجمع تاريخ المريضة من حسابها بالسوشل ميديا. وش أكبر مشكلة؟
+16303	D
+16313	M1	D	0	Early decelerations are seen on the fetal monitor during labor. What should the nurse do?	Prepare for emergency cesarean;;Stop all fluids;;Give a tocolytic;;Continue monitoring	Early decelerations mirror contractions and come from head compression, which is benign.	هبوط مبكر: طبيعي، نكمل المراقبة.	تخطيط الجنين يبين early decelerations. وش تسوي الممرضة؟
+16317	X
+16325	M1	A	0	What are the three phases of the first stage of labor in order?	Latent, active, transition;;Active, expulsion, recovery;;Transition, latent, active;;Delivery, placental, recovery	Dilation progresses slowly in the latent phase, faster in the active phase, and completes in transition.	كامن ثم نشط ثم انتقالي.	وش مراحل الطور الأول من الولادة بالترتيب؟
+16329	X
+16335	D
+16342	M1	A	0	-	-	A full bladder slows the baby's descent and increases pain, so she empties it every 2 hours.	المرحلة الأولى: تفرغ المثانة كل ساعتين.	أي تدخل مناسب بالمرحلة الأولى من الولادة؟
+16347	M1	A	0	What does Leopold's maneuver help to determine in the third trimester?	The presenting part and position of the fetus;;The baby's sex;;The fetal blood type;;The amount of hemoglobin	Four steps of abdominal palpation locate the head, back and engagement.	ليوبولد: وضعية الجنين.	وش تحدد مناورة ليوبولد بالثلث الأخير؟
+16350	D
+16354	D
+16358	D
+16362	F4	B	0	Where should eye drops be placed?	-	The lower conjunctival sac holds the drop and protects the sensitive cornea.	القطرة: بالجفن السفلي من داخل.	وين نحط قطرة العين؟
+16363	D
+16368	D
+16369	M1	C	0	On a CTG, the fetal heart rate drops after the peak of each contraction. What does this show?	-	Late decelerations mean the placenta is not giving enough oxygen; the nurse turns the mother, stops oxytocin and calls for help.	هبوط متأخر = ضعف المشيمة.	نبض الجنين ينزل بعد ذروة التقلص. وش يدل؟
+16370	D
+16371	D
+16374	D
+16376	D
+16384	D

@@ -1,0 +1,40 @@
+16656	D
+16660	D
+16661	D
+16664	D
+16667	D
+16668	M1	B	0	At 26 weeks, the fetus is not in a cephalic position. What is the best action?	-	Most babies turn head-down by 36 weeks, when external version may be considered.	أسبوع 26: ننتظر، غالبا يلف.	حامل 26 أسبوع والجنين مو راسه تحت. وش أفضل تصرف؟
+16669	X
+16670	M1	B	0	A woman is admitted with hyperemesis gravidarum. Which nursing action is most important right away?	Teach about breastfeeding;;Monitor intake and output;;Encourage large meals;;Offer fatty foods	Vomiting causes dehydration, and falling urine output is the key warning.	ترجيع شديد: نراقب الداخل والخارج.	حامل تنومت بترجيع شديد. أي إجراء أهم فورا؟
+16674	D
+16681	X
+16685	D
+16688	D
+16689	D
+16690	D
+16702	D
+16703	D
+16708	X
+16710	M1	A	0	A postpartum woman asks when she can resume sexual activity. What is the usual advice?	When lochia has stopped and the perineum has healed, about 3–6 weeks;;After 2 days;;After 1 year;;As soon as she goes home	Healing first prevents infection and pain; contraception is discussed at the same time.	بعد ما يوقف الدم ويلتئم الجرح: 3-6 أسابيع.	أم بعد الولادة تسأل متى ترجع للجماع. وش النصيحة؟
+16712	D
+16717	D
+16727	M1	B	0	At 36 weeks, a woman has a respiratory rate of 24 and sometimes feels short of breath. What is the best response?	"You have developed asthma.";;"This can be normal in the last trimester.";;"You have pneumonia.";;"You need surgery."	The uterus pushes up the diaphragm; severe or sudden breathlessness would need evaluation.	ضيق نفس خفيف بآخر الحمل طبيعي.	حامل 36 أسبوع تنفسها 24 وتحس بضيق أحيانا. وش أفضل رد؟
+16730	D
+16731	D
+16735	M1	D	0	After a vacuum birth, a mother soaks two pads with blood within hours. Which nursing diagnosis is most appropriate?	-	Losing blood from a relaxed uterus lowers circulating volume and can lead to shock.	نزيف من ارتخاء الرحم: نقص سوائل.	أم بعد ولادة بالشفط امتلت فوطتين دم خلال ساعات. وش أنسب تشخيص تمريضي؟
+16736	D
+16737	D
+16739	M1	A	0	Which intervention best prevents thrombophlebitis after a cesarean delivery?	-	Walking moves blood in the leg veins; clotting risk is high after birth and surgery.	بعد القيصرية: مشي مبكر.	أي تدخل يمنع جلطات الساق بعد القيصرية؟
+16741	D
+16751	D
+16752	D
+16753	M1	C	0	What type of immunity does a baby receive from breast milk?	Natural active;;Artificial active;;Natural passive;;Artificial passive	Ready-made antibodies (IgA) pass from mother to baby, giving temporary protection.	الرضاعة: مناعة طبيعية سلبية.	أي نوع مناعة ياخذ الطفل من حليب الأم؟
+16758	M1	B	0	A woman at 24 weeks has had spotting for 3 days and fears she needs curettage because of 3 past abortions. What should the nurse do?	Send her home;;Observe and arrange further assessment;;Prepare for immediate curettage;;Tell her not to worry	Ultrasound and fetal heart check find the cause; support is important given her history.	نزيف خفيف: مراقبة وفحوصات.	حامل 24 أسبوع عندها نقط دم وخايفة من التنظيف. وش تسوي الممرضة؟
+16760	M1	B	0	-	-	The fundus, lochia and vital signs are checked every 15 minutes in the first hour or two.	المرحلة الرابعة: ارتخاء الرحم والنزيف.	أي مضاعفة نراقبها أكثر بالمرحلة الرابعة من الولادة؟
+16761	D
+16762	D
+16776	X
+16780	D
+16783	M0	A	0	How are uterine fibroids without symptoms managed?	-	They are benign, often shrink after menopause, and are followed with checkups.	ألياف بدون أعراض: متابعة.	كيف نتعامل مع ألياف الرحم بدون أعراض؟
+16787	A3	A	0	Using the BATHE technique, which question suits a client who recently lost a friend in an accident?	"How are you handling it?";;"Why did it happen?";;"Do you smoke?";;"Can you forget about it?"	BATHE: Background, Affect, Trouble, Handling, Empathy.	تقنية BATHE: كيف تتعامل مع الموضوع؟	باستخدام BATHE، أي سؤال يناسب مريض فقد صديقه بحادث؟
+16788	D
