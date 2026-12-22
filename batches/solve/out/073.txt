@@ -1,0 +1,40 @@
+10916	A2	B	0	-	-	Immune overactivity speeds skin cell growth, forming thick silvery plaques. It is not contagious.	الصدفية: مناعية مزمنة بقشور.	وش أفضل وصف للصدفية؟
+10924	D
+10925	A2	A	0	A patient with heart failure suddenly develops edema. Which lung sound is expected?	Rales (crackles);;Rhonchi;;Stridor;;Pleural rub	Fluid backing up into the alveoli produces crackles.	فشل القلب: خراخر Crackles.	مريض فشل قلب صار عنده تورم فجأة. أي صوت رئة نسمع؟
+10928	A2	A	0	A patient with a blood pressure of 170/95 is taught about diet. Which food should be avoided?	Canned food;;Lean protein;;Vegetables;;Fruits	Canned food is high in sodium, which raises blood pressure.	الضغط: يبعد عن المعلبات (ملح).	مريض ضغطه 170/95. أي أكل يتجنبه؟
+10938	D
+10972	L2	B	0	Which of these is a structure standard?	Patients verbalize satisfaction with nursing care;;Duty rotation is done every four weeks for all staff;;All patients have their weight recorded;;Patients answer an evaluation form before discharge	Structure standards cover staffing, schedules, equipment and policies.	معيار البنية: توزيع الموظفين والجداول.	أي معيار يعتبر Structure standard؟
+10974	L2	C	0	Which of these is NOT a process standard?	Initial assessment is done within 24 hours of admission;;Informed consent is secured before invasive procedures;;Patients report 95% satisfaction before discharge;;Education is provided to patients and families	Patient satisfaction is an outcome standard; process standards describe how care is given.	رضا المريض = معيار نتيجة Outcome.	أي خيار مو من معايير العملية Process؟
+11019	L2	A	0	Which statement is the vision of a hospital?	The medical center will be a trendsetter in tertiary care in the next five years;;The staff believe in the unique nature of the human person;;All nurses shall undergo continuing competency training;;The center aims to provide patient-centered care	A vision describes what the organization wants to become in the future; beliefs are its philosophy.	الرؤية: وين نبي نصير بالمستقبل.	أي جملة تمثل رؤية المستشفى؟
+11026	F6	C	1	A nurse attends to a family's spiritual needs and validates the parents' feelings. What is this an example of?	-	Listening to and accepting beliefs and feelings when faith needs arise is spiritual support.	دعم الاحتياجات الروحية = Spiritual support.	ممرضة تراعي الاحتياجات الروحية للأهل وتتقبل مشاعرهم. وش يعتبر؟
+11029	F5	D	0	Which assessment technique is used to detect rebound tenderness?	Inspection;;Percussion;;Auscultation;;Palpation	The nurse presses the abdomen slowly and releases quickly; pain on release is rebound tenderness.	ألم الارتداد: بالجس Palpation.	أي طريقة فحص نكشف فيها ألم الارتداد؟
+11032	A0	B	0	A patient has recurrent urinary tract infection caused by E. coli. In the epidemiologic triad, E. coli is the:	Host;;Agent;;Environment;;Vector	The agent is the organism that causes disease; the patient is the host.	البكتيريا = Agent والمريض = Host.	التهاب بول من بكتيريا E. coli. وش تمثل البكتيريا بالمثلث الوبائي؟
+11035	A2	B	0	Which statement about HIV is correct?	Having HIV automatically means having AIDS;;Having HIV does not necessarily mean having AIDS;;HIV and AIDS are identical;;HIV is not transmissible	AIDS is the late stage of HIV (CD4 below 200 or an opportunistic infection), and treatment can prevent it.	مو كل HIV إيدز.	أي جملة صحيحة عن HIV؟
+11036	A2	A	0	Which statement is correct about caring for a patient with SLE?	Hypertension should be anticipated;;Hypertension is never seen;;Sun exposure is encouraged;;The kidneys are not affected	Lupus nephritis is common and leads to hypertension, so blood pressure is monitored.	الذئبة تأثر على الكلى: نراقب الضغط.	أي جملة صحيحة عن رعاية مريض الذئبة؟
+11038	D
+11040	D
+11041	D
+11049	M3	D	0	How is rotavirus primarily transmitted?	Airborne droplets;;Blood contact;;Mosquito bites;;Fecal-oral route	The virus is shed in stool and spreads through contaminated hands, food and surfaces.	الروتا: من البراز للفم.	كيف ينتقل فيروس الروتا؟
+11050	X
+11053	D
+11060	F7	B	1	Which safety intervention helps most for a patient at risk of falling out of bed?	Keep a table across the room;;Set a bed alarm;;Turn off all lights;;Keep the bed in the high position	A bed alarm warns staff when the patient tries to get up. The bed is also kept low with the call bell in reach.	خطر السقوط من السرير: جرس إنذار السرير.	أي إجراء سلامة يساعد مريض معرض للسقوط من السرير؟
+11065	F3	B	0	A school program on treating hypoglycemia should teach giving which of these first?	-	Simple sugars such as juice raise blood glucose quickly.	هبوط السكر: سكر سريع مثل العصير.	برنامج مدرسي عن هبوط السكر. وش ينعطى أول؟
+11070	F7	B	0	-	-	Chest pain may be a heart attack and is potentially life-threatening.	ألم الصدر له الأولوية.	عدة مرضى ينتظرون. مين نشوف أول؟
+11079	A2	A	0	What commonly triggers a sickle cell vaso-occlusive crisis?	Infection or dehydration;;High-protein diet;;Good hydration;;Folic acid	Infection and dehydration promote sickling, which blocks small vessels.	نوبة المنجلية: التهاب أو جفاف.	وش يهيج نوبة الأنيميا المنجلية؟
+11085	F2	D	0	Which of these is a sign of malnutrition?	-	Protein and vitamin deficiency causes edema, slow healing and hair loss.	سوء التغذية: كل ما ذكر.	أي من هذي علامات سوء التغذية؟
+11086	A2	D	0	Which is a sign of meningitis?	Babinski sign;;Chvostek's sign;;Trousseau's sign;;Kernig's sign	Pain on extending the knee with the hip flexed (Kernig's) shows meningeal irritation.	كيرنيج = التهاب السحايا.	أي علامة تدل على التهاب السحايا؟
+11088	A4	A	0	-	-	Inflamed peritoneum causes pain, guarding, rebound tenderness and fever.	التهاب الصفاق: ألم وتصلب وحرارة.	وش أعراض التهاب الصفاق؟
+11090	X
+11093	X
+11094	A2	B	0	A client's sodium level is 126 mEq/L. How should this be classified?	Hypertonic dehydration;;Moderate hypotonic hyponatremia;;Isotonic dehydration;;Hypernatremia	Sodium of 125–129 mEq/L is moderate hyponatremia, usually from dilution (hypotonic).	صوديوم 126: نقص متوسط Hypotonic.	صوديوم المريض 126. كيف نصنفه؟
+11095	D
+11098	D
+11099	X
+11102	A4	C	0	A stoma has dark purple skin. What is the first nursing action?	-	Purple color means poor blood supply (ischemia), which needs urgent medical review.	ستوما بنفسجية: نبلغ الطبيب فورا.	ستوما لونها بنفسجي غامق. وش أول إجراء؟
+11105	D
+11107	L3	A	0	Researchers follow a high-salt group and a low-salt group to compare the risk of hypertension. Which study design is this?	-	Groups are defined by exposure and followed for the outcome; nothing is randomly assigned.	مجموعتين حسب التعرض ومتابعة = Cohort.	باحثين يتابعون مجموعة ملح عالي ومجموعة ملح قليل لمعرفة خطر الضغط. وش نوع الدراسة؟
+11113	D
+11127	A2	B	1	A patient has a new onset of fever, dry cough and fatigue. What is the most likely cause?	Tuberculosis;;Coronavirus infection;;Pertussis;;Bronchiolitis	Acute fever, cough and fatigue fit a coronavirus infection; TB develops over weeks with night sweats and weight loss.	حرارة وكحة وتعب حديثة: كورونا.	مريض عنده حرارة وكحة وتعب من فترة قصيرة. وش السبب الأرجح؟
+11133	L1	B	0	A nurse refuses to care for a patient. What should the supervisor do first?	Give the care herself;;Ask the nurse about the reason;;Ask other staff about the problem;;Suspend the nurse	Hearing the nurse's reason directly is the first step in resolving the issue fairly.	نسأل الممرضة نفسها عن السبب.	ممرضة رفضت ترعى مريض. وش تسوي المشرفة أول؟
+11139	A2	B	0	What should a patient with thalassemia avoid unless prescribed?	Rest;;Iron supplements;;Prescribed transfusions;;Folic acid	Repeated transfusions already cause iron overload, so extra iron is harmful.	الثلاسيميا: ممنوع حبوب الحديد.	وش يتجنب مريض الثلاسيميا؟
+11150	D

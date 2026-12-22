@@ -1,0 +1,40 @@
+10758	F6	B	0	A patient's wife asks for care that respects Saudi culture. What should the nurse know about this culture?	People use folk remedies only;;Families have strong, close ties;;Families are rarely involved in care;;Patients prefer to be alone	Family bonds are strong and relatives often share in care and decisions, so they are included with the patient's agreement.	الثقافة السعودية: ترابط أسري قوي.	زوجة المريض تبي رعاية تراعي الثقافة السعودية. وش لازم تعرف الممرضة؟
+10764	D
+10767	A2	B	1	Which serious infection is a well-known complication of nephrotic syndrome?	Hepatitis;;Peritonitis;;Meningitis;;Otitis media	Loss of immunoglobulins in urine plus ascites raises the risk of spontaneous bacterial peritonitis.	المتلازمة الكلوية: خطر التهاب الصفاق.	أي عدوى خطيرة معروفة كمضاعفة للمتلازمة الكلوية؟
+10773	D
+10785	F5	C	0	What is the most reliable indicator of a patient's pain?	Facial expression;;Restlessness;;The patient's own report, such as "7 out of 10";;Increased heart rate	Pain is subjective, so self-report is the most reliable measure.	الألم: كلام المريض هو الأصدق.	وش أصدق مؤشر على ألم المريض؟
+10786	D
+10787	D
+10790	A2	A	0	A patient in the ER has had vomiting and diarrhea three times. Which IV fluid is appropriate?	0.9% normal saline;;Dextrose 5%;;Half normal saline;;Albumin	Isotonic saline replaces the lost water and sodium.	ترجيع وإسهال: محلول ملحي 0.9%.	مريض بالطوارئ عنده ترجيع وإسهال. أي محلول مناسب؟
+10794	D
+10797	D
+10804	F2	C	1	A postoperative patient was planned to mobilize at 9 but only managed at 12. What should the nurse do?	Delay the discharge;;Discharge and write "goal met" without review;;Collaborate with the therapist to review the goal and plan;;Cancel mobilization	When a goal is not met on time, the plan is re-evaluated with the team. Some collections count the goal as met.	الهدف تأخر: نراجع الخطة مع الفريق.	مريض بعد عملية كان المفروض يتحرك الساعة 9 وتحرك 12. وش تسوي الممرضة؟
+10805	D
+10806	F4	A	0	A nurse finds that an IV infusion finished much earlier than ordered. What is the correct action?	-	Rapid infusion can cause fluid overload, so the patient is assessed first and the physician informed.	المحلول خلص بسرعة: نقيس العلامات ونبلغ الطبيب.	المحلول الوريدي خلص قبل وقته. وش التصرف الصحيح؟
+10807	A4	B	0	A patient has right lower quadrant pain, nausea and fever. What is the most likely diagnosis?	-	RLQ pain with nausea and low fever is the classic picture of appendicitis.	ألم أسفل يمين + غثيان + حرارة = زايدة.	مريض عنده ألم أسفل يمين البطن وغثيان وحرارة. وش التشخيص؟
+10810	D
+10811	X
+10812	D
+10815	D
+10817	F4	B	0	A patient reports coldness and swelling at the IV site. What does this indicate?	-	Fluid leaking into the tissue makes the site cool, pale and swollen; phlebitis is warm and red.	بارد ومتورم = تسرب. حار وأحمر = التهاب وريد.	مريض يشتكي برودة وتورم مكان الكانيولا. وش يدل؟
+10818	F1	C	0	A patient says, "I got sick when my wife wanted a divorce." What is the nurse's best reply?	"Why are you sad?";;"It's okay, anyone can divorce.";;"How did you feel when that happened?";;"Let's talk about something else."	An open question about feelings encourages him to talk without judgment.	سؤال مفتوح عن مشاعره.	مريض قال: تعبت لما زوجتي طلبت الطلاق. وش أفضل رد؟
+10820	F7	B	0	A patient sometimes uses a wheelchair with assistance. What is the highest risk?	-	Transfers in and out of the chair with limited mobility make falls the main risk.	كرسي متحرك أحيانا: خطر السقوط.	مريض يستخدم كرسي متحرك أحيانا بمساعدة. وش أعلى خطر؟
+10824	F2	A	0	Where should tooth brushing and bathing be documented?	-	Routine hygiene is recorded on the ADL (daily care) flow sheet.	النظافة اليومية: ورقة ADLs.	وين نوثق تفريش الأسنان والاستحمام؟
+10830	D
+10831	F4	C	0	Why should TPN be stopped gradually?	To prevent hypernatremia;;To prevent infection;;To prevent hypoglycemia;;To prevent hyperglycemia	The body keeps producing high insulin, so sudden loss of the glucose supply causes hypoglycemia.	وقف TPN فجأة = هبوط سكر.	ليش نوقف التغذية الوريدية TPN بالتدريج؟
+10832	X
+10834	D
+10835	A4	C	0	What is the expected appearance of a new, healthy stoma?	Pale and dry;;Dry dark red;;Moist red;;Purple	A healthy stoma is red and moist; purple or black means poor blood supply.	الستوما السليمة: حمراء ورطبة.	كيف يكون شكل الستوما الجديدة السليمة؟
+10838	D
+10843	A2	A	0	-	-	These are signs of hepatic encephalopathy, caused by ammonia that the liver cannot clear.	تليف + تشوش + رجفة = نقيس الأمونيا.	مريض تليف عنده تشوش ورجفة اليدين. أي تحليل نطلب؟
+10847	D
+10856	D
+10864	F4	A	0	A patient on a potassium infusion feels burning at the IV site. What should the nurse do first?	Stop the infusion;;Document the finding;;Apply a warm pack and continue;;Increase the rate	Potassium irritates and can damage tissue if it leaks, so the infusion is stopped and the site assessed.	بوتاسيوم وحرقان: نوقف المحلول.	مريض على بوتاسيوم وريدي يحس بحرقان. وش أول شي؟
+10866	A2	A	0	Which complication should be suspected in a patient with rheumatic fever?	Heart valve disease;;Diabetes;;Liver cirrhosis;;Asthma	Rheumatic fever can scar the heart valves, especially the mitral valve.	الحمى الروماتيزمية: تأثر صمامات القلب.	أي مضاعفة نشتبه فيها مع الحمى الروماتيزمية؟
+10867	D
+10874	A2	A	0	A patient with terminal cancer wants to focus on daily activities, not the disease. What should the nurse do?	Support a focus on daily activities;;Keep discussing the disease;;Provide disease education only;;Avoid the patient	Palliative care follows the patient's own goals and supports quality of life.	نحترم رغبته ونركز على يومه.	مريض سرطان متقدم يبي يركز على يومه مو على المرض. وش تسوي الممرضة؟
+10875	A2	B	0	A patient with thalassemia is stable after a transfusion. What is the next nursing action?	Do nothing;;Record vital signs and any signs of reaction;;Give iron tablets;;Discharge immediately	Vital signs after transfusion are compared with baseline because reactions can be delayed.	بعد نقل الدم: نوثق العلامات الحيوية وأي تفاعل.	مريض ثلاسيميا مستقر بعد نقل الدم. وش الإجراء الجاي؟
+10891	M2	A	0	When does physiological jaundice typically peak in a full-term newborn?	Around 3–4 days of life;;In the first 12 hours;;At 10 weeks;;At 3 months	It appears after 24 hours and peaks around days 3–4 as immature liver enzymes catch up.	الصفار الفسيولوجي: ذروته اليوم 3-4.	متى يوصل الصفار الفسيولوجي ذروته عند المولود؟
+10895	A2	B	0	-	-	Bending the neck makes the hips and knees flex when the meninges are inflamed.	برودزنسكي = التهاب السحايا.	علامة برودزنسكي الإيجابية تدل على وش؟
+10902	F2	B	0	-	-	Skin over bone is squeezed against the bed, which cuts off its blood supply.	قرح الفراش: على البروزات العظمية.	وين تظهر قرح الفراش غالبا؟
+10910	F6	B	0	What is the priority action when a patient decides to leave against medical advice (AMA)?	Obtain implied consent;;Inform the physician and document the refusal;;Ask the family to force the patient to stay;;Discharge without documentation	The physician explains the risks, and the refusal is documented; a competent patient cannot be forced to stay.	خروج ضد النصيحة: نبلغ الطبيب ونوثق.	مريض قرر يطلع ضد النصيحة الطبية. وش الأولوية؟
