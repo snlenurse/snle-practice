@@ -1,0 +1,40 @@
+20689	D
+20700	M4	B	0	What is the priority nursing care for a child with a rib fracture and stable breathing?	-	Pain makes breathing shallow and leads to atelectasis; breathing is watched for pneumothorax.	كسر ضلع: مسكن ومراقبة التنفس.	طفل عنده كسر ضلع وتنفسه مستقر. وش الأولوية؟
+20704	X
+20705	M4	C	0	What is the purpose of a myringoplasty?	Remove earwax;;Insert a hearing aid;;Repair a hole in the eardrum;;Remove the tonsils	A graft closes the perforation, which improves hearing and prevents infection.	Myringoplasty: ترقيع الطبلة.	وش هدف عملية myringoplasty؟
+20709	X
+20724	X
+20725	X
+20730	X
+20733	X
+20734	M4	B	0	A child with a leg cast has no pulse below the cast. What should the nurse do first?	-	No pulse means that the limb has no blood supply; the cast must be split within minutes to save it.	ما فيه نبض تحت الجبس: نبلغ فورا.	طفل عليه جبس وما فيه نبض تحته. وش أول إجراء؟
+20735	D
+20736	D
+20740	X
+20761	D
+20764	D
+20793	D
+20799	M4	B	0	How is feeding managed after pyloromyotomy?	-	Feeds restart within hours in small amounts and increase slowly; some early vomiting is expected.	بعد عملية البواب: رضعات صغيرة بالتدريج.	كيف نرجع الرضاعة بعد عملية تضيق البواب؟
+20800	D
+20801	D
+20803	M4	B	0	What is the most important topic when teaching the mother of an infant with a cleft palate?	-	Good weight gain is needed for growth and for safe surgery, so feeding comes first.	حنك مشقوق: طريقة الرضاعة.	وش أهم موضوع نعلمه لأم رضيع الحنك المشقوق؟
+20806	X
+20807	X
+20809	M4	B	0	Why is hypospadias best repaired before 3 years of age?	-	Early repair, usually at 6–18 months, comes before body awareness and toilet training.	إصلاح مبكر: لصحته النفسية.	ليش نصلح الإحليل التحتي قبل عمر 3 سنوات؟
+20810	M4	A	0	A child's gastrostomy tube comes out at home. What should the mother do?	-	The opening can close within hours, so a clean dressing is placed and care is sought quickly.	أنبوب المعدة طلع: للمستشفى بسرعة.	أنبوب gastrostomy طلع بالبيت. وش تسوي الأم؟
+20812	D
+20817	X
+20818	D
+20825	D
+20831	D
+20836	M4	A	0	A child has a sac on the back with little or no neurological deficit. What is this?	-	The sac holds only meninges and CSF; in myelomeningocele it also holds the spinal cord.	كيس بدون ضعف عصبي = Meningocele.	طفل عنده كيس بالظهر وبدون ضعف عصبي. وش هذا؟
+20837	D
+20843	D
+20844	D
+20858	X
+20868	D
+20873	M4	A	0	What should parents be told after hypospadias repair?	-	Rough play and straddle toys can damage the repair and the catheter.	بعد الإحليل: بدون لعب عنيف أسبوعين.	وش ننصح الأهل بعد عملية الإحليل التحتي؟
+20882	D
+20899	M4	B	0	An infant who is NPO after tracheoesophageal fistula repair becomes dehydrated. What is the priority?	-	The mouth cannot be used while the repair heals, so fluid goes through a vein.	صايم وجاف: سوائل وريدية.	رضيع صايم بعد عملية الناسور وصار جاف. وش الأولوية؟
+20901	D
+20920	D

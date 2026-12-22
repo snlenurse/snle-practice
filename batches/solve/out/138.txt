@@ -1,0 +1,40 @@
+21047	D
+21048	D
+21051	D
+21054	D
+21055	D
+21056	D
+21058	X
+21071	D
+21075	D
+21079	D
+21080	D
+21083	D
+21093	F3	B	0	What activity advice is given to the family of a child with a ventriculoperitoneal shunt?	Keep the child in bed;;Avoid contact sports that can injure the head or shunt;;Isolate the child from others;;No school attendance	Most normal activities are allowed, while blows to the head or abdomen can damage the tubing.	الشنت: يبعد عن الرياضات العنيفة.	وش ننصح أهل طفل عنده شنت عن النشاط؟
+21094	D
+21098	D
+21102	D
+21106	F4	A	0	Which medication reduces brain swelling around a tumor or after craniotomy?	Dexamethasone;;Ceftriaxone;;Paracetamol;;Digoxin	This steroid crosses into the brain and reduces edema around tumors.	تورم الدماغ حول الورم: ديكساميثازون.	أي دواء يقلل تورم الدماغ بعد جراحته؟
+21108	M4	B	0	What is the definitive treatment for pyloric stenosis?	Antibiotics;;Pyloromyotomy after rehydration;;Laxatives;;Barium enema	Fluids and electrolytes are corrected first, then the thick muscle is cut.	تضيق البواب: تعويض سوائل ثم عملية.	وش العلاج النهائي لتضيق البواب؟
+21111	D
+21115	D
+21117	F0	A	0	Which hormones are mainly responsible for female and male sexual characteristics?	Estrogen and testosterone;;Insulin and glucagon;;Cortisol and aldosterone;;T3 and T4	Estrogen comes from the ovaries and testosterone from the testes.	الأنثى إستروجين والذكر تستوستيرون.	أي هرمونات مسؤولة عن الصفات الجنسية؟
+21119	D
+21120	D
+21122	D
+21124	X
+21125	D
+21127	D
+21134	D
+21137	X
+21138	X
+21139	D
+21140	D
+21141	D
+21144	M4	C	0	Which measure after surgery best prevents complications in a stable child?	Strict bed rest for a week;;Fluid restriction;;Early mobilization;;Long-term antibiotics	Moving early prevents pneumonia, clots and constipation.	بعد العملية: حركة مبكرة.	أي إجراء يمنع المضاعفات بعد عملية طفل مستقر؟
+21145	D
+21150	D
+21152	M4	B	0	What is the priority after cleft lip and palate surgery?	Encourage crying;;Keep the airway clear by positioning on the side;;Give fluids immediately;;Use an oral thermometer	Secretions drain out in this position; nothing hard is placed in the mouth.	بعد العملية: مجرى الهواء وعلى الجنب.	وش الأولوية بعد عملية الشفة والحنك؟
+21153	D
+21155	D
+21157	D

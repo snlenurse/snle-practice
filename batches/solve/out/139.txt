@@ -1,0 +1,40 @@
+21161	D
+21162	D
+21164	D
+21168	D
+21170	D
+21172	D
+21175	D
+21183	D
+21188	D
+21193	F3	C	0	Which instruction should parents receive about their infant's colostomy care?	-	Tight diapers press on the stoma; the pouch is emptied when one-third full and powder or wipes are avoided.	كولوستومي الرضيع: بدون حفاظ ضاغط.	أي تعليمات نعطيها لأهل رضيع عنده كولوستومي؟
+21195	X
+21196	D
+21202	M2	A	0	Which hip test uses adduction with gentle backward pressure?	Barlow maneuver;;Ortolani maneuver;;Trendelenburg sign;;Babinski sign	Barlow pushes an unstable hip out of its socket; Ortolani uses abduction to return it.	بارلو: تقريب وضغط لورا.	أي فحص للورك يستخدم التقريب مع ضغط لورا؟
+21203	D
+21206	M4	B	0	A child in traction has an order to maintain constant traction. What does this mean?	-	Weights must hang freely, off the floor and bed, to keep the bone aligned.	الشد: الأوزان معلقة طول الوقت.	طفل على شد وأوردر بشد مستمر. وش يعني؟
+21213	D
+21225	D
+21232	D
+21242	L0	B	0	What is the main clinical advantage of an electronic health record over paper charts?	-	Clear entries and quick access help safe decisions, but nurses still assess and communicate directly.	الملف الإلكتروني: وضوح وسرعة.	وش الميزة الأساسية للملف الإلكتروني على الورقي؟
+21248	D
+21261	L0	B	0	A staff nurse asks her preceptor to log in with the preceptor's password. What should the preceptor do?	-	Every entry is tied to the user who logged in, so passwords are never shared.	الرقم السري ما ينعطى لأحد.	ممرضة طلبت من مدربتها تدخل برقمها السري. وش تسوي المدربة؟
+21285	L0	A	1	A nurse reviews and follows a patient remotely through secure internet technology. What is this called?	Telehealth;;Social media;;Paper charting;;Primary nursing	Telehealth is giving health services at a distance; informatics is the broader field of managing health data.	رعاية عن بعد = Telehealth.	ممرضة تتابع مريض عن بعد عن طريق الإنترنت. وش يسمى؟
+21288	L0	D	0	What is one of the main benefits of telehealth?	Higher costs;;Lower quality;;Fewer specialists;;Better access to care for remote patients	Patients in distant areas can reach specialists without travel.	العلاج عن بعد: وصول أسهل.	وش من أهم فوائد الرعاية عن بعد؟
+21290	L0	C	0	Which field helps nurses turn patient data into useful information for care?	Housekeeping;;Marketing;;Nursing informatics;;Accounting	It joins nursing science with computer and information science.	المعلوماتية التمريضية.	أي مجال يساعد الممرضات يحولون البيانات لمعلومات مفيدة؟
+21298	D
+21303	L1	B	0	A head nurse wants to delegate a task to a senior nurse. What must she do first?	Ask for a signature;;Explain the task and the expected result clearly;;Leave a note;;Do nothing	Clear direction is one of the five rights of delegation.	التفويض: نشرح المهمة أول.	رئيسة تمريض تبي تفوض مهمة. وش تسوي أول؟
+21305	D
+21308	X
+21309	L1	B	0	What is the main limitation of the democratic leadership style?	-	Group discussion takes time, so a directive style is better in a crisis.	الديمقراطي ما يناسب الطوارئ.	وش عيب القيادة الديمقراطية؟
+21312	L1	B	0	A nurse from a medical floor is floated to a telemetry unit. Which patient should she receive?	Patient with acute MI on heparin infusion;;Stable patient with hypertension on oral furosemide;;Patient with new atrial fibrillation;;Patient with an unstable rhythm	Stable patients with familiar care are given to float nurses.	ممرضة float: أكثر مريض مستقر.	ممرضة باطنية راحت قسم telemetry. أي مريض نعطيها؟
+21313	L1	B	0	Which management function involves guiding and motivating staff to do the work?	-	Planning sets goals, organizing arranges resources, directing leads people and controlling checks results.	توجيه وتحفيز الموظفين = Directing.	أي وظيفة إدارية تعني توجيه الموظفين؟
+21317	D
+21321	L1	B	1	What should a nurse manager do first in a new hospital?	Present a new strategy immediately;;Introduce herself to the staff and learn about the unit;;Change the schedules;;Hire new staff	Building relationships and observing come before making changes; some sources advise about three months of assessment.	مديرة جديدة: تتعرف على الفريق أول.	وش تسوي مديرة تمريض جديدة أول شي؟
+21326	L1	C	0	Patient satisfaction is 60% and staff morale is low. What should the unit manager do first to bring about change?	-	Change starts with finding the causes and setting a plan with goals.	نحط خطة استراتيجية للمشكلة.	رضا المرضى 60% ومعنويات الفريق نازلة. وش أولوية المدير؟
+21329	L1	A	0	A new staff nurse wants to know the lines of communication and span of control. Which document shows this?	Organizational chart;;Policy;;Job description;;Procedure manual	The chart shows who reports to whom and how departments relate.	الهيكل التنظيمي يوضح المسؤولين.	ممرض جديد يبي يعرف خطوط التواصل ونطاق الإشراف. وين يلقاها؟
+21331	L1	C	0	A busy head nurse gives every staff member an average evaluation. Which rating error is this?	Halo effect;;Horn effect;;Central tendency;;Recency error	Rating everyone as average hides both strong and weak performance.	الكل متوسط = Central tendency.	رئيسة مشغولة أعطت الكل تقييم متوسط. أي خطأ تقييم؟
+21332	L1	B	0	Which statement shows the final stage of conflict management?	-	The last step checks whether the solution worked; defining the problem is the first.	آخر مرحلة: تقييم النتائج.	أي جملة تمثل آخر مرحلة من إدارة الخلاف؟
+21333	D
+21336	D
+21340	X

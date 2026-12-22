@@ -1,0 +1,40 @@
+20468	D
+20470	F6	C	0	A doctor wants to write a DNR order, but the competent patient insists on being resuscitated. What should the nurse do?	Follow the DNR anyway;;Stop all treatment;;Support the patient's wish and inform the team that he wants full resuscitation;;Ask him to leave the hospital	A competent patient's decision is respected, and further talk with the physician or ethics team is arranged.	المريض الواعي يبي إنعاش: نحترم قراره ونبلغ الفريق.	الطبيب يبي DNR والمريض الواعي مصر على الإنعاش. وش تسوي الممرضة؟
+20475	D
+20476	D
+20481	X
+20487	D
+20488	M4	D	0	Which position is most comfortable for a 10-year-old after an appendectomy?	-	It relaxes the abdominal muscles, reduces tension on the wound and helps breathing.	بعد الزايدة: شبه جالس.	أي وضعية أريح لطفل عمره 10 بعد الزايدة؟
+20489	D
+20490	D
+20491	D
+20492	D
+20495	X
+20497	X
+20506	D
+20515	D
+20516	M4	A	0	In which position is a child placed immediately after ventriculoperitoneal shunt placement?	-	Lying flat prevents fast CSF drainage, and the non-operative side avoids pressure on the shunt.	بعد الشنت: منسدح على الجهة السليمة.	بأي وضعية نحط الطفل بعد تركيب شنت الدماغ؟
+20536	D
+20539	M4	A	0	-	-	Intussusception is one part of the bowel sliding into the next, seen as a target sign on ultrasound.	أمعاء داخلة ببعض = انغلاف.	رضيع عنده ألم وترجيع والسونار يبين تداخل الأمعاء. وش التشخيص؟
+20545	F6	B	1	A 6-year-old needs urgent life-saving surgery after an accident, and the parents are absent. How is consent handled?	Wait for days until they arrive;;Try to reach the family by phone with a witness, without delaying life-saving surgery;;A nurse signs for the parents;;Cancel the surgery	Telephone consent with a witness is valid. If no one can be reached, physicians document the emergency and proceed.	طوارئ: موافقة بالهاتف مع شاهد وبدون تأخير.	طفل يحتاج عملية منقذة للحياة وأهله مو موجودين. وش نسوي بالموافقة؟
+20555	F2	A	0	A 9-year-old is in a full leg cast for a fractured femur. Which is an effect of immobility?	Venous stasis;;Increased metabolic rate;;Positive nitrogen balance;;Increased need for oxygen	Without muscle pumping, blood pools in the legs; metabolism slows and muscle protein is lost.	قلة الحركة: ركود الدم.	طفل عليه جبس كامل بالساق. أي تأثير لقلة الحركة؟
+20558	D
+20569	X
+20602	D
+20603	M4	B	0	After hypospadias repair, a mother sees yellow secretion at the tip of the penis. What should the nurse say?	-	A yellow film is healing tissue; foul smell, fever or swelling would suggest infection.	إفراز أصفر بعد العملية: جزء من الالتئام.	أم لاحظت إفراز أصفر بعد عملية الإحليل. وش نقول لها؟
+20604	D
+20609	D
+20613	M4	C	0	Which problem needs long-term follow-up after cleft palate repair?	-	The palate controls airflow for clear speech, so speech therapy is often needed.	بعد الحنك المشقوق: متابعة النطق.	أي مشكلة تحتاج متابعة بعد إصلاح الحنك المشقوق؟
+20617	D
+20624	D
+20625	M4	B	0	A child cries continuously after surgery. What is the nurse's priority?	-	Crying after surgery most often means pain, so it is scored and treated before other comfort measures.	بكاء بعد العملية: نقيّم الألم.	طفل يبكي باستمرار بعد العملية. وش الأولوية؟
+20627	D
+20630	X
+20637	M4	D	0	What should parents watch for at home after a child's tonsillectomy?	-	Frequent swallowing or fresh blood means bleeding, and uncontrolled pain stops the child from drinking.	بعد اللوز بالبيت: نزيف وبلع وألم.	وش يراقب الأهل بالبيت بعد عملية اللوز؟
+20639	D
+20644	D
+20652	D
+20670	D
+20671	D
+20676	M4	A	0	What are the typical signs of a congenital diaphragmatic hernia?	-	Abdominal organs in the chest press on the lungs soon after birth; the abdomen looks sunken.	فتق الحجاب: ضيق تنفس وزرقة.	وش علامات فتق الحجاب الحاجز الخلقي؟
+20683	D

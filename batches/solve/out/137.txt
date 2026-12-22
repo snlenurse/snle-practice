@@ -1,0 +1,40 @@
+20932	D
+20937	D
+20938	D
+20939	M4	B	0	A child's ventriculoperitoneal shunt is not working. Which sign shows rising intracranial pressure?	Good appetite;;Change in level of consciousness;;Low fever only;;Increased urine	Sleepiness, irritability or confusion appears early and must be reported at once.	الشنت معطل: تغير الوعي.	شنت الطفل ما يشتغل. أي علامة تدل على ارتفاع ضغط الدماغ؟
+20941	M4	B	0	How can a mother help relieve her child's pain after an appendectomy?	Keep the child walking without rest;;Give ordered analgesics and comfort measures;;Apply heat to the wound;;Withhold medication	Regular analgesia with rest, positioning and distraction works better than waiting for severe pain.	بعد الزايدة: مسكن وراحة.	كيف تساعد الأم طفلها على الألم بعد الزايدة؟
+20942	M4	C	1	After tonsillectomy, a child weighing 40 kg has pain of 7/10, stable vital signs and 40 mL of urine in 2 hours. What should the nurse report?	-	Expected output is about 0.5–1 mL/kg/hr, so 20 mL/hr is low and suggests poor intake or fluid loss. Pain is treated with ordered analgesia.	بول 20 مل بالساعة قليل: نبلغ.	طفل بعد اللوز وزنه 40 كيلو بوله 40 مل بساعتين. وش نبلغ عنه؟
+20943	D
+20944	X
+20947	X
+20949	D
+20950	D
+20951	D
+20952	M4	B	0	Which comfort measure is best for a child waiting for appendix surgery?	-	Most children choose to lie with knees bent, which relaxes the abdomen; heat is avoided.	الزايدة: نخليه يختار وضعيته.	أي إجراء يريح طفل ينتظر عملية الزايدة؟
+20953	M4	A	0	What should be assessed first after cleft palate repair?	-	Swelling and secretions can block the airway in the first hours.	بعد عملية الحنك: التنفس أول.	وش نقيّم أول بعد عملية الحنك المشقوق؟
+20956	D
+20957	D
+20958	D
+20959	M4	B	0	Why may an infant with pyloric stenosis have a nasogastric tube before surgery?	-	Emptying the stomach stops vomiting and lowers aspiration risk during anesthesia.	أنبوب المعدة: تفريغ.	ليش نحط أنبوب معدي لرضيع تضيق البواب قبل العملية؟
+20965	X
+20970	D
+20974	X
+20975	D
+20980	D
+20981	D
+20986	D
+20987	X
+20996	D
+20997	D
+21000	D
+21001	D
+21009	X
+21012	D
+21013	D
+21016	M4	C	0	Which behavior is typical of an infant with intussusception?	Constant quiet sleep;;Good feeding;;Sudden loud crying with knees drawn to the chest;;Slow painless vomiting over weeks	The pain comes in waves as the bowel contracts, with calm periods between.	بكاء مفاجئ ويسحب ركبه = انغلاف.	أي تصرف مميز لرضيع عنده انغلاف أمعاء؟
+21017	X
+21021	D
+21032	D
+21034	M4	D	0	Which finding shows that intussusception has been relieved?	Increased crying;;Jelly-like stool;;No bowel sounds;;Passage of normal brown stool	Normal stool means the bowel is open again; the child is watched for recurrence.	براز بني طبيعي = رجعت الأمعاء.	أي علامة تدل إن انغلاف الأمعاء انحل؟
+21035	D
+21038	M4	B	0	A child is in an abduction cast after hip surgery. Which assessment is most important?	-	A tight cast can compress nerves and vessels in the legs.	جبس الحوض: دورة دموية وحركة وإحساس الرجلين.	طفل عليه جبس بعد عملية الحوض. أي تقييم أهم؟
