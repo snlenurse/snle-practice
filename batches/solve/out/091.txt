@@ -1,0 +1,40 @@
+13557	F6	B	0	A patient asks the nurse for details about the planned surgery. What should the nurse do?	Give the full explanation herself;;Refer the patient to the surgeon;;Ask the family to explain;;Refuse to answer	The surgeon is responsible for explaining the procedure, risks and alternatives; the nurse can reinforce it.	شرح العملية مسؤولية الجراح.	مريض يسأل الممرضة عن تفاصيل عمليته. وش تسوي؟
+13563	A2	B	1	Weeks after cardiac surgery, a patient develops fever with bone and joint pain. What is the most likely complication?	Cardiac tamponade;;Infective endocarditis;;Pulmonary embolism;;Pneumothorax	Endocarditis causes fever and joint pain weeks after surgery. Postcardiotomy syndrome can look similar, with chest pain and pericardial rub.	بعد أسابيع: حرارة وألم مفاصل = التهاب شغاف.	بعد عملية قلب بأسابيع جاه حرارة وألم عظام ومفاصل. أي مضاعفة؟
+13578	D
+13599	A1	D	0	A patient has multiple fractures. Which one is the most urgent?	-	An unstable cervical fracture can damage the spinal cord and stop breathing.	كسر الرقبة أخطر: الحبل الشوكي والتنفس.	مريض عنده كسور متعددة. أي كسر أكثر استعجال؟
+13600	X
+13603	A4	B	0	What drainage color is expected on the first day after abdominal surgery?	Clear;;Bloody (sanguineous);;Yellow-green;;Purulent	Drainage starts bloody, then becomes pink and finally clear yellow; pus indicates infection.	أول يوم: تصريف دموي.	وش لون التصريف المتوقع أول يوم بعد عملية البطن؟
+13604	A4	C	0	Which nursing intervention best prevents respiratory complications after abdominal surgery?	Encourage shallow breathing;;Keep the patient supine;;Encourage deep breathing and coughing;;Restrict fluids	Deep breaths and coughing expand the lungs and clear secretions.	نفس عميق وكحة تمنع مشاكل الرئة.	أي تدخل يمنع مضاعفات التنفس بعد عملية البطن؟
+13611	D
+13613	A4	C	1	A patient is being prepared for total hip replacement. Which action is a priority because of expected blood loss?	Ask the patient to void;;Remove jewelry;;Confirm that blood is typed and cross-matched;;Shave the leg	Hip replacement can cause heavy bleeding, so blood must be ready. The other steps are also part of the checklist.	مفصل الورك: نجهز الدم.	مريض بيسوي تبديل مفصل الورك. أي إجراء أولوية بسبب النزيف المتوقع؟
+13614	F7	C	0	-	-	Surgery must not start until the correct site is marked and verified by the surgeon and patient.	الموقع مو معلم: نوقف لين نتأكد.	مريض وصل العمليات وموقع الجراحة مو معلم. وش الأولوية؟
+13628	D
+13632	D
+13640	D
+13643	A2	C	0	-	-	A rectal mass may be cancer, so the diagnosis is confirmed before any treatment.	كتلة بالمستقيم: منظار وخزعة.	مريض عنده كتلة بالمستقيم. وش الأولوية؟
+13664	D
+13665	D
+13675	F6	B	0	A patient who signed a surgical consent is now confused and thinks he is in a hotel. What is the best action?	-	New confusion questions his capacity and may signal a medical problem, so the physician must reassess.	مشوش: نوقف ونبلغ الطبيب.	مريض وقع على العملية ثم صار مشوش ويحسب نفسه بفندق. وش أفضل تصرف؟
+13678	F6	B	0	A patient signed consent for exploratory surgery and says that her gallbladder might also be removed. What should the nurse do?	Ignore it;;Verify with the surgeon and make sure the consent covers it;;Let the surgery proceed;;Call the legal department	Consent must list every planned procedure.	الموافقة لازم تشمل كل إجراء.	مريضة وقعت على عملية استكشافية وتقول ممكن يشيلون المرارة. وش دور الممرضة؟
+13685	X
+13703	A4	B	0	What is the main benefit of a pneumatic compression device after surgery?	-	It squeezes the legs to keep venous blood moving and prevents clots.	جهاز ضغط الساقين: يمنع الجلطات.	وش فائدة جهاز الضغط الهوائي بعد العملية؟
+13704	D
+13705	M1	A	0	What should the nurse check first after epidural anesthesia is given?	-	Epidurals dilate vessels and can quickly drop the mother's blood pressure, which reduces blood flow to the fetus.	بعد الإبيدورال: الضغط أول.	بعد تخدير الإبيدورال، وش نقيس أول؟
+13708	X
+13711	D
+13720	A4	C	1	Which is a possible complication of a tracheostomy?	ARDS;;Headache;;Laryngeal nerve damage;;Hearing loss	The recurrent laryngeal nerve lies beside the trachea and can be injured. Bleeding, infection and tube blockage are more common.	التراك: ممكن يتضرر عصب الحنجرة.	أي مضاعفة ممكنة لفتحة القصبة الهوائية؟
+13725	A4	C	0	A chest tube is accidentally disconnected and fluid is leaking on the floor. What is the priority action?	Give pain medication;;Reconnect the contaminated system;;Connect the tube to a new sterile drainage system;;Document only	A sterile system prevents infection; meanwhile, the tube end can be placed in sterile water.	انفصل الأنبوب: جهاز تصريف جديد معقم.	أنبوب الصدر انفصل والسائل ينزل بالأرض. وش الأولوية؟
+13729	X
+13730	A4	C	0	A chest tube is pulled out of the patient's chest. What should the nurse do?	Push the tube back in;;Insert a new tube;;Cover the site with a sterile dressing and notify the physician;;Do nothing	Covering the site (taped on three sides) stops air from being sucked in; only a physician reinserts it.	طلع الأنبوب: نغطي المكان ونبلغ.	أنبوب الصدر طلع من مكانه. وش تسوي الممرضة؟
+13756	D
+13772	D
+13773	D
+13780	F4	B	0	Why might a postoperative patient be advised to eat vitamin K-rich foods?	-	Vitamin K helps the liver make clotting factors. Patients on warfarin should not change their intake suddenly.	فيتامين K يساعد التخثر.	ليش ننصح مريض بعد عملية بأكل غني بفيتامين K؟
+13790	D
+13803	A4	D	0	Where should the nurse avoid inserting an IV after a mastectomy?	The opposite forearm;;The opposite hand;;A soft elastic vein;;The arm on the affected side	Removed lymph nodes raise the risk of lymphedema and infection in that arm.	بعد استئصال الثدي: نبعد عن ذراع نفس الجهة.	وين نتجنب تركيب الكانيولا بعد استئصال الثدي؟
+13808	X
+13810	A4	B	0	Blood drains from a newly inserted chest tube. What does this indicate?	-	Blood in the pleural space is a hemothorax; more than 100 mL/hr should be reported.	دم من أنبوب الصدر = Hemothorax.	أنبوب صدر جديد ينزل منه دم. وش يدل؟
+13812	X
+13819	A4	B	0	-	-	The prostate has a rich blood supply; bright red urine with clots needs urgent review.	بعد البروستات: نراقب النزيف.	بعد عملية البروستات، على وش نركز أكثر؟
+13828	D
+13835	D

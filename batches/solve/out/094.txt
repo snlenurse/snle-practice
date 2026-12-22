@@ -1,0 +1,40 @@
+14126	X
+14133	D
+14136	D
+14138	X
+14139	D
+14145	D
+14147	D
+14148	D
+14151	X
+14152	M0	C	0	A 30-year-old woman with previously regular periods has had none for 5 months. She diets strictly and exercises heavily. What is this condition?	Menopause;;Primary amenorrhea;;Secondary amenorrhea;;Menorrhagia	Secondary amenorrhea is absence of periods for 3 months or more after they were established. Pregnancy is excluded first.	انقطاع بعد انتظام = ثانوي.	امرأة عمرها 30 دورتها انقطعت 5 شهور مع رجيم ورياضة قوية. وش الحالة؟
+14155	D
+14159	X
+14163	D
+14166	D
+14167	M1	C	0	Which factor helps uterine involution after birth?	Full bladder;;Retained placental tissue;;Breastfeeding;;Prolonged labor	Suckling releases oxytocin, which contracts the uterus; the others delay involution.	الرضاعة ترجع الرحم لحجمه.	أي عامل يساعد رجوع الرحم لحجمه بعد الولادة؟
+14177	M0	B	1	A woman has recurrent genital warts. How often is a Pap smear usually advised for her?	Every month;;Once a year;;Every 10 years;;Never	HPV raises cervical cancer risk, so screening is closer than the routine 3 years. The exact interval depends on her results.	ثآليل تناسلية متكررة: مسحة كل سنة.	مريضة عندها ثآليل تناسلية متكررة. كل كم ننصحها بمسحة عنق الرحم؟
+14184	D
+14185	D
+14189	F4	B	0	How do combined oral contraceptives mainly work?	They kill sperm;;They suppress LH and FSH and prevent ovulation;;They block the fallopian tubes;;They increase cervical mucus flow	Estrogen and progestin signal the pituitary to lower LH and FSH, so no egg is released.	الحبوب المركبة: تمنع التبويض.	كيف تشتغل حبوب منع الحمل المركبة؟
+14191	M1	D	0	A woman at 20 weeks of pregnancy has increased leukorrhea without itching or odor. What is the cause?	Vaginal infection;;Expansion of the uterus;;Ruptured membranes;;Increased estrogen production	Estrogen increases blood flow and cervical mucus, giving normal thin white discharge.	إفرازات بيضاء بالحمل: من الإستروجين.	حامل 20 أسبوع عندها إفرازات بيضاء زايدة بدون حكة. وش السبب؟
+14192	M0	B	0	A woman with uterine fibroids and menorrhagia has blood tests. Which result should the nurse report?	Hematocrit 37%;;Hemoglobin 9 g/dL;;White blood cells 10,000/mm³;;Platelets 300,000/mm³	Heavy periods have caused anemia; normal Hb in women is 12–16 g/dL.	هيموجلوبين 9: أنيميا من النزيف.	مريضة ألياف رحم ودورة غزيرة. أي نتيجة تبلغ عنها الممرضة؟
+14193	M1	A	0	-	-	Naegele's rule: subtract 3 months and add 7 days, so January 15 becomes October 22.	ننقص 3 شهور ونزيد 7 أيام = 22 أكتوبر.	آخر دورة 15 يناير. متى موعد الولادة بقاعدة نيجل؟
+14194	M0	B	0	A 65-year-old postmenopausal woman has sudden vaginal bleeding. Which cause is most concerning?	-	Bleeding after menopause is endometrial cancer until proven otherwise, although atrophy is more common.	نزيف بعد سن اليأس: نستبعد سرطان الرحم.	امرأة عمرها 65 بعد سن اليأس جاها نزيف. أي سبب يقلق أكثر؟
+14195	M0	D	0	A nurse teaches a woman about side effects of oral contraceptives. Which statement shows that she needs more teaching?	"I may have nausea.";;"I may have headaches.";;"My weight may change.";;"The pills cause ovarian cancer."	Combined pills actually lower the risk of ovarian cancer.	الحبوب تقلل سرطان المبيض مو تسببه.	أي جملة تدل إن المرأة تحتاج تعليم أكثر عن حبوب المنع؟
+14196	M0	B	0	What should a woman do if she misses one combined oral contraceptive pill?	-	One missed pill is taken as soon as remembered, even if two are taken in one day; no backup is needed.	نسيت حبة: تاخذها فورا وتكمل عادي.	وش تسوي المرأة إذا نسيت حبة وحدة من حبوب المنع؟
+14198	D
+14199	M0	B	0	What is a common side effect of the progestogen-only pill?	-	Without estrogen, the uterine lining is less stable, causing spotting.	حبوب البروجستيرون: نزيف متقطع.	وش الأثر الجانبي الشائع لحبوب البروجستيرون فقط؟
+14200	M0	A	0	Which medication may reduce the effectiveness of a transdermal contraceptive patch?	Rifampin;;Paracetamol;;Vitamin C;;Loratadine	Rifampin and some antiseizure drugs speed hormone breakdown in the liver, so backup is needed.	ريفامبين يقلل مفعول اللصقة.	أي دواء يقلل فعالية لصقة منع الحمل؟
+14201	D
+14202	M1	B	0	Which discharge teaching is most important for a postpartum patient?	Resume heavy activity immediately;;Return if bright red lochia persists or increases;;Avoid all fluids;;Stop eating protein	Lochia rubra should fade by day 3–4; persistence suggests retained tissue or hemorrhage.	دم أحمر مستمر بعد الولادة: ترجع للمستشفى.	أي تعليم أهم لأم طالعة بعد الولادة؟
+14203	D
+14204	M0	D	0	Which problem should the nurse especially observe for after a vaginal hysterectomy?	-	The bladder is close to the surgical area, so retention and injury can occur.	بعد استئصال الرحم المهبلي: مشاكل المثانة.	أي مشكلة نراقبها خصوصا بعد استئصال الرحم عن طريق المهبل؟
+14206	D
+14207	M0	A	0	A young woman has a simple 3 cm ovarian cyst and no symptoms. What is the most appropriate plan?	Repeat the ultrasound after menstruation;;Immediate laparoscopic removal;;Hysterectomy;;Chemotherapy	Small functional cysts usually disappear within one to three cycles.	كيس 3 سم: نعيد السونار بعد الدورة.	شابة عندها كيس مبيض بسيط 3 سم بدون أعراض. وش أنسب خطة؟
+14208	M0	C	1	A woman with a history of blood clots wants long-term contraception. Which is most appropriate?	Combined oral contraceptives;;Combined vaginal ring;;Copper IUD;;Estrogen patch	A copper IUD contains no hormones, so it does not raise clot risk. If the disorder is bleeding, another method is chosen.	تجلطات: لولب نحاسي بدون هرمونات.	امرأة عندها تاريخ جلطات وتبي منع حمل طويل. وش الأنسب؟
+14209	M0	C	1	A healthy woman with irregular menstruation wants noninvasive contraception that also regulates her cycle. Which is the best option?	Copper IUD;;Tubal ligation;;Combined oral contraceptive pills;;Calendar method	Combined pills prevent pregnancy and make periods regular. Smoking, clots and hypertension must be excluded.	دورة غير منتظمة: الحبوب المركبة تنظمها.	امرأة سليمة دورتها غير منتظمة وتبي منع حمل بدون تدخل. وش أفضل خيار؟
+14210	M2	A	0	Which newborn finding shows that kangaroo (skin-to-skin) care would be useful?	Temperature 35.4°C;;Respirations 55/min;;Heart rate 150/min;;Good sucking	The temperature is low (normal is 36.5–37.5°C), and skin contact warms the baby; the others are normal.	حرارة منخفضة: حضن جلد لجلد.	أي علامة عند المولود تبين إن رعاية الكنغر تفيده؟
+14211	D
+14212	D
+14213	D

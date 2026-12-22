@@ -1,0 +1,39 @@
+14000	A4	C	1	How long is the traditional surgical hand scrub before the first case of the day?	1 minute;;2 minutes;;5 minutes;;15 minutes	The traditional first scrub is about 5 minutes. Many hospitals now accept 3–5 minutes according to the product and policy.	أول غسل جراحي: تقريبا 5 دقايق.	كم مدة الغسل الجراحي التقليدي قبل أول عملية؟
+14001	D
+14002	D
+14006	D
+14007	A4	A	0	After surgery, a drowsy patient answers his name correctly but not the place or time. What should the nurse do?	Document, reassess regularly and notify the surgeon if it worsens;;Call the code team;;Ignore the finding;;Give a sedative	Brief disorientation is common while anesthesia wears off, but it must improve with time.	تشوش بسيط بعد التخدير: نوثق ونعيد التقييم.	مريض بعد عملية يعرف اسمه بس ما يعرف المكان والوقت. وش نسوي؟
+14010	A4	D	0	A client is in skeletal traction of the lower leg. Which finding is normal?	Coolness and pallor below the fracture;;Redness and swelling around the pins;;Severe muscle spasms;;Slight serous drainage and crusting at the pin site	Clear drainage and crusts are expected; redness, swelling or pus suggests infection.	إفراز شفاف بسيط حول المسامير طبيعي.	مريض على شد هيكلي بالساق. أي ملاحظة طبيعية؟
+14016	L1	C	0	A morning nurse receives a surgical patient whose preoperative checklist was not done. What should she do?	Call the night nurse back;;Ask the doctor to do it;;Complete the checklist now;;Send the patient without it	The nurse now caring for the patient is responsible for completing it before surgery; the omission is reported later.	نكمل قائمة ما قبل العملية.	ممرضة الصباح استلمت مريض عملية بدون checklist. وش تسوي؟
+14019	A4	B	0	A weight-and-pulley system pulls through a pin placed in the bone to align a fracture. What is this called?	External fixation;;Skeletal traction;;Internal fixation;;Continuous passive motion	Skeletal traction pulls directly on the bone; skin traction pulls through tape or a boot.	شد بمسمار داخل العظم = Skeletal traction.	أوزان وبكرة تسحب العظم بمسمار. وش اسمها؟
+14020	D
+14022	D
+14024	X
+14029	F7	C	0	What is the surgical "time out"?	A break for the anesthetist;;A check that equipment is ready;;A pause to confirm the patient, procedure and site before incision;;The time the patient returns to the ward	The whole team stops together to prevent wrong-patient and wrong-site surgery.	Time out: نتأكد من المريض والعملية والموقع.	وش معنى Time out بالعمليات؟
+14037	X
+14041	X
+14042	X
+14043	X
+14044	A4	B	0	What is the definitive treatment for cataracts?	Antibiotic drops;;Surgical removal of the lens;;Steroid drops;;Eye exercises	The cloudy lens is replaced with an artificial one; no medicine clears it.	الموية البيضاء: عملية تبديل العدسة.	وش العلاج النهائي للموية البيضاء؟
+14045	X
+14046	A4	C	0	What is the definitive treatment for compartment syndrome?	Ice application;;Limb elevation above the heart;;Fasciotomy;;Tight bandaging	Fasciotomy releases the pressure before muscle and nerve die; ice and elevation reduce blood flow.	متلازمة الحيز: شق اللفافة.	وش العلاج النهائي لمتلازمة الحيز؟
+14047	A4	B	0	What is the priority intervention for a patient with a detached retina?	Antibiotics;;Limit movement and prepare for urgent surgery;;Encourage exercise;;Give dilating drops at home	Quick repair can save vision; flashes, floaters and a curtain over the eye are typical.	انفصال الشبكية: عملية عاجلة.	وش أولوية التدخل لانفصال الشبكية؟
+14049	X
+14050	X
+14053	A4	C	1	What is a patient benefit of one-day surgery?	Longer bed rest;;More laboratory tests;;Lower risk of hospital-acquired infection;;Less need for teaching	A shorter stay lowers infection risk. It also reduces cost.	عملية اليوم الواحد: عدوى أقل.	وش فائدة عمليات اليوم الواحد للمريض؟
+14056	A4	C	0	Which test must be reviewed before epidural anesthesia?	Thyroid function;;Blood glucose;;Coagulation studies and platelets;;Lipid profile	A clotting problem can cause an epidural hematoma that compresses the spinal cord.	قبل الإبيدورال: تحليل التخثر.	أي تحليل لازم نراجعه قبل الإبيدورال؟
+14057	D
+14058	D
+14059	D
+14060	D
+14062	D
+14065	F5	B	0	-	-	Bronchial sounds are loud and high-pitched over the trachea; hearing them over the lungs suggests consolidation.	أصوات Bronchial: فوق القصبة.	وين نسمع أصوات التنفس القصبية Bronchial أفضل؟
+14078	A4	C	0	-	-	PT and PTT show how well blood clots and predict bleeding.	التخثر قبل العملية: PT/PTT.	أي تحليل يقيّم التخثر قبل العملية؟
+14084	D
+14085	D
+14089	F7	A	0	Which patient should the nurse check first?	Patient with a potassium level of 7.5 mEq/L;;Patient with sickle cell disease and pain of 6;;Patient with cancer ready for discharge;;Patient waiting for a dressing change	Severe hyperkalemia can stop the heart at any moment.	بوتاسيوم 7.5: خطر توقف القلب.	أي مريض نشوفه أول؟
+14100	A4	B	0	-	-	Opioids and anesthetics depress the respiratory center; naloxone reverses opioids.	بطء تنفس بعد العملية: من المسكنات والتخدير.	ليش ممكن يقل معدل تنفس المريض بعد العملية؟
+14103	F3	B	0	A 15-year-old newly diagnosed with diabetes says she cannot give herself injections. What is the best nursing intervention?	Refer her to home care for every dose;;Teach her how to inject herself;;Tell her to come to the hospital daily;;Stop the insulin	Step-by-step teaching and practice build confidence and independence.	نعلمها تعطي نفسها الإبرة.	بنت عمرها 15 سكري جديد تقول ما تقدر تعطي نفسها الإبرة. وش أفضل تدخل؟
+14106	X
+14108	X
+14122	X

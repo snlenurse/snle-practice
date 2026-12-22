@@ -1,0 +1,40 @@
+13841	D
+13848	A0	A	1	A teenager has a fracture and a history of repeated unexplained fractures. What should the nurse do?	Refer for abuse assessment;;Only ask about sports;;Document and discharge;;Give pain medication and reassess later	Repeated unexplained injuries may indicate abuse and must be assessed. Bone disease is also considered.	كسور متكررة: تقييم احتمال عنف.	مراهق عنده كسر وتاريخ كسور متكررة بدون سبب واضح. وش تسوي الممرضة؟
+13863	M4	B	0	What should the nurse do before tetralogy of Fallot repair in a child?	Give oral feeding;;Keep the child NPO as ordered;;Give antibiotics only;;Encourage active play	An empty stomach prevents aspiration under anesthesia.	قبل العملية: صايم.	وش تسوي الممرضة قبل عملية إصلاح رباعية فالو؟
+13876	D
+13880	A4	A	0	A surgeon aspirates pus from around both tonsils. What is the diagnosis?	Bilateral tonsillar abscess;;Laryngitis;;Sinusitis;;Simple pharyngitis	Aspiration drains pus, which confirms an abscess.	سحب صديد من اللوز = خراج.	الجراح سحب صديد من اللوزتين. وش التشخيص؟
+13882	D
+13896	A1	D	0	What can even mild hypoxia cause after brain surgery?	Low blood pressure;;Better brain function;;Less cerebral edema;;Increased cerebral edema and intracranial pressure	Low oxygen dilates brain vessels and increases swelling.	نقص الأكسجين يزيد تورم الدماغ.	وش يسبب نقص الأكسجين البسيط بعد جراحة الدماغ؟
+13899	D
+13907	A4	B	0	Which instruction is given after prostate surgery?	Restrict fluids to 1000 mL;;Avoid lifting heavy things for 6 weeks;;Strain during bowel movements;;Drive long distances after 1 week	Lifting and straining can restart bleeding; fluids are encouraged.	بعد البروستات: بدون شيل ثقيل 6 أسابيع.	أي تعليمات نعطيها بعد عملية البروستات؟
+13908	D
+13913	D
+13915	D
+13918	D
+13919	A4	A	0	After a fall, a patient has one leg shorter than the other. What is the most likely diagnosis?	Hip fracture;;Muscle strain;;Ligament tear;;Ankle sprain	A fractured hip typically leaves the leg shortened and externally rotated.	رجل أقصر من الثانية = كسر ورك.	بعد سقوط، رجل المريض أقصر من الثانية. وش التشخيص الأرجح؟
+13920	D
+13923	A4	B	0	A client is 5 days post-gastrectomy and TPN is prescribed. What is the best explanation for TPN?	It is for clients at risk of aspiration;;It is for clients unable to take nutrition by the GI tract for a prolonged time;;It is routine after all major surgery;;It is only for the first 24 hours	TPN feeds through a central vein while the gut heals.	TPN: لما ما يقدر يتغذى عن طريق الجهاز الهضمي.	مريض بعد استئصال المعدة بـ5 أيام وانصرف له TPN. وش أفضل شرح؟
+13926	M4	A	0	Which surgical procedure is commonly done for recurrent otitis media with fluid?	Myringotomy with tube insertion;;Tonsillectomy;;Cochlear implant;;Stapedectomy	A small opening in the eardrum with a tube drains fluid and equalizes pressure.	التهاب أذن متكرر: أنابيب بالطبلة.	أي عملية تنعمل لالتهاب الأذن الوسطى المتكرر مع سوائل؟
+13934	D
+13935	A2	D	0	A patient has a sore throat, mouth lesions that do not heal, dysphagia and weight loss. What is the most likely diagnosis?	Tonsillitis;;Gastritis;;Common cold;;Oral cancer	A mouth ulcer lasting more than 2–3 weeks with weight loss suggests cancer.	تقرحات فم ما تشفى + نقص وزن = سرطان الفم.	مريض عنده تقرحات بالفم ما تشفى وصعوبة بلع ونقص وزن. وش التشخيص الأرجح؟
+13936	A4	A	0	A patient taking NSAIDs is scheduled for bariatric surgery. What instruction should be given?	Stop NSAIDs about 1 week before surgery;;Continue NSAIDs until the day of surgery;;Increase the NSAID dose;;Take NSAIDs with coffee	NSAIDs weaken platelets and cause ulcers, increasing bleeding.	نوقف NSAIDs قبل العملية بأسبوع.	مريض ياخذ NSAIDs وبيسوي عملية سمنة. وش ننصحه؟
+13938	A4	A	0	A patient suddenly develops respiratory distress after thyroidectomy. What is the first action?	Assess the airway and prepare the tracheostomy set;;Give pain medication;;Notify the surgeon and wait;;Lay the patient flat	A neck hematoma or laryngeal edema can block the airway, so a tracheostomy set is kept at the bedside.	ضيق تنفس بعد الدرقية: مجرى الهواء وجهاز التراك.	مريض بعد الدرقية جاه ضيق تنفس فجأة. وش أول إجراء؟
+13940	D
+13943	D
+13947	X
+13948	X
+13949	D
+13951	A4	A	0	A patient with a liver tumor is scheduled for cryosurgery. What does this mean?	Destroying the tumor by freezing;;Destroying the tumor by heat;;Removing the whole liver;;Giving radiation	Liquid nitrogen or argon gas freezes and kills the abnormal tissue.	Cryosurgery: تجميد الورم.	مريض ورم كبد بيسوي cryosurgery. وش معناها؟
+13953	D
+13959	A4	A	0	Pain felt in a limb that has been amputated is called:	Phantom pain;;Radiating pain;;Referred pain;;Visceral pain	The brain still receives signals from the cut nerves, and the pain is real.	ألم الطرف المبتور = Phantom.	وش يسمى الألم بالطرف المبتور؟
+13960	D
+13961	A4	C	0	Which complication is the nurse most concerned about when teaching a patient after cataract surgery?	-	Eye infection can cause permanent vision loss; pain, redness or worse vision is reported at once.	بعد الموية البيضاء: أخطر شي العدوى.	أي مضاعفة تهم الممرضة أكثر بعد عملية الموية البيضاء؟
+13962	A4	B	0	Which care is included after hemorrhoidectomy?	Avoid stool softeners;;Sitz baths 2–3 times daily;;Low-fluid intake;;Prolonged sitting	Warm sitz baths relieve pain, clean the area and promote healing.	بعد البواسير: مغاطس دافية.	أي عناية نسويها بعد عملية البواسير؟
+13964	D
+13970	A4	A	1	What commonly makes a patient feel cold just after surgery?	Cool operating room temperature and anesthesia;;Wound infection;;Hypoglycemia;;High metabolism	Anesthesia impairs temperature control and the room is cold, so warm blankets are used.	برودة غرفة العمليات والتخدير.	ليش المريض يحس بالبرد بعد العملية مباشرة؟
+13974	F7	B	0	What is the first preoperative safety priority for any patient?	-	Verifying identity ensures the right patient gets the right procedure.	قبل العملية: التأكد من الهوية.	وش أول أولوية سلامة قبل أي عملية؟
+13980	L1	D	0	A medical-surgical nurse with no orthopedic experience is floated to the orthopedic unit. Which client should be assigned to her?	A client with a femur cast and numb, discolored toes;;A client in balanced skeletal traction;;A client with fever one day after an above-knee amputation;;A client 2 days after hip replacement who needs blood glucose monitoring	Glucose monitoring is a familiar skill and this client is the most stable.	الممرضة الجديدة على القسم: أكثر مريض مستقر.	ممرضة باطنية راحت قسم العظام وما عندها خبرة فيه. أي مريض نعطيها؟
+13994	D
+13995	D
+13996	A4	B	1	Which finding is the best indicator of neurological improvement after brain tumor surgery?	Normal temperature;;He hears and understands what the nurse says;;Normal breathing with SpO₂ of 95%;;Good appetite	Level of consciousness is the most sensitive sign of brain function. Airway and breathing remain the first priority of care.	أفضل دليل تحسن: الوعي والفهم.	بعد إزالة ورم بالدماغ، أي علامة أفضل دليل على التحسن العصبي؟
+13998	D
