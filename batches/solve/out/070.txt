@@ -1,0 +1,40 @@
+10531	M1	B	0	In the REEDA scale, what does the letter A stand for?	-	REEDA: Redness, Edema, Ecchymosis, Discharge, Approximation of the wound edges.	REEDA: حرف A = تقارب أطراف الجرح.	وش يرمز حرف A بمقياس REEDA؟
+10534	F7	B	1	In a disaster plan, which group needs priority attention because of vulnerability?	Patients with a mild cough;;Elderly people and infants;;Healthy visitors;;Off-duty staff	Elderly people and infants are the most vulnerable. In mass-casualty triage, injury severity decides the order.	الكوارث: كبار السن والرضع أكثر عرضة للخطر.	بخطة الكوارث، أي فئة لها أولوية الاهتمام؟
+10543	D
+10545	A2	B	0	What does the urine typically look like in the oliguric phase of acute kidney injury?	Clear and in large amount;;Dark and scant;;Colorless and dilute;;Bright green	Reduced filtration produces a small volume of dark urine.	الفشل الكلوي الحاد: بول قليل وغامق.	كيف يكون البول بمرحلة قلة البول للفشل الكلوي الحاد؟
+10546	X
+10547	F2	B	0	How does a stage 1 pressure injury appear in darker skin?	Blanchable warmth;;Non-blanchable color different from surrounding skin;;Open ulcer;;Eschar	Redness is hard to see in dark skin, so the nurse looks for non-blanching color, warmth or firmness.	البشرة الداكنة: لون مختلف ما يبيض مع الضغط.	كيف تظهر قرحة الفراش مرحلة أولى بالبشرة الداكنة؟
+10548	D
+10551	A0	A	1	How often should cholesterol be checked in adults with no risk factors?	-	Healthy adults are screened about every 4–6 years; older adults may need it more often.	الكوليسترول: كل 5 سنوات بدون عوامل خطر.	كل كم نفحص الكوليسترول إذا ما فيه عوامل خطر؟
+10552	L3	B	0	Which is NOT a usual consideration when selecting a research problem?	-	Feasibility depends on time, cost and availability of data, not talents.	اختيار مشكلة البحث: وقت وتكلفة وبيانات.	أي خيار مو من اعتبارات اختيار مشكلة البحث؟
+10554	A2	C	0	Elderly residents have difficulty swallowing and are aspirating. What is the appropriate nursing action?	Limit meal time;;Keep privacy during meals;;Use the chin-tuck method during swallowing;;Give thin liquids only	Tucking the chin narrows the airway entrance and helps protect against aspiration.	صعوبة بلع: ينزل ذقنه وقت البلع.	كبار سن عندهم صعوبة بلع وشرقة. وش التصرف المناسب؟
+10562	X
+10566	D
+10568	D
+10574	A2	B	0	Lab results show elevated WBCs while other values are normal. What does this suggest?	Anemia;;Infection;;Dehydration;;Kidney disease	White cells rise to fight infection.	ارتفاع كريات الدم البيضاء = التهاب.	التحليل يبين ارتفاع WBC والباقي طبيعي. وش يدل؟
+10577	D
+10581	D
+10584	D
+10585	F5	B	0	Which test screens for lateral curvature of the spine by having the patient bend forward?	-	Adam's forward bend test shows a rib hump in scoliosis.	انحراف العمود الفقري: اختبار آدم.	أي اختبار يكشف انحراف العمود الفقري بالانحناء للأمام؟
+10595	F4	C	0	What can prolonged use of mannitol cause?	Bradycardia;;Weight gain;;Dehydration;;Hypoglycemia	Mannitol is an osmotic diuretic that pulls out large amounts of water.	المانيتول مدر قوي: جفاف.	وش يسبب الاستخدام الطويل للمانيتول؟
+10597	F4	C	0	What may long-term use of stimulant laxatives lead to?	-	Overuse causes fluid and potassium loss, and the bowel comes to depend on it.	الملينات المنشطة: نقص أملاح واعتماد.	وش يسبب استخدام الملينات المنشطة لفترة طويلة؟
+10599	D
+10608	F7	C	0	An MRI is ordered for a patient with a pacemaker. What should the nurse do?	-	The magnet can disrupt many pacemakers, so the physician must know before the test goes ahead.	منظم قلب + رنين: نبلغ الطبيب.	مريض عنده منظم قلب وانطلب له رنين. وش تسوي الممرضة؟
+10613	X
+10614	X
+10615	X
+10616	X
+10617	X
+10618	X
+10619	X
+10620	X
+10621	A2	D	1	Which cardiac effect is expected with a high magnesium level?	Shortened PR interval;;Tachycardia;;Hypertension;;Bradycardia	Magnesium depresses the heart, causing bradycardia, hypotension and prolonged PR and QRS.	مغنيسيوم عالي: بطء نبض.	المغنيسيوم مرتفع. وش التأثير المتوقع على القلب؟
+10624	X
+10626	D
+10628	D
+10629	F2	B	0	What is the purpose of logrolling a patient?	Moving the patient quickly;;Moving while keeping the spine aligned;;Stretching the muscles;;Encouraging independent movement	The body is turned as one unit so the spine does not twist.	Logrolling: تقليب بدون لف العمود الفقري.	وش الهدف من تقليب المريض بطريقة logrolling؟
+10630	M3	A	0	A girl has diarrhea, vomiting, few tears and clammy skin. Which IV fluid is given first?	Isotonic solution;;Hypotonic solution;;Hypertonic solution;;Dextrose 10%	An isotonic fluid restores circulating volume in dehydration without sudden shifts.	جفاف الأطفال: محلول Isotonic أول.	طفلة عندها إسهال وترجيع ودموعها قليلة. أي محلول وريدي نعطي أول؟
+10631	X
+10632	D
+10635	M2	C	0	Within how many hours after birth does meconium normally pass?	-	Most healthy newborns pass meconium within 24 hours; no stool by 48 hours needs evaluation.	العقي: خلال 24 ساعة.	خلال كم ساعة بعد الولادة ينزل العقي عادة؟
+10636	D

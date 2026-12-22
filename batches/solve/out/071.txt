@@ -1,0 +1,40 @@
+10640	A3	A	0	A student says, "People with mental disabilities are dangerous and should be avoided." What is the nurse's best response?	"That belief is a common myth; evidence shows most are not dangerous.";;"You are right, be careful.";;"You should not say that here.";;"Let's change the subject."	Correcting stigma respectfully with facts teaches the group without shaming the student.	نصحح الفكرة الغلط بالدليل وباحترام.	طالب قال إن ذوي الإعاقة العقلية خطرين ولازم نتجنبهم. وش أفضل رد؟
+10646	A2	A	0	Which IV fluid is used first for moderate dehydration?	Isotonic;;Hypotonic;;Hypertonic;;Colloid	Isotonic fluids such as normal saline stay in the vessels and restore volume.	جفاف متوسط: Isotonic.	أي محلول وريدي نستخدم أول للجفاف المتوسط؟
+10647	X
+10648	X
+10650	F7	A	0	What is the most common route of hospital-acquired infection?	Hands of healthcare workers;;Air conditioning;;Food;;Visitors' clothes	Germs spread from person to person mainly on staff hands, so hand hygiene is the best prevention.	عدوى المستشفى: أيدي العاملين.	وش أكثر طريق لانتقال عدوى المستشفيات؟
+10651	A4	A	0	Which is the most effective bladder retraining method after TURP?	-	Voiding on a fixed schedule gradually restores bladder control.	تدريب المثانة: تبول كل 2-3 ساعات.	وش أفضل طريقة لتدريب المثانة بعد عملية البروستات TURP؟
+10653	A2	B	0	What is the most important symptom of an esophageal disorder?	-	Difficulty swallowing is the most common symptom of esophageal disease.	مشاكل المريء: صعوبة بلع.	وش أهم عرض لأمراض المريء؟
+10655	A3	A	0	What does the DAST-10 screen for?	Drug misuse;;Depression;;Dementia;;Eating disorders	DAST-10 is the 10-item Drug Abuse Screening Test.	DAST-10: إساءة استخدام الأدوية والمخدرات.	وش يكشف اختبار DAST-10؟
+10659	M2	D	0	A mother asks how to care for the umbilical cord. What should the nurse teach?	Place the diaper over the cord;;Cover the cord completely;;Apply ointment daily;;Keep the cord dry with the diaper folded below it	Keeping the cord dry, exposed to air and away from urine prevents infection.	الحبل السري: جاف والحفاظ تحته.	أم تسأل عن العناية بالحبل السري. وش نعلمها؟
+10666	D
+10669	D
+10673	X
+10683	F1	B	0	A doctor calls with a telephone order, but the nurse who answers is not assigned to the patient. What should she do?	Take the order and give the medication;;Keep the doctor on the line and find the assigned nurse;;Document the order only;;End the call	The assigned nurse knows the patient and can clarify and read back the order safely.	نخلي الطبيب على الخط وننادي ممرضة المريض.	طبيب اتصل بأوردر والممرضة مو مسؤولة عن المريض. وش تسوي؟
+10684	F7	B	0	A nurse takes telephone prescriptions from a provider. Which action is required?	Hold all treatment until signed;;Read each prescription back before ending the call;;Ask another nurse to take the call;;Verify with the charge nurse only	Reading the order back confirms it was heard correctly.	الأوامر الهاتفية: نعيد قراءتها.	الممرضة تستقبل أوامر بالهاتف. وش لازم تسوي؟
+10687	D
+10688	D
+10690	F7	C	0	How should a nurse caring for a patient with MRSA perform hand hygiene?	Only after care;;Only before care;;Before and after care;;Gloves only, with no hand washing	Hand hygiene before and after contact, with gloves and gown, prevents spread.	MRSA: غسل اليدين قبل وبعد.	كيف تكون نظافة اليدين مع مريض MRSA؟
+10691	A3	A	0	-	-	An open question lets the patient express feelings; the other replies give false reassurance or avoid them.	نعطيه فرصة يتكلم عن مشاعره.	مريض يبكي بعد ما عرف إن عنده سرطان. وش أفضل رد؟
+10692	A2	A	1	A nurse finds an unconscious patient with diabetes who is breathing normally. What is the first action?	-	Hypoglycemia is the most dangerous quick cause, so glucose is checked at once. If breathing is affected, airway comes first.	سكري فاقد الوعي: نقيس السكر، والتنفس أول لو متأثر.	مريض سكري فاقد الوعي ويتنفس طبيعي. وش أول إجراء؟
+10695	F6	B	0	A family wants to sign a DNR order, but the alert patient says she does not want to die. What should the nurse do?	Tear up the paper;;Support the patient's wish and inform the physician;;Follow the family's decision;;Say nothing	A competent patient decides for herself, and the nurse acts as her advocate.	المريضة واعية: قرارها هو المعتمد.	الأهل يبون يوقعون DNR والمريضة الواعية رافضة. وش تسوي الممرضة؟
+10696	D
+10697	F3	A	0	Which statement by a patient with diabetes shows understanding of foot care?	-	Daily inspection finds injuries early, since neuropathy can hide pain.	قدم السكري: فحص يومي.	أي جملة تدل إن مريض السكري فاهم العناية بالقدم؟
+10700	A3	A	0	A patient has tremors and diaphoresis 6 hours after his last alcohol intake. What is the priority intervention?	-	These are early withdrawal signs; benzodiazepines prevent seizures and delirium tremens.	انسحاب الكحول: بنزوديازبين.	مريض عنده رجفة وتعرق بعد 6 ساعات من آخر كحول. وش التدخل الأولوي؟
+10701	D
+10707	D
+10717	D
+10719	F6	D	0	Which of the four common concepts in nursing theories should be the main focus of nursing?	-	The person receiving care is the center; environment, health and nursing relate to them.	محور التمريض: الإنسان.	أي مفهوم من المفاهيم الأربعة هو محور التمريض؟
+10720	D
+10727	D
+10730	L3	C	0	Which is an example of the "I" in a PICOT question?	Fewer patient falls;;Elderly inpatients;;Conducting morning safety rounds;;Over six months	I is the intervention; the others are the outcome, population and time.	حرف I = التدخل.	أي مثال يمثل حرف I بسؤال PICOT؟
+10731	D
+10732	M3	C	0	Which site is used for the intramuscular pneumococcal vaccine in an infant?	Biceps;;Deltoid;;Vastus lateralis;;Abdomen	The vastus lateralis is the largest developed muscle in infants.	تطعيم الرضيع بالعضل: الفخذ.	وين نعطي تطعيم المكورات الرئوية بالعضل للرضيع؟
+10733	A2	C	0	How is the pain of renal colic best described?	Dull and constant;;Burning on the skin;;Spasmodic (colicky);;Throbbing in the head	The ureter contracts in waves around the stone, so pain comes in spasms.	المغص الكلوي: ألم يجي ويروح.	كيف نوصف ألم المغص الكلوي؟
+10738	D
+10739	D
+10741	D
+10742	F5	A	1	What are tiny red spots on the skin caused by bleeding from capillaries called?	Petechiae;;Ecchymosis;;Hematoma;;Cyanosis	Petechiae are pinpoint capillary bleeds; ecchymosis is a larger bruise.	نقط حمراء صغيرة = Petechiae.	وش اسم النقط الحمراء الصغيرة من نزف الشعيرات؟
+10747	A1	B	1	What is the first nursing action for a patient after a road accident?	-	Airway is always first, while the cervical spine is kept stable at the same time.	الحادث: مجرى الهواء مع تثبيت الرقبة.	وش أول إجراء لمريض بعد حادث؟
+10749	A3	B	1	A patient becomes aggressive during a group activity. What should the nurse do first?	-	Moving the patient to a quiet place protects others and reduces stimulation. For mild agitation, redirection may be enough.	عدواني بالمجموعة: نبعده لمكان هادي.	مريض صار عدواني بنشاط جماعي. وش أول تصرف؟
+10757	A2	D	1	A patient has lower back pain with numbness and pins and needles in the leg. What is the most likely diagnosis?	Multiple sclerosis;;Brain deterioration;;Retinal detachment;;Herniated lumbar disc	A lumbar disc pressing on a nerve root causes back pain with leg numbness (sciatica). Some collections listed multiple sclerosis.	ألم ظهر وتنميل ساق = انزلاق غضروفي.	مريض عنده ألم أسفل الظهر وتنميل بالساق. وش التشخيص الأرجح؟

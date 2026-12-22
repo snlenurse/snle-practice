@@ -1,0 +1,40 @@
+10336	D
+10339	A2	C	0	An elderly patient gets dizzy when standing up. What is this called?	-	A drop in blood pressure on standing reduces blood flow to the brain, causing dizziness.	دوخة مع الوقوف = هبوط ضغط وضعي.	مريض كبير بالسن يدوخ إذا وقف. وش اسم الحالة؟
+10340	F7	D	0	An elderly patient taking a diuretic needs frequent bathroom visits. What should the nurse provide?	Wheelchair;;Indwelling catheter;;Fluid restriction;;Bedside commode	A bedside commode shortens the trip and lowers fall risk without the infection risk of a catheter.	مدر بول + كبير سن: كرسي حمام جنب السرير.	مريض كبير ياخذ مدر ويروح الحمام كثير. وش نوفر له؟
+10345	A2	B	0	Which enzyme rises during a myocardial infarction?	CK-BB;;CK-MB;;Amylase;;Lipase	CK-MB is found mainly in heart muscle and is released when it is damaged.	الجلطة القلبية: يرتفع CK-MB.	أي إنزيم يرتفع مع جلطة القلب؟
+10350	L2	A	1	Troponin is ordered for every patient with any chest pain in the ER, regardless of need. In quality terms, this is considered:	Overuse;;Misuse;;Underuse;;Negligence	Overuse is providing a service without a clear indication. When cardiac pain is suspected, troponin is appropriate.	طلب فحص بدون داعي = Overuse.	طلب تروبونين لكل مريض ألم صدر بدون تمييز. وش يعتبر من ناحية الجودة؟
+10353	X
+10355	F5	C	0	Which test assesses cranial nerve VIII?	Vision test;;Reflex test;;Hearing test;;Muscle tone test	Cranial nerve VIII (vestibulocochlear) controls hearing and balance.	العصب الثامن: السمع والتوازن.	أي فحص يقيّم العصب القحفي الثامن؟
+10356	A0	A	1	Factory workers have injuries and back pain from physical stress and machinery. Which type of hazard is this?	-	Injuries from machinery, lifting and strain are mechanical hazards. Physical hazards are noise, heat and radiation.	إصابات وألم ظهر من الشغل = مخاطر ميكانيكية.	عمال مصنع عندهم إصابات وألم ظهر من الجهد. أي نوع مخاطر؟
+10364	F2	C	0	A weak, tired patient has low hemoglobin, is anorexic, skips meals and takes no vitamins. What is the priority nursing diagnosis?	Impaired activities of daily living due to weakness;;Disturbed metabolism due to disease;;Altered nutritional intake due to inability to eat;;Impaired skin integrity	Poor intake is the cause of the anemia and weakness, so it is addressed first.	السبب قلة الأكل، فهو الأولوية.	مريضة تعبانة وهيموجلوبينها ناقص وما تاكل. وش التشخيص التمريضي الأولوي؟
+10365	M1	A	0	Fertilization is the union of which two structures?	Sperm and ovum;;Ovum and zygote;;Sperm and uterus;;Embryo and placenta	A sperm and an ovum fuse, usually in the fallopian tube, to form a zygote.	الإخصاب: حيوان منوي + بويضة.	الإخصاب هو اتحاد أي شيئين؟
+10367	F7	A	0	Elderly people are twice as likely to die in home fires. What is the best preventive measure?	-	Smoke detectors give early warning and time to escape.	كاشف الدخان بالبيت.	كبار السن أكثر عرضة للوفاة بحرائق البيوت. وش أفضل وقاية؟
+10369	F0	A	0	What is the body's first line of defense against microorganisms?	Intact skin and mucous membranes;;Cellular response;;Vascular response;;Antibody-mediated response	Intact skin and mucosa physically block entry; the other responses come after invasion.	خط الدفاع الأول: الجلد والأغشية.	وش خط الدفاع الأول ضد الميكروبات؟
+10370	D
+10385	D
+10393	D
+10394	A2	A	0	Which environment is recommended for a patient with hyperthyroidism?	-	Restlessness and tachycardia are eased by a calm, quiet, cool environment.	فرط الدرقية: مكان هادي وبارد.	أي بيئة تناسب مريض فرط الدرقية؟
+10400	A2	C	0	-	-	Ketones in diabetic ketoacidosis give the breath a fruity odor.	ريحة نفس فواكه = حماض كيتوني سكري.	ريحة الفواكه بالنفس مرتبطة بأي مرض؟
+10410	X
+10412	M2	A	0	A mother with HIV has given birth. What is the priority action for the newborn?	-	Starting antiretroviral prophylaxis within hours of birth reduces mother-to-child transmission.	مولود لأم مصابة HIV: مضاد فيروسات بسرعة.	أم مصابة HIV ولدت. وش الأولوية للمولود؟
+10416	A2	C	0	Which neurological symptom can result from hypothyroidism in Hashimoto thyroiditis?	Hemiplegia;;Aphasia;;Memory loss;;Facial palsy	Low thyroid hormone slows brain function, causing forgetfulness and slow thinking.	خمول الدرقية: نسيان وبطء تفكير.	أي عرض عصبي ممكن يسببه التهاب هاشيموتو؟
+10423	D
+10439	A0	C	0	What is the first action before a home care visit?	Start an IV;;Go directly to the house;;Confirm contact information and address;;Give medications	Confirming the address and phone number ensures a safe, arranged visit.	قبل الزيارة: نتأكد من بيانات التواصل.	وش أول إجراء قبل زيارة الرعاية المنزلية؟
+10445	A1	A	0	How can the infection risk be reduced for a patient with a central line?	Limit blood draws and line access;;Leave a wet dressing in place;;Use it for multiple medications at once;;Keep the line open to air	Every access can introduce bacteria, so entries are kept to a minimum.	القسطرة المركزية: نقلل فتحها.	كيف نقلل خطر عدوى القسطرة المركزية؟
+10450	D
+10452	D
+10453	F2	D	0	What is the first step to control external bleeding?	Apply heat;;Elevate only;;Apply ice;;Apply direct pressure	Firm direct pressure compresses the vessel and helps a clot form.	النزيف: ضغط مباشر.	وش أول خطوة لإيقاف نزيف خارجي؟
+10464	D
+10466	M2	A	0	How many doses of intramuscular vitamin K are given to a newborn?	-	A single IM dose after birth prevents vitamin K deficiency bleeding.	فيتامين K للمولود: جرعة وحدة.	كم جرعة فيتامين K بالعضل تنعطى للمولود؟
+10478	F4	D	0	How should the ear be pulled when giving ear drops to an adult?	Downward and forward;;Straight down;;Forward only;;Upward and back	Pulling the auricle up and back straightens the adult ear canal; for children under 3 it is down and back.	الكبار: فوق وورا، والأطفال تحت 3: تحت وورا.	كيف نسحب الأذن وقت تقطير البالغ؟
+10480	D
+10484	A2	D	0	How can recurrent urinary tract infection be prevented?	-	Finishing antibiotics, drinking more fluids and avoiding irritants all reduce recurrence.	الوقاية من التهاب البول: كل ما ذكر.	كيف نمنع تكرار التهاب البول؟
+10495	M1	B	0	Which dietary advice is recommended for hyperemesis gravidarum?	Lie flat after meals;;Eat small, frequent, low-fat meals;;Skip breakfast;;Drink large amounts of water at once	Small, frequent, low-fat meals keep the stomach from being empty or overfull, reducing nausea.	ترجيع الحمل الشديد: وجبات صغيرة متكررة.	أي نصيحة غذائية تناسب الترجيع الشديد بالحمل؟
+10497	D
+10500	A2	B	0	Which intervention is appropriate for a patient with hyperthyroidism?	Keep the room hot;;Provide a high-calorie, nutritious diet;;Isolate the patient;;Restrict fluids	The high metabolic rate burns calories and causes weight loss, so nutrition is increased.	فرط الدرقية: سعرات عالية.	أي تدخل مناسب لمريض فرط الدرقية؟
+10504	A2	A	0	Which symptom is commonly associated with hypothyroidism?	-	Slow metabolism reduces heat production; the other options suggest hyperthyroidism.	خمول الدرقية: ما يتحمل البرد.	أي عرض مرتبط بخمول الدرقية؟
+10505	D
+10509	D
+10512	A2	A	0	A patient with ascites has shortness of breath. Which procedure relieves it?	Paracentesis;;Amniocentesis;;Lumbar puncture;;Thoracentesis	Paracentesis drains abdominal fluid and takes pressure off the diaphragm.	الاستسقاء: بزل البطن.	مريض استسقاء عنده ضيق تنفس. أي إجراء يريحه؟
+10522	L3	C	0	Which measure gives the average age of a group of nursing students?	-	The mean is the sum of values divided by their number.	المتوسط الحسابي = Mean.	أي مقياس يعطي متوسط أعمار الطلاب؟
+10529	D
