@@ -1,0 +1,40 @@
+18456	M3	C	1	A 2-year-old is admitted with pneumonia and thick secretions. Which intervention is a nursing priority?	Vigorous exercise;;Large meals;;Chest physiotherapy with postural drainage as ordered;;Low-carbohydrate diet	A young child cannot cough up mucus well, so drainage helps clear the airway. Oxygen comes first if saturation is low.	طفل صغير وبلغم: تصريف وضعي.	طفل سنتين عنده التهاب رئة وبلغم كثيف. وش الأولوية؟
+18460	M3	B	1	Which event is the most likely cause of a child's cerebral palsy?	-	Low oxygen around birth injures the developing brain. Meningitis and birth trauma are other known causes.	الشلل الدماغي: نقص أكسجين حول الولادة.	طفل عنده شلل دماغي. أي حدث غالبا السبب؟
+18465	D
+18475	A3	B	0	A child is teased at school about his broken nose and refuses to go back. Which Maslow need is affected?	Physiological needs;;Self-esteem;;Safety from fire;;Self-actualization	Teasing harms his sense of worth and respect from others.	السخرية تأثر على تقدير الذات.	طفل يضحكون عليه بسبب أنفه ورافض المدرسة. أي حاجة بهرم ماسلو تأثرت؟
+18476	M3	B	0	An 11-month-old has an itchy rash with fluid-filled blisters over the whole body. What is the most likely diagnosis?	Measles;;Chickenpox;;German measles;;Scarlet fever	Varicella has itchy vesicles in different stages; measles and rubella rashes are flat.	حبوب فيها موية وحكة = جدري مائي.	رضيع 11 شهر عنده طفح فيه موية وحكة. وش التشخيص؟
+18477	F4	C	0	An infant weighs 8 kg. What is the daily maintenance fluid requirement?	600 mL;;700 mL;;800 mL;;1000 mL	100 mL/kg for the first 10 kg: 8 × 100 = 800 mL.	8 × 100 = 800 مل.	رضيع وزنه 8 كيلو. كم يحتاج سوائل باليوم؟
+18478	D
+18480	D
+18485	D
+18487	D
+18489	F4	B	1	An adolescent has recurrent chlamydia and is prescribed azithromycin. What information is most important?	-	Repeated STIs mean higher risk of HIV, so she and her partners should be tested. Partners also need treatment for chlamydia.	كلاميديا متكررة: فحص وعلاج الشركاء.	مراهقة عندها كلاميديا متكررة وانصرف لها أزيثرومايسين. وش أهم معلومة؟
+18490	D
+18491	X
+18494	D
+18496	D
+18497	M3	C	0	Which treatment is a reason to delay a child's live vaccine?	Antiemetic;;Vitamin D;;High-dose systemic steroids;;Paracetamol	High-dose steroids weaken immunity, so a live virus could cause disease.	كورتيزون عالي: نأجل اللقاح الحي.	أي علاج يخلينا نأجل اللقاح الحي للطفل؟
+18499	D
+18502	M4	B	0	Which test for Hirschsprung disease measures rectal pressure without surgery or biopsy?	Colonoscopy;;Anorectal manometry;;ECG;;Rectal biopsy	It shows failure of the internal sphincter to relax; biopsy confirms the diagnosis.	قياس ضغط المستقيم، والتأكيد بالخزعة.	أي فحص لهيرشبرونق يقيس ضغط المستقيم بدون خزعة؟
+18505	F6	D	0	A 10-year-old child is terminally ill. What is the correct approach to medication?	Stop all medications;;Give no pain relief because of side effects;;Give only vitamins;;Continue comfort medications, especially for pain	The goal of palliative care is comfort, so pain relief is never withheld.	الرعاية التلطيفية: مسكن للراحة.	طفل بمراحله الأخيرة. وش الأسلوب الصحيح بالأدوية؟
+18508	M1	B	0	A breastfeeding mother has red, cracked, painful nipples 4 days after birth. What should the nurse advise?	Stop breastfeeding;;Correct the baby's position and latch;;Use the same position each time;;Use plastic-lined pads	Poor latch is the main cause; the areola should be in the baby's mouth.	تشقق الحلمة: نصحح مسكة الطفل.	أم مرضعة حلماتها متشققة ومؤلمة. وش ننصحها؟
+18512	D
+18515	D
+18516	M3	D	0	A 4-month-old formula-fed infant has gastroesophageal reflux. What should the nurse teach the parents?	Use a car seat after feeding;;Lay the baby flat immediately;;Thin the formula with water;;Give small, frequent feeds and hold the baby upright afterwards	Holding upright for 20–30 minutes lets the stomach empty; slumped sitting raises abdominal pressure.	ارتجاع الرضيع: وجبات صغيرة ونرفعه بعدها.	رضيع 4 شهور عنده ارتجاع. وش نعلم الأهل؟
+18523	X
+18525	D
+18528	D
+18529	D
+18530	M1	C	0	A mother who usually counts 10 fetal movements in an hour feels none today. What should the nurse advise?	Drink coffee and wait;;Count again tomorrow;;Come quickly for a nonstress test;;Take a sleeping pill	Loss of movement may be the first sign of fetal distress.	ما فيه حركة: تجي فورا للتخطيط.	حامل ما حست بأي حركة لجنينها اليوم. وش ننصحها؟
+18532	M3	B	0	A baby with asthma is lethargic, with cyanosis around dry lips. What is the first action?	Check skin turgor;;Assess oxygen saturation and level of alertness;;Review 24-hour intake;;Offer food	Cyanosis and lethargy show a serious lack of oxygen, so breathing comes before hydration.	زرقة وخمول: الأكسجين أول.	طفل ربو خامل وحول شفايفه زرقة. وش أول إجراء؟
+18534	D
+18540	D
+18541	X
+18543	M3	A	0	Why should talcum powder be avoided after bathing an infant?	-	Fine particles can be inhaled and irritate the lungs.	البودرة: خطر على التنفس.	ليش ما نستخدم البودرة للرضيع بعد السباحة؟
+18545	M3	C	0	A 9-month-old weighs 6.3 kg, below the 5th percentile, and is not gaining weight. What is the diagnosis?	Normal growth;;Overweight;;Failure to thrive;;Macrosomia	Weight below the 5th percentile or crossing percentile lines needs evaluation.	وزن تحت الخامس = فشل نمو.	رضيع 9 شهور وزنه 6.3 وما يزيد. وش التشخيص؟
+18549	X
+18551	M3	A	0	A 3-month-old has a broken arm, and the mother says he fell while crawling down the stairs. Why should the nurse suspect abuse?	The injury does not fit the child's age and abilities;;The mother came with the child;;The child is crying;;The child is well fed	A 3-month-old cannot crawl, so the story does not match development; suspected abuse must be reported.	عمر 3 شهور ما يزحف: القصة ما تركب.	رضيع 3 شهور ذراعه مكسورة وأمه تقول طاح وهو يزحف. ليش نشك بالعنف؟
+18552	D
+18553	M3	C	0	A 10-year-old has an IQ of 45. How is this intellectual disability classified?	-	Mild is about 50–70, moderate 35–49, severe 20–34 and profound under 20.	ذكاء 35-49 = متوسط.	طفلة ذكاؤها 45. وش تصنيف الإعاقة الذهنية؟
+18555	D
+18557	F5	A	0	A 15-year-old is alert and oriented but has severe diarrhea and is between vomiting episodes. Which temperature route is most appropriate?	-	She can cooperate, and rectal readings are avoided with diarrhea. Tympanic is used if vomiting continues.	واعية ومتعاونة وعندها إسهال: بالفم.	بنت عمرها 15 واعية وعندها إسهال. أي طريقة أنسب لقياس الحرارة؟

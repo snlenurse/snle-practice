@@ -1,0 +1,40 @@
+18142	D
+18143	M2	D	0	A mother finds a small amount of blood in her newborn daughter's diaper. What is the most likely cause?	Birth injury;;Infection;;Medication given to the baby;;Withdrawal of maternal hormones	This pseudomenstruation is normal in the first week and stops by itself.	نقط دم بحفاظ البنت: من هرمونات الأم.	أم لقت شوي دم بحفاظ بنتها المولودة. وش السبب؟
+18145	M2	C	0	A mother says her newborn stops after a small amount of formula. What is the best response?	-	A newborn's stomach holds only 5–7 mL on day one, so small frequent feeds are expected.	معدة المولود صغيرة: طبيعي يشبع بسرعة.	أم تقول المولود يوقف بعد كمية قليلة حليب. وش أفضل رد؟
+18146	D
+18147	F4	D	0	A newborn develops respiratory depression after morphine was given too fast. What is the priority?	Give fentanyl;;Give midazolam;;Start tube feeding;;Support ventilation and prepare naloxone	Breathing support comes first, and naloxone reverses the opioid.	مورفين سريع: ندعم التنفس ونجهز نالوكسون.	مولود ضعف تنفسه بعد مورفين سريع. وش الأولوية؟
+18148	D
+18149	D
+18152	X
+18153	D
+18154	X
+18157	D
+18158	D
+18160	D
+18161	D
+18165	D
+18173	D
+18176	M2	A	0	An infant with a cephalohematoma is at increased risk of which problem?	Jaundice (hyperbilirubinemia);;Hypoglycemia;;Diarrhea;;Hearing loss	The trapped blood breaks down and releases bilirubin.	تجمع دم بالراس: خطر صفار.	رضيع عنده cephalohematoma. أي مشكلة يزيد خطرها؟
+18180	D
+18187	M2	A	0	A newborn is covered with thick vernix over the entire body. What does this suggest about gestational age?	-	Vernix is heaviest before 37 weeks, stays only in creases at term and is absent post-term.	Vernix كثيف = خديج.	مولود مغطى كله بطبقة vernix كثيفة. وش عمره الحملي؟
+18189	D
+18190	D
+18195	D
+18196	D
+18200	X
+18204	D
+18205	D
+18206	A3	A	0	A postpartum mother refuses to see her newborn and avoids talking. What should the nurse do?	-	Listening without judgment may reveal depression, fear or grief that needs help.	نشجعها تعبر عن مشاعرها.	أم رافضة تشوف مولودها وما تتكلم. وش تسوي الممرضة؟
+18207	D
+18211	X
+18214	F5	C	0	A patient's blood pressure is 142/88 mmHg. What is the pulse pressure?	34 mmHg;;44 mmHg;;54 mmHg;;64 mmHg	Pulse pressure = systolic − diastolic = 142 − 88 = 54; about 40 is normal.	142 - 88 = 54.	ضغط المريض 142/88. كم ضغط النبض؟
+18221	X
+18226	M2	B	1	A newborn with meconium-stained fluid has visible secretions blocking the airway and is not breathing well. What is the initial action?	Give a bath;;Clear the mouth and nose;;Give vitamin K;;Start feeding	Clearing the blocked airway comes first, then ventilation. Current guidelines do not advise routine suctioning of vigorous babies.	عقي يسد مجرى الهواء: شفط ثم تهوية.	مولود بسائل فيه عقي وما يتنفس زين ومجرى الهواء مسدود. وش أول إجراء؟
+18231	D
+18233	D
+18234	F3	C	0	A mother is still anxious about her child's circumcision after the first explanation. What is the best intervention?	-	Clear, focused information about the procedure and aftercare reduces fear of the unknown.	نعطيها تفاصيل واضحة.	أم لسا قلقانة من ختان طفلها بعد الشرح. وش أفضل تدخل؟
+18237	D
+18245	M4	D	0	What is the nurse's main concern for a newborn with bilateral cleft lip and palate?	-	The baby cannot create suction, so feeding is hard and weight gain is poor.	شفة وحنك مشقوق: مشكلة التغذية.	مولود عنده شفة وحنك مشقوق. وش أهم مشكلة؟
+18248	M2	B	0	Parents of a premature baby in the NICU are anxious. What best reduces their anxiety?	-	Taking part in care builds confidence and attachment.	نشركهم برعاية طفلهم.	أهل خديج بالعناية قلقانين. وش يخفف قلقهم؟
+18253	D
+18254	M2	C	1	Within what time does transient tachypnea of the newborn usually resolve?	-	Retained lung fluid is absorbed over 24–72 hours, so distress lasting longer needs another diagnosis.	تسارع التنفس العابر: خلال 72 ساعة.	خلال كم يختفي تسارع التنفس العابر للمولود؟

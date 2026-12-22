@@ -1,0 +1,40 @@
+18259	D
+18263	X
+18265	D
+18266	M4	A	0	Which finding is typical of spina bifida occulta?	A dimple or tuft of hair on the lower back;;An open neural tube;;A visible sac;;Paralysis of the legs	The spine defect is hidden under the skin and usually causes no symptoms.	السنسنة المخفية: نقرة أو شعر أسفل الظهر.	أي علامة مميزة للسنسنة المشقوقة المخفية؟
+18270	D
+18282	D
+18284	M2	A	0	A newborn has mildly low blood glucose and no symptoms. What is the first intervention?	-	Feeding raises glucose naturally; IV dextrose is used if it stays low or symptoms appear.	سكر منخفض بدون أعراض: نرضعه.	مولود سكره منخفض شوي بدون أعراض. وش أول تدخل؟
+18297	D
+18302	M2	B	0	What is the main benefit of vernix caseosa?	-	This creamy layer moisturizes and has antibacterial action, so it is not scrubbed off.	Vernix: يحمي ويرطب الجلد.	وش فائدة طبقة vernix على جلد المولود؟
+18303	M2	B	0	What is the main purpose of the Apgar score?	-	It checks heart rate, breathing, tone, reflexes and color at 1 and 5 minutes; it does not predict intelligence.	أبقار: تقييم تأقلم المولود.	وش الهدف من مقياس أبقار؟
+18306	D
+18309	D
+18312	D
+18316	D
+18323	M2	C	0	A mother does not smile at, kiss or look at her newborn. Which assessment is needed?	Newborn initial assessment;;Newborn transitional assessment;;Newborn attachment assessment;;Gestational age assessment	These behaviors show weak bonding, which can point to postpartum depression.	ما فيه تواصل مع المولود: تقييم الترابط.	أم ما تبتسم ولا تناظر مولودها. أي تقييم نحتاج؟
+18324	D
+18327	M2	D	1	Besides supporting breathing, which measure is most important when transferring a newborn to the NICU?	-	Cold stress raises oxygen use and lowers glucose, so warmth is kept during transfer.	نقل المولود: نحافظ على الدفء.	غير دعم التنفس، وش أهم إجراء عند نقل المولود للعناية؟
+18339	D
+18341	M2	D	0	Which finding suggests an umbilical cord infection?	Dry dark stump;;Stump falling off at 10 days;;No smell;;Redness around the base with foul pus	Omphalitis can spread quickly to the blood and needs antibiotics.	احمرار وصديد حول السرة = عدوى.	أي علامة تدل على التهاب الحبل السري؟
+18348	D
+18358	D
+18365	D
+18367	M2	A	0	Which part of the heel is safest for a newborn heel prick?	-	The sides avoid the bone and nerves in the center of the heel.	وخز الكعب: من الجوانب.	أي جزء من الكعب أأمن لوخز المولود؟
+18384	X
+18387	M2	B	0	In the first hour, a newborn has a heart rate of 170, respirations of 70 and a temperature of 36°C. What does this suggest?	-	A cold baby burns oxygen and glucose to keep warm, raising the heart and breathing rates.	حرارة 36 وتسارع = إجهاد برد.	مولود بأول ساعة نبضه 170 وتنفسه 70 وحرارته 36. وش يدل؟
+18391	D
+18393	D
+18409	D
+18410	D
+18421	M2	C	0	A newborn is placed on a cold weighing scale. Which type of heat loss occurs?	Evaporation;;Radiation;;Conduction;;Convection	Conduction is heat loss by direct contact, so the scale is covered with a warm cloth.	ميزان بارد = توصيل.	مولود انحط على ميزان بارد. أي نوع فقد حرارة؟
+18433	D
+18435	D
+18437	X
+18438	D
+18442	D
+18445	D
+18450	D
+18451	F3	C	1	Which advice helps prevent repeated otitis media in a young child?	Bottle feeding lying flat;;Exposure to smoke;;Continue breastfeeding as long as possible;;Frequent pacifier use	Breast milk antibodies protect the ear, while smoke, pacifiers and flat bottle feeding raise the risk. Influenza vaccination also helps.	الوقاية من التهاب الأذن: رضاعة طبيعية.	أي نصيحة تقلل تكرار التهاب الأذن الوسطى؟
+18454	D
+18455	M3	D	0	An 8-month-old with bronchiolitis caused by RSV is admitted. Which isolation precaution is started?	-	RSV spreads mainly by hands and contaminated surfaces; a mask is added when close to a coughing child.	RSV: احتياطات تلامس.	رضيع عنده RSV. أي احتياط عزل نطبق؟

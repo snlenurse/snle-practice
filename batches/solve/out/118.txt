@@ -1,0 +1,40 @@
+18004	D
+18008	D
+18011	D
+18013	M4	A	0	-	-	Extra CSF raises pressure and expands the skull before the sutures close.	راس كبير ويافوخ منتفخ = استسقاء دماغ.	رضيع راسه كبير ويافوخه منتفخ. وش الحالة الأرجح؟
+18014	D
+18020	M2	A	0	A newborn is pale and limp, with no reflexes, heartbeat or breathing. What is the Apgar score?	0;;3;;6;;8	Each of the five signs scores 0; full resuscitation starts immediately.	ما فيه أي استجابة = صفر.	مولود شاحب ومرتخي بدون نبض أو تنفس. كم الأبقار؟
+18022	X
+18024	X
+18033	F5	A	0	What are the main steps for physical assessment of the foot?	Inspection and palpation;;Percussion and auscultation;;Auscultation only;;Percussion only	The nurse looks at the skin, nails and shape, then feels temperature, pulses and sensation.	فحص القدم: نظر ثم جس.	وش خطوات فحص القدم الأساسية؟
+18034	D
+18035	D
+18037	D
+18038	D
+18041	D
+18042	D
+18043	D
+18044	D
+18045	X
+18056	D
+18065	D
+18070	D
+18071	D
+18073	D
+18074	D
+18079	D
+18084	D
+18086	D
+18088	D
+18092	D
+18093	X
+18094	X
+18100	D
+18101	D
+18105	M2	B	0	How can heat loss by convection be reduced in a neonate?	Dry the baby;;Keep the baby away from air conditioning drafts;;Use a wet cloth;;Bathe the baby	Convection is heat carried away by moving air; drying prevents evaporation.	الحمل الحراري: نبعده عن هواء المكيف.	كيف نقلل فقد الحرارة بالحمل Convection للمولود؟
+18119	M2	B	0	In Apgar scoring, which finding scores 0?	Weak cry;;No breathing effort;;Grimace;;Some flexion	Weak cry, grimace and some flexion score 1 each.	ما فيه تنفس = صفر.	أي علامة تاخذ صفر بالأبقار؟
+18125	D
+18133	D
+18134	D
+18136	D
+18137	X

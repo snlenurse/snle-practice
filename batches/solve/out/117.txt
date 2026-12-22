@@ -1,0 +1,40 @@
+17842	M4	D	0	What is the most appropriate way to feed a newborn with a cleft lip before repair?	Regular nipple while lying flat;;Only by IV fluids;;Fast feeding in the supine position;;Special nipple, held upright, with frequent burping	The baby cannot make good suction and swallows air, so upright feeding with a soft special nipple is safer.	شفة أرنبية: رضاعة وهو جالس بحلمة خاصة.	كيف نرضع مولود عنده شفة أرنبية قبل العملية؟
+17852	M4	A	0	A newborn with a meningocele is admitted to the NICU. What is the most important priority?	-	The sac can leak or rupture and let bacteria into the CSF.	القيلة السحائية: نمنع العدوى.	مولود عنده قيلة سحائية. وش أهم أولوية؟
+17853	D
+17858	D
+17862	D
+17876	D
+17883	D
+17885	D
+17889	D
+17891	M4	B	0	Two hours after circumcision, the site is red without bleeding and the infant is crying. What is the best action?	-	Mild redness is expected; holding, feeding and swaddling relieve discomfort.	احمرار بدون نزيف: نحضنه ونهديه.	مولود بعد الختان بساعتين يبكي وفيه احمرار بدون نزيف. وش أفضل تصرف؟
+17892	D
+17893	M2	C	0	How should the nurse first check that a newborn is breathing effectively?	-	Watching the chest and effort gives direct information; suction and oxygen are used only if needed.	نشوف حركة الصدر أول.	كيف نتأكد أول إن المولود يتنفس زين؟
+17895	X
+17896	D
+17900	M2	B	0	-	-	This severe genetic skin disorder causes water loss and infection. Harlequin color change is harmless.	جلد سميك متشقق = Harlequin ichthyosis.	مولود جلده سميك مثل الصفايح ومتشقق. وش الحالة؟
+17901	D
+17903	D
+17907	D
+17908	D
+17910	D
+17911	M3	C	0	An 11-month-old has vomited 10 times in 24 hours and is dehydrated and unable to keep fluids down. What is the initial fluid replacement?	-	A 20 mL/kg bolus of isotonic fluid restores circulation when oral rehydration fails.	ترجيع شديد: 20 مل/كيلو Isotonic وريدي.	رضيع 11 شهر رجع 10 مرات وجاف وما يتقبل السوائل. كيف نعوضه بالبداية؟
+17912	D
+17913	M2	B	0	A newborn's heart rate changes from 160 to 120 beats per minute. How should the nurse interpret this?	-	The normal newborn rate is 110–160 and changes with sleep and crying.	نبض المولود 110-160 طبيعي.	نبض مولود نزل من 160 إلى 120. وش يعني؟
+17914	D
+17915	D
+17918	F0	D	1	About how many bones does a newborn have?	-	Many small bones fuse during growth to give 206 in adults. Sources give between 270 and 300.	المولود: تقريبا 300 عظمة.	كم عظمة تقريبا عند المولود؟
+17919	D
+17920	D
+17921	D
+17924	M2	B	0	A stable newborn lying on the side is red on the lower half of the body and pale on the upper half. What is this?	-	It is a harmless, short-lived change from immature vessel control.	نص أحمر ونص شاحب: مؤقت وطبيعي.	مولود مستقر نص جسمه أحمر ونصه شاحب. وش هذا؟
+17927	D
+17968	M2	B	0	A preterm infant weighs 1200 g. How is the birth weight classified?	Low birth weight;;Very low birth weight;;Extremely low birth weight;;Normal birth weight	Low is under 2500 g, very low under 1500 g, and extremely low under 1000 g.	أقل من 1500 جرام = VLBW.	خديج وزنه 1200 جرام. كيف نصنف وزنه؟
+17972	F4	C	0	A preterm infant in the NICU suddenly has slow, shallow breathing, and morphine is due. What should the nurse do?	Give it quickly;;Give half the dose;;Hold the dose and call the physician;;Ask another nurse to give it	Morphine depresses breathing further, so breathing must be stable first.	تنفس ضعيف: نوقف المورفين ونبلغ.	خديج صار تنفسه ضعيف ووقت المورفين. وش تسوي الممرضة؟
+17984	D
+17990	M2	A	0	What is the expected square window (wrist) angle of a full-term newborn?	0 degrees;;45 degrees;;60 degrees;;90 degrees	Term babies are flexible, so the hand folds flat on the forearm; preterm babies have a larger angle.	مولود مكتمل: زاوية الرسغ صفر.	كم زاوية الرسغ square window لمولود مكتمل؟
+17992	M2	D	0	A newborn's Apgar score is 7 at 1 minute and 8 at 5 minutes. What does this mean?	Severely depressed;;Critical condition;;Needs chest compressions;;Normal adaptation	A score of 7–10 is reassuring and needs routine care.	أبقار 7-10 طبيعي.	مولود أبقاره 7 ثم 8. وش يعني؟
+17993	D
+17997	M2	B	0	A newborn has secretions blocking breathing. What is the first action to prevent asphyxia?	Weigh the baby;;Clear the mouth, then the nose;;Clamp the cord later;;Give vitamin K	The mouth is cleared first so the baby does not inhale secretions when the nose is touched.	إفرازات: الفم أول ثم الأنف.	مولود عنده إفرازات تسد تنفسه. وش أول إجراء؟
+18001	X
+18002	D
