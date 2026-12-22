@@ -1,0 +1,40 @@
+10034	D
+10035	D
+10036	A3	A	0	Ahmed argues with his boss, then yells at his children at home. Which defense mechanism is this?	-	Displacement shifts feelings from a threatening person to a safer target.	تفريغ الغضب بشخص ثاني = Displacement.	أحمد تهاوش مع مديره ورجع البيت يصارخ على عياله. أي حيلة دفاعية هذه؟
+10046	F0	D	0	An X-ray shows semi-solid stool in the transverse colon. What does this finding indicate?	Constipation;;Diarrhea;;Obstruction;;Normal finding	Water is absorbed gradually along the colon, so stool is normally semi-solid in the transverse colon.	براز شبه صلب بالقولون المستعرض: طبيعي.	الأشعة تبين براز شبه صلب بالقولون المستعرض. وش يعني؟
+10047	F0	A	0	In which abdominal quadrant is most of the duodenum located?	Right upper quadrant;;Left upper quadrant;;Right lower quadrant;;Left lower quadrant	The duodenum curves around the head of the pancreas in the right upper quadrant.	الاثني عشر: أعلى يمين البطن.	وين يقع أغلب الاثني عشر بالبطن؟
+10048	X
+10071	A2	B	0	An elderly patient discharged 2 weeks ago is now confused and disoriented. What should the nurse ask about first?	-	New confusion in the elderly is often caused by medications, especially recently started ones.	تشوش جديد عند كبير السن: نسأل عن الأدوية.	مريض كبير بالسن طلع من أسبوعين وصار مشوش. عن وش نسأل أول؟
+10087	A0	A	0	-	-	She is at high risk of falls, so someone staying with her keeps her safe while preserving her home life.	ضعف نصفي وتعيش وحدها: يجلس معها أحد أهلها.	مسنة عندها ضعف بالجهة اليسرى وتعيش وحدها. وش التوصية الأكثر أمانا؟
+10090	F7	A	0	An error almost occurred but was prevented (near miss). Which report should be filed?	Incident report;;Sentinel event report;;Autopsy report;;No report is needed	Near misses are reported through the incident reporting system so the cause can be fixed.	Near miss: نكتب تقرير حادثة.	خطأ كان بيصير وتم منعه. أي تقرير نكتب؟
+10099	D
+10119	F4	B	0	Which adverse effect is associated with quinine therapy for malaria?	-	Quinine toxicity (cinchonism) causes tinnitus, headache and dizziness.	الكينين: طنين وصداع ودوخة (Cinchonism).	أي تأثير جانبي مرتبط بعلاج الملاريا بالكينين؟
+10121	D
+10127	X
+10129	L3	C	0	A nurse educator wants to know why student nurses take leaves of absence. Which tool is NOT suitable?	Interview;;Records;;Pre-test and post-test;;Questionnaire	Pre- and post-tests measure learning, not reasons for behavior.	الاختبار القبلي والبعدي يقيس التعلم مو الأسباب.	مدربة تبي تعرف أسباب غياب طالبات التمريض. أي أداة ما تناسب؟
+10130	X
+10131	X
+10132	L3	B	0	Which is NOT a function of a theoretical framework?	Specifies relationships among concepts;;Gives a graphic view of the data;;Clarifies the concepts on which the study is built;;States assumptions	Graphs present data in the results; the framework explains concepts, relationships and assumptions.	الإطار النظري ما يعرض البيانات برسوم.	أي خيار مو من وظائف الإطار النظري؟
+10134	X
+10138	A0	A	0	A patient has an asymptomatic chlamydia infection. Which stage of disease is this?	Subclinical stage;;Clinical stage;;Stage of susceptibility;;Recovery stage	In the subclinical stage, infection is present without symptoms.	عدوى بدون أعراض = Subclinical.	كلاميديا بدون أعراض. بأي مرحلة من المرض؟
+10143	D
+10145	X
+10150	M3	A	0	What does the BCG vaccine typically leave at the injection site?	Scar;;Widespread rash;;Large bruise;;No mark	A small ulcer forms and heals into a scar.	تطعيم BCG يترك ندبة.	وش يترك تطعيم BCG غالبا مكان الإبرة؟
+10151	D
+10155	A0	B	1	Which barrier does a team most often face when providing health services to people with disabilities?	Sensory limitations;;Rigid rules and poor accessibility;;Developmental disabilities;;Deafness	Rigid rules and inaccessible facilities are system barriers; the others are the patients' own conditions.	العائق: الأنظمة الصارمة وصعوبة الوصول.	وش العائق اللي يواجه الفريق بتقديم الخدمات لذوي الإعاقة؟
+10156	X
+10161	F7	A	1	-	-	Correct patient identification is the first safety check; expiration date, IV site and rate are also checked.	أول شي: هوية المريض.	قبل إعطاء محلول ملحي وريدي، وش نتأكد منه أول؟
+10163	D
+10165	F4	B	1	-	-	Metoprolol slows the heart, so it is held if the pulse is below 60. Blood pressure is also checked.	ميتوبرولول: نقيس النبض، ونوقفه تحت 60، ونقيس الضغط بعد.	وش نقيس قبل إعطاء ميتوبرولول؟
+10167	D
+10169	A0	B	1	-	-	An early referral arranges services and equipment so care continues safely at home.	النقل للرعاية المنزلية: نبدأ بالتحويل.	قبل نقل المريض للرعاية المنزلية، وش أول إجراء؟
+10173	F3	B	0	What is the best way to confirm a patient's understanding after teaching a skill?	Give a lecture;;Ask the patient to demonstrate the steps;;Give handouts;;Ask the patient to read silently	Return demonstration shows the patient can actually perform the skill.	نتأكد من الفهم: المريض يطبق قدامنا.	وش أفضل طريقة نتأكد فيها إن المريض فهم المهارة؟
+10175	D
+10176	F4	A	0	When is the best time to take a once-daily corticosteroid?	-	Morning dosing matches the natural cortisol peak and reduces insomnia and adrenal suppression.	الكورتيزون: الصبح.	وش أفضل وقت لجرعة الكورتيزون اليومية؟
+10178	F2	B	0	What is the best way to prevent pressure ulcers in an immobile patient?	Massage bony areas every 2 hours;;Reposition every 2 hours;;Give pain medication;;Increase fluids only	Turning relieves pressure and restores blood flow; massaging bony areas can damage tissue.	قرح الفراش: تقليب كل ساعتين.	وش أفضل طريقة لمنع قرح الفراش؟
+10179	D
+10181	D
+10182	D
+10183	X
+10185	D
+10187	D

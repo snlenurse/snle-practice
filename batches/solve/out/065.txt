@@ -1,0 +1,40 @@
+9545	F4	B	0	When should a patient be taught to take levothyroxine?	With meals;;30–60 minutes before breakfast;;Right after meals;;With an iron or calcium tablet	Levothyroxine is absorbed best on an empty stomach, so it is taken 30–60 minutes before breakfast.	الثايروكسين: على معدة فاضية قبل الفطور.	متى نعلّم المريض ياخذ ليفوثيروكسين؟
+9547	D
+9556	F5	B	0	A blood pressure cuff that is too small is used on a patient. What is the effect on the reading?	-	A small cuff needs more pressure to compress the artery, so the reading is falsely high.	كفة صغيرة = قراءة عالية بالغلط.	استخدمنا كفة ضغط أصغر من مقاس المريض. وش تأثيرها على القراءة؟
+9558	A2	B	0	A patient develops cramps in the hand and arm when the blood pressure cuff is inflated. Which electrolyte is most likely low?	-	Carpal spasm during cuff inflation is Trousseau's sign, which indicates hypocalcemia.	تشنج اليد مع كفة الضغط = علامة تروسو = نقص كالسيوم.	مريض جاه تشنج بيده وقت نفخ كفة الضغط. أي عنصر غالبا ناقص؟
+9569	A3	D	1	A patient in therapy keeps focusing on past relationships and redirects those feelings to the therapist. This demonstrates:	Resistance;;Counter-resistance;;Counter-transference;;Transference	Transference is when the patient redirects feelings from past relationships onto the therapist.	نقل مشاعر الماضي للمعالج = Transference.	مريض بالعلاج النفسي مركز على علاقاته القديمة وينقل مشاعره للمعالج. وش يسمى؟
+9571	A0	C	0	-	-	HIV is not spread by sharing utensils; ordinary washing with hot water and soap is enough.	الإيدز ما ينتقل بالأواني: غسيل عادي يكفي.	مريض إيدز يسأل عن استخدام الأواني بالبيت. وش تنصحه الممرضة؟
+9575	X
+9578	D
+9579	D
+9584	D
+9588	A2	C	0	What is a key feature of COPD?	-	COPD causes persistent airflow limitation that is not fully reversible.	COPD: انسداد هواء مزمن.	وش السمة الأساسية لمرض الانسداد الرئوي المزمن؟
+9593	A2	C	0	Which finding is characteristic of Crohn's disease?	-	Crohn's affects the full wall thickness in patches (skip lesions) anywhere in the GI tract; continuous colon inflammation suggests ulcerative colitis.	كرون: التهاب متقطع بكامل سماكة الجدار.	أي علامة مميزة لمرض كرون؟
+9614	D
+9618	D
+9621	A2	C	0	A patient has portal hypertension and ascites with fluid overload. Which respiratory finding is most likely on auscultation?	Stridor;;Pleural friction rub;;Bilateral basal crackles;;Wheezing	Fluid overload and pressure on the lung bases from ascites lead to basal crackles.	استسقاء وسوائل زايدة: خراخر بقاعدة الرئتين.	مريض عنده ارتفاع ضغط الوريد البابي واستسقاء. وش الصوت المتوقع بالرئة؟
+9623	D
+9629	A2	B	0	Which symptom is most likely in a patient with fluid volume deficit?	Bounding pulse;;Tachycardia;;Neck vein distension;;Bradycardia	When blood volume falls, the heart beats faster to maintain cardiac output.	نقص السوائل: تسارع النبض.	أي عرض متوقع لمريض عنده نقص سوائل؟
+9630	D
+9632	A2	A	1	A woman with a history of UTI wants only natural remedies. Which option does not fit her request?	-	Antibiotics are drug treatment, not a natural remedy; cranberry juice and fluids are natural measures. An active UTI still needs antibiotics.	المضاد الحيوي مو علاج طبيعي، لكنه ضروري لو فيه التهاب فعلي.	مريضة عندها التهابات بول متكررة وتبي علاج طبيعي. أي خيار ما يناسب طلبها؟
+9643	D
+9655	F2	A	0	-	-	Liver and chicken supply well-absorbed heme iron.	الأنيميا: كبدة ودجاج (حديد).	وش ننصح مريض الأنيميا ياكل؟
+9662	A2	B	0	-	-	Narrowed airways in asthma produce wheezing, mainly on expiration.	الربو: صفير.	مريض ربو عنده صعوبة تنفس. أي صوت رئة نسمعه غالبا؟
+9669	D
+9682	D
+9683	F5	A	1	Where is jaundice best assessed in a patient with dark skin?	-	Jaundice shows early in the sclera. Some sources prefer the hard palate in dark-skinned patients, because the sclera can have normal yellow pigment.	الصفار: بياض العين، وبعض المصادر تقول سقف الحلق.	وين أفضل مكان نقيّم فيه الصفار لمريض بشرته داكنة؟
+9707	F4	A	0	Which analgesic is safest for a patient with a gastric ulcer?	-	NSAIDs such as ibuprofen, aspirin and naproxen damage the gastric mucosa; acetaminophen does not.	قرحة المعدة: باراسيتامول، ونبعد عن NSAIDs.	أي مسكن أنسب لمريض عنده قرحة معدة؟
+9725	A2	C	0	A patient with high cholesterol reports leg pain that appears when walking. Which condition should the nurse suspect?	-	Leg pain on walking that eases with rest is intermittent claudication, caused by peripheral artery disease.	ألم الساق مع المشي = مرض الشرايين الطرفية.	مريض كوليسترول عالي يشتكي ألم بساقه إذا مشى. وش نشتبه فيه؟
+9726	D
+9727	A4	C	0	-	-	Hypertension with severe back and abdominal pain suggests an expanding or rupturing aortic aneurysm, which is an emergency.	ضغط + ألم ظهر وبطن شديد = تمدد الأبهر.	مريض ضغط جاه ألم شديد بالظهر والبطن. وش التشخيص الأرجح؟
+9732	A2	B	0	Which blood level may be elevated in a patient with hyperthyroidism?	Cholesterol;;Calcium;;Potassium;;TSH	Excess thyroid hormone speeds bone turnover and can raise calcium; cholesterol and TSH are usually low.	فرط الدرقية: الكالسيوم ممكن يرتفع.	أي تحليل ممكن يرتفع عند مريض فرط نشاط الدرقية؟
+9739	D
+9741	D
+9747	A2	A	0	Which findings are expected in a patient with liver cirrhosis?	-	A failing liver cannot clear bilirubin, and portal hypertension with low albumin causes ascites.	التليف: صفار واستسقاء.	أي علامات متوقعة عند مريض تليف الكبد؟
+9749	A2	B	0	A patient receiving chemotherapy for lung cancer cannot finish his meals. What is the most likely cause?	Difficulty swallowing;;Nausea and vomiting;;Dental problems;;Food allergy	Nausea and vomiting are common side effects of chemotherapy and reduce appetite.	الكيماوي: غثيان وترجيع.	مريض سرطان رئة بدأ كيماوي وما يقدر يكمل أكله. وش السبب الأرجح؟
+9757	D
+9761	A2	B	1	Which complaint is most likely in a patient with nephrotic syndrome?	-	Ascites and bowel wall edema can cause abdominal pain; gross hematuria suggests nephritic syndrome instead.	المتلازمة الكلوية: ألم بطن بسبب التورم والاستسقاء.	أي شكوى متوقعة من مريض المتلازمة الكلوية؟
+9768	A4	B	0	Which complication is most important to watch for after thoracentesis?	-	The needle can puncture the lung and let air into the pleural space, causing pneumothorax.	بعد بزل الصدر: نراقب استرواح الصدر.	وش أشهر مضاعفة لبزل الصدر؟
+9777	D
+9779	D
+9798	A2	B	1	A patient with sickle cell anemia presents with severe leg pain. What is the priority nursing intervention?	-	Vaso-occlusive crisis pain needs prompt analgesia, together with hydration. Fluids are never restricted.	أزمة المنجلية: مسكن مع سوائل.	مريض أنيميا منجلية جاه ألم بالساق. وش التدخل الأولوي؟

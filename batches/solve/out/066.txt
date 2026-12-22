@@ -1,0 +1,40 @@
+9806	D
+9808	A4	D	0	How will a patient with small intestine obstruction most likely present?	-	Blocked bowel contents and gas cause distention and vomiting, and bowel sounds diminish as the bowel tires.	انسداد الأمعاء: انتفاخ وترجيع وضعف أصوات الأمعاء.	كيف غالبا تكون أعراض مريض انسداد الأمعاء الدقيقة؟
+9809	A2	B	0	Which symptom is expected in a patient with stage IV colon cancer?	-	Spread to the peritoneum or liver in stage IV causes fluid to collect in the abdomen (ascites).	سرطان قولون مرحلة رابعة: استسقاء.	أي عرض متوقع لمريض سرطان قولون مرحلة رابعة؟
+9812	A4	B	0	What is the priority nursing action for a patient with suspected appendicitis?	-	The patient is kept NPO because emergency surgery is likely. Heat is avoided because it can cause rupture.	اشتباه الزايدة: صايم، وبدون كمادات حارة.	وش الأولوية لمريض مشتبه فيه التهاب الزايدة؟
+9818	D
+9823	A2	B	1	Which factor usually worsens symptoms in a patient with systemic lupus erythematosus?	Cold drinks;;Heat and sun exposure;;Low-salt diet;;Mild daily exercise	Sunlight and heat trigger lupus flares, so patients are taught sun protection. Cold can also trigger Raynaud's in some patients.	الذئبة: الشمس والحرارة تهيج الأعراض.	أي عامل غالبا يزيد أعراض مريض الذئبة الحمراء؟
+9845	F2	C	0	A patient's gown becomes soiled during a procedure. What should the nurse do?	Continue the procedure and leave it;;Write an incident report;;Help the patient change into a clean gown;;Cover it with a blanket	A clean, dry gown protects the skin, reduces infection risk and keeps the patient's dignity.	نغير لبس المريض المتسخ.	ثوب المريض اتسخ أثناء الإجراء. وش تسوي الممرضة؟
+9851	A2	C	1	-	-	Under ACC/AHA guidelines, 140/90 or higher is stage 2. Older classifications (JNC 7) called 140–159/90–99 stage 1.	حسب ACC/AHA: من 140/90 وفوق مرحلة ثانية، والتصنيف القديم يعتبرها أولى.	ضغط المريض 148/92. وش تصنيفه حسب الإرشادات الحالية؟
+9855	A2	A	0	-	-	High potassium disturbs cardiac conduction and can cause fatal dysrhythmias.	بوتاسيوم عالي: خطر اضطراب نبض القلب.	البوتاسيوم مرتفع عند المريض. وش أخطر تأثير نراقبه؟
+9856	A2	C	0	-	-	Sodium below 135 mEq/L makes the serum dilute, which is a hypotonic state (hyponatremia).	صوديوم 128 = نقص صوديوم = Hypotonic.	صوديوم المريض 128. كيف نصنف هذا الاضطراب؟
+9866	F7	B	0	Which patient should be seen first?	Patient for routine follow-up;;Heart patient who ran out of diuretics and now has cough with sputum;;Patient with a scheduled procedure;;Patient requesting a prescription refill	Missed diuretics with cough and sputum suggest fluid overload and pulmonary edema, a breathing problem.	وقف المدر + كحة وبلغم = سوائل بالرئة، له الأولوية.	أي مريض نشوفه أول؟
+9870	F2	B	0	An IV infusion of D5NS is ordered at 100 mL/hr. What type of solution is this?	-	D5NS (dextrose 5% in 0.9% saline) has higher osmolality than plasma, so it is hypertonic.	D5NS محلول Hypertonic.	الطبيب طلب محلول D5NS. وش نوعه؟
+9875	D
+9878	D
+9880	D
+9884	A2	C	0	A patient has pain in the left iliac region. What is the most likely diagnosis?	-	The sigmoid colon lies in the left lower abdomen, so sigmoid diverticulitis causes pain there.	ألم أسفل يسار البطن = التهاب الرتوج السيني.	مريض عنده ألم بالمنطقة الحرقفية اليسرى. وش التشخيص الأرجح؟
+9905	F6	B	0	Which qualification is most appropriate for entering a nursing college program?	-	Nursing programs require a high school certificate with a science background.	دخول كلية التمريض: ثانوي علمي.	وش المؤهل المطلوب لدخول كلية التمريض؟
+9908	F7	A	1	A student's blood glucose reading is abnormally high, and the nurse repeats the test. What does this action represent?	Verification of the result;;Health education;;Treatment;;Documentation	An unexpected reading is repeated to confirm it before acting on it.	قراءة غريبة: نعيدها للتأكد.	قراءة سكر الطالب مرتفعة والممرضة أعادت الفحص. وش يمثل هذا التصرف؟
+9909	D
+9939	D
+9941	D
+9946	A3	B	0	A woman arrives at the ER with signs of abuse but denies it. What is the best nursing action?	-	A private, supportive conversation helps a frightened person feel safe enough to disclose.	اشتباه عنف: نسألها على انفراد.	مريضة عليها علامات عنف وتنكر. وش أفضل تصرف؟
+9957	X
+9958	X
+9961	M0	B	0	Which statement best describes gonorrhea in women?	The partner does not need testing;;It is often asymptomatic;;It occurs only without sexual contact;;It is always painful	Most women with gonorrhea have no symptoms, so testing and treating partners is essential.	السيلان عند النساء غالبا بدون أعراض.	أي وصف صحيح لمرض السيلان عند النساء؟
+9963	F6	A	0	A woman needs a blood transfusion and has been taught the risks and benefits. What is the next step?	-	After the explanation, informed consent must be obtained before starting the transfusion.	قبل نقل الدم: موافقة مستنيرة.	مريضة تحتاج نقل دم وشرحنا لها الفوائد والمخاطر. وش الخطوة الجاية؟
+9966	F5	C	1	A woman presents with hair loss, including the eyebrows, and pale yellowish skin. What should the nurse ask about first?	-	Hair loss with pale skin suggests a nutritional deficiency, so diet is explored. Thyroid disease should also be checked.	تساقط شعر وشحوب: نسأل عن الأكل، ونفحص الدرقية.	مريضة عندها تساقط شعر مع الحواجب وجلد شاحب مصفر. عن وش نسأل أول؟
+9990	F6	B	0	According to Levine's theory, nursing practice should focus on which of the following?	The human-to-human caring process with a spiritual dimension;;The person and the complexity of their relationship with the environment;;The balance of the behavioral system during illness;;The variables affecting human response to stressors	Levine's conservation model views the person as adapting to the environment while conserving energy and integrity.	ليفين: الإنسان وعلاقته بالبيئة (الحفظ).	حسب نظرية ليفين، على وش يركز التمريض؟
+9996	F0	A	1	Which white blood cell is most likely elevated after an allergic reaction to a bee sting?	-	Eosinophils rise in allergic reactions. Basophils and mast cells release the histamine.	الحساسية: ترتفع Eosinophils.	أي نوع من كريات الدم البيضاء يرتفع غالبا بعد حساسية لسعة النحل؟
+10002	D
+10003	A2	D	0	After a generalized tonic-clonic seizure, the patient is exhausted, sleepy, limp and drooling. Which phase is this?	Tonic phase;;Clonic phase;;Aura;;Postictal phase	The postictal phase follows the seizure and features sleepiness, confusion and limp muscles.	بعد التشنج: نعاس وخمول = Postictal.	بعد نوبة صرع كبرى المريض تعبان ونعسان ومرتخي. بأي مرحلة هو؟
+10008	L3	D	0	Which descriptive statistic arranges numerical values systematically from lowest to highest?	-	A frequency distribution lists values in order with how often each occurs.	ترتيب القيم من الأصغر للأكبر = توزيع تكراري.	أي أسلوب إحصائي وصفي يرتب القيم من الأقل للأعلى؟
+10011	X
+10012	D
+10014	D
+10016	M1	C	0	After discharge, which sign should the mother report immediately?	-	Persistent bleeding may indicate late postpartum hemorrhage.	نزيف مستمر بعد الولادة: بلاغ فوري.	بعد الخروج من المستشفى، أي علامة لازم الأم تبلغ عنها فورا؟
+10021	A2	C	0	After hemodialysis, which laboratory value should the nurse monitor closely?	-	Dialysis shifts potassium quickly, and abnormal levels can cause dysrhythmias.	بعد الغسيل: نراقب البوتاسيوم.	بعد غسيل الكلى، أي تحليل نراقبه بدقة؟
+10022	A2	B	0	Which diet is recommended for a patient on regular hemodialysis?	Low protein;;High protein;;High sodium;;High potassium	Dialysis removes amino acids, so protein needs increase. Low protein applies before dialysis starts.	مريض الغسيل: بروتين عالي، وقبل الغسيل بروتين قليل.	وش النظام الغذائي لمريض على غسيل كلوي منتظم؟
+10029	D
+10031	X

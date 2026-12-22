@@ -1,0 +1,40 @@
+10190	M2	B	0	When does breast milk jaundice usually appear?	Within 24 hours;;After the first week (7–10 days);;After 1 month;;After 3 months	Breast milk jaundice starts after the first week, unlike breastfeeding jaundice, which appears in the first days from poor intake.	صفار حليب الأم: بعد الأسبوع الأول.	متى يظهر عادة صفار حليب الأم؟
+10195	X
+10199	X
+10201	D
+10202	A0	C	0	What is the best definition of case fatality rate?	-	It shows how deadly a disease is among those who have it.	نسبة الوفيات بين المصابين بالمرض نفسه.	وش أفضل تعريف لمعدل إماتة الحالات؟
+10204	X
+10206	A2	A	1	At which PaO2 is oxygen therapy indicated for a patient with COPD?	55 mmHg or below;;70 mmHg;;80 mmHg;;95 mmHg	Long-term oxygen is indicated when PaO2 is 55 mmHg or less.	COPD: أكسجين إذا PaO2 يساوي 55 أو أقل.	عند أي مستوى PaO2 يحتاج مريض COPD أكسجين؟
+10210	A2	C	0	What is the most appropriate blood product for a patient with hemorrhage from upper GI bleeding?	Plasma;;Platelets;;Packed red blood cells;;Serum albumin	Packed red cells restore oxygen-carrying capacity with less volume than whole blood.	نزيف الجهاز الهضمي: كريات دم حمراء مركزة.	وش أنسب مشتق دم لمريض ينزف من الجهاز الهضمي العلوي؟
+10211	D
+10212	D
+10220	A2	C	0	Which complication of sickle cell anemia commonly causes severe pain?	Hemolytic crisis;;Aplastic crisis;;Vaso-occlusive crisis;;Hypovolemic crisis	Sickled cells block small vessels, causing ischemia and severe pain.	ألم المنجلية: انسداد الأوعية.	أي مضاعفة للأنيميا المنجلية تسبب ألم شديد؟
+10221	D
+10223	D
+10231	X
+10235	A2	A	1	Why is a patient taught to drink cranberry juice after a urinary stone is removed?	Help inhibit infection;;Increase urine output;;Inhibit urinary retention;;Dissolve the remaining stones	Cranberry helps keep bacteria from sticking to the urinary tract. Water is what best prevents new stones.	التوت البري: يقلل العدوى، والموية تمنع الحصى.	ليش ننصح المريض بعصير التوت البري بعد إزالة الحصوة؟
+10240	A2	A	0	A patient with diabetes has cold skin, tachycardia and diaphoresis at night. What should the nurse do first?	Check blood glucose;;Give a cup of orange juice;;Give insulin;;Call the physician	These are signs of hypoglycemia; a quick glucose check confirms it, then fast sugar is given.	تعرق وبرودة وتسارع نبض: نقيس السكر.	مريض سكر بالليل جلده بارد ونبضه سريع ومتعرق. وش أول شي نسويه؟
+10248	A2	D	0	A patient has severe dehydration. Which laboratory values are most important for assessing electrolyte balance?	Hemoglobin and hematocrit;;Bilirubin and albumin;;Calcium and chloride;;Sodium and potassium	Sodium and potassium are the main electrolytes affected by fluid loss.	الجفاف: صوديوم وبوتاسيوم.	مريض عنده جفاف شديد. أي تحاليل أهم لتوازن الأملاح؟
+10249	M2	A	0	Which describes Mongolian spots in a newborn?	-	They are harmless bluish patches over the lower back and buttocks that fade in childhood.	البقع المنغولية: زرقاء بأسفل الظهر.	وش وصف البقع المنغولية عند المولود؟
+10250	A2	A	0	What is paronychia?	-	Paronychia is infection of the skin fold around the nail.	Paronychia: التهاب حول الظفر.	وش هو الـ Paronychia؟
+10252	D
+10260	A2	B	0	A patient with DKA has received IV fluids. Labs now show high glucose and low potassium. What is the next action?	Give glucose;;Replace potassium;;Give more IV fluids only;;Discontinue all fluids	Low potassium must be corrected, because insulin drives potassium into cells and can cause fatal dysrhythmias.	حماض كيتوني وبوتاسيوم ناقص: نعوض البوتاسيوم.	مريض DKA بعد السوائل: السكر عالي والبوتاسيوم ناقص. وش الإجراء الجاي؟
+10261	X
+10264	X
+10265	D
+10266	X
+10271	D
+10272	D
+10275	F4	C	0	The doctor orders 1000 mL over 4 hours. What is the infusion rate?	125 mL/hr;;200 mL/hr;;250 mL/hr;;500 mL/hr	1000 mL ÷ 4 hours = 250 mL/hr.	1000 ÷ 4 = 250 مل بالساعة.	الطبيب طلب 1000 مل خلال 4 ساعات. كم المعدل؟
+10277	D
+10278	F2	B	0	A 24-hour urine collection is ordered. What should the nurse do first?	-	The first urine was made before the collection period, so it is discarded and the time is recorded.	بول 24 ساعة: نرمي أول عينة ونبدأ الحساب.	الطبيب طلب تجميع بول 24 ساعة. وش نسوي أول؟
+10280	F1	B	0	A doctor shouts at the nurse about a delayed blood transfusion. What is the best response?	"I will report you to the head nurse.";;"I'm sorry, I will do it now.";;"The intern will do it.";;Ignore the doctor	Staying calm and completing the overdue care puts the patient first; the behavior can be addressed later.	نهدي الموقف وننفذ، المريض أول.	الطبيب صرخ على الممرضة بسبب تأخر نقل الدم. وش أفضل رد؟
+10288	D
+10295	D
+10298	F7	A	0	What is the first nursing action during a hospital fire?	-	RACE: Rescue, Alarm, Confine, Extinguish.	الحريق RACE: الإنقاذ أول.	وش أول تصرف للممرضة وقت حريق بالمستشفى؟
+10303	A2	C	0	During a seizure, the patient has jerking of the limbs and head, blinking and frothy saliva. Which phase is this?	Tonic phase;;Postictal phase;;Clonic phase;;Prodromal phase	The clonic phase is rhythmic jerking; the tonic phase is stiffening.	رجفات متكررة = Clonic.	مريض أثناء التشنج عنده رجفات بالأطراف ورغوة. أي مرحلة؟
+10316	D
+10317	D
+10323	D
+10324	F2	C	0	During patient transfer, where should the urinary drainage bag be placed?	On the patient's abdomen;;Above the IV port;;Hanging below the stretcher;;On the floor	Keeping the bag below the bladder prevents backflow and infection.	كيس البول تحت مستوى المثانة ومو على الأرض.	وين نحط كيس البول وقت نقل المريض؟
+10326	F2	B	0	During a physical examination, the patient feels dizzy. What should the nurse do first?	-	Sitting the patient down prevents a fall; vital signs are checked next.	دوخة: نجلس المريض أول.	المريض داخ أثناء الفحص. وش نسوي؟
