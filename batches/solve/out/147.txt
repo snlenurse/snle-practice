@@ -1,0 +1,40 @@
+22340	L3	D	0	Researchers give one group a new medicine and compare wound healing with a control group. What type of study is this?	-	The researcher controls the treatment, so cause and effect can be tested.	الباحث يعطي علاج ويقارن = تجريبي.	باحثين يعطون دواء جديد ويقارنون التئام الجروح. وش نوع الدراسة؟
+22341	X
+22342	L1	C	0	Staff are highly motivated and eager to join research and quality projects. Which leadership style is most effective?	Laissez-faire;;Autocratic;;Collaborative or transformational;;Transactional	Shared goals and inspiration build on the team's existing energy.	فريق متحمس: قيادة تشاركية أو تحويلية.	فريق متحمس للبحث والجودة. أي أسلوب قيادة أفضل؟
+22343	L3	C	0	What best describes a poster presentation in research?	-	A poster shows the aim, method and main results in short text and pictures.	البوستر: ملخص بصري للدراسة.	وش أفضل وصف للبوستر البحثي؟
+22347	L3	B	0	-	-	They turn the best available research into clear recommendations for practice.	إرشادات مبنية على أفضل دليل.	وش نسمي الإرشادات المبنية على أفضل بحث؟
+22349	D
+22350	X
+22352	D
+22354	D
+22355	D
+22356	D
+22357	D
+22358	D
+22368	D
+22370	D
+22381	L3	B	0	A nurse asks an expert to evaluate whether a research tool measures what it should. What is being checked?	-	Expert review supports content validity; reliability is consistency of results.	رأي الخبراء = Validity.	ممرضة طلبت من خبير يقيّم أداة البحث. وش نتأكد منه؟
+22382	L3	A	0	Only one patient's condition and response to treatment are analyzed in detail. What type of research is this?	In-depth case study;;Randomized trial;;Cross-sectional study;;Cohort study	A case study gives rich detail, but its results cannot be generalized.	مريض واحد بالتفصيل = Case study.	دراسة تحلل حالة مريض واحد بالتفصيل. وش نوعها؟
+22385	D
+22387	L3	C	0	A researcher has finished the study and analyzed the results. What is the final step?	Data collection;;Choosing the sample;;Dissemination of the findings;;Writing the hypothesis	Publishing and presenting results lets others use the evidence.	آخر خطوة: نشر النتائج.	باحثة خلصت الدراسة وتحليلها. وش آخر خطوة؟
+22388	D
+22395	D
+22396	D
+22406	L3	B	0	What is the first step in evidence-based practice?	-	A clear PICOT question guides the search, then the evidence is appraised, applied and evaluated.	أول خطوة: سؤال سريري PICOT.	وش أول خطوة بالممارسة المبنية على الدليل؟
+22412	D
+22413	D
+22420	L3	B	1	A researcher wants to move her educational sessions from a school to Zoom. What should she do first?	-	A change in the study method needs ethics committee approval before it starts. Other steps such as scheduling follow.	تغيير طريقة البحث: موافقة أخلاقية أول.	باحثة تبي تحول الجلسات من المدرسة لزوم. وش أول خطوة؟
+22421	L3	B	0	Educational sessions at a school brought no improvement. What should the nurse researcher do?	-	Evaluation shows why learning failed, so that the method can be fitted to the learners.	ما فيه تحسن: نقيّم الطريقة ونعدلها.	جلسات تثقيف بمدرسة بدون تحسن. وش تسوي الباحثة؟
+22427	D
+22428	L3	A	0	Which measure shows the risk of injuries among nurses over a specific period?	Incidence;;Case study;;Survey;;Audit	Incidence counts new cases in a population at risk during a set time.	حالات جديدة خلال فترة = Incidence.	أي مقياس يبين خطر إصابات الممرضات خلال فترة؟
+22429	L3	B	0	A device gives consistent measurements across repeated trials. What is this called?	-	Reliability means the same result each time; validity means measuring the right thing.	نتائج ثابتة = Reliability.	جهاز يعطي نفس القراءة كل مرة. وش يسمى؟
+22430	L3	C	0	A study explores the cultural practices of a specific community. Which method is this?	-	The researcher observes and describes the group's way of life.	ثقافة مجتمع = Ethnography.	بحث يدرس عادات وثقافة مجتمع. أي منهج؟
+22432	D
+22433	D
+22436	L3	C	1	What is the best design to test whether a certain bandage causes skin irritation in children?	-	Random groups give the strongest proof of cause. If harm is strongly suspected, an observational cohort study is safer ethically.	إثبات السبب: تجربة عشوائية.	أي تصميم أفضل نثبت فيه إن ضماد يسبب تهيج الجلد؟
+22439	L3	A	0	A research table presents numerical variables and statistical values. What does this represent?	-	Numbers are summarized and tested in the results section before their meaning is discussed.	جدول أرقام = تحليل إحصائي.	جدول بحث فيه أرقام وقيم إحصائية. وش يمثل؟
+22447	D
+22448	L3	D	0	A nurse wants to judge how effective a prevention method is from previous studies. Which method is best?	Case study;;New experiment;;Survey;;Systematic review	It gathers and appraises all relevant studies on one question.	من دراسات سابقة = مراجعة منهجية.	ممرضة تبي تعرف فعالية الوقاية من دراسات سابقة. أي منهج؟
+22450	D
+22460	D
+22468	L3	D	0	A study takes its sample only from residents of Riyadh. What does the sample represent?	-	Findings apply to this group and cannot be generalized to the whole country.	عينة من الرياض تمثل فئة محددة.	دراسة عينتها من سكان الرياض بس. وش تمثل؟

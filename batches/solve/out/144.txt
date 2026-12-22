@@ -23,7 +23,7 @@
 21958	L1	A	0	A nurse resists using electronic records. What should the manager do first?	-	Fear of technology is common, and training can then be fitted to her needs.	نسمع مخاوفها ثم ندربها.	ممرضة رافضة الملف الإلكتروني. وش تسوي المديرة أول؟
 21960	X
 21966	D
-21975	A2	B	0	Which measure helps relieve morning stiffness in rheumatoid arthritis?	-	Warmth relaxes the joints; cold is used for acutely swollen joints.	تيبس الصباح: حرارة.	وش يخفف تيبس الصباح لمريض الروماتويد؟
+21975	A2	B	0	Which measure helps relieve morning stiffness in rheumatoid arthritis?	Flex the fingers forcefully during pain;;Apply warm pads or take a warm shower in the early morning;;Keep the joints still all day;;Take extra pain medication without a prescription	Warmth relaxes the joints; cold is used for acutely swollen joints.	تيبس الصباح: حرارة.	وش يخفف تيبس الصباح لمريض الروماتويد؟
 21979	L1	C	0	A child is in protective isolation after a stem cell transplant. Which task can be delegated to a nursing assistant?	Teaching the child about hand washing;;Explaining isolation to the family;;Stocking the room with protective equipment;;Assessing for infection	Stocking supplies is routine; teaching and assessment belong to the nurse.	المساعدة: تجهز المستلزمات.	طفل بعزل وقائي. أي مهمة نفوضها للمساعدة؟
 21983	X
 21986	L1	A	0	Which statement shows "esprit de corps" in a team?	-	It means team spirit and harmony, one of Fayol's management principles.	روح الفريق = Esprit de corps.	أي جملة تمثل روح الفريق esprit de corps؟

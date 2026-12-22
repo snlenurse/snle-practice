@@ -20,7 +20,7 @@
 22306	X
 22307	L3	D	0	Which is NOT a step in qualitative research?	Literature review;;Data collection;;Selecting participants;;Testing a hypothesis	Qualitative research explores experiences; testing a hypothesis belongs to quantitative research.	البحث النوعي بدون فرضية.	أي خطوة مو من البحث النوعي؟
 22308	L3	D	0	A long-term disabled patient insists on his own way of care, although research supports another method. What should the nurse do?	-	Evidence-based practice joins research, clinical expertise and patient preference.	نوازن بين رغبة المريض والدليل.	مريض مصر على طريقته والبحث يقول غيرها. وش تسوي الممرضة؟
-22310	L3	D	0	A questionnaire was sent to 200 people, and 120 answered. What is the response rate?	-	120 ÷ 200 × 100 = 60%.	120 ÷ 200 = 60%.	استبيان لـ200 شخص وجاوب 120. كم نسبة الاستجابة؟
+22310	L3	D	0	A questionnaire was sent to 200 people, and 120 answered. What is the response rate?	-	120 ÷ 200 × 100 = 60%.	نسبة الاستجابة: 120 ÷ 200 = 60%.	استبيان لـ200 شخص وجاوب 120. كم نسبة الاستجابة؟
 22314	D
 22318	D
 22319	D

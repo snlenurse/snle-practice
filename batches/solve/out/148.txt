@@ -1,0 +1,40 @@
+22469	D
+22475	D
+22478	L3	A	0	A researcher chooses participants who are easy to reach. Which sampling method is this?	-	It is quick and cheap but has a high risk of bias.	الأسهل وصولا = Convenience.	باحث اختار المشاركين الأسهل وصولا. أي نوع عينة؟
+22484	L3	C	0	A researcher compares patients who have a disease with people who do not, looking for past exposure. Which study is this?	-	It starts with the outcome and looks back; a cohort starts with the exposure.	مرضى وأصحاء ونرجع للماضي = Case-control.	باحث يقارن مرضى بأصحاء ويبحث عن تعرض سابق. أي دراسة؟
+22499	L3	C	0	In a qualitative study, new interviews bring no new themes. What is this called?	Theoretical sampling;;Triangulation;;Data saturation;;Randomization	Saturation tells the researcher that data collection can stop.	ما فيه معلومات جديدة = Saturation.	مقابلات البحث ما عاد تعطي معلومات جديدة. وش يسمى؟
+22502	L3	C	0	Every member of the population has an equal chance of being selected. Which sampling is this?	-	Equal chance lowers selection bias and supports generalization.	فرصة متساوية = عشوائية بسيطة.	كل فرد له نفس فرصة الاختيار. أي نوع عينة؟
+22523	D
+22527	D
+22547	D
+22548	L3	B	0	-	-	Qualitative studies describe feelings and meanings in words.	تجارب المرضى بدون تدخل = نوعي.	دراسة تستكشف تجارب المرضى بدون تدخل. وش نوعها؟
+22555	L3	A	0	Which of these is NOT a specific research objective?	The study will help future nursing researchers;;To find the relationship between knowledge and staff characteristics;;To measure nurses' knowledge of needle-stick prevention;;To describe the characteristics of staff nurses	Who benefits from a study is its significance, not an objective.	الفائدة للباحثين = أهمية البحث مو هدف.	أي من هذي مو هدف محدد للبحث؟
+22557	L3	A	0	A study is titled "Knowledge and practice of staff nurses in preventing needle-stick injuries." What is the general objective?	To determine nurses' knowledge and practice of needle-stick prevention;;To describe the nurses' ages only;;To relate knowledge to years of experience;;To measure knowledge only	The general objective covers the whole title, and specific objectives divide it into parts.	الهدف العام يطابق العنوان كامل.	بحث عن معرفة وممارسة الممرضات للوقاية من وخز الإبر. وش الهدف العام؟
+22564	L3	B	0	The researcher cannot link the answers to the person who gave them. Which right is protected?	Confidentiality;;Anonymity;;Justice;;Volunteerism	With confidentiality, the researcher knows the identity but keeps it private.	حتى الباحث ما يعرف مين = Anonymity.	الباحث ما يقدر يربط الإجابات بصاحبها. أي حق محفوظ؟
+22574	D
+22576	D
+22577	D
+22578	D
+22581	D
+22582	X
+22589	L3	A	1	What type of data is mainly needed at once for a patient with a myocardial infarction in the emergency department?	-	Vital signs, ECG and troponin are measured facts that guide fast treatment. The patient's own report of pain is also collected.	الطوارئ: بيانات رقمية وفورية وموضوعية.	وش نوع البيانات اللي نجمعها فورا لمريض جلطة قلب؟
+22598	L3	B	0	"Ask" and "appraise" are steps in which process?	-	The steps are ask, acquire, appraise, apply and assess.	Ask ثم Appraise = EBP.	خطوات ask وappraise جزء من وش؟
+22601	L3	B	0	Which instruction protects confidentiality in a focus group?	"You may share this with anyone.";;"What we discuss stays in this group and is not told to others.";;"Tell your families about it.";;"Post the discussion online."	Every member must agree to keep what others say private.	الكلام يبقى داخل المجموعة.	أي تعليمات تحفظ السرية بمجموعة نقاش بحثية؟
+22608	L3	C	1	After choosing the research problem, what should a nurse researcher do first?	-	Reading earlier work shows what is known and helps form the hypothesis. If "identify the problem" is an option, it comes before this.	بعد المشكلة: مراجعة الأدبيات.	بعد تحديد مشكلة البحث، وش أول خطوة؟
+22613	L3	C	0	A study measures the current knowledge and practice of nurses in preventing needle-stick injuries. Which type is it?	-	It describes what exists now without changing any variable.	يصف الوضع الحالي = وصفي.	دراسة تقيس معرفة الممرضات الحالية بوخز الإبر. وش نوعها؟
+22618	L3	A	0	What is a limitation of longitudinal studies when participants drop out?	-	People are lost over the years, so many must be enrolled at the start.	الدراسة الطولية: تحتاج عينة كبيرة.	وش عيب الدراسة الطولية إذا انسحب مشاركين؟
+22623	D
+22632	L1	D	0	Which conclusion about leadership characteristics is true?	-	Traits such as integrity and self-confidence help, but skills and the situation also matter.	بعض الصفات الشخصية تساعد القائد.	أي استنتاج صحيح عن صفات القائد؟
+22634	D
+22636	D
+22637	L3	A	1	Researchers use past records of factory workers exposed to a toxic substance and compare their disease rates with those of unexposed workers. Which study is this?	Cohort study;;Case series;;Cross-sectional study;;Randomized controlled trial	Groups are formed by exposure, so this is a retrospective cohort. If groups were formed by disease, it would be case-control.	مجموعات حسب التعرض = Cohort.	عمال تعرضوا لمادة سامة نقارنهم بغيرهم من السجلات. أي دراسة؟
+22642	D
+22649	L3	A	0	Researchers choose 10 primary health care centers in north Riyadh and take their sample from them. Which sampling is this?	-	Whole natural groups are selected instead of single individuals.	نختار مراكز كاملة = Cluster.	باحثين اختاروا 10 مراكز صحية وأخذوا العينة منها. أي نوع؟
+22650	D
+22651	D
+22659	D
+22662	D
+22671	L2	A	0	Standards of care may be based on all of the following EXCEPT:	-	Standards come from professional bodies, research and best performers, not personal opinions of one hospital's physicians.	المعايير ما تعتمد على رأي أطباء المستشفى.	معايير الرعاية تعتمد على كل هذي ما عدا؟
+22675	X
+22676	L3	C	0	Nurses in a medical unit want to do research on falls. What is the first step?	Collect data;;Select the design;;Formulate the research question;;Publish the results	A clear question directs the literature review and design.	أول شي: سؤال البحث.	ممرضات يبون يسوون بحث عن السقوط. وش أول خطوة؟
+22678	D

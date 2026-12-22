@@ -1,0 +1,40 @@
+22683	X
+22691	L3	B	0	What is a research hypothesis?	-	It is a testable expected answer, for example "more exercise lowers blood pressure."	الفرضية: توقع علاقة بين متغيرات.	وش تعريف فرضية البحث؟
+22698	L3	B	0	What is the purpose of a systematic review?	-	All good studies on one question are found, appraised and summarized by a clear method.	المراجعة المنهجية: ملخص شامل للأدلة.	وش هدف المراجعة المنهجية؟
+22699	X
+22701	L3	B	1	Which qualitative method best explores nurses' lived experience of medical errors?	-	Phenomenology studies how people live and understand an event. Other sources use observational studies to count errors.	تجربة معاشة = Phenomenology.	أي منهج نوعي يدرس تجربة الممرضات مع الأخطاء الطبية؟
+22710	X
+22711	X
+22719	L3	C	0	Which statement is NOT a null hypothesis?	There is no relationship between knowledge and practice;;There is no relationship between practice and age;;There is a significant relationship between knowledge and staff characteristics;;There is no difference between the two groups	A null hypothesis states no relationship or difference; this one states that a relationship exists.	الفرضية الصفرية: ما فيه علاقة.	أي جملة مو فرضية صفرية؟
+22722	X
+22730	L3	A	0	-	-	It predicts a relationship between two variables that can be tested: income and hygiene.	فرضية: علاقة بين متغيرين.	أي جملة تعتبر فرضية؟
+22739	X
+22747	D
+22748	X
+22755	L1	A	0	A nurse manager assigns competent people to fill the roles in the organization. Which process is this?	-	Staffing covers selecting, placing and developing people; scheduling only sets shifts.	تعيين الأكفاء بالأدوار = Staffing.	مديرة تعين أشخاص أكفاء بالمناصب. وش تسمى العملية؟
+22758	D
+22759	L1	B	1	A stable patient is diagnosed with a lung abscess. To which unit should the patient be admitted?	ICU;;Medical ward;;Cardiac ward;;Maternity ward	Treatment is mainly long-term IV antibiotics and drainage. Severe breathing failure or shock would need the ICU.	خراج رئة مستقر: قسم الباطنة.	مريض مستقر عنده خراج رئة. وين ندخله؟
+22761	D
+22766	D
+22767	F1	C	0	A student nurse asks about using touch in communication. What is the best answer?	Never touch any patient;;Touch patients as much as you like;;Each patient sees touch differently, so ask and consider culture;;Touch only the head	Touch may comfort one person and offend another.	اللمس يختلف من مريض لمريض.	طالبة تسأل عن اللمس بالتواصل مع المرضى. وش أفضل جواب؟
+22770	L1	B	0	A nurse manager wants communication to flow in all directions and workers to share decisions. Which structure fits?	Centralized;;Decentralized;;Autocratic;;Bureaucratic	Decisions are made close to the patient by those who do the work.	مشاركة بالقرار = Decentralized.	مديرة تبي تواصل بكل الاتجاهات ومشاركة بالقرار. أي هيكل؟
+22771	L1	D	0	What is the main role of a charge nurse?	-	She organizes staff, assignments and flow of care for the shift.	المسؤولة: تنسيق رعاية المرضى.	وش الدور الأساسي لممرضة الشفت المسؤولة؟
+22772	D
+22774	D
+22775	X
+22778	L1	B	0	Nurses complain loudly that the shift schedule is unfair. What is the best way for the manager to respond?	-	Taking part in the solution makes the schedule fairer and more accepted.	جدول غير عادل: اجتماع وتعديل مشترك.	ممرضات يشتكون من جدول غير عادل. وش أفضل حل للمديرة؟
+22780	D
+22782	A0	B	0	Which of these is an obstacle to implementing primary health care?	-	If leaders or the public think it is only basic treatment, prevention and participation are neglected.	عائق الرعاية الأولية: سوء فهم المفهوم.	أي من هذي عائق لتطبيق الرعاية الصحية الأولية؟
+22783	D
+22784	L1	B	1	Night-shift ICU staff respond poorly to emergencies. What should the manager do?	-	Drills and training correct the skill gap. A senior nurse on the shift also helps in the short term.	ضعف بالطوارئ: تدريب.	فريق الليل بالعناية ضعيف بالطوارئ. وش تسوي المديرة؟
+22786	X
+22787	D
+22800	L1	B	0	A new nurse complains of work overload. What should the head nurse do?	-	Checking the real workload and supporting her prevents errors and burnout.	ضغط شغل: نقيّم وندعم.	ممرضة جديدة تشتكي من ضغط الشغل. وش تسوي الرئيسة؟
+22825	L1	A	0	A nurse manager faces a severe staff shortage on one shift. What is the best immediate solution?	-	Floating staff covers the gap quickly without tiring the same nurses.	نقص فوري: ممرضة من قسم ثاني.	نقص شديد بالممرضات بشفت. وش أفضل حل فوري؟
+22832	D
+22835	D
+22837	L1	D	0	On a busy, short-staffed shift, a companion says his patient needs an asthma inhaler and no nurse has come. What should the charge nurse do first?	Explain the shortage to him;;Ask him to wait;;Write an incident report;;Assess the patient and give the ordered inhaler herself	A breathing problem comes before explanations and paperwork.	ربو يحتاج بخاخ: تروح بنفسها.	مرافق يقول مريضه يحتاج بخاخ وما جاه أحد. وش تسوي المسؤولة أول؟
+22845	L1	C	0	Night and day nurses are in conflict about the duty schedule. What should the nurse manager do?	-	Both groups are heard together and agree on a fair solution.	خلاف الشفتات: اجتماع وحل.	خلاف بين ممرضات الليل والنهار على الجدول. وش تسوي المديرة؟
+22849	X
+22850	D
+22853	L1	C	0	What is an advantage of a centralized organization?	It uses vision as the core of leadership;;It reflects the interests of workers;;It allows quick decisions;;It increases staff independence	Few people decide, so decisions are fast and uniform, but staff have less say.	المركزية: قرار سريع.	وش ميزة المنظمة المركزية؟

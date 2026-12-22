@@ -1,0 +1,9 @@
+22856	L1	C	0	A medical nurse is asked to work a shift in a short-staffed behavioral unit where she has no experience. What is the best response?	"I will go, and hopefully someone will do my work.";;"I refuse to go.";;"I have no experience there, but I can help with duties similar to those on my unit.";;"I will go and take any patient without help."	She supports the team while staying within her competency and stating her limits.	تروح وتسوي المهام اللي تتقنها.	ممرضة باطنية طلبوا منها قسم نفسي بدون خبرة. وش أفضل رد؟
+22861	L1	A	0	Which task is NOT part of the controlling process?	-	Preparing policies is planning; controlling reviews, evaluates and checks performance.	كتابة السياسات = تخطيط مو رقابة.	أي مهمة مو من وظيفة الرقابة controlling؟
+22869	D
+22870	L1	C	0	The Ministry of Health runs an annual training program for newly graduated nurses. What is this called?	Staffing;;Directing;;Staff development;;Controlling	It builds knowledge and skills through orientation and continuing education.	تدريب الخريجين = تطوير الموظفين.	برنامج سنوي لتدريب الممرضين الخريجين. وش يسمى؟
+22883	D
+22891	D
+22893	L1	C	0	Which action best reflects transformational leadership?	-	Rewards for output and stepping in only for mistakes are transactional.	إلهام وتوجيه الفريق = Transformational.	أي تصرف يمثل القيادة التحويلية؟
+22898	D
+22904	L1	B	0	Which task belongs to the head nurse's management role?	Perform arterial blood gas analysis;;Prepare the unit budget;;Help a patient walk with a cane;;Do a wound dressing	Budgeting is a management duty, while the other tasks are direct care.	رئيسة التمريض: ميزانية القسم.	أي مهمة من دور رئيسة التمريض الإداري؟
