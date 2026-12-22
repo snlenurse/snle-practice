@@ -1,0 +1,40 @@
+12438	D
+12439	A3	B	0	A patient with obsessive-compulsive disorder brushes and flosses up to fifty times a day. What is the patient trying to accomplish?	-	Compulsions temporarily reduce the anxiety caused by obsessive thoughts.	السلوك القهري: يخفف القلق.	مريض وسواس قهري يفرش أسنانه 50 مرة باليوم. وش يحاول يحقق؟
+12442	D
+12443	D
+12447	A3	B	1	What is the best nursing approach for a patient with schizophrenia who is becoming aggressive?	Physically restrain the patient first;;Use calm therapeutic communication and build trust;;Isolate the patient immediately;;Argue with the patient	Least restrictive measures come first. Restraint or seclusion is used only for immediate danger.	نهدي بالكلام أول، والتقييد آخر حل.	مريض فصام بدأ يصير عدواني. وش أفضل أسلوب تمريضي؟
+12448	A3	B	0	A patient has mania with delusions and hallucinations. What is the priority nursing diagnosis?	Imbalanced nutrition;;Risk for violence;;Disturbed sensory perception;;Social isolation	Psychosis with high energy can lead to harm to self or others, so safety comes first.	هوس وهلاوس: خطر عنف، السلامة أول.	مريض عنده هوس وضلالات وهلاوس. وش التشخيص التمريضي الأولوي؟
+12450	A3	B	0	A patient learns relaxation and is then exposed gradually to a feared object. Which technique is this?	Flooding;;Systematic desensitization;;Aversion therapy;;Token economy	Stepwise exposure with relaxation reduces fear; flooding is sudden, full exposure.	تعريض تدريجي مع استرخاء.	مريض يتعلم الاسترخاء ونعرضه بالتدريج للشي اللي يخافه. وش اسم الأسلوب؟
+12451	A3	D	1	A teenager with bipolar disorder, one week after admission, has incoherent speech and vision and hearing problems. What is essential to monitor and report?	Visual and auditory hallucinations;;Frequency of mood swings;;Level of agitation only;;Medication regimen and side effects	Slurred speech, blurred vision and ringing ears on mood stabilizers suggest drug toxicity, such as lithium.	كلام متلخبط ونظر مشوش: نشك بسمية الدواء.	مراهق ثنائي القطب صار كلامه غير واضح وعنده مشاكل نظر وسمع. وش نراقب ونبلغ؟
+12453	A3	C	1	An elderly patient constantly fears dying, and it affects daily life. How should the nurse interpret this?	Coping mechanism;;Denial;;Anxiety;;Mania	Persistent worry that interferes with life is anxiety. Some concern about death is normal in old age.	خوف مستمر من الموت = قلق.	مريض كبير يخاف من الموت باستمرار. كيف تفسره الممرضة؟
+12454	A3	B	0	-	-	Asking about his plan for the day shows respect and gives him control, which builds trust.	نسأله كيف يحب يرتب يومه.	كيف تبني الممرضة علاقة علاجية مع مريض نفسي؟
+12455	A3	B	0	Which activity is best for a patient with major depression?	Watch a crowded movie with others;;Plan today's activities together with the nurse;;Stay in bed until energy returns;;Lead a large group	Simple structured planning with one person gives a sense of control without overwhelming the patient.	الاكتئاب: نخطط يومه معه.	أي نشاط أنسب لمريض اكتئاب شديد؟
+12457	D
+12458	A3	B	0	What should the nurse do during meals for students with anorexia nervosa?	Force them to eat;;Provide one-to-one supervision;;Leave them alone;;Discuss calories during the meal	Supervision during and after meals prevents hiding food or purging, without a power struggle.	فقدان الشهية العصبي: إشراف وقت الأكل.	وش تسوي الممرضة وقت الأكل مع طالبات عندهم فقدان شهية عصبي؟
+12459	D
+12462	D
+12463	D
+12464	A3	A	0	What is the best nursing intervention for a patient with paranoid personality disorder?	-	These patients are suspicious, so honest, consistent communication slowly builds trust.	الشخصية الارتيابية: نبني الثقة.	وش أفضل تدخل لمريض اضطراب الشخصية الارتيابية؟
+12465	A3	A	0	A patient expresses suicidal thoughts and asks the nurse to keep them secret. What should the nurse do?	Report it immediately to the healthcare provider;;Keep it confidential;;Only document it;;Distract the patient	Confidentiality does not apply when life is at risk; the nurse stays with the patient and informs the team.	أفكار انتحارية: ما نكتمها، نبلغ فورا.	مريض قال عنده أفكار انتحارية وطلب من الممرضة تكتم السر. وش تسوي؟
+12466	D
+12468	D
+12470	F5	B	0	Which term describes a normal respiratory rate, rhythm and depth?	Apnea;;Eupnea;;Bradypnea;;Tachypnea	Eupnea is normal breathing at 12–20 breaths per minute in adults.	تنفس طبيعي = Eupnea.	أي مصطلح يوصف التنفس الطبيعي؟
+12471	X
+12472	A3	B	0	A physician recommends ECT for a patient with severe depression. What is ECT?	A mild electric current through the heart;;Brief electrical stimulation of the brain under anesthesia;;Brain surgery;;Light therapy	ECT produces a short controlled seizure under anesthesia; brief memory loss may follow.	ECT: تحفيز كهربائي للدماغ تحت التخدير.	الطبيب نصح بجلسات ECT لمريض اكتئاب شديد. وش هي؟
+12473	D
+12474	F4	B	0	A patient taking an MAOI must avoid tyramine in food. What is the risk?	Stomach upset;;Hypertensive crisis;;Kidney stones;;Hypoglycemia	MAOIs block the breakdown of tyramine, which then releases norepinephrine and sharply raises BP.	MAOI مع التيرامين: ارتفاع ضغط خطير.	مريض ياخذ MAOI ولازم يتجنب التيرامين. وش الخطر؟
+12475	A3	C	1	A patient with schizophrenia is hallucinating and becoming aggressive. What is the best nursing action?	Restrain immediately;;Leave the patient in the group;;Move the patient to a quiet separate room;;Argue about the voices	A quiet room lowers stimulation and protects others. Medication is given as ordered if this fails.	نقله لغرفة هادية.	مريض فصام عنده هلاوس وعدواني. وش أفضل تصرف؟
+12477	A3	B	0	A patient calls the nurse "my sister," and the nurse replies, "I am your nurse; your sister is not here." Which technique is this?	Placing events in sequence;;Presenting reality;;Giving false reassurance;;Reflecting	Presenting reality calmly corrects a misperception without arguing.	تصحيح الواقع بهدوء = Presenting reality.	مريض ينادي الممرضة أختي، وردت: أنا ممرضتك وأختك مو هنا. وش اسم الأسلوب؟
+12478	M3	A	0	What are the three stages of separation anxiety in a hospitalized child, in order?	Protest, despair, detachment;;Despair, protest, detachment;;Detachment, protest, despair;;Denial, anger, acceptance	The child first cries, then becomes sad and withdrawn, and finally seems to adjust but is detached.	احتجاج ثم يأس ثم انفصال.	وش مراحل قلق الانفصال الثلاث بالترتيب؟
+12479	D
+12485	A3	C	0	A patient with depression tells the nurse, "I'm going to end it all tonight." What is the most important intervention?	Call the family only;;Encourage a walk alone;;Assess immediate safety and start suicide precautions;;Promise to keep it secret	A stated intent with a time is an emergency, so the patient is never left alone.	نية واضحة: احتياطات انتحار فورا.	مريض اكتئاب قال: بنهي كل شي الليلة. وش أهم تدخل؟
+12487	D
+12488	D
+12490	D
+12491	A3	A	1	A woman is admitted with an affective disorder; she has anger, stammering and panic followed by apathy. How should the nurse manage her?	-	Support and therapeutic communication meet all her emotional changes and build trust. A calm environment helps too.	دعم وتواصل علاجي.	مريضة عندها اضطراب وجداني وغضب وتأتأة وهلع ثم خمول. كيف تتعامل معها الممرضة؟
+12492	X
+12494	D
+12495	A3	A	0	-	-	Hallucinations, especially hearing voices, are a hallmark of schizophrenia.	الهلاوس: الفصام.	أي اضطراب نفسي مرتبط أكثر بالهلاوس؟
+12496	L1	A	0	A nurse colleague says she stopped her bipolar medication, and she is behaving unusually at work. What should the nurse do?	-	Impaired behavior may put patients at risk, so it is reported to the supervisor.	سلامة المرضى أول: نبلغ المشرفة.	زميلة وقفت علاج ثنائي القطب وتصرفاتها غريبة. وش تسوي الممرضة؟
+12497	A3	C	0	A patient treated for major depression suddenly becomes energetic and plans a party at 4 a.m. What does this indicate?	Normal behavior;;Full recovery;;Switch to mania;;Dementia	Antidepressants can trigger mania in a person with unrecognized bipolar disorder.	نشاط مفاجئ مع علاج الاكتئاب = تحول لهوس.	مريض اكتئاب فجأة صار نشيط ويخطط حفلة 4 الفجر. وش يدل؟
+12498	D

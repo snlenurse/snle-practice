@@ -1,0 +1,40 @@
+13018	D
+13019	D
+13020	A3	A	0	A client on an antipsychotic develops muscle rigidity, fever and tachycardia. After holding the drug, what should the nurse do first?	Notify the physician immediately;;Give the next dose early;;Encourage exercise;;Give an anxiolytic and wait	This is neuroleptic malignant syndrome, a medical emergency.	تصلب وحرارة مع مضاد ذهان: بلاغ فوري.	مريض على مضاد ذهان صار عنده تصلب وحرارة وتسارع نبض. بعد وقف الدواء، وش أول شي؟
+13025	D
+13030	X
+13032	X
+13033	D
+13034	A3	C	0	A young woman with dissociative fugue has left home and forgotten her identity. What should the nurse do initially?	-	Forcing memories increases anxiety; safety and calm allow memory to return gradually.	بيئة آمنة وبدون ضغط على الذاكرة.	شابة تركت بيتها ونسيت هويتها. وش أول تصرف للممرضة؟
+13036	D
+13039	D
+13048	D
+13049	D
+13051	D
+13057	A3	A	0	A patient sees the IV tubing and believes it is a snake. What is this called?	Illusion;;Delusion;;Hallucination;;Obsession	An illusion misinterprets a real object; a hallucination has no real stimulus.	شي حقيقي ونفسره غلط = Illusion.	مريضة شافت أنبوب المحلول وحسبته ثعبان. وش يسمى؟
+13061	D
+13066	D
+13069	F0	C	0	Which neurotransmitter is mainly reduced in Alzheimer's disease?	-	Loss of acetylcholine affects memory; cholinesterase inhibitors such as donepezil help preserve it.	الزهايمر: نقص الأستيل كولين.	أي ناقل عصبي ينقص بمرض الزهايمر؟
+13070	D
+13073	A3	A	0	Which intervention is most helpful for a patient with Alzheimer's disease?	Keep a fixed daily schedule;;Change the routine often;;Use restraints;;Teach complex new skills	A predictable routine reduces confusion and anxiety.	الزهايمر: روتين يومي ثابت.	أي تدخل يفيد مريض الزهايمر أكثر؟
+13074	X
+13078	A3	C	0	A patient says that people on television are talking about him. What is this an example of?	Grandiose delusion;;Somatic delusion;;Delusion of reference;;Nihilistic delusion	The patient believes that neutral events refer personally to him.	يحسب التلفزيون يتكلم عنه = Reference.	مريض يقول إن الناس بالتلفزيون يتكلمون عنه. وش هذا؟
+13080	D
+13084	D
+13085	D
+13086	A2	A	1	A patient with cancer has pain of 8/10 and depression. The family insists on full treatment, but the patient wants comfort only. What is the priority nursing diagnosis?	-	Severe pain is the immediate need. The conflict over treatment is addressed next, supporting the patient's own choice.	ألم 8/10 له الأولوية.	مريض سرطان ألمه 8/10 ومكتئب ويبي راحة فقط والأهل يبون علاج كامل. وش التشخيص الأولوي؟
+13087	A3	B	0	A patient with schizophrenia says, "I am the king of the world." What is the nurse's best response?	"Tell me more about your kingdom.";;"I am your nurse, and you are in the hospital. How are you feeling?";;"That is ridiculous.";;"You should be quiet."	The nurse neither argues with nor supports the delusion, and gently presents reality.	ما نجادل ولا نأيد: نقدم الواقع بلطف.	مريض فصام قال: أنا ملك العالم. وش أفضل رد؟
+13089	L3	B	1	A study looks at the sociodemographic profile of nursing students and their risk for depression. Which research purpose is this?	Prescription;;Exploration;;Control;;Experimentation	It explores and describes factors related to depression without changing anything.	يستكشف العوامل = Exploration.	دراسة عن خصائص طلاب التمريض وخطر الاكتئاب. وش هدف البحث؟
+13090	D
+13091	D
+13092	D
+13099	D
+13100	D
+13101	D
+13104	D
+13105	A1	D	0	An ICU patient on sedation is in deep sleep and does not respond to a light tap or loud sound. What is the Ramsay sedation score?	2;;3;;4;;6	On the Ramsay scale, 6 means no response; 2 is calm and cooperative.	رامزي 6: ما فيه أي استجابة.	مريض عناية تحت التخدير ما يستجيب للنقر أو الصوت. كم مقياس رامزي؟
+13106	D
+13109	D
+13110	D
+13111	A3	C	0	A patient hears a voice telling him to harm himself. Which type of hallucination is this?	Visual;;Tactile;;Auditory;;Olfactory	Hearing voices is auditory; a command to harm requires immediate safety measures.	يسمع صوت = هلوسة سمعية.	مريض يسمع صوت يقول له يأذي نفسه. وش نوع الهلوسة؟
+13117	A3	B	0	A patient comes alone for outpatient ECT. What should the nurse ask before discharge?	Do you have your car keys?;;Who will take you home?;;Do you want to drive now?;;Can you return to work today?	Drowsiness and confusion after ECT and anesthesia make driving unsafe, so an escort is needed.	بعد ECT ما يسوق: لازم أحد يوصله.	مريض جاء لحاله لجلسة ECT. وش نسأله قبل الخروج؟

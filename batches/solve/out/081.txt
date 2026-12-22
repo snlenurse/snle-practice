@@ -1,0 +1,40 @@
+12159	M3	A	1	Why is the vastus lateralis preferred over the gluteal sites for IM injections in infants?	The gluteal muscles are small and underdeveloped;;The thigh has no nerves;;Gluteal injections are painless;;The thigh has no blood vessels	Gluteal muscles develop with walking, so the thigh is the safest site before that. The dorsogluteal site also risks sciatic nerve injury.	الرضيع: عضلة المؤخرة صغيرة، فنستخدم الفخذ.	ليش نفضل عضلة الفخذ على المؤخرة لإبر الرضع؟
+12160	D
+12166	D
+12169	M1	A	0	A woman is in the active phase of labor and the fetal heart rate is 152 bpm. What should the nurse tell her?	The rate is normal;;Oxygen is needed immediately;;The baby is in distress;;An emergency cesarean is needed	The normal fetal heart rate is 110–160 bpm.	نبض الجنين 110-160 طبيعي.	حامل بالطلق النشط ونبض الجنين 152. وش تقول لها الممرضة؟
+12173	D
+12204	D
+12215	X
+12217	A2	A	0	A patient has crackles, fever and dullness on percussion. What is the most likely diagnosis?	Pneumonia;;Emphysema;;Pneumothorax;;Cor pulmonale	Consolidated lung sounds dull; emphysema and pneumothorax sound hyperresonant.	حرارة + خراخر + صوت أصم = التهاب رئة.	مريض عنده خراخر وحرارة وصوت أصم بالقرع. وش التشخيص؟
+12222	X
+12235	X
+12236	D
+12240	D
+12251	X
+12252	D
+12258	X
+12259	X
+12261	X
+12264	A2	B	0	A patient passes large amounts of dilute, water-like urine with a specific gravity of 1.001–1.005. What is the patient most likely developing?	-	Lack of ADH stops the kidneys from concentrating urine; in diabetes mellitus, glucose makes the specific gravity high.	بول كثير مخفف زي الموية = السكري الكاذب.	مريض بوله كثير ومخفف وكثافته 1.001-1.005. وش الحالة الأرجح؟
+12266	D
+12268	D
+12272	X
+12277	X
+12279	D
+12287	X
+12295	D
+12297	D
+12299	F2	C	0	How can the nurse protect the skin around a stoma from contact with stool?	Empty the pouch only when completely full;;Remove the barrier and inspect the skin monthly;;Resize the skin barrier opening to fit the stoma at each change;;Cut the opening much larger than the stoma	The stoma shrinks after surgery, so a snug opening (about 2–3 mm larger) keeps stool off the skin.	فتحة اللاصق على قد الستوما.	كيف نحمي الجلد حول الستوما من الفضلات؟
+12302	X
+12303	X
+12305	D
+12311	F6	B	1	Which best defines the environment in Orem's self-care model?	Modern society's values;;All conditions external to the individual that affect self-care;;The culture of each group only;;The healthcare system only	Orem sees environment as everything outside the person that influences the ability to provide self-care.	أوريم: البيئة كل ما حول الإنسان.	وش أفضل تعريف للبيئة بنموذج أوريم؟
+12322	D
+12325	X
+12327	D
+12329	X
+12334	X
+12336	X
+12343	X
+12345	D
+12347	D

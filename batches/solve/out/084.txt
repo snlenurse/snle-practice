@@ -1,0 +1,40 @@
+12499	A3	A	0	A woman wants to be a singer and joins a music academy although many people tell her that her voice is poor. Which defense mechanism is she using?	-	Denial is refusing to accept an uncomfortable reality.	ما تتقبل الواقع = Denial.	بنت تبي تصير مغنية ودخلت أكاديمية رغم إن الكل قال صوتها ضعيف. أي حيلة دفاعية؟
+12503	A3	C	0	-	-	It is open-ended and invites description; the others lead to yes/no answers.	سؤال مفتوح: احك لي عن بيتكم.	مراهق اكتئاب عمره 17. أي سؤال مفتوح أنسب لتقييم علاقته بأهله؟
+12514	A3	B	0	-	-	Isolation, insomnia and avoidance after a serious accident point to PTSD.	أعراض بعد حادث = PTSD.	امرأة ما طلعت من بيتها أسابيع وما تنام بعد حادث سيارة قوي. وش الحالة؟
+12521	A3	B	0	A patient with COPD suddenly becomes aggressive and then calms down. What is the most therapeutic response?	"Why are you angry?";;"How do your breathing problems affect how you feel?";;"You need to calm down.";;"I will call security."	It links feelings to the illness and invites the patient to talk. Low oxygen should also be ruled out.	نسأله عن تأثير ضيق النفس على مشاعره.	مريض COPD عصب فجأة ثم هدأ. وش أفضل رد علاجي؟
+12532	D
+12533	D
+12544	F4	A	0	Why does chemotherapy commonly cause nausea and anorexia?	It damages rapidly dividing GI cells and stimulates the vomiting center;;It increases appetite hormones;;It raises blood pressure;;It speeds up digestion	Chemotherapy harms fast-growing mucosal cells and triggers chemoreceptors in the brain.	الكيماوي يأثر على خلايا المعدة ومركز الترجيع.	ليش الكيماوي يسبب غثيان وقلة شهية؟
+12550	A3	B	0	A woman whose husband died of cancer insists she also has cancer although all tests are negative. What is this?	Conversion disorder;;Illness anxiety disorder;;Factitious disorder;;Normal grief	Illness anxiety disorder is a persistent fear of serious disease despite normal results.	خوف من المرض رغم سلامة الفحوصات.	زوجها توفى بالسرطان ومقتنعة إن عندها سرطان رغم سلامة الفحوصات. وش الحالة؟
+12574	M3	A	0	Which intervention helps an anxious, hospitalized 7-year-old fall asleep?	Offer warm milk before bed if allowed;;Keep bright lights on;;Encourage intense exercise at bedtime;;Offer cola in the evening	A familiar, calming bedtime routine promotes sleep; light, exercise and caffeine delay it.	حليب دافي وروتين هادي قبل النوم.	طفل عمره 7 منوم وقلقان ما ينام. وش يساعده؟
+12577	A3	C	1	After an argument, a man is restless, agitated and diaphoretic with distorted perception. What is his level of anxiety?	Mild;;Moderate;;Severe;;No anxiety	Severe anxiety narrows and distorts perception with strong physical signs. Panic adds loss of control or contact with reality.	إدراك مشوش وتعرق = قلق شديد.	رجل بعد هوشة متوتر ومتعرق وإدراكه مشوش. وش مستوى قلقه؟
+12579	D
+12582	D
+12584	A3	B	0	A new patient is admitted to the psychiatric unit. What should the nurse do first?	Measure height and weight;;Assess behavior and safety;;Write a report;;Teach the ward rules	Assessing behavior shows any danger to self or others and guides the care plan.	مريض نفسي جديد: نقيّم السلوك والسلامة.	مريض جديد بقسم النفسية. وش أول شي تسويه الممرضة؟
+12587	A3	A	0	A nurse notices bruises on a patient with Alzheimer's disease; the son denies any falls. What should the nurse emphasize?	-	Patients may fall and forget, so close supervision is taught. Unexplained bruises are also assessed for abuse.	كدمات عند مريض زهايمر: إشراف وسلامة.	مريض زهايمر عليه كدمات والولد ينفي السقوط. على وش تركز الممرضة؟
+12589	A3	C	0	-	-	Conversion turns emotional conflict into physical symptoms with no organic cause.	قلق يتحول لأعراض جسمية = Conversion.	مريض قلقه يظهر كأعراض جسمية بدون سبب عضوي. أي حيلة دفاعية؟
+12590	D
+12591	D
+12597	A3	B	0	What is the correct definition of anorexia nervosa?	Binge eating followed by purging;;Severe food restriction with significantly low body weight and fear of gaining weight;;Overeating due to emotions;;Avoiding only certain foods	Restriction with an intense fear of weight gain defines anorexia; bingeing and purging define bulimia.	تقييد شديد للأكل وخوف من الوزن.	وش التعريف الصحيح لفقدان الشهية العصبي؟
+12601	D
+12602	A3	B	0	What is the main goal of care in early dementia?	Reverse the disease completely;;Slow decline and maintain independence;;Move to an institution immediately;;Give physical care only	Dementia cannot be cured, so care keeps the patient functioning safely as long as possible.	الخرف المبكر: نبطئ التدهور ونحافظ على الاستقلالية.	وش الهدف الأساسي للرعاية ببداية الخرف؟
+12605	D
+12606	D
+12614	D
+12617	A3	B	0	A patient with schizophrenia yells at the nurse, who continues care without conflict or judgment. Which concept is applied?	Reassurance;;Acceptance;;Confrontation;;Advocacy	Acceptance means seeing the behavior as part of the illness and still respecting the person.	تقبل المريض بدون حكم = Acceptance.	مريض فصام صرخ على الممرضة وكملت رعايته بهدوء. أي مفهوم طبقت؟
+12620	D
+12625	A3	B	0	Anhedonia in a patient with schizophrenia is classified as which type of symptom?	Positive symptom;;Negative symptom;;Cognitive symptom;;Drug side effect	Negative symptoms are losses of normal function, such as pleasure, speech and motivation.	فقدان المتعة = عرض سلبي.	فقدان المتعة Anhedonia عند مريض الفصام يعتبر أي نوع من الأعراض؟
+12626	A3	D	0	A patient with a panic attack is diagnosed with acrophobia. What does this mean?	Fear of flying;;Fear of water;;Fear of closed spaces;;Fear of heights	Acrophobia is fear of heights; claustrophobia is fear of closed spaces.	Acrophobia: الخوف من الأماكن العالية.	مريض تشخص بـ acrophobia. وش تعني؟
+12637	D
+12639	A3	B	0	Which feature is most consistent with disorganized schizophrenia?	Hallucinations only;;Flat affect with disorganized speech and behavior;;Increased energy and rapid speech;;Normal behavior	Speech, behavior and emotional expression are disorganized or inappropriate.	الفصام غير المنتظم: كلام وسلوك مبعثر.	أي علامة تناسب الفصام غير المنتظم؟
+12641	D
+12642	D
+12645	A3	D	0	A patient is attention-seeking, dramatic and emotionally unstable. Which personality disorder is most likely?	Borderline;;Schizoid;;Antisocial;;Histrionic	Theatrical behavior and a need to be the center of attention define histrionic personality disorder.	درامي ويحب الانتباه = Histrionic.	مريض درامي ويبحث عن الانتباه. أي اضطراب شخصية؟
+12648	D
+12650	D
+12657	A3	A	1	A patient's anxiety shows as abdominal pain with no medical cause. What is this called?	Somatization;;Illusion;;Delusion;;Compulsion	Somatization is distress felt as pain or other body symptoms. Conversion disorder affects movement or sensation, such as paralysis.	قلق يظهر كألم = Somatization.	قلق المريض يظهر كألم بطن بدون سبب طبي. وش يسمى؟
+12660	A3	C	0	A patient's financial problems cause anxiety and poor sleep. Which areas of his life is stress affecting?	Environmental and sociocultural;;Environmental and spiritual;;Physical and psychological;;Sociocultural and spiritual	Poor sleep is a physical effect and anxiety is a psychological one.	قلة نوم = جسدي، وقلق = نفسي.	مشاكل مالية سببت للمريض قلق وقلة نوم. أي جوانب تأثرت؟
+12665	A3	B	0	What is the correct nursing action for a patient with active suicidal thoughts?	Check once at night;;Provide continuous one-to-one observation;;Call the family only;;Wait until morning	Constant observation in a safe environment prevents self-harm.	أفكار انتحارية: مراقبة مستمرة.	مريض عنده أفكار انتحارية نشطة. وش الإجراء الصحيح؟
+12667	D
+12682	D
+12683	A3	B	0	-	-	Staying calmly with the patient reduces fear while slow breathing is coached.	نوبة هلع: نبقى معه بمكان هادي.	مريض بنوبة هلع ويتنفس بسرعة. وش الأولوية؟

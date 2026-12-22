@@ -1,0 +1,40 @@
+12684	D
+12692	A3	B	0	A patient has an extremely elevated, euphoric and energetic mood out of proportion to the situation. Which disorder does this suggest?	Schizophrenia;;Bipolar disorder;;Obsessive-compulsive disorder;;Generalized anxiety disorder	An abnormally elevated mood with high energy is mania, the hallmark of bipolar disorder.	مزاج مرتفع جدا = ثنائي القطب.	مريض مزاجه مرتفع جدا ونشاطه زايد بدون سبب. أي اضطراب؟
+12711	D
+12714	D
+12716	D
+12723	D
+12728	A3	C	0	A patient with a panic attack is hyperventilating. What should the nurse do first?	Leave the patient alone;;Ask what triggered the attack;;Coach slow, controlled breaths;;Encourage rapid breathing	Slowing the breathing corrects the low CO₂ and eases dizziness and tingling; causes are explored later.	نعلمه يتنفس ببطء.	مريض بنوبة هلع ويتنفس بسرعة. وش أول تدخل؟
+12732	A3	C	0	A physician writes a PRN order for restraints. What should the nurse do?	Apply them whenever convenient;;Ask the family to apply them;;Clarify the order, because PRN restraint orders are not allowed;;Accept it for one week	Each use of restraints needs a new, time-limited order after assessment.	التقييد ما ينكتب PRN: نستوضح من الطبيب.	طبيب كتب أمر تقييد PRN. وش تسوي الممرضة؟
+12734	F4	B	0	Which drug is most likely to cause extrapyramidal side effects?	Clozapine;;Haloperidol;;Quetiapine;;Diazepam	First-generation antipsychotics such as haloperidol strongly block dopamine.	هالوبيريدول: أعراض حركية EPS.	أي دواء أكثر يسبب أعراض خارج هرمية EPS؟
+12746	A3	A	0	A patient laughs and talks to unseen voices. What should the nurse assess?	Auditory hallucinations;;Visual hallucinations;;Delirium tremens;;Memory loss	The nurse asks what the voices say, because commands to harm are dangerous.	يسمع أصوات: هلاوس سمعية.	مريض يضحك ويكلم أصوات ما نسمعها. وش نقيّم؟
+12747	A3	D	0	A patient hears voices telling him to harm himself. What is the priority nursing diagnosis?	Disturbed thought processes;;Social isolation;;Sleep deprivation;;Risk for self-directed violence	Command hallucinations can lead to self-harm, so safety is the priority.	أصوات تأمره يأذي نفسه: خطر إيذاء الذات.	مريض يسمع أصوات تأمره يأذي نفسه. وش التشخيص الأولوي؟
+12778	D
+12784	A3	C	0	After a traumatic event, a patient travels suddenly away from home and cannot recall his identity. Which type of disorder is this?	Schizophrenia;;Bipolar disorder;;Dissociative disorder (fugue);;Major depressive disorder	Dissociative fugue is sudden travel with loss of identity memory after trauma.	سفر مفاجئ ونسيان الهوية = Dissociative fugue.	مريض بعد صدمة سافر فجأة ونسي هويته. وش نوع الاضطراب؟
+12787	D
+12789	X
+12791	F7	B	0	A patient with Alzheimer's disease falls because he forgot how to use the call bell. Which type of risk factor is this?	Physical;;Cognitive;;Environmental;;Mechanical	Memory loss is a problem of thinking, so it is a cognitive risk factor.	نسيان = عامل خطر معرفي.	مريض زهايمر طاح لأنه نسي يستخدم الجرس. وش نوع عامل الخطر؟
+12799	D
+12809	A3	C	0	A patient has a long history of self-harm and unstable relationships. Which disorder does the nurse suspect?	Schizophrenia;;Bipolar disorder;;Borderline personality disorder;;Narcissistic personality disorder	Unstable relationships, impulsivity and fear of abandonment are typical of borderline personality.	علاقات متقلبة وإيذاء ذات = Borderline.	مريض عنده تاريخ إيذاء ذات وعلاقات غير مستقرة. أي اضطراب نشتبه فيه؟
+12811	D
+12816	A3	C	0	A patient newly diagnosed with cancer expresses sadness and talks about her needs. Which action should the nurse prioritize?	Offer sympathy;;Change the subject;;Listen actively to her concerns;;Say everything will be fine	Active listening shows empathy and identifies what she really needs.	الاستماع الفعال أول.	مريضة سرطان جديدة تعبر عن حزنها واحتياجاتها. وش الأولوية؟
+12847	X
+12864	F4	C	0	A patient with schizophrenia has anhedonia, social withdrawal and flat affect. Which medication class is most appropriate?	Typical antipsychotic;;Benzodiazepine;;Atypical antipsychotic;;Stimulant	These are negative symptoms, which respond better to atypical antipsychotics.	الأعراض السلبية: مضاد ذهان غير تقليدي.	مريض فصام عنده فقدان متعة وانعزال. أي فئة أدوية أنسب؟
+12865	D
+12868	D
+12876	F4	D	0	A patient on antipsychotics develops severe muscle rigidity with high fever and confusion. Which condition is most likely?	Tardive dyskinesia;;Parkinson's disease;;Akathisia;;Neuroleptic malignant syndrome	Fever with rigidity is a life-threatening reaction, and the drug must be stopped at once.	تصلب + حرارة عالية = NMS طوارئ.	مريض على مضاد ذهان صار عنده تصلب شديد وحرارة عالية وتشوش. وش الحالة؟
+12891	A3	C	0	A patient with severe depression suddenly becomes cheerful. What is the nurse's priority concern?	The treatment has worked;;The diagnosis was wrong;;Increased risk of suicide;;The patient is ready for discharge	Sudden calm may mean the patient has decided on a suicide plan and now has the energy to act.	تحسن مفاجئ بالاكتئاب: خطر انتحار.	مريض اكتئاب شديد فجأة صار مبسوط. وش أهم شي نقلق منه؟
+12894	D
+12898	D
+12925	D
+12930	D
+12933	A2	A	0	A psychiatric patient has dry lips and a dry mouth. What should the nurse assess for first?	Dehydration;;Depression;;Anxiety;;Mania	Dry lips suggest poor fluid intake; many psychiatric drugs also cause dry mouth.	شفايف جافة: نقيّم الجفاف.	مريض نفسي شفايفه وفمه جافة. وش نقيّم أول؟
+12936	A3	B	0	A patient is angry, throwing dishes, and refuses to talk. What should the nurse do?	Speak firmly and loudly;;Observe, keep everyone safe and de-escalate;;Ignore the behavior;;Restrain immediately	Safety and a calm voice come first; restraint is a last resort.	نراقب ونحافظ على السلامة ونهدي.	مريض معصب ويرمي الصحون ورافض يتكلم. وش تسوي الممرضة؟
+12938	D
+12971	X
+12975	X
+13004	F3	D	0	An elderly woman is anxious about urine leakage from weak pelvic muscles. What should be recommended first?	Surgery;;Fluid restriction;;Bed rest;;Kegel exercises	Kegel exercises strengthen the pelvic floor and reduce stress incontinence.	ضعف عضلات الحوض: تمارين كيجل.	مسنة قلقانة من تسرب البول بسبب ضعف عضلات الحوض. وش ننصحها أول؟
+13006	D
+13007	F4	C	0	Which system is commonly affected by the side effects of typical antipsychotics?	Respiratory;;Digestive only;;Extrapyramidal (motor);;Renal	Dopamine blockade causes tremor, rigidity, restlessness and dystonia.	مضادات الذهان: أعراض حركية.	أي جهاز يتأثر غالبا بمضادات الذهان التقليدية؟
+13014	A3	C	0	A patient with mania is too active to sit for meals. What is the most appropriate intervention?	Restrict activity until meals are finished;;Give one large quiet meal;;Provide high-calorie, high-protein finger foods;;Start tube feeding	Portable food lets the patient eat while moving and meets high energy needs.	الهوس: أكل باليد عالي السعرات.	مريض هوس ما يجلس ياكل من كثر الحركة. وش أنسب تدخل؟
+13015	D
