@@ -1,0 +1,40 @@
+22253	F7	C	0	A patient's missing gold jewelry is found in a housekeeper's bag. What short-term action should the nurse in charge take?	-	Possible theft is handled by security according to policy, not by blaming or firing on the spot.	سرقة محتملة: نبلغ الأمن.	ذهب مريضة ضاع ولقوه بشنطة عاملة نظافة. وش الإجراء السريع؟
+22255	D
+22256	D
+22258	D
+22260	L1	A	1	A hospital lets nurses share decisions and attend continuous education. Which concept does this best reflect?	-	A learning organization grows through shared ideas and constant learning. Staff development refers only to the education part.	منظمة متعلمة: مشاركة وتعلم مستمر.	مستشفى يشرك الممرضات بالقرار ويوفر تعليم مستمر. أي مفهوم؟
+22261	D
+22273	L1	B	0	Staff lack skills for a new community program. Which tool shows the manager the specific training needs?	-	It compares current skills with those required, so training targets the difference.	Gap analysis: الفرق بين الموجود والمطلوب.	الفريق ينقصه مهارات لبرنامج جديد. أي أداة تحدد احتياج التدريب؟
+22276	L2	C	0	How can a manager best confirm that a new handoff protocol is working?	Assume that staff follow it;;Ask one nurse;;Monitor and evaluate it through a quality improvement process;;Wait for complaints	Measured data show whether the change works and what to adjust.	نقيس ونقيّم بعملية تحسين الجودة.	كيف تتأكد المديرة إن بروتوكول التسليم الجديد ناجح؟
+22278	L2	C	0	A nurse sees a colleague make a serious medication error that caused no harm. What is her responsibility?	-	Errors without harm still show unsafe systems that may injure the next patient.	أي خطأ دوائي: تقرير وإبلاغ.	ممرضة شافت زميلتها تغلط بدواء بدون ضرر. وش مسؤوليتها؟
+22279	L2	B	0	A nurse receives a patient from the OR and finds that the recorded vital signs do not match the actual ones. What should she do?	-	Wrong records can lead to wrong treatment; the correct values are documented and the problem is reported.	قراءات غلط: تقرير حادثة وإبلاغ المسؤولة.	ممرضة استلمت مريض وعلاماته المسجلة غير الحقيقية. وش تسوي؟
+22280	D
+22281	D
+22288	L2	A	0	What is the PDCA cycle used for?	-	Plan, Do, Check, Act is repeated to test and improve a process.	PDCA: تحسين الجودة.	لوش نستخدم دورة PDCA؟
+22291	L2	A	0	What do quality assurance (QA) and quality improvement (QI) have in common?	-	QA checks that standards are met, and QI works continuously to raise them.	الاثنين هدفهم جودة أفضل.	وش المشترك بين QA وQI؟
+22297	D
+22299	D
+22301	D
+22304	L3	D	0	When should a researcher develop the hypothesis?	-	The hypothesis is the expected answer to the question and guides the design.	الفرضية بعد سؤال البحث.	متى يكتب الباحث الفرضية؟
+22305	X
+22306	X
+22307	L3	D	0	Which is NOT a step in qualitative research?	Literature review;;Data collection;;Selecting participants;;Testing a hypothesis	Qualitative research explores experiences; testing a hypothesis belongs to quantitative research.	البحث النوعي بدون فرضية.	أي خطوة مو من البحث النوعي؟
+22308	L3	D	0	A long-term disabled patient insists on his own way of care, although research supports another method. What should the nurse do?	-	Evidence-based practice joins research, clinical expertise and patient preference.	نوازن بين رغبة المريض والدليل.	مريض مصر على طريقته والبحث يقول غيرها. وش تسوي الممرضة؟
+22310	L3	D	0	A questionnaire was sent to 200 people, and 120 answered. What is the response rate?	-	120 ÷ 200 × 100 = 60%.	120 ÷ 200 = 60%.	استبيان لـ200 شخص وجاوب 120. كم نسبة الاستجابة؟
+22314	D
+22318	D
+22319	D
+22320	L3	A	0	What is the most important first step in a research project?	-	The problem decides the question, design, setting and sample.	أول خطوة: تحديد المشكلة.	وش أول خطوة بالمشروع البحثي؟
+22321	L3	B	0	A participant tells the nurse researcher that he wants to stop. What is the best response?	"You signed, so you must finish.";;"You may withdraw at any time without affecting your care.";;"You must give a good reason.";;"You will lose your treatment."	Participation is voluntary at every stage of the study.	من حق المشارك ينسحب بأي وقت.	مشارك ببحث يبي يوقف. وش أفضل رد؟
+22322	D
+22324	D
+22327	D
+22329	L3	B	0	A researcher wants to examine the association between a no-blame culture and patient satisfaction. Which design is most suitable?	-	Correlational studies measure relationships without changing anything.	علاقة بين متغيرين = Correlational.	باحث يبي يدرس العلاقة بين ثقافة عدم اللوم ورضا المرضى. أي تصميم؟
+22330	L3	C	0	A staff nurse wants to do research. What should the head nurse do?	-	Time, mentoring and resources encourage evidence-based practice.	ندعمها بالموارد.	ممرضة تبي تسوي بحث. وش تسوي الرئيسة؟
+22331	D
+22332	D
+22333	D
+22335	D
+22336	D
+22337	L3	B	0	Which method is typical of qualitative research?	Survey with ranking;;One-to-one interview;;Collecting numbers from a system;;Laboratory measurement	Interviews give detailed descriptions of experiences in the person's own words.	البحث النوعي: مقابلة فردية.	أي طريقة مميزة للبحث النوعي؟
+22339	L3	C	0	-	-	Open-ended answers are words and themes, not numbers.	أسئلة مفتوحة = نوعي.	أي نوع بحث يستخدم أسئلة مفتوحة؟

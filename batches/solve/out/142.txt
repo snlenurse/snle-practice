@@ -1,0 +1,40 @@
+21503	D
+21516	L1	C	0	A head nurse is reviewing an elderly patient's care plan. What should she focus on first?	-	All interventions depend on the goals, which should reflect what matters to the patient.	خطة الرعاية: نبدأ بالأهداف.	رئيسة تراجع خطة رعاية مسن. على وش تركز أول؟
+21522	L0	D	0	How can a head nurse improve protection of patient data?	Use shared logins;;Leave files open;;Allow unlimited access;;Limit access by role with personal passwords	Role-based access lets each person see only what the job requires.	حماية البيانات: صلاحيات وأرقام سرية.	كيف تزيد رئيسة التمريض حماية بيانات المرضى؟
+21540	D
+21542	D
+21554	D
+21555	L1	C	0	A manager cares a lot about staff comfort but little about services and production. Which style is this?	Authority-compliance;;Impoverished;;Country club;;Team management	On the Blake and Mouton grid, this is high concern for people and low concern for production.	يهتم بالموظفين بس = Country club.	مدير يهتم براحة الموظفين مو بالخدمة. أي أسلوب إدارة؟
+21565	L1	C	0	A new nurse often skips shift reports and has been absent several times. What should the manager do first?	-	Discipline starts with a private talk and a verbal warning, followed by a written one if it continues.	غياب متكرر: كلام وإنذار شفهي.	ممرضة جديدة ما تسلم الشفت وتغيب كثير. وش أول إجراء؟
+21568	D
+21578	L1	C	0	Which task may an RN delegate to an LPN?	-	LPNs can give routine drugs to stable patients; assessment, teaching and planning remain with the RN.	LPN: أدوية لمريض مستقر.	أي مهمة تفوضها الممرضة المسجلة لـ LPN؟
+21581	D
+21604	D
+21607	D
+21609	D
+21611	D
+21612	D
+21614	L1	D	0	A nurse leads several groups in one service. How should nurses be assigned to the groups?	-	Matching skills and numbers to service needs keeps care safe and fair.	توزيع الممرضات حسب حاجة الخدمة.	كيف نوزع الممرضات على مجموعات العمل؟
+21618	A3	C	0	A patient says, "I think about ending my life, but please don't tell anyone." What is the nurse's priority?	-	Asking about a plan shows the level of danger, and safety overrides the request for secrecy.	نسأل عن الخطة ونبلغ الفريق فورا.	مريض قال أفكر أنهي حياتي ولا تقولين لأحد. وش الأولوية؟
+21619	L1	D	0	A physician reports that a nurse ignored an order, and the charge nurse finds that this seems true. What should she do?	-	A private conversation protects dignity and lets the nurse explain before any action is taken.	نناقش الممرضة بالمكتب على انفراد.	ممرضة ما نفذت أوردر الطبيب. وش تسوي المسؤولة؟
+21621	F2	B	0	Which food adds bulk to stool and helps relieve constipation?	-	Insoluble fiber holds water and speeds movement; cheese and white rice can worsen constipation.	الإمساك: نخالة وحبوب كاملة.	أي أكل يزيد كتلة البراز ويخفف الإمساك؟
+21626	D
+21636	D
+21650	L1	A	0	There are repeated conflicts between physicians and nurses. What is the main goal of the manager's team meeting?	-	Improving communication and respect between professions solves the cause without blame.	الاجتماع: تحسين العلاقة بين الفريق.	خلافات متكررة بين الأطباء والممرضات. وش هدف الاجتماع؟
+21657	D
+21659	L1	B	0	A nurse manager wants to change the medication policy on her unit. What should she do first?	-	If staff do not see the need, they will resist; goals and strategies come after this.	أول التغيير: هل الفريق يشوف حاجة له.	مديرة تبي تغير سياسة الأدوية. وش أول خطوة؟
+21660	D
+21666	L1	A	0	How can a nurse manager keep staff evaluations fair?	-	The same clear standards for everyone reduce bias.	تقييم عادل: نفس المعايير للكل.	كيف تضمن المديرة عدالة تقييم الموظفين؟
+21669	L1	C	0	An experienced nurse strongly resists a new care system. What is the manager's best first action?	-	Her reasons may be valid, and listening often turns resistance into support.	نسأل عن أسباب الرفض.	ممرضة قديمة ترفض نظام جديد. وش أول إجراء للمديرة؟
+21670	D
+21689	D
+21692	D
+21698	D
+21703	D
+21705	D
+21712	D
+21713	D
+21720	L1	B	0	Which patient should be attended to first?	Stable patient waiting for discharge;;Unstable patient;;Newly admitted stable patient;;Stable patient 3 days after surgery	Unstable patients can deteriorate within minutes.	غير المستقر أول.	أي مريض نبدأ فيه أول؟
+21722	L1	A	0	A nurse receives an incomplete handover. What should she do?	Ask for the missing information using SBAR;;Continue with limited information;;Only complain to the manager;;Guess the missing details	Clarifying at the time of handover prevents errors.	تسليم ناقص: نطلب الباقي بطريقة SBAR.	ممرضة استلمت تسليم ناقص. وش تسوي؟
+21723	L1	B	0	A tired nurse refuses to care for bedridden patients. What should the head nurse do first?	-	Listening shows whether the cause is workload, health or burnout, so the right solution is found.	نخليها تعبر عن مشاعرها أول.	ممرضة تعبانة رافضة ترعى مرضى طريحي الفراش. وش أول إجراء؟
+21727	D

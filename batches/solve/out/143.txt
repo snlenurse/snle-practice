@@ -1,0 +1,40 @@
+21729	D
+21730	L1	B	0	How can a nurse show leadership in caring for a patient with sickle cell anemia and opioid dependency?	-	Pain is real and needs treatment, so the team agrees on a safe plan.	ننسق خطة الألم مع الفريق.	مريض منجلية عنده اعتماد على الأفيونات. كيف تظهر الممرضة قيادتها؟
+21731	L1	C	0	A nurse with 15 years of service has received many complaints. How should the manager open the appraisal meeting?	"Everyone is complaining about you.";;"You don't deserve to be here.";;"I have had good feedback about how you give medications.";;"Why are you so difficult?"	Starting with a true strength reduces defensiveness; the problems are then discussed honestly.	نبدأ التقييم بنقطة إيجابية.	ممرضة قديمة عليها شكاوى. كيف تبدأ المديرة اجتماع التقييم؟
+21735	D
+21736	D
+21739	L1	B	0	A team now cooperates, agrees on rules and shares responsibilities after earlier conflict. Which stage is this?	-	Norming follows storming and builds trust; performing comes next.	بعد الخلاف صار اتفاق = Norming.	فريق صار متعاون ومتفق بعد خلاف. بأي مرحلة؟
+21740	D
+21742	L1	C	0	A patient complains about a nurse's behavior. What should the nurse manager do first?	-	Facts from both sides are needed before any judgment.	نسمع الطرفين أول.	مريض اشتكى من ممرضة. وش أول إجراء للمديرة؟
+21744	D
+21745	F3	D	0	A patient with premenstrual syndrome asks how to manage her symptoms. What is the best advice?	-	Exercise and stress control ease mood and cramps; less salt reduces bloating.	قبل الدورة: دواء ورياضة وتقليل توتر.	مريضة PMS تسأل كيف تخفف الأعراض. وش أفضل نصيحة؟
+21752	A1	C	0	A patient has signs of cyanide poisoning. What is the specific treatment?	-	Hydroxocobalamin binds cyanide; 100% oxygen is given at the same time.	تسمم سيانيد: الترياق مع أكسجين.	مريض عنده أعراض تسمم سيانيد. وش العلاج النوعي؟
+21753	F3	D	0	A patient read online that nitroglycerin is taken every 3 minutes, but the correct interval is 5 minutes. What is the nurse's best response?	Tell him just to obey;;Follow his preference;;Take the drug away;;Explain why the 5-minute interval is safer	Doses that are too close can drop blood pressure dangerously, and understanding improves cooperation.	نشرح له ليش كل 5 دقايق.	مريض قرأ إن النيترو كل 3 دقايق والصحيح 5. وش أفضل رد؟
+21756	D
+21759	D
+21762	L1	C	1	A patient with diabetes is managed by a nurse, a physician and a dietitian. Which professional best completes the team?	-	A pharmacist reviews doses and interactions. A podiatrist or social worker may be added according to need.	فريق السكري: نضيف الصيدلي.	مريض سكري مع ممرضة وطبيب وأخصائي تغذية. مين يكمل الفريق؟
+21795	L1	A	0	After an earlier private talk, a staff nurse still delays answering patients' calls. What is the next step?	-	Progressive discipline goes from discussion to verbal warning, then written warning.	بعد الكلام: إنذار شفهي.	ممرضة لسا تتأخر عن الرد على نداء المرضى بعد التنبيه. وش الخطوة الجاية؟
+21796	D
+21809	L2	A	0	Surgical site infections after cesarean sections have increased. What should management do first?	-	Reviewing each step finds where practice has slipped before resources are changed.	زيادة العدوى: نراجع خطوات العملية.	زادت عدوى جروح القيصرية. وش أول إجراء؟
+21812	L1	D	0	On Blake and Mouton's grid, which style shows high concern for both people and production?	-	Team management is considered the most effective style on the grid.	اهتمام عالي بالاثنين = Team management.	أي أسلوب بشبكة بليك وموتون يهتم بالناس والإنتاج؟
+21825	D
+21830	D
+21831	D
+21835	D
+21839	L1	D	0	A team works smoothly toward shared goals with very little conflict. Which stage is this?	-	Roles are clear and members solve problems independently.	شغل سلس وأهداف مشتركة = Performing.	فريق يشتغل بسلاسة لتحقيق الأهداف. بأي مرحلة؟
+21843	L1	C	0	How should tasks be delegated?	Without supervision;;To anyone who is free;;According to competency and scope of practice;;By random choice	The right person must be trained and legally allowed to do the task.	التفويض حسب الكفاءة والصلاحية.	كيف نفوض المهام؟
+21849	D
+21852	D
+21853	L1	B	0	Which behavior reflects a directing leadership style?	-	In situational leadership, directing suits new staff who need clear guidance.	Directing: تعليمات محددة وإشراف.	أي تصرف يمثل القيادة التوجيهية؟
+21858	L1	C	0	During a code blue, a physician takes charge and gives direct orders. Which leadership style is this?	-	Quick, clear commands from one leader save time in emergencies.	الطوارئ: قيادة أوتوقراطية.	بالكود بلو طبيب يعطي أوامر مباشرة. أي أسلوب قيادة؟
+21863	D
+21866	X
+21867	L1	C	0	What happens during the norming stage of team development?	-	Members accept shared rules and each other's roles after the conflict of storming.	Norming: تعاون واتفاق.	وش يصير بمرحلة norming؟
+21870	D
+21871	X
+21872	X
+21873	L1	A	0	Each employee takes orders from and reports to only one manager. Which principle is this?	Unity of command;;Span of control;;Division of work;;Centralization	One supervisor prevents conflicting orders; span of control is the number of people supervised.	رئيس واحد فقط = Unity of command.	كل موظف يستلم أوامر من مدير واحد. أي مبدأ؟
+21875	A1	D	0	What is a main task of a staff nurse during a code blue?	Direct the code;;Intubate the patient;;Make treatment decisions;;Give compressions, bring equipment and record events	The team leader directs, while nurses do compressions, give drugs and document times.	الكود: ضغطات وتجهيز وتوثيق.	وش مهمة الممرضة الأساسية بالكود بلو؟
+21878	X
+21882	F4	A	0	How should a metered-dose inhaler be used?	Shake, breathe out, press while inhaling slowly, then hold for 10 seconds;;Press several times quickly;;Inhale through the nose;;Breathe out while pressing	Slow inhalation and holding the breath let the drug settle in the lungs.	البخاخ: رج، زفير، شهيق بطيء، حبس 10 ثواني.	كيف نستخدم بخاخ الربو؟
+21883	X

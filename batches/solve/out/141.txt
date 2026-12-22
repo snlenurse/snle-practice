@@ -1,0 +1,40 @@
+21410	D
+21411	D
+21412	D
+21413	L1	B	0	A nurse manager receives complaints about staff and doctors. What should she discuss in the general meeting?	-	Shared issues are discussed openly, while individual performance is handled in private.	الاجتماع: المشاكل العامة مو الأشخاص.	مديرة وصلتها شكاوى عن الفريق. وش تناقش بالاجتماع العام؟
+21414	D
+21415	X
+21416	X
+21418	F6	B	1	A patient overhears staff discussing another patient's information and feels unsafe. What should the manager do?	-	Prompt discussion with the staff stops the breach and restores trust. The incident is also reported according to policy.	انتهاك سرية: اجتماع فوري مع الفريق.	مريض سمع الموظفين يتكلمون عن معلومات مريض ثاني. وش تسوي المديرة؟
+21419	F7	A	0	Staff suspect that one machine measures temperature incorrectly. What is the best action for the charge nurse?	Ask staff to compare readings from two different machines;;Borrow a machine from another unit;;Check all machines at the shift change;;Send it for repair without checking	A quick comparison confirms the fault before the device is removed.	نقارن القراءة بجهازين.	الفريق يشك إن جهاز الحرارة يعطي قراءة غلط. وش أفضل إجراء؟
+21420	X
+21421	F7	B	1	Why must nurses report infections that patients develop in the hospital, such as surgical wound infections?	-	Collected reports show the infection rate, so problems are found and controlled early. Some collections answer "report nosocomial infection."	التبليغ: نعرف معدل عدوى المستشفى.	ليش تبلغ الممرضات عن العدوى اللي تصير داخل المستشفى؟
+21422	D
+21424	D
+21425	L1	B	0	A hospital introduces a new infection control protocol. How should the unit manager make sure it is implemented?	-	Staff follow a change when they understand it, have what they need and are heard.	بروتوكول جديد: تدريب وموارد وتغذية راجعة.	بروتوكول جديد لمكافحة العدوى. كيف تضمن المديرة تطبيقه؟
+21426	L1	C	0	Staff use personal phones too much during work, even for job information. What should the hospital do?	Ban all phones without discussion;;Buy a phone for every nurse;;Set a clear policy on phone use;;Ignore it	A policy defines when use is allowed and protects patient privacy and safety.	سياسة واضحة لاستخدام الجوال.	الموظفين يستخدمون جوالاتهم كثير وقت الدوام. وش تسوي المستشفى؟
+21427	D
+21429	L1	A	0	A nurse manager plans ahead and prevents mistakes before they happen. Which approach is this?	Proactive;;Inactive;;Reactive;;Passive	Reactive managers respond only after a problem occurs.	يخطط قبل المشكلة = Proactive.	مديرة تخطط للمستقبل وتمنع الأخطاء. وش يسمى؟
+21430	D
+21431	L1	A	0	Aggressive patients have increased in a unit over the past month. What is the best approach for the nurse manager?	-	Training and a safety plan prevent injury, while restraint is only a last resort.	عنف متزايد: خطة أمن وتدريب.	زاد المرضى العدوانيين بالقسم. وش أفضل أسلوب للمديرة؟
+21433	D
+21436	L1	D	0	Which is a role of the head nurse?	Walking patients daily;;Reading every ECG;;Prescribing drugs;;Assigning nurses to patients	She matches nurses' skills to patients' needs each shift.	رئيسة التمريض توزع الممرضات.	أي دور من أدوار رئيسة التمريض؟
+21437	D
+21439	L1	D	0	Which of these is a leadership style?	-	Autocratic leaders decide alone, democratic leaders share decisions, and laissez-faire leaders give little direction.	أساليب القيادة: كل ما ذكر.	أي من هذي تعتبر أسلوب قيادة؟
+21441	D
+21442	D
+21444	X
+21445	D
+21446	L1	A	0	A charge nurse cares for a pregnant patient with heart failure. Which task is most routine to assign to another staff member?	Check vital signs;;Develop the care plan;;Teach about complications;;Give high-risk medications	Vital signs are standard; planning, teaching and high-risk drugs need the responsible experienced nurse.	نفوض العلامات الحيوية.	حامل عندها فشل قلب. أي مهمة نوكلها لموظف ثاني؟
+21447	L1	A	0	Staff resist a new policy. What is the nurse manager's best action?	-	People accept change more easily when their concerns are heard and they take part.	مقاومة التغيير: نسمعهم ونشركهم.	الفريق رافض سياسة جديدة. وش أفضل إجراء للمديرة؟
+21448	D
+21449	L1	D	0	A head nurse lets her experienced nurses work alone with little direction or supervision. Which style is this?	-	Laissez-faire can suit skilled, motivated teams but fails with new staff or in emergencies.	بدون توجيه = Laissez-faire.	رئيسة تخلي الممرضات الخبيرات يشتغلون بدون توجيه. أي أسلوب؟
+21453	L1	C	0	A charge nurse assigns a float nurse from another unit. Which work is most appropriate?	-	Basic care is safe for a nurse who does not know the unit or its patients.	ممرضة float: رعاية أساسية.	ممرضة float من قسم ثاني. أي مهام أنسب لها؟
+21456	X
+21461	A0	C	0	At what age should a woman at average risk start regular mammogram screening?	-	Screening every 1–2 years from age 40 finds cancer early; women at high risk start sooner.	الماموجرام: من عمر 40.	بأي عمر تبدأ المرأة فحص الماموجرام؟
+21479	D
+21485	D
+21488	D
+21489	D
+21492	X
+21501	X

@@ -21,7 +21,7 @@
 20806	X
 20807	X
 20809	M4	B	0	Why is hypospadias best repaired before 3 years of age?	-	Early repair, usually at 6–18 months, comes before body awareness and toilet training.	إصلاح مبكر: لصحته النفسية.	ليش نصلح الإحليل التحتي قبل عمر 3 سنوات؟
-20810	M4	A	0	A child's gastrostomy tube comes out at home. What should the mother do?	-	The opening can close within hours, so a clean dressing is placed and care is sought quickly.	أنبوب المعدة طلع: للمستشفى بسرعة.	أنبوب gastrostomy طلع بالبيت. وش تسوي الأم؟
+20810	M4	A	0	A child's gastrostomy tube comes out at home. What should the mother do?	Cover the site and bring the child to the hospital immediately;;Try to push the tube back at home;;Keep the child NPO and wait for symptoms;;Give extra fluids by mouth	The opening can close within hours, so a clean dressing is placed and care is sought quickly.	أنبوب المعدة طلع: للمستشفى بسرعة.	أنبوب gastrostomy طلع بالبيت. وش تسوي الأم؟
 20812	D
 20817	X
 20818	D

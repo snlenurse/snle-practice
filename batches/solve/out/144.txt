@@ -1,0 +1,40 @@
+21885	D
+21886	D
+21895	F7	A	0	How can a manager reduce patient falls on a unit?	-	Prevention works on the environment, observation and risk assessment, not punishment.	تقليل السقوط: أجراس وإشراف وبيئة آمنة.	كيف تقلل المديرة سقوط المرضى؟
+21896	D
+21898	D
+21907	L1	C	1	Two nurses argue in a unit meeting. What is an appropriate action for a colleague?	Stay silent forever;;Take sides loudly;;Speak with them privately after the meeting;;Leave the job	A calm private talk respects both. If it continues or affects care, the manager is informed.	نكلمهم على انفراد بعد الاجتماع.	ممرضتين تجادلوا بالاجتماع. وش تسوي زميلتهم؟
+21912	D
+21926	X
+21928	D
+21929	D
+21931	D
+21934	A2	B	0	What is the main way to relieve pain from a tailor's bunion (bunionette)?	-	Wide shoes and padding take pressure off the bump at the base of the little toe.	نتوء جنب الخنصر: حذاء واسع يقلل الضغط.	كيف نخفف ألم tailor's bunion؟
+21935	D
+21936	D
+21938	D
+21944	D
+21948	D
+21949	D
+21950	L1	A	0	What is the best method to evaluate the clinical competency of new staff?	-	Watching the nurse perform shows real skill, which an exam or self-report cannot.	تقييم الكفاءة: ملاحظة مباشرة.	وش أفضل طريقة لتقييم كفاءة الموظف الجديد؟
+21952	L1	B	0	A nurse manager holds a meeting and welcomes ideas from the staff. What does this show?	-	Inviting ideas is a feature of democratic, participative leadership.	ترحب بآراء الفريق.	مديرة ترحب بأفكار الفريق بالاجتماع. وش يدل؟
+21954	D
+21957	D
+21958	L1	A	0	A nurse resists using electronic records. What should the manager do first?	-	Fear of technology is common, and training can then be fitted to her needs.	نسمع مخاوفها ثم ندربها.	ممرضة رافضة الملف الإلكتروني. وش تسوي المديرة أول؟
+21960	X
+21966	D
+21975	A2	B	0	Which measure helps relieve morning stiffness in rheumatoid arthritis?	-	Warmth relaxes the joints; cold is used for acutely swollen joints.	تيبس الصباح: حرارة.	وش يخفف تيبس الصباح لمريض الروماتويد؟
+21979	L1	C	0	A child is in protective isolation after a stem cell transplant. Which task can be delegated to a nursing assistant?	Teaching the child about hand washing;;Explaining isolation to the family;;Stocking the room with protective equipment;;Assessing for infection	Stocking supplies is routine; teaching and assessment belong to the nurse.	المساعدة: تجهز المستلزمات.	طفل بعزل وقائي. أي مهمة نفوضها للمساعدة؟
+21983	X
+21986	L1	A	0	Which statement shows "esprit de corps" in a team?	-	It means team spirit and harmony, one of Fayol's management principles.	روح الفريق = Esprit de corps.	أي جملة تمثل روح الفريق esprit de corps؟
+22008	L1	B	0	For a patient on mechanical ventilation, which task can be delegated to an experienced nursing assistant?	Assessing respiratory status;;Taking vital signs and pulse oximetry readings;;Checking the ventilator settings;;Deciding when to suction	Assistants measure and report, and the nurse interprets.	المساعدة: علامات حيوية وأكسجين.	مريض على جهاز تنفس. أي مهمة نفوضها للمساعدة؟
+22009	X
+22014	D
+22016	L1	A	0	Which behavior describes a charismatic leader?	-	Followers are drawn by the leader's personality; matching style to the situation is situational leadership.	الكاريزمي: يجذب الناس بشخصيته.	أي تصرف يوصف القائد الكاريزمي؟
+22018	D
+22019	D
+22030	D
+22031	D
+22032	X
+22033	D
+22034	X

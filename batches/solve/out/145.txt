@@ -1,0 +1,40 @@
+22036	D
+22039	D
+22043	D
+22045	D
+22048	D
+22053	L1	B	0	Two nurses are in conflict, and one gives up her wishes to satisfy the other. Which strategy is this?	Avoidance;;Accommodation;;Compromise;;Collaboration	Accommodating is lose-win: one side gives in to keep peace.	طرف يتنازل للثاني = Accommodation.	خلاف بين ممرضتين ووحدة تنازلت للثانية. أي استراتيجية؟
+22059	L1	B	0	A new nurse struggles to finish her work on time. Which program helps her most?	-	Planning and setting priorities reduce delays and stress.	تنظيم الوقت.	ممرضة جديدة ما تلحق تخلص شغلها. أي برنامج يفيدها؟
+22064	D
+22069	L1	C	0	A nurse manager checks that precautions and interventions are carried out correctly. Which management function is this?	-	Controlling compares performance with standards and corrects differences.	متابعة التطبيق = Controlling.	مديرة تتأكد إن الإجراءات تنفذ صح. أي وظيفة إدارية؟
+22080	L1	A	0	Two nurses want leave at the same time. One agrees to wait until next year so the other can go. Which conflict style did she use?	Accommodating;;Avoiding;;Compromising;;Competing	She gave up her own need for the other person; in a compromise, both would give up something.	تنازلت لزميلتها = Accommodating.	ممرضتين يبون إجازة ووحدة وافقت تنتظر للسنة الجاية. أي أسلوب؟
+22082	X
+22088	L1	D	0	According to Tuckman, what must a team do to move from storming to norming?	Compete for power;;Avoid all discussion;;End the project;;Move from proving themselves to solving problems together	Members stop testing each other and accept shared ways of working.	من إثبات الذات إلى حل المشاكل سوا.	حسب Tuckman، كيف ينتقل الفريق من storming إلى norming؟
+22098	L1	A	0	Two nurses are fighting in front of a patient. What should the manager do first?	-	The patient's safety and trust come first; each nurse is then heard in private.	نوقف الخلاف فورا.	ممرضتين يتهاوشون قدام مريض. وش أول إجراء؟
+22099	D
+22100	D
+22101	D
+22104	D
+22110	D
+22111	D
+22121	X
+22123	L1	B	0	What is an example of effective feedback from a nurse manager?	Annual evaluation only;;Regular competency evaluation with immediate feedback;;Written warnings only;;Ignoring mistakes	Quick, specific feedback helps staff improve while the event is fresh.	تغذية راجعة فورية ومنتظمة.	أي مثال على تغذية راجعة فعالة؟
+22131	D
+22134	F3	D	0	How much water per day is recommended for an adult with a urinary tract infection and no fluid restriction?	500 mL;;1 liter;;5 liters;;2–3 liters	Plenty of urine flushes out bacteria; heart and kidney patients follow their own limits.	التهاب البول: 2-3 لتر يوميا.	كم موية باليوم ننصح لمريض التهاب البول؟
+22139	X
+22147	X
+22155	D
+22158	X
+22161	D
+22189	D
+22196	D
+22197	D
+22203	D
+22204	D
+22207	X
+22218	X
+22226	X
+22227	X
+22228	D
+22244	D
+22252	L2	C	0	A nursing assistant finds a patient on the floor. After the nurse assesses the patient, how is it documented?	Incident report only;;The assistant writes in the patient's file;;Facts in the patient's file and a separate incident report;;No record if there is no injury	The file describes the event and care without mentioning that an incident report was written.	سقوط: نوثق بالملف ونكتب تقرير حادثة.	مساعدة لقت مريض طايح. بعد تقييمه، كيف نوثق؟
