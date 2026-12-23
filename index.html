@@ -1253,7 +1253,7 @@ function ecgGuide() {
   <h2>Where is the MI? <span class="ar sub">(مكان الجلطة حسب الـ leads)</span></h2>
   ${tb(['Area', 'ST elevation in'], [['Inferior', 'II, III, aVF'], ['Septal', 'V1–V2'], ['Anterior', 'V3–V4'], ['Low lateral', 'V5–V6'], ['High lateral', 'I, aVL']])}
   <h2>Shock or not? <span class="ar sub">(أصعق ولا لا؟)</span></h2>
-  ${tb(['Situation', 'Action'], [['VF / pulseless VT', '⚡ Defibrillation + CPR <span class="ar">بدون نبض: صدمة فورًا</span>'], ['Asystole / PEA', '🚫 No shock: CPR + epinephrine <span class="ar">ما نصعق أبدًا</span>'], ['Fast + pulse + unstable', '⚡ Synchronized cardioversion <span class="ar">فيه نبض لكن الضغط نازل أو وعيه متغير</span>'], ['Slow + symptoms', '💉 Atropine, then pacing <span class="ar">بطء مع أعراض</span>']])}
+  ${tb(['Situation', 'Action'], [['VF / pulseless VT', '⚡ Defibrillation + CPR <span class="ar">بدون نبض: صدمة فورًا</span>'], ['Asystole / PEA', '🚫 No shock: CPR + epinephrine <span class="ar">ما نصعق أبدًا</span>'], ['Fast + pulse + unstable', '⚡ Synchronized cardioversion <span class="ar">فيه نبض لكن الضغط نازل أو وعيه متغير. ما عدا Torsades: defibrillation</span>'], ['Slow + symptoms', '💉 Atropine, then pacing <span class="ar">بطء مع أعراض</span>']])}
   <button class="btn" id="st" style="background:#b91c1c">Start the questions ▶ <span class="ar">(ابدأ الأسئلة)</span></button>
   <p class="note ar">الصور رسومات تعليمية للتدريب على شكل النظم، والجرعات للبالغين حسب ACLS. في الدوام اتبع بروتوكول المستشفى.</p>`;
   document.getElementById('bk').onclick = () => go('ecg');
