@@ -29,7 +29,7 @@ button:disabled{opacity:.5;cursor:default}
 .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .brand b{display:block;font-size:22px;font-weight:800;letter-spacing:-.4px}
 .sub{font-size:13px;color:var(--mut)}
-.gift{font-size:13px;color:#15803d;font-weight:600}
+.gift{font-size:12px;line-height:1.6;color:var(--mut);font-weight:600;border-left:3px solid #14b8a6;padding-left:10px;text-align:left}
 .btn{min-height:50px;border-radius:16px;border:0;background:#1d4ed8;color:#fff;font-weight:800;font-size:16px;padding:0 18px}
 .ghost{white-space:nowrap;min-height:44px;border-radius:14px;border:2px solid var(--line);background:transparent;color:var(--ink);font-weight:700;padding:0 14px}
 .link{background:none;border:0;color:var(--ink);font-weight:700;min-height:44px;padding:0;font-size:15px}
@@ -99,7 +99,7 @@ h2{margin:4px 0 0;font-size:18px;font-weight:800}
 .sync{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;font-size:13px;padding:6px 12px;border-radius:99px;opacity:0;transition:opacity .3s;pointer-events:none}
 .sync.show{opacity:.9}
 .garden{background:#ecfdf5;color:#064e3b;border-radius:22px;padding:14px;display:flex;gap:10px;align-items:center}
-.garden .ghost{border-color:#a7f3d0;color:#064e3b;min-height:42px;font-size:14px}
+.garden .ghost{border-color:#a7f3d0;color:#064e3b;min-height:42px;font-size:13px;padding:4px 8px;white-space:normal}
 .gl{display:grid;grid-template-columns:20px minmax(0,1fr) 54px 32px;align-items:center;gap:6px;font-size:12px;font-weight:700}
 .bar.sm{height:8px;background:#d1fae5}
 .ayah{background:light-dark(#f0f9ff,#0c1a2a);color:light-dark(#0c4a6e,#bae6fd);border-radius:18px;padding:12px 14px;text-align:center;font-size:19px;line-height:1.8;font-weight:600}
@@ -535,7 +535,7 @@ function render() {
 function go(name, extra) { view = Object.assign({ name }, extra || {}); render(); scrollTo(0, 0); }
 
 function header(right) {
-  return `<div class="top"><div class="brand"><b>SNLE Practice 🩺</b><div class="sub ar" style="text-align:left">(تجميعات اختبار الهيئة)</div><div class="gift" style="text-align:left">Remember.. You're not studying for an exam, You're studying to save lives 🤍</div></div>${right || ''}</div>`;
+  return `<div class="top"><div class="brand"><b>SNLE Practice 🩺</b><div class="sub ar" style="text-align:left">(تجميعات اختبار الهيئة)</div></div>${right || ''}</div><div class="gift">Remember.. You're not studying for an exam,<br>You're studying to save lives 🤍</div>`;
 }
 
 function authView() {
@@ -593,7 +593,7 @@ function homeView() {
   if (pl && pl.past) planLine = `<span class="ar" style="font-size:12px;text-align:left">📅 موعد اختبارك فات، ${f ? 'حدّثيه' : 'حدّثه'} من هنا</span>`;
   else if (pl && pl.examDay) planLine = `<span class="ar" style="font-size:12px;text-align:left">🤲 اليوم اختبارك! الله يوفقك ويسهّل عليك</span>`;
   else if (pl) planLine = `<span class="ar" style="font-size:12px;text-align:left">⏳ باقي <b>${pl.days}</b> يوم · خطة اليوم: ${pl.doneToday}/${pl.perDay} ${pl.cur ? SEC[pl.cur.s].e : ''}</span>`;
-  app.innerHTML = header(`<div class="topr"><div class="fire" role="img" aria-label="${st.n}-day streak" title="${st.n}-day streak · خلّصت ${td} اختبار من ${all}"><span>🔥</span>${st.n}</div><button class="ghost" id="out">Log out</button></div>`) + themeBar() + `
+  app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">Log out</button>`) + themeBar() + `
   <section class="garden"><div style="flex:none">${gardenSVG(SEC.map((_, i) => secPct(i)), pr.plant || 'rose', pr.pot || 'clay', 104)}</div>
   <div style="flex:1;display:flex;flex-direction:column;gap:5px"><b>🪴 My garden <span class="ar" style="font-size:13px">(زرعتي)</span></b>
   ${SEC.map((S, i) => `<div class="gl"><span>${S.e}</span><span class="ar" style="text-align:left">${BUILD[i]}</span><div class="bar sm"><i style="width:${Math.round(secPct(i) * 100)}%;background:${S.c}"></i></div><span>${Math.round(secPct(i) * 100)}%</span></div>`).join('')}
