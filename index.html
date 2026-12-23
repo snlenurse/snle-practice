@@ -1370,6 +1370,13 @@ function savedView() {
   } catch (e) { app.innerHTML = '<p class="ar">ما قدرنا نحمّل الأسئلة. حدّث الصفحة.</p>'; return; }
   try {
     const { data } = await db.auth.getSession();
+    try {   // عدّاد زيارات: مرة وحدة لكل جلسة، بدون أي بيانات شخصية
+      if (!sessionStorage.getItem('snle-v')) {
+        let vid = localStorage.getItem('snle-vid'); if (!vid) { vid = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2)); localStorage.setItem('snle-vid', vid); }
+        sessionStorage.setItem('snle-v', '1');
+        db.from('site_visits').insert({ visitor: vid, logged_in: !!data.session }).then(() => {}, () => {});
+      }
+    } catch (e) {}
     if (data.session) { await loadUser(data.session.user); return go('home'); }
   } catch (e) { console.error(e); }
   go('auth', { mode: 'signup' });
