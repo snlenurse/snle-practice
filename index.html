@@ -33,6 +33,10 @@ button:disabled{opacity:.5;cursor:default}
 .btn{min-height:50px;border-radius:16px;border:0;background:#1d4ed8;color:#fff;font-weight:800;font-size:16px;padding:0 18px}
 .ghost{white-space:nowrap;min-height:44px;border-radius:14px;border:2px solid var(--line);background:transparent;color:var(--ink);font-weight:700;padding:0 14px}
 .link{background:none;border:0;color:var(--ink);font-weight:700;min-height:44px;padding:0;font-size:15px}
+.eg{border:2px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden}.eg summary{list-style:none;cursor:pointer;padding:12px;display:flex;flex-direction:column;gap:8px}.eg summary::-webkit-details-marker{display:none}
+.eg .hd{display:flex;align-items:center;justify-content:space-between;gap:10px}.eg .hd b{font-size:16px;display:block}.eg .hd i{font-style:normal;font-size:20px;color:var(--mut);transition:transform .2s}.eg[open] .hd i{transform:rotate(180deg)}
+.eg img{display:block;width:100%;height:auto;border-radius:10px;background:#fff}.eg .bd{padding:0 12px 14px;display:flex;flex-direction:column;gap:12px}.eg .bd p{margin:0;font-size:15px;line-height:1.5}.eg .bd p b{display:block;font-size:13px}.eg .bd .ar{display:block;font-size:14px;text-align:right;color:var(--mut)}
+.etw{overflow-x:auto;border:2px solid var(--line);border-radius:16px}.et{width:100%;border-collapse:collapse;font-size:14px}.et th,.et td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}.et tr:last-child td{border-bottom:0}.et th{background:var(--card)}.et .ar{display:block;font-size:12px;color:var(--mut);text-align:left}
 .note{font-size:12px;color:var(--mut);text-align:center}
 h2{margin:4px 0 0;font-size:18px;font-weight:800}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -244,7 +248,7 @@ function bindTheme() {
 const DEV_X = 'https://x.com/mmmmmmmmmmmsl';
 const devHTML = () => `<a class="dev" href="${DEV_X}" target="_blank" rel="noopener"><span class="ar">المطوّر</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>@mmmmmmmmmmmsl</span></a>`;
 
-let IMGQ = [];
+let IMGQ = [], ECG = null;
 let META = null, byId = new Map(), TESTS = [0, 0, 0, 0], REPT = 0;
 
 /* ---------- questions: small files, loaded only when needed ---------- */
@@ -525,6 +529,8 @@ function render() {
   if (v === 'daily') return dailyView();
   if (v === 'dgroup') return dgroupView();
   if (v === 'images') return imagesView();
+  if (v === 'ecg') return ecgView();
+  if (v === 'ecgguide') return ecgGuide();
 }
 function go(name, extra) { view = Object.assign({ name }, extra || {}); render(); scrollTo(0, 0); }
 
@@ -604,6 +610,7 @@ function homeView() {
   <button class="row" id="day" style="background:#ffe4e6"><span class="e">📅</span><span style="flex:1"><b>Daily Compilations</b><span class="ar" style="color:#881337">(التجميعات اليومية حسب التاريخ، تتحدث كل أسبوع)</span></span>›</button>
   <button class="row" id="sim" style="background:#ede9fe"><span class="e">⏱️</span><span style="flex:1"><b>SNLE Simulation</b><span class="ar" style="color:#4c1d95">(محاكاة الاختبار: 200 سؤال، أو تجربة سريعة 20 سؤال تختبر فيها نفسك)</span></span>›</button>
   ${IMGQ.length ? `<button class="row" id="img" style="background:#e0f2fe"><span class="e">🖼️</span><span style="flex:1"><b>Exam Images · ${IMGQ.length}</b><span class="ar" style="color:#0c4a6e">(أهم الصور اللي تتكرر في الاختبار، مع أسئلتها والشرح)</span></span>›</button>` : ''}
+  ${ECG ? `<button class="row" id="ecg" style="background:#fee2e2"><span class="e">🫀</span><span style="flex:1"><b>ECG · ${ecgN()} questions</b><span class="ar" style="color:#7f1d1d">(شرح تخطيط القلب بالصور، وبعده أسئلة عليه)</span></span>›</button>` : ''}
   <button class="row" id="sav" style="background:#dcfce7"><span class="e">🔖</span><span style="flex:1"><b>Saved Questions · ${U.saved.length}</b><span class="ar" style="color:#14532d">(الأسئلة اللي حفظتها من كل الأقسام)</span></span>›</button>
   <button class="row" id="sug" style="background:#fae8ff"><span class="e">💬</span><span style="flex:1"><b>Suggestions</b><span class="ar" style="color:#701a75">(عندك فكرة أو ملاحظة للموقع؟ اكتبها هنا)</span></span>›</button>
   <button class="row" id="srch" style="background:#f3f4f6"><span class="e">🔍</span><span style="flex:1"><b>Search questions</b><span class="ar" style="color:#374151">(دوّر على أي سؤال أو موضوع وشوف إجابته)</span></span>›</button>
@@ -616,6 +623,7 @@ function homeView() {
   ${devHTML()}`;
   bindTheme();
   const ib = document.getElementById('img'); if (ib) ib.onclick = () => go('images');
+  const eb = document.getElementById('ecg'); if (eb) eb.onclick = () => go('ecg');
   document.getElementById('secs').onclick = () => go('sections');
   document.getElementById('about').onclick = () => go('about');
   document.getElementById('out').onclick = async () => { await db.auth.signOut(); U = null; uid = null; go('auth', { mode: 'login' }); };
@@ -1089,15 +1097,15 @@ function startQuiz(c) {
   if (!c.qs.length) return;
   quiz = Object.assign({ i: 0, ans: {}, sim: false }, c);
   const ip = P().inprog;
-  if ((c.kind === 'test' || c.kind === 'rep') && ip && ip.s === c.s && ip.t === c.t) { quiz.ans = {}; for (const j in ip.ans) quiz.ans[j] = ip.p ? ip.ans[j] : c.qs[j]._p.indexOf(ip.ans[j]);   // تحويل الإجابات المحفوظة قبل تغيير ترتيب الخيارات
+  if ((c.kind === 'test' || c.kind === 'rep' || c.kind === 'ecg') && ip && ip.s === c.s && ip.t === c.t) { quiz.ans = {}; for (const j in ip.ans) quiz.ans[j] = ip.p ? ip.ans[j] : c.qs[j]._p.indexOf(ip.ans[j]);   // تحويل الإجابات المحفوظة قبل تغيير ترتيب الخيارات
     quiz.i = Math.min(ip.i || 0, c.qs.length - 1); }
-  if ((c.kind === 'test' || c.kind === 'rep') && P().timed) quiz.mins = Math.max(1, c.qs.length - Object.keys(quiz.ans).length);
+  if ((c.kind === 'test' || c.kind === 'rep' || c.kind === 'ecg') && P().timed) quiz.mins = Math.max(1, c.qs.length - Object.keys(quiz.ans).length);
   if (quiz.mins) quiz.end = Date.now() + quiz.mins * 60000;
   go('quiz');
 }
 
 function keepProg() {   // حفظ تلقائي داخل الاختبار
-  const z = quiz; if (z.kind !== 'test' && z.kind !== 'rep') return;
+  const z = quiz; if (z.kind !== 'test' && z.kind !== 'rep' && z.kind !== 'ecg') return;
   P().inprog = { s: z.s, t: z.t, i: z.i, ans: z.ans, p: 1 }; saveUser(true);
 }
 function quizView() {
@@ -1146,6 +1154,7 @@ function finish() {
   U.days = Array.from(new Set(U.days.concat(today())));
   if (z.kind === 'test') { const pr = P(); pr.today = pr.today && pr.today.d === today() ? { d: today(), n: pr.today.n + 1 } : { d: today(), n: 1 }; U.done[z.s] = U.done[z.s] || {}; U.done[z.s][z.t] = Math.max(pct, U.done[z.s][z.t] || 0); delete pr.inprog; }
   if (z.kind === 'rep') { U.done.r = U.done.r || {}; U.done.r[z.t] = Math.max(pct, U.done.r[z.t] || 0); delete P().inprog; }
+  if (z.kind === 'ecg') { U.done.e = U.done.e || {}; U.done.e[z.t] = Math.max(pct, U.done.e[z.t] || 0); delete P().inprog; }
   saveUser(); z.right = right; z.pct = pct; go('result');
 }
 function resultView() {
@@ -1156,6 +1165,7 @@ function resultView() {
   <div class="cheer ar">${msg}</div>
   ${z.kind === 'test' ? `<div style="display:flex;flex-direction:column;gap:8px;margin:12px 0">${z.t + 1 < unit(z.s).tests ? `<button class="btn" id="nxt" style="background:${unit(z.s).S.c}">Next test ▶ Test ${z.t + 2} <span class="ar">(الاختبار اللي بعده)</span></button>` : z.s in SEC && z.s + 1 < SEC.length ? `<button class="btn" id="nxs" style="background:${SEC[z.s + 1].c}">Next section ▶ ${SEC[z.s + 1].e} ${SEC[z.s + 1].en} <span class="ar">(القسم اللي بعده)</span></button>` : ''}<button class="btn" id="lst" style="background:var(--bg);color:var(--ink);border:2px solid var(--line)">☰ Back to tests list <span class="ar">(الرجوع للقائمة)</span></button></div>` : ''}
   ${z.kind === 'rep' && z.t + 1 < REPT ? `<button class="btn" id="nxr" style="background:#a16207;margin:12px 0">Next test ▶ Test ${z.t + 2} <span class="ar">(الاختبار اللي بعده)</span></button>` : ''}
+  ${z.kind === 'ecg' && ECG.sets[z.t + 1] ? `<button class="btn" id="nxe" style="background:#b91c1c;margin:12px 0">Next ▶ ${ECG.sets[z.t + 1].en} <span class="ar">(المجموعة اللي بعدها)</span></button>` : ''}
   ${good ? ayahHTML(dayNum() + z.pct) : motiveHTML(dayNum() + z.pct)}
   ${z.sim ? `<p class="sub" style="text-align:center">The real SNLE gives a scaled score from 200 to 800 (pass is 500). This simulation shows a simple percentage.</p>` : ''}
   ${z.full ? `<p class="sub" style="text-align:center">By section: ${SEC.map((S, i) => { const k = z.qs.map((q, j) => [q, j]).filter(([q]) => q.s === i); const r = k.filter(([q, j]) => z.ans[j] === q.a).length; return S.e + ' ' + Math.round(r / Math.max(1, k.length) * 100) + '%'; }).join(' · ')}</p>` : ''}
@@ -1163,6 +1173,7 @@ function resultView() {
   document.getElementById('bk').onclick = () => go(z.back ? z.back.name : z.kind === 'test' ? 'unit' : 'home', z.back || (z.kind === 'test' ? { k: String(z.s) } : {}));
   const nx = document.getElementById('nxt'); if (nx) nx.onclick = () => openTest(z.s, z.t + 1);
   const nr = document.getElementById('nxr'); if (nr) nr.onclick = () => startRep(z.t + 1);
+  const ne = document.getElementById('nxe'); if (ne) ne.onclick = () => startEcg(z.t + 1);
   const ns = document.getElementById('nxs'); if (ns) ns.onclick = () => openTest(z.s + 1, 0);
   const ls = document.getElementById('lst'); if (ls) ls.onclick = () => go('unit', { k: String(z.s) });
 }
@@ -1200,6 +1211,53 @@ function imagesView() {
   document.getElementById('all').onclick = () => startQuiz({ kind: 'images', back, qs: IMGQ.slice(), title: '🖼️ Exam Images' });
   document.getElementById('rnd').onclick = () => startQuiz({ kind: 'images', back, qs: shuffle(IMGQ), title: '🖼️ Exam Images' });
   app.querySelectorAll('[data-q]').forEach(b => b.onclick = () => startQuiz({ kind: 'images', back, qs: IMGQ.slice(+b.dataset.q).concat(IMGQ.slice(0, +b.dataset.q)), title: '🖼️ Exam Images' }));
+}
+
+/* ---------- ECG: شرح + أسئلة ---------- */
+const ecgN = () => ECG.sets.reduce((a, x) => a + x.qs.length, 0);
+function startEcg(t) { const x = ECG.sets[t]; startQuiz({ kind: 'ecg', s: 'e', t, back: { name: 'ecg' }, qs: x.qs, title: `${x.e} ${x.en}` }); }
+function ecgView() {
+  const f = F(), done = U.done.e || {}, ip = P().inprog;
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:#b91c1c"><span style="font-size:30px">🫀</span><b>ECG</b><span class="ar" style="font-size:13px;text-align:left">(تخطيط القلب: شرح بالصور و${ecgN()} سؤال)</span></div>
+  <h2>1. Learn it <span class="ar sub">(${f ? 'ابدئي' : 'ابدأ'} بالشرح)</span></h2>
+  <button class="row" id="gd" style="background:#b91c1c;color:#fff"><span class="e">📖</span><span style="flex:1"><b>ECG explained</b><span class="ar" style="color:#fff">(${ECG.guide.reduce((a, g) => a + g.items.length, 0)} شكل للتخطيط: كيف تعرفه، وش سببه، ووش تسوي)</span></span>›</button>
+  <h2>2. Test yourself <span class="ar sub">(${f ? 'اختبري نفسك' : 'اختبر نفسك'})</span></h2>
+  <div class="list">${ECG.sets.map((x, i) => { const n = ip && ip.s === 'e' && ip.t === i ? Object.keys(ip.ans || {}).length : 0; return `<button class="row" data-t="${i}" style="background:var(--card);color:var(--ink);border:2px solid var(--line)"><span class="e">${x.e}</span><span style="flex:1"><b>${x.en}</b><span class="ar">(${x.ar})</span><span style="display:block;font-size:12px;font-weight:700;margin-top:4px">${x.qs.length} questions${i in done ? ' · ✓ ' + done[i] + '%' : ''}${n ? ' · ⏸ ' + n + '/' + x.qs.length : ''}</span></span>›</button>`; }).join('')}</div>
+  ${timedHTML()}
+  <p class="note ar">${f ? 'اضغطي' : 'اضغط'} على أي صورة داخل السؤال عشان تفتح بحجم كامل.</p>`;
+  bindTimed();
+  document.getElementById('bk').onclick = () => go('home');
+  document.getElementById('gd').onclick = () => go('ecgguide');
+  app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => startEcg(+b.dataset.t));
+}
+function ecgGuide() {
+  const st = (e, en, ar) => `<div class="item"><span>${e}</span><p>${en}<br><span class="ar sub" style="font-weight:500;display:block;text-align:right">${ar}</span></p></div>`;
+  const tb = (h, rows) => `<div class="etw"><table class="et"><tr>${h.map(x => `<th>${x}</th>`).join('')}</tr>${rows.map(r => `<tr>${r.map((x, i) => `<td>${i ? x : `<b>${x}</b>`}</td>`).join('')}</tr>`).join('')}</table></div>`;
+  const part = (l, en, ar) => `<p><b style="color:#dc2626">${l}</b>${esc(en)}<span class="ar">${esc(ar)}</span></p>`;
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ ECG</button></div>
+  <div class="hero" style="background:#b91c1c"><span style="font-size:30px">📖</span><b>ECG explained</b><span class="ar" style="font-size:13px;text-align:left">(شرح تخطيط القلب خطوة بخطوة)</span></div>
+  <h2>How to read any ECG <span class="ar sub">(كيف تقرأ أي تخطيط)</span></h2>
+  <div class="list">
+  ${st('1️⃣', 'Rate: slow, normal or fast?', 'السرعة: الطبيعي 60–100 في الدقيقة.')}
+  ${st('2️⃣', 'Rhythm: are the R–R distances equal?', 'الانتظام: هل المسافة بين كل R والثانية متساوية؟')}
+  ${st('3️⃣', 'P wave: one before every QRS?', 'موجة P: فيه وحدة قبل كل QRS؟')}
+  ${st('4️⃣', 'PR interval: 0.12–0.20 s (3–5 small squares)', 'فترة PR: الطبيعي من 3 إلى 5 مربعات صغيرة. أطول = حصار توصيل.')}
+  ${st('5️⃣', 'QRS: narrow (under 0.12 s) or wide?', 'ضيق (أقل من 3 مربعات صغيرة) = المشكلة من فوق البطين. عريض = غالبًا من البطين.')}
+  ${st('6️⃣', 'The patient: pulse? BP? awake?', 'أهم خطوة: المريض نفسه. عالج المريض مو الشاشة.')}
+  </div>
+  <h2>Parts of the ECG <span class="ar sub">(وش يعني كل جزء)</span></h2>
+  ${tb(['Part', 'Meaning'], [['P', 'Atria depolarize <span class="ar">كهرباء الأذين (ينقبض)</span>'], ['QRS', 'Ventricles depolarize <span class="ar">كهرباء البطين (ينقبض)</span>'], ['ST', 'Up = injury, down = ischemia <span class="ar">فوق = جلطة، تحت = نقص تروية</span>'], ['T', 'Ventricles recover <span class="ar">راحة البطين، وتتأثر بالبوتاسيوم</span>']])}
+  ${ECG.guide.map(g => `<h2>${g.e} ${g.en} <span class="ar sub">(${g.ar})</span></h2><div class="item"><span>💡</span><p class="ar" style="font-weight:600;text-align:right">${esc(g.tip)}</p></div>
+  <div class="list">${g.items.map(x => `<details class="eg"><summary><span class="hd"><span><b>${esc(x.en)}</b><span class="ar sub" style="display:block;text-align:left">(${esc(x.ar)})</span></span><i>⌄</i></span><img src="${esc(x.img)}" alt="ECG strip: ${esc(x.en)}" loading="lazy" width="1490" height="282"></summary><div class="bd">${part('🔎 How to recognize', x.see, x.seea)}${part('❓ Cause / meaning', x.why, x.whya)}${part('🩺 What to do', x.act, x.acta)}</div></details>`).join('')}</div>`).join('')}
+  <h2>Where is the MI? <span class="ar sub">(مكان الجلطة حسب الـ leads)</span></h2>
+  ${tb(['Area', 'ST elevation in'], [['Inferior', 'II, III, aVF'], ['Septal', 'V1–V2'], ['Anterior', 'V3–V4'], ['Low lateral', 'V5–V6'], ['High lateral', 'I, aVL']])}
+  <h2>Shock or not? <span class="ar sub">(أصعق ولا لا؟)</span></h2>
+  ${tb(['Situation', 'Action'], [['VF / pulseless VT', '⚡ Defibrillation + CPR <span class="ar">بدون نبض: صدمة فورًا</span>'], ['Asystole / PEA', '🚫 No shock: CPR + epinephrine <span class="ar">ما نصعق أبدًا</span>'], ['Fast + pulse + unstable', '⚡ Synchronized cardioversion <span class="ar">فيه نبض لكن الضغط نازل أو وعيه متغير</span>'], ['Slow + symptoms', '💉 Atropine, then pacing <span class="ar">بطء مع أعراض</span>']])}
+  <button class="btn" id="st" style="background:#b91c1c">Start the questions ▶ <span class="ar">(ابدأ الأسئلة)</span></button>
+  <p class="note ar">الصور رسومات تعليمية للتدريب على شكل النظم، والجرعات للبالغين حسب ACLS. في الدوام اتبع بروتوكول المستشفى.</p>`;
+  document.getElementById('bk').onclick = () => go('ecg');
+  document.getElementById('st').onclick = () => startEcg(0);
 }
 
 /* ---------- timed mode ---------- */
@@ -1299,9 +1357,10 @@ function savedView() {
 /* ---------- boot ---------- */
 (async () => {
   try {
-    const [d, im] = await Promise.all([fetch('q/meta.json', { cache: 'no-cache' }).then(r => r.json()), fetch('images.json').then(r => r.json()).catch(() => null)]);
+    const [d, im] = await Promise.all([fetch('q/meta.json', { cache: 'no-cache' }).then(r => r.json()), fetch('images.json').then(r => r.json()).catch(() => null), fetch('ecg.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { ECG = e; }).catch(() => {})]);
     META = d; TESTS = [0, 1, 2, 3].map(s => Math.ceil(META.K[s].n / PER)); REPT = Math.ceil(META.rep.n / PER);
     IMGQ = ((im && im.qs) || []).map(mix); IMGQ.forEach(q => byId.set(q.id, q));
+    if (ECG) ECG.sets.forEach(x => x.qs.forEach(q => byId.set(q.id, mix(q))));
     setTimeout(async () => {   // نحذف النسخ القديمة من ذاكرة المتصفح
       try {
         const ok = new Set([...Object.entries(META.K).flatMap(([k, u]) => u.c.map((h, i) => `${k}-${i}.json?v=${h}`)), ...META.packs.map((h, i) => `d-${i}.json?v=${h}`), ...Object.entries(META.dc).map(([m, h]) => `dc-${m}.json?v=${h}`), 'rep.json?v=' + META.rep.h, 'ids.json?v=' + META.ids, 'game.json?v=' + META.game]);
