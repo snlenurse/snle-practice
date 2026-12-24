@@ -521,6 +521,7 @@ function render() {
   if (v === 'rep') return repView();
   if (v === 'search') return searchView();
   if (v === 'sugg') return suggView();
+  if (v === 'mis') return misView();
   if (v === 'quiz') return quizView();
   if (v === 'result') return resultView();
   if (v === 'simintro') return simIntro();
@@ -612,6 +613,7 @@ function homeView() {
   ${IMGQ.length ? `<button class="row" id="img" style="background:#e0f2fe"><span class="e">🖼️</span><span style="flex:1"><b>Exam Images · ${IMGQ.length}</b><span class="ar" style="color:#0c4a6e">(أهم الصور اللي تتكرر في الاختبار، مع أسئلتها والشرح)</span></span>›</button>` : ''}
   ${ECG ? `<button class="row" id="ecg" style="background:#fee2e2"><span class="e">🫀</span><span style="flex:1"><b>ECG · ${ecgN()} questions</b><span class="ar" style="color:#7f1d1d">(شرح تخطيط القلب بالصور، وبعده أسئلة عليه)</span></span>›</button>` : ''}
   <button class="row" id="sav" style="background:#dcfce7"><span class="e">🔖</span><span style="flex:1"><b>Saved Questions · ${U.saved.length}</b><span class="ar" style="color:#14532d">(الأسئلة اللي حفظتها من كل الأقسام)</span></span>›</button>
+  <button class="row" id="mis" style="background:#fee2e2"><span class="e">🔁</span><span style="flex:1"><b>My Mistakes · ${misList().length}</b><span class="ar" style="color:#7f1d1d">(الأسئلة اللي غلطت فيها، ترجع لها لين تصححها)</span></span>›</button>
   <button class="row" id="sug" style="background:#fae8ff"><span class="e">💬</span><span style="flex:1"><b>Suggestions</b><span class="ar" style="color:#701a75">(عندك فكرة أو ملاحظة للموقع؟ اكتبها هنا)</span></span>›</button>
   <button class="row" id="srch" style="background:#f3f4f6"><span class="e">🔍</span><span style="flex:1"><b>Search questions</b><span class="ar" style="color:#374151">(دوّر على أي سؤال أو موضوع وشوف إجابته)</span></span>›</button>
   ${installHTML()}
@@ -638,6 +640,7 @@ function homeView() {
   document.getElementById('sug').onclick = () => go('sugg');
   bindInstall();
   document.getElementById('sav').onclick = () => go('saved');
+  document.getElementById('mis').onclick = () => go('mis');
 }
 
 /* ---------- hospital game: level test (10) then daily challenge (3) ---------- */
@@ -1128,7 +1131,7 @@ function quizView() {
   <div class="nav"><button class="ghost" id="pv" ${z.i && !(z.full && z.i === 100) ? '' : 'disabled'}>‹ Back</button><button class="btn" id="nx" style="background:${S.c}">${last ? 'Finish ✓' : 'Next ›'}</button></div>`;
   document.getElementById('bk').onclick = () => { if (z.sim && !confirm('Leave the simulation? Your answers will be lost. (تبي تطلع؟ إجاباتك بتروح)')) return; go(z.back ? z.back.name : z.kind === 'test' ? 'unit' : 'home', z.back || (z.kind === 'test' ? { k: String(z.s) } : {})); };
   document.getElementById('sv').onclick = () => { U.saved = U.saved.includes(q.id) ? U.saved.filter(x => x !== q.id) : U.saved.concat(q.id); saveUser(); render(); };
-  app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { if (!z.sim && z.ans[z.i] !== undefined) return; z.ans[z.i] = +b.dataset.k; keepProg(); render(); });
+  app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { if (!z.sim && z.ans[z.i] !== undefined) return; z.ans[z.i] = +b.dataset.k; if (!z.sim) misNote(z, q, z.ans[z.i]); keepProg(); render(); });
   document.getElementById('trb').onclick = () => { z.tr = z.tr || {}; z.tr[z.i] = !z.tr[z.i]; render(); };
   document.getElementById('pv').onclick = () => { z.i--; keepProg(); render(); };
   document.getElementById('nx').onclick = () => {
@@ -1155,6 +1158,7 @@ function finish() {
   if (z.kind === 'test') { const pr = P(); pr.today = pr.today && pr.today.d === today() ? { d: today(), n: pr.today.n + 1 } : { d: today(), n: 1 }; U.done[z.s] = U.done[z.s] || {}; U.done[z.s][z.t] = Math.max(pct, U.done[z.s][z.t] || 0); delete pr.inprog; }
   if (z.kind === 'rep') { U.done.r = U.done.r || {}; U.done.r[z.t] = Math.max(pct, U.done.r[z.t] || 0); delete P().inprog; }
   if (z.kind === 'ecg') { U.done.e = U.done.e || {}; U.done.e[z.t] = Math.max(pct, U.done.e[z.t] || 0); delete P().inprog; }
+  if (z.sim) z.qs.forEach((q, k) => { if (z.ans[k] !== undefined) misNote(z, q, z.ans[k], true); });
   saveUser(); z.right = right; z.pct = pct; go('result');
 }
 function resultView() {
@@ -1163,6 +1167,7 @@ function resultView() {
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ ${z.back ? 'Back' : z.kind === 'test' ? 'Back to section' : 'Home'}</button></div>
   <div class="big">${z.pct}%</div><p style="text-align:center;margin:0;font-weight:700">${z.right} of ${z.qs.length} correct</p>
   <div class="cheer ar">${msg}</div>
+  ${misResultHTML(z)}
   ${z.kind === 'test' ? `<div style="display:flex;flex-direction:column;gap:8px;margin:12px 0">${z.t + 1 < unit(z.s).tests ? `<button class="btn" id="nxt" style="background:${unit(z.s).S.c}">Next test ▶ Test ${z.t + 2} <span class="ar">(الاختبار اللي بعده)</span></button>` : z.s in SEC && z.s + 1 < SEC.length ? `<button class="btn" id="nxs" style="background:${SEC[z.s + 1].c}">Next section ▶ ${SEC[z.s + 1].e} ${SEC[z.s + 1].en} <span class="ar">(القسم اللي بعده)</span></button>` : ''}<button class="btn" id="lst" style="background:var(--bg);color:var(--ink);border:2px solid var(--line)">☰ Back to tests list <span class="ar">(الرجوع للقائمة)</span></button></div>` : ''}
   ${z.kind === 'rep' && z.t + 1 < REPT ? `<button class="btn" id="nxr" style="background:#a16207;margin:12px 0">Next test ▶ Test ${z.t + 2} <span class="ar">(الاختبار اللي بعده)</span></button>` : ''}
   ${z.kind === 'ecg' && ECG.sets[z.t + 1] ? `<button class="btn" id="nxe" style="background:#b91c1c;margin:12px 0">Next ▶ ${ECG.sets[z.t + 1].en} <span class="ar">(المجموعة اللي بعدها)</span></button>` : ''}
@@ -1171,6 +1176,7 @@ function resultView() {
   ${z.full ? `<p class="sub" style="text-align:center">By section: ${SEC.map((S, i) => { const k = z.qs.map((q, j) => [q, j]).filter(([q]) => q.s === i); const r = k.filter(([q, j]) => z.ans[j] === q.a).length; return S.e + ' ' + Math.round(r / Math.max(1, k.length) * 100) + '%'; }).join(' · ')}</p>` : ''}
   <h2>Review</h2><div class="list">${z.qs.map((q, k) => `<div class="item"><span>${z.ans[k] === q.a ? '✅' : '❌'}</span><p>${esc(q.q)}<br><span class="sub" style="font-weight:600">Answer: ${'ABCD'[q.a]}. ${esc(q.o[q.a])}</span></p></div>`).join('')}</div>`;
   document.getElementById('bk').onclick = () => go(z.back ? z.back.name : z.kind === 'test' ? 'unit' : 'home', z.back || (z.kind === 'test' ? { k: String(z.s) } : {}));
+  bindMisResult(z);
   const nx = document.getElementById('nxt'); if (nx) nx.onclick = () => openTest(z.s, z.t + 1);
   const nr = document.getElementById('nxr'); if (nr) nr.onclick = () => startRep(z.t + 1);
   const ne = document.getElementById('nxe'); if (ne) ne.onclick = () => startEcg(z.t + 1);
@@ -1336,6 +1342,46 @@ function bindInstall() {
   const x = document.getElementById('instx'); if (x) x.onclick = () => { P().noinst = true; saveUser(true); render(); };
 }
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+
+/* ---------- My Mistakes (أخطائي) ---------- */
+const misList = () => (P().mis = P().mis || []);
+function misNote(z, q, k, quiet) {   // غلط: ينضاف. صح داخل الأخطاء: يطلع
+  const m = misList(), has = m.indexOf(q.id);
+  if (k !== q.a) { if (has < 0) { m.push(q.id); if (m.length > 3000) m.shift(); if (!quiet) saveUser(true); } }
+  else if ((z.kind === 'mistakes' || z.kind === 'retry') && has >= 0) { m.splice(has, 1); z.fixed = (z.fixed || 0) + 1; if (!quiet) saveUser(true); }
+}
+function misResultHTML(z) {
+  const f = F(), wrong = z.qs.filter((q, k) => z.ans[k] !== undefined && z.ans[k] !== q.a).length;
+  let h = '';
+  if ((z.kind === 'mistakes' || z.kind === 'retry') && z.fixed) h += `<div class="cheer ar">✅ ${f ? 'صححتي' : 'صححت'} ${z.fixed} ${z.fixed === 1 ? 'خطأ' : 'أخطاء'}! باقي ${misList().length}</div>`;
+  if (wrong) h += `<div class="cheer ar" style="background:#fee2e2;color:#7f1d1d">❌ ${f ? 'غلطتي' : 'غلطت'} في <b>${wrong}</b> ${wrong === 1 ? 'سؤال' : 'أسئلة'}، وحطيناها لك في <b><bdi dir="ltr">🔁 My Mistakes</bdi></b> عشان ${f ? 'تعيدين' : 'تعيد'} حلّها لين ${f ? 'تتقنينها' : 'تتقنها'} 💪</div>
+  <button class="btn" id="retry" style="background:#b91c1c;margin:4px 0">🔁 ${f ? 'أعيدي' : 'أعد'} الأسئلة اللي ${f ? 'غلطتي' : 'غلطت'} فيها الحين</button>`;
+  else if (Object.keys(z.ans).length === z.qs.length) h += '<div class="cheer ar">🎉 ولا غلطة! كفو</div>';
+  return h;
+}
+function bindMisResult(z) {
+  const b = document.getElementById('retry'); if (!b) return;
+  b.onclick = () => { const wr = z.qs.filter((q, k) => z.ans[k] !== undefined && z.ans[k] !== q.a); startQuiz({ kind: 'retry', back: z.back, qs: shuffle(wr), title: '🔁 Retry mistakes' }); };
+}
+async function idsLoad(list) {
+  if (list.every(id => byId.has(id))) return;
+  const ids = await getFile('ids', META.ids), need = new Set(list.filter(id => !byId.has(id))), jobs = new Set();
+  ids.forEach((a, s) => a.forEach((id, i) => { if (need.has(id)) jobs.add(s + ':' + Math.floor(i / CH)); }));
+  await Promise.all([...jobs].map(j => chunk(...j.split(':'))));
+}
+function misView() {
+  if (!view.ok) { busy(idsLoad(misList()).then(() => 1), render).then(r => { if (r) { view.ok = 1; render(); } }); return; }
+  const f = F(), qs = misList().map(id => byId.get(id)).filter(Boolean);
+  const per = SEC.map((S, i) => [S, qs.filter(q => +q.s === i).length]).filter(x => x[1]);
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:#b91c1c"><span style="font-size:30px">🔁</span><b>My Mistakes · ${qs.length}</b><span class="ar" style="font-size:13px;text-align:left">(الأسئلة اللي غلطت فيها، ترجع لها لين تصححها)</span></div>
+  ${qs.length ? `<p style="text-align:center;margin:0;font-weight:700">${per.map(([S, n]) => `${S.e} ${S.en.replace(' Nursing', '').replace(' & Leadership', '')} ${n}`).join(' · ')}</p>
+  <button class="btn" id="go" style="background:#b91c1c">${f ? 'تدرّبي' : 'تدرّب'} على أخطائي (${Math.min(qs.length, PER)}) <span class="ar">(كل سؤال ${f ? 'تجاوبينه' : 'تجاوبه'} صح يطلع من القائمة)</span></button>
+  <div class="list">${qs.slice(0, 100).map(q => `<div class="item"><span>${SEC[q.s] ? SEC[q.s].e : '📈'}</span><p>${esc(q.q)}</p></div>`).join('')}</div>`
+  : `<div class="cheer ar">🌟 ما عندك أخطاء! ${f ? 'كمّلي' : 'كمّل'} اختباراتك</div>`}`;
+  document.getElementById('bk').onclick = () => go('home');
+  const g = document.getElementById('go'); if (g) g.onclick = () => startQuiz({ kind: 'mistakes', back: { name: 'mis' }, qs: shuffle(qs).slice(0, PER), title: '🔁 My Mistakes' });
+}
 
 async function savedLoad() {
   if (U.saved.every(id => byId.has(id))) return;
