@@ -594,7 +594,7 @@ function homeView() {
   if (pl && pl.past) planLine = `<span class="ar" style="font-size:12px;text-align:left">📅 موعد اختبارك فات، ${f ? 'حدّثيه' : 'حدّثه'} من هنا</span>`;
   else if (pl && pl.examDay) planLine = `<span class="ar" style="font-size:12px;text-align:left">🤲 اليوم اختبارك! الله يوفقك ويسهّل عليك</span>`;
   else if (pl) planLine = `<span class="ar" style="font-size:12px;text-align:left">⏳ باقي <b>${pl.days}</b> يوم · خطة اليوم: ${pl.doneToday}/${pl.perDay} ${pl.cur ? SEC[pl.cur.s].e : ''}</span>`;
-  app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">Log out</button>`) + themeBar() + `
+  app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">Log out</button>`) + `${U.notice && U.notice.t ? `<div class="cheer ar" id="ntc" style="background:#f3e8ff;color:#581c87;border-color:#c084fc;position:relative;padding-left:36px">${esc(U.notice.t)}<button class="link" id="ntcx" aria-label="Close" style="position:absolute;left:8px;top:6px;color:#581c87">✕</button></div>` : ''}` + themeBar() + `
   <section class="garden"><div style="flex:none">${gardenSVG(SEC.map((_, i) => secPct(i)), pr.plant || 'rose', pr.pot || 'clay', 104)}</div>
   <div style="flex:1;display:flex;flex-direction:column;gap:5px"><b>🪴 My garden <span class="ar" style="font-size:13px">(زرعتي)</span></b>
   ${SEC.map((S, i) => `<div class="gl"><span>${S.e}</span><span class="ar" style="text-align:left">${BUILD[i]}</span><div class="bar sm"><i style="width:${Math.round(secPct(i) * 100)}%;background:${S.c}"></i></div><span>${Math.round(secPct(i) * 100)}%</span></div>`).join('')}
@@ -616,7 +616,6 @@ function homeView() {
   <button class="row" id="mis" style="background:#fee2e2"><span class="e">🔁</span><span style="flex:1"><b>My Mistakes · ${misList().length}</b><span class="ar" style="color:#7f1d1d">(الأسئلة اللي غلطت فيها، ترجع لها لين تصححها)</span></span>›</button>
   <button class="row" id="sug" style="background:#fae8ff"><span class="e">💬</span><span style="flex:1"><b>Suggestions</b><span class="ar" style="color:#701a75">(عندك فكرة أو ملاحظة للموقع؟ اكتبها هنا)</span></span>›</button>
   <button class="row" id="srch" style="background:#f3f4f6"><span class="e">🔍</span><span style="flex:1"><b>Search questions</b><span class="ar" style="color:#374151">(دوّر على أي سؤال أو موضوع وشوف إجابته)</span></span>›</button>
-  ${U.notice && U.notice.t ? `<div class="cheer ar" id="ntc" style="background:#f3e8ff;color:#581c87;border-color:#c084fc;position:relative;padding-left:36px">${esc(U.notice.t)}<button class="link" id="ntcx" aria-label="Close" style="position:absolute;left:8px;top:6px;color:#581c87">✕</button></div>` : ''}
   ${installHTML()}
   <div class="motive" style="font-size:18px">I will pass my exams ✨</div>
   <h2>Sources <span class="ar sub">(المصادر)</span></h2>
