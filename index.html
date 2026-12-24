@@ -1354,7 +1354,7 @@ function misResultHTML(z) {
   const f = F(), wrong = z.qs.filter((q, k) => z.ans[k] !== undefined && z.ans[k] !== q.a).length;
   let h = '';
   if ((z.kind === 'mistakes' || z.kind === 'retry') && z.fixed) h += `<div class="cheer ar">✅ ${f ? 'صححتي' : 'صححت'} ${z.fixed} ${z.fixed === 1 ? 'خطأ' : 'أخطاء'}! باقي ${misList().length}</div>`;
-  if (wrong) h += `<div class="cheer ar" style="background:#fee2e2;color:#7f1d1d">❌ ${f ? 'غلطتي' : 'غلطت'} في <b>${wrong}</b> ${wrong === 1 ? 'سؤال' : 'أسئلة'}، وحطيناها لك في <b><bdi dir="ltr">🔁 My Mistakes</bdi></b> عشان ${f ? 'تعيدين' : 'تعيد'} حلّها لين ${f ? 'تتقنينها' : 'تتقنها'} 💪</div>
+  if (wrong) h += `<div class="cheer ar" style="background:#fee2e2;color:#7f1d1d">❌ ${f ? 'غلطتي' : 'غلطت'} في <b>${wrong}</b> ${wrong === 1 ? 'سؤال' : 'أسئلة'}، وحطيناها لك في <b><bdi dir="ltr" style="white-space:nowrap">🔁 My Mistakes</bdi></b> عشان ${f ? 'تعيدين' : 'تعيد'} حلّها لين ${f ? 'تتقنينها' : 'تتقنها'} 💪</div>
   <button class="btn" id="retry" style="background:#b91c1c;margin:4px 0">🔁 ${f ? 'أعيدي' : 'أعد'} الأسئلة اللي ${f ? 'غلطتي' : 'غلطت'} فيها الحين</button>`;
   else if (Object.keys(z.ans).length === z.qs.length) h += '<div class="cheer ar">🎉 ولا غلطة! كفو</div>';
   return h;
