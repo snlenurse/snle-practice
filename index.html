@@ -616,6 +616,7 @@ function homeView() {
   <button class="row" id="mis" style="background:#fee2e2"><span class="e">🔁</span><span style="flex:1"><b>My Mistakes · ${misList().length}</b><span class="ar" style="color:#7f1d1d">(الأسئلة اللي غلطت فيها، ترجع لها لين تصححها)</span></span>›</button>
   <button class="row" id="sug" style="background:#fae8ff"><span class="e">💬</span><span style="flex:1"><b>Suggestions</b><span class="ar" style="color:#701a75">(عندك فكرة أو ملاحظة للموقع؟ اكتبها هنا)</span></span>›</button>
   <button class="row" id="srch" style="background:#f3f4f6"><span class="e">🔍</span><span style="flex:1"><b>Search questions</b><span class="ar" style="color:#374151">(دوّر على أي سؤال أو موضوع وشوف إجابته)</span></span>›</button>
+  ${U.notice && U.notice.t ? `<div class="cheer ar" id="ntc" style="background:#f3e8ff;color:#581c87;border-color:#c084fc;position:relative;padding-left:36px">${esc(U.notice.t)}<button class="link" id="ntcx" aria-label="Close" style="position:absolute;left:8px;top:6px;color:#581c87">✕</button></div>` : ''}
   ${installHTML()}
   <div class="motive" style="font-size:18px">I will pass my exams ✨</div>
   <h2>Sources <span class="ar sub">(المصادر)</span></h2>
@@ -639,6 +640,7 @@ function homeView() {
   document.getElementById('srch').onclick = () => go('search');
   document.getElementById('sug').onclick = () => go('sugg');
   bindInstall();
+  const nx = document.getElementById('ntcx'); if (nx) nx.onclick = () => { U.notice = null; db.from('progress').update({ notice: null }).eq('user_id', uid).then(() => {}, () => {}); render(); };
   document.getElementById('sav').onclick = () => go('saved');
   document.getElementById('mis').onclick = () => go('mis');
 }
