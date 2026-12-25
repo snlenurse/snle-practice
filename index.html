@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SNLE Practice · تجميعات اختبار الهيئة</title>
 <meta name="description" content="موقع مجاني لتجميعات اختبار الهيئة السعودية للتخصصات الصحية (تمريض) - SNLE Practice">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🩺</text></svg>">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="theme-color" content="#0f766e">
@@ -229,7 +229,7 @@ html.icu .gopt.ok{border-left-color:#16a34a}html.icu .gopt.no{border-left-color:
 .sx dialog{border:0;border-radius:10px;padding:20px;max-width:340px;color:#111;background:#fff;text-align:right}.sx dialog::backdrop{background:#0008}.sx dialog p{margin:0 0 14px;white-space:pre-line}.sx dialog .sx-b{border:1.5px solid #222;margin-left:8px}.sx dialog .y{background:#8bbd3c}
 @media(max-width:359px){.sx-h .sx-p{display:none}}
 @media(max-width:520px){.sx-w{grid-template-columns:42px minmax(0,1fr)}.sx-h{gap:6px;padding:8px;font-size:12px}.sx-h small{font-size:10px}.sx-h .sx-p{flex:0 1 62px}.sx-h .sx-b{padding:6px 7px;font-size:11px}.sx-q{padding:16px 12px}.sx-f{padding:8px 6px;gap:2px}.sx-f .i{min-width:36px}.sx-f .n{padding:0 11px}}
-</style>
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tg.t3{grid-template-columns:1fr 1fr 1fr}.tl{border:0;border-radius:18px;padding:12px;display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;font:inherit;cursor:pointer;min-height:96px}.tl b{font-size:15px;line-height:1.25}.tl .ar{font-size:12px;text-align:left}.tl small{font-size:11px;font-weight:700;opacity:.8}.t3 .tl{align-items:center;text-align:center;min-height:84px;padding:10px 6px}.t3 .tl b{font-size:14px}.t3 .tl .ar{text-align:center}@font-face{font-family:'Head Ar';src:url(fonts/baloo-bhaijaan-2-arabic-700-normal.woff2) format('woff2');font-display:swap}#resume{padding-top:10px;padding-bottom:10px;height:auto}.hh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:12px 0 0}.hh .har{font-family:'Head Ar','IBM Plex Sans Arabic',sans-serif;direction:rtl;font-size:25px;line-height:1.3;color:light-dark(#0f766e,#5eead4)}.hh .hen{font-size:12px;font-weight:600;color:var(--mut)}</style>
 </head>
 <body>
 <main id="app"><p class="ar" style="text-align:center">جاري التحميل… ⏳</p></main>
@@ -275,7 +275,7 @@ const DEV_X = 'https://x.com/mmmmmmmmmmmsl';
 const TIKTOK = 'https://www.tiktok.com/@snlenurse';
 const devHTML = () => `<a class="dev" href="${TIKTOK}" target="_blank" rel="noopener"><span class="ar">تيك توك الموقع</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6A8 8 0 0 0 21 10V6.6A4.6 4.6 0 0 1 16.6 2z"/></svg><span>@snlenurse</span></a><a class="dev" href="${DEV_X}" target="_blank" rel="noopener"><span class="ar">المطوّر</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>@mmmmmmmmmmmsl</span></a>`;
 
-let IMGQ = [], ECG = null, PDM = null, FILES = [];
+let IMGQ = [], ECG = null, PDM = null, LABS = null, FILES = [];
 let META = null, byId = new Map(), TESTS = [0, 0, 0, 0], REPT = 0;
 
 /* ---------- questions: small files, loaded only when needed ---------- */
@@ -564,12 +564,13 @@ function render() {
   if (v === 'images') return imagesView();
   if (v === 'ecg') return ecgView();
   if (v === 'pdm') return pdmView();
+  if (v === 'labs') return labsView();
   if (v === 'ecgguide') return ecgGuide();
 }
 function go(name, extra) { view = Object.assign({ name }, extra || {}); render(); scrollTo(0, 0); }
 
 function header(right) {
-  return `<div class="top"><div class="brand"><b>SNLE Practice 🩺</b><div class="sub ar" style="text-align:left">(تجميعات اختبار الهيئة)</div></div>${right || ''}</div><div class="gift">Remember.. You're not studying for an exam,<br>You're studying to save lives 🤍</div>`;
+  return `<div class="top"><div class="brand"><b style="display:flex;align-items:center;gap:9px"><img src="logo.svg" alt="" width="38" height="38" style="flex:none">SNLE Practice</b><div class="sub ar" style="text-align:left">(تجميعات اختبار الهيئة)</div></div>${right || ''}</div><div class="gift">Remember.. You're not studying for an exam,<br>You're studying to save lives 🤍</div>`;
 }
 
 function authView() {
@@ -627,40 +628,52 @@ function homeView() {
   if (pl && pl.past) planLine = `<span class="ar" style="font-size:12px;text-align:left">📅 موعد اختبارك فات، ${f ? 'حدّثيه' : 'حدّثه'} من هنا</span>`;
   else if (pl && pl.examDay) planLine = `<span class="ar" style="font-size:12px;text-align:left">🤲 اليوم اختبارك! الله يوفقك ويسهّل عليك</span>`;
   else if (pl) planLine = `<span class="ar" style="font-size:12px;text-align:left">⏳ باقي <b>${pl.days}</b> يوم · خطة اليوم: ${pl.doneToday}/${pl.perDay} ${pl.cur ? SEC[pl.cur.s].e : ''}</span>`;
-  app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">Log out</button>`) + `${U.notice && U.notice.t ? `<div class="cheer ar" id="ntc" style="white-space:pre-line;background:#f3e8ff;color:#581c87;border-color:#c084fc;position:relative;padding-left:36px">${esc(U.notice.t)}<button class="link" id="ntcx" aria-label="Close" style="position:absolute;left:8px;top:6px;color:#581c87">✕</button></div>` : ''}` + themeBar() + `
-  <section class="garden"><div style="flex:none">${gardenSVG(SEC.map((_, i) => secPct(i)), pr.plant || 'rose', pr.pot || 'clay', 104)}</div>
-  <div style="flex:1;display:flex;flex-direction:column;gap:5px"><b>🪴 My garden <span class="ar" style="font-size:13px">(زرعتي)</span></b>
-  ${SEC.map((S, i) => `<div class="gl"><span>${S.e}</span><span class="ar" style="text-align:left">${BUILD[i]}</span><div class="bar sm"><i style="width:${Math.round(secPct(i) * 100)}%;background:${S.c}"></i></div><span>${Math.round(secPct(i) * 100)}%</span></div>`).join('')}
+  app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">Log out</button>`) + `${U.notice && U.notice.t ? `<div class="cheer ar" id="ntc" style="white-space:pre-line;background:#f3e8ff;color:#581c87;border-color:#c084fc;position:relative;padding-left:36px">${esc(U.notice.t)}<button class="link" id="ntcx" aria-label="Close" style="position:absolute;left:8px;top:6px;color:#581c87">✕</button></div>` : ''}` + `
+  <section class="garden" style="padding:10px 14px"><div style="flex:none">${gardenSVG(SEC.map((_, i) => secPct(i)), pr.plant || 'rose', pr.pot || 'clay', 72)}</div>
+  <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:6px"><b>🪴 My garden <span class="ar" style="font-size:13px">(زرعتي)</span></b>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">${SEC.map((S, i) => `<span style="font-size:11px;font-weight:700;text-align:center">${S.e} ${Math.round(secPct(i) * 100)}%<span class="bar sm" style="display:block;margin-top:3px"><i style="display:block;width:${Math.round(secPct(i) * 100)}%;background:${S.c}"></i></span></span>`).join('')}</div>
   ${planLine}
-  <button class="ghost" id="gar">Customize & study plan › <span class="ar" style="font-size:12px">(خصّص)</span></button></div></section>
-  <div class="ayah ar" style="font-size:15px;padding:8px 12px;line-height:1.7">﴿وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ ۝ وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ﴾<small>[النجم: 39-40]</small></div>
+  <button class="ghost" id="gar" style="min-height:44px">Customize & study plan › <span class="ar" style="font-size:12px">(خصّص)</span></button></div></section>
   ${(() => { const ip = pr.inprog, k = ip ? Object.keys(ip.ans || {}).length : 0; if (!k) return ''; const R = ip.s === 'r'; if (R ? ip.t >= REPT : !META.K[ip.s] || ip.t >= unit(ip.s).tests) return ''; const u = R ? null : unit(ip.s), S = R ? { c: '#a16207', e: '⭐', en: 'Most Repeated' } : { c: u.S.c, e: u.e, en: u.en }; return `<button class="btn" id="resume" style="background:${S.c}">▶ Continue ${S.e} ${S.en} · Test ${ip.t + 1} (${k}/${PER}) <span class="ar">(${f ? 'كمّلي' : 'كمّل'} من حيث ${f ? 'وقفتي' : 'وقفت'})</span></button>`; })()}
+  <div class="ayah ar" style="font-size:15px;padding:8px 12px;line-height:1.7">﴿وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ ۝ وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ﴾<small>[النجم: 39-40]</small></div>
+  <h2 class="hh"><span class="hen">Start here</span><span class="har" lang="ar">ابدأ من هنا</span></h2>
   <button class="row" id="about" style="background:#0f766e;color:#fff"><span style="flex:none;width:58px;height:58px;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;padding:4px"><img src="img/scfhs.jpg" alt="SCFHS logo" style="width:100%;height:auto"></span><span style="flex:1"><b>About the SNLE</b><span class="ar" style="color:#ccfbf1">(عن اختبار الهيئة: شكله، درجاته، التسجيل فيه، وكيف تستفيد من الموقع)</span></span>›</button>
   ${gameCardHTML()}
   <button class="row" id="fil" style="background:#ffedd5"><span class="e">📥</span><span style="flex:1"><b>Summaries & Books${FILES.length ? ' · ' + FILES.reduce((a, g) => a + g.fs.length, 0) : ''}</b><span class="ar" style="color:#7c2d12">(أهم الملخصات والكتب، ${f ? 'حمّليها' : 'حمّلها'} على جهازك)</span></span>›</button>
+  <h2 class="hh"><span class="hen">Practice</span><span class="har" lang="ar">التدريب الأساسي</span></h2>
   <button class="row" id="secs" style="background:linear-gradient(135deg,#1D4ED8,#C2410C 45%,#BE185D 75%,#15803D);color:#fff;align-items:flex-start"><span class="e">📚</span><span style="flex:1;display:flex;flex-direction:column;gap:6px"><b>Exam Sections <span style="font-size:13px;font-weight:700;opacity:.9">· 4 sections</span></b><span class="ar" style="color:#fff">(مراجعة شاملة لأقسام الاختبار الأربعة، ابدأ بأي قسم تبيه)</span>
   <span style="display:flex;flex-wrap:wrap;gap:6px">${SEC.map((S, i) => `<span style="background:rgba(255,255,255,.22);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">${S.e} ${S.en.replace('Nursing ', '').replace(' Nursing', '').replace(' & Leadership', '')} ${S.w}%${i === 1 ? ' 🔥' : ''}</span>`).join('')}</span>
   <span class="ar" style="font-size:12px;color:#fff">🔥 Adult هو الأكثر أسئلة في الاختبار</span></span>›</button>
-  <button class="row" id="rep" style="background:#fef9c3"><span class="e">⭐</span><span style="flex:1"><b>Most Repeated</b><span class="ar" style="color:#713f12">(الأسئلة اللي تتكرر كثير في الاختبار)</span><span class="sub" style="font-size:12px;font-weight:700">${Object.keys(U.done.r || {}).length} / ${REPT} tests</span></span>›</button>
-  <button class="row" id="day" style="background:#ffe4e6"><span class="e">📅</span><span style="flex:1"><b>Daily Compilations</b><span class="ar" style="color:#881337">(التجميعات اليومية حسب التاريخ، تتحدث كل أسبوع)</span></span>›</button>
-  <button class="row" id="sim" style="background:#ede9fe"><span class="e">⏱️</span><span style="flex:1"><b>SNLE Simulation</b><span class="ar" style="color:#4c1d95">(محاكاة الاختبار: 200 سؤال، أو تجربة سريعة 20 سؤال تختبر فيها نفسك)</span></span>›</button>
-  ${IMGQ.length ? `<button class="row" id="img" style="background:#e0f2fe"><span class="e">🖼️</span><span style="flex:1"><b>Exam Images · ${IMGQ.length}</b><span class="ar" style="color:#0c4a6e">(أهم الصور اللي تتكرر في الاختبار، مع أسئلتها والشرح)</span></span>›</button>` : ''}
-  ${ECG ? `<button class="row" id="ecg" style="background:#fee2e2"><span class="e">🫀</span><span style="flex:1"><b>ECG · ${ecgN()} questions</b><span class="ar" style="color:#7f1d1d">(شرح تخطيط القلب بالصور، وبعده أسئلة عليه)</span></span>›</button>` : ''}
-  ${PDM ? `<button class="row" id="pdm" style="background:#ccfbf1"><span class="e">💊</span><span style="flex:1"><b>Positions, Devices & Meds · ${PDM.sets.reduce((a, x) => a + x.qs.length, 0)}</b><span class="ar" style="color:#134e4a">(أسئلة الوضعيات والأجهزة والأدوية)</span></span>›</button>` : ''}
-  <button class="row" id="mis" style="background:#fee2e2"><span class="e">🔁</span><span style="flex:1"><b>My Mistakes · ${misList().length}</b><span class="ar" style="color:#7f1d1d">(الأسئلة اللي غلطت فيها، ترجع لها لين تصححها)</span></span>›</button>
-  <div style="background:#f3f4f6;color:#111827;border-radius:20px;padding:12px;display:flex;flex-direction:column;gap:10px">
-  <button class="row" id="srch" style="background:#fff;color:#111827"><span class="e">🔍</span><span style="flex:1"><b>Search questions</b><span class="ar" style="color:#374151">(دوّر على أي سؤال أو موضوع وشوف إجابته)</span></span>›</button>
-  <button class="row" id="addq" style="background:#ecfccb;color:#111827"><span class="e">➕</span><span style="flex:1"><b>Share a question</b><span class="ar" style="color:#365314">(ما لقيت سؤالك؟ ${f ? 'شاركينا' : 'شاركنا'} فيه وساعد غيرك 🤍)</span></span>›</button>
-  <button class="row" id="sug" style="background:#fae8ff;color:#111827"><span class="e">💬</span><span style="flex:1"><b>Suggestions</b><span class="ar" style="color:#701a75">(عندك فكرة أو ملاحظة للموقع؟ اكتبها هنا)</span></span>›</button></div>
+  <div class="tg">
+  <button class="tl" id="rep" style="background:#fef9c3;color:#713f12"><span style="font-size:26px;line-height:1">⭐</span><b>Most Repeated</b><span class="ar">الأكثر تكرارًا</span><small dir="auto">${Object.keys(U.done.r || {}).length} / ${REPT} tests</small></button>
+  <button class="tl" id="day" style="background:#ffe4e6;color:#881337"><span style="font-size:26px;line-height:1">📅</span><b>Daily Compilations</b><span class="ar">التجميعات اليومية</span><small dir="auto">تتحدث كل أسبوع</small></button>
+  <button class="tl" id="sim" style="background:#ede9fe;color:#4c1d95"><span style="font-size:26px;line-height:1">⏱️</span><b>Simulation</b><span class="ar">محاكاة الاختبار</span><small dir="auto">200 أو 20 سؤال</small></button>
+  <button class="tl" id="mis" style="background:#fee2e2;color:#7f1d1d"><span style="font-size:26px;line-height:1">🔁</span><b>My Mistakes</b><span class="ar">أخطائي</span><small dir="auto">${misList().length} سؤال</small></button>
+  </div>
+  <h2 class="hh"><span class="hen">Quick review</span><span class="har" lang="ar">مراجعة سريعة</span></h2>
+  <div class="tg">
+  ${IMGQ.length ? `<button class="tl" id="img" style="background:#e0f2fe;color:#0c4a6e"><span style="font-size:26px;line-height:1">🖼️</span><b>Exam Images</b><span class="ar">أهم الصور</span><small dir="auto">${IMGQ.length} سؤال</small></button>` : ""}
+  ${ECG ? `<button class="tl" id="ecg" style="background:#fee2e2;color:#7f1d1d"><span style="font-size:26px;line-height:1">🫀</span><b>ECG</b><span class="ar">تخطيط القلب</span><small dir="auto">شرح + ${ecgN()} سؤال</small></button>` : ""}
+  ${PDM ? `<button class="tl" id="pdm" style="background:#ccfbf1;color:#134e4a"><span style="font-size:26px;line-height:1">💊</span><b>Positions & Meds</b><span class="ar">وضعيات وأجهزة وأدوية</span><small dir="auto">${PDM.sets.reduce((a, x) => a + x.qs.length, 0)} سؤال</small></button>` : ""}
+  ${LABS ? `<button class="tl" id="labs" style="background:#e0e7ff;color:#312e81"><span style="font-size:26px;line-height:1">🧪</span><b>Lab Values</b><span class="ar">القيم الطبيعية</span><small dir="auto">قيم + ${LABS.qs.length} سؤال</small></button>` : ""}
+  </div>
+  <h2 class="hh"><span class="hen">Search & help</span><span class="har" lang="ar">بحث ومشاركة</span></h2>
+  <div class="tg t3">
+  <button class="tl" id="srch" style="background:#f3f4f6;color:#111827"><span style="font-size:26px;line-height:1">🔍</span><b>Search</b><span class="ar">دوّر على سؤال</span></button>
+  <button class="tl" id="addq" style="background:#ecfccb;color:#365314"><span style="font-size:26px;line-height:1">➕</span><b>Share</b><span class="ar">شارك سؤال</span></button>
+  <button class="tl" id="sug" style="background:#fae8ff;color:#701a75"><span style="font-size:26px;line-height:1">💬</span><b>Suggest</b><span class="ar">اقتراحك</span></button>
+  </div>
+  <h2 class="hh"><span class="hen">Colors</span><span class="har" lang="ar">ألوان الموقع</span></h2>
+  ${themeBar()}
   ${installHTML()}
   <div class="motive" style="font-size:18px">I will pass my exams ✨</div>
-  <h2>Sources <span class="ar sub">(المصادر)</span></h2>
-  <div class="src">${SOURCES.map(x => x.u ? `<a href="${esc(x.u)}" target="_blank" rel="noopener"><span>📚</span><span style="flex:1">${esc(x.n)}<br><span class="ar sub" style="font-weight:400">${esc(x.d)}</span></span>↗</a>` : `<div><span>📚</span><span style="flex:1">${esc(x.n)}<br><span class="ar sub" style="font-weight:400">${esc(x.d)}</span></span></div>`).join('')}</div>
+  <details class="eg"><summary><span class="hd"><b>📚 Sources <span class="ar sub">(المصادر)</span></b><i>⌄</i></span></summary><div class="bd"><div class="src">${SOURCES.map(x => x.u ? `<a href="${esc(x.u)}" target="_blank" rel="noopener"><span>📚</span><span style="flex:1">${esc(x.n)}<br><span class="ar sub" style="font-weight:400">${esc(x.d)}</span></span>↗</a>` : `<div><span>📚</span><span style="flex:1">${esc(x.n)}<br><span class="ar sub" style="font-weight:400">${esc(x.d)}</span></span></div>`).join('')}</div></div></details>
   <p class="note ar">✍️ الشرح مكتوب باجتهاد شخصي وبصياغة خاصة بالموقع، ونراجعه باستمرار. ولو لقيت ملاحظة على أي سؤال، اكتبها في الاقتراحات 🤍</p>
   <p class="note ar">📚 أسئلة الموقع الحين: <b>${META.n.toLocaleString('en')}</b> سؤال · وتتحدث كل نهاية أسبوع 🔄</p>
   ${devHTML()}`;
   bindTheme();
   const ib = document.getElementById('img'); if (ib) ib.onclick = () => go('images');
+  const lb = document.getElementById('labs'); if (lb) lb.onclick = () => go('labs');
   const pb = document.getElementById('pdm'); if (pb) pb.onclick = () => go('pdm');
   const eb = document.getElementById('ecg'); if (eb) eb.onclick = () => go('ecg');
   document.getElementById('secs').onclick = () => go('sections');
@@ -1141,15 +1154,15 @@ function startQuiz(c) {
   if (!c.qs.length) return;
   quiz = Object.assign({ i: 0, ans: {}, sim: false }, c);
   const ip = P().inprog;
-  if ((c.kind === 'test' || c.kind === 'rep' || c.kind === 'ecg' || c.kind === 'pdm') && ip && ip.s === c.s && ip.t === c.t) { quiz.ans = {}; for (const j in ip.ans) quiz.ans[j] = ip.p ? ip.ans[j] : c.qs[j]._p.indexOf(ip.ans[j]);   // تحويل الإجابات المحفوظة قبل تغيير ترتيب الخيارات
+  if ((c.kind === 'test' || c.kind === 'rep' || c.kind === 'ecg' || c.kind === 'pdm' || c.kind === 'lab') && ip && ip.s === c.s && ip.t === c.t) { quiz.ans = {}; for (const j in ip.ans) quiz.ans[j] = ip.p ? ip.ans[j] : c.qs[j]._p.indexOf(ip.ans[j]);   // تحويل الإجابات المحفوظة قبل تغيير ترتيب الخيارات
     quiz.i = Math.min(ip.i || 0, c.qs.length - 1); }
-  if ((c.kind === 'test' || c.kind === 'rep' || c.kind === 'ecg' || c.kind === 'pdm') && P().timed) quiz.mins = Math.max(1, c.qs.length - Object.keys(quiz.ans).length);
+  if ((c.kind === 'test' || c.kind === 'rep' || c.kind === 'ecg' || c.kind === 'pdm' || c.kind === 'lab') && P().timed) quiz.mins = Math.max(1, c.qs.length - Object.keys(quiz.ans).length);
   if (quiz.mins) quiz.end = Date.now() + quiz.mins * 60000;
   go('quiz');
 }
 
 function keepProg() {   // حفظ تلقائي داخل الاختبار
-  const z = quiz; if (z.kind !== 'test' && z.kind !== 'rep' && z.kind !== 'ecg' && z.kind !== 'pdm') return;
+  const z = quiz; if (z.kind !== 'test' && z.kind !== 'rep' && z.kind !== 'ecg' && z.kind !== 'pdm' && z.kind !== 'lab') return;
   P().inprog = { s: z.s, t: z.t, i: z.i, ans: z.ans, p: 1 }; saveUser(true);
 }
 function quizView() {
@@ -1245,6 +1258,7 @@ function finish() {
   U.days = Array.from(new Set(U.days.concat(today())));
   if (z.kind === 'test') { const pr = P(); pr.today = pr.today && pr.today.d === today() ? { d: today(), n: pr.today.n + 1 } : { d: today(), n: 1 }; U.done[z.s] = U.done[z.s] || {}; U.done[z.s][z.t] = Math.max(pct, U.done[z.s][z.t] || 0); delete pr.inprog; }
   if (z.kind === 'rep') { U.done.r = U.done.r || {}; U.done.r[z.t] = Math.max(pct, U.done.r[z.t] || 0); delete P().inprog; }
+  if (z.kind === 'lab') { U.done.l = U.done.l || {}; U.done.l[0] = Math.max(pct, U.done.l[0] || 0); delete P().inprog; }
   if (z.kind === 'pdm') { U.done.p = U.done.p || {}; U.done.p[z.t] = Math.max(pct, U.done.p[z.t] || 0); delete P().inprog; }
   if (z.kind === 'ecg') { U.done.e = U.done.e || {}; U.done.e[z.t] = Math.max(pct, U.done.e[z.t] || 0); delete P().inprog; }
   if (z.sim) z.qs.forEach((q, k) => { if (z.ans[k] !== undefined) misNote(z, q, z.ans[k], true); });
@@ -1323,6 +1337,20 @@ function imagesView() {
 const ecgN = () => ECG.sets.reduce((a, x) => a + x.qs.length, 0);
 function startEcg(t) { const x = ECG.sets[t]; startQuiz({ kind: 'ecg', s: 'e', t, back: { name: 'ecg' }, qs: x.qs, title: `${x.e} ${x.en}` }); }
 function startPdm(t) { const x = PDM.sets[t]; startQuiz({ kind: 'pdm', s: 'p', t, back: { name: 'pdm' }, qs: x.qs, title: `${x.e} ${x.en}` }); }
+function labsView() {   // القيم الطبيعية من labs.json: كل صف [التحليل، القيمة، رمز المصدر، عربي، ملاحظة]
+  const f = F(), d = (U.done.l || {})[0], ip = P().inprog, n = ip && ip.s === 'l' ? Object.keys(ip.ans || {}).length : 0;
+  const test = `<button class="btn lt" style="background:#4338ca">${n ? '▶ Continue' : 'Test yourself'} · ${n ? n + '/' : ''}${LABS.qs.length}${d !== undefined ? ` · ✓ ${d}%` : ''} <span class="ar">(${f ? 'اختبري' : 'اختبر'} نفسك في القيم)</span></button>`;
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:#4338ca"><span style="font-size:30px">🧪</span><b>Lab Values</b><span class="ar" style="font-size:13px;text-align:left">(القيم الطبيعية للبالغين)</span></div>
+  <div class="item"><span>💡</span><p class="ar" style="font-weight:600;text-align:right">القيم تختلف شوي من مختبر لمختبر ومن كتاب لكتاب. في الاختبار ${f ? 'اختاري' : 'اختر'} الأقرب، وفي الدوام ${f ? 'اعتمدي' : 'اعتمد'} معدل مختبر المستشفى.</p></div>
+  ${test}
+  ${LABS.g.map(g => `<h2>${g.e} ${esc(g.en)} <span class="ar sub">(${esc(g.ar)})</span></h2><div class="list" style="gap:8px">${g.rows.map(([t, v, c, ar, nt]) => `<div style="background:var(--card);border:2px solid var(--line);border-radius:16px;padding:10px 14px;display:flex;flex-direction:column;gap:3px"><span style="display:flex;justify-content:space-between;gap:10px;align-items:baseline"><b style="font-size:15px">${esc(t)}</b><a href="${esc(LABS.src.find(z => z[0] === c)[3])}" target="_blank" rel="noopener" style="font-size:11px;color:var(--mut);text-decoration:none;white-space:nowrap">📚 ${esc(LABS.src.find(z => z[0] === c)[1].split(' · ')[0])}</a></span><b style="font-size:17px;color:light-dark(#4338ca,#a5b4fc)">${esc(v)}</b><span class="ar sub" style="font-weight:500;text-align:right">${esc(ar)}${nt ? ' · ' + esc(nt) : ''}</span></div>`).join('')}</div>`).join('')}
+  ${test}
+  <h2>Sources <span class="ar sub">(المصادر)</span></h2>
+  <div class="src">${LABS.src.map(z => `<a href="${esc(z[3])}" target="_blank" rel="noopener"><span>📚</span><span style="flex:1">${esc(z[1])}<br><span class="ar sub" style="font-weight:400">${esc(z[2])}</span></span>↗</a>`).join('')}</div>`;
+  document.getElementById('bk').onclick = () => go('home');
+  app.querySelectorAll('.lt').forEach(b => b.onclick = () => startQuiz({ kind: 'lab', s: 'l', t: 0, back: { name: 'labs' }, qs: LABS.qs, title: '🧪 Lab Values' }));
+}
 function pdmView() {   // الوضعيات والأجهزة والأدوية: قائمة لحالها، وتقدمها في U.done.p
   const done = U.done.p || {}, ip = P().inprog;
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
@@ -1539,9 +1567,10 @@ function savedView() {
 /* ---------- boot ---------- */
 (async () => {
   try {
-    const [d, im] = await Promise.all([fetch('q/meta.json', { cache: 'no-cache' }).then(r => r.json()), fetch('images.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => null), fetch('ecg.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { ECG = e; }).catch(() => {}), fetch('pdm.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { PDM = e; }).catch(() => {}), fetch('files.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).then(a => { FILES = a; }).catch(() => {})]);
+    const [d, im] = await Promise.all([fetch('q/meta.json', { cache: 'no-cache' }).then(r => r.json()), fetch('images.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => null), fetch('ecg.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { ECG = e; }).catch(() => {}), fetch('labs.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { LABS = e; }).catch(() => {}), fetch('pdm.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { PDM = e; }).catch(() => {}), fetch('files.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).then(a => { FILES = a; }).catch(() => {})]);
     META = d; TESTS = [0, 1, 2, 3].map(s => Math.ceil(META.K[s].n / PER)); REPT = Math.ceil(META.rep.n / PER);
     IMGQ = ((im && im.qs) || []).map(mix); IMGQ.forEach(q => byId.set(q.id, q)); IMGQ = IMGQ.filter(q => q.img);   // قائمة الصور: أسئلة فيها صورة فقط
+    if (LABS) LABS.qs.forEach(q => byId.set(q.id, mix(q)));
     if (PDM) PDM.sets.forEach(x => x.qs.forEach(q => byId.set(q.id, mix(q))));
     if (ECG) ECG.sets.forEach(x => x.qs.forEach(q => byId.set(q.id, mix(q))));
     setTimeout(async () => {   // نحذف النسخ القديمة من ذاكرة المتصفح
