@@ -984,7 +984,7 @@ function gardenView() {
     ${pl.intense ? `<div class="warn ar">⚡ الوقت ضيق: ${pl.perDay} اختبارات باليوم. ${f ? 'ابدئي' : 'ابدأ'} بالمتكرر ⭐ أول، ${f ? 'وركّزي' : 'وركّز'} على Adult و Maternal-Child لأنهم 70% من الاختبار.</div>` : ''}
     <b style="font-size:14px">Your plan <span class="ar">(تقسيم المذاكرة)</span></b>
     ${pl.phases.map(ph => `<div class="phase"><i style="background:${SEC[ph.s].c}"></i><span style="flex:1"><b>${SEC[ph.s].e} ${SEC[ph.s].en}</b> · ${ph.tests} tests<br><span class="sub">${fmtD(ph.d1, { day: 'numeric', month: 'short' })} → ${fmtD(ph.d2, { day: 'numeric', month: 'short' })} · ${Math.ceil(ph.tests / (ph.to - ph.from + 1))} / day</span></span></div>`).join('')}
-    ${pl.review ? `<div class="phase"><i style="background:#5b21b6"></i><span style="flex:1"><b>⭐ Review · <span class="ar">مراجعة</span></b><br><span class="sub ar" style="text-align:left">آخر ${pl.review} ${pl.review === 1 ? 'يوم' : 'أيام'} (من ${fmtD(pl.reviewFrom, { day: 'numeric', month: 'short' })}): المتكرر ⭐ + المحفوظات 🔖 + محاكاة كاملة</span></span></div>` : ''}
+    ${pl.review ? `<div class="phase"><i style="background:#5b21b6"></i><span style="flex:1"><b>⭐ Review · <span class="ar">مراجعة</span></b><br><span class="sub ar" style="text-align:left">آخر ${pl.review} ${pl.review === 1 ? 'يوم' : 'أيام'} (من ${fmtD(pl.reviewFrom, { day: 'numeric', month: 'short' })}): المتكرر ⭐ + أخطائي 🔁 + محاكاة كاملة</span></span></div>` : ''}
     ${pl.days >= 14 ? '<span class="ar sub" style="text-align:left">💡 كل أسبوع سوّ محاكاة كاملة (200 سؤال) عشان تتعود على الوقت.</span>' : ''}
     </div>`;
   }
