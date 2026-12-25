@@ -1237,6 +1237,16 @@ function finish() {
   if (z.sim) z.qs.forEach((q, k) => { if (z.ans[k] !== undefined) misNote(z, q, z.ans[k], true); });
   saveUser(); z.right = right; z.pct = pct; go('result');
 }
+function simReview(z) {   // بعد المحاكاة: كل الأسئلة الغلط مع الجواب الصحيح والراشونال
+  const all = z.qs.map((q, k) => ({ q, k, p: z.ans[k] })), bad = all.filter(x => x.p !== undefined && x.p !== x.q.a), none = all.filter(x => x.p === undefined);
+  const card = ({ q, k, p }) => `<div class="item" style="flex-direction:column;align-items:stretch"><p><span class="sub">${z.full ? `Section ${k < 100 ? 1 : 2} · Question ${k % 100 + 1}` : `Question ${k + 1}`}</span><br>${esc(q.q)}</p>
+  ${q.img ? `<img class="qimg" src="${esc(q.img)}" alt="Question image" loading="lazy">` : ''}
+  ${p === undefined ? '' : `<div style="color:light-dark(#b91c1c,#fca5a5);font-weight:700">✗ Your answer: ${'ABCD'[p]}. ${esc(q.o[p])}</div>`}
+  <div style="color:light-dark(#15803d,#86efac);font-weight:700">✓ Correct answer: ${'ABCD'[q.a]}. ${esc(q.o[q.a])}</div>
+  <div class="why"><b>Rationale</b>${q.w ? `<span class="ar" style="font-size:13px">⚠️ ${typeof q.w === 'string' ? esc(q.w) : 'هذه الإجابة الأقرب للصحة لاختلاف المصادر'}</span>` : ''}${q.x ? `<span>${esc(q.x)}</span>` : ''}${q.xa ? `<span class="ar" style="font-size:14px">${esc(q.xa)}</span>` : q.x ? '' : '<span class="ar" style="font-size:14px">(الشرح قيد الإضافة)</span>'}</div></div>`;
+  return (bad.length ? `<h2>Wrong answers · ${bad.length} <span class="ar sub">(الأسئلة الغلط مع الشرح)</span></h2><div class="list" id="simbad">${bad.map(card).join('')}</div>` : '')
+    + (none.length ? `<h2>Not answered · ${none.length} <span class="ar sub">(أسئلة بدون إجابة)</span></h2><div class="list" id="simnone">${none.map(card).join('')}</div>` : '');
+}
 function resultView() {
   const z = quiz, f = F(), n = esc(nm()), good = z.pct >= 70;
   const msg = good ? `كفو يا ${n}! 🎉 أداء يرفع الراس` : `ولا يهمك يا ${n}، ${f ? 'راجعي' : 'راجع'} الأخطاء ${f ? 'وجربي' : 'وجرب'} مرة ثانية 💪`;
@@ -1250,7 +1260,7 @@ function resultView() {
   ${good ? ayahHTML(dayNum() + z.pct) : motiveHTML(dayNum() + z.pct)}
   ${z.sim ? `<p class="sub" style="text-align:center">The real SNLE gives a scaled score from 200 to 800 (pass is 500). This simulation shows a simple percentage.</p>` : ''}
   ${z.full ? `<p class="sub" style="text-align:center">By section: ${SEC.map((S, i) => { const k = z.qs.map((q, j) => [q, j]).filter(([q]) => q.s === i); const r = k.filter(([q, j]) => z.ans[j] === q.a).length; return S.e + ' ' + Math.round(r / Math.max(1, k.length) * 100) + '%'; }).join(' · ')}</p>` : ''}
-  <h2>Review</h2><div class="list">${z.qs.map((q, k) => `<div class="item"><span>${z.ans[k] === q.a ? '✅' : '❌'}</span><p>${esc(q.q)}<br><span class="sub" style="font-weight:600">Answer: ${'ABCD'[q.a]}. ${esc(q.o[q.a])}</span>${z.sim ? `${z.ans[k] === q.a ? '' : `<br><span class="sub">Your answer: ${z.ans[k] === undefined ? '—' : 'ABCD'[z.ans[k]] + '. ' + esc(q.o[z.ans[k]])}</span>`}${q.x ? `<br><span class="sub">${esc(q.x)}</span>` : ''}${q.xa ? `<span class="ar sub" style="display:block">${esc(q.xa)}</span>` : ''}` : ''}</p></div>`).join('')}</div>`;
+  ${z.sim ? simReview(z) : `<h2>Review</h2><div class="list">${z.qs.map((q, k) => `<div class="item"><span>${z.ans[k] === q.a ? '✅' : '❌'}</span><p>${esc(q.q)}<br><span class="sub" style="font-weight:600">Answer: ${'ABCD'[q.a]}. ${esc(q.o[q.a])}</span></p></div>`).join('')}</div>`}`;
   document.getElementById('bk').onclick = () => go(z.back ? z.back.name : z.kind === 'test' ? 'unit' : 'home', z.back || (z.kind === 'test' ? { k: String(z.s) } : {}));
   bindMisResult(z);
   const nx = document.getElementById('nxt'); if (nx) nx.onclick = () => openTest(z.s, z.t + 1);
