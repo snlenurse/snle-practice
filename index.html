@@ -203,6 +203,32 @@ html.icu .gopt .lt{flex:none;width:30px;height:30px;border-radius:8px;background
 html.icu .gopt.ok{border-left-color:#16a34a}html.icu .gopt.no{border-left-color:#dc2626}
 .chart{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:800;color:#5eead4}
 .gres.code{background:linear-gradient(150deg,#7f1d1d,#1e1b4b);animation:codeblue .5s steps(2) 6}
+
+/* ---------- simulation screen ---------- */
+.sx{position:fixed;inset:0;z-index:5;background:#45484c;color:#111;color-scheme:light;font:16px/1.5 Arial,Helvetica,sans-serif;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.sx [hidden]{display:none!important}
+.sx-w{height:100%;max-width:1100px;margin:auto;display:grid;grid-template-columns:52px minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+.sx-r{overflow-y:auto;padding:8px 5px;display:flex;flex-direction:column;gap:4px;scrollbar-width:thin}
+.sx-r button{flex:none;height:32px;border:2px solid transparent;border-radius:4px;background:#8bbd3c;color:#10240a;font-weight:700;font-size:13px;position:relative;padding:0}
+.sx-r .done{background:#4f7f1f;color:#fff}.sx-r .cur{background:#ffc20e;color:#111;border-color:#fff}
+.sx-r .fl::after{content:"";position:absolute;top:-2px;right:-2px;border:6px solid;border-color:#dc2626 #dc2626 transparent transparent}
+.sx-m{display:flex;flex-direction:column;min-height:0}
+.sx-h{color:#fff;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;font-size:13px;font-weight:700;line-height:1.35}
+.sx-h>*{flex:none}.sx-h small{display:block;font-size:11px;font-weight:400}.sx-h .sx-p{flex:0 1 150px;text-align:center}.sx-p div{height:10px;background:#fff;border-radius:9px;overflow:hidden}.sx-p i{display:block;height:100%;background:#8bbd3c}
+.sx-b{background:#fff;color:#111;border:0;border-radius:4px;font-weight:700;padding:8px 11px;min-height:38px;font-size:13px}
+.sx-g{background:#8bbd3c;display:flex;justify-content:space-between;gap:8px;padding:4px 12px;font-size:12px;font-weight:700}
+.sx-q{flex:1;overflow:auto;background:#fff;padding:20px 18px}
+.sx-q p{line-height:1.75;margin:0 0 16px;max-width:75ch;white-space:pre-line}.sx-q .qimg{margin-bottom:16px}
+.sx-c{border:1.5px solid #222;background:#fff;color:#111;border-radius:4px;padding:6px 12px;font-size:14px;min-height:36px;margin-bottom:16px}
+.sx-o{display:grid;grid-template-columns:30px minmax(0,1fr);align-items:center;width:100%;border:0;background:none;color:#111;text-align:left;padding:0;margin-bottom:12px}
+.sx-o span{border:2px solid #222;border-radius:3px;padding:11px 14px;min-height:48px;overflow-wrap:anywhere}.sx-o[aria-checked=true] span{background:#fff3c4;border-color:#b98900;font-weight:700}
+.sx-f{display:flex;align-items:center;gap:6px;padding:8px 10px;color:#fff}.sx-f .i{background:none;border:0;color:#fff;min-width:40px;height:40px;font-size:16px;border-radius:4px}.sx-f .i[aria-pressed=true]{background:#dc2626}
+.sx-f .n{border:0;border-radius:4px;min-height:40px;padding:0 15px;font-weight:700;font-size:14px;background:#6a6d72;color:#fff}.sx-f .nx{background:#8bbd3c;color:#10240a}
+.sx-k{position:absolute;right:16px;bottom:70px;width:220px;background:#45484c;padding:10px;border-radius:8px;box-shadow:0 8px 30px #0006}
+.sx-k output{display:block;background:#fff;text-align:right;padding:8px;font-size:20px;border-radius:4px;margin-bottom:8px;overflow:hidden}.sx-k div{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.sx-k button{height:40px;border:0;border-radius:4px;background:#fff;color:#111;font-weight:700}
+.sx dialog{border:0;border-radius:10px;padding:20px;max-width:340px;color:#111;background:#fff;text-align:right}.sx dialog::backdrop{background:#0008}.sx dialog p{margin:0 0 14px;white-space:pre-line}.sx dialog .sx-b{border:1.5px solid #222;margin-left:8px}.sx dialog .y{background:#8bbd3c}
+@media(max-width:359px){.sx-h .sx-p{display:none}}
+@media(max-width:520px){.sx-w{grid-template-columns:42px minmax(0,1fr)}.sx-h{gap:6px;padding:8px;font-size:12px}.sx-h small{font-size:10px}.sx-h .sx-p{flex:0 1 62px}.sx-h .sx-b{padding:6px 7px;font-size:11px}.sx-q{padding:16px 12px}.sx-f{padding:8px 6px;gap:2px}.sx-f .i{min-width:36px}.sx-f .n{padding:0 11px}}
 </style>
 </head>
 <body>
@@ -1113,6 +1139,7 @@ function keepProg() {   // حفظ تلقائي داخل الاختبار
   P().inprog = { s: z.s, t: z.t, i: z.i, ans: z.ans, p: 1 }; saveUser(true);
 }
 function quizView() {
+  if (quiz.sim) return simView();
   const z = quiz, q = z.qs[z.i], S = SEC[q.s], picked = z.ans[z.i], shown = picked !== undefined && !z.sim;
   const saved = U.saved.includes(q.id), right = Object.keys(z.ans).filter(k => z.ans[k] === z.qs[k].a).length;
   const opts = q.o.map((t, k) => { let c = ''; if (shown) { if (k === q.a) c = 'ok'; else if (k === picked) c = 'no'; } else if (z.sim && k === picked) c = 'pick'; return `<button class="opt ${c}" data-k="${k}"><span class="l">${'ABCD'[k]}</span><span style="flex:1">${esc(t)}</span>${c === 'ok' ? '✓' : c === 'no' ? '✗' : ''}</button>`; }).join('');
@@ -1141,6 +1168,54 @@ function quizView() {
     finish();
   };
   if (z.end) { const tick = () => { const left = Math.max(0, z.end - Date.now()), el = document.getElementById('tm'); if (el) el.textContent = '⏱ ' + Math.floor(left / 60000) + ':' + String(Math.floor(left / 1000) % 60).padStart(2, '0'); if (!left) { if (z.full && z.part === 1) toBreak(); else finish(); } }; tick(); timerId = setInterval(tick, 1000); }
+}
+
+/* ---------- simulation screen: التنقل حر داخل القسم، وما يرجع له بعد ما ينهيه ---------- */
+const CALC = { '+': (x, y) => x + y, '−': (x, y) => x - y, '×': (x, y) => x * y, '÷': (x, y) => x / y };
+function calcKey(c, k) {
+  if (k === 'C') { c.a = c.op = null; c.cur = '0'; c.fresh = true; return; }
+  if (/[\d.]/.test(k)) {
+    if (c.fresh) { c.cur = k === '.' ? '0.' : k; c.fresh = false; }
+    else if (!(k === '.' && c.cur.includes('.')) && c.cur.length < 12) c.cur = c.cur === '0' && k !== '.' ? k : c.cur + k;
+    return;
+  }
+  if (c.op && !c.fresh) c.a = CALC[c.op](c.a, +c.cur); else if (!c.op) c.a = +c.cur;
+  c.op = k === '=' ? null : k; c.fresh = true;
+  if (Number.isFinite(c.a)) c.cur = String(+c.a.toPrecision(10)); else { c.a = c.op = null; c.cur = 'Error'; }
+}
+function simView() {
+  const z = quiz, q = z.qs[z.i], lo = z.full && z.part === 2 ? 100 : 0, n = z.full ? 100 : z.qs.length, $ = id => document.getElementById(id);
+  const c = z.calc = z.calc || { a: null, op: null, cur: '0', fresh: true, open: false }, fl = z.flags = z.flags || {}, fs = [17, 20, 23];
+  const nums = [...Array(n).keys()], done = nums.filter(j => z.ans[lo + j] !== undefined).length, pct = Math.round(done / n * 100), at = z.i - lo;
+  const railTop = $('sxr') ? $('sxr').scrollTop : 0, bodyTop = $('sxq') && z.drawn === z.i ? $('sxq').scrollTop : 0, focus = app.contains(document.activeElement) ? document.activeElement.dataset.f : null;
+  z.drawn = z.i;
+  app.innerHTML = `<div class="sx"><div class="sx-w"><nav class="sx-r" id="sxr" aria-label="Questions">${nums.map(j => { const g = lo + j, a = z.ans[g] !== undefined; return `<button data-j="${g}" data-f="j${g}" class="${a ? 'done' : ''} ${fl[g] ? 'fl' : ''} ${g === z.i ? 'cur' : ''}" ${g === z.i ? 'aria-current="true"' : ''} aria-label="Question ${j + 1}${a ? ', answered' : ''}${fl[g] ? ', flagged' : ''}">${j + 1}</button>`; }).join('')}</nav>
+  <div class="sx-m"><div class="sx-h"><div>Question: ${at + 1}<br>Section: ${z.part || 1}</div><div><small>Time Remaining</small><span id="tm"></span></div><div class="sx-p"><div><i style="width:${pct}%"></i></div><small>Progress ${pct}%</small></div><button class="sx-b" id="fin" data-f="fin">Finish Section</button></div>
+  <div class="sx-g"><span>Test: SNLE Practice Simulation</span><span>Candidate: Student</span></div>
+  <div class="sx-q" id="sxq" style="font-size:${fs[z.fs || 0]}px"><p>${esc(q.q)}</p>${q.img ? `<a href="${esc(q.img)}" target="_blank" rel="noopener" aria-label="Open image full size"><img class="qimg" src="${esc(q.img)}" alt="Question image"></a>` : ''}
+  <button class="sx-c" id="cb" data-f="cb" aria-expanded="${c.open}">⊞ Calculator</button>
+  <div role="radiogroup" aria-label="Options">${q.o.map((t, k) => `<button class="sx-o" role="radio" aria-checked="${z.ans[z.i] === k}" data-k="${k}" data-f="k${k}"><b>${'ABCD'[k]}.</b><span>${esc(t)}</span></button>`).join('')}</div></div>
+  <div class="sx-f"><button class="i" id="bk" data-f="bk" aria-label="Leave the simulation">✕</button><button class="i" id="fz" data-f="fz" aria-label="Text size">A±</button><button class="i" id="fg" data-f="fg" aria-label="Flag question" aria-pressed="${!!fl[z.i]}">⚑</button><span style="flex:1"></span><button class="n" id="pv" data-f="pv" ${at ? '' : 'disabled'}>&lt; Back</button><button class="n nx" id="nx" data-f="nx" ${at < n - 1 ? '' : 'disabled'}>Next &gt;</button></div></div></div>
+  <div class="sx-k" id="ck" ${c.open ? '' : 'hidden'}><output id="co">${c.cur}</output><div>${[...'789÷456×123−0.=+', 'C'].map(k => `<button data-c="${k}">${k}</button>`).join('')}</div></div>
+  <dialog id="dl" class="ar"><p id="dt"></p><button class="sx-b y" id="dy"></button><button class="sx-b" id="dn">رجوع</button></dialog></div>`;
+  $('sxr').scrollTop = railTop; $('sxq').scrollTop = bodyTop;
+  app.querySelector('.sx-r .cur').scrollIntoView({ block: 'nearest' });
+  if (focus) { const el = app.querySelector(`[data-f="${focus}"]`); if (el) el.focus({ preventScroll: true }); }
+  const mv = i => { z.i = i; render(); };
+  app.querySelectorAll('[data-j]').forEach(b => b.onclick = () => mv(+b.dataset.j));
+  app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { z.ans[z.i] = +b.dataset.k; render(); });
+  app.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { calcKey(c, b.dataset.c); $('co').textContent = c.cur; });
+  $('cb').onclick = () => { c.open = !c.open; $('ck').hidden = !c.open; $('cb').setAttribute('aria-expanded', c.open); };
+  $('fz').onclick = () => { z.fs = ((z.fs || 0) + 1) % fs.length; render(); };
+  $('fg').onclick = () => { fl[z.i] = !fl[z.i]; render(); };
+  $('pv').onclick = () => mv(z.i - 1); $('nx').onclick = () => mv(z.i + 1);
+  const end = () => { if (z.full && z.part === 1) toBreak(); else finish(); };
+  const ask = (t, y, fn) => { $('dt').textContent = t; $('dy').textContent = y; $('dy').onclick = () => { $('dl').close(); fn(); }; $('dl').showModal(); };
+  $('dn').onclick = () => $('dl').close();
+  $('fin').onclick = () => ask((done < n ? `باقي ${n - done} بدون إجابة.` : 'كل الأسئلة مجاوبة ✓') + '\n' + (z.full && z.part === 1 ? 'إذا انتهى القسم ما فيه رجعة لأسئلته، وبعده الاستراحة.' : 'بعدها تطلع النتيجة والشرح.'), 'إنهاء القسم', end);
+  $('bk').onclick = () => ask('تبي تطلع من المحاكاة؟\nإجاباتك بتروح.', 'خروج', () => go('home'));
+  const tick = () => { const left = Math.max(0, z.end - Date.now()), el = $('tm'); if (el) el.textContent = Math.floor(left / 60000) + ':' + String(Math.floor(left / 1000) % 60).padStart(2, '0'); if (!left) end(); };
+  timerId = setInterval(tick, 1000); tick();
 }
 
 function toBreak() {
@@ -1175,7 +1250,7 @@ function resultView() {
   ${good ? ayahHTML(dayNum() + z.pct) : motiveHTML(dayNum() + z.pct)}
   ${z.sim ? `<p class="sub" style="text-align:center">The real SNLE gives a scaled score from 200 to 800 (pass is 500). This simulation shows a simple percentage.</p>` : ''}
   ${z.full ? `<p class="sub" style="text-align:center">By section: ${SEC.map((S, i) => { const k = z.qs.map((q, j) => [q, j]).filter(([q]) => q.s === i); const r = k.filter(([q, j]) => z.ans[j] === q.a).length; return S.e + ' ' + Math.round(r / Math.max(1, k.length) * 100) + '%'; }).join(' · ')}</p>` : ''}
-  <h2>Review</h2><div class="list">${z.qs.map((q, k) => `<div class="item"><span>${z.ans[k] === q.a ? '✅' : '❌'}</span><p>${esc(q.q)}<br><span class="sub" style="font-weight:600">Answer: ${'ABCD'[q.a]}. ${esc(q.o[q.a])}</span></p></div>`).join('')}</div>`;
+  <h2>Review</h2><div class="list">${z.qs.map((q, k) => `<div class="item"><span>${z.ans[k] === q.a ? '✅' : '❌'}</span><p>${esc(q.q)}<br><span class="sub" style="font-weight:600">Answer: ${'ABCD'[q.a]}. ${esc(q.o[q.a])}</span>${z.sim ? `${z.ans[k] === q.a ? '' : `<br><span class="sub">Your answer: ${z.ans[k] === undefined ? '—' : 'ABCD'[z.ans[k]] + '. ' + esc(q.o[z.ans[k]])}</span>`}${q.x ? `<br><span class="sub">${esc(q.x)}</span>` : ''}${q.xa ? `<span class="ar sub" style="display:block">${esc(q.xa)}</span>` : ''}` : ''}</p></div>`).join('')}</div>`;
   document.getElementById('bk').onclick = () => go(z.back ? z.back.name : z.kind === 'test' ? 'unit' : 'home', z.back || (z.kind === 'test' ? { k: String(z.s) } : {}));
   bindMisResult(z);
   const nx = document.getElementById('nxt'); if (nx) nx.onclick = () => openTest(z.s, z.t + 1);
@@ -1188,6 +1263,7 @@ function resultView() {
 function simIntro() {
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
   <div class="hero" style="background:#5b21b6"><span style="font-size:30px">⏱️</span><b>SNLE Simulation</b><span class="ar" style="font-size:13px;text-align:left">(محاكاة اختبار الهيئة)</span></div>
+  <div class="ar" style="background:#8bbd3c;color:#10240a;border-inline-start:8px solid #45484c;border-radius:14px;padding:14px 16px;font-size:17px;font-weight:600">🖥️ راح ${F() ? 'تجربين' : 'تجرب'} الحين تجربة مقاربة جدًا لاختبار الهيئة، بنفس الشكل والستايل.</div>
   <h2>How the real exam works</h2>
   <div class="list">
     <div class="item"><span>📝</span><p>200 multiple-choice questions, each with 4 options and one best answer<br><span class="ar sub">(200 سؤال، كل سؤال 4 خيارات)</span></p></div>
