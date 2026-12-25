@@ -287,9 +287,12 @@ const SUB = {   // التقسيمات التفصيلية حسب دليل اله�
   mat: ['Maternity', 'الأمومة والنساء والولادة', '🤰'], child: ['Child', 'الأطفال وحديثي الولادة', '🧒'],
   team: ['Leadership & Teams', 'القيادة وفرق العمل', '👥'], res: ['Research & Evidence', 'البحث والممارسة المبنية على الدليل', '🔎'], reso: ['Resources', 'الموارد', '📦'], info: ['Nursing Informatics', 'المعلوماتية التمريضية', '💻'], qual: ['Quality & Safe Care', 'الجودة والرعاية الآمنة', '✅']
 };
-const subSec = k => META.subs.findIndex(a => a.includes(k));
+const isNew = k => /^n\d{4}s\d$/.test(k);   // خانة الأسئلة الجديدة: n + سنة وشهر + s + رقم القسم. منفصلة عشان ما يتأثر تقدم الاختبارات القديمة
+const newKeys = s => (META.news || []).filter(k => k.endsWith('s' + s));
+function newInfo(k) { const d = `20${k.slice(1, 3)}-${k.slice(3, 5)}-01`; return [`New · ${fmtD(d, { month: 'long', year: 'numeric' })}`, `أسئلة جديدة من تجميعات ${new Date(d + 'T12:00').toLocaleDateString('ar-u-ca-gregory-nu-latn', { month: 'long', year: 'numeric' })}`, '🆕']; }
+const subSec = k => isNew(k) ? +k.slice(-1) : META.subs.findIndex(a => a.includes(k));
 function unit(k) {   // قسم كامل (0-3) أو قسم تفصيلي
-  const main = k in SEC, s = main ? +k : subSec(k), S = SEC[s], x = SUB[k];
+  const main = k in SEC, s = main ? +k : subSec(k), S = SEC[s], x = isNew(k) ? newInfo(k) : SUB[k];
   return { k: String(k), main, s, S, e: main ? S.e : x[2], en: main ? S.en : x[0], ar: main ? S.ar : `(${x[1]})`, n: META.K[k].n, tests: Math.ceil(META.K[k].n / PER) };
 }
 function mix(q) {   // ترتيب الخيارات: ثابت لكل سؤال، عشان الجواب ما يكون دايم في نفس المكان
@@ -337,7 +340,7 @@ async function busy(job, retry) {   // شاشة تحميل قصيرة، مع ز�
 }
 async function openTest(k, t) { const u = unit(k), qs = await busy(testQs(k, t), () => openTest(k, t)); if (qs) startQuiz({ kind: 'test', s: u.main ? u.s : k, t, qs, title: `${u.en} · Test ${t + 1}` }); }
 function allQs(onp) {   // كل الأسئلة (للبحث فقط)
-  const jobs = [0, 1, 2, 3].flatMap(s => META.K[s].c.map((_, i) => chunk(s, i))); let n = 0;
+  const jobs = [0, 1, 2, 3, ...(META.news || [])].flatMap(s => META.K[s].c.map((_, i) => chunk(s, i))); let n = 0;
   jobs.forEach(j => j.then(() => { n++; onp && onp(Math.round(n / jobs.length * 100)); }, () => {}));
   return Promise.all(jobs).then(a => a.flat());
 }
@@ -877,7 +880,7 @@ function sectionsView() {
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
   <div class="hero" style="background:linear-gradient(135deg,#1D4ED8,#C2410C 45%,#BE185D 75%,#15803D)"><span style="font-size:30px">📚</span><b>Exam Sections</b><span class="ar" style="font-size:13px;text-align:left">(أقسام اختبار الهيئة الأربعة حسب دليل الهيئة)</span></div>
   <div class="item"><span>💡</span><p class="ar" style="font-weight:600;text-align:right">هذي أقسام الاختبار الأربعة، وكل قسم فيه مراجعة شاملة لأسئلته. <b>مو لازم تبدأ بالترتيب</b>، ابدأ بأي قسم تبيه. واللي وقته ضيق يقدر يروح على طول لـ ⭐ Most Repeated أو 📅 Daily Compilations.</p></div>
-  <div class="grid2">${SEC.map((s, i) => `<button class="sec" data-s="${i}" style="background:${s.c}${i === 1 ? ';box-shadow:0 0 0 4px #fdba74' : ''}">${i === 1 ? '<span style="align-self:flex-start;background:#fff;color:#C2410C;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:800">🔥 Most questions <span class="ar">(الأكثر أسئلة)</span></span>' : ''}<span class="e">${s.e}</span><b>${s.en}</b><span class="ar" style="font-size:12px;text-align:left">${s.ar}</span><span style="font-size:22px;font-weight:800">${s.w}%<span style="font-size:12px;font-weight:700"> of the exam</span></span><span class="m">${testsDone(i)} / ${TESTS[i]} tests</span></button>`).join('')}</div>
+  <div class="grid2">${SEC.map((s, i) => `<button class="sec" data-s="${i}" style="background:${s.c}${i === 1 ? ';box-shadow:0 0 0 4px #fdba74' : ''}">${i === 1 ? '<span style="align-self:flex-start;background:#fff;color:#C2410C;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:800">🔥 Most questions <span class="ar">(الأكثر أسئلة)</span></span>' : ''}<span class="e">${s.e}</span><b>${s.en}</b><span class="ar" style="font-size:12px;text-align:left">${s.ar}</span><span style="font-size:22px;font-weight:800">${s.w}%<span style="font-size:12px;font-weight:700"> of the exam</span></span><span class="m">${testsDone(i)} / ${TESTS[i]} tests</span>${newKeys(i).length ? `<span class="m">🆕 ${newKeys(i).reduce((a, k) => a + META.K[k].n, 0)} new questions</span>` : ''}</button>`).join('')}</div>
   <p class="note ar">النسب من دليل الهيئة، وأحيانًا يختلف توزيع الأسئلة من اختبار لاختبار، فذاكر كل الأقسام.</p>`;
   document.getElementById('bk').onclick = () => go('home');
   app.querySelectorAll('[data-s]').forEach(b => b.onclick = () => go('section', { s: +b.dataset.s }));
@@ -1084,6 +1087,8 @@ function sectionView() {   // القسم كامل فوق، والتقسيمات 
   <div class="hero" style="background:${S.c}"><span style="font-size:13px;font-weight:700">${S.e} ${S.w}% of the exam</span><b>${S.en}</b><span class="ar" style="font-size:13px;text-align:left">${S.ar}</span></div>
   <h2>Full section <span class="ar sub">(القسم بشكل عام)</span></h2>
   ${card(String(s))}
+  ${newKeys(s).length ? `<h2>New questions <span class="ar sub">(أسئلة جديدة)</span></h2>
+  <div class="list">${newKeys(s).map(card).join('')}</div>` : ''}
   <h2>By topic <span class="ar sub">(تقسيمات القسم)</span></h2>
   <div class="item"><span>💡</span><p class="ar" style="font-weight:600;text-align:right">${f ? 'تبين تختبرين' : 'تبي تختبر'} نفسك في القسم كله؟ ${f ? 'ادخلي' : 'ادخل'} على اللي فوق. و${f ? 'تبين تركزين' : 'تبي تركز'} على موضوع واحد بس؟ ${f ? 'اختاريه' : 'اختره'} من هنا.<br><span class="sub" style="font-weight:500">نفس أسئلة القسم الكامل لكن مرتبة حسب الموضوع، وتقدمها ينحسب لحاله.</span></p></div>
   <div class="list">${ks.map(card).join('')}</div>`;
@@ -1454,7 +1459,7 @@ function bindMisResult(z) {
 async function idsLoad(list) {
   if (list.every(id => byId.has(id))) return;
   const ids = await getFile('ids', META.ids), need = new Set(list.filter(id => !byId.has(id))), jobs = new Set();
-  ids.forEach((a, s) => a.forEach((id, i) => { if (need.has(id)) jobs.add(s + ':' + Math.floor(i / CH)); }));
+  ids.forEach((a, s) => a.forEach((id, i) => { if (need.has(id)) jobs.add((s < 4 ? s : META.news[s - 4]) + ':' + Math.floor(i / CH)); }));
   await Promise.all([...jobs].map(j => chunk(...j.split(':'))));
 }
 function misView() {
@@ -1474,7 +1479,7 @@ function misView() {
 async function savedLoad() {
   if (U.saved.every(id => byId.has(id))) return;
   const ids = await getFile('ids', META.ids), need = new Set(U.saved.filter(id => !byId.has(id))), jobs = new Set();
-  ids.forEach((a, s) => a.forEach((id, i) => { if (need.has(id)) jobs.add(s + ':' + Math.floor(i / CH)); }));
+  ids.forEach((a, s) => a.forEach((id, i) => { if (need.has(id)) jobs.add((s < 4 ? s : META.news[s - 4]) + ':' + Math.floor(i / CH)); }));
   await Promise.all([...jobs].map(j => chunk(...j.split(':'))));
 }
 function savedView() {

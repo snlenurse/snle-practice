@@ -23,13 +23,19 @@ def put(name, obj):
     keep.add(name + '.json'); return hashlib.sha1(b).hexdigest()[:8]
 def unit(key, a): return dict(n=len(a), c=[put(f'{key}-{k}', a[k * CH:k * CH + CH]) for k in range((len(a) + CH - 1) // CH)])
 
-sec = [[q for q in qs if q['s'] == s] for s in range(4)]
+# questions with 'nb' (batch id, e.g. 2612) stay in their own box per section (unit key n<batch>s<section>), so old tests and users' progress never shift.
+sec = [[q for q in qs if q['s'] == s and not q.get('nb')] for s in range(4)]
 K = {str(s): unit(str(s), sec[s]) for s in range(4)}
 for s, subs in enumerate(SUBS):
     assert {q['t'] for q in sec[s]} == {t for _, ts in subs for t in ts}, 'unknown topic in section %d' % s
     for key, ts in subs: K[key] = unit(key, [q for q in sec[s] if q['t'] in ts])
-rep = [q for q in qs if q.get('r')]
-meta = dict(n=len(qs), K=K, subs=[[k for k, _ in x] for x in SUBS], rep=dict(n=len(rep), h=put('rep', rep)), ids=put('ids', [[q['id'] for q in a] for a in sec]))
+rep = [q for q in qs if q.get('r') and not q.get('nb')]
+news = sorted({q['nb'] for q in qs if q.get('nb')}, reverse=True); nk = {}
+for b in news:
+    for s in range(4):
+        a = [q for q in qs if q.get('nb') == b and q['s'] == s]
+        if a: nk[f'n{b}s{s}'] = a; K[f'n{b}s{s}'] = unit(f'n{b}s{s}', a)
+meta = dict(n=len(qs), K=K, news=list(nk), subs=[[k for k, _ in x] for x in SUBS], rep=dict(n=len(rep), h=put('rep', rep)), ids=put('ids', [[q['id'] for q in a] for a in sec + list(nk.values())]))
 
 # daily compilations: days packed into files, whole days only
 by = {}
