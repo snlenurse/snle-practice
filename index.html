@@ -275,7 +275,7 @@ const DEV_X = 'https://x.com/mmmmmmmmmmmsl';
 const TIKTOK = 'https://www.tiktok.com/@snlenurse';
 const devHTML = () => `<a class="dev" href="${TIKTOK}" target="_blank" rel="noopener"><span class="ar">تيك توك الموقع</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6A8 8 0 0 0 21 10V6.6A4.6 4.6 0 0 1 16.6 2z"/></svg><span>@snlenurse</span></a><a class="dev" href="${DEV_X}" target="_blank" rel="noopener"><span class="ar">المطوّر</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>@mmmmmmmmmmmsl</span></a>`;
 
-let IMGQ = [], ECG = null, FILES = [];
+let IMGQ = [], ECG = null, PDM = null, FILES = [];
 let META = null, byId = new Map(), TESTS = [0, 0, 0, 0], REPT = 0;
 
 /* ---------- questions: small files, loaded only when needed ---------- */
@@ -563,6 +563,7 @@ function render() {
   if (v === 'dgroup') return dgroupView();
   if (v === 'images') return imagesView();
   if (v === 'ecg') return ecgView();
+  if (v === 'pdm') return pdmView();
   if (v === 'ecgguide') return ecgGuide();
 }
 function go(name, extra) { view = Object.assign({ name }, extra || {}); render(); scrollTo(0, 0); }
@@ -636,7 +637,7 @@ function homeView() {
   ${(() => { const ip = pr.inprog, k = ip ? Object.keys(ip.ans || {}).length : 0; if (!k) return ''; const R = ip.s === 'r'; if (R ? ip.t >= REPT : !META.K[ip.s] || ip.t >= unit(ip.s).tests) return ''; const u = R ? null : unit(ip.s), S = R ? { c: '#a16207', e: '⭐', en: 'Most Repeated' } : { c: u.S.c, e: u.e, en: u.en }; return `<button class="btn" id="resume" style="background:${S.c}">▶ Continue ${S.e} ${S.en} · Test ${ip.t + 1} (${k}/${PER}) <span class="ar">(${f ? 'كمّلي' : 'كمّل'} من حيث ${f ? 'وقفتي' : 'وقفت'})</span></button>`; })()}
   <button class="row" id="about" style="background:#0f766e;color:#fff"><span style="flex:none;width:58px;height:58px;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;padding:4px"><img src="img/scfhs.jpg" alt="SCFHS logo" style="width:100%;height:auto"></span><span style="flex:1"><b>About the SNLE</b><span class="ar" style="color:#ccfbf1">(عن اختبار الهيئة: شكله، درجاته، التسجيل فيه، وكيف تستفيد من الموقع)</span></span>›</button>
   ${gameCardHTML()}
-  <button class="row" id="fil" style="background:#ffedd5"><span class="e">📥</span><span style="flex:1"><b>Summaries & Books${FILES.length ? ' · ' + FILES.length : ''}</b><span class="ar" style="color:#7c2d12">(أهم الملخصات والكتب، ${f ? 'حمّليها' : 'حمّلها'} على جهازك)</span></span>›</button>
+  <button class="row" id="fil" style="background:#ffedd5"><span class="e">📥</span><span style="flex:1"><b>Summaries & Books${FILES.length ? ' · ' + FILES.reduce((a, g) => a + g.fs.length, 0) : ''}</b><span class="ar" style="color:#7c2d12">(أهم الملخصات والكتب، ${f ? 'حمّليها' : 'حمّلها'} على جهازك)</span></span>›</button>
   <button class="row" id="secs" style="background:linear-gradient(135deg,#1D4ED8,#C2410C 45%,#BE185D 75%,#15803D);color:#fff;align-items:flex-start"><span class="e">📚</span><span style="flex:1;display:flex;flex-direction:column;gap:6px"><b>Exam Sections <span style="font-size:13px;font-weight:700;opacity:.9">· 4 sections</span></b><span class="ar" style="color:#fff">(مراجعة شاملة لأقسام الاختبار الأربعة، ابدأ بأي قسم تبيه)</span>
   <span style="display:flex;flex-wrap:wrap;gap:6px">${SEC.map((S, i) => `<span style="background:rgba(255,255,255,.22);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">${S.e} ${S.en.replace('Nursing ', '').replace(' Nursing', '').replace(' & Leadership', '')} ${S.w}%${i === 1 ? ' 🔥' : ''}</span>`).join('')}</span>
   <span class="ar" style="font-size:12px;color:#fff">🔥 Adult هو الأكثر أسئلة في الاختبار</span></span>›</button>
@@ -645,10 +646,12 @@ function homeView() {
   <button class="row" id="sim" style="background:#ede9fe"><span class="e">⏱️</span><span style="flex:1"><b>SNLE Simulation</b><span class="ar" style="color:#4c1d95">(محاكاة الاختبار: 200 سؤال، أو تجربة سريعة 20 سؤال تختبر فيها نفسك)</span></span>›</button>
   ${IMGQ.length ? `<button class="row" id="img" style="background:#e0f2fe"><span class="e">🖼️</span><span style="flex:1"><b>Exam Images · ${IMGQ.length}</b><span class="ar" style="color:#0c4a6e">(أهم الصور اللي تتكرر في الاختبار، مع أسئلتها والشرح)</span></span>›</button>` : ''}
   ${ECG ? `<button class="row" id="ecg" style="background:#fee2e2"><span class="e">🫀</span><span style="flex:1"><b>ECG · ${ecgN()} questions</b><span class="ar" style="color:#7f1d1d">(شرح تخطيط القلب بالصور، وبعده أسئلة عليه)</span></span>›</button>` : ''}
+  ${PDM ? `<button class="row" id="pdm" style="background:#ccfbf1"><span class="e">💊</span><span style="flex:1"><b>Positions, Devices & Meds · ${PDM.sets.reduce((a, x) => a + x.qs.length, 0)}</b><span class="ar" style="color:#134e4a">(أسئلة الوضعيات والأجهزة والأدوية)</span></span>›</button>` : ''}
   <button class="row" id="mis" style="background:#fee2e2"><span class="e">🔁</span><span style="flex:1"><b>My Mistakes · ${misList().length}</b><span class="ar" style="color:#7f1d1d">(الأسئلة اللي غلطت فيها، ترجع لها لين تصححها)</span></span>›</button>
   <button class="row" id="sug" style="background:#fae8ff"><span class="e">💬</span><span style="flex:1"><b>Suggestions</b><span class="ar" style="color:#701a75">(عندك فكرة أو ملاحظة للموقع؟ اكتبها هنا)</span></span>›</button>
-  <button class="row" id="srch" style="background:#f3f4f6"><span class="e">🔍</span><span style="flex:1"><b>Search questions</b><span class="ar" style="color:#374151">(دوّر على أي سؤال أو موضوع وشوف إجابته)</span></span>›</button>
-  <button class="row" id="addq" style="background:#ecfccb"><span class="e">➕</span><span style="flex:1"><b>Share a question</b><span class="ar" style="color:#365314">(جاك سؤال في الاختبار؟ ${f ? 'شاركينا' : 'شاركنا'} فيه وساعد غيرك 🤍)</span></span>›</button>
+  <div style="background:#f3f4f6;color:#111827;border-radius:20px;padding:12px;display:flex;flex-direction:column;gap:10px">
+  <button class="row" id="srch" style="background:#fff;color:#111827"><span class="e">🔍</span><span style="flex:1"><b>Search questions</b><span class="ar" style="color:#374151">(دوّر على أي سؤال أو موضوع وشوف إجابته)</span></span>›</button>
+  <button class="row" id="addq" style="background:#ecfccb;color:#111827"><span class="e">➕</span><span style="flex:1"><b>Share a question</b><span class="ar" style="color:#365314">(ما لقيت سؤالك؟ ${f ? 'شاركينا' : 'شاركنا'} فيه وساعد غيرك 🤍)</span></span>›</button></div>
   ${installHTML()}
   <div class="motive" style="font-size:18px">I will pass my exams ✨</div>
   <h2>Sources <span class="ar sub">(المصادر)</span></h2>
@@ -658,6 +661,7 @@ function homeView() {
   ${devHTML()}`;
   bindTheme();
   const ib = document.getElementById('img'); if (ib) ib.onclick = () => go('images');
+  const pb = document.getElementById('pdm'); if (pb) pb.onclick = () => go('pdm');
   const eb = document.getElementById('ecg'); if (eb) eb.onclick = () => go('ecg');
   document.getElementById('secs').onclick = () => go('sections');
   document.getElementById('about').onclick = () => go('about');
@@ -1137,15 +1141,15 @@ function startQuiz(c) {
   if (!c.qs.length) return;
   quiz = Object.assign({ i: 0, ans: {}, sim: false }, c);
   const ip = P().inprog;
-  if ((c.kind === 'test' || c.kind === 'rep' || c.kind === 'ecg') && ip && ip.s === c.s && ip.t === c.t) { quiz.ans = {}; for (const j in ip.ans) quiz.ans[j] = ip.p ? ip.ans[j] : c.qs[j]._p.indexOf(ip.ans[j]);   // تحويل الإجابات المحفوظة قبل تغيير ترتيب الخيارات
+  if ((c.kind === 'test' || c.kind === 'rep' || c.kind === 'ecg' || c.kind === 'pdm') && ip && ip.s === c.s && ip.t === c.t) { quiz.ans = {}; for (const j in ip.ans) quiz.ans[j] = ip.p ? ip.ans[j] : c.qs[j]._p.indexOf(ip.ans[j]);   // تحويل الإجابات المحفوظة قبل تغيير ترتيب الخيارات
     quiz.i = Math.min(ip.i || 0, c.qs.length - 1); }
-  if ((c.kind === 'test' || c.kind === 'rep' || c.kind === 'ecg') && P().timed) quiz.mins = Math.max(1, c.qs.length - Object.keys(quiz.ans).length);
+  if ((c.kind === 'test' || c.kind === 'rep' || c.kind === 'ecg' || c.kind === 'pdm') && P().timed) quiz.mins = Math.max(1, c.qs.length - Object.keys(quiz.ans).length);
   if (quiz.mins) quiz.end = Date.now() + quiz.mins * 60000;
   go('quiz');
 }
 
 function keepProg() {   // حفظ تلقائي داخل الاختبار
-  const z = quiz; if (z.kind !== 'test' && z.kind !== 'rep' && z.kind !== 'ecg') return;
+  const z = quiz; if (z.kind !== 'test' && z.kind !== 'rep' && z.kind !== 'ecg' && z.kind !== 'pdm') return;
   P().inprog = { s: z.s, t: z.t, i: z.i, ans: z.ans, p: 1 }; saveUser(true);
 }
 function quizView() {
@@ -1241,6 +1245,7 @@ function finish() {
   U.days = Array.from(new Set(U.days.concat(today())));
   if (z.kind === 'test') { const pr = P(); pr.today = pr.today && pr.today.d === today() ? { d: today(), n: pr.today.n + 1 } : { d: today(), n: 1 }; U.done[z.s] = U.done[z.s] || {}; U.done[z.s][z.t] = Math.max(pct, U.done[z.s][z.t] || 0); delete pr.inprog; }
   if (z.kind === 'rep') { U.done.r = U.done.r || {}; U.done.r[z.t] = Math.max(pct, U.done.r[z.t] || 0); delete P().inprog; }
+  if (z.kind === 'pdm') { U.done.p = U.done.p || {}; U.done.p[z.t] = Math.max(pct, U.done.p[z.t] || 0); delete P().inprog; }
   if (z.kind === 'ecg') { U.done.e = U.done.e || {}; U.done.e[z.t] = Math.max(pct, U.done.e[z.t] || 0); delete P().inprog; }
   if (z.sim) z.qs.forEach((q, k) => { if (z.ans[k] !== undefined) misNote(z, q, z.ans[k], true); });
   saveUser(); z.right = right; z.pct = pct; go('result');
@@ -1317,6 +1322,17 @@ function imagesView() {
 /* ---------- ECG: شرح + أسئلة ---------- */
 const ecgN = () => ECG.sets.reduce((a, x) => a + x.qs.length, 0);
 function startEcg(t) { const x = ECG.sets[t]; startQuiz({ kind: 'ecg', s: 'e', t, back: { name: 'ecg' }, qs: x.qs, title: `${x.e} ${x.en}` }); }
+function startPdm(t) { const x = PDM.sets[t]; startQuiz({ kind: 'pdm', s: 'p', t, back: { name: 'pdm' }, qs: x.qs, title: `${x.e} ${x.en}` }); }
+function pdmView() {   // الوضعيات والأجهزة والأدوية: قائمة لحالها، وتقدمها في U.done.p
+  const done = U.done.p || {}, ip = P().inprog;
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:#0f766e"><span style="font-size:30px">💊</span><b>Positions, Devices & Meds</b><span class="ar" style="font-size:13px;text-align:left">(أسئلة الوضعيات والأجهزة والأدوية مع الترجمة والشرح)</span></div>
+  ${timedHTML()}
+  <div class="list">${PDM.sets.map((x, i) => { const n = ip && ip.s === 'p' && ip.t === i ? Object.keys(ip.ans || {}).length : 0; return `<button class="row" data-t="${i}" style="background:var(--card);color:var(--ink);border:2px solid var(--line)"><span class="e">${x.e}</span><span style="flex:1"><b>${x.en}</b><span class="ar sub">(${x.ar} · ${x.qs.length} سؤال)</span></span><b>${i in done ? '✓ ' + done[i] + '%' : n ? `⏸ ${n}/${x.qs.length}` : '›'}</b></button>`; }).join('')}</div>`;
+  bindTimed();
+  document.getElementById('bk').onclick = () => go('home');
+  app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => startPdm(+b.dataset.t));
+}
 function ecgView() {
   const f = F(), done = U.done.e || {}, ip = P().inprog;
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
@@ -1410,7 +1426,8 @@ function searchView() {
 function filesView() {   // الملفات من files.json: { t: الاسم, d: وصف, f: مسار الملف, s: الحجم }
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
   <div class="hero" style="background:#c2410c"><span style="font-size:30px">📥</span><b>Summaries & Books</b><span class="ar" style="font-size:13px;text-align:left">(أهم الملخصات والكتب)</span></div>
-  ${FILES.length ? `<div class="src">${FILES.map(x => `<a href="${esc(x.f)}" download><span>📄</span><span style="flex:1">${esc(x.t)}<br><span class="ar sub" style="font-weight:400">${esc([x.d, x.s].filter(Boolean).join(' · '))}</span></span>⬇️</a>`).join('')}</div>` : '<div class="cheer ar">الملخصات بتنزل هنا قريبًا 🤍</div>'}`;
+  ${FILES.map(g => `<h2><span class="ar">${esc(g.ar)}</span> <span class="sub">${esc(g.en)}</span></h2><div class="src">${g.fs.map(x => `<a href="${esc(x.f)}" download><span>📄</span><span style="flex:1"><span class="ar" style="display:block;text-align:left">${x.t.split(' · ').map(v => `<bdi>${esc(v)}</bdi>`).join(' · ')}</span><span class="ar sub" style="font-weight:400;display:block;text-align:left">${[x.d, ...x.s.split(' · ')].filter(Boolean).map(v => `<bdi>${esc(v)}</bdi>`).join(' · ')}</span></span>⬇️</a>`).join('')}</div>`).join('')}
+  <p class="note ar">🤍 كل ملف من إعداد صاحبه المكتوب عليه، وننشره مجانًا لوجه الله وليس للبيع. إذا اختلفت معلومة في ملف عن الموقع، راجعها من مصدر معتمد. وإذا كنت صاحب ملف وتبي نحذفه، اكتب لنا في الاقتراحات.</p>`;
   document.getElementById('bk').onclick = () => go('home');
 }
 function addqView() {
@@ -1522,9 +1539,10 @@ function savedView() {
 /* ---------- boot ---------- */
 (async () => {
   try {
-    const [d, im] = await Promise.all([fetch('q/meta.json', { cache: 'no-cache' }).then(r => r.json()), fetch('images.json').then(r => r.json()).catch(() => null), fetch('ecg.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { ECG = e; }).catch(() => {}), fetch('files.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).then(a => { FILES = a; }).catch(() => {})]);
+    const [d, im] = await Promise.all([fetch('q/meta.json', { cache: 'no-cache' }).then(r => r.json()), fetch('images.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => null), fetch('ecg.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { ECG = e; }).catch(() => {}), fetch('pdm.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { PDM = e; }).catch(() => {}), fetch('files.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).then(a => { FILES = a; }).catch(() => {})]);
     META = d; TESTS = [0, 1, 2, 3].map(s => Math.ceil(META.K[s].n / PER)); REPT = Math.ceil(META.rep.n / PER);
     IMGQ = ((im && im.qs) || []).map(mix); IMGQ.forEach(q => byId.set(q.id, q)); IMGQ = IMGQ.filter(q => q.img);   // قائمة الصور: أسئلة فيها صورة فقط
+    if (PDM) PDM.sets.forEach(x => x.qs.forEach(q => byId.set(q.id, mix(q))));
     if (ECG) ECG.sets.forEach(x => x.qs.forEach(q => byId.set(q.id, mix(q))));
     setTimeout(async () => {   // نحذف النسخ القديمة من ذاكرة المتصفح
       try {
