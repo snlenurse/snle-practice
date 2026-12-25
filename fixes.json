@@ -618,19 +618,36 @@
   "w": "قد تختلف إجابة هذا السؤال بين المصادر، راجع مرجعك للتأكد. علامة Homan غير موثوقة لوحدها، والتأكيد بالدوبلر."
  },
  "11792": {
-  "w": "قد تختلف إجابة هذا السؤال بين المصادر، راجع مرجعك للتأكد. رفع الذراع فوق مستوى القلب يعطي قراءة أقل من الحقيقية، مو أعلى."
+  "o": [
+   "Using a cuff that is too wide",
+   "Positioning the arm below heart level",
+   "Supporting the arm at heart level",
+   "Deflating the cuff at 2–3 mmHg per second"
+  ],
+  "x": "An arm positioned below heart level gives a falsely high reading. An arm above heart level or a cuff that is too wide gives a falsely low reading; support at heart level and deflation at 2–3 mmHg per second are correct technique.",
+  "xa": "الذراع تحت مستوى القلب تعطي قراءة أعلى من الحقيقية، وفوق مستوى القلب أو الكفة العريضة تعطي قراءة أقل."
  },
  "11906": {
   "w": "قد تختلف إجابة هذا السؤال بين المصادر، راجع مرجعك للتأكد. التأكيد الأدق يكون بقياس CO2 (capnography) والأشعة."
  },
  "12326": {
-  "w": "قد تختلف إجابة هذا السؤال بين المصادر، راجع مرجعك للتأكد. نص السؤال ناقص من المصدر."
+  "q": "A patient's blood pressure is 150/95 mmHg on several separate visits. This is a sign of:",
+  "qa": "ضغط دم المريض 150/95 في عدة زيارات منفصلة. هذا علامة على:",
+  "x": "A blood pressure that stays at 140/90 mmHg or higher on repeated visits indicates hypertension. Tachycardia and bradycardia describe heart rate, not blood pressure.",
+  "xa": "ثبات الضغط على 140/90 أو أعلى في أكثر من زيارة يعني ارتفاع ضغط الدم."
  },
  "14266": {
   "w": "قد تختلف إجابة هذا السؤال بين المصادر، راجع مرجعك للتأكد. نزيف ما بعد سن اليأس يرتبط أكثر بسرطان بطانة الرحم."
  },
  "14311": {
-  "w": "قد تختلف إجابة هذا السؤال بين المصادر، راجع مرجعك للتأكد. انحراف الرحم لليمين غالبًا سببه امتلاء المثانة، فتفريغها يكون أول."
+  "o": [
+   "Prepare the client for an immediate hysterectomy.",
+   "Administer blood transfusion as ordered.",
+   "Place the patient in the Trendelenburg position.",
+   "Assist the client to empty her bladder."
+  ],
+  "x": "A boggy uterus displaced to the right usually means a full bladder, which prevents the uterus from contracting. Emptying the bladder comes next, then the fundus and bleeding are reassessed; if bleeding continues, the provider is notified for further treatment.",
+  "xa": "الرحم الرخو المائل لليمين غالبًا يعني مثانة ممتلئة تمنع انقباضه، فنفرّغ المثانة ثم نعيد تقييم الرحم والنزيف."
  },
  "14336": {
   "w": "قد تختلف إجابة هذا السؤال بين المصادر، راجع مرجعك للتأكد. أغلب المضادات ومنها azithromycin ما ثبت أنها تقلل فعالية الحبوب، والاستثناء المعروف rifampin."
@@ -660,7 +677,14 @@
   "w": "قد تختلف إجابة هذا السؤال بين المصادر، راجع مرجعك للتأكد. الإرشادات الحديثة ما تنصح بتأخير بياض البيض."
  },
  "19646": {
-  "w": "قد تختلف إجابة هذا السؤال بين المصادر، راجع مرجعك للتأكد. حسب ماسلو، الاحتياجات الفسيولوجية (الأكل) تجي قبل الأمان."
+  "o": [
+   "Self-esteem",
+   "Love and belonging",
+   "Physiological needs",
+   "Safety and security"
+  ],
+  "x": "In Maslow's hierarchy, physiological needs such as food come first. The girl is underweight and refuses to eat, so nutrition is her most basic unmet need; safety and emotional needs follow.",
+  "xa": "حسب ماسلو، الاحتياجات الفسيولوجية مثل الأكل تجي أول، والبنت نحيفة وترفض الأكل."
  },
  "17204": {
   "w": "قد تختلف إجابة هذا السؤال بين المصادر، راجع مرجعك للتأكد. أي حرارة عند حديث الولادة تحتاج تقييم طبي عاجل."
@@ -669,10 +693,24 @@
   "w": "قد تختلف إجابة هذا السؤال بين المصادر، راجع مرجعك للتأكد. أي حرارة عند حديث الولادة تحتاج تقييم طبي عاجل."
  },
  "21262": {
-  "w": "قد تختلف إجابة هذا السؤال بين المصادر، راجع مرجعك للتأكد. التحقق باسم المستخدم وكلمة المرور يسمى Authentication."
+  "o": [
+   "Confidentiality",
+   "Authentication",
+   "Accountability",
+   "Delegation"
+  ],
+  "x": "Authentication verifies who the user is, for example with a user ID and password. Authorization comes after it and decides what that user is allowed to access.",
+  "xa": "التحقق من هوية المستخدم بالاسم وكلمة المرور = Authentication، أما Authorization فتحدد وش مسموح له يشوف."
  },
  "21263": {
-  "w": "قد تختلف إجابة هذا السؤال بين المصادر، راجع مرجعك للتأكد. التحقق باسم المستخدم وكلمة المرور يسمى Authentication."
+  "o": [
+   "Confidentiality",
+   "Authentication",
+   "Accountability",
+   "Delegation"
+  ],
+  "x": "Authentication verifies who the user is, for example with a user ID and password. Authorization comes after it and decides what that user is allowed to access.",
+  "xa": "التحقق من هوية المستخدم بالاسم وكلمة المرور = Authentication، أما Authorization فتحدد وش مسموح له يشوف."
  },
  "22494": {
   "w": "قد تختلف إجابة هذا السؤال بين المصادر، راجع مرجعك للتأكد. قيمة p تبيّن الدلالة الإحصائية، أما قوة العلاقة فتنعرف من قيمة r."
