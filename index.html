@@ -272,7 +272,8 @@ function bindTheme() {
   app.querySelectorAll('[data-theme-k]').forEach(b => b.onclick = () => { setTheme(b.dataset.themeK); if (U) { P().theme = b.dataset.themeK; saveUser(); } render(); });
 }
 const DEV_X = 'https://x.com/mmmmmmmmmmmsl';
-const devHTML = () => `<a class="dev" href="${DEV_X}" target="_blank" rel="noopener"><span class="ar">المطوّر</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>@mmmmmmmmmmmsl</span></a>`;
+const TIKTOK = 'https://www.tiktok.com/@snlenurse';
+const devHTML = () => `<a class="dev" href="${TIKTOK}" target="_blank" rel="noopener"><span class="ar">تيك توك الموقع</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6A8 8 0 0 0 21 10V6.6A4.6 4.6 0 0 1 16.6 2z"/></svg><span>@snlenurse</span></a><a class="dev" href="${DEV_X}" target="_blank" rel="noopener"><span class="ar">المطوّر</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>@mmmmmmmmmmmsl</span></a>`;
 
 let IMGQ = [], ECG = null;
 let META = null, byId = new Map(), TESTS = [0, 0, 0, 0], REPT = 0;
