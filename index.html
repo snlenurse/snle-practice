@@ -275,7 +275,7 @@ const DEV_X = 'https://x.com/mmmmmmmmmmmsl';
 const TIKTOK = 'https://www.tiktok.com/@snlenurse';
 const devHTML = () => `<a class="dev" href="${TIKTOK}" target="_blank" rel="noopener"><span class="ar">تيك توك الموقع</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6A8 8 0 0 0 21 10V6.6A4.6 4.6 0 0 1 16.6 2z"/></svg><span>@snlenurse</span></a><a class="dev" href="${DEV_X}" target="_blank" rel="noopener"><span class="ar">المطوّر</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>@mmmmmmmmmmmsl</span></a>`;
 
-let IMGQ = [], ECG = null;
+let IMGQ = [], ECG = null, FILES = [];
 let META = null, byId = new Map(), TESTS = [0, 0, 0, 0], REPT = 0;
 
 /* ---------- questions: small files, loaded only when needed ---------- */
@@ -551,6 +551,8 @@ function render() {
   if (v === 'rep') return repView();
   if (v === 'search') return searchView();
   if (v === 'sugg') return suggView();
+  if (v === 'files') return filesView();
+  if (v === 'addq') return addqView();
   if (v === 'mis') return misView();
   if (v === 'quiz') return quizView();
   if (v === 'result') return resultView();
@@ -630,10 +632,11 @@ function homeView() {
   ${SEC.map((S, i) => `<div class="gl"><span>${S.e}</span><span class="ar" style="text-align:left">${BUILD[i]}</span><div class="bar sm"><i style="width:${Math.round(secPct(i) * 100)}%;background:${S.c}"></i></div><span>${Math.round(secPct(i) * 100)}%</span></div>`).join('')}
   ${planLine}
   <button class="ghost" id="gar">Customize & study plan › <span class="ar" style="font-size:12px">(خصّص)</span></button></div></section>
-  <div class="ayah ar">﴿وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ ۝ وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ﴾<small>[النجم: 39-40]</small></div>
+  <div class="ayah ar" style="font-size:15px;padding:8px 12px;line-height:1.7">﴿وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ ۝ وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ﴾<small>[النجم: 39-40]</small></div>
   ${(() => { const ip = pr.inprog, k = ip ? Object.keys(ip.ans || {}).length : 0; if (!k) return ''; const R = ip.s === 'r'; if (R ? ip.t >= REPT : !META.K[ip.s] || ip.t >= unit(ip.s).tests) return ''; const u = R ? null : unit(ip.s), S = R ? { c: '#a16207', e: '⭐', en: 'Most Repeated' } : { c: u.S.c, e: u.e, en: u.en }; return `<button class="btn" id="resume" style="background:${S.c}">▶ Continue ${S.e} ${S.en} · Test ${ip.t + 1} (${k}/${PER}) <span class="ar">(${f ? 'كمّلي' : 'كمّل'} من حيث ${f ? 'وقفتي' : 'وقفت'})</span></button>`; })()}
   <button class="row" id="about" style="background:#0f766e;color:#fff"><span style="flex:none;width:58px;height:58px;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;padding:4px"><img src="img/scfhs.jpg" alt="SCFHS logo" style="width:100%;height:auto"></span><span style="flex:1"><b>About the SNLE</b><span class="ar" style="color:#ccfbf1">(عن اختبار الهيئة: شكله، درجاته، التسجيل فيه، وكيف تستفيد من الموقع)</span></span>›</button>
   ${gameCardHTML()}
+  <button class="row" id="fil" style="background:#ffedd5"><span class="e">📥</span><span style="flex:1"><b>Summaries & Books${FILES.length ? ' · ' + FILES.length : ''}</b><span class="ar" style="color:#7c2d12">(أهم الملخصات والكتب، ${f ? 'حمّليها' : 'حمّلها'} على جهازك)</span></span>›</button>
   <button class="row" id="secs" style="background:linear-gradient(135deg,#1D4ED8,#C2410C 45%,#BE185D 75%,#15803D);color:#fff;align-items:flex-start"><span class="e">📚</span><span style="flex:1;display:flex;flex-direction:column;gap:6px"><b>Exam Sections <span style="font-size:13px;font-weight:700;opacity:.9">· 4 sections</span></b><span class="ar" style="color:#fff">(مراجعة شاملة لأقسام الاختبار الأربعة، ابدأ بأي قسم تبيه)</span>
   <span style="display:flex;flex-wrap:wrap;gap:6px">${SEC.map((S, i) => `<span style="background:rgba(255,255,255,.22);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">${S.e} ${S.en.replace('Nursing ', '').replace(' Nursing', '').replace(' & Leadership', '')} ${S.w}%${i === 1 ? ' 🔥' : ''}</span>`).join('')}</span>
   <span class="ar" style="font-size:12px;color:#fff">🔥 Adult هو الأكثر أسئلة في الاختبار</span></span>›</button>
@@ -642,10 +645,10 @@ function homeView() {
   <button class="row" id="sim" style="background:#ede9fe"><span class="e">⏱️</span><span style="flex:1"><b>SNLE Simulation</b><span class="ar" style="color:#4c1d95">(محاكاة الاختبار: 200 سؤال، أو تجربة سريعة 20 سؤال تختبر فيها نفسك)</span></span>›</button>
   ${IMGQ.length ? `<button class="row" id="img" style="background:#e0f2fe"><span class="e">🖼️</span><span style="flex:1"><b>Exam Images · ${IMGQ.length}</b><span class="ar" style="color:#0c4a6e">(أهم الصور اللي تتكرر في الاختبار، مع أسئلتها والشرح)</span></span>›</button>` : ''}
   ${ECG ? `<button class="row" id="ecg" style="background:#fee2e2"><span class="e">🫀</span><span style="flex:1"><b>ECG · ${ecgN()} questions</b><span class="ar" style="color:#7f1d1d">(شرح تخطيط القلب بالصور، وبعده أسئلة عليه)</span></span>›</button>` : ''}
-  <button class="row" id="sav" style="background:#dcfce7"><span class="e">🔖</span><span style="flex:1"><b>Saved Questions · ${U.saved.length}</b><span class="ar" style="color:#14532d">(الأسئلة اللي حفظتها من كل الأقسام)</span></span>›</button>
   <button class="row" id="mis" style="background:#fee2e2"><span class="e">🔁</span><span style="flex:1"><b>My Mistakes · ${misList().length}</b><span class="ar" style="color:#7f1d1d">(الأسئلة اللي غلطت فيها، ترجع لها لين تصححها)</span></span>›</button>
   <button class="row" id="sug" style="background:#fae8ff"><span class="e">💬</span><span style="flex:1"><b>Suggestions</b><span class="ar" style="color:#701a75">(عندك فكرة أو ملاحظة للموقع؟ اكتبها هنا)</span></span>›</button>
   <button class="row" id="srch" style="background:#f3f4f6"><span class="e">🔍</span><span style="flex:1"><b>Search questions</b><span class="ar" style="color:#374151">(دوّر على أي سؤال أو موضوع وشوف إجابته)</span></span>›</button>
+  <button class="row" id="addq" style="background:#ecfccb"><span class="e">➕</span><span style="flex:1"><b>Share a question</b><span class="ar" style="color:#365314">(جاك سؤال في الاختبار؟ ${f ? 'شاركينا' : 'شاركنا'} فيه وساعد غيرك 🤍)</span></span>›</button>
   ${installHTML()}
   <div class="motive" style="font-size:18px">I will pass my exams ✨</div>
   <h2>Sources <span class="ar sub">(المصادر)</span></h2>
@@ -667,10 +670,11 @@ function homeView() {
   const rs = document.getElementById('resume'); if (rs) rs.onclick = () => { const ip = pr.inprog; ip.s === 'r' ? startRep(ip.t) : openTest(ip.s, ip.t); };
   document.getElementById('rep').onclick = () => go('rep');
   document.getElementById('srch').onclick = () => go('search');
+  document.getElementById('addq').onclick = () => go('addq');
+  document.getElementById('fil').onclick = () => go('files');
   document.getElementById('sug').onclick = () => go('sugg');
   bindInstall();
   const nx = document.getElementById('ntcx'); if (nx) nx.onclick = () => { U.notice = null; db.from('progress').update({ notice: null }).eq('user_id', uid).then(() => {}, () => {}); render(); };
-  document.getElementById('sav').onclick = () => go('saved');
   document.getElementById('mis').onclick = () => go('mis');
 }
 
@@ -1147,14 +1151,13 @@ function keepProg() {   // حفظ تلقائي داخل الاختبار
 function quizView() {
   if (quiz.sim) return simView();
   const z = quiz, q = z.qs[z.i], S = SEC[q.s], picked = z.ans[z.i], shown = picked !== undefined && !z.sim;
-  const saved = U.saved.includes(q.id), right = Object.keys(z.ans).filter(k => z.ans[k] === z.qs[k].a).length;
+  const right = Object.keys(z.ans).filter(k => z.ans[k] === z.qs[k].a).length;
   const opts = q.o.map((t, k) => { let c = ''; if (shown) { if (k === q.a) c = 'ok'; else if (k === picked) c = 'no'; } else if (z.sim && k === picked) c = 'pick'; return `<button class="opt ${c}" data-k="${k}"><span class="l">${'ABCD'[k]}</span><span style="flex:1">${esc(t)}</span>${c === 'ok' ? '✓' : c === 'no' ? '✗' : ''}</button>`; }).join('');
   const last = z.i === z.qs.length - 1 || (z.full && z.part === 1 && z.i === 99);
-  app.innerHTML = `<div class="qtop"><button class="link" id="bk">‹ ${esc(z.title)}</button>${z.end ? `<span class="timer" id="tm"></span>` : ''}<button class="save" id="sv" aria-pressed="${saved}" aria-label="${saved ? 'Remove from saved questions' : 'Save this question'}">🔖</button></div>
+  app.innerHTML = `<div class="qtop"><button class="link" id="bk">‹ ${esc(z.title)}</button>${z.end ? `<span class="timer" id="tm"></span>` : ''}</div>
   <div><div style="display:flex;justify-content:space-between;font-size:13px;font-weight:800"><span style="color:${S.c}">Question ${z.i + 1} of ${z.qs.length}</span>${z.sim ? '' : `<span class="sub">${right} ✓ · ${Object.keys(z.ans).length - right} ✗</span>`}</div>
   <div class="prog" style="background:${S.soft}"><i style="width:${(z.i + 1) / z.qs.length * 100}%;background:${S.c}"></i></div></div>
   <div class="tags">${z.kind !== 'test' && S ? `<span class="tag" style="background:${S.soft};color:${S.c}">${S.e} ${S.en.replace(' Nursing', '')}</span>` : ''}${q.r ? '<span class="tag rep">⭐ Repeated question</span>' : ''}<span class="tag">${esc(q.t)}</span>${q.src ? `<span class="tag" style="background:#e0e7ff;color:#3730a3">📚 ${esc(q.src)}</span>` : ''}${q.d ? `<span class="tag">📅 ${fmtD(q.d)}</span>` : ''}</div>
-  ${saved ? '<div class="ar" style="font-size:13px;color:#166534;background:#dcfce7;padding:8px 12px;border-radius:12px;text-align:left">🔖 انحفظ في قسم المحفوظات</div>' : ''}
   ${q.img ? `<a href="${esc(q.img)}" target="_blank" rel="noopener" aria-label="Open image full size"><img class="qimg" src="${esc(q.img)}" alt="Question image"></a>` : ''}
   <div class="qtext">${esc(q.q)}</div>
   ${(z.tr || {})[z.i] ? `<div class="ar tr">(${q.qa ? esc(q.qa) : 'الترجمة العربية لهذا السؤال قيد الإضافة'})</div>` : ''}
@@ -1164,7 +1167,6 @@ function quizView() {
   ${shown && (z.i + 1) % 10 === 0 ? ((z.i + 1) % 20 === 0 ? ayahHTML(z.i + dayNum()) : motiveHTML(z.i + dayNum())) : ''}
   <div class="nav"><button class="ghost" id="pv" ${z.i && !(z.full && z.i === 100) ? '' : 'disabled'}>‹ Back</button><button class="btn" id="nx" style="background:${S.c}">${last ? 'Finish ✓' : 'Next ›'}</button></div>`;
   document.getElementById('bk').onclick = () => { if (z.sim && !confirm('Leave the simulation? Your answers will be lost. (تبي تطلع؟ إجاباتك بتروح)')) return; go(z.back ? z.back.name : z.kind === 'test' ? 'unit' : 'home', z.back || (z.kind === 'test' ? { k: String(z.s) } : {})); };
-  document.getElementById('sv').onclick = () => { U.saved = U.saved.includes(q.id) ? U.saved.filter(x => x !== q.id) : U.saved.concat(q.id); saveUser(); render(); };
   app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { if (!z.sim && z.ans[z.i] !== undefined) return; z.ans[z.i] = +b.dataset.k; if (!z.sim) misNote(z, q, z.ans[z.i]); keepProg(); render(); });
   document.getElementById('trb').onclick = () => { z.tr = z.tr || {}; z.tr[z.i] = !z.tr[z.i]; render(); };
   document.getElementById('pv').onclick = () => { z.i--; keepProg(); render(); };
@@ -1405,6 +1407,30 @@ function searchView() {
 }
 
 /* ---------- suggestions ---------- */
+function filesView() {   // الملفات من files.json: { t: الاسم, d: وصف, f: مسار الملف, s: الحجم }
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:#c2410c"><span style="font-size:30px">📥</span><b>Summaries & Books</b><span class="ar" style="font-size:13px;text-align:left">(أهم الملخصات والكتب)</span></div>
+  ${FILES.length ? `<div class="src">${FILES.map(x => `<a href="${esc(x.f)}" download><span>📄</span><span style="flex:1">${esc(x.t)}<br><span class="ar sub" style="font-weight:400">${esc([x.d, x.s].filter(Boolean).join(' · '))}</span></span>⬇️</a>`).join('')}</div>` : '<div class="cheer ar">الملخصات بتنزل هنا قريبًا 🤍</div>'}`;
+  document.getElementById('bk').onclick = () => go('home');
+}
+function addqView() {
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:#4d7c0f"><span style="font-size:30px">➕</span><b>Share a question</b><span class="ar" style="font-size:13px;text-align:left">(أي سؤال تتذكره من اختبارك يساعد غيرك)</span></div>
+  <textarea class="sugg ar" id="aq" maxlength="700" dir="auto" aria-label="السؤال" placeholder="اكتب السؤال وخياراته، عربي أو إنجليزي…"></textarea>
+  <textarea class="sugg ar" id="aa" maxlength="200" dir="auto" aria-label="الإجابة" style="min-height:70px" placeholder="الإجابة إذا تعرفها (اختياري)"></textarea>
+  <button class="btn" id="as" style="background:#4d7c0f">Send <span class="ar">(أرسل)</span></button>
+  <p class="note ar">نراجع السؤال وإجابته قبل ما ينزل في الموقع.</p>`;
+  const $ = i => document.getElementById(i);
+  $('bk').onclick = () => go('home');
+  $('as').onclick = async () => {
+    const v = $('aq').value.trim(), a = $('aa').value.trim();
+    if (v.length < 8) return toast('اكتب السؤال أول ✍️');
+    $('as').disabled = true;
+    const { error } = await db.from('suggestions').insert({ username: U.username, body: '[سؤال] ' + v + (a ? '\n[الإجابة] ' + a : '') });
+    if (error) { $('as').disabled = false; return toast('⚠️ ما انرسل، تأكد من الإنترنت'); }
+    $('aq').outerHTML = '<div class="cheer ar">وصلنا سؤالك، جزاك الله خير! 🤍</div>'; $('aa').remove(); $('as').textContent = 'Add another ➕'; $('as').disabled = false; $('as').onclick = () => render();
+  };
+}
 function suggView() {
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
   <div class="hero" style="background:#a21caf"><span style="font-size:30px">💬</span><b>Suggestions</b><span class="ar" style="font-size:13px;text-align:left">(رأيك يهمنا! اكتب فكرتك أو أي خطأ لاحظته)</span></div>
@@ -1496,9 +1522,9 @@ function savedView() {
 /* ---------- boot ---------- */
 (async () => {
   try {
-    const [d, im] = await Promise.all([fetch('q/meta.json', { cache: 'no-cache' }).then(r => r.json()), fetch('images.json').then(r => r.json()).catch(() => null), fetch('ecg.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { ECG = e; }).catch(() => {})]);
+    const [d, im] = await Promise.all([fetch('q/meta.json', { cache: 'no-cache' }).then(r => r.json()), fetch('images.json').then(r => r.json()).catch(() => null), fetch('ecg.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { ECG = e; }).catch(() => {}), fetch('files.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).then(a => { FILES = a; }).catch(() => {})]);
     META = d; TESTS = [0, 1, 2, 3].map(s => Math.ceil(META.K[s].n / PER)); REPT = Math.ceil(META.rep.n / PER);
-    IMGQ = ((im && im.qs) || []).map(mix); IMGQ.forEach(q => byId.set(q.id, q));
+    IMGQ = ((im && im.qs) || []).map(mix); IMGQ.forEach(q => byId.set(q.id, q)); IMGQ = IMGQ.filter(q => q.img);   // قائمة الصور: أسئلة فيها صورة فقط
     if (ECG) ECG.sets.forEach(x => x.qs.forEach(q => byId.set(q.id, mix(q))));
     setTimeout(async () => {   // نحذف النسخ القديمة من ذاكرة المتصفح
       try {
