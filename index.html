@@ -492,12 +492,64 @@ function studyPlan() {
 
 /* ---------- cloud save ---------- */
 function toast(t) { const el = document.getElementById('sync'); el.textContent = t; el.classList.add('show'); clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove('show'), 1800); }
+let dirty = false, quietSave = true;
 function saveUser(quiet) {
-  clearTimeout(saveT);
-  saveT = setTimeout(async () => {
-    const { error } = await db.from('progress').update({ done: U.done, saved: U.saved, days: U.days, prefs: U.prefs || {}, updated_at: new Date().toISOString() }).eq('user_id', uid);
-    if (error) toast('⚠️ ما انحفظ التقدم، تأكد من الإنترنت'); else if (!quiet) toast('✓ انحفظ تقدمك');
-  }, 600);
+  dirty = true; if (!quiet) quietSave = false;
+  clearTimeout(saveT); saveT = setTimeout(pushUser, 600);
+}
+async function pushUser() {
+  clearTimeout(saveT); if (!dirty || !U || !uid) return;
+  const q = quietSave, sent = pendGet(); dirty = false; quietSave = true;
+  let error; try { ({ error } = await db.from('progress').update({ done: U.done, saved: U.saved, days: U.days, prefs: U.prefs || {}, updated_at: new Date().toISOString() }).eq('user_id', uid)); } catch (e) { error = e; }
+  if (error) { dirty = true; toast('⚠️ ما انحفظ التقدم، تأكد من الإنترنت'); return; }
+  const now = pendGet(); for (const k in sent) if (now[k] && now[k].at === sent[k].at) delete now[k]; pendSet(now);
+  if (!q) toast('✓ انحفظ تقدمك');
+}
+document.addEventListener('visibilitychange', () => { if (document.hidden) pushUser(); });   // طلع من الصفحة: نحفظ على طول بدون انتظار
+addEventListener('pagehide', () => pushUser());
+addEventListener('online', () => pushUser());
+// نسخة بالجهاز من الإجابات اللي ما وصلت السحابة، ترجع لحالها لو انقفلت الصفحة فجأة أو انقطع النت
+const pendGet = () => { try { return JSON.parse(localStorage.getItem('snle-pend-' + uid)) || {}; } catch (e) { return {}; } };
+const pendSet = m => { try { Object.keys(m).length ? localStorage.setItem('snle-pend-' + uid, JSON.stringify(m)) : localStorage.removeItem('snle-pend-' + uid); } catch (e) {} };
+
+/* ---------- الاختبارات غير المكتملة: كل اختبار محفوظ لحاله في prefs.ips ----------
+   المفتاح "القسم|رقم الاختبار"، والقيمة { q: آخر سؤال, a: { رقم السؤال: الجواب }, at: الوقت, n: عدد الأسئلة, ids/tt: للاختبارات العشوائية } */
+const ips = () => (P().ips = P().ips || {});
+const ipKey = (s, t) => `${s}|${t}`;
+function ipN(s, t) {   // كم سؤال مجاوب في اختبار ما خلص
+  const e = ips()[ipKey(s, t)]; if (e) return Object.keys(e.a).length;
+  const o = P().inprog; return o && String(o.s) === String(s) && o.t === t ? Object.keys(o.ans || {}).length : 0;   // الحفظ القديم
+}
+function ipDrop(s, t) {
+  const k = ipKey(s, t), o = P().inprog, m = pendGet(); delete ips()[k];
+  if (m[k]) { delete m[k]; pendSet(m); }
+  if (o && String(o.s) === String(s) && o.t === t) delete P().inprog;
+}
+async function openIds(s) {   // تكملة اختبار عشوائي: نفس الأسئلة ونفس الترتيب
+  const e = ips()[ipKey(s, 0)]; if (!e) return go('home');
+  const qs = await busy(idsLoad(e.ids).then(() => e.ids.map(id => byId.get(id)).filter(Boolean)), () => openIds(s)); if (!qs) return;
+  if (!qs.length) { ipDrop(s, 0); return go('home'); }
+  const kind = { ir: 'images', m: 'mistakes', q: 'search' }[s] || 'daily', back = s === 'ir' ? { name: 'images' } : s === 'm' ? { name: 'mis' } : s === 'q' ? { name: 'search', q: e.sq || '' } : { name: 'dgroup', g: s.slice(3) };
+  startQuiz({ kind, s, t: 0, ids: 1, sq: e.sq, back, qs, title: e.tt });
+}
+const contBtn = (s, c) => { const n = ipN(s, 0), e = ips()[ipKey(s, 0)]; return n && e ? `<button class="btn" id="cont" style="background:${c}">▶ Continue (${n}/${e.n}) <span class="ar">(${F() ? 'كمّلي' : 'كمّل'} من حيث ${F() ? 'وقفتي' : 'وقفت'})</span></button>` : ''; };
+const bindCont = s => { const b = document.getElementById('cont'); if (b) b.onclick = () => openIds(s); };
+function lastOpen() {   // آخر اختبار ما خلص، لزر المتابعة في الرئيسية
+  const L = Object.entries(ips()).filter(([, e]) => Object.keys(e.a).length).sort((a, b) => b[1].at - a[1].at).map(([k, e]) => { const j = k.lastIndexOf('|'); return { s: k.slice(0, j), t: +k.slice(j + 1), e }; });
+  const o = P().inprog; if (o) L.push({ s: String(o.s), t: o.t });
+  for (const { s, t, e } of L) {
+    const n = ipN(s, t); if (!n) continue;
+    const T = ` · Test ${t + 1}`;
+    if (e && e.ids) return { c: '#0f766e', n, N: e.n, en: esc(e.tt), run: () => openIds(s) };
+    if (s === 'r' && t < REPT) return { c: '#a16207', n, N: e ? e.n : PER, en: '⭐ Most Repeated' + T, run: () => startRep(t) };
+    if (s === 'e' && ECG && ECG.sets[t]) return { c: '#b91c1c', n, N: ECG.sets[t].qs.length, en: `🫀 ECG · ${ECG.sets[t].en}`, run: () => startEcg(t) };
+    if (s === 'p' && PDM && PDM.sets[t]) return { c: '#0f766e', n, N: PDM.sets[t].qs.length, en: `${PDM.sets[t].e} ${PDM.sets[t].en}`, run: () => startPdm(t) };
+    if (s === 'l' && LABS) return { c: '#4338ca', n, N: LABS.qs.length, en: '🧪 Lab Values', run: startLab };
+    if (s === 'i') return { c: '#0369a1', n, N: IMGQ.length, en: '🖼️ Exam Images', run: startImgs };
+    if (s.startsWith('d:') && META.days.some(x => x[0] === s.slice(2))) return { c: '#be123c', n, N: e.n, en: `📅 ${fmtD(s.slice(2), { day: 'numeric', month: 'short' })} · Part ${t + 1}`, run: () => startDay(s.slice(2), t) };
+    if (META.K[s] && t < unit(s).tests) { const u = unit(s); return { c: u.S.c, n, N: e ? e.n : PER, en: `${u.e} ${u.en}` + T, run: () => openTest(s, t) }; }
+  }
+  return null;
 }
 async function loadUser(user) {
   uid = user.id;
@@ -518,6 +570,9 @@ async function loadUser(user) {
     if (U.prefs.today) U.prefs.today.n *= 2;
     if (had) setTimeout(() => saveUser(true), 0);
   }
+  const pend = pendGet(); let back = 0;   // إجابات بقت بالجهاز وما وصلت السحابة
+  for (const k in pend) { const e = ips()[k]; if (!e || pend[k].at > e.at) { ips()[k] = pend[k]; back++; } }
+  if (back) saveUser(true); else pendSet({});
   if (U.prefs.theme && U.prefs.theme !== getTheme()) setTheme(U.prefs.theme === 'white' ? 'light' : U.prefs.theme);
 }
 
@@ -634,7 +689,7 @@ function homeView() {
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">${SEC.map((S, i) => `<span style="font-size:11px;font-weight:700;text-align:center">${S.e} ${Math.round(secPct(i) * 100)}%<span class="bar sm" style="display:block;margin-top:3px"><i style="display:block;width:${Math.round(secPct(i) * 100)}%;background:${S.c}"></i></span></span>`).join('')}</div>
   ${planLine}
   <button class="ghost" id="gar" style="min-height:44px">Customize & study plan › <span class="ar" style="font-size:12px">(خصّص)</span></button></div></section>
-  ${(() => { const ip = pr.inprog, k = ip ? Object.keys(ip.ans || {}).length : 0; if (!k) return ''; const R = ip.s === 'r'; if (R ? ip.t >= REPT : !META.K[ip.s] || ip.t >= unit(ip.s).tests) return ''; const u = R ? null : unit(ip.s), S = R ? { c: '#a16207', e: '⭐', en: 'Most Repeated' } : { c: u.S.c, e: u.e, en: u.en }; return `<button class="btn" id="resume" style="background:${S.c}">▶ Continue ${S.e} ${S.en} · Test ${ip.t + 1} (${k}/${PER}) <span class="ar">(${f ? 'كمّلي' : 'كمّل'} من حيث ${f ? 'وقفتي' : 'وقفت'})</span></button>`; })()}
+  ${(() => { const L = lastOpen(); return L ? `<button class="btn" id="resume" style="background:${L.c}">▶ Continue ${L.en} (${L.n}/${L.N}) <span class="ar">(${f ? 'كمّلي' : 'كمّل'} من حيث ${f ? 'وقفتي' : 'وقفت'})</span></button>` : ''; })()}
   <div class="ayah ar" style="font-size:15px;padding:8px 12px;line-height:1.7">﴿وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ ۝ وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ﴾<small>[النجم: 39-40]</small></div>
   <h2 class="hh"><span class="hen">Start here</span><span class="har" lang="ar">ابدأ من هنا</span></h2>
   <button class="row" id="about" style="background:#0f766e;color:#fff"><span style="flex:none;width:58px;height:58px;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;padding:4px"><img src="img/scfhs.jpg" alt="SCFHS logo" style="width:100%;height:auto"></span><span style="flex:1"><b>About the SNLE</b><span class="ar" style="color:#ccfbf1">(عن اختبار الهيئة: شكله، درجاته، التسجيل فيه، وكيف تستفيد من الموقع)</span></span>›</button>
@@ -678,13 +733,13 @@ function homeView() {
   const eb = document.getElementById('ecg'); if (eb) eb.onclick = () => go('ecg');
   document.getElementById('secs').onclick = () => go('sections');
   document.getElementById('about').onclick = () => go('about');
-  document.getElementById('out').onclick = async () => { await db.auth.signOut(); U = null; uid = null; go('auth', { mode: 'login' }); };
+  document.getElementById('out').onclick = async () => { await pushUser(); await db.auth.signOut(); dirty = false; U = null; uid = null; go('auth', { mode: 'login' }); };
   document.getElementById('gar').onclick = () => go('garden');
   document.getElementById('day').onclick = () => go('daily');
   document.getElementById('sim').onclick = () => go('simintro');
   const gd = document.getElementById('gdone'); if (gd) gd.onclick = () => go('dboard');
   const gc = document.getElementById('gcard'); if (gc) gc.onclick = () => gc.dataset.m === 'daily' ? go('dintro') : startGame('lvl');
-  const rs = document.getElementById('resume'); if (rs) rs.onclick = () => { const ip = pr.inprog; ip.s === 'r' ? startRep(ip.t) : openTest(ip.s, ip.t); };
+  const rs = document.getElementById('resume'); if (rs) rs.onclick = () => { const L = lastOpen(); L && L.run(); };
   document.getElementById('rep').onclick = () => go('rep');
   document.getElementById('srch').onclick = () => go('search');
   document.getElementById('addq').onclick = () => go('addq');
@@ -1051,21 +1106,27 @@ function dailyView() {
   document.getElementById('bk').onclick = () => go('home');
   app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => go('dgroup', { g: gs[+b.dataset.g].key }));
 }
+async function startDay(d, k) {
+  const x = META.days.find(v => v[0] === d); if (!x) return go('daily');
+  const g = dailyGroups().find(v => v.days.some(y => y.d === d)), a = await busy(getFile('d-' + x[2], META.packs[x[2]]), () => startDay(d, k));
+  if (a) startQuiz({ kind: 'daily', s: 'd:' + d, t: k, back: { name: 'dgroup', g: g.key }, qs: a.slice(x[3], x[3] + x[1]).slice(k * PER, k * PER + PER), title: `${fmtD(d, { day: 'numeric', month: 'short' })} · Part ${k + 1}` });
+}
 function dgroupView() {
   const g = dailyGroups().find(x => x.key === view.g); if (!g) return go('daily');
   const back = { name: 'dgroup', g: g.key }, all = g.days.reduce((a, x) => a + x.n, 0), pack = i => getFile('d-' + i, META.packs[i]);
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Daily Compilations</button></div>
   <div class="hero" style="background:#be123c"><span style="font-size:13px;font-weight:700">📅 ${all.toLocaleString('en')} questions</span><b>${g.label}</b><span class="ar" style="font-size:13px;text-align:left">(${g.ar})</span></div>
+  ${contBtn('dr:' + g.key, '#be123c')}
   <button class="btn" id="rnd" style="background:#be123c">Random 20 from ${g.key.includes('W') ? 'this week' : 'this month'} <span class="ar">(20 سؤال عشوائي)</span></button>
   <div class="list">${g.days.map((x, i) => `<div class="drow"><b>${fmtD(x.d, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })} <span class="sub">· ${x.n} questions</span></b>
-    <div class="chips">${Array.from({ length: Math.ceil(x.n / PER) }, (_, k) => `<button data-d="${i}" data-k="${k}" style="border-color:#be123c;color:#be123c">Part ${k + 1}</button>`).join('')}</div></div>`).join('')}</div>`;
+    <div class="chips">${Array.from({ length: Math.ceil(x.n / PER) }, (_, k) => `<button data-d="${i}" data-k="${k}" style="border-color:#be123c;color:#be123c">Part ${k + 1}${ipN('d:' + x.d, k) ? ` · ⏸ ${ipN('d:' + x.d, k)}/${Math.min(PER, x.n - k * PER)}` : ''}</button>`).join('')}</div></div>`).join('')}</div>`;
   document.getElementById('bk').onclick = () => go('daily');
   const rnd = async () => {
     let n = Math.floor(Math.random() * all), f = g.days[0].f; for (const x of g.days) { if (n < x.n) { f = x.f; break; } n -= x.n; }
-    const ds = new Set(g.days.map(x => x.d)), a = await busy(pack(f), rnd); if (a) startQuiz({ kind: 'daily', back, qs: shuffle(a.filter(q => ds.has(q.d))).slice(0, PER), title: g.label });
+    const ds = new Set(g.days.map(x => x.d)), a = await busy(pack(f), rnd); if (a) startNew({ kind: 'daily', s: 'dr:' + g.key, back, qs: shuffle(a.filter(q => ds.has(q.d))).slice(0, PER), title: g.label });
   };
-  document.getElementById('rnd').onclick = rnd;
-  app.querySelectorAll('[data-d]').forEach(b => b.onclick = async function part() { const x = g.days[+b.dataset.d], k = +b.dataset.k, a = await busy(pack(x.f), part); if (a) startQuiz({ kind: 'daily', back, qs: a.slice(x.at, x.at + x.n).slice(k * PER, k * PER + PER), title: `${fmtD(x.d, { day: 'numeric', month: 'short' })} · Part ${k + 1}` }); });
+  document.getElementById('rnd').onclick = rnd; bindCont('dr:' + g.key);
+  app.querySelectorAll('[data-d]').forEach(b => b.onclick = () => startDay(g.days[+b.dataset.d].d, +b.dataset.k));
 }
 
 function plantSVG(lvl) {
@@ -1083,12 +1144,11 @@ function plantSVG(lvl) {
 async function startRep(t) { const a = await busy(getFile('rep', META.rep.h), () => startRep(t)); if (a) startQuiz({ kind: 'rep', s: 'r', t, back: { name: 'rep' }, qs: a.slice(t * PER, t * PER + PER), title: `⭐ Most Repeated · Test ${t + 1}` }); }
 function repView() {
   const done = U.done.r || {}, dn = Object.keys(done).length, pct = REPT ? Math.round(dn / REPT * 100) : 0;
-  const ip = P().inprog, ipN = ip && ip.s === 'r' ? Object.keys(ip.ans || {}).length : 0;
   let next = 0; while (String(next) in done) next++;
   let btns = '';
   for (let i = 0; i < REPT; i++) {
-    const isDone = String(i) in done, now = i === next, half = ipN && ip.t === i;
-    btns += `<button data-t="${i}" style="border-color:#a16207;${isDone ? 'background:#a16207;color:#fff' : now ? 'background:#fef9c3;color:#713f12' : 'color:#713f12'}">${isDone ? '✓ ' : now ? '▶ ' : ''}Test ${i + 1}${isDone ? ' · ' + done[i] + '%' : ''}${half ? ' · ⏸ ' + ipN + '/' + PER : ''}</button>`;
+    const isDone = String(i) in done, now = i === next, half = ipN('r', i);
+    btns += `<button data-t="${i}" style="border-color:#a16207;${isDone ? 'background:#a16207;color:#fff' : now ? 'background:#fef9c3;color:#713f12' : 'color:#713f12'}">${isDone ? '✓ ' : now ? '▶ ' : ''}Test ${i + 1}${isDone ? ' · ' + done[i] + '%' : ''}${half ? ' · ⏸ ' + half + '/' + PER : ''}</button>`;
   }
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
   <div class="hero" style="background:#a16207"><span style="font-size:13px;font-weight:700">⭐ ${META.rep.n.toLocaleString('en')} questions · ${PER} per test</span><b>Most Repeated</b><span class="ar" style="font-size:13px;text-align:left">(الأسئلة اللي تتكرر كثير في الاختبار)</span></div>
@@ -1127,11 +1187,10 @@ function unitView() {
   let next = 0; while (String(next) in done) next++;
   const sides = ['flex-start', 'center', 'flex-end', 'center'];
   let rows = '';
-  const ip = P().inprog, ipN = ip && String(ip.s) === String(k) ? Object.keys(ip.ans || {}).length : 0;
   for (let i = 0; i < total; i++) {
-    const t = i + 1, isDone = String(i) in done, now = i === next, half = ipN && ip.t === i;
+    const t = i + 1, isDone = String(i) in done, now = i === next, half = ipN(k, i);
     const bg = isDone ? S.c : now ? S.soft : 'var(--card)', fg = isDone ? '#fff' : now ? S.c : 'var(--mut)', edge = isDone || now ? S.c : 'var(--line)';
-    rows += `<div class="step" style="justify-content:${sides[i % 4]}"${now ? ' id="now"' : ''}><div><button data-t="${i}" aria-label="Test ${t}${isDone ? ', done ' + done[i] + '%' : ''}" style="background:${bg};color:${fg};border-color:${edge}">${isDone ? '✓' : now ? '▶' : t}</button><small>Test ${t}${isDone ? ' · ' + done[i] + '%' : ''}${half ? ' · ⏸ ' + ipN + '/' + PER : ''}</small></div></div>`;
+    rows += `<div class="step" style="justify-content:${sides[i % 4]}"${now ? ' id="now"' : ''}><div><button data-t="${i}" aria-label="Test ${t}${isDone ? ', done ' + done[i] + '%' : ''}" style="background:${bg};color:${fg};border-color:${edge}">${isDone ? '✓' : now ? '▶' : t}</button><small>Test ${t}${isDone ? ' · ' + done[i] + '%' : ''}${half ? ' · ⏸ ' + half + '/' + PER : ''}</small></div></div>`;
     if (i === 0 && dn >= 1) rows += `<div class="cheer ar">${(done[0] ?? 0) >= 70 ? cheers[0] : `ولا يهمك يا ${n}، كل محاولة تعلّمك شي جديد 🌱`}</div>`;
     else if (t % 10 === 0 && t < total) rows += ayahHTML(s * 7 + t / 10 + dayNum());
     else if (t % 5 === 0 && t < total) rows += `<div class="cheer ar">${(t / 5) % 4 === 1 ? phrases()[(s + t + dayNum()) % phrases().length] : cheers[(t / 5) % cheers.length]}</div>`;
@@ -1150,20 +1209,33 @@ function unitView() {
 }
 
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+const startNew = c => { if (c.qs.length) ipDrop(c.s, 0); startQuiz(Object.assign(c, { t: 0, ids: 1 })); };   // اختبار عشوائي جديد يحل محل العشوائي القديم
 function startQuiz(c) {
   if (!c.qs.length) return;
   quiz = Object.assign({ i: 0, ans: {}, sim: false }, c);
-  const ip = P().inprog;
-  if ((c.kind === 'test' || c.kind === 'rep' || c.kind === 'ecg' || c.kind === 'pdm' || c.kind === 'lab') && ip && ip.s === c.s && ip.t === c.t) { quiz.ans = {}; for (const j in ip.ans) quiz.ans[j] = ip.p ? ip.ans[j] : c.qs[j]._p.indexOf(ip.ans[j]);   // تحويل الإجابات المحفوظة قبل تغيير ترتيب الخيارات
-    quiz.i = Math.min(ip.i || 0, c.qs.length - 1); }
-  if ((c.kind === 'test' || c.kind === 'rep' || c.kind === 'ecg' || c.kind === 'pdm' || c.kind === 'lab') && P().timed) quiz.mins = Math.max(1, c.qs.length - Object.keys(quiz.ans).length);
+  if (c.s !== undefined && !c.sim) {   // عنده إجابات محفوظة في هذا الاختبار؟ نرجعه لآخر سؤال
+    const e = ips()[ipKey(c.s, c.t)], ip = P().inprog;
+    if (e) {
+      c.qs.forEach((q, j) => { if (q.id in e.a) quiz.ans[j] = e.a[q.id]; });
+      if (!c.at0) quiz.i = Math.max(0, c.qs.findIndex(q => q.id === e.q));
+    } else if (ip && String(ip.s) === String(c.s) && ip.t === c.t) {   // الحفظ القديم (برقم الترتيب)
+      for (const j in ip.ans) if (c.qs[j]) quiz.ans[j] = ip.p ? ip.ans[j] : c.qs[j]._p.indexOf(ip.ans[j]);
+      quiz.i = Math.min(ip.i || 0, c.qs.length - 1);
+    }
+  }
+  if (['test', 'rep', 'ecg', 'pdm', 'lab'].includes(c.kind) && P().timed) quiz.mins = Math.max(1, c.qs.length - Object.keys(quiz.ans).length);
   if (quiz.mins) quiz.end = Date.now() + quiz.mins * 60000;
   go('quiz');
 }
 
-function keepProg() {   // حفظ تلقائي داخل الاختبار
-  const z = quiz; if (z.kind !== 'test' && z.kind !== 'rep' && z.kind !== 'ecg' && z.kind !== 'pdm' && z.kind !== 'lab') return;
-  P().inprog = { s: z.s, t: z.t, i: z.i, ans: z.ans, p: 1 }; saveUser(true);
+function keepProg() {   // حفظ تلقائي بعد كل جواب، لكل الاختبارات ما عدا المحاكاة
+  const z = quiz; if (z.sim || z.s === undefined || !Object.keys(z.ans).length) return;
+  const k = ipKey(z.s, z.t), a = {}, m = ips(); for (const j in z.ans) a[z.qs[j].id] = z.ans[j];
+  const e = { q: z.qs[z.i].id, a, at: Date.now(), n: z.qs.length };
+  if (z.ids) { e.ids = z.qs.map(q => q.id); e.tt = z.title; if (z.sq) e.sq = z.sq; }
+  ipDrop(z.s, z.t); m[k] = e;
+  const ks = Object.keys(m); if (ks.length > 150) ks.sort((x, y) => m[x].at - m[y].at).slice(0, ks.length - 150).forEach(x => delete m[x]);
+  const p = pendGet(); p[k] = e; pendSet(p); saveUser(true);
 }
 function quizView() {
   if (quiz.sim) return simView();
@@ -1256,11 +1328,12 @@ function toBreak() {
 function finish() {
   const z = quiz, right = z.qs.filter((q, k) => z.ans[k] === q.a).length, pct = Math.round(right / z.qs.length * 100);
   U.days = Array.from(new Set(U.days.concat(today())));
-  if (z.kind === 'test') { const pr = P(); pr.today = pr.today && pr.today.d === today() ? { d: today(), n: pr.today.n + 1 } : { d: today(), n: 1 }; U.done[z.s] = U.done[z.s] || {}; U.done[z.s][z.t] = Math.max(pct, U.done[z.s][z.t] || 0); delete pr.inprog; }
-  if (z.kind === 'rep') { U.done.r = U.done.r || {}; U.done.r[z.t] = Math.max(pct, U.done.r[z.t] || 0); delete P().inprog; }
-  if (z.kind === 'lab') { U.done.l = U.done.l || {}; U.done.l[0] = Math.max(pct, U.done.l[0] || 0); delete P().inprog; }
-  if (z.kind === 'pdm') { U.done.p = U.done.p || {}; U.done.p[z.t] = Math.max(pct, U.done.p[z.t] || 0); delete P().inprog; }
-  if (z.kind === 'ecg') { U.done.e = U.done.e || {}; U.done.e[z.t] = Math.max(pct, U.done.e[z.t] || 0); delete P().inprog; }
+  if (z.kind === 'test') { const pr = P(); pr.today = pr.today && pr.today.d === today() ? { d: today(), n: pr.today.n + 1 } : { d: today(), n: 1 }; U.done[z.s] = U.done[z.s] || {}; U.done[z.s][z.t] = Math.max(pct, U.done[z.s][z.t] || 0); }
+  if (z.kind === 'rep') { U.done.r = U.done.r || {}; U.done.r[z.t] = Math.max(pct, U.done.r[z.t] || 0); }
+  if (z.kind === 'lab') { U.done.l = U.done.l || {}; U.done.l[0] = Math.max(pct, U.done.l[0] || 0); }
+  if (z.kind === 'pdm') { U.done.p = U.done.p || {}; U.done.p[z.t] = Math.max(pct, U.done.p[z.t] || 0); }
+  if (z.kind === 'ecg') { U.done.e = U.done.e || {}; U.done.e[z.t] = Math.max(pct, U.done.e[z.t] || 0); }
+  if (!z.sim && z.s !== undefined) ipDrop(z.s, z.t);
   if (z.sim) z.qs.forEach((q, k) => { if (z.ans[k] !== undefined) misNote(z, q, z.ans[k], true); });
   saveUser(); z.right = right; z.pct = pct; go('result');
 }
@@ -1317,28 +1390,32 @@ function simIntro() {
   document.getElementById('full').onclick = () => sim([40, 80, 60, 20], { full: true, mins: 120, part: 1, title: 'Simulation · Part 1' });
 }
 
+function startImgs(at) {   // at: ابدأ من صورة معيّنة. الإجابات محفوظة برقم السؤال فالترتيب ما يأثر
+  const j = at >= 0 ? at : 0; startQuiz({ kind: 'images', s: 'i', t: 0, at0: at >= 0, back: { name: 'images' }, qs: IMGQ.slice(j).concat(IMGQ.slice(0, j)), title: '🖼️ Exam Images' });
+}
 function imagesView() {
-  const f = F();
+  const f = F(), n = ipN('i', 0), had = (ips()['i|0'] || { a: {} }).a;
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
   <div class="hero" style="background:#0369a1"><span style="font-size:30px">🖼️</span><b>Exam Images</b><span class="ar" style="font-size:13px;text-align:left">(أهم الصور المتكررة في اختبار الهيئة: ${IMGQ.length} سؤال مع الشرح)</span></div>
   ${ayahHTML(dayNum() + 8)}
-  <button class="btn" id="all" style="background:#0369a1">Start all ${IMGQ.length} <span class="ar">(كل الأسئلة بالترتيب)</span></button>
+  <button class="btn" id="all" style="background:#0369a1">${n ? `▶ Continue (${n}/${IMGQ.length})` : `Start all ${IMGQ.length}`} <span class="ar">(${n ? `${f ? 'كمّلي' : 'كمّل'} من حيث ${f ? 'وقفتي' : 'وقفت'}` : 'كل الأسئلة بالترتيب'})</span></button>
+  ${contBtn('ir', '#0e7490').replace('Continue (', 'Continue random (')}
   <button class="ghost" id="rnd" style="min-height:50px">Random order <span class="ar">(ترتيب عشوائي)</span></button>
-  <div class="list">${IMGQ.map((q, i) => `<button class="item" data-q="${i}" style="background:var(--bg);color:var(--ink);text-align:left;font:inherit"><span>${q.img ? '🖼️' : '📝'}</span><p>${esc(q.q)}<br><span class="sub" style="font-weight:600">${SEC[q.s].e} ${esc(q.t)}</span></p></button>`).join('')}</div>
+  <div class="list">${IMGQ.map((q, i) => `<button class="item" data-q="${i}" style="background:var(--bg);color:var(--ink);text-align:left;font:inherit"><span>${q.id in had ? '✔️' : '🖼️'}</span><p>${esc(q.q)}<br><span class="sub" style="font-weight:600">${SEC[q.s].e} ${esc(q.t)}</span></p></button>`).join('')}</div>
   <p class="note ar">${f ? 'اضغطي' : 'اضغط'} على أي صورة داخل السؤال عشان تفتح بحجم كامل.</p>`;
-  const back = { name: 'images' };
   document.getElementById('bk').onclick = () => go('home');
-  document.getElementById('all').onclick = () => startQuiz({ kind: 'images', back, qs: IMGQ.slice(), title: '🖼️ Exam Images' });
-  document.getElementById('rnd').onclick = () => startQuiz({ kind: 'images', back, qs: shuffle(IMGQ), title: '🖼️ Exam Images' });
-  app.querySelectorAll('[data-q]').forEach(b => b.onclick = () => startQuiz({ kind: 'images', back, qs: IMGQ.slice(+b.dataset.q).concat(IMGQ.slice(0, +b.dataset.q)), title: '🖼️ Exam Images' }));
+  document.getElementById('all').onclick = () => startImgs(); bindCont('ir');
+  document.getElementById('rnd').onclick = () => startNew({ kind: 'images', s: 'ir', back: { name: 'images' }, qs: shuffle(IMGQ), title: '🖼️ Exam Images · Random' });
+  app.querySelectorAll('[data-q]').forEach(b => b.onclick = () => startImgs(+b.dataset.q));
 }
 
 /* ---------- ECG: شرح + أسئلة ---------- */
 const ecgN = () => ECG.sets.reduce((a, x) => a + x.qs.length, 0);
 function startEcg(t) { const x = ECG.sets[t]; startQuiz({ kind: 'ecg', s: 'e', t, back: { name: 'ecg' }, qs: x.qs, title: `${x.e} ${x.en}` }); }
 function startPdm(t) { const x = PDM.sets[t]; startQuiz({ kind: 'pdm', s: 'p', t, back: { name: 'pdm' }, qs: x.qs, title: `${x.e} ${x.en}` }); }
+const startLab = () => startQuiz({ kind: 'lab', s: 'l', t: 0, back: { name: 'labs' }, qs: LABS.qs, title: '🧪 Lab Values' });
 function labsView() {   // القيم الطبيعية من labs.json: كل صف [التحليل، القيمة، رمز المصدر، عربي، ملاحظة]
-  const f = F(), d = (U.done.l || {})[0], ip = P().inprog, n = ip && ip.s === 'l' ? Object.keys(ip.ans || {}).length : 0;
+  const f = F(), d = (U.done.l || {})[0], n = ipN('l', 0);
   const test = `<button class="btn lt" style="background:#4338ca">${n ? '▶ Continue' : 'Test yourself'} · ${n ? n + '/' : ''}${LABS.qs.length}${d !== undefined ? ` · ✓ ${d}%` : ''} <span class="ar">(${f ? 'اختبري' : 'اختبر'} نفسك في القيم)</span></button>`;
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
   <div class="hero" style="background:#4338ca"><span style="font-size:30px">🧪</span><b>Lab Values</b><span class="ar" style="font-size:13px;text-align:left">(القيم الطبيعية للبالغين)</span></div>
@@ -1349,26 +1426,26 @@ function labsView() {   // القيم الطبيعية من labs.json: كل صف
   <h2>Sources <span class="ar sub">(المصادر)</span></h2>
   <div class="src">${LABS.src.map(z => `<a href="${esc(z[3])}" target="_blank" rel="noopener"><span>📚</span><span style="flex:1">${esc(z[1])}<br><span class="ar sub" style="font-weight:400">${esc(z[2])}</span></span>↗</a>`).join('')}</div>`;
   document.getElementById('bk').onclick = () => go('home');
-  app.querySelectorAll('.lt').forEach(b => b.onclick = () => startQuiz({ kind: 'lab', s: 'l', t: 0, back: { name: 'labs' }, qs: LABS.qs, title: '🧪 Lab Values' }));
+  app.querySelectorAll('.lt').forEach(b => b.onclick = startLab);
 }
 function pdmView() {   // الوضعيات والأجهزة والأدوية: قائمة لحالها، وتقدمها في U.done.p
-  const done = U.done.p || {}, ip = P().inprog;
+  const done = U.done.p || {};
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
   <div class="hero" style="background:#0f766e"><span style="font-size:30px">💊</span><b>Positions, Devices & Meds</b><span class="ar" style="font-size:13px;text-align:left">(أسئلة الوضعيات والأجهزة والأدوية مع الترجمة والشرح)</span></div>
   ${timedHTML()}
-  <div class="list">${PDM.sets.map((x, i) => { const n = ip && ip.s === 'p' && ip.t === i ? Object.keys(ip.ans || {}).length : 0; return `<button class="row" data-t="${i}" style="background:var(--card);color:var(--ink);border:2px solid var(--line)"><span class="e">${x.e}</span><span style="flex:1"><b>${x.en}</b><span class="ar sub">(${x.ar} · ${x.qs.length} سؤال)</span></span><b>${i in done ? '✓ ' + done[i] + '%' : n ? `⏸ ${n}/${x.qs.length}` : '›'}</b></button>`; }).join('')}</div>`;
+  <div class="list">${PDM.sets.map((x, i) => { const n = ipN('p', i); return `<button class="row" data-t="${i}" style="background:var(--card);color:var(--ink);border:2px solid var(--line)"><span class="e">${x.e}</span><span style="flex:1"><b>${x.en}</b><span class="ar sub">(${x.ar} · ${x.qs.length} سؤال)</span></span><b>${n ? `⏸ ${n}/${x.qs.length}` : i in done ? '✓ ' + done[i] + '%' : '›'}</b></button>`; }).join('')}</div>`;
   bindTimed();
   document.getElementById('bk').onclick = () => go('home');
   app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => startPdm(+b.dataset.t));
 }
 function ecgView() {
-  const f = F(), done = U.done.e || {}, ip = P().inprog;
+  const f = F(), done = U.done.e || {};
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
   <div class="hero" style="background:#b91c1c"><span style="font-size:30px">🫀</span><b>ECG</b><span class="ar" style="font-size:13px;text-align:left">(تخطيط القلب: شرح بالصور و${ecgN()} سؤال)</span></div>
   <h2>1. Learn it <span class="ar sub">(${f ? 'ابدئي' : 'ابدأ'} بالشرح)</span></h2>
   <button class="row" id="gd" style="background:#b91c1c;color:#fff"><span class="e">📖</span><span style="flex:1"><b>ECG explained</b><span class="ar" style="color:#fff">(${ECG.guide.reduce((a, g) => a + g.items.length, 0)} شكل للتخطيط: كيف تعرفه، وش سببه، ووش تسوي)</span></span>›</button>
   <h2>2. Test yourself <span class="ar sub">(${f ? 'اختبري نفسك' : 'اختبر نفسك'})</span></h2>
-  <div class="list">${ECG.sets.map((x, i) => { const n = ip && ip.s === 'e' && ip.t === i ? Object.keys(ip.ans || {}).length : 0; return `<button class="row" data-t="${i}" style="background:var(--card);color:var(--ink);border:2px solid var(--line)"><span class="e">${x.e}</span><span style="flex:1"><b>${x.en}</b><span class="ar">(${x.ar})</span><span style="display:block;font-size:12px;font-weight:700;margin-top:4px">${x.qs.length} questions${i in done ? ' · ✓ ' + done[i] + '%' : ''}${n ? ' · ⏸ ' + n + '/' + x.qs.length : ''}</span></span>›</button>`; }).join('')}</div>
+  <div class="list">${ECG.sets.map((x, i) => { const n = ipN('e', i); return `<button class="row" data-t="${i}" style="background:var(--card);color:var(--ink);border:2px solid var(--line)"><span class="e">${x.e}</span><span style="flex:1"><b>${x.en}</b><span class="ar">(${x.ar})</span><span style="display:block;font-size:12px;font-weight:700;margin-top:4px">${x.qs.length} questions${i in done ? ' · ✓ ' + done[i] + '%' : ''}${n ? ' · ⏸ ' + n + '/' + x.qs.length : ''}</span></span>›</button>`; }).join('')}</div>
   ${timedHTML()}
   <p class="note ar">${f ? 'اضغطي' : 'اضغط'} على أي صورة داخل السؤال عشان تفتح بحجم كامل.</p>`;
   bindTimed();
@@ -1444,7 +1521,7 @@ function searchView() {
     <button class="btn" id="sp" style="background:#374151;margin-bottom:10px">Practice these ${Math.min(r.length, PER)} <span class="ar">(حلّها كاختبار)</span></button>
     <div class="list">${r.slice(0, 50).map(q => `<div class="item hit"><span>${SEC[q.s].e}</span><p>${mark(q.q, words)}<br><span class="ok">✓ ${'ABCD'[q.a]}. ${mark(q.o[q.a], words)}</span>${q.x ? `<br><span class="sub" style="font-weight:500">${esc(q.x)}</span>` : ''}<br><span class="sub" style="font-size:12px">${esc(SEC[q.s].en)} · ${esc(q.t || '')}${q.r ? ' · ⭐' : ''}</span></p></div>`).join('')}</div>
     ${r.length > 50 ? '<p class="sub ar" style="text-align:center">يطلع لك أول 50 نتيجة، اكتب كلمة أدق عشان تضيّق البحث</p>' : ''}`;
-    document.getElementById('sp').onclick = () => startQuiz({ kind: 'search', back: { name: 'search', q: view.q }, qs: shuffle(r).slice(0, PER), title: '🔍 ' + inp.value.slice(0, 24) });
+    document.getElementById('sp').onclick = () => startNew({ kind: 'search', s: 'q', sq: view.q, back: { name: 'search', q: view.q }, qs: shuffle(r).slice(0, PER), title: '🔍 ' + inp.value.slice(0, 24) });
   };
   inp.oninput = () => { clearTimeout(t); t = setTimeout(run, 250); };
   run(); if (!view.q) inp.focus();
@@ -1540,11 +1617,13 @@ function misView() {
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
   <div class="hero" style="background:#b91c1c"><span style="font-size:30px">🔁</span><b>My Mistakes · ${qs.length}</b><span class="ar" style="font-size:13px;text-align:left">(الأسئلة اللي غلطت فيها، ترجع لها لين تصححها)</span></div>
   ${qs.length ? `<p style="text-align:center;margin:0;font-weight:700">${per.map(([S, n]) => `${S.e} ${S.en.replace(' Nursing', '').replace(' & Leadership', '')} ${n}`).join(' · ')}</p>
+  ${contBtn('m', '#0f766e')}
   <button class="btn" id="go" style="background:#b91c1c">${f ? 'تدرّبي' : 'تدرّب'} على أخطائي (${Math.min(qs.length, PER)}) <span class="ar">(كل سؤال ${f ? 'تجاوبينه' : 'تجاوبه'} صح يطلع من القائمة)</span></button>
   <div class="list">${qs.slice(0, 100).map(q => `<div class="item"><span>${SEC[q.s] ? SEC[q.s].e : '📈'}</span><p>${esc(q.q)}</p></div>`).join('')}</div>`
   : `<div class="cheer ar">🌟 ما عندك أخطاء! ${f ? 'كمّلي' : 'كمّل'} اختباراتك</div>`}`;
   document.getElementById('bk').onclick = () => go('home');
-  const g = document.getElementById('go'); if (g) g.onclick = () => startQuiz({ kind: 'mistakes', back: { name: 'mis' }, qs: shuffle(qs).slice(0, PER), title: '🔁 My Mistakes' });
+  bindCont('m');
+  const g = document.getElementById('go'); if (g) g.onclick = () => startNew({ kind: 'mistakes', s: 'm', back: { name: 'mis' }, qs: shuffle(qs).slice(0, PER), title: '🔁 My Mistakes' });
 }
 
 async function savedLoad() {
