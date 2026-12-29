@@ -298,5 +298,183 @@
    "Research methodology",
    "Quality improvement"
   ]
+ },
+ "18383": {
+  "a": 1,
+  "w": "المصادر تختلف: ملفات قديمة تذكر BCG عند الولادة، وجدول وزارة الصحة الحالي يعطيه بعمر 6 شهور.",
+  "x": "In the current Saudi Ministry of Health schedule, BCG is given as a single dose at 6 months. Older schedules gave it at birth.",
+  "xa": "حسب جدول وزارة الصحة الحالي، لقاح السل BCG جرعة وحدة بعمر 6 شهور، والجدول القديم كان عند الولادة."
+ },
+ "12099": {
+  "o": [
+   "BCG and Hepatitis B",
+   "Measles and MCV4",
+   "DPT and Polio",
+   "Influenza and Pneumococcal"
+  ],
+  "w": "المصادر تختلف: الملف الأصلي يذكر MMR وVaricella، وجدول وزارة الصحة يعطي Measles وMCV4 بعمر 9 شهور.",
+  "x": "In the Saudi schedule, single measles vaccine and meningococcal conjugate vaccine (MCV4) are given at 9 months. MMR starts at 12 months and varicella at 18 months.",
+  "xa": "في عمر 9 شهور: الحصبة المفرد وMCV4. أما MMR يبدأ من 12 شهر وVaricella من 18 شهر."
+ },
+ "12105": {
+  "o": [
+   "BCG",
+   "MMR",
+   "Hepatitis A",
+   "HPV"
+  ],
+  "w": "المصادر تختلف: الملف الأصلي يذكر DPT، وجدول وزارة الصحة يعطي Tdap بعمر 11 سنة وHPV بعمر 11 و12 سنة للبنات.",
+  "x": "In the Saudi schedule, the second HPV dose is given to girls at 12 years; the Tdap booster is given at 11 years.",
+  "xa": "في عمر 12 سنة تُعطى الجرعة الثانية من HPV للبنات، أما Tdap بعمر 11 سنة."
+ },
+ "20000": {
+  "o": [
+   "At birth only",
+   "0, 2, 4 months",
+   "0, 1, 6 months",
+   "2, 4, 6 months"
+  ],
+  "w": "المصادر تختلف: بعض الأنواع جرعتين (شهرين و4 شهور)، وجدول وزارة الصحة 3 جرعات.",
+  "x": "The Saudi schedule lists oral rotavirus vaccine at 2, 4 and 6 months; it is never given at birth. Some brands need only two doses (2 and 4 months).",
+  "xa": "لقاح الروتا فموي بعمر شهرين و4 و6 شهور حسب جدول وزارة الصحة."
+ },
+ "1559": {
+  "o": [
+   "Varicella",
+   "Hepatitis B (in the combined vaccine)",
+   "MMR",
+   "Hepatitis A"
+  ],
+  "w": "عدّلنا خيار في السؤال لأن الخيار الأصلي يُعطى بنفس العمر في جدول وزارة الصحة، والمصادر تختلف.",
+  "x": "In the Saudi schedule, the 6-month visit includes the hexavalent vaccine, which contains hepatitis B. MMR starts at 12 months; varicella and hepatitis A start at 18 months."
+ },
+ "10139": {
+  "o": [
+   "MMR",
+   "Varicella",
+   "DTaP",
+   "Hepatitis A"
+  ],
+  "w": "عدّلنا خيار في السؤال لأن الخيار الأصلي يُعطى بنفس العمر في جدول وزارة الصحة، والمصادر تختلف.",
+  "x": "The DTaP-containing (hexavalent) vaccine is given at 6 months. MMR starts at 12 months; varicella and hepatitis A start at 18 months."
+ },
+ "20273": {
+  "o": [
+   "Hepatitis A",
+   "MMR",
+   "Varicella",
+   "Hepatitis B"
+  ],
+  "w": "عدّلنا خيار في السؤال لأن الخيار الأصلي يُعطى بنفس العمر في جدول وزارة الصحة، والمصادر تختلف.",
+  "x": "In the Saudi schedule hepatitis B is given at birth, 2, 4 and 6 months. MMR starts at 12 months; varicella and hepatitis A start at 18 months."
+ },
+ "19546": {
+  "o": [
+   "Varicella",
+   "Measles vaccine only",
+   "Influenza vaccine",
+   "No vaccines at this age"
+  ],
+  "w": "عدّلنا خيار في السؤال لأن الخيار الأصلي يُعطى بنفس العمر في جدول وزارة الصحة، والمصادر تختلف.",
+  "x": "Seasonal influenza vaccine can first be given at 6 months of age. Measles vaccine is given at 9 months and varicella at 18 months.",
+  "xa": "لقاح الإنفلونزا يبدأ من عمر 6 شهور، والحصبة بعمر 9 شهور، وVaricella بعمر 18 شهر."
+ },
+ "18744": {
+  "o": [
+   "MMR",
+   "Varicella",
+   "Diphtheria, Tetanus, and Acellular Pertussis (DTaP)",
+   "Hepatitis A"
+  ],
+  "w": "عدّلنا خيار في السؤال لأن الخيار الأصلي يُعطى بنفس العمر في جدول وزارة الصحة، والمصادر تختلف.",
+  "x": "DTaP is given at 2, 4 and 6 months, so the third dose is due at 6 months. MMR starts at 12 months; varicella and hepatitis A start at 18 months."
+ },
+ "18868": {
+  "o": [
+   "DTaP",
+   "Hepatitis A",
+   "MMR",
+   "Varicella"
+  ],
+  "w": "عدّلنا خيار في السؤال لأن الخيار الأصلي يُعطى بنفس العمر في جدول وزارة الصحة، والمصادر تختلف.",
+  "x": "The third dose of DTaP is given at 6 months. MMR starts at 12 months; varicella and hepatitis A start at 18 months."
+ },
+ "19395": {
+  "o": [
+   "DTaP",
+   "MMR",
+   "Hepatitis A",
+   "Varicella"
+  ],
+  "w": "عدّلنا خيار في السؤال لأن الخيار الأصلي يُعطى بنفس العمر في جدول وزارة الصحة، والمصادر تختلف.",
+  "x": "In the Saudi schedule, the 6-month visit includes the DTaP-containing (hexavalent) vaccine. MMR starts at 12 months; varicella and hepatitis A start at 18 months."
+ },
+ "18924": {
+  "o": [
+   "Hepatitis A",
+   "Rotavirus",
+   "Polio only",
+   "BCG"
+  ],
+  "w": "عدّلنا خيار في السؤال لأن الخيار الأصلي يُعطى بنفس العمر في جدول وزارة الصحة، والمصادر تختلف.",
+  "x": "Hepatitis A vaccine starts at 18 months in the Saudi schedule. Rotavirus and BCG are finished by 6 months, and polio is not the only vaccine at this visit."
+ },
+ "18934": {
+  "o": [
+   "Hepatitis A",
+   "Hepatitis B",
+   "Rotavirus",
+   "BCG"
+  ],
+  "w": "عدّلنا خيار في السؤال لأن الخيار الأصلي يُعطى بنفس العمر في جدول وزارة الصحة، والمصادر تختلف.",
+  "x": "Hepatitis A vaccine starts at 18 months in the Saudi schedule. Hepatitis B, rotavirus and BCG are finished by 6 months."
+ },
+ "20199": {
+  "o": [
+   "BCG",
+   "MMR (Measles, Mumps, Rubella)",
+   "HPV",
+   "Rotavirus"
+  ],
+  "w": "عدّلنا خيار في السؤال لأن الخيار الأصلي يُعطى بنفس العمر في جدول وزارة الصحة، والمصادر تختلف.",
+  "x": "MMR is given at 12 months in the Saudi schedule. BCG and the last rotavirus dose are given at 6 months, and HPV at 11–12 years."
+ },
+ "1677": {
+  "x": "Of these choices, BCG vaccination is the only real TB control measure; Saudi Arabia gives BCG at 6 months of age."
+ },
+ "2646": {
+  "x": "BCG is the vaccine against TB, given at 6 months in the current Saudi immunization schedule.",
+  "xa": "لقاح السل هو BCG ويُعطى بعمر 6 شهور في الجدول السعودي الحالي."
+ },
+ "6416": {
+  "x": "BCG is given to children (at 6 months in Saudi Arabia) to protect against severe TB forms; it is not routinely given to adults or pregnant women.",
+  "xa": "لقاح السل BCG يُعطى للأطفال (بعمر 6 شهور)."
+ },
+ "7959": {
+  "x": "In the Saudi schedule, measles vaccine and meningococcal conjugate vaccine (MCV4) are given at 9 months. BCG is given at 6 months and hepatitis B starts at birth."
+ },
+ "8405": {
+  "x": "In the Saudi schedule, the 18-month visit includes hepatitis A (with DTaP and OPV boosters); rotavirus, hepatitis B and BCG are finished by 6 months."
+ },
+ "10148": {
+  "x": "BCG is the vaccine that protects against tuberculosis; the Saudi schedule gives it at 6 months."
+ },
+ "10952": {
+  "x": "The first hepatitis B dose is given at birth, then at 2, 4 and 6 months; MMR, DTaP and varicella are given later."
+ },
+ "12109": {
+  "x": "In the Saudi schedule, hepatitis A vaccine is given at 18 months; hepatitis B, rotavirus and BCG are finished by 6 months."
+ },
+ "17755": {
+  "x": "BCG vaccine protects against tuberculosis, especially severe forms such as TB meningitis. The current Saudi schedule gives it at 6 months; some countries give it at birth."
+ },
+ "17806": {
+  "x": "Hepatitis B vaccine is given at birth; MMR, DTaP and varicella are given later."
+ },
+ "19687": {
+  "x": "At 18 months the schedule includes booster doses such as DTaP and MMR (with OPV, varicella and hepatitis A in the Saudi schedule). BCG is given at 6 months and the first hepatitis B dose at birth."
+ },
+ "20275": {
+  "x": "MMR is given at 12 months. BCG is given at 6 months, and the hepatitis B doses are finished by 6 months."
  }
 }
