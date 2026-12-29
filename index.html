@@ -275,7 +275,7 @@ const DEV_X = 'https://x.com/mmmmmmmmmmmsl';
 const TIKTOK = 'https://www.tiktok.com/@snlenurse';
 const devHTML = () => `<a class="dev" href="${TIKTOK}" target="_blank" rel="noopener"><span class="ar">تيك توك الموقع</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6A8 8 0 0 0 21 10V6.6A4.6 4.6 0 0 1 16.6 2z"/></svg><span>@snlenurse</span></a><a class="dev" href="${DEV_X}" target="_blank" rel="noopener"><span class="ar">المطوّر</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>@mmmmmmmmmmmsl</span></a>`;
 
-let IMGQ = [], ECG = null, PDM = null, LABS = null, FILES = [];
+let IMGQ = [], ECG = null, PDM = null, VAX = null, LABS = null, FILES = [];
 let META = null, byId = new Map(), TESTS = [0, 0, 0, 0], REPT = 0;
 
 /* ---------- questions: small files, loaded only when needed ---------- */
@@ -544,6 +544,7 @@ function lastOpen() {   // آخر اختبار ما خلص، لزر المتاب
     if (s === 'r' && t < REPT) return { c: '#a16207', n, N: e ? e.n : PER, en: '⭐ Most Repeated' + T, run: () => startRep(t) };
     if (s === 'e' && ECG && ECG.sets[t]) return { c: '#b91c1c', n, N: ECG.sets[t].qs.length, en: `🫀 ECG · ${ECG.sets[t].en}`, run: () => startEcg(t) };
     if (s === 'p' && PDM && PDM.sets[t]) return { c: '#0f766e', n, N: PDM.sets[t].qs.length, en: `${PDM.sets[t].e} ${PDM.sets[t].en}`, run: () => startPdm(t) };
+    if (s === 'v' && VAX && VAX.sets[t]) return { c: '#0f766e', n, N: VAX.sets[t].qs.length, en: `${VAX.sets[t].e} ${VAX.sets[t].en}`, run: () => startVax(t) };
     if (s === 'l' && LABS) return { c: '#4338ca', n, N: LABS.qs.length, en: '🧪 Lab Values', run: startLab };
     if (s === 'i') return { c: '#0369a1', n, N: IMGQ.length, en: '🖼️ Exam Images', run: startImgs };
     if (s.startsWith('d:') && META.days.some(x => x[0] === s.slice(2))) return { c: '#be123c', n, N: e.n, en: `📅 ${fmtD(s.slice(2), { day: 'numeric', month: 'short' })} · Part ${t + 1}`, run: () => startDay(s.slice(2), t) };
@@ -619,6 +620,7 @@ function render() {
   if (v === 'images') return imagesView();
   if (v === 'ecg') return ecgView();
   if (v === 'pdm') return pdmView();
+  if (v === 'vax') return vaxView();
   if (v === 'labs') return labsView();
   if (v === 'ecgguide') return ecgGuide();
 }
@@ -710,6 +712,7 @@ function homeView() {
   ${IMGQ.length ? `<button class="tl" id="img" style="background:#e0f2fe;color:#0c4a6e"><span style="font-size:26px;line-height:1">🖼️</span><b>Exam Images</b><span class="ar">أهم الصور</span><small dir="auto">${IMGQ.length} سؤال</small></button>` : ""}
   ${ECG ? `<button class="tl" id="ecg" style="background:#fee2e2;color:#7f1d1d"><span style="font-size:26px;line-height:1">🫀</span><b>ECG</b><span class="ar">تخطيط القلب</span><small dir="auto">شرح + ${ecgN()} سؤال</small></button>` : ""}
   ${PDM ? `<button class="tl" id="pdm" style="background:#ccfbf1;color:#134e4a"><span style="font-size:26px;line-height:1">💊</span><b>Positions & Meds</b><span class="ar">وضعيات وأجهزة وأدوية</span><small dir="auto">${PDM.sets.reduce((a, x) => a + x.qs.length, 0)} سؤال</small></button>` : ""}
+  ${VAX ? `<button class="tl" id="vax" style="background:#dcfce7;color:#14532d"><span style="font-size:26px;line-height:1">💉</span><b>Vaccination</b><span class="ar">التطعيمات</span><small dir="auto">جدول + ${VAX.sets.reduce((a, x) => a + x.qs.length, 0)} سؤال</small></button>` : ""}
   ${LABS ? `<button class="tl" id="labs" style="background:#e0e7ff;color:#312e81"><span style="font-size:26px;line-height:1">🧪</span><b>Lab Values</b><span class="ar">القيم الطبيعية</span><small dir="auto">قيم + ${LABS.qs.length} سؤال</small></button>` : ""}
   </div>
   <h2 class="hh"><span class="hen">Search & help</span><span class="har" lang="ar">بحث ومشاركة</span></h2>
@@ -729,6 +732,7 @@ function homeView() {
   bindTheme();
   const ib = document.getElementById('img'); if (ib) ib.onclick = () => go('images');
   const lb = document.getElementById('labs'); if (lb) lb.onclick = () => go('labs');
+  const vb = document.getElementById('vax'); if (vb) vb.onclick = () => go('vax');
   const pb = document.getElementById('pdm'); if (pb) pb.onclick = () => go('pdm');
   const eb = document.getElementById('ecg'); if (eb) eb.onclick = () => go('ecg');
   document.getElementById('secs').onclick = () => go('sections');
@@ -1223,7 +1227,7 @@ function startQuiz(c) {
       quiz.i = Math.min(ip.i || 0, c.qs.length - 1);
     }
   }
-  if (['test', 'rep', 'ecg', 'pdm', 'lab'].includes(c.kind) && P().timed) quiz.mins = Math.max(1, c.qs.length - Object.keys(quiz.ans).length);
+  if (['test', 'rep', 'ecg', 'pdm', 'vax', 'lab'].includes(c.kind) && P().timed) quiz.mins = Math.max(1, c.qs.length - Object.keys(quiz.ans).length);
   if (quiz.mins) quiz.end = Date.now() + quiz.mins * 60000;
   go('quiz');
 }
@@ -1331,6 +1335,7 @@ function finish() {
   if (z.kind === 'test') { const pr = P(); pr.today = pr.today && pr.today.d === today() ? { d: today(), n: pr.today.n + 1 } : { d: today(), n: 1 }; U.done[z.s] = U.done[z.s] || {}; U.done[z.s][z.t] = Math.max(pct, U.done[z.s][z.t] || 0); }
   if (z.kind === 'rep') { U.done.r = U.done.r || {}; U.done.r[z.t] = Math.max(pct, U.done.r[z.t] || 0); }
   if (z.kind === 'lab') { U.done.l = U.done.l || {}; U.done.l[0] = Math.max(pct, U.done.l[0] || 0); }
+  if (z.kind === 'vax') { U.done.v = U.done.v || {}; U.done.v[z.t] = Math.max(pct, U.done.v[z.t] || 0); }
   if (z.kind === 'pdm') { U.done.p = U.done.p || {}; U.done.p[z.t] = Math.max(pct, U.done.p[z.t] || 0); }
   if (z.kind === 'ecg') { U.done.e = U.done.e || {}; U.done.e[z.t] = Math.max(pct, U.done.e[z.t] || 0); }
   if (!z.sim && z.s !== undefined) ipDrop(z.s, z.t);
@@ -1427,6 +1432,20 @@ function labsView() {   // القيم الطبيعية من labs.json: كل صف
   <div class="src">${LABS.src.map(z => `<a href="${esc(z[3])}" target="_blank" rel="noopener"><span>📚</span><span style="flex:1">${esc(z[1])}<br><span class="ar sub" style="font-weight:400">${esc(z[2])}</span></span>↗</a>`).join('')}</div>`;
   document.getElementById('bk').onclick = () => go('home');
   app.querySelectorAll('.lt').forEach(b => b.onclick = startLab);
+}
+function startVax(t) { const x = VAX.sets[t]; startQuiz({ kind: 'vax', s: 'v', t, back: { name: 'vax' }, qs: x.qs, title: `${x.e} ${x.en}` }); }
+function vaxView() {   // جدول التطعيمات من vax.json، وتقدم الأسئلة في U.done.v
+  const f = F(), done = U.done.v || {};
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="hero" style="background:#0f766e"><span style="font-size:30px">💉</span><b>Vaccination</b><span class="ar" style="font-size:13px;text-align:left">(جدول التطعيمات وأسئلته)</span></div>
+  <h2>1. Schedule <span class="ar sub">(الجدول حسب العمر)</span></h2>
+  <div class="list" style="gap:10px">${VAX.ages.map(([en, ar, v]) => `<div style="background:var(--card);border:2px solid var(--line);border-radius:16px;overflow:hidden"><div style="background:#0f766e;color:#fff;padding:7px 14px;display:flex;justify-content:space-between;gap:10px"><b>${esc(en)}</b><b class="ar" style="color:#fff">${esc(ar)}</b></div>${v.map((k, i) => `<div style="display:flex;justify-content:space-between;align-items:center;gap:14px;padding:7px 14px;${i ? 'border-top:1px solid var(--line)' : ''}"><b style="font-size:15px;white-space:nowrap">${esc(k)}</b><span class="ar" style="font-size:13px;text-align:right">${esc(VAX.names[k])}</span></div>`).join('')}</div>`).join('')}</div>
+  <h2>2. Test yourself <span class="ar sub">(${f ? 'اختبري نفسك' : 'اختبر نفسك'})</span></h2>
+  ${timedHTML()}
+  <div class="list">${VAX.sets.map((x, i) => { const n = ipN('v', i); return `<button class="row" data-t="${i}" style="background:var(--card);color:var(--ink);border:2px solid var(--line)"><span class="e">${x.e}</span><span style="flex:1"><b>${x.en}</b><span class="ar sub">(${x.ar} · ${x.qs.length} سؤال)</span></span><b>${n ? `⏸ ${n}/${x.qs.length}` : i in done ? '✓ ' + done[i] + '%' : '›'}</b></button>`; }).join('')}</div>`;
+  bindTimed();
+  document.getElementById('bk').onclick = () => go('home');
+  app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => startVax(+b.dataset.t));
 }
 function pdmView() {   // الوضعيات والأجهزة والأدوية: قائمة لحالها، وتقدمها في U.done.p
   const done = U.done.p || {};
@@ -1646,10 +1665,11 @@ function savedView() {
 /* ---------- boot ---------- */
 (async () => {
   try {
-    const [d, im] = await Promise.all([fetch('q/meta.json', { cache: 'no-cache' }).then(r => r.json()), fetch('images.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => null), fetch('ecg.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { ECG = e; }).catch(() => {}), fetch('labs.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { LABS = e; }).catch(() => {}), fetch('pdm.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { PDM = e; }).catch(() => {}), fetch('files.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).then(a => { FILES = a; }).catch(() => {})]);
+    const [d, im] = await Promise.all([fetch('q/meta.json', { cache: 'no-cache' }).then(r => r.json()), fetch('images.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => null), fetch('ecg.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { ECG = e; }).catch(() => {}), fetch('labs.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { LABS = e; }).catch(() => {}), fetch('pdm.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { PDM = e; }).catch(() => {}), fetch('vax.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(e => { VAX = e; }).catch(() => {}), fetch('files.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).then(a => { FILES = a; }).catch(() => {})]);
     META = d; TESTS = [0, 1, 2, 3].map(s => Math.ceil(META.K[s].n / PER)); REPT = Math.ceil(META.rep.n / PER);
     IMGQ = ((im && im.qs) || []).map(mix); IMGQ.forEach(q => byId.set(q.id, q)); IMGQ = IMGQ.filter(q => q.img);   // قائمة الصور: أسئلة فيها صورة فقط
     if (LABS) LABS.qs.forEach(q => byId.set(q.id, mix(q)));
+    if (VAX) VAX.sets.forEach(x => x.qs.forEach(q => { if (!byId.has(q.id)) byId.set(q.id, mix(q)); }));
     if (PDM) PDM.sets.forEach(x => x.qs.forEach(q => byId.set(q.id, mix(q))));
     if (ECG) ECG.sets.forEach(x => x.qs.forEach(q => byId.set(q.id, mix(q))));
     setTimeout(async () => {   // نحذف النسخ القديمة من ذاكرة المتصفح
