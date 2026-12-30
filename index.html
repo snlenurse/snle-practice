@@ -685,7 +685,7 @@ function homeView() {
   if (pl && pl.past) planLine = `<span class="ar" style="font-size:12px;text-align:left">📅 موعد اختبارك فات، ${f ? 'حدّثيه' : 'حدّثه'} من هنا</span>`;
   else if (pl && pl.examDay) planLine = `<span class="ar" style="font-size:12px;text-align:left">🤲 اليوم اختبارك! الله يوفقك ويسهّل عليك</span>`;
   else if (pl) planLine = `<span class="ar" style="font-size:12px;text-align:left">⏳ باقي <b>${pl.days}</b> يوم · خطة اليوم: ${pl.doneToday}/${pl.perDay} ${pl.cur ? SEC[pl.cur.s].e : ''}</span>`;
-  app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">Log out</button>`) + `${U.notice && U.notice.t ? `<div class="cheer ar" id="ntc" style="white-space:pre-line;background:#f3e8ff;color:#581c87;border-color:#c084fc;position:relative;padding-left:36px">${esc(U.notice.t)}<button class="link" id="ntcx" aria-label="Close" style="position:absolute;left:8px;top:6px;color:#581c87">✕</button></div>` : ''}` + `
+  app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">Log out</button>`) + `${U.notice && U.notice.t ? `<div class="cheer ar" id="ntc" style="white-space:pre-line;background:#f3e8ff;color:#581c87;border-color:#c084fc;position:relative;padding-left:36px">${esc(U.notice.t)}<button class="link" id="ntcx" aria-label="Close" style="position:absolute;left:8px;top:6px;color:#581c87">✕</button></div>` : ''}${dcRemindHTML()}` + `
   <section class="garden" style="padding:10px 14px"><div style="flex:none">${gardenSVG(SEC.map((_, i) => secPct(i)), pr.plant || 'rose', pr.pot || 'clay', 72)}</div>
   <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:6px"><b>🪴 My garden <span class="ar" style="font-size:13px">(زرعتي)</span></b>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">${SEC.map((S, i) => `<span style="font-size:11px;font-weight:700;text-align:center">${S.e} ${Math.round(secPct(i) * 100)}%<span class="bar sm" style="display:block;margin-top:3px"><i style="display:block;width:${Math.round(secPct(i) * 100)}%;background:${S.c}"></i></span></span>`).join('')}</div>
@@ -750,6 +750,7 @@ function homeView() {
   document.getElementById('fil').onclick = () => go('files');
   document.getElementById('sug').onclick = () => go('sugg');
   bindInstall();
+  const dr = document.getElementById('dcrem'); if (dr) dr.onclick = () => go('dintro');
   const nx = document.getElementById('ntcx'); if (nx) nx.onclick = () => { U.notice = null; db.from('progress').update({ notice: null }).eq('user_id', uid).then(() => {}, () => {}); render(); };
   document.getElementById('mis').onclick = () => go('mis');
 }
@@ -766,7 +767,104 @@ async function dailyQs(d) {   // نفس الأسئلة لكل الناس في ن
   const g = await getFile('game', META.game), h = hashStr('snle' + d);
   return [1, 2, 0].map((s, i) => { const p = g.filter(q => q.s === s); return p[(h >>> (i * 3)) % p.length]; });
 }
+/* ---------- أسئلة التوصيل للتحدي اليومي (معلومات ثابتة ومتفق عليها) ---------- */
+const MATCH = [
+ [0, 'Match the drug to its antidote', 'وصّل الدواء بمضاده', [['Heparin', 'Protamine sulfate'], ['Warfarin', 'Vitamin K'], ['Opioids', 'Naloxone'], ['Benzodiazepines', 'Flumazenil']]],
+ [0, 'Match the drug to its antidote', 'وصّل الدواء بمضاده', [['Acetaminophen', 'N-acetylcysteine'], ['Digoxin', 'Digoxin immune fab'], ['Magnesium sulfate', 'Calcium gluconate'], ['Iron', 'Deferoxamine']]],
+ [0, 'Match the drug to its class', 'وصّل الدواء بمجموعته', [['Furosemide', 'Loop diuretic'], ['Metoprolol', 'Beta blocker'], ['Lisinopril', 'ACE inhibitor'], ['Amlodipine', 'Calcium channel blocker']]],
+ [0, 'Match the drug to a classic side effect', 'وصّل الدواء بعرضه الجانبي المشهور', [['ACE inhibitors', 'Dry cough'], ['Furosemide', 'Hypokalemia'], ['Spironolactone', 'Hyperkalemia'], ['Isoniazid', 'Peripheral neuropathy']]],
+ [0, 'Match the drug to what you monitor', 'وصّل الدواء باللي تراقبه', [['Digoxin', 'Apical pulse'], ['Warfarin', 'PT / INR'], ['Heparin', 'aPTT'], ['Insulin', 'Blood glucose']]],
+ [0, 'Match the drug to its therapeutic level', 'وصّل الدواء بمستواه العلاجي', [['Digoxin', '0.5–2.0 ng/mL'], ['Lithium', '0.6–1.2 mEq/L'], ['Theophylline', '10–20 mcg/mL'], ['Magnesium sulfate (preeclampsia)', '4–7 mEq/L']]],
+ [0, 'Match the lab to its normal range', 'وصّل التحليل بمعدله الطبيعي', [['Potassium', '3.5–5.0 mEq/L'], ['Sodium', '135–145 mEq/L'], ['Fasting glucose', '70–100 mg/dL'], ['Hemoglobin (female)', '12–16 g/dL']]],
+ [1, 'Match the ABG value to its normal range', 'وصّل قيمة غازات الدم بمعدلها الطبيعي', [['pH', '7.35–7.45'], ['PaCO₂', '35–45 mmHg'], ['HCO₃⁻', '22–26 mEq/L'], ['PaO₂', '80–100 mmHg']]],
+ [1, 'Match the ABG to the imbalance', 'وصّل نتيجة غازات الدم بنوع الاختلال', [['pH ↓ · PaCO₂ ↑', 'Respiratory acidosis'], ['pH ↑ · PaCO₂ ↓', 'Respiratory alkalosis'], ['pH ↓ · HCO₃⁻ ↓', 'Metabolic acidosis'], ['pH ↑ · HCO₃⁻ ↑', 'Metabolic alkalosis']]],
+ [0, 'Match the condition to its precautions', 'وصّل الحالة بنوع العزل', [['Tuberculosis', 'Airborne'], ['Influenza', 'Droplet'], ['C. difficile', 'Contact'], ['Neutropenic patient', 'Protective (reverse) isolation']]],
+ [0, 'Match the situation to the position', 'وصّل الحالة بالوضعية الصحيحة', [['Enema', "Left Sims'"], ['Increased ICP', 'Head of bed 30°'], ['Prolapsed cord', 'Knee-chest'], ['Severe dyspnea (COPD)', "High Fowler's / tripod"]]],
+ [0, 'Match the fire safety step', 'وصّل خطوات الحريق RACE', [['R', 'Rescue'], ['A', 'Alarm'], ['C', 'Contain'], ['E', 'Extinguish']]],
+ [0, 'Match the extinguisher step (PASS)', 'وصّل خطوات استخدام الطفاية PASS', [['P', 'Pull the pin'], ['A', 'Aim at the base of the fire'], ['S (first)', 'Squeeze the handle'], ['S (second)', 'Sweep side to side']]],
+ [0, 'Match the oxygen device to its FiO₂', 'وصّل جهاز الأكسجين بنسبته', [['Nasal cannula', '24–44%'], ['Simple face mask', '40–60%'], ['Non-rebreather mask', '60–90%+'], ['Venturi mask', 'Precise, fixed FiO₂']]],
+ [0, 'Match the adult vital sign to its normal range', 'وصّل العلامة الحيوية بمعدلها الطبيعي للبالغ', [['Heart rate', '60–100 bpm'], ['Respiratory rate', '12–20 /min'], ['Oral temperature', '36.5–37.5 °C'], ['SpO₂', '95–100%']]],
+ [1, 'Match the GCS part to its maximum score', 'وصّل جزء مقياس جلاسكو بأعلى درجة له', [['Eye opening', '4'], ['Verbal response', '5'], ['Motor response', '6'], ['Lowest total score', '3']]],
+ [2, "Match the age to Erikson's stage", 'وصّل العمر بمرحلة إريكسون', [['Infant', 'Trust vs mistrust'], ['Toddler', 'Autonomy vs shame & doubt'], ['Preschool', 'Initiative vs guilt'], ['School age', 'Industry vs inferiority']]],
+ [1, "Match the age to Erikson's stage", 'وصّل العمر بمرحلة إريكسون', [['Adolescent', 'Identity vs role confusion'], ['Young adult', 'Intimacy vs isolation'], ['Middle adult', 'Generativity vs stagnation'], ['Older adult', 'Integrity vs despair']]],
+ [2, "Match the age to Piaget's stage", 'وصّل العمر بمرحلة بياجيه', [['0–2 years', 'Sensorimotor'], ['2–7 years', 'Preoperational'], ['7–11 years', 'Concrete operational'], ['11+ years', 'Formal operational']]],
+ [2, 'Match the APGAR letter', 'وصّل حروف APGAR', [['A (first)', 'Appearance (color)'], ['P', 'Pulse'], ['G', 'Grimace (reflexes)'], ['R', 'Respiration']]],
+ [2, 'Match the stage of labor', 'وصّل مرحلة الولادة', [['First stage', 'Contractions start → full dilation'], ['Second stage', 'Full dilation → birth of the baby'], ['Third stage', 'Baby → delivery of the placenta'], ['Fourth stage', '1–4 hours after the placenta']]],
+ [2, 'Match the lochia', 'وصّل نوع النفاس (lochia)', [['Lochia rubra', 'Red, days 1–3'], ['Lochia serosa', 'Pink-brown, days 4–10'], ['Lochia alba', 'Yellow-white, after day 10'], ['Foul-smelling lochia', 'Sign of infection']]],
+ [2, 'Match the obstetric term', 'وصّل مصطلح الحمل بمعناه', [['Gravida', 'Number of pregnancies'], ['Para', 'Births after 20 weeks'], ['Primigravida', 'First pregnancy'], ['Nullipara', 'Never gave birth after 20 weeks']]],
+ [2, 'Match the newborn care to its purpose', 'وصّل رعاية المولود بهدفها', [['Vitamin K injection', 'Prevents bleeding'], ['Erythromycin eye ointment', 'Prevents eye infection'], ['Heel-stick screening', 'Detects PKU & metabolic disorders'], ['Skin-to-skin contact', 'Keeps the baby warm & supports bonding']]],
+ [2, 'Match the disease to its classic sign', 'وصّل مرض الأطفال بعلامته', [['Pyloric stenosis', 'Projectile vomiting'], ['Intussusception', 'Currant-jelly stools'], ['Hirschsprung disease', 'Ribbon-like stools'], ['Celiac disease', 'Fatty, foul-smelling stools']]],
+ [2, 'Match the disease to its classic sign', 'وصّل مرض الأطفال بعلامته', [['Epiglottitis', 'Drooling, tripod position'], ['Croup', 'Barking cough'], ['Kawasaki disease', 'Strawberry tongue'], ['Tetralogy of Fallot', 'Squatting during tet spells']]],
+ [1, 'Match the disorder to its signs', 'وصّل المرض بأعراضه', [["Addison's disease", 'Hypotension, bronze skin'], ["Cushing's syndrome", 'Moon face, buffalo hump'], ['Hyperthyroidism', 'Heat intolerance, exophthalmos'], ['Hypothyroidism', 'Cold intolerance, weight gain']]],
+ [1, 'Match the sign to the condition', 'وصّل العلامة بالحالة', [["McBurney's point tenderness", 'Appendicitis'], ["Kernig's / Brudzinski's sign", 'Meningitis'], ["Chvostek's / Trousseau's sign", 'Hypocalcemia'], ["Murphy's sign", 'Cholecystitis']]],
+ [1, 'Match the condition to its picture', 'وصّل الحالة بصورتها', [['Diabetic ketoacidosis', 'Kussmaul breathing, fruity breath'], ['Hypoglycemia', 'Shaky, sweaty, cold clammy skin'], ['HHS', 'Very high glucose, no ketones'], ['Diabetes insipidus', 'Large amounts of dilute urine']]],
+ [0, 'Match the insulin to its action', 'وصّل الأنسولين بطريقة عمله', [['Lispro (rapid)', 'Onset about 15 minutes'], ['Regular (short)', 'Onset 30–60 minutes'], ['NPH (intermediate)', 'Onset 1–2 hours'], ['Glargine (long)', 'No peak']]],
+ [1, 'Match the body part (rule of nines, adult)', 'وصّل جزء الجسم بنسبته (قاعدة التسعات للبالغ)', [['Each arm', '9%'], ['Each leg', '18%'], ['Front of the trunk', '18% (whole front)'], ['Perineum', '1%']]],
+ [1, 'Match the rhythm to its feature', 'وصّل نظم القلب بصفته', [['Atrial fibrillation', 'Irregularly irregular, no P waves'], ['Atrial flutter', 'Sawtooth flutter waves'], ['Ventricular fibrillation', 'Chaotic, no QRS: defibrillate'], ['Asystole', 'Flat line: CPR + epinephrine']]],
+ [1, 'Match the electrolyte to its ECG change', 'وصّل الإلكترولايت بتغيّره في تخطيط القلب', [['Hyperkalemia', 'Peaked T waves'], ['Hypokalemia', 'U waves'], ['Hypercalcemia', 'Short QT'], ['Hypocalcemia', 'Prolonged QT']]],
+ [3, 'Match the leadership style', 'وصّل نمط القيادة', [['Autocratic', 'Leader decides alone'], ['Democratic', 'Team shares in decisions'], ['Laissez-faire', 'Little or no direction'], ['Transformational', 'Inspires staff toward a vision']]],
+ [3, 'Match the triage color', 'وصّل لون الفرز (Triage)', [['Red', 'Immediate, life-threatening'], ['Yellow', 'Delayed, serious but stable'], ['Green', 'Minor, walking wounded'], ['Black', 'Deceased or expectant']]],
+ [3, 'Match the ethical principle', 'وصّل المبدأ الأخلاقي بمعناه', [['Autonomy', "Respect the patient's right to decide"], ['Beneficence', 'Do good'], ['Non-maleficence', 'Do no harm'], ['Justice', 'Fair, equal treatment']]],
+ [3, 'Match the legal term', 'وصّل المصطلح القانوني بمعناه', [['Assault', 'Threat of harm'], ['Battery', 'Touching without consent'], ['Negligence', 'Not doing what a reasonable person would'], ['Malpractice', 'Negligence by a licensed professional']]],
+ [3, 'Match the research term', 'وصّل مصطلح البحث بمعناه', [['Quantitative research', 'Numbers and statistics'], ['Qualitative research', 'Experiences and meanings'], ['Independent variable', 'The cause that is changed'], ['Dependent variable', 'The outcome that is measured']]],
+ [3, 'Match the safety term', 'وصّل مصطلح السلامة بمعناه', [['Sentinel event', 'Unexpected death or serious injury'], ['Near miss', 'Error caught before reaching the patient'], ['Root cause analysis', 'Finding why an event happened'], ['Incident report', 'Quality tool, not part of the chart']]],
+ [0, "Match Maslow's level", 'وصّل مستوى هرم ماسلو', [['Physiological', 'Airway, food, water'], ['Safety', 'Protection from harm'], ['Love & belonging', 'Relationships'], ['Self-actualization', 'Reaching full potential']]],
+ [1, 'Match the statement to the stage of grief', 'وصّل الكلام بمرحلة الحزن', [['"This can\'t be happening."', 'Denial'], ['"Why me? It\'s not fair!"', 'Anger'], ['"If I get better, I promise I\'ll…"', 'Bargaining'], ['"I\'m ready for what comes."', 'Acceptance']]],
+ [1, 'Match the example to the defense mechanism', 'وصّل المثال بالحيلة الدفاعية', [['Blaming others for your own mistake', 'Projection'], ['Refusing to accept a diagnosis', 'Denial'], ['Yelling at family after a fight with the boss', 'Displacement'], ['A child bedwetting after a new baby arrives', 'Regression']]],
+ [1, 'Match the psychiatric drug to its use', 'وصّل الدواء النفسي باستخدامه', [['Lithium', 'Mood stabilizer (bipolar)'], ['Haloperidol', 'Antipsychotic'], ['Fluoxetine', 'SSRI antidepressant'], ['Lorazepam', 'Benzodiazepine for anxiety']]],
+ [1, 'Match the breath sound', 'وصّل صوت التنفس بسببه', [['Wheezing', 'Narrowed airways'], ['Crackles', 'Fluid in the alveoli'], ['Stridor', 'Upper airway obstruction'], ['Pleural friction rub', 'Inflamed pleura']]],
+ [0, 'Match the pressure injury stage', 'وصّل مرحلة قرحة الفراش', [['Stage 1', 'Non-blanchable redness, intact skin'], ['Stage 2', 'Partial-thickness skin loss'], ['Stage 3', 'Full thickness, fat visible'], ['Stage 4', 'Bone, tendon or muscle exposed']]],
+ [1, 'Match the type of shock to its cause', 'وصّل نوع الصدمة بسببها', [['Hypovolemic', 'Blood or fluid loss'], ['Cardiogenic', 'Heart pump failure'], ['Septic', 'Severe infection'], ['Anaphylactic', 'Severe allergic reaction']]],
+ [0, 'Match the IM site', 'وصّل موقع الإبرة العضلية', [['Ventrogluteal', 'Preferred site for most adults'], ['Vastus lateralis', 'Preferred site for infants'], ['Deltoid', 'Small volumes like vaccines'], ['Dorsogluteal', 'Avoided: sciatic nerve risk']]],
+ [0, 'Match the condition to the diet', 'وصّل الحالة بالنظام الغذائي', [['Celiac disease', 'Gluten-free'], ['Heart failure', 'Low sodium'], ['Phenylketonuria (PKU)', 'Low phenylalanine'], ['Chronic kidney disease', 'Low potassium & phosphorus']]],
+ [1, 'Match the chest tube finding', 'وصّل ملاحظة أنبوب الصدر بمعناها', [['Tidaling in the water seal', 'Normal'], ['Continuous bubbling in the water seal', 'Air leak'], ['Tube disconnected', 'Put the end in sterile water'], ['Sudden heavy red drainage', 'Possible bleeding: notify'] ]],
+];
+function dailyMatch(d) {   // نفس سؤالين التوصيل لكل الناس في نفس اليوم
+  const h = hashStr('match' + d), a = h % MATCH.length; let b = (h >>> 10) % MATCH.length; if (b === a) b = (b + 1) % MATCH.length;
+  return [a, b].map((k, n) => { const [s, t, ta, pairs] = MATCH[k], ord = pairs.map((_, i) => i); let r = hashStr('ord' + d + 'm' + k) || 1;
+    for (let i = ord.length - 1; i > 0; i--) { r = Math.imul(r ^ (r >>> 15), 2246822519) >>> 0; r = (r ^ (r >>> 13)) >>> 0; const j = r % (i + 1); [ord[i], ord[j]] = [ord[j], ord[i]]; }
+    if (ord.every((v, i) => v === i)) ord.push(ord.shift());
+    return { type: 'match', id: 'm' + k, s, q: t, qa: ta, pairs, ord, a: 1 }; });
+}
+const MC = ['#0ea5e9', '#f59e0b', '#a855f7', '#ec4899'];
+function matchHTML(z, q, ans) {
+  const m = z.mt || (z.mt = { sel: null, link: {} }), L = 'ABCD', inv = {};
+  Object.entries(m.link).forEach(([l, r]) => inv[r] = +l);
+  const ok = i => m.link[i] === i;
+  const left = q.pairs.map((p, i) => { const c = m.link[i] !== undefined ? MC[i] : null, sel = m.sel === i;
+    return `<button class="gopt" data-ml="${i}" ${ans ? 'disabled' : ''} style="min-height:56px;${sel ? 'border-color:#0f766e;background:#ccfbf1;color:#134e4a;' : ''}${c ? `border-color:${c};` : ''}${ans ? (ok(i) ? 'background:#dcfce7;color:#14532d;' : 'background:#fee2e2;color:#7f1d1d;') : ''}"><span class="lt" style="${c ? `background:${c};color:#fff` : ''}">${i + 1}</span><span style="flex:1">${esc(p[0])}</span>${c ? `<b>→ ${L[q.ord.indexOf(m.link[i])]}</b>` : ''}</button>`; }).join('');
+  const right = q.ord.map((pi, j) => { const by = inv[pi], c = by !== undefined ? MC[by] : null;
+    return `<button class="gopt" data-mr="${pi}" ${ans ? 'disabled' : ''} style="min-height:56px;${c ? `border-color:${c};` : ''}"><span class="lt" style="${c ? `background:${c};color:#fff` : ''}">${L[j]}</span><span style="flex:1">${esc(q.pairs[pi][1])}</span>${c ? `<b>${by + 1}</b>` : ''}</button>`; }).join('');
+  const n = Object.keys(m.link).length;
+  return `<p class="ar sub" style="margin:0;text-align:right">🔗 ${F() ? 'اضغطي' : 'اضغط'} على رقم، وبعدين على الحرف اللي يناسبه</p>
+  <div style="display:grid;gap:8px;direction:ltr">${left}</div>
+  <div style="text-align:center;font-weight:800;opacity:.6">⬇️</div>
+  <div style="display:grid;gap:8px;direction:ltr">${right}</div>
+  ${ans ? '' : `<button class="btn" id="mchk" style="background:#0f766e" ${n < q.pairs.length ? 'disabled' : ''}>Check ✓ <span class="ar">(${n < q.pairs.length ? `وصّلت ${n} من ${q.pairs.length}` : 'تأكد'})</span></button>`}`;
+}
+function matchAnswerHTML(q) {
+  return q.pairs.map((p, i) => `${i + 1}. ${esc(p[0])} → <b>${esc(p[1])}</b>`).join('<br>');
+}
+function bindMatch(z, q) {
+  const m = z.mt;
+  app.querySelectorAll('[data-ml]').forEach(b => b.onclick = () => { const i = +b.dataset.ml; if (m.link[i] !== undefined) { delete m.link[i]; m.sel = i; } else m.sel = m.sel === i ? null : i; sfx('beep'); gameView(); });
+  app.querySelectorAll('[data-mr]').forEach(b => b.onclick = () => { const r = +b.dataset.mr;
+    if (m.sel === null) { const by = Object.keys(m.link).find(l => m.link[l] === r); if (by !== undefined) { delete m.link[by]; gameView(); } else toast(F() ? 'اختاري رقم من فوق أول ☝️' : 'اختر رقم من فوق أول ☝️'); return; }
+    Object.keys(m.link).forEach(l => { if (m.link[l] === r) delete m.link[l]; }); m.link[m.sel] = r; m.sel = null; sfx('beep'); gameView(); });
+  const c = document.getElementById('mchk'); if (c) c.onclick = () => {
+    const good = q.pairs.every((_, i) => m.link[i] === i); z.picked = good ? 1 : 0;
+    z.res.push({ s: q.s, ok: good });
+    if (good) sfx('ok'); else { sfx('no'); z.hearts--; if (!z.hearts) setTimeout(codeBlue, 350); }
+    gameView(); document.getElementById('nx')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  };
+}
 const dcState = () => P().dc || {};
+function dcRemindHTML() {   // تذكير فوق للي ما لعب تحدي اليوم
+  const pr = P(); if (!pr.lvl) return '';
+  const dc = dcState(), tries = dc.d === gday() ? dc.k || 1 : 0; if (tries >= maxTries()) return '';
+  const st = dc.n && dc.d === gday(-1) ? dc.n : 0, f = F();
+  return `<button class="row" id="dcrem" style="background:#fff7ed;border:2px dashed #fb923c;color:#7c2d12"><span class="e">🔥</span><span style="flex:1"><b class="ar" style="text-align:right">تحدي اليوم ينتظرك: 5 حالات بس 🚑</b><span class="ar" style="color:#9a3412">${st ? `عندك ستريك ${st === 1 ? 'يوم' : st === 2 ? 'يومين' : st + ' أيام'}، لا ${f ? 'تقطعينه' : 'تقطعه'}! 💪` : `${f ? 'ابدئي' : 'ابدأ'} الستريك اليوم، دقيقتين وتخلص`}</span></span>›</button>`;
+}
 const TESTER = '22f517f0-9ea8-4dca-86df-e4fb116d4a62';   // حساب المطوّر للتجربة: 3 محاولات باليوم
 const maxTries = () => uid === TESTER ? 3 : 1;
 function gameCardHTML() {
@@ -776,11 +874,11 @@ function gameCardHTML() {
   if (done) { const left = Math.max(1, 24 - +new Date().toLocaleString('en-US', { timeZone: 'Asia/Riyadh', hour: 'numeric', hourCycle: 'h23' }));
     const hrs = left === 1 ? 'ساعة' : left === 2 ? 'ساعتين' : left <= 10 ? left + ' ساعات' : left + ' ساعة';
     return `<button class="row" id="gdone" style="background:#334155;color:#e2e8f0;opacity:.92"><span class="e" style="filter:grayscale(.4)">✅</span><span style="flex:1"><b>Daily Challenge done · ${dc.sc}/${dc.of} ${st > 1 ? '🔥' + st : ''}</b><span class="ar" style="color:#cbd5e1">(${F() ? 'خلّصتي' : 'خلّصت'} تحدي اليوم 👏 المرضى الجدد يوصلون بعد ${hrs} تقريبًا · ${F() ? 'اضغطي وشوفي' : 'اضغط وشوف'} ترتيبك)</span></span><span style="font-size:13px;font-weight:800">🏆</span></button>`; }
-  return `<button class="row" id="gcard" data-m="daily" style="background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff"><span class="e">🚑</span><span style="flex:1"><b>Daily Challenge · 3 patients ${st ? '🔥' + st : ''}</b><span class="ar" style="color:#ccfbf1">(تحدي اليوم: 3 حالات جديدة كل يوم، ${st ? 'لا تقطع الستريك!' : 'ابدأ الستريك'}${tries ? ` · 🧪 محاولة ${tries + 1} من ${maxTries()} للتجربة` : ''})</span></span>›</button>`;
+  return `<button class="row" id="gcard" data-m="daily" style="background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff"><span class="e">🚑</span><span style="flex:1"><b>Daily Challenge · 5 patients ${st ? '🔥' + st : ''}</b><span class="ar" style="color:#ccfbf1">(تحدي اليوم: 5 حالات جديدة كل يوم، ${st ? 'لا تقطع الستريك!' : 'ابدأ الستريك'}${tries ? ` · 🧪 محاولة ${tries + 1} من ${maxTries()} للتجربة` : ''})</span></span>›</button>`;
 }
 async function startGame(m) {
   if (!P().mute) sfx('beep');   // أول ضغطة تفتح الصوت في الجوال
-  const qs = await busy(m === 'lvl' ? getFile('game', META.game).then(g => shuffle(LVL_MIX.flatMap((n, s) => shuffle(g.filter(q => q.s === s)).slice(0, n)))) : dailyQs(gday()), () => startGame(m));
+  const qs = await busy(m === 'lvl' ? getFile('game', META.game).then(g => shuffle(LVL_MIX.flatMap((n, s) => shuffle(g.filter(q => q.s === s)).slice(0, n)))) : dailyQs(gday()).then(a => { const mm = dailyMatch(gday()); return [a[0], a[1], mm[0], a[2], mm[1]].filter(Boolean); }), () => startGame(m));
   if (!qs || !qs.length) return;
   game = { m, qs, i: 0, hearts: 3, res: [], picked: null, ar: false, mood: 2, t0: Date.now() };
   go('game');
@@ -846,13 +944,14 @@ function gameView() {
     <span class="case">🩺 ${z.m === 'lvl' ? 'Case' : 'Today\'s case'} ${z.i + 1} · ${S.en}</span>
     <div class="stem">${esc(q.q)}</div>
     ${q.qa ? `<button class="link" id="tr" style="align-self:flex-start;font-size:13px">${z.ar ? 'Hide Arabic' : 'عربي'}</button>${z.ar ? `<div class="ar sub" style="text-align:right">(${esc(q.qa)})</div>` : ''}` : ''}
-    ${q.o.map((o, k) => `<button class="gopt${ans ? (k === q.a ? ' ok' : k === z.picked ? ' no' : '') : ''}" data-k="${k}" ${ans ? 'disabled' : ''}><span class="lt">${L[k]}</span><span style="flex:1">${esc(o)}</span>${ans && k === q.a ? ' ✓' : ans && k === z.picked ? ' ✗' : ''}</button>`).join('')}
-    ${ans ? `<div class="gx"><b>${ok ? '✅ ' + (f ? 'أحسنتِ! المريض تحسّن' : 'أحسنت! المريض تحسّن') : '🚨 ' + 'المريض تعب شوي، الإجابة الصح ' + L[q.a]}</b><br>${esc(q.x)}${q.xa ? `<br><span class="ar sub" style="display:block;text-align:right">(${esc(q.xa)})</span>` : ''}</div>
+    ${q.type === 'match' ? matchHTML(z, q, ans) : q.o.map((o, k) => `<button class="gopt${ans ? (k === q.a ? ' ok' : k === z.picked ? ' no' : '') : ''}" data-k="${k}" ${ans ? 'disabled' : ''}><span class="lt">${L[k]}</span><span style="flex:1">${esc(o)}</span>${ans && k === q.a ? ' ✓' : ans && k === z.picked ? ' ✗' : ''}</button>`).join('')}
+    ${ans ? `<div class="gx"><b>${ok ? '✅ ' + (f ? 'أحسنتِ! المريض تحسّن' : 'أحسنت! المريض تحسّن') : '🚨 ' + 'المريض تعب شوي، ' + (q.type === 'match' ? 'التوصيل الصح:' : 'الإجابة الصح ' + L[q.a])}</b><br>${q.type === 'match' ? matchAnswerHTML(q) : esc(q.x)}${q.xa ? `<br><span class="ar sub" style="display:block;text-align:right">(${esc(q.xa)})</span>` : ''}</div>
     <button class="btn" id="nx" style="background:#0f766e">${z.hearts === 0 ? '🚨 Code Blue · See result' : z.i + 1 < total ? 'Next patient ›' : 'See my result 🏁'}</button>` : ''}
   </div>`;
   document.getElementById('bk').onclick = () => { if (z.res.length && !confirm('Leave the game? (تبي تطلع من اللعبة؟)')) return; game = null; go('home'); };
   document.getElementById('mute').onclick = () => { P().mute = !P().mute; saveUser(true); if (!P().mute) sfx('beep'); gameView(); };
   const tr = document.getElementById('tr'); if (tr) tr.onclick = () => { z.ar = !z.ar; gameView(); };
+  if (q.type === 'match') bindMatch(z, q);
   app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
     z.picked = +b.dataset.k; const good = z.picked === q.a;
     z.res.push({ s: q.s, ok: good });
@@ -862,7 +961,7 @@ function gameView() {
   const nx = document.getElementById('nx'); if (nx) nx.onclick = () => {
     z.mood = Math.max(0, Math.min(4, z.mood + (z.picked === q.a ? 1 : -1)));
     if (z.hearts === 0 || z.i + 1 >= total) return finishGame();
-    z.i++; z.picked = null; z.ar = false; sfx('beep'); gameView(); scrollTo(0, 0);
+    z.i++; z.picked = null; z.mt = null; z.ar = false; sfx('beep'); gameView(); scrollTo(0, 0);
   };
 }
 function finishGame() {
@@ -938,7 +1037,7 @@ function dailyIntro() {
   const pr = P(), lb = pr.lb || { mode: 'name' }, f = F(), nmv = esc(nm());
   const opt = (m, e, en, ar) => `<button class="gopt" data-lb="${m}" aria-pressed="${lb.mode === m}" style="${lb.mode === m ? 'border-color:#0f766e;background:#ccfbf1;color:#134e4a' : ''}">${e} <b>${en}</b> <span class="ar sub">${ar}</span></button>`;
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
-  <div class="hero" style="background:linear-gradient(135deg,#0f766e,#14b8a6)"><span style="font-size:30px">🚑</span><b>Daily Challenge</b><span class="ar" style="font-size:13px;text-align:left">(3 حالات جديدة اليوم، نفسها لكل الناس. الأكثر صح والأسرع يطلع في أوائل اليوم 🏆)</span></div>
+  <div class="hero" style="background:linear-gradient(135deg,#0f766e,#14b8a6)"><span style="font-size:30px">🚑</span><b>Daily Challenge</b><span class="ar" style="font-size:13px;text-align:left">(5 حالات جديدة اليوم، منها سؤالين توصيل 🔗، نفسها لكل الناس. الأكثر صح والأسرع يطلع في أوائل اليوم 🏆)</span></div>
   <h2>Your name on the board <span class="ar sub">(اسمك في لوحة الأوائل)</span></h2>
   <div class="list">
     ${opt('name', '👤', 'Show my name', `(${nmv})`)}
