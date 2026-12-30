@@ -476,5 +476,11 @@
  },
  "20275": {
   "x": "MMR is given at 12 months. BCG is given at 6 months, and the hepatitis B doses are finished by 6 months."
+ },
+ "21255": {
+  "a": 1,
+  "w": "المصادر مختلفة في هالسؤال: بعضها يعتبرها Telemedicine أو Telehealth، والأقرب لنص السؤال Telecommunication لأن الممرضة استقبلت معلومات بس بدون خدمة علاجية.",
+  "x": "The nurse only receives information sent electronically from far away, which is the plain definition of telecommunication. Telemedicine means a provider delivering clinical care (diagnosis, treatment) at a distance, and telehealth is the broad umbrella for remote health services. Some question banks accept telemedicine here, so sources differ.",
+  "xa": "الممرضة بس استقبلت معلومات إلكترونيًا من مكان بعيد = Telecommunication. أما Telemedicine فهو تقديم خدمة طبية عن بُعد مثل التشخيص."
  }
 }
