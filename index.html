@@ -1257,11 +1257,13 @@ function quizView() {
   <button class="trb ar" id="trb" aria-pressed="${!!(z.tr || {})[z.i]}">${(z.tr || {})[z.i] ? 'إخفاء الترجمة' : '🌐 ترجم السؤال'}</button>
   <div class="opts">${opts}</div>
   ${shown ? `<div class="why"><b>${picked === q.a ? '✓ Correct! <span class="ar">(إجابة صحيحة)</span>' : `✗ The answer is ${'ABCD'[q.a]} <span class="ar">(هذي الإجابة الصحيحة)</span>`}</b>${q.w ? `<span class="ar" style="font-size:13px;background:#fef3c7;color:#92400e;border-radius:8px;padding:4px 8px">⚠️ ${typeof q.w === 'string' ? esc(q.w) : 'هذه الإجابة الأقرب للصحة لاختلاف المصادر'}</span>` : ''}${q.x ? `<span>${esc(q.x)}</span>` : ''}${q.xa ? `<span class="ar" style="font-size:14px">${esc(q.xa)}</span>` : (q.x ? '' : '<span class="ar" style="font-size:14px;text-align:left">(الشرح قيد الإضافة)</span>')}${q.t ? `<span style="font-size:13px;opacity:.85;margin-top:4px">📖 Topic: <b style="display:inline">${esc(q.t)}</b> <span class="ar">(${'ابحث عنه في كتابك للمزيد'})</span></span>` : ''}</div>` : ''}
+  ${shown ? rptHTML(q) : ''}
   ${shown && (z.i + 1) % 10 === 0 ? ((z.i + 1) % 20 === 0 ? ayahHTML(z.i + dayNum()) : motiveHTML(z.i + dayNum())) : ''}
   <div class="nav"><button class="ghost" id="pv" ${z.i && !(z.full && z.i === 100) ? '' : 'disabled'}>‹ Back</button><button class="btn" id="nx" style="background:${S.c}">${last ? 'Finish ✓' : 'Next ›'}</button></div>`;
   document.getElementById('bk').onclick = () => { if (z.sim && !confirm('Leave the simulation? Your answers will be lost. (تبي تطلع؟ إجاباتك بتروح)')) return; go(z.back ? z.back.name : z.kind === 'test' ? 'unit' : 'home', z.back || (z.kind === 'test' ? { k: String(z.s) } : {})); };
   app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { if (!z.sim && z.ans[z.i] !== undefined) return; z.ans[z.i] = +b.dataset.k; if (!z.sim) misNote(z, q, z.ans[z.i]); keepProg(); render(); });
   document.getElementById('trb').onclick = () => { z.tr = z.tr || {}; z.tr[z.i] = !z.tr[z.i]; render(); };
+  bindRpt(q);
   document.getElementById('pv').onclick = () => { z.i--; keepProg(); render(); };
   document.getElementById('nx').onclick = () => {
     if (!last) { z.i++; keepProg(); render(); scrollTo(0, 0); return; }
@@ -1269,6 +1271,33 @@ function quizView() {
     finish();
   };
   if (z.end) { const tick = () => { const left = Math.max(0, z.end - Date.now()), el = document.getElementById('tm'); if (el) el.textContent = '⏱ ' + Math.floor(left / 60000) + ':' + String(Math.floor(left / 1000) % 60).padStart(2, '0'); if (!left) { if (z.full && z.part === 1) toBreak(); else finish(); } }; tick(); timerId = setInterval(tick, 1000); }
+}
+
+/* ---------- بلاغ عن سؤال ---------- */
+const RPT = [['answer', '❌ الإجابة غلط'], ['translation', '🌐 خطأ في الترجمة'], ['question', '✍️ خطأ في السؤال أو الخيارات'], ['rationale', '💬 الشرح مو واضح أو غلط']];
+const rptDone = new Set();
+function rptHTML(q) {
+  if (rptDone.has(q.id)) return '<p class="sub ar" style="text-align:center;margin:0">✓ وصلنا بلاغك عن هالسؤال، شكرًا لك 💜</p>';
+  return `<div style="text-align:center"><button class="link ar" id="rpt" style="font-size:13px;opacity:.8">🚩 بلّغ عن السؤال</button></div>
+  <div id="rptbox" hidden class="why ar" style="gap:8px">
+    <b>وش المشكلة في السؤال؟</b>
+    ${RPT.map(([k, t]) => `<label style="display:flex;gap:8px;align-items:center;font-size:15px"><input type="radio" name="rk" value="${k}"> ${t}</label>`).join('')}
+    <textarea class="sugg" id="rpn" maxlength="500" dir="auto" style="min-height:70px" placeholder="ملاحظة (اختياري)، مثل: الإجابة الصحيحة D لأن…"></textarea>
+    <button class="btn" id="rps" style="background:#b91c1c">أرسل البلاغ</button>
+  </div>`;
+}
+function bindRpt(q) {
+  const b = document.getElementById('rpt'), box = document.getElementById('rptbox'); if (!b || !box) return;
+  b.onclick = () => { box.hidden = !box.hidden; if (!box.hidden) box.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
+  document.getElementById('rps').onclick = async () => {
+    const k = (box.querySelector('input[name=rk]:checked') || {}).value, s = document.getElementById('rps');
+    if (!k) return toast('اختر نوع المشكلة أول ☝️');
+    s.disabled = true;
+    const note = document.getElementById('rpn').value.trim() || null;
+    const { error } = await db.from('question_reports').insert({ username: U.username, qid: q.id, kind: k, note });
+    if (error && error.code !== '23505') { s.disabled = false; return toast('⚠️ ما انرسل، تأكد من الإنترنت'); }
+    rptDone.add(q.id); toast(error ? 'بلّغت عن هالسؤال قبل ✓' : 'وصلنا بلاغك، شكرًا لك! 💜'); render();
+  };
 }
 
 /* ---------- simulation screen: التنقل حر داخل القسم، وما يرجع له بعد ما ينهيه ---------- */
