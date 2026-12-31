@@ -482,5 +482,15 @@
   "w": "المصادر مختلفة في هالسؤال: بعضها يعتبرها Telemedicine أو Telehealth، والأقرب لنص السؤال Telecommunication لأن الممرضة استقبلت معلومات بس بدون خدمة علاجية.",
   "x": "The nurse only receives information sent electronically from far away, which is the plain definition of telecommunication. Telemedicine means a provider delivering clinical care (diagnosis, treatment) at a distance, and telehealth is the broad umbrella for remote health services. Some question banks accept telemedicine here, so sources differ.",
   "xa": "الممرضة بس استقبلت معلومات إلكترونيًا من مكان بعيد = Telecommunication. أما Telemedicine فهو تقديم خدمة طبية عن بُعد مثل التشخيص."
+ },
+ "6789": {
+  "q": "A 55-year-old male opens his eyes when you speak to him, when you ask him about the date he says “blue”, and withdraws his legs to pain. The GCS score is:",
+  "a": 0,
+  "x": "Eyes open to voice (E3), inappropriate words such as \"blue\" (V3) and withdrawal from pain (M4) give GCS 3+3+4 = 10. Eyes open spontaneously would be E4.",
+  "xa": "يفتح عيونه لما تكلمه = 3، كلام غير مناسب مثل blue = 3، يسحب رجله من الألم = 4، المجموع 10. لو كانت عيونه مفتوحة لحالها تصير 4."
+ },
+ "6801": {
+  "x": "Early after a burn, fluid shifts out of the vessels cause hemoconcentration. The classic answer is hematocrit, which is not among the choices; hemoglobin rises with it, so hemoglobin/hematocrit is monitored first to guide fluid resuscitation.",
+  "xa": "بعد الحرق تطلع السوائل من الأوعية ويصير الدم مركّز. الإجابة المعروفة في المراجع Hematocrit، وما هي من الخيارات، والهيموجلوبين يرتفع معه، عشان كذا نراقبه أول."
  }
 }
