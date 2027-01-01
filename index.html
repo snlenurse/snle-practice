@@ -1394,7 +1394,7 @@ function quizView() {
   <div class="qbox">
   <div class="qtext">${esc(q.q)}</div>
   ${(z.tr || {})[z.i] ? `<div class="ar tr">(${q.qa ? esc(q.qa) : 'الترجمة العربية لهذا السؤال قيد الإضافة'})</div>` : ''}
-  <div class="qrow"><button class="trb ar" id="trb" aria-pressed="${!!(z.tr || {})[z.i]}">${(z.tr || {})[z.i] ? 'إخفاء الترجمة' : 'ترجم السؤال 🌐'}</button>${XON() && q.ex && q.ex.kw ? `<button class="trb ar" id="qxb" style="border-color:#f472b6;color:#fbcfe8">${F() ? 'اشرحي' : 'اشرح'} السؤال 💡</button>` : ''}</div>
+  <div class="qrow"><button class="trb ar" id="trb" aria-pressed="${!!(z.tr || {})[z.i]}">${(z.tr || {})[z.i] ? 'إخفاء الترجمة' : 'ترجم السؤال 🌐'}</button>${XASK(q) ? `<button class="trb ar" id="qxb" style="border-color:#f472b6;color:#fbcfe8">${F() ? 'اشرحي' : 'اشرح'} السؤال 💡</button>` : ''}</div>
   <div id="xq"></div>
   <div class="opts">${opts}</div>
   ${shown && XON() ? `<div id="xp" style="display:flex;flex-direction:column;gap:10px"><button class="xbtn ar" id="xpl">${F() ? 'اشرحي' : 'اشرح'} لي الإجابة 🎥</button></div>` : ''}
@@ -1424,6 +1424,8 @@ let xTimer = null;
 const XLIVE = false;
 const XTEST = ['mostly','jarjarbinks','rnsam7','roro1234567','kiwinewme','hadeel','1theonetheonly','tolayan','samar469','yuni','zalmaani','njood_123456'];
 const XON = () => XLIVE || (typeof U !== 'undefined' && U && XTEST.includes(U.username));
+// زر «اشرح السؤال»: حسابات التجربة تشوفه بكل الأسئلة، والباقين بعد النشر يشوفونه بس على الشرح المكتوب سؤال سؤال (ex.h)
+const XASK = q => !!(q.ex && q.ex.kw) && (XLIVE ? !!q.ex.h || (typeof U !== 'undefined' && U && XTEST.includes(U.username)) : XON());
 function xSteps(q, mode) {
   const ex = q.ex || {}, st = [], L = 'ABCD', W = k => (ex.why || {})[q._p ? q._p[k] : k];   // الخيارات مخلوطة، فنرجع لترتيبها الأصلي
   if (mode === 'q') {   // شرح السؤال نفسه بس، بدون ما نكشف الإجابة
