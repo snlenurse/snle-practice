@@ -114,6 +114,8 @@ h2{margin:4px 0 0;font-size:18px;font-weight:800}
 .gsm{display:flex;gap:8px;align-items:center;justify-content:flex-start}.gsm button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700}.gsm button[aria-pressed=true]{background:#0f766e;border-color:#0f766e;color:#fff}
 .rchips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.rchips button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 10px;font-size:13px;font-weight:700}.rchips button.on{background:#b91c1c;border-color:#b91c1c;color:#fff}
 .xcap{background:rgba(0,0,0,.28);border-radius:14px;padding:12px;font-size:16px;line-height:1.6;direction:rtl;text-align:right;min-height:60px}.xcap b{color:#fde68a}
+.qbox .qtext .kw.hue{background:var(--h);color:#1f2937;box-shadow:0 0 0 2px var(--h)}
+.xrow{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-bottom:8px}.xrow bdi{background:var(--h);color:#1f2937;border-radius:8px;padding:1px 8px;font-weight:800;font-size:15px;max-width:100%;overflow-wrap:anywhere}.xstory p{margin:0 0 10px;line-height:1.9}.xstory .hue{background:var(--h);color:#1f2937;border-radius:6px;padding:0 5px;font-weight:700}.xthink{border-top:1px solid rgba(255,255,255,.25);padding-top:10px;line-height:1.9;font-weight:700}
 .xnote{display:block;direction:rtl;text-align:right;margin-top:8px;background:#f472b6;color:#fff;border-radius:10px;padding:6px 10px;font-size:14px;font-weight:800}
 .xtip{background:#f472b6;color:#fff;border-radius:14px;padding:12px;font-size:15px;line-height:1.6;direction:rtl;text-align:right}
 .xbar{height:5px;background:rgba(255,255,255,.2);border-radius:5px;overflow:hidden}.xbar i{display:block;height:100%;background:#fde68a;width:0;transition:width .4s}
@@ -1438,6 +1440,29 @@ function xSteps(q, mode) {
   if (ex.tip) st.push({ tip: ex.tip });
   return st;
 }
+// شرح السؤال: الهايلايت يمر على كل الكلمات بسرعة، وبعدها يطلع الشرح كامل في نص واحد وكل كلمة بنفس لونها
+const XHUE = ['#fde68a', '#fbcfe8', '#a7f3d0', '#bfdbfe', '#fed7aa', '#ddd6fe'];
+function xAsk(q) {
+  const box = document.getElementById('xq'); if (!box) return;
+  const ex = q.ex || {}, kws = ex.kw || [], hue = i => XHUE[i % XHUE.length];
+  const spans = [...document.querySelectorAll('.qbox .qtext .kw')];
+  box.innerHTML = '<div class="xcap" id="xcap">🔍 نشوف الكلمات المهمة…</div>';
+  let n = 0;
+  // ex.s = [تذكير بالمرض أو الدواء، القصة، المطلوب، سؤال يخليه يفكر]، و {0 كلمة} تتلون بلون الكلمة رقم 0 في kw
+  const paint = t => esc(t).replace(/\{(\d) ([^}]+)\}/g, (_, i, w) => `<bdi class="hue" style="--h:${hue(+i)}">${w}</bdi>`);
+  const full = () => {
+    if (!box.isConnected) return;
+    if (ex.s) { box.innerHTML = `<div class="xcap xstory" id="xcap">${['تذكير', 'السؤال', 'المطلوب'].map((l, i) => ex.s[i] ? `<p><b>${l}:</b> ${paint(ex.s[i])}</p>` : '').join('')}${ex.s[3] ? `<div class="xthink">🤔 ${F() ? 'فكري' : 'فكّر'}: ${paint(ex.s[3])}</div>` : ''}</div>`; box.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); return; }
+    box.innerHTML = `<div class="xcap" id="xcap">${spans.map(s => +s.dataset.kw).map(i => `<div class="xrow" style="--h:${hue(i)}"><bdi dir="ltr">${esc(kws[i][0])}</bdi><span>${esc(kws[i][1])}</span></div>`).join('')}</div>`;   // key يكشف الإجابة، فما نعرضه قبل ما يجاوب
+    box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  };
+  const next = () => {
+    if (!box.isConnected) return;
+    if (n >= spans.length) return full();
+    const s = spans[n++]; s.style.setProperty('--h', hue(+s.dataset.kw)); s.classList.add('hue'); xTimer = setTimeout(next, 500);
+  };
+  xTimer = setTimeout(next, 200);
+}
 function xPlay(q, mode) {
   mode = mode || 'a';
   const box = document.getElementById(mode === 'q' ? 'xq' : 'xp'); if (!box) return;
@@ -1447,6 +1472,7 @@ function xPlay(q, mode) {
   const qt = document.querySelector('.qbox .qtext');
   let h = esc(q.q); (q.ex && q.ex.kw || []).forEach((k, i) => { const t = esc(k[0]), j = h.toLowerCase().indexOf(t.toLowerCase()); if (j >= 0) h = h.slice(0, j) + `<span class="kw" data-kw="${i}">${h.slice(j, j + t.length)}</span>` + h.slice(j + t.length); });
   qt.innerHTML = h + '<div id="xnt"></div>';
+  if (mode === 'q') return xAsk(q);
   const opts = [...document.querySelectorAll('.qbox .opt')];
   if (mode === 'a') opts.forEach(o => { o.classList.remove('ok', 'no', 'hl', 'xo', 'xok'); o.querySelectorAll('.xw').forEach(e => e.remove()); [...o.childNodes].forEach(n => { if (n.nodeType === 3 && /[✓✗]/.test(n.textContent)) n.remove(); }); });
   const steps = xSteps(q, mode); let i = 0, playing = true;
@@ -1467,7 +1493,8 @@ function xPlay(q, mode) {
     document.getElementById('xbar').style.width = (i / steps.length * 100) + '%';
     if (i >= steps.length) { playing = false; const p = document.getElementById('xpp'); if (p) p.textContent = '▶️ تشغيل'; }
   };
-  const tick = () => { if (!playing || !box.isConnected) return; step(); if (i < steps.length) xTimer = setTimeout(tick, 2500); };
+  const hold = s => Math.min(7500, Math.max(3500, 2000 + 45 * String(s.cap || s.tip || '').replace(/<[^>]+>/g, '').length));   // النص الأطول يقعد أكثر
+  const tick = () => { if (!playing || !box.isConnected) return; step(); if (i < steps.length) xTimer = setTimeout(tick, hold(steps[i - 1])); };
   document.getElementById('xpp').onclick = () => { if (i >= steps.length) return xPlay(q, mode); playing = !playing; document.getElementById('xpp').textContent = playing ? '⏸ إيقاف' : '▶️ تشغيل'; if (playing) tick(); else clearTimeout(xTimer); };
   const pause = () => { playing = false; clearTimeout(xTimer); document.getElementById('xpp').textContent = '▶️ تشغيل'; };
   document.getElementById('xnx').onclick = () => { pause(); step(); };
@@ -1883,7 +1910,7 @@ function fbView() {
     if (!uid) return toast('سجّل دخول أول 🙏');
     if (!view.r) return toast(f ? 'اختاري عدد النجوم أول ⭐' : 'اختر عدد النجوم أول ⭐');
     const b = document.getElementById('fbs'); b.disabled = true;
-    const { error } = await db.from('feedback').insert({ username: U.username, topic: 'explain-v1', rating: view.r, note: document.getElementById('fbn').value.trim() || null });
+    const { error } = await db.from('feedback').insert({ username: U.username, topic: 'explain-v2', rating: view.r, note: document.getElementById('fbn').value.trim() || null });
     if (error && error.code !== '23505') { b.disabled = false; return toast('⚠️ ما انرسل، تأكد من الإنترنت'); }
     P().tried = 1; saveUser(true); if (U.notice && U.notice.url) { U.notice = null; db.from('progress').update({ notice: null }).eq('user_id', uid).then(() => {}, () => {}); }
     app.querySelector('.acard').innerHTML = `<b style="font-size:20px">شكرًا لك! رأيك بيفرق 💜</b><button class="btn" id="hm" style="background:#f472b6">رجوع للرئيسية</button>`;
