@@ -101,7 +101,10 @@ h2{margin:4px 0 0;font-size:18px;font-weight:800}
 .qbox .opt.xo{background:rgba(0,0,0,.18);color:#fff7ed;transform:scale(.97)}.qbox .opt.xo>span:not(.xw){opacity:.45;text-decoration:line-through;text-decoration-color:#f472b6;text-decoration-thickness:3px}
 .qbox .opt.xok{background:#22c55e;border-color:#bbf7d0;color:#fff;transform:scale(1.03);box-shadow:0 0 0 4px #bbf7d066}
 .qbox .xw{flex-basis:100%;direction:rtl;text-align:right;font-size:13px;font-weight:800;color:#fde68a}.qbox .opt.xok .xw{color:#fff}
-.xbtn{min-height:48px;border-radius:14px;border:0;background:#f472b6;color:#fff;font-weight:800;font-size:16px}
+.xbtn{align-self:center;min-height:48px;padding:0 26px;border-radius:999px;border:0;background:#f472b6;color:#fff;font-weight:800;font-size:16px;box-shadow:0 4px 14px #f472b655}
+.qrow{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.qbox .qrow .trb{align-self:auto}
+#rptbox[hidden]{display:none!important}
+.rchips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.rchips button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 10px;font-size:13px;font-weight:700}.rchips button.on{background:#b91c1c;border-color:#b91c1c;color:#fff}
 .xcap{background:rgba(0,0,0,.28);border-radius:14px;padding:12px;font-size:16px;line-height:1.6;direction:rtl;text-align:right;min-height:60px}.xcap b{color:#fde68a}
 .xnote{display:block;direction:rtl;text-align:right;margin-top:8px;background:#f472b6;color:#fff;border-radius:10px;padding:6px 10px;font-size:14px;font-weight:800}
 .xtip{background:#f472b6;color:#fff;border-radius:14px;padding:12px;font-size:15px;line-height:1.6;direction:rtl;text-align:right}
@@ -1378,9 +1381,10 @@ function quizView() {
   <div class="qbox">
   <div class="qtext">${esc(q.q)}</div>
   ${(z.tr || {})[z.i] ? `<div class="ar tr">(${q.qa ? esc(q.qa) : 'الترجمة العربية لهذا السؤال قيد الإضافة'})</div>` : ''}
-  <button class="trb ar" id="trb" aria-pressed="${!!(z.tr || {})[z.i]}">${(z.tr || {})[z.i] ? 'إخفاء الترجمة' : '🌐 ترجم السؤال'}</button>
+  <div class="qrow"><button class="trb ar" id="trb" aria-pressed="${!!(z.tr || {})[z.i]}">${(z.tr || {})[z.i] ? 'إخفاء الترجمة' : '🌐 ترجم السؤال'}</button>${q.ex && q.ex.kw ? `<button class="trb ar" id="qxb" style="border-color:#f472b6;color:#fbcfe8">💡 ${F() ? 'اشرحي' : 'اشرح'} السؤال</button>` : ''}</div>
+  <div id="xq"></div>
   <div class="opts">${opts}</div>
-  ${shown ? `<div id="xp"><button class="xbtn" id="xpl">🎥 ${F() ? 'اشرحي' : 'اشرح'} لي السؤال <span class="ar" style="font-size:13px">(شرح متحرك)</span></button></div>` : ''}
+  ${shown ? `<div id="xp" style="display:flex;flex-direction:column;gap:10px"><button class="xbtn ar" id="xpl">🎥 ${F() ? 'اشرحي' : 'اشرح'} لي الإجابة</button></div>` : ''}
   </div>
   ${shown ? `<div class="why"><b>${picked === q.a ? '✓ Correct! <span class="ar">(إجابة صحيحة)</span>' : `✗ The answer is ${'ABCD'[q.a]} <span class="ar">(هذي الإجابة الصحيحة)</span>`}</b>${q.w ? `<span class="ar" style="font-size:13px;background:#fef3c7;color:#92400e;border-radius:8px;padding:4px 8px">⚠️ ${typeof q.w === 'string' ? esc(q.w) : 'هذه الإجابة الأقرب للصحة لاختلاف المصادر'}</span>` : ''}${q.x ? `<span>${esc(q.x)}</span>` : ''}${q.xa ? `<span class="ar" style="font-size:14px">${esc(q.xa)}</span>` : (q.x ? '' : '<span class="ar" style="font-size:14px;text-align:left">(الشرح قيد الإضافة)</span>')}${q.t ? `<span style="font-size:13px;opacity:.85;margin-top:4px">📖 Topic: <b style="display:inline">${esc(q.t)}</b> <span class="ar">(${'ابحث عنه في كتابك للمزيد'})</span></span>` : ''}</div>` : ''}
   ${shown ? rptHTML(q) : ''}
@@ -1390,7 +1394,8 @@ function quizView() {
   app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { if (!z.sim && z.ans[z.i] !== undefined) return; z.ans[z.i] = +b.dataset.k; if (!z.sim) misNote(z, q, z.ans[z.i]); keepProg(); render(); });
   document.getElementById('trb').onclick = () => { z.tr = z.tr || {}; z.tr[z.i] = !z.tr[z.i]; render(); };
   bindRpt(q);
-  const xb = document.getElementById('xpl'); if (xb) xb.onclick = () => xPlay(q);
+  const xb = document.getElementById('xpl'); if (xb) xb.onclick = () => xPlay(q, 'a');
+  const qb = document.getElementById('qxb'); if (qb) qb.onclick = () => xPlay(q, 'q');
   document.getElementById('pv').onclick = () => { z.i--; keepProg(); render(); };
   document.getElementById('nx').onclick = () => {
     if (!last) { z.i++; keepProg(); render(); scrollTo(0, 0); return; }
@@ -1402,10 +1407,13 @@ function quizView() {
 
 /* ---------- الشرح المتحرك لأي سؤال ---------- */
 let xTimer = null;
-function xSteps(q) {
+function xSteps(q, mode) {
   const ex = q.ex || {}, st = [], L = 'ABCD', W = k => (ex.why || {})[q._p ? q._p[k] : k];   // الخيارات مخلوطة، فنرجع لترتيبها الأصلي
-  (ex.kw || []).forEach((k, i) => st.push({ kw: i, note: k[1], cap: `ننتبه للكلمة المهمة: <b>${esc(k[0])}</b> 🔍` }));
-  if (ex.key) st.push({ cap: esc(ex.key) });
+  if (mode === 'q') {   // شرح السؤال نفسه بس، بدون ما نكشف الإجابة
+    (ex.kw || []).forEach((k, i) => st.push({ kw: i, note: k[1], cap: `ننتبه للكلمة المهمة: <b>${esc(k[0])}</b> 🔍` }));
+    if (ex.key) st.push({ cap: esc(ex.key) });
+    st.push({ cap: `الحين ${F() ? 'جاوبي' : 'جاوب'} 👇` }); return st;
+  }
   const wrong = [0, 1, 2, 3].filter(k => k !== q.a && q.o[k] !== undefined);
   wrong.forEach((k, n) => { const w = W(k); st.push({ x: k, why: w || '', cap: w ? `${L[k]}؟ ${esc(w)} ❌` : (n ? `ولا ${L[k]} ❌` : `نستبعد الخيارات الغلط وحدة وحدة… ${L[k]} ❌`) }); });
   const parts = String(q.xa || q.x || '').split(/(?<=[.!؟?])\s+/).filter(t => t.trim());
@@ -1414,15 +1422,18 @@ function xSteps(q) {
   if (ex.tip) st.push({ tip: ex.tip });
   return st;
 }
-function xPlay(q) {
-  const box = document.getElementById('xp'); if (!box) return;
+function xPlay(q, mode) {
+  mode = mode || 'a';
+  const box = document.getElementById(mode === 'q' ? 'xq' : 'xp'); if (!box) return;
   clearTimeout(xTimer);
+  const other = document.getElementById(mode === 'q' ? 'xp' : 'xq');   // شرح واحد يشتغل في نفس الوقت
+  if (other && other.querySelector('#xcap')) { if (other.id === 'xq') other.innerHTML = ''; else { other.innerHTML = `<button class="xbtn ar" id="xpl">🎥 ${F() ? 'اشرحي' : 'اشرح'} لي الإجابة</button>`; document.getElementById('xpl').onclick = () => xPlay(q, 'a'); } }
   const qt = document.querySelector('.qbox .qtext');
   let h = esc(q.q); (q.ex && q.ex.kw || []).forEach((k, i) => { const t = esc(k[0]), j = h.toLowerCase().indexOf(t.toLowerCase()); if (j >= 0) h = h.slice(0, j) + `<span class="kw" data-kw="${i}">${h.slice(j, j + t.length)}</span>` + h.slice(j + t.length); });
   qt.innerHTML = h + '<div id="xnt"></div>';
   const opts = [...document.querySelectorAll('.qbox .opt')];
-  opts.forEach(o => { o.classList.remove('ok', 'no', 'hl', 'xo', 'xok'); o.querySelectorAll('.xw').forEach(e => e.remove()); [...o.childNodes].forEach(n => { if (n.nodeType === 3 && /[✓✗]/.test(n.textContent)) n.remove(); }); });
-  const steps = xSteps(q); let i = 0, playing = true;
+  if (mode === 'a') opts.forEach(o => { o.classList.remove('ok', 'no', 'hl', 'xo', 'xok'); o.querySelectorAll('.xw').forEach(e => e.remove()); [...o.childNodes].forEach(n => { if (n.nodeType === 3 && /[✓✗]/.test(n.textContent)) n.remove(); }); });
+  const steps = xSteps(q, mode); let i = 0, playing = true;
   box.innerHTML = `<div class="xcap" id="xcap">🎥 يبدأ الشرح…</div><div id="xtip"></div><div class="xbar"><i id="xbar"></i></div>
   <div class="xctl"><button id="xpp">⏸ إيقاف</button><button id="xnx">خطوة ⏭</button><button id="xrp">🔁 إعادة</button></div>`;
   const mark = (k, cls, txt) => { const o = opts[k]; if (!o) return; o.classList.add('hl'); setTimeout(() => { o.classList.remove('hl'); o.classList.add(cls); if (txt) { const s = document.createElement('span'); s.className = 'xw'; s.textContent = txt; o.appendChild(s); } }, 1100); };
@@ -1438,9 +1449,9 @@ function xPlay(q) {
     if (i >= steps.length) { playing = false; const p = document.getElementById('xpp'); if (p) p.textContent = '▶️ تشغيل'; }
   };
   const tick = () => { if (!playing || !document.getElementById('xp')) return; step(); if (i < steps.length) xTimer = setTimeout(tick, 3200); };
-  document.getElementById('xpp').onclick = () => { if (i >= steps.length) return xPlay(q); playing = !playing; document.getElementById('xpp').textContent = playing ? '⏸ إيقاف' : '▶️ تشغيل'; if (playing) tick(); else clearTimeout(xTimer); };
+  document.getElementById('xpp').onclick = () => { if (i >= steps.length) return xPlay(q, mode); playing = !playing; document.getElementById('xpp').textContent = playing ? '⏸ إيقاف' : '▶️ تشغيل'; if (playing) tick(); else clearTimeout(xTimer); };
   document.getElementById('xnx').onclick = () => { clearTimeout(xTimer); step(); if (playing && i < steps.length) xTimer = setTimeout(tick, 3200); };
-  document.getElementById('xrp').onclick = () => xPlay(q);
+  document.getElementById('xrp').onclick = () => xPlay(q, mode);
   xTimer = setTimeout(tick, 700);
   box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
@@ -1451,18 +1462,17 @@ const rptDone = new Set();
 function rptHTML(q) {
   if (rptDone.has(q.id)) return '<p class="sub ar" style="text-align:center;margin:0">✓ وصلنا بلاغك عن هالسؤال، شكرًا لك 💜</p>';
   return `<div style="text-align:center"><button class="link ar" id="rpt" style="font-size:13px;opacity:.8">🚩 بلّغ عن السؤال</button></div>
-  <div id="rptbox" hidden class="why ar" style="gap:8px">
-    <b>وش المشكلة في السؤال؟</b>
-    ${RPT.map(([k, t]) => `<label style="display:flex;gap:8px;align-items:center;font-size:15px"><input type="radio" name="rk" value="${k}"> ${t}</label>`).join('')}
-    <textarea class="sugg" id="rpn" maxlength="500" dir="auto" style="min-height:70px" placeholder="ملاحظة (اختياري)، مثل: الإجابة الصحيحة D لأن…"></textarea>
-    <button class="btn" id="rps" style="background:#b91c1c">أرسل البلاغ</button>
+  <div id="rptbox" hidden class="ar" style="display:flex;flex-direction:column;gap:8px;border:1.5px solid var(--line);border-radius:16px;padding:10px">
+    <div class="rchips">${RPT.map(([k, t]) => `<button data-rk="${k}">${t}</button>`).join('')}</div>
+    <div style="display:flex;gap:6px"><input class="srch" id="rpn" maxlength="500" dir="auto" style="min-height:42px;font-size:14px;flex:1" placeholder="ملاحظة (اختياري)"><button class="btn" id="rps" style="background:#b91c1c;min-height:42px;padding:0 14px;font-size:14px">أرسل</button></div>
   </div>`;
 }
 function bindRpt(q) {
   const b = document.getElementById('rpt'), box = document.getElementById('rptbox'); if (!b || !box) return;
   b.onclick = () => { box.hidden = !box.hidden; if (!box.hidden) box.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
+  let rk = null; box.querySelectorAll('[data-rk]').forEach(c => c.onclick = () => { rk = c.dataset.rk; box.querySelectorAll('[data-rk]').forEach(x => x.classList.toggle('on', x === c)); });
   document.getElementById('rps').onclick = async () => {
-    const k = (box.querySelector('input[name=rk]:checked') || {}).value, s = document.getElementById('rps');
+    const k = rk, s = document.getElementById('rps');
     if (!k) return toast('اختر نوع المشكلة أول ☝️');
     s.disabled = true;
     const note = document.getElementById('rpn').value.trim() || null;
