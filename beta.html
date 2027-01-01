@@ -1415,7 +1415,8 @@ function xSteps(q, mode) {
     st.push({ cap: `الحين ${F() ? 'جاوبي' : 'جاوب'} 👇` }); return st;
   }
   const wrong = [0, 1, 2, 3].filter(k => k !== q.a && q.o[k] !== undefined);
-  wrong.forEach((k, n) => { const w = W(k); st.push({ x: k, why: w || '', cap: w ? `${L[k]}؟ ${esc(w)} ❌` : (n ? `ولا ${L[k]} ❌` : `نستبعد الخيارات الغلط وحدة وحدة… ${L[k]} ❌`) }); });
+  // نستبعد الخيارات الغلط بس إذا عندنا سبب لكل واحد، وإلا نروح للإجابة والشرح مباشرة
+  if (wrong.every(k => W(k))) wrong.forEach(k => st.push({ x: k, why: W(k), cap: `${L[k]}؟ ${esc(W(k))} ❌` }));
   const parts = String(q.xa || q.x || '').split(/(?<=[.!؟?])\s+/).filter(t => t.trim());
   st.push({ ok: 1, why: W(q.a) || '', cap: `✅ الإجابة الصحيحة: <b>${L[q.a]}</b>` + (parts[0] ? `<br>${esc(parts[0])}` : '') });
   parts.slice(1).forEach(p => st.push({ cap: esc(p) }));
