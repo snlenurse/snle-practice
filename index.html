@@ -1700,7 +1700,8 @@ let xTimer = null;
 // الشرح المتحرك: يظهر في صفحة التجربة وحساب المالك بس، لين نعتمده للكل
 const XLIVE = false;
 const XTEST = ['mostly','jarjarbinks','rnsam7','roro1234567','kiwinewme','hadeel','1theonetheonly','tolayan','samar469','yuni','zalmaani','njood_123456'];
-const XON = () => XLIVE || (typeof U !== 'undefined' && U && XTEST.includes(U.username));
+const XREP = ['mslll'];   // يشوفون الشرح داخل اختبارات المتكرر ⭐ بس
+const XON = () => XLIVE || (typeof U !== 'undefined' && U && (XTEST.includes(U.username) || (XREP.includes(U.username) && !!quiz && ['rep', 'reps'].includes(quiz.kind))));
 // زر «اشرح السؤال»: حسابات التجربة تشوفه بكل الأسئلة، والباقين بعد النشر يشوفونه بس على الشرح المكتوب سؤال سؤال (ex.h)
 const XASK = q => !!(q.ex && q.ex.kw) && (XLIVE ? !!q.ex.h || (typeof U !== 'undefined' && U && XTEST.includes(U.username)) : XON());
 function xSteps(q, mode) {
