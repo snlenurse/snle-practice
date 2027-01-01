@@ -782,8 +782,10 @@ function secBoxHTML() {
     return `<div class="hx" style="border-color:${S.c}">${rn ? `<button class="hzb" data-hr="${s}" style="background:${S.c}"><span style="font-size:24px">⭐</span><span style="flex:1"><b>Section essentials${rd ? ` · ${rd}/${rt}` : ''}</b><span class="ar" style="display:block;font-size:13px;text-align:left;color:#fff">زبدة القسم: أكثر ${rn} سؤال تكرر · ${rt} ${rt <= 10 ? 'اختبارات' : 'اختبار'}</span></span>›</button>` : ''}${ks.map(row).join('')}<button class="hsr" data-hu="${s}" style="justify-content:center;font-weight:800;color:${S.c}"><span class="ar">كل أسئلة القسم (${META.K[s].n.toLocaleString('en')} سؤال) ›</span></button></div>`; };
   let g = '';
   SEC.forEach((S, i) => { g += tile(S, i); if (i % 2 && homeSec >= 0 && Math.floor(homeSec / 2) === Math.floor(i / 2)) g += exp(homeSec); });
-  return `<section class="hbox" id="hsec"><div class="bh"><b>📚 Exam sections</b><span class="ar">أقسام الاختبار</span></div><div class="g2h">${g}</div>
-  <button class="hsr" id="rep" style="background:#fef9c3;border-color:#fde68a;color:#713f12"><span style="font-size:22px">⭐</span><span style="flex:1"><b>Most Repeated · all sections</b><span class="ar" style="display:block;font-size:13px;text-align:left">(الأكثر تكرارًا من كل الأقسام) · ${Object.keys(U.done.r || {}).length} / ${REPT} ${REPT <= 10 ? 'اختبارات' : 'اختبار'}</span></span>›</button></section>`;
+  return `<div id="hsec" style="display:flex;flex-direction:column;gap:14px"><section class="hbox"><div class="bh"><b>📚 Exam sections</b><span class="ar">أقسام الاختبار</span></div><div class="g2h">${g}</div>
+  <button class="hsr" id="rep" style="background:#fef9c3;border-color:#fde68a;color:#713f12"><span style="font-size:22px">⭐</span><span style="flex:1"><b>Most Repeated · all sections</b><span class="ar" style="display:block;font-size:13px;text-align:left">(الأكثر تكرارًا من كل الأقسام) · ${Object.keys(U.done.r || {}).length} / ${REPT} ${REPT <= 10 ? 'اختبارات' : 'اختبار'}</span></span>›</button>
+  <button class="hsr" id="day" style="background:#ffe4e6;border-color:#fecdd3;color:#881337"><span style="font-size:22px">📅</span><span style="flex:1"><b>Daily Compilations</b><span class="ar" style="display:block;font-size:13px;text-align:left">(التجميعات اليومية) · تتحدث كل أسبوع</span></span>›</button></section>
+  <button class="hsr" id="sim" style="background:linear-gradient(135deg,#5b21b6,#7c3aed);color:#fff;border:0;border-radius:18px;padding:14px"><span style="font-size:26px">⏱️</span><span style="flex:1"><b>Exam Simulation</b><span class="ar" style="display:block;font-size:13px;text-align:left;color:#ede9fe">(محاكاة الاختبار: 200 سؤال بنفس وقت الاختبار الحقيقي، أو 20 سؤال سريعة)</span></span>›</button></div>`;
 }
 function bindSecBox() {
   const b = document.getElementById('hsec'); if (!b) return;
@@ -791,6 +793,8 @@ function bindSecBox() {
   b.querySelectorAll('[data-hu]').forEach(x => x.onclick = () => go('unit', { k: x.dataset.hu }));
   b.querySelectorAll('[data-hr]').forEach(x => x.onclick = () => go('reps', { s: +x.dataset.hr }));
   document.getElementById('rep').onclick = () => go('rep');
+  document.getElementById('day').onclick = () => go('daily');
+  document.getElementById('sim').onclick = () => go('simintro');
 }
 function homeView() {
   const st = streakInfo(U), f = F(), td = totalDone(), all = TESTS.reduce((a, b) => a + b, 0);
@@ -815,9 +819,7 @@ function homeView() {
   ${VAX ? `<button class="hmini" id="vax" style="background:#dcfce7;color:#14532d"><span>💉</span>التطعيمات</button>` : ''}
   ${LABS ? `<button class="hmini" id="labs" style="background:#e0e7ff;color:#312e81"><span>🧪</span>القيم الطبيعية</button>` : ''}
   </div></section>
-  <section class="hbox"><div class="bh"><b>🧰 Tools</b><span class="ar">أدوات المذاكرة</span></div><div class="g3h">
-  <button class="hmini" id="day" style="background:#ffe4e6;color:#881337"><span>📅</span>التجميعات</button>
-  <button class="hmini" id="sim" style="background:#ede9fe;color:#4c1d95"><span>⏱️</span>المحاكاة</button>
+  <section class="hbox"><div class="bh"><b>🧰 Tools</b><span class="ar">أدوات المذاكرة</span></div><div class="g3h" style="grid-template-columns:repeat(4,minmax(0,1fr))">
   <button class="hmini" id="mis" style="background:#fee2e2;color:#7f1d1d"><span>🔁</span>أخطائي${misList().length ? ` (${misList().length})` : ''}</button>
   <button class="hmini" id="srch" style="background:var(--card);color:var(--ink)"><span>🔍</span>بحث</button>
   <button class="hmini" id="addq" style="background:#ecfccb;color:#365314"><span>➕</span>شارك سؤال</button>
@@ -842,8 +844,6 @@ function homeView() {
   const gs = document.getElementById('gsign'); if (gs) gs.onclick = () => { U = null; go('auth', { mode: 'signup' }); };
   document.getElementById('out').onclick = async () => { if (U.guest) { U = null; return go('auth', { mode: 'signup' }); } await pushUser(); await db.auth.signOut(); dirty = false; U = null; uid = null; go('auth', { mode: 'login' }); };
   document.getElementById('gar').onclick = () => go('garden');
-  document.getElementById('day').onclick = () => go('daily');
-  document.getElementById('sim').onclick = () => go('simintro');
   const gd = document.getElementById('gdone'); if (gd) gd.onclick = () => go('dboard');
   const gc = document.getElementById('gcard'); if (gc) gc.onclick = () => gc.dataset.m === 'daily' ? go('dintro') : startGame('lvl');
   const rs = document.getElementById('resume'); if (rs) rs.onclick = () => { const L = lastOpen(); L && L.run(); };
