@@ -12,14 +12,15 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="SNLE">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="config.js"></script>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#111827,#f3f4f6);--mut:light-dark(#4b5563,#a1a1aa);--line:light-dark(#e5e7eb,#2a2e36);--card:light-dark(#f3f4f6,#1b1e25)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:clip}
-.ar{font-family:'IBM Plex Sans Arabic',sans-serif;direction:rtl;unicode-bidi:isolate}
+.ar,.xcap,.xtip,.xnote,.xw,.rchips,.gsm,.aperks{font-family:'Tajawal','IBM Plex Sans Arabic',sans-serif}
+.ar{direction:rtl;unicode-bidi:isolate}
 button,input{font:inherit}
 button{cursor:pointer}
 button:disabled{opacity:.5;cursor:default}
@@ -664,19 +665,19 @@ function header(right) {
 function authView() {
   const up = view.mode === 'signup', g = view.g || '';
   app.innerHTML = header() + `
-  <div class="aperks ar"><span>✅ مجاني</span><span>📝 +19 ألف سؤال</span><span>💡 مع الشرح</span></div>
+  <div class="aperks ar"><span>مجاني ✅</span><span>+19 ألف سؤال 📝</span><span>مع الشرح 💡</span></div>
   <div class="acard">
   <div class="atabs"><button type="button" id="tsu" aria-pressed="${up}">Sign up · <span class="ar">حساب جديد</span></button><button type="button" id="tli" aria-pressed="${!up}">Log in · <span class="ar">دخول</span></button></div>
   <form id="f" style="display:flex;flex-direction:column;gap:10px" novalidate>
     <div class="field"><label for="u">Username <span class="ar sub">(اسم المستخدم)</span></label><input id="u" autocomplete="username" autocapitalize="none" spellcheck="false" required></div>
     ${up ? `<div class="field"><label for="n">Display name <span class="ar sub">(الاسم اللي يطلع لك في التحفيز)</span></label><input id="n" class="ar" style="text-align:right" maxlength="30"></div>` : ''}
     <div class="field"><label for="p">Password <span class="ar sub">(كلمة المرور)</span></label><input id="p" type="password" autocomplete="${up ? 'new-password' : 'current-password'}" required></div>
-    ${up ? `<div class="gsm"><span class="ar sub">أنا:</span><button type="button" data-g="female" aria-pressed="${g === 'female'}">👩 أنثى</button><button type="button" data-g="male" aria-pressed="${g === 'male'}">👨 ذكر</button></div>
-    <p class="ar sub" style="margin:0;font-size:12px;text-align:right">⚠️ احفظ كلمة المرور عندك، ما نقدر نسترجعها لو نسيتها</p>` : ''}
+    ${up ? `<div class="gsm ar"><span class="sub">أنا:</span><button type="button" data-g="female" aria-pressed="${g === 'female'}">أنثى 👩</button><button type="button" data-g="male" aria-pressed="${g === 'male'}">ذكر 👨</button></div>
+    <p class="ar sub" style="margin:0;font-size:12px;text-align:right">احفظ كلمة المرور عندك، ما نقدر نسترجعها لو نسيتها ⚠️</p>` : ''}
     <p class="err" id="err" role="alert"></p>
     <button class="btn" type="submit" id="go">${up ? 'Create account · <span class="ar">ابدأ</span>' : 'Log in · <span class="ar">دخول</span>'}</button>
   </form></div>
-  <button class="ghost ar" id="guest" style="min-height:46px">👀 ادخل كضيف وتصفّح الموقع <span class="sub" style="font-size:12px">(بدون حفظ التقدم)</span></button>${devHTML()}`;
+  <button class="ghost ar" id="guest" style="min-height:46px">ادخل كضيف وتصفّح الموقع 👀 <span class="sub" style="font-size:12px">(بدون حفظ التقدم)</span></button>${devHTML()}`;
   document.getElementById('guest').onclick = () => { uid = null; U = { username: 'guest', display_name: 'ضيف', gender: null, done: {}, saved: [], days: [], prefs: { per: 20 }, guest: true }; go('home'); };
   app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => { view.g = b.dataset.g; app.querySelectorAll('[data-g]').forEach(x => x.setAttribute('aria-pressed', x === b)); });
   document.getElementById('tsu').onclick = () => go('auth', { mode: 'signup' });
@@ -717,7 +718,7 @@ function homeView() {
   if (pl && pl.past) planLine = `<span class="ar" style="font-size:12px;text-align:left">📅 موعد اختبارك فات، ${f ? 'حدّثيه' : 'حدّثه'} من هنا</span>`;
   else if (pl && pl.examDay) planLine = `<span class="ar" style="font-size:12px;text-align:left">🤲 اليوم اختبارك! الله يوفقك ويسهّل عليك</span>`;
   else if (pl) planLine = `<span class="ar" style="font-size:12px;text-align:left">⏳ باقي <b>${pl.days}</b> يوم · خطة اليوم: ${pl.doneToday}/${pl.perDay} ${pl.cur ? SEC[pl.cur.s].e : ''}</span>`;
-  app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">${U.guest ? 'Sign up · سجّل' : 'Log out'}</button>`) + `${U.guest ? `<button class="row" id="gsign" style="background:#e0f2fe;color:#0c4a6e"><span class="e">👀</span><span style="flex:1"><b class="ar" style="text-align:right">أنت داخل كضيف</b><span class="ar" style="color:#075985">تقدمك ما ينحفظ. سجّل حساب مجاني عشان نحفظ لك كل شي</span></span>›</button>` : ''}${U.notice && U.notice.t ? `<div class="cheer ar" id="ntc" style="white-space:pre-line;background:#f3e8ff;color:#581c87;border-color:#c084fc;position:relative;padding-left:36px">${esc(U.notice.t)}${U.notice.qid ? `<button class="btn" id="ntcq" style="background:#7e22ce;margin-top:10px;white-space:normal">👀 ${F() ? 'شوفي' : 'شوف'} السؤال بعد التعديل</button>` : ''}<button class="link" id="ntcx" aria-label="Close" style="position:absolute;left:8px;top:6px;color:#581c87">✕</button></div>` : ''}${dcRemindHTML()}<button class="row" id="demo" style="background:#fce7f3;border:2px dashed #f472b6;color:#831843"><span class="e">🧪</span><span style="flex:1"><b>تجربة الشرح المتحرك · 7 أسئلة</b><span class="ar" style="color:#9d174d">(صفحة التجربة بس، تبدأ من جديد كل مرة)</span></span>›</button>` + `
+  app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">${U.guest ? 'Sign up · سجّل' : 'Log out'}</button>`) + `${U.guest ? `<button class="row" id="gsign" style="background:#e0f2fe;color:#0c4a6e"><span class="e">👀</span><span style="flex:1"><b class="ar" style="text-align:right">أنت داخل كضيف</b><span class="ar" style="color:#075985">تقدمك ما ينحفظ. سجّل حساب مجاني عشان نحفظ لك كل شي</span></span>›</button>` : ''}${U.notice && U.notice.t ? `<div class="cheer ar" id="ntc" style="white-space:pre-line;background:#f3e8ff;color:#581c87;border-color:#c084fc;position:relative;padding-left:36px">${esc(U.notice.t)}${U.notice.qid ? `<button class="btn" id="ntcq" style="background:#7e22ce;margin-top:10px;white-space:normal">👀 ${F() ? 'شوفي' : 'شوف'} السؤال بعد التعديل</button>` : ''}<button class="link" id="ntcx" aria-label="Close" style="position:absolute;left:8px;top:6px;color:#581c87">✕</button></div>` : ''}${dcRemindHTML()}` + `
   <section class="garden" style="padding:10px 14px"><div style="flex:none">${gardenSVG(SEC.map((_, i) => secPct(i)), pr.plant || 'rose', pr.pot || 'clay', 72)}</div>
   <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:6px"><b>🪴 My garden <span class="ar" style="font-size:13px">(زرعتي)</span></b>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">${SEC.map((S, i) => `<span style="font-size:11px;font-weight:700;text-align:center">${S.e} ${Math.round(secPct(i) * 100)}%<span class="bar sm" style="display:block;margin-top:3px"><i style="display:block;width:${Math.round(secPct(i) * 100)}%;background:${S.c}"></i></span></span>`).join('')}</div>
@@ -779,7 +780,6 @@ function homeView() {
   const rs = document.getElementById('resume'); if (rs) rs.onclick = () => { const L = lastOpen(); L && L.run(); };
   document.getElementById('rep').onclick = () => go('rep');
   document.getElementById('srch').onclick = () => go('search');
-  document.getElementById('demo').onclick = () => { const ids = [1, 151, 129, 137, 159, 183, 184]; busy(idsLoad(ids).then(() => 1), render).then(r => { if (!r) return; const qs = ids.map(i => byId.get(i)).filter(Boolean); if (qs.length) startQuiz({ kind: 'demo', qs, title: '🧪 تجربة الشرح', back: { name: 'home' } }); }); };
   document.getElementById('addq').onclick = () => go('addq');
   document.getElementById('fil').onclick = () => go('files');
   document.getElementById('sug').onclick = () => go('sugg');
@@ -1391,10 +1391,10 @@ function quizView() {
   <div class="qbox">
   <div class="qtext">${esc(q.q)}</div>
   ${(z.tr || {})[z.i] ? `<div class="ar tr">(${q.qa ? esc(q.qa) : 'الترجمة العربية لهذا السؤال قيد الإضافة'})</div>` : ''}
-  <div class="qrow"><button class="trb ar" id="trb" aria-pressed="${!!(z.tr || {})[z.i]}">${(z.tr || {})[z.i] ? 'إخفاء الترجمة' : '🌐 ترجم السؤال'}</button>${q.ex && q.ex.kw ? `<button class="trb ar" id="qxb" style="border-color:#f472b6;color:#fbcfe8">💡 ${F() ? 'اشرحي' : 'اشرح'} السؤال</button>` : ''}</div>
+  <div class="qrow"><button class="trb ar" id="trb" aria-pressed="${!!(z.tr || {})[z.i]}">${(z.tr || {})[z.i] ? 'إخفاء الترجمة' : 'ترجم السؤال 🌐'}</button>${q.ex && q.ex.kw ? `<button class="trb ar" id="qxb" style="border-color:#f472b6;color:#fbcfe8">${F() ? 'اشرحي' : 'اشرح'} السؤال 💡</button>` : ''}</div>
   <div id="xq"></div>
   <div class="opts">${opts}</div>
-  ${shown ? `<div id="xp" style="display:flex;flex-direction:column;gap:10px"><button class="xbtn ar" id="xpl">🎥 ${F() ? 'اشرحي' : 'اشرح'} لي الإجابة</button></div>` : ''}
+  ${shown ? `<div id="xp" style="display:flex;flex-direction:column;gap:10px"><button class="xbtn ar" id="xpl">${F() ? 'اشرحي' : 'اشرح'} لي الإجابة 🎥</button></div>` : ''}
   </div>
   ${shown ? `<div class="why"><b>${picked === q.a ? '✓ Correct! <span class="ar">(إجابة صحيحة)</span>' : `✗ The answer is ${'ABCD'[q.a]} <span class="ar">(هذي الإجابة الصحيحة)</span>`}</b>${q.w ? `<span class="ar" style="font-size:13px;background:#fef3c7;color:#92400e;border-radius:8px;padding:4px 8px">⚠️ ${typeof q.w === 'string' ? esc(q.w) : 'هذه الإجابة الأقرب للصحة لاختلاف المصادر'}</span>` : ''}${q.x ? `<span>${esc(q.x)}</span>` : ''}${q.xa ? `<span class="ar" style="font-size:14px">${esc(q.xa)}</span>` : (q.x ? '' : '<span class="ar" style="font-size:14px;text-align:left">(الشرح قيد الإضافة)</span>')}${q.t ? `<span style="font-size:13px;opacity:.85;margin-top:4px">📖 Topic: <b style="display:inline">${esc(q.t)}</b> <span class="ar">(${'ابحث عنه في كتابك للمزيد'})</span></span>` : ''}</div>` : ''}
   ${shown ? rptHTML(q) : ''}
@@ -1438,7 +1438,7 @@ function xPlay(q, mode) {
   const box = document.getElementById(mode === 'q' ? 'xq' : 'xp'); if (!box) return;
   clearTimeout(xTimer);
   const other = document.getElementById(mode === 'q' ? 'xp' : 'xq');   // شرح واحد يشتغل في نفس الوقت
-  if (other && other.querySelector('#xcap')) { if (other.id === 'xq') other.innerHTML = ''; else { other.innerHTML = `<button class="xbtn ar" id="xpl">🎥 ${F() ? 'اشرحي' : 'اشرح'} لي الإجابة</button>`; document.getElementById('xpl').onclick = () => xPlay(q, 'a'); } }
+  if (other && other.querySelector('#xcap')) { if (other.id === 'xq') other.innerHTML = ''; else { other.innerHTML = `<button class="xbtn ar" id="xpl">${F() ? 'اشرحي' : 'اشرح'} لي الإجابة 🎥</button>`; document.getElementById('xpl').onclick = () => xPlay(q, 'a'); } }
   const qt = document.querySelector('.qbox .qtext');
   let h = esc(q.q); (q.ex && q.ex.kw || []).forEach((k, i) => { const t = esc(k[0]), j = h.toLowerCase().indexOf(t.toLowerCase()); if (j >= 0) h = h.slice(0, j) + `<span class="kw" data-kw="${i}">${h.slice(j, j + t.length)}</span>` + h.slice(j + t.length); });
   qt.innerHTML = h + '<div id="xnt"></div>';
@@ -1473,11 +1473,11 @@ function xPlay(q, mode) {
 }
 
 /* ---------- بلاغ عن سؤال ---------- */
-const RPT = [['answer', '❌ الإجابة غلط'], ['translation', '🌐 خطأ في الترجمة'], ['question', '✍️ خطأ في السؤال أو الخيارات'], ['rationale', '💬 الشرح مو واضح أو غلط']];
+const RPT = [['answer', 'الإجابة غلط ❌'], ['translation', 'خطأ في الترجمة 🌐'], ['question', 'خطأ في السؤال أو الخيارات ✍️'], ['rationale', 'الشرح مو واضح أو غلط 💬']];
 const rptDone = new Set();
 function rptHTML(q) {
   if (rptDone.has(q.id)) return '<p class="sub ar" style="text-align:center;margin:0">✓ وصلنا بلاغك عن هالسؤال، شكرًا لك 💜</p>';
-  return `<div style="text-align:center"><button class="link ar" id="rpt" style="font-size:13px;opacity:.8">🚩 بلّغ عن السؤال</button></div>
+  return `<div style="text-align:center"><button class="link ar" id="rpt" style="font-size:13px;opacity:.8">بلّغ عن السؤال 🚩</button></div>
   <div id="rptbox" hidden class="ar" style="display:flex;flex-direction:column;gap:8px;border:1.5px solid var(--line);border-radius:16px;padding:10px">
     <div class="rchips">${RPT.map(([k, t]) => `<button data-rk="${k}">${t}</button>`).join('')}</div>
     <div style="display:flex;gap:6px"><input class="srch" id="rpn" maxlength="500" dir="auto" style="min-height:42px;font-size:14px;flex:1" placeholder="ملاحظة (اختياري)"><button class="btn" id="rps" style="background:#b91c1c;min-height:42px;padding:0 14px;font-size:14px">أرسل</button></div>
