@@ -1392,10 +1392,10 @@ function quizView() {
   <div class="qbox">
   <div class="qtext">${esc(q.q)}</div>
   ${(z.tr || {})[z.i] ? `<div class="ar tr">(${q.qa ? esc(q.qa) : 'الترجمة العربية لهذا السؤال قيد الإضافة'})</div>` : ''}
-  <div class="qrow"><button class="trb ar" id="trb" aria-pressed="${!!(z.tr || {})[z.i]}">${(z.tr || {})[z.i] ? 'إخفاء الترجمة' : 'ترجم السؤال 🌐'}</button>${q.ex && q.ex.kw ? `<button class="trb ar" id="qxb" style="border-color:#f472b6;color:#fbcfe8">${F() ? 'اشرحي' : 'اشرح'} السؤال 💡</button>` : ''}</div>
+  <div class="qrow"><button class="trb ar" id="trb" aria-pressed="${!!(z.tr || {})[z.i]}">${(z.tr || {})[z.i] ? 'إخفاء الترجمة' : 'ترجم السؤال 🌐'}</button>${XON() && q.ex && q.ex.kw ? `<button class="trb ar" id="qxb" style="border-color:#f472b6;color:#fbcfe8">${F() ? 'اشرحي' : 'اشرح'} السؤال 💡</button>` : ''}</div>
   <div id="xq"></div>
   <div class="opts">${opts}</div>
-  ${shown ? `<div id="xp" style="display:flex;flex-direction:column;gap:10px"><button class="xbtn ar" id="xpl">${F() ? 'اشرحي' : 'اشرح'} لي الإجابة 🎥</button></div>` : ''}
+  ${shown && XON() ? `<div id="xp" style="display:flex;flex-direction:column;gap:10px"><button class="xbtn ar" id="xpl">${F() ? 'اشرحي' : 'اشرح'} لي الإجابة 🎥</button></div>` : ''}
   </div>
   ${shown ? `<div class="why"><b>${picked === q.a ? '✓ Correct! <span class="ar">(إجابة صحيحة)</span>' : `✗ The answer is ${'ABCD'[q.a]} <span class="ar">(هذي الإجابة الصحيحة)</span>`}</b>${q.w ? `<span class="ar" style="font-size:13px;background:#fef3c7;color:#92400e;border-radius:8px;padding:4px 8px">⚠️ ${typeof q.w === 'string' ? esc(q.w) : 'هذه الإجابة الأقرب للصحة لاختلاف المصادر'}</span>` : ''}${q.x ? `<span>${esc(q.x)}</span>` : ''}${q.xa ? `<span class="ar" style="font-size:14px">${esc(q.xa)}</span>` : (q.x ? '' : '<span class="ar" style="font-size:14px;text-align:left">(الشرح قيد الإضافة)</span>')}${q.t ? `<span style="font-size:13px;opacity:.85;margin-top:4px">📖 Topic: <b style="display:inline">${esc(q.t)}</b> <span class="ar">(${'ابحث عنه في كتابك للمزيد'})</span></span>` : ''}</div>` : ''}
   ${shown ? rptHTML(q) : ''}
@@ -1418,6 +1418,9 @@ function quizView() {
 
 /* ---------- الشرح المتحرك لأي سؤال ---------- */
 let xTimer = null;
+// الشرح المتحرك: يظهر في صفحة التجربة وحساب المالك بس، لين نعتمده للكل
+const XLIVE = false;
+const XON = () => XLIVE || /beta\.html$/.test(location.pathname) || (typeof U !== 'undefined' && U && U.username === 'mostly');
 function xSteps(q, mode) {
   const ex = q.ex || {}, st = [], L = 'ABCD', W = k => (ex.why || {})[q._p ? q._p[k] : k];   // الخيارات مخلوطة، فنرجع لترتيبها الأصلي
   if (mode === 'q') {   // شرح السؤال نفسه بس، بدون ما نكشف الإجابة

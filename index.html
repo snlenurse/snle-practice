@@ -12,14 +12,15 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="SNLE">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="config.js"></script>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#111827,#f3f4f6);--mut:light-dark(#4b5563,#a1a1aa);--line:light-dark(#e5e7eb,#2a2e36);--card:light-dark(#f3f4f6,#1b1e25)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:clip}
-.ar{font-family:'IBM Plex Sans Arabic',sans-serif;direction:rtl;unicode-bidi:isolate}
+.ar,.xcap,.xtip,.xnote,.xw,.rchips,.gsm,.aperks{font-family:'Tajawal','IBM Plex Sans Arabic',sans-serif}
+.ar{direction:rtl;unicode-bidi:isolate}
 button,input{font:inherit}
 button{cursor:pointer}
 button:disabled{opacity:.5;cursor:default}
@@ -87,6 +88,36 @@ h2{margin:4px 0 0;font-size:18px;font-weight:800}
 .opt.ok{border-color:#16a34a;background:#dcfce7;color:#111827}.opt.ok .l{background:#16a34a;color:#fff}
 .opt.no{border-color:#dc2626;background:#fee2e2;color:#111827}.opt.no .l{background:#dc2626;color:#fff}
 .opt.pick{border-color:#1d4ed8;background:#dbeafe;color:#111827}
+.qbox{background:linear-gradient(170deg,#0b4f4a,#0f766e);border-radius:22px;padding:14px;display:flex;flex-direction:column;gap:10px;color:#fff7ed}
+.qbox .qtext{background:#fff7ed;color:#0b4f4a;border-radius:16px;padding:14px;font-size:18px}
+.qbox .qtext .kw{border-radius:6px;padding:0 3px;transition:.4s}.qbox .qtext .kw.on{background:#fde68a;box-shadow:0 0 0 3px #f472b6}.qbox .qtext .kw.seen{background:#fef3c7}
+.qbox .tr{background:rgba(255,255,255,.12);border-radius:12px;padding:8px 10px;color:#fff7ed}
+.qbox .trb{align-self:center;background:transparent;border:1.5px solid #a7f3d0;color:#a7f3d0}
+.qbox .opt{background:rgba(255,255,255,.12);border:2px solid rgba(167,243,208,.35);color:#fff7ed;flex-wrap:wrap;transition:.25s}
+.qbox .opt .l{background:#a7f3d0;color:#0b4f4a}
+.qbox .opt.ok{background:#22c55e;border-color:#bbf7d0;color:#fff}.qbox .opt.ok .l{background:#fff;color:#15803d}
+.qbox .opt.no{background:#ef4444;border-color:#fecaca;color:#fff}.qbox .opt.no .l{background:#fff;color:#b91c1c}
+.qbox .opt.pick{background:#1d4ed8;border-color:#bfdbfe;color:#fff}
+.qbox .opt.hl{border-color:#f472b6;box-shadow:0 0 0 4px #f472b6aa;transform:scale(1.02)}
+.qbox .opt.xo{background:rgba(0,0,0,.18);color:#fff7ed;transform:scale(.97)}.qbox .opt.xo>span:not(.xw){opacity:.45;text-decoration:line-through;text-decoration-color:#f472b6;text-decoration-thickness:3px}
+.qbox .opt.xok{background:#22c55e;border-color:#bbf7d0;color:#fff;transform:scale(1.03);box-shadow:0 0 0 4px #bbf7d066}
+.qbox .xw{flex-basis:100%;direction:rtl;text-align:right;font-size:13px;font-weight:800;color:#fde68a}.qbox .opt.xok .xw{color:#fff}
+.xbtn{align-self:center;min-height:48px;padding:0 26px;border-radius:999px;border:0;background:#f472b6;color:#fff;font-weight:800;font-size:16px;box-shadow:0 4px 14px #f472b655}
+.qrow{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.qbox .qrow .trb{align-self:auto}
+#rptbox[hidden]{display:none!important}
+.acard{background:linear-gradient(170deg,#0b4f4a,#0f766e);border-radius:22px;padding:14px;display:flex;flex-direction:column;gap:12px;color:#fff7ed}
+.acard .field label{color:#fff7ed;font-size:14px}.acard .field .sub,.acard .sub{color:#a7f3d0!important}.acard input{min-height:46px;background:#fff7ed;color:#0b4f4a;border-color:transparent}
+.acard .btn{background:#f472b6;min-height:50px}.acard .err{color:#fecaca}
+.atabs{display:flex;background:rgba(0,0,0,.2);border-radius:999px;padding:4px}.atabs button{flex:1;border:0;border-radius:999px;min-height:40px;background:transparent;color:#a7f3d0;font-weight:800;font-size:14px}.atabs button[aria-pressed=true]{background:#fff7ed;color:#0b4f4a}
+.aperks{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}.aperks span{background:var(--card);border-radius:999px;padding:5px 10px;font-size:12px;font-weight:700}
+.acard .gsm button{background:transparent;color:#fff7ed;border-color:#a7f3d0}.acard .gsm button[aria-pressed=true]{background:#fff7ed;color:#0b4f4a;border-color:#fff7ed}
+.gsm{display:flex;gap:8px;align-items:center;justify-content:flex-start}.gsm button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700}.gsm button[aria-pressed=true]{background:#0f766e;border-color:#0f766e;color:#fff}
+.rchips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.rchips button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 10px;font-size:13px;font-weight:700}.rchips button.on{background:#b91c1c;border-color:#b91c1c;color:#fff}
+.xcap{background:rgba(0,0,0,.28);border-radius:14px;padding:12px;font-size:16px;line-height:1.6;direction:rtl;text-align:right;min-height:60px}.xcap b{color:#fde68a}
+.xnote{display:block;direction:rtl;text-align:right;margin-top:8px;background:#f472b6;color:#fff;border-radius:10px;padding:6px 10px;font-size:14px;font-weight:800}
+.xtip{background:#f472b6;color:#fff;border-radius:14px;padding:12px;font-size:15px;line-height:1.6;direction:rtl;text-align:right}
+.xbar{height:5px;background:rgba(255,255,255,.2);border-radius:5px;overflow:hidden}.xbar i{display:block;height:100%;background:#fde68a;width:0;transition:width .4s}
+.xctl{display:flex;gap:6px}.xctl button{flex:1;border:0;border-radius:12px;min-height:42px;font-size:14px;font-weight:800;background:#fff7ed;color:#0b4f4a}
 .why{background:#f0fdf4;color:#14532d;border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
 .nav{display:flex;gap:10px}.nav .btn{flex:2}.nav .ghost{flex:1;min-height:50px}
 .big{font-size:52px;font-weight:800;text-align:center;line-height:1}
@@ -611,6 +642,7 @@ function render() {
   if (v === 'files') return filesView();
   if (v === 'addq') return addqView();
   if (v === 'mis') return misView();
+  if (v === 'fb') return fbView();
   if (v === 'quiz') return quizView();
   if (v === 'result') return resultView();
   if (v === 'simintro') return simIntro();
@@ -632,36 +664,37 @@ function header(right) {
 }
 
 function authView() {
-  const up = view.mode === 'signup', g = view.g || 'female';
-  app.innerHTML = header() + themeBar() + `
-  <div><h2 style="font-size:22px">${up ? 'Create your account' : 'Log in'}</h2><div class="sub ar" style="text-align:left">${up ? '(بس عشان نحفظ تقدمك، بدون أي شروط)' : '(ادخل باسم المستخدم وكلمة المرور)'}</div></div>
-  <form id="f" style="display:flex;flex-direction:column;gap:14px" novalidate>
+  const up = view.mode === 'signup', g = view.g || '';
+  app.innerHTML = header() + `
+  <div class="aperks ar"><span>مجاني ✅</span><span>+19 ألف سؤال 📝</span><span>مع الشرح 💡</span></div>
+  <div class="acard">
+  <div class="atabs"><button type="button" id="tsu" aria-pressed="${up}">Sign up · <span class="ar">حساب جديد</span></button><button type="button" id="tli" aria-pressed="${!up}">Log in · <span class="ar">دخول</span></button></div>
+  <form id="f" style="display:flex;flex-direction:column;gap:10px" novalidate>
     <div class="field"><label for="u">Username <span class="ar sub">(اسم المستخدم)</span></label><input id="u" autocomplete="username" autocapitalize="none" spellcheck="false" required></div>
     ${up ? `<div class="field"><label for="n">Display name <span class="ar sub">(الاسم اللي يطلع لك في التحفيز)</span></label><input id="n" class="ar" style="text-align:right" maxlength="30"></div>` : ''}
     <div class="field"><label for="p">Password <span class="ar sub">(كلمة المرور)</span></label><input id="p" type="password" autocomplete="${up ? 'new-password' : 'current-password'}" required></div>
-    ${up ? `<div class="field"><span style="font-weight:800">I am <span class="ar sub">(عشان نخاطبك صح)</span></span>
-      <div class="choice"><button type="button" data-g="female" aria-pressed="${g === 'female'}">👩 Female · أنثى</button><button type="button" data-g="male" aria-pressed="${g === 'male'}">👨 Male · ذكر</button></div></div>
-    <div class="field"><label for="e">Email · optional <span class="ar sub">(اختياري، عشان تسترجع حسابك)</span></label><input id="e" type="email" autocomplete="email" placeholder="you@example.com"></div>
-    <div class="warn ar">⚠️ احفظ كلمة المرور عندك. إذا ما حطيت إيميل، ما نقدر نسترجع حسابك لو نسيتها.</div>` : ''}
+    ${up ? `<div class="gsm ar"><span class="sub">أنا:</span><button type="button" data-g="female" aria-pressed="${g === 'female'}">أنثى 👩</button><button type="button" data-g="male" aria-pressed="${g === 'male'}">ذكر 👨</button></div>
+    <p class="ar sub" style="margin:0;font-size:12px;text-align:right">احفظ كلمة المرور عندك، ما نقدر نسترجعها لو نسيتها ⚠️</p>` : ''}
     <p class="err" id="err" role="alert"></p>
     <button class="btn" type="submit" id="go">${up ? 'Create account · <span class="ar">ابدأ</span>' : 'Log in · <span class="ar">دخول</span>'}</button>
-  </form>
-  <button class="link" id="sw" style="text-align:center">${up ? 'Already have an account? Log in' : 'New here? Create an account'}</button>${devHTML()}`;
-  bindTheme();
+  </form></div>
+  <button class="ghost ar" id="guest" style="min-height:46px">ادخل كضيف وتصفّح الموقع 👀 <span class="sub" style="font-size:12px">(بدون حفظ التقدم)</span></button>${devHTML()}`;
+  document.getElementById('guest').onclick = () => { uid = null; U = { username: 'guest', display_name: 'ضيف', gender: null, done: {}, saved: [], days: [], prefs: { per: 20 }, guest: true }; go('home'); };
   app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => { view.g = b.dataset.g; app.querySelectorAll('[data-g]').forEach(x => x.setAttribute('aria-pressed', x === b)); });
-  document.getElementById('sw').onclick = () => go('auth', { mode: up ? 'login' : 'signup' });
+  document.getElementById('tsu').onclick = () => go('auth', { mode: 'signup' });
+  document.getElementById('tli').onclick = () => go('auth', { mode: 'login' });
   document.getElementById('f').onsubmit = async ev => {
     ev.preventDefault();
     const u = document.getElementById('u').value.trim().toLowerCase(), p = document.getElementById('p').value, err = document.getElementById('err'), btn = document.getElementById('go');
     if (!/^[a-z0-9_.]{3,20}$/.test(u)) { err.textContent = 'Username: 3–20 English letters, numbers, _ or . (حروف إنجليزية وأرقام)'; return; }
     if (p.length < 6) { err.textContent = 'Password: at least 6 characters (6 خانات على الأقل)'; return; }
+    if (up && !view.g) { err.textContent = 'اختر أنثى أو ذكر 👆'; return; }
     const email = u + '@' + EMAIL_DOMAIN;
     btn.disabled = true; err.textContent = '';
     try {
       let res;
       if (up) {
-        const contact = document.getElementById('e').value.trim();
-        res = await db.auth.signUp({ email, password: p, options: { data: { username: u, display_name: document.getElementById('n').value.trim() || u, gender: view.g || 'female', contact_email: contact || null } } });
+        res = await db.auth.signUp({ email, password: p, options: { data: { username: u, display_name: document.getElementById('n').value.trim() || u, gender: view.g, contact_email: null } } });
         if (res.error) {
           const m = (res.error.message || '').toLowerCase();
           err.textContent = m.includes('registered') || m.includes('exists') ? 'This username is taken (اسم المستخدم مأخوذ)' : m.includes('rate') ? 'Too many tries, wait a bit (محاولات كثيرة، انتظر شوي)' : 'Error: ' + res.error.message;
@@ -673,7 +706,7 @@ function authView() {
         if (res.error) { err.textContent = 'Wrong username or password (البيانات غلط)'; btn.disabled = false; return; }
       }
       await loadUser(res.data.user);
-      go('home');
+      go('home'); if (/[?&]try=1/.test(location.search)) startTrial();
     } catch (e) { err.textContent = 'Connection problem, try again (مشكلة اتصال، جرب مرة ثانية)'; btn.disabled = false; console.error(e); }
   };
 }
@@ -686,7 +719,7 @@ function homeView() {
   if (pl && pl.past) planLine = `<span class="ar" style="font-size:12px;text-align:left">📅 موعد اختبارك فات، ${f ? 'حدّثيه' : 'حدّثه'} من هنا</span>`;
   else if (pl && pl.examDay) planLine = `<span class="ar" style="font-size:12px;text-align:left">🤲 اليوم اختبارك! الله يوفقك ويسهّل عليك</span>`;
   else if (pl) planLine = `<span class="ar" style="font-size:12px;text-align:left">⏳ باقي <b>${pl.days}</b> يوم · خطة اليوم: ${pl.doneToday}/${pl.perDay} ${pl.cur ? SEC[pl.cur.s].e : ''}</span>`;
-  app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">Log out</button>`) + `${U.notice && U.notice.t ? `<div class="cheer ar" id="ntc" style="white-space:pre-line;background:#f3e8ff;color:#581c87;border-color:#c084fc;position:relative;padding-left:36px">${esc(U.notice.t)}${U.notice.url ? `<a class="btn" href="${esc(U.notice.url)}" style="background:#7e22ce;margin-top:10px;display:flex;align-items:center;justify-content:center;text-decoration:none;color:#fff">${esc(U.notice.btn || 'افتح')}</a>` : ''}${U.notice.qid ? `<button class="btn" id="ntcq" style="background:#7e22ce;margin-top:10px;white-space:normal">👀 ${F() ? 'شوفي' : 'شوف'} السؤال بعد التعديل</button>` : ''}<button class="link" id="ntcx" aria-label="Close" style="position:absolute;left:8px;top:6px;color:#581c87">✕</button></div>` : ''}${dcRemindHTML()}` + `
+  app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">${U.guest ? 'Sign up · سجّل' : 'Log out'}</button>`) + `${U.guest ? `<button class="row" id="gsign" style="background:#e0f2fe;color:#0c4a6e"><span class="e">👀</span><span style="flex:1"><b class="ar" style="text-align:right">أنت داخل كضيف</b><span class="ar" style="color:#075985">تقدمك ما ينحفظ. سجّل حساب مجاني عشان نحفظ لك كل شي</span></span>›</button>` : ''}${U.notice && U.notice.t ? `<div class="cheer ar" id="ntc" style="white-space:pre-line;background:#f3e8ff;color:#581c87;border-color:#c084fc;position:relative;padding-left:36px">${esc(U.notice.t)}${U.notice.url ? `<a class="btn" href="${esc(U.notice.url)}" style="background:#7e22ce;margin-top:10px;display:flex;align-items:center;justify-content:center;text-decoration:none;color:#fff">${esc(U.notice.btn || 'افتح')}</a>` : ''}${U.notice.qid ? `<button class="btn" id="ntcq" style="background:#7e22ce;margin-top:10px;white-space:normal">👀 ${F() ? 'شوفي' : 'شوف'} السؤال بعد التعديل</button>` : ''}<button class="link" id="ntcx" aria-label="Close" style="position:absolute;left:8px;top:6px;color:#581c87">✕</button></div>` : ''}${dcRemindHTML()}` + `
   <section class="garden" style="padding:10px 14px"><div style="flex:none">${gardenSVG(SEC.map((_, i) => secPct(i)), pr.plant || 'rose', pr.pot || 'clay', 72)}</div>
   <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:6px"><b>🪴 My garden <span class="ar" style="font-size:13px">(زرعتي)</span></b>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">${SEC.map((S, i) => `<span style="font-size:11px;font-weight:700;text-align:center">${S.e} ${Math.round(secPct(i) * 100)}%<span class="bar sm" style="display:block;margin-top:3px"><i style="display:block;width:${Math.round(secPct(i) * 100)}%;background:${S.c}"></i></span></span>`).join('')}</div>
@@ -738,7 +771,8 @@ function homeView() {
   const eb = document.getElementById('ecg'); if (eb) eb.onclick = () => go('ecg');
   document.getElementById('secs').onclick = () => go('sections');
   document.getElementById('about').onclick = () => go('about');
-  document.getElementById('out').onclick = async () => { await pushUser(); await db.auth.signOut(); dirty = false; U = null; uid = null; go('auth', { mode: 'login' }); };
+  const gs = document.getElementById('gsign'); if (gs) gs.onclick = () => { U = null; go('auth', { mode: 'signup' }); };
+  document.getElementById('out').onclick = async () => { if (U.guest) { U = null; return go('auth', { mode: 'signup' }); } await pushUser(); await db.auth.signOut(); dirty = false; U = null; uid = null; go('auth', { mode: 'login' }); };
   document.getElementById('gar').onclick = () => go('garden');
   document.getElementById('day').onclick = () => go('daily');
   document.getElementById('sim').onclick = () => go('simintro');
@@ -1344,6 +1378,7 @@ function keepProg() {   // حفظ تلقائي بعد كل جواب، لكل ا�
   const p = pendGet(); p[k] = e; pendSet(p); saveUser(true);
 }
 function quizView() {
+  clearTimeout(xTimer);
   if (quiz.sim) return simView();
   const z = quiz, q = z.qs[z.i], S = SEC[q.s], picked = z.ans[z.i], shown = picked !== undefined && !z.sim;
   const right = Object.keys(z.ans).filter(k => z.ans[k] === z.qs[k].a).length;
@@ -1354,10 +1389,14 @@ function quizView() {
   <div class="prog" style="background:${S.soft}"><i style="width:${(z.i + 1) / z.qs.length * 100}%;background:${S.c}"></i></div></div>
   <div class="tags">${z.kind !== 'test' && S ? `<span class="tag" style="background:${S.soft};color:${S.c}">${S.e} ${S.en.replace(' Nursing', '')}</span>` : ''}${q.r ? '<span class="tag rep">⭐ Repeated question</span>' : ''}<span class="tag">${esc(q.t)}</span>${q.src ? `<span class="tag" style="background:#e0e7ff;color:#3730a3">📚 ${esc(q.src)}</span>` : ''}${q.d ? `<span class="tag">📅 ${fmtD(q.d)}</span>` : ''}</div>
   ${q.img ? `<a href="${esc(q.img)}" target="_blank" rel="noopener" aria-label="Open image full size"><img class="qimg" src="${esc(q.img)}" alt="Question image"></a>` : ''}
+  <div class="qbox">
   <div class="qtext">${esc(q.q)}</div>
   ${(z.tr || {})[z.i] ? `<div class="ar tr">(${q.qa ? esc(q.qa) : 'الترجمة العربية لهذا السؤال قيد الإضافة'})</div>` : ''}
-  <button class="trb ar" id="trb" aria-pressed="${!!(z.tr || {})[z.i]}">${(z.tr || {})[z.i] ? 'إخفاء الترجمة' : '🌐 ترجم السؤال'}</button>
+  <div class="qrow"><button class="trb ar" id="trb" aria-pressed="${!!(z.tr || {})[z.i]}">${(z.tr || {})[z.i] ? 'إخفاء الترجمة' : 'ترجم السؤال 🌐'}</button>${XON() && q.ex && q.ex.kw ? `<button class="trb ar" id="qxb" style="border-color:#f472b6;color:#fbcfe8">${F() ? 'اشرحي' : 'اشرح'} السؤال 💡</button>` : ''}</div>
+  <div id="xq"></div>
   <div class="opts">${opts}</div>
+  ${shown && XON() ? `<div id="xp" style="display:flex;flex-direction:column;gap:10px"><button class="xbtn ar" id="xpl">${F() ? 'اشرحي' : 'اشرح'} لي الإجابة 🎥</button></div>` : ''}
+  </div>
   ${shown ? `<div class="why"><b>${picked === q.a ? '✓ Correct! <span class="ar">(إجابة صحيحة)</span>' : `✗ The answer is ${'ABCD'[q.a]} <span class="ar">(هذي الإجابة الصحيحة)</span>`}</b>${q.w ? `<span class="ar" style="font-size:13px;background:#fef3c7;color:#92400e;border-radius:8px;padding:4px 8px">⚠️ ${typeof q.w === 'string' ? esc(q.w) : 'هذه الإجابة الأقرب للصحة لاختلاف المصادر'}</span>` : ''}${q.x ? `<span>${esc(q.x)}</span>` : ''}${q.xa ? `<span class="ar" style="font-size:14px">${esc(q.xa)}</span>` : (q.x ? '' : '<span class="ar" style="font-size:14px;text-align:left">(الشرح قيد الإضافة)</span>')}${q.t ? `<span style="font-size:13px;opacity:.85;margin-top:4px">📖 Topic: <b style="display:inline">${esc(q.t)}</b> <span class="ar">(${'ابحث عنه في كتابك للمزيد'})</span></span>` : ''}</div>` : ''}
   ${shown ? rptHTML(q) : ''}
   ${shown && (z.i + 1) % 10 === 0 ? ((z.i + 1) % 20 === 0 ? ayahHTML(z.i + dayNum()) : motiveHTML(z.i + dayNum())) : ''}
@@ -1366,6 +1405,8 @@ function quizView() {
   app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { if (!z.sim && z.ans[z.i] !== undefined) return; z.ans[z.i] = +b.dataset.k; if (!z.sim) misNote(z, q, z.ans[z.i]); keepProg(); render(); });
   document.getElementById('trb').onclick = () => { z.tr = z.tr || {}; z.tr[z.i] = !z.tr[z.i]; render(); };
   bindRpt(q);
+  const xb = document.getElementById('xpl'); if (xb) xb.onclick = () => xPlay(q, 'a');
+  const qb = document.getElementById('qxb'); if (qb) qb.onclick = () => xPlay(q, 'q');
   document.getElementById('pv').onclick = () => { z.i--; keepProg(); render(); };
   document.getElementById('nx').onclick = () => {
     if (!last) { z.i++; keepProg(); render(); scrollTo(0, 0); return; }
@@ -1375,24 +1416,84 @@ function quizView() {
   if (z.end) { const tick = () => { const left = Math.max(0, z.end - Date.now()), el = document.getElementById('tm'); if (el) el.textContent = '⏱ ' + Math.floor(left / 60000) + ':' + String(Math.floor(left / 1000) % 60).padStart(2, '0'); if (!left) { if (z.full && z.part === 1) toBreak(); else finish(); } }; tick(); timerId = setInterval(tick, 1000); }
 }
 
+/* ---------- الشرح المتحرك لأي سؤال ---------- */
+let xTimer = null;
+// الشرح المتحرك: يظهر في صفحة التجربة وحساب المالك بس، لين نعتمده للكل
+const XLIVE = false;
+const XON = () => XLIVE || /beta\.html$/.test(location.pathname) || (typeof U !== 'undefined' && U && U.username === 'mostly');
+function xSteps(q, mode) {
+  const ex = q.ex || {}, st = [], L = 'ABCD', W = k => (ex.why || {})[q._p ? q._p[k] : k];   // الخيارات مخلوطة، فنرجع لترتيبها الأصلي
+  if (mode === 'q') {   // شرح السؤال نفسه بس، بدون ما نكشف الإجابة
+    (ex.kw || []).forEach((k, i) => st.push({ kw: i, note: k[1], cap: `ننتبه للكلمة المهمة: <b>${esc(k[0])}</b> 🔍` }));
+    if (ex.key) st.push({ cap: esc(ex.key) });
+    st.push({ cap: `الحين ${F() ? 'جاوبي' : 'جاوب'} 👇` }); return st;
+  }
+  const wrong = [0, 1, 2, 3].filter(k => k !== q.a && q.o[k] !== undefined);
+  // نستبعد الخيارات الغلط بس إذا عندنا سبب لكل واحد، وإلا نروح للإجابة والشرح مباشرة
+  if (wrong.every(k => W(k))) wrong.forEach(k => st.push({ x: k, why: W(k), cap: `${L[k]}؟ ${esc(W(k))} ❌` }));
+  const parts = String(q.xa || q.x || '').split(/(?<=[.!؟?])\s+/).filter(t => t.trim());
+  st.push({ ok: 1, why: W(q.a) || '', cap: `✅ الإجابة الصحيحة: <b>${L[q.a]}</b>` + (parts[0] ? `<br>${esc(parts[0])}` : '') });
+  parts.slice(1).forEach(p => st.push({ cap: esc(p) }));
+  if (ex.tip) st.push({ tip: ex.tip });
+  return st;
+}
+function xPlay(q, mode) {
+  mode = mode || 'a';
+  const box = document.getElementById(mode === 'q' ? 'xq' : 'xp'); if (!box) return;
+  clearTimeout(xTimer);
+  const other = document.getElementById(mode === 'q' ? 'xp' : 'xq');   // شرح واحد يشتغل في نفس الوقت
+  if (other && other.querySelector('#xcap')) { if (other.id === 'xq') other.innerHTML = ''; else { other.innerHTML = `<button class="xbtn ar" id="xpl">${F() ? 'اشرحي' : 'اشرح'} لي الإجابة 🎥</button>`; document.getElementById('xpl').onclick = () => xPlay(q, 'a'); } }
+  const qt = document.querySelector('.qbox .qtext');
+  let h = esc(q.q); (q.ex && q.ex.kw || []).forEach((k, i) => { const t = esc(k[0]), j = h.toLowerCase().indexOf(t.toLowerCase()); if (j >= 0) h = h.slice(0, j) + `<span class="kw" data-kw="${i}">${h.slice(j, j + t.length)}</span>` + h.slice(j + t.length); });
+  qt.innerHTML = h + '<div id="xnt"></div>';
+  const opts = [...document.querySelectorAll('.qbox .opt')];
+  if (mode === 'a') opts.forEach(o => { o.classList.remove('ok', 'no', 'hl', 'xo', 'xok'); o.querySelectorAll('.xw').forEach(e => e.remove()); [...o.childNodes].forEach(n => { if (n.nodeType === 3 && /[✓✗]/.test(n.textContent)) n.remove(); }); });
+  const steps = xSteps(q, mode); let i = 0, playing = true;
+  box.innerHTML = `<div class="xcap" id="xcap">🎥 يبدأ الشرح…</div><div id="xtip"></div><div class="xbar"><i id="xbar"></i></div>
+  <div class="xctl"><button id="xbk" aria-label="الخطوة اللي قبل">⏮</button><button id="xpp">⏸ إيقاف</button><button id="xnx" aria-label="الخطوة اللي بعد">⏭</button><button id="xrp" aria-label="إعادة">🔁</button></div>`;
+  let fast = false; const pend = [];
+  const mark = (k, cls, txt) => { const o = opts[k]; if (!o) return; const done = () => { o.classList.remove('hl'); o.classList.add(cls); if (txt) { const s = document.createElement('span'); s.className = 'xw'; s.textContent = txt; o.appendChild(s); } }; if (fast) return done(); o.classList.add('hl'); pend.push(setTimeout(done, 600)); };
+  const reset = () => { pend.splice(0).forEach(clearTimeout); document.querySelectorAll('.qbox .kw').forEach(e => e.classList.remove('on', 'seen')); if (mode === 'a') opts.forEach(o => { o.classList.remove('hl', 'xo', 'xok'); o.querySelectorAll('.xw').forEach(e => e.remove()); }); document.getElementById('xtip').innerHTML = ''; const nt = document.getElementById('xnt'); if (nt) nt.innerHTML = ''; };
+  const goTo = n => { clearTimeout(xTimer); reset(); i = 0; fast = true; while (i < n) step(); fast = false; if (i === 0) { document.getElementById('xcap').innerHTML = '🎥 يبدأ الشرح…'; document.getElementById('xbar').style.width = '0'; } };
+  const step = () => {
+    if (i >= steps.length) return; const s = steps[i++];
+    document.querySelectorAll('.qbox .kw').forEach(e => { const on = s.kw !== undefined && +e.dataset.kw === s.kw; if (e.classList.contains('on') && !on) e.classList.add('seen'); e.classList.toggle('on', on); });
+    const nt = document.getElementById('xnt'); if (nt) nt.innerHTML = s.note ? `<span class="xnote">👆 ${esc(s.note)}</span>` : '';
+    if (s.x !== undefined) mark(s.x, 'xo', s.why ? '✗ ' + s.why : '');
+    if (s.ok) mark(q.a, 'xok', s.why ? '✓ ' + s.why : '');
+    if (s.cap) document.getElementById('xcap').innerHTML = s.cap;
+    if (s.tip) document.getElementById('xtip').innerHTML = `<div class="xtip">💡 ${esc(s.tip).replace(/\n/g, '<br>')}</div>`;
+    document.getElementById('xbar').style.width = (i / steps.length * 100) + '%';
+    if (i >= steps.length) { playing = false; const p = document.getElementById('xpp'); if (p) p.textContent = '▶️ تشغيل'; }
+  };
+  const tick = () => { if (!playing || !box.isConnected) return; step(); if (i < steps.length) xTimer = setTimeout(tick, 2500); };
+  document.getElementById('xpp').onclick = () => { if (i >= steps.length) return xPlay(q, mode); playing = !playing; document.getElementById('xpp').textContent = playing ? '⏸ إيقاف' : '▶️ تشغيل'; if (playing) tick(); else clearTimeout(xTimer); };
+  const pause = () => { playing = false; clearTimeout(xTimer); document.getElementById('xpp').textContent = '▶️ تشغيل'; };
+  document.getElementById('xnx').onclick = () => { pause(); step(); };
+  document.getElementById('xbk').onclick = () => { pause(); goTo(Math.max(0, i - 1)); };
+  document.getElementById('xrp').onclick = () => xPlay(q, mode);
+  xTimer = setTimeout(tick, 700);
+  box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
 /* ---------- بلاغ عن سؤال ---------- */
-const RPT = [['answer', '❌ الإجابة غلط'], ['translation', '🌐 خطأ في الترجمة'], ['question', '✍️ خطأ في السؤال أو الخيارات'], ['rationale', '💬 الشرح مو واضح أو غلط']];
+const RPT = [['answer', 'الإجابة غلط ❌'], ['translation', 'خطأ في الترجمة 🌐'], ['question', 'خطأ في السؤال أو الخيارات ✍️'], ['rationale', 'الشرح مو واضح أو غلط 💬']];
 const rptDone = new Set();
 function rptHTML(q) {
   if (rptDone.has(q.id)) return '<p class="sub ar" style="text-align:center;margin:0">✓ وصلنا بلاغك عن هالسؤال، شكرًا لك 💜</p>';
-  return `<div style="text-align:center"><button class="link ar" id="rpt" style="font-size:13px;opacity:.8">🚩 بلّغ عن السؤال</button></div>
-  <div id="rptbox" hidden class="why ar" style="gap:8px">
-    <b>وش المشكلة في السؤال؟</b>
-    ${RPT.map(([k, t]) => `<label style="display:flex;gap:8px;align-items:center;font-size:15px"><input type="radio" name="rk" value="${k}"> ${t}</label>`).join('')}
-    <textarea class="sugg" id="rpn" maxlength="500" dir="auto" style="min-height:70px" placeholder="ملاحظة (اختياري)، مثل: الإجابة الصحيحة D لأن…"></textarea>
-    <button class="btn" id="rps" style="background:#b91c1c">أرسل البلاغ</button>
+  return `<div style="text-align:center"><button class="link ar" id="rpt" style="font-size:13px;opacity:.8">بلّغ عن السؤال 🚩</button></div>
+  <div id="rptbox" hidden class="ar" style="display:flex;flex-direction:column;gap:8px;border:1.5px solid var(--line);border-radius:16px;padding:10px">
+    <div class="rchips">${RPT.map(([k, t]) => `<button data-rk="${k}">${t}</button>`).join('')}</div>
+    <div style="display:flex;gap:6px"><input class="srch" id="rpn" maxlength="500" dir="auto" style="min-height:42px;font-size:14px;flex:1" placeholder="ملاحظة (اختياري)"><button class="btn" id="rps" style="background:#b91c1c;min-height:42px;padding:0 14px;font-size:14px">أرسل</button></div>
   </div>`;
 }
 function bindRpt(q) {
   const b = document.getElementById('rpt'), box = document.getElementById('rptbox'); if (!b || !box) return;
   b.onclick = () => { box.hidden = !box.hidden; if (!box.hidden) box.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
+  let rk = null; box.querySelectorAll('[data-rk]').forEach(c => c.onclick = () => { rk = c.dataset.rk; box.querySelectorAll('[data-rk]').forEach(x => x.classList.toggle('on', x === c)); });
   document.getElementById('rps').onclick = async () => {
-    const k = (box.querySelector('input[name=rk]:checked') || {}).value, s = document.getElementById('rps');
+    const k = rk, s = document.getElementById('rps');
+    if (!uid) return toast('سجّل حساب عشان تقدر تبلّغ 🙏');
     if (!k) return toast('اختر نوع المشكلة أول ☝️');
     s.disabled = true;
     const note = document.getElementById('rpn').value.trim() || null;
@@ -1471,6 +1572,7 @@ function finish() {
   if (z.kind === 'ecg') { U.done.e = U.done.e || {}; U.done.e[z.t] = Math.max(pct, U.done.e[z.t] || 0); }
   if (!z.sim && z.s !== undefined) ipDrop(z.s, z.t);
   if (z.sim) z.qs.forEach((q, k) => { if (z.ans[k] !== undefined) misNote(z, q, z.ans[k], true); });
+  if (z.kind === 'trial') { saveUser(true); return go('fb'); }
   saveUser(); z.right = right; z.pct = pct; go('result');
 }
 function simReview(z) {   // بعد المحاكاة: كل الأسئلة الغلط مع الجواب الصحيح والراشونال
@@ -1712,6 +1814,7 @@ function suggView() {
   document.getElementById('bk').onclick = () => go('home');
   document.getElementById('ss').onclick = async () => {
     const b = document.getElementById('ss'), v = document.getElementById('st').value.trim();
+    if (!uid) return toast('سجّل حساب عشان تقدر ترسل 🙏');
     if (v.length < 2) return toast('اكتب اقتراحك أول ✍️');
     b.disabled = true;
     const { error } = await db.from('suggestions').insert({ username: U.username, body: v });
@@ -1761,6 +1864,32 @@ async function idsLoad(list) {
   ids.forEach((a, s) => a.forEach((id, i) => { if (need.has(id)) jobs.add((s < 4 ? s : META.news[s - 4]) + ':' + Math.floor(i / CH)); }));
   await Promise.all([...jobs].map(j => chunk(...j.split(':'))));
 }
+/* ---------- تجربة الشرح الجديد + التقييم ---------- */
+const TRY_IDS = [30257, 3134, 1];
+function startTrial() { const m = location.search.match(/[?&]q=(\d+)/), ids = m ? [+m[1], ...TRY_IDS] : TRY_IDS; busy(idsLoad(ids).then(() => 1), render).then(r => { if (!r) return; const qs = ids.map(i => byId.get(i)).filter(Boolean); if (qs.length) startQuiz({ kind: 'trial', qs, title: 'جرّب الشرح الجديد 🎥', back: { name: 'fb' } }); }); }
+function fbView() {
+  const f = F(), r = view.r || 0;
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="acard ar" style="text-align:center">
+    <b style="font-size:20px">وش رأيك في الشرح الجديد؟ 🎥</b>
+    <div id="stars" style="font-size:40px;letter-spacing:6px;direction:ltr">${[1, 2, 3, 4, 5].map(n => `<button data-st="${n}" style="background:none;border:0;font-size:40px;cursor:pointer;filter:${n <= r ? 'none' : 'grayscale(1) opacity(.45)'}">⭐</button>`).join('')}</div>
+    <textarea class="sugg ar" id="fbn" maxlength="1000" dir="auto" style="min-height:90px;background:#fff7ed;color:#0b4f4a" placeholder="وش عجبك؟ وش نعدّل؟ (اختياري)"></textarea>
+    <button class="btn" id="fbs" style="background:#f472b6">${f ? 'أرسلي' : 'أرسل'} رأيك</button>
+  </div>`;
+  document.getElementById('bk').onclick = () => go('home');
+  app.querySelectorAll('[data-st]').forEach(b => b.onclick = () => { view.r = +b.dataset.st; const t = document.getElementById('fbn').value; fbView(); document.getElementById('fbn').value = t; });
+  document.getElementById('fbs').onclick = async () => {
+    if (!uid) return toast('سجّل دخول أول 🙏');
+    if (!view.r) return toast(f ? 'اختاري عدد النجوم أول ⭐' : 'اختر عدد النجوم أول ⭐');
+    const b = document.getElementById('fbs'); b.disabled = true;
+    const { error } = await db.from('feedback').insert({ username: U.username, topic: 'explain-v1', rating: view.r, note: document.getElementById('fbn').value.trim() || null });
+    if (error && error.code !== '23505') { b.disabled = false; return toast('⚠️ ما انرسل، تأكد من الإنترنت'); }
+    P().tried = 1; saveUser(true); if (U.notice && U.notice.url) { U.notice = null; db.from('progress').update({ notice: null }).eq('user_id', uid).then(() => {}, () => {}); }
+    app.querySelector('.acard').innerHTML = `<b style="font-size:20px">شكرًا لك! رأيك بيفرق 💜</b><button class="btn" id="hm" style="background:#f472b6">رجوع للرئيسية</button>`;
+    document.getElementById('hm').onclick = () => go('home');
+  };
+}
+
 function misView() {
   if (!view.ok) { busy(idsLoad(misList()).then(() => 1), render).then(r => { if (r) { view.ok = 1; render(); } }); return; }
   const f = F(), qs = misList().map(id => byId.get(id)).filter(Boolean);
@@ -1820,7 +1949,7 @@ function savedView() {
         db.from('site_visits').insert({ visitor: vid, logged_in: !!data.session }).then(() => {}, () => {});
       }
     } catch (e) {}
-    if (data.session) { await loadUser(data.session.user); return go('home'); }
+    if (data.session) { await loadUser(data.session.user); go('home'); if (/[?&]try=1/.test(location.search)) startTrial(); return; }
   } catch (e) { console.error(e); }
   go('auth', { mode: 'signup' });
 })();
