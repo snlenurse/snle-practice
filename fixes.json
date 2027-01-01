@@ -164137,8 +164137,8 @@
   "ex": {
    "kw": [
     [
-     "highlighted part",
-     "الجزء الملون"
+     "highlighted area",
+     "المنطقة المظللة"
     ],
     [
      "heart",
@@ -164160,7 +164160,10 @@
     "الشريان انسد كامل والعضلة تموت، وش اسمها؟"
    ],
    "h": 1
-  }
+  },
+  "img": "img/heart-7687.png",
+  "q": "What does the highlighted area in the heart diagram indicate?",
+  "qa": "علامَ تدل المنطقة المظللة في رسمة القلب؟"
  },
  "6907": {
   "ex": {
