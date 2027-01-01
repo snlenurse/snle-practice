@@ -1863,7 +1863,7 @@ async function idsLoad(list) {
 }
 /* ---------- تجربة الشرح الجديد + التقييم ---------- */
 const TRY_IDS = [30257, 3134, 1];
-function startTrial() { busy(idsLoad(TRY_IDS).then(() => 1), render).then(r => { if (!r) return; const qs = TRY_IDS.map(i => byId.get(i)).filter(Boolean); if (qs.length) startQuiz({ kind: 'trial', qs, title: 'جرّب الشرح الجديد 🎥', back: { name: 'fb' } }); }); }
+function startTrial() { const m = location.search.match(/[?&]q=(\d+)/), ids = m ? [+m[1], ...TRY_IDS] : TRY_IDS; busy(idsLoad(ids).then(() => 1), render).then(r => { if (!r) return; const qs = ids.map(i => byId.get(i)).filter(Boolean); if (qs.length) startQuiz({ kind: 'trial', qs, title: 'جرّب الشرح الجديد 🎥', back: { name: 'fb' } }); }); }
 function fbView() {
   const f = F(), r = view.r || 0;
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
