@@ -92,7 +92,7 @@ h2{margin:4px 0 0;font-size:18px;font-weight:800}
 .qbox .qtext .kw{border-radius:6px;padding:0 3px;transition:.4s}.qbox .qtext .kw.on{background:#fde68a;box-shadow:0 0 0 3px #f472b6}.qbox .qtext .kw.seen{background:#fef3c7}
 .qbox .tr{background:rgba(255,255,255,.12);border-radius:12px;padding:8px 10px;color:#fff7ed}
 .qbox .trb{align-self:center;background:transparent;border:1.5px solid #a7f3d0;color:#a7f3d0}
-.qbox .opt{background:rgba(255,255,255,.12);border:2px solid rgba(167,243,208,.35);color:#fff7ed;flex-wrap:wrap;transition:.45s}
+.qbox .opt{background:rgba(255,255,255,.12);border:2px solid rgba(167,243,208,.35);color:#fff7ed;flex-wrap:wrap;transition:.25s}
 .qbox .opt .l{background:#a7f3d0;color:#0b4f4a}
 .qbox .opt.ok{background:#22c55e;border-color:#bbf7d0;color:#fff}.qbox .opt.ok .l{background:#fff;color:#15803d}
 .qbox .opt.no{background:#ef4444;border-color:#fecaca;color:#fff}.qbox .opt.no .l{background:#fff;color:#b91c1c}
@@ -109,7 +109,7 @@ h2{margin:4px 0 0;font-size:18px;font-weight:800}
 .xnote{display:block;direction:rtl;text-align:right;margin-top:8px;background:#f472b6;color:#fff;border-radius:10px;padding:6px 10px;font-size:14px;font-weight:800}
 .xtip{background:#f472b6;color:#fff;border-radius:14px;padding:12px;font-size:15px;line-height:1.6;direction:rtl;text-align:right}
 .xbar{height:5px;background:rgba(255,255,255,.2);border-radius:5px;overflow:hidden}.xbar i{display:block;height:100%;background:#fde68a;width:0;transition:width .4s}
-.xctl{display:flex;gap:8px}.xctl button{flex:1;border:0;border-radius:12px;min-height:42px;font-size:14px;font-weight:800;background:#fff7ed;color:#0b4f4a}
+.xctl{display:flex;gap:6px}.xctl button{flex:1;border:0;border-radius:12px;min-height:42px;font-size:14px;font-weight:800;background:#fff7ed;color:#0b4f4a}
 .why{background:#f0fdf4;color:#14532d;border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
 .nav{display:flex;gap:10px}.nav .btn{flex:2}.nav .ghost{flex:1;min-height:50px}
 .big{font-size:52px;font-weight:800;text-align:center;line-height:1}
@@ -1437,8 +1437,11 @@ function xPlay(q, mode) {
   if (mode === 'a') opts.forEach(o => { o.classList.remove('ok', 'no', 'hl', 'xo', 'xok'); o.querySelectorAll('.xw').forEach(e => e.remove()); [...o.childNodes].forEach(n => { if (n.nodeType === 3 && /[✓✗]/.test(n.textContent)) n.remove(); }); });
   const steps = xSteps(q, mode); let i = 0, playing = true;
   box.innerHTML = `<div class="xcap" id="xcap">🎥 يبدأ الشرح…</div><div id="xtip"></div><div class="xbar"><i id="xbar"></i></div>
-  <div class="xctl"><button id="xpp">⏸ إيقاف</button><button id="xnx">خطوة ⏭</button><button id="xrp">🔁 إعادة</button></div>`;
-  const mark = (k, cls, txt) => { const o = opts[k]; if (!o) return; o.classList.add('hl'); setTimeout(() => { o.classList.remove('hl'); o.classList.add(cls); if (txt) { const s = document.createElement('span'); s.className = 'xw'; s.textContent = txt; o.appendChild(s); } }, 1100); };
+  <div class="xctl"><button id="xbk" aria-label="الخطوة اللي قبل">⏮</button><button id="xpp">⏸ إيقاف</button><button id="xnx" aria-label="الخطوة اللي بعد">⏭</button><button id="xrp" aria-label="إعادة">🔁</button></div>`;
+  let fast = false; const pend = [];
+  const mark = (k, cls, txt) => { const o = opts[k]; if (!o) return; const done = () => { o.classList.remove('hl'); o.classList.add(cls); if (txt) { const s = document.createElement('span'); s.className = 'xw'; s.textContent = txt; o.appendChild(s); } }; if (fast) return done(); o.classList.add('hl'); pend.push(setTimeout(done, 600)); };
+  const reset = () => { pend.splice(0).forEach(clearTimeout); document.querySelectorAll('.qbox .kw').forEach(e => e.classList.remove('on', 'seen')); if (mode === 'a') opts.forEach(o => { o.classList.remove('hl', 'xo', 'xok'); o.querySelectorAll('.xw').forEach(e => e.remove()); }); document.getElementById('xtip').innerHTML = ''; const nt = document.getElementById('xnt'); if (nt) nt.innerHTML = ''; };
+  const goTo = n => { clearTimeout(xTimer); reset(); i = 0; fast = true; while (i < n) step(); fast = false; if (i === 0) { document.getElementById('xcap').innerHTML = '🎥 يبدأ الشرح…'; document.getElementById('xbar').style.width = '0'; } };
   const step = () => {
     if (i >= steps.length) return; const s = steps[i++];
     document.querySelectorAll('.qbox .kw').forEach(e => { const on = s.kw !== undefined && +e.dataset.kw === s.kw; if (e.classList.contains('on') && !on) e.classList.add('seen'); e.classList.toggle('on', on); });
@@ -1450,9 +1453,11 @@ function xPlay(q, mode) {
     document.getElementById('xbar').style.width = (i / steps.length * 100) + '%';
     if (i >= steps.length) { playing = false; const p = document.getElementById('xpp'); if (p) p.textContent = '▶️ تشغيل'; }
   };
-  const tick = () => { if (!playing || !document.getElementById('xp')) return; step(); if (i < steps.length) xTimer = setTimeout(tick, 3200); };
+  const tick = () => { if (!playing || !box.isConnected) return; step(); if (i < steps.length) xTimer = setTimeout(tick, 2500); };
   document.getElementById('xpp').onclick = () => { if (i >= steps.length) return xPlay(q, mode); playing = !playing; document.getElementById('xpp').textContent = playing ? '⏸ إيقاف' : '▶️ تشغيل'; if (playing) tick(); else clearTimeout(xTimer); };
-  document.getElementById('xnx').onclick = () => { clearTimeout(xTimer); step(); if (playing && i < steps.length) xTimer = setTimeout(tick, 3200); };
+  const pause = () => { playing = false; clearTimeout(xTimer); document.getElementById('xpp').textContent = '▶️ تشغيل'; };
+  document.getElementById('xnx').onclick = () => { pause(); step(); };
+  document.getElementById('xbk').onclick = () => { pause(); goTo(Math.max(0, i - 1)); };
   document.getElementById('xrp').onclick = () => xPlay(q, mode);
   xTimer = setTimeout(tick, 700);
   box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
