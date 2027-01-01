@@ -295,6 +295,32 @@ html.icu .gopt.ok{border-left-color:#16a34a}html.icu .gopt.no{border-left-color:
 .hzb{border:0;border-radius:14px;padding:12px;display:flex;align-items:center;gap:10px;color:#fff;text-align:left;width:100%;font:inherit;cursor:pointer}
 .hmini{border:0;border-radius:16px;padding:10px 2px;display:flex;flex-direction:column;align-items:center;gap:2px;font-family:'Tajawal',sans-serif;font-size:13px;font-weight:800;cursor:pointer;min-height:76px;justify-content:center}
 .hmini span{font-size:24px;line-height:1.2}
+
+/* موعد الاختبار والخطة */
+.exc{border-radius:22px;padding:16px;position:relative;direction:rtl;text-align:right;font-family:'Tajawal',sans-serif}
+.exc.e0{background:linear-gradient(135deg,#0b4f4a,#0f766e);color:#fff;display:flex;flex-direction:column;gap:8px}
+.exc.e0 .big{font-size:19px;font-weight:800}.exc.e0 p{margin:0;color:#ccfbf1;font-size:14px;line-height:1.6}
+.exc.e1{background:var(--bg);color:var(--ink);border:1px solid var(--line);box-shadow:0 6px 18px rgba(15,118,110,.12);display:flex;flex-direction:column;gap:10px}
+.exc .cta{border:0;border-radius:14px;padding:12px;font-weight:800;font-family:'Tajawal',sans-serif;font-size:15px;min-height:46px;cursor:pointer}
+.exc .num{flex:none;width:68px;height:68px;border-radius:20px;background:linear-gradient(135deg,#0b4f4a,#0f766e);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.exc .num b{font-size:26px;font-family:'Plus Jakarta Sans',sans-serif}.exc .num span{font-size:12px;margin-top:3px}
+.etk{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--card);color:var(--ink);text-align:right;width:100%;font-family:'Tajawal',sans-serif;font-size:14px;cursor:pointer;min-height:48px}
+.etk i{flex:none;width:24px;height:24px;border-radius:8px;border:2px solid #0f766e;display:flex;align-items:center;justify-content:center;font-style:normal;color:#fff;font-size:14px}
+.etk.on{opacity:.6;text-decoration:line-through}.etk.on i{background:#0f766e}
+.pq{font-family:'Tajawal',sans-serif;direction:rtl;text-align:right;font-weight:800;font-size:16px;margin:8px 0 0}
+.pch{display:flex;flex-wrap:wrap;gap:8px;direction:rtl}
+.pch button{border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;padding:10px 14px;font-family:'Tajawal',sans-serif;font-weight:800;min-height:46px;cursor:pointer}
+.pch button[aria-pressed=true]{border-color:#0f766e;background:#f0fdfa;color:#0f766e}
+.pph{display:flex;gap:10px;align-items:stretch;direction:rtl;font-family:'Tajawal',sans-serif}
+.pph .ln{flex:none;width:6px;border-radius:9px}.pph .bx{flex:1;border:1px solid var(--line);border-radius:14px;padding:10px 12px;text-align:right}
+.pph .bx b{display:block;font-size:15px}.pph .bx small{color:var(--mut);font-size:13px}
+.sheet{border:1px solid #e5e7eb;border-radius:16px;overflow:hidden;direction:rtl;font-family:'Tajawal',sans-serif;background:#fff;color:#111827}
+.sheet .shd{background:linear-gradient(135deg,#0b4f4a,#0f766e);color:#fff;padding:14px;display:flex;align-items:center;gap:10px}
+.sheet .shd b{font-size:18px;display:block}.sheet .shd span{font-size:12px;color:#ccfbf1}
+.pcal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.pcal div{border-radius:8px;padding:4px;min-height:60px;font-size:10px;line-height:1.3;background:#f9fafb;border:1px solid #eef2f7}.pcal div b{display:block;font-size:11px}
+.pcal .mh{grid-column:1/-1;min-height:0;background:none;border:0;font-size:14px;font-weight:800;color:#0f766e;padding:6px 2px 0}
+@media print{body *{visibility:hidden}#psheet,#psheet *{visibility:visible}#psheet{position:absolute;left:0;top:0;width:100%;border:0}}
 </style>
 </head>
 <body>
@@ -673,6 +699,9 @@ function render() {
   if (v === 'about') return aboutView();
   if (v === 'rep') return repView();
   if (v === 'reps') return repsView();
+  if (v === 'pset') return psetView();
+  if (v === 'plan') return planView();
+  if (v === 'pcal') return pcalView();
   if (v === 'search') return searchView();
   if (v === 'sugg') return suggView();
   if (v === 'files') return filesView();
@@ -796,6 +825,137 @@ function bindSecBox() {
   document.getElementById('day').onclick = () => go('daily');
   document.getElementById('sim').onclick = () => go('simintro');
 }
+
+/* ---------- موعد الاختبار: خطة يوم بيوم حسب الأولوية ---------- */
+const SHORT = ['الأساسيات', 'البالغين', 'الأم والطفل', 'الإدارة'];
+const WDN = ['أحد', 'إثنين', 'ثلاثاء', 'أربعاء', 'خميس', 'جمعة', 'سبت'];
+const addDays = (k, n) => { const x = new Date(k + 'T12:00'); x.setDate(x.getDate() + n); return dayKey(x); };
+const fmtS = k => new Date(k + 'T12:00').toLocaleDateString('ar-SA-u-ca-gregory-nu-latn', { day: 'numeric', month: 'short' });
+function weakSec() {   // أضعف قسم من نسب الصح في اختباراته
+  const sum = [0, 0, 0, 0], n = [0, 0, 0, 0];
+  for (const k in U.done) { let sc = -1; if (/^r[0-3]$/.test(k)) sc = +k[1]; else if (META.K[k]) sc = unit(k).s; if (sc < 0) continue;
+    for (const t in U.done[k]) { sum[sc] += +U.done[k][t] || 0; n[sc]++; } }
+  let w = -1, best = 101; n.forEach((c, i) => { if (c >= 2) { const a = sum[i] / c; if (a < best) { best = a; w = i; } } });
+  return w < 0 ? null : { s: w, pct: Math.round(best) };
+}
+function tdayN(keys) { const t = P().tday; if (!t || t.d !== gday()) return 0; return keys.reduce((a, k) => a + (t.k[k] || 0), 0); }
+function examPlan() {
+  const pr = P(); if (!pr.exam) return null;
+  const D = Math.round((new Date(pr.exam + 'T12:00') - new Date(gday() + 'T12:00')) / 864e5);
+  if (D < 0) return { past: true }; if (D === 0) return { examDay: true };
+  const per = pr.dper || 40, tpd = Math.max(1, Math.round(per / 20)), sd = pr.sdays && pr.sdays.length ? pr.sdays : [0, 1, 2, 3, 4, 5, 6];
+  const rev = D >= 10 ? 3 : D >= 5 ? 1 : 0, wk = weakSec(), order = wk ? [wk.s, ...[1, 2, 0, 3].filter(x => x !== wk.s)] : [1, 2, 0, 3];
+  const q = [];   // طابور الاختبارات بالأولوية: الزبدة ثم باقي الأقسام
+  order.forEach(sc => { const dn = U.done['r' + sc] || {}; for (let t = 0; t < repsN(sc); t++) if (!(String(t) in dn)) q.push({ kind: 'ess', s: sc, t }); });
+  order.forEach(sc => { const dn = U.done[sc] || {}; for (let t = 0; t < TESTS[sc]; t++) if (!(String(t) in dn)) q.push({ kind: 'sec', s: sc, t }); });
+  const days = []; let k = 0;
+  for (let d = 0; d < D; d++) {
+    const dk = addDays(gday(), d), wd = new Date(dk + 'T12:00').getDay();
+    if (d >= D - rev) { days.push({ dk, type: 'rev' }); continue; }
+    if (!sd.includes(wd)) { days.push({ dk, type: 'rest' }); continue; }
+    if (wd === 5 && D - rev > 7) { days.push({ dk, type: 'sim' }); continue; }
+    const part = q.slice(k, k + tpd); k += part.length;
+    days.push(part.length ? { dk, type: 'study', part } : { dk, type: 'extra' });
+  }
+  return { D, per, tpd, sd, rev, wk, days, left: q.length - k, order };
+}
+const partLabel = part => { const g = []; part.forEach(x => { const last = g[g.length - 1]; if (last && last.kind === x.kind && last.s === x.s) last.ts.push(x.t + 1); else g.push({ kind: x.kind, s: x.s, ts: [x.t + 1] }); });
+  return g.map(x => `${x.kind === 'ess' ? '⭐ زبدة' : SEC[x.s].e + ' أسئلة'} ${SHORT[x.s]}: ${x.ts.length > 1 ? 'اختبار ' + x.ts[0] + '–' + x.ts[x.ts.length - 1] : 'اختبار ' + x.ts[0]}`).join(' + '); };
+function dayLabel(d) { return d.type === 'rest' ? 'راحة 😴' : d.type === 'rev' ? 'مراجعة أخطائي 🔁' : d.type === 'sim' ? 'محاكاة كاملة ⏱️' : d.type === 'extra' ? 'تجميعات 📅' : partLabel(d.part); }
+const dayColor = d => d.type === 'rest' ? '#d1d5db' : d.type === 'rev' ? '#f472b6' : d.type === 'sim' ? '#7c3aed' : d.type === 'extra' ? '#be123c' : SEC[d.part[0].s].c;
+function todayTasks(pl) {
+  const d = pl.days[0], f = F(), out = [];
+  if (d.type === 'study') { const g = []; d.part.forEach(x => { const l = g[g.length - 1]; if (l && l.kind === x.kind && l.s === x.s) l.n++; else g.push({ kind: x.kind, s: x.s, t: x.t, n: 1 }); });
+    g.forEach(x => { const S = SEC[x.s], nm = (x.kind === 'ess' ? '⭐ زبدة ' : S.e + ' أسئلة ') + SHORT[x.s], dn = Math.min(x.n, tdayN(x.kind === 'ess' ? ['r' + x.s] : [String(x.s)]));
+      out.push({ t: `${x.n === 1 ? 'اختبار واحد' : x.n === 2 ? 'اختبارين' : x.n + ' اختبارات'} من ${nm}${x.n > 1 ? ` (${dn}/${x.n})` : ''}`, on: dn >= x.n, go: x.kind === 'ess' ? () => startRepS(x.s, x.t) : () => openTest(String(x.s), x.t) }); }); }
+  if (d.type === 'sim') out.push({ t: 'محاكاة الأسبوع ⏱️ (200 أو 20 سؤال)', on: tdayN(['sim']) > 0, go: () => go('simintro') });
+  if (d.type === 'rev') out.push({ t: `راجع أخطائي 🔁 (${misList().length} سؤال)`, on: tdayN(['m']) > 0, go: () => go('mis') });
+  if (d.type === 'extra') out.push({ t: `${f ? 'حلّي' : 'حل'} من التجميعات 📅`, on: tdayN(Object.keys((P().tday || {}).k || {}).filter(x => x.startsWith('d:'))) > 0, go: () => go('daily') });
+  if (d.type === 'rest') out.push({ t: 'اليوم راحة 😴 ولو عندك وقت، تحدي اليوم يكفي', on: false, rest: true });
+  if (P().lvl) { const dc = dcState(), tries = dc.d === gday() ? dc.k || 1 : 0; out.push({ t: 'تحدي اليوم 🚑', on: tries > 0, go: () => go('dintro') }); }
+  return out;
+}
+function examCardHTML() {
+  if (U.guest) return '';
+  const pl = examPlan(), f = F();
+  if (!pl) return `<div class="exc e0"><span class="big">📅 متى اختبارك؟</span><p>${f ? 'حددي' : 'حدد'} موعد اختبارك، ونسوي لك خطة على قد وقتك، ونقولك وش ${f ? 'تحلين' : 'تحل'} كل يوم.</p><button class="cta" id="exset" style="background:#f472b6;color:#fff">${f ? 'حددي' : 'حدد'} موعد اختباري</button></div>`;
+  if (pl.past || pl.examDay) return `<div class="exc e0"><span class="big">${pl.examDay ? '🤲 اليوم اختبارك! الله يوفقك' : '📅 موعد اختبارك فات'}</span><p>${pl.examDay ? `${f ? 'توكلي' : 'توكل'} على الله، ${f ? 'وانتي' : 'وانت'} قدها 🤍` : `إذا عندك موعد جديد ${f ? 'حدّثيه' : 'حدّثه'} من هنا.`}</p><button class="cta" id="exset" style="background:#fff;color:#0f766e">${pl.examDay ? 'موعد جديد' : (f ? 'حدّثي الموعد' : 'حدّث الموعد')}</button></div>`;
+  const tk = todayTasks(pl), real = tk.filter(x => !x.rest), dn = real.filter(x => x.on).length;
+  return `<div class="exc e1"><div style="display:flex;align-items:center;gap:12px"><div class="num"><b>${pl.D}</b><span>${pl.D === 1 ? 'يوم' : pl.D === 2 ? 'يومين' : pl.D <= 10 ? 'أيام' : 'يوم'}</span></div><div style="flex:1"><b style="font-size:17px">باقي على اختبارك</b><div style="font-size:13px;color:var(--mut)">${fmtS(P().exam)} · ${pl.per} سؤال باليوم</div><div class="bar sm" style="margin-top:6px"><i style="width:${real.length ? Math.round(dn / real.length * 100) : 0}%;background:#0f766e"></i></div></div></div>
+  <b style="font-size:15px">مهمة اليوم${real.length ? ` (${dn}/${real.length})` : ''}</b>${tk.map((x, i) => `<button class="etk${x.on ? ' on' : ''}" data-tk="${i}" ${x.rest ? 'style="cursor:default"' : ''}><i>${x.on ? '✓' : ''}</i><span style="flex:1">${x.t}</span>${x.go && !x.on ? '‹' : ''}</button>`).join('')}
+  <div style="display:flex;gap:8px"><button class="cta" id="explan" style="flex:1;background:#0f766e;color:#fff">${f ? 'شوفي' : 'شوف'} خطتي ›</button><button class="cta" id="exset" style="background:#f0fdfa;color:#0f766e;border:1px solid #99f6e4" aria-label="Edit plan">⚙️</button></div></div>`;
+}
+function bindExamCard() {
+  const s1 = document.getElementById('exset'); if (s1) s1.onclick = () => go('pset');
+  const s2 = document.getElementById('explan'); if (s2) s2.onclick = () => go('plan');
+  const pl = examPlan(); if (!pl || !pl.days) return; const tk = todayTasks(pl);
+  app.querySelectorAll('[data-tk]').forEach(b => { const x = tk[+b.dataset.tk]; if (x && x.go) b.onclick = x.go; });
+}
+function psetView() {
+  const pr = P(), f = F(), sd = pr.sdays && pr.sdays.length ? pr.sdays.slice() : [0, 1, 2, 3, 4, 5, 6];
+  let per = pr.dper || 40;
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="exc e0"><span class="big">📅 خطة اختبارك</span><p>3 أسئلة بس ونسوي لك الخطة</p></div>
+  <p class="pq">1) متى اختبارك؟</p><input id="exd" type="date" min="${addDays(gday(), 1)}" value="${esc(pr.exam || addDays(gday(), 45))}" style="width:100%">
+  <div class="pch">${[14, 30, 45, 60, 90].map(n => `<button data-d="${n}">بعد ${n} يوم</button>`).join('')}</div>
+  <p class="pq">2) كم سؤال ${f ? 'تقدرين تحلين' : 'تقدر تحل'} باليوم؟</p>
+  <div class="pch" id="pp">${[[20, '20 · خفيف'], [40, '40 · متوسط'], [60, '60 · قوي'], [100, '100 · مكثف']].map(([n, l]) => `<button data-p="${n}" aria-pressed="${per === n}">${l}</button>`).join('')}</div>
+  <p class="pq">3) أي أيام ${f ? 'تقدرين تذاكرين' : 'تقدر تذاكر'} فيها؟</p>
+  <div class="pch" id="pw">${WDN.map((n, i) => `<button data-w="${i}" aria-pressed="${sd.includes(i)}">${n}</button>`).join('')}</div>
+  <span class="ar sub" style="text-align:right">${f ? 'شيلي' : 'شيل'} أيام الدوام، والخطة ما تحط فيها مذاكرة</span>
+  <button class="btn" id="pgo" style="background:#0f766e;margin-top:8px">سوّ خطتي ✨</button>
+  ${pr.exam ? `<button class="link" id="pdel" style="color:#b91c1c;align-self:center">${f ? 'احذفي' : 'احذف'} موعد الاختبار</button>` : ''}`;
+  document.getElementById('bk').onclick = () => go('home');
+  app.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { document.getElementById('exd').value = addDays(gday(), +b.dataset.d); });
+  app.querySelectorAll('[data-p]').forEach(b => b.onclick = () => { per = +b.dataset.p; app.querySelectorAll('[data-p]').forEach(x => x.setAttribute('aria-pressed', x === b)); });
+  app.querySelectorAll('[data-w]').forEach(b => b.onclick = () => { const i = +b.dataset.w, j = sd.indexOf(i); if (j >= 0) { if (sd.length > 1) sd.splice(j, 1); } else sd.push(i); b.setAttribute('aria-pressed', sd.includes(i)); });
+  document.getElementById('pgo').onclick = () => { const v = document.getElementById('exd').value; if (!v || v <= gday()) return toast('حط تاريخ بعد اليوم'); pr.exam = v; pr.dper = per; pr.sdays = sd.sort(); saveUser(); go('plan'); };
+  const pd = document.getElementById('pdel'); if (pd) pd.onclick = () => { pr.exam = null; saveUser(); go('home'); };
+}
+function planView() {
+  const pl = examPlan(), f = F(); if (!pl || !pl.days) return go('pset');
+  const segs = []; pl.days.forEach(d => { if (d.type !== 'study') return; d.part.forEach(x => { const l = segs[segs.length - 1]; if (l && l.kind === x.kind && l.s === x.s) { l.n++; l.d2 = d.dk; } else segs.push({ kind: x.kind, s: x.s, n: 1, d1: d.dk, d2: d.dk }); }); });
+  const sims = pl.days.filter(d => d.type === 'sim').length, sdTxt = pl.sd.length === 7 ? 'كل يوم' : pl.sd.length + ' أيام بالأسبوع';
+  const names = x => x.kind === 'ess' ? `⭐ زبدة ${SHORT[x.s]}` : `${SEC[x.s].e} أسئلة ${SHORT[x.s]}`;
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="exc e0"><span class="big">🗓️ خطتي · باقي ${pl.D} يوم</span><p>الاختبار ${fmtS(P().exam)} · ${pl.per} سؤال باليوم · ${sdTxt}</p>${pl.wk ? `<p style="font-size:13px">📉 قسمك الأضعف من حلّك: ${SHORT[pl.wk.s]} (صحّك فيه ${pl.wk.pct}%)، فبدأنا فيه</p>` : ''}</div>
+  <b class="ar" style="text-align:right;font-size:16px">الترتيب: الأهم أول</b>
+  ${segs.map(x => `<div class="pph"><span class="ln" style="background:${SEC[x.s].c}"></span><div class="bx"><b>${names(x)}</b><small>${x.n} ${x.n <= 10 && x.n > 2 ? 'اختبارات' : x.n === 2 ? 'اختبارين' : 'اختبار'} · ${fmtS(x.d1)} ← ${fmtS(x.d2)}</small></div></div>`).join('')}
+  ${sims ? `<div class="pph"><span class="ln" style="background:#7c3aed"></span><div class="bx"><b>⏱️ محاكاة كاملة كل جمعة</b><small>${sims} ${sims <= 10 && sims > 2 ? 'محاكاات' : 'محاكاة'} · مثل الاختبار الحقيقي</small></div></div>` : ''}
+  ${pl.rev ? `<div class="pph"><span class="ln" style="background:#f472b6"></span><div class="bx"><b>🔁 آخر ${pl.rev === 1 ? 'يوم' : pl.rev + ' أيام'}: مراجعة أخطائي</b><small>${fmtS(addDays(P().exam, -pl.rev))} ← ${fmtS(addDays(P().exam, -1))}</small></div></div>` : ''}
+  <button class="btn" id="pcal" style="background:#f472b6">⬇️ ${f ? 'نزّلي' : 'نزّل'} جدولي يوم بيوم</button>
+  <button class="btn" id="pset" style="background:var(--card);color:#0f766e;border:1px solid var(--line)">⚙️ ${f ? 'عدّلي' : 'عدّل'} الخطة</button>`;
+  document.getElementById('bk').onclick = () => go('home');
+  document.getElementById('pcal').onclick = () => go('pcal');
+  document.getElementById('pset').onclick = () => go('pset');
+}
+function pcalView() {
+  const pl = examPlan(), f = F(); if (!pl || !pl.days) return go('pset');
+  const ex = P().exam, days = pl.days.concat([{ dk: ex, type: 'exam' }]), first = days[0].dk, fw = new Date(first + 'T12:00').getDay();
+  let cells = '', cur = '';
+  for (let i = 0; i < days.length; i++) {
+    const d = days[i], m = d.dk.slice(0, 7);
+    if (m !== cur) { cur = m; cells += `<div class="mh">${new Date(d.dk + 'T12:00').toLocaleDateString('ar-SA-u-ca-gregory-nu-latn', { month: 'long', year: 'numeric' })}</div>` + '<div style="opacity:0"></div>'.repeat(new Date(d.dk + 'T12:00').getDay()); }
+    const c = d.type === 'exam' ? '#0f766e' : dayColor(d), t = d.type === 'exam' ? 'يوم الاختبار 🤲' : dayLabel(d);
+    cells += `<div style="border-top:4px solid ${c};${d.type === 'rest' ? 'opacity:.5' : ''}${d.type === 'exam' ? ';background:#ccfbf1' : ''}"><b>${+d.dk.slice(8)}</b>${esc(t)}</div>`;
+  }
+  // الشبكة تبدأ بسطر أسماء الأيام
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ ${f ? 'خطتي' : 'خطتي'}</button></div>
+  <div class="sheet" id="psheet"><div class="shd"><img src="icon-192.png" alt="" style="width:40px;height:40px;border-radius:10px"><div><b>جدول مذاكرة ${esc(nm())} 📅</b><span>اختبار الهيئة ${fmtS(ex)} · ${pl.per} سؤال باليوم · ${pl.sd.length === 7 ? 'كل يوم' : pl.sd.length + ' أيام بالأسبوع'} · SNLE Practice</span></div></div>
+  <div style="padding:8px"><div class="pcal" style="margin-bottom:4px">${WDN.map(x => `<div style="min-height:0;background:#f0fdfa;text-align:center;font-weight:800;color:#0f766e">${x}</div>`).join('')}</div><div class="pcal" id="pcg">${cells}</div></div></div>
+  <button class="btn" id="dlimg" style="background:#0f766e">⬇️ ${f ? 'نزّليه' : 'نزّله'} صورة</button>
+  <button class="btn" id="dlpdf" style="background:#f472b6">🖨️ ${f ? 'نزّليه' : 'نزّله'} PDF</button>
+  <span class="ar sub" style="text-align:right">في PDF: ${f ? 'اختاري' : 'اختر'} "حفظ كـ PDF" من نافذة الطباعة</span>`;
+  document.getElementById('bk').onclick = () => go('plan');
+  document.getElementById('dlpdf').onclick = () => window.print();
+  document.getElementById('dlimg').onclick = async () => {
+    try {
+      if (!window.html2canvas) await new Promise((ok, no) => { const sc = document.createElement('script'); sc.src = 'js/html2canvas.min.js'; sc.onload = ok; sc.onerror = no; document.head.appendChild(sc); });
+      const cv = await html2canvas(document.getElementById('psheet'), { scale: 2, backgroundColor: '#ffffff' });
+      const a = document.createElement('a'); a.href = cv.toDataURL('image/png'); a.download = 'جدول-مذاكرة-SNLE.png'; document.body.appendChild(a); a.click(); a.remove();
+    } catch (e) { toast('ما قدرنا ننزّل الصورة، جرّب PDF'); }
+  };
+}
 function homeView() {
   const st = streakInfo(U), f = F(), td = totalDone(), all = TESTS.reduce((a, b) => a + b, 0);
   const greet = st.n ? `هلا ${esc(nm())}! ${f ? 'مكمّلة' : 'مكمّل'} ${st.n} ${st.n === 1 ? 'يوم' : 'أيام'} ورا بعض 👏` : `هلا ${esc(nm())}! ${f ? 'خلّصي' : 'خلّص'} اختبار اليوم وابدأ الستريك 🔥`;
@@ -806,6 +966,7 @@ function homeView() {
   else if (pl) planLine = `<span class="ar" style="font-size:12px;text-align:left">⏳ باقي <b>${pl.days}</b> يوم · خطة اليوم: ${pl.doneToday}/${pl.perDay} ${pl.cur ? SEC[pl.cur.s].e : ''}</span>`;
   app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">${U.guest ? 'Sign up · سجّل' : 'Log out'}</button>`) + `${U.guest ? `<button class="row" id="gsign" style="background:#e0f2fe;color:#0c4a6e"><span class="e">👀</span><span style="flex:1"><b class="ar" style="text-align:right">أنت داخل كضيف</b><span class="ar" style="color:#075985">تقدمك ما ينحفظ. سجّل حساب مجاني عشان نحفظ لك كل شي</span></span>›</button>` : ''}${noticeHTML()}` + `
   ${contHTML()}
+  ${examCardHTML()}
   <section class="gar2"><button class="cust" id="gar">⚙️ ${F() ? 'خصّصي' : 'خصّص'}</button><b class="gt">زرعتي 🌱</b><div style="margin-top:22px">${gardenSVG(SEC.map((_, i) => secPct(i)), pr.plant || 'rose', pr.pot || 'clay', 124)}</div>${SEC.every((_, i) => !secPct(i)) ? `<span class="ar" style="font-size:13px;color:#047857;font-weight:700">${F() ? 'حلّي' : 'حل'} اختبارات الأقسام وتكبر زرعتك 🌱</span>` : ''}<span class="ay">﴿وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ﴾</span></section>
   <section class="hbox"><div class="bh"><b>🚀 Start here</b><span class="ar">ابدأ من هنا</span></div>
   <button class="hsr" id="about" style="background:#0f766e;color:#fff;border:0"><span style="flex:none;width:48px;height:48px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;padding:4px"><img src="img/scfhs.jpg" alt="SCFHS logo" style="width:100%;height:auto"></span><span style="flex:1"><b>About the SNLE</b><span class="ar" style="display:block;font-size:13px;color:#ccfbf1;text-align:left">(عن اختبار الهيئة: شكله، درجاته، التسجيل فيه)</span></span>›</button>
@@ -839,7 +1000,7 @@ function homeView() {
   const vb = document.getElementById('vax'); if (vb) vb.onclick = () => go('vax');
   const pb = document.getElementById('pdm'); if (pb) pb.onclick = () => go('pdm');
   const eb = document.getElementById('ecg'); if (eb) eb.onclick = () => go('ecg');
-  bindSecBox();
+  bindSecBox(); bindExamCard();
   document.getElementById('about').onclick = () => go('about');
   const gs = document.getElementById('gsign'); if (gs) gs.onclick = () => { U = null; go('auth', { mode: 'signup' }); };
   document.getElementById('out').onclick = async () => { if (U.guest) { U = null; return go('auth', { mode: 'signup' }); } await pushUser(); await db.auth.signOut(); dirty = false; U = null; uid = null; go('auth', { mode: 'login' }); };
@@ -1277,14 +1438,11 @@ function gardenView() {
   <h2>Choose your pot <span class="ar sub">(${f ? 'اختاري' : 'اختر'} الحوض)</span></h2>
   <div class="pick">${POTS.map(x => `<button data-pot="${x.k}" aria-pressed="${pot === x.k}">${gardenSVG([1, 0, 0, 0], plant, x.k, 70)}<span class="ar">${x.ar}</span></button>`).join('')}</div>
   <h2>My exam date <span class="ar sub">(موعد اختباري)</span></h2>
-  <div class="field"><label for="ex" class="ar" style="text-align:left;font-weight:600;font-size:14px">${f ? 'حطي' : 'حط'} تاريخ اختبارك، والخطة تنحسب تلقائيًا حسب الأيام الباقية والاختبارات اللي باقية لك ونسبة كل قسم 👇</label>
-  <input id="ex" type="date" value="${esc(pr.exam || '')}" min="${today()}"></div>
-  ${planHTML}`;
+  <button class="row" id="toplan" style="background:#0f766e;color:#fff"><span class="e">📅</span><span style="flex:1"><b>${pr.exam ? 'My study plan' : 'Set your exam date'}</b><span class="ar" style="color:#ccfbf1">${pr.exam ? `(اختبارك ${fmtS(pr.exam)} · شوف خطتك وجدولك)` : `(${f ? 'حددي' : 'حدد'} موعد اختبارك ونسوي لك خطة)`}</span></span>›</button>`;
   document.getElementById('bk').onclick = () => go('home');
   app.querySelectorAll('[data-plant]').forEach(b => b.onclick = () => { pr.plant = b.dataset.plant; saveUser(); render(); });
   app.querySelectorAll('[data-pot]').forEach(b => b.onclick = () => { pr.pot = b.dataset.pot; saveUser(); render(); });
-  document.getElementById('ex').onchange = e => { pr.exam = e.target.value || null; saveUser(); render(); };
-  const gt = document.getElementById('gotoday'); if (gt) gt.onclick = () => go('unit', { k: String(pl.cur.s) });
+  document.getElementById('toplan').onclick = () => go(pr.exam ? 'plan' : 'pset');
 }
 
 /* ---------- daily compilations: past months whole, current month in weeks ---------- */
@@ -1677,6 +1835,7 @@ function toBreak() {
 function finish() {
   const z = quiz, right = z.qs.filter((q, k) => z.ans[k] === q.a).length, pct = Math.round(right / z.qs.length * 100);
   U.days = Array.from(new Set(U.days.concat(today())));
+  { const pr = P(), tk = z.sim ? 'sim' : z.s !== undefined ? String(z.s) : z.kind; if (!pr.tday || pr.tday.d !== gday()) pr.tday = { d: gday(), k: {} }; pr.tday.k[tk] = (pr.tday.k[tk] || 0) + 1; }
   if (z.kind === 'test') { const pr = P(); pr.today = pr.today && pr.today.d === today() ? { d: today(), n: pr.today.n + 1 } : { d: today(), n: 1 }; U.done[z.s] = U.done[z.s] || {}; U.done[z.s][z.t] = Math.max(pct, U.done[z.s][z.t] || 0); }
   if (z.kind === 'rep') { U.done.r = U.done.r || {}; U.done.r[z.t] = Math.max(pct, U.done.r[z.t] || 0); }
   if (z.kind === 'reps') { U.done[z.s] = U.done[z.s] || {}; U.done[z.s][z.t] = Math.max(pct, U.done[z.s][z.t] || 0); }
