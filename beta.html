@@ -794,7 +794,7 @@ function authView() {
 
 
 const SOFT = ['#DBEAFE', '#FFEDD5', '#FCE7F3', '#DCFCE7'];
-let homeSec = -1;   // القسم المفتوح في مربع أقسام الاختبار
+let homeSec = -1, secBack = false;   // القسم المفتوح في مربع أقسام الاختبار
 const repsN = s => Math.ceil(((META.rep.s || [])[s] || 0) / PER);   // عدد اختبارات زبدة القسم
 function noticeHTML() {
   const N = U.notice; if (!N || !N.t) return '';
@@ -1024,6 +1024,7 @@ function homeView() {
   const pb = document.getElementById('pdm'); if (pb) pb.onclick = () => go('pdm');
   const eb = document.getElementById('ecg'); if (eb) eb.onclick = () => go('ecg');
   bindSecBox(); bindExamCard();
+  if (secBack) { secBack = false; const hs = document.getElementById('hsec'); if (hs) setTimeout(() => hs.scrollIntoView({ block: 'start' }), 0); }
   document.getElementById('about').onclick = () => go('about');
   const gs = document.getElementById('gsign'); if (gs) gs.onclick = () => { U = null; go('auth', { mode: 'signup' }); };
   document.getElementById('out').onclick = async () => { if (U.guest) { U = null; return go('auth', { mode: 'signup' }); } await pushUser(); await db.auth.signOut(); dirty = false; U = null; uid = null; go('auth', { mode: 'login' }); };
@@ -1306,7 +1307,7 @@ function gameResView() {
   document.getElementById('share').onclick = async () => { try { if (navigator.share) await navigator.share({ text: txt }); else { await navigator.clipboard.writeText(txt); toast('✓ انسخ، الصقه وين ما تبي'); } } catch (e) {} };
   document.getElementById('bk').onclick = document.getElementById('home2').onclick = () => { game = null; go('home'); };
   const a = document.getElementById('again'); if (a) a.onclick = () => startGame('lvl');
-  const w = document.getElementById('weak'); if (w) w.onclick = () => { game = null; go('section', { s: weak.s }); };
+  const w = document.getElementById('weak'); if (w) w.onclick = () => { game = null; homeSec = weak.s; secBack = true; go('home'); };
   if (!lvl) loadBoard();
 }
 async function loadBoard() {
@@ -1558,7 +1559,7 @@ function repsView() {   // زبدة القسم: الأكثر تكرارًا في
   ${timedHTML()}
   <div class="chips">${btns}</div>`;
   bindTimed();
-  document.getElementById('bk').onclick = () => { homeSec = sc; go('home'); };
+  document.getElementById('bk').onclick = () => { homeSec = sc; secBack = true; go('home'); };
   app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => startRepS(sc, +b.dataset.t));
 }
 function repView() {
@@ -1614,7 +1615,7 @@ function unitView() {
     else if (t % 10 === 0 && t < total) rows += ayahHTML(s * 7 + t / 10 + dayNum());
     else if (t % 5 === 0 && t < total) rows += `<div class="cheer ar">${(t / 5) % 4 === 1 ? phrases()[(s + t + dayNum()) % phrases().length] : cheers[(t / 5) % cheers.length]}</div>`;
   }
-  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ ${S.en}</button><span class="sub">👤 ${n}</span></div>
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button><span class="sub">👤 ${n}</span></div>
   <div class="hero" style="background:${S.c}"><span style="font-size:13px;font-weight:700">${u.e} ${u.main ? S.w + '% of the exam · ' : ''}${u.n.toLocaleString('en')} questions</span><b>${u.main ? 'All ' + u.en : u.en}</b><span class="ar" style="font-size:13px;text-align:left">${u.ar}</span></div>
   <div class="plant">${plantSVG(lvl)}<b style="font-size:18px">${names[lvl]}${lvl === 4 ? ' · Section complete!' : ''}</b><span class="ar" style="font-size:13px">(نبتتك تكبر مع كل اختبار ${f ? 'تخلّصينه' : 'تخلّصه'}، وتزهر لما ${f ? 'تختمين' : 'تختم'} القسم)</span>
   <div class="bar"><i style="width:${pct}%"></i></div><b style="font-size:14px">${dn} of ${total} tests · ${pct}%</b></div>
@@ -1622,7 +1623,7 @@ function unitView() {
   ${timedHTML()}
   <h2>Your path</h2><div class="path">${rows}</div>`;
   bindTimed();
-  document.getElementById('bk').onclick = () => go('section', { s });
+  document.getElementById('bk').onclick = () => { homeSec = s; secBack = true; go('home'); };
   const j = document.getElementById('jump'); if (j) j.onclick = () => document.getElementById('now')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => openTest(k, +b.dataset.t));
 }
