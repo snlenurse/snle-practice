@@ -642,6 +642,7 @@ function render() {
   if (v === 'files') return filesView();
   if (v === 'addq') return addqView();
   if (v === 'mis') return misView();
+  if (v === 'fb') return fbView();
   if (v === 'quiz') return quizView();
   if (v === 'result') return resultView();
   if (v === 'simintro') return simIntro();
@@ -705,7 +706,7 @@ function authView() {
         if (res.error) { err.textContent = 'Wrong username or password (البيانات غلط)'; btn.disabled = false; return; }
       }
       await loadUser(res.data.user);
-      go('home');
+      go('home'); if (/[?&]try=1/.test(location.search)) startTrial();
     } catch (e) { err.textContent = 'Connection problem, try again (مشكلة اتصال، جرب مرة ثانية)'; btn.disabled = false; console.error(e); }
   };
 }
@@ -718,7 +719,7 @@ function homeView() {
   if (pl && pl.past) planLine = `<span class="ar" style="font-size:12px;text-align:left">📅 موعد اختبارك فات، ${f ? 'حدّثيه' : 'حدّثه'} من هنا</span>`;
   else if (pl && pl.examDay) planLine = `<span class="ar" style="font-size:12px;text-align:left">🤲 اليوم اختبارك! الله يوفقك ويسهّل عليك</span>`;
   else if (pl) planLine = `<span class="ar" style="font-size:12px;text-align:left">⏳ باقي <b>${pl.days}</b> يوم · خطة اليوم: ${pl.doneToday}/${pl.perDay} ${pl.cur ? SEC[pl.cur.s].e : ''}</span>`;
-  app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">${U.guest ? 'Sign up · سجّل' : 'Log out'}</button>`) + `${U.guest ? `<button class="row" id="gsign" style="background:#e0f2fe;color:#0c4a6e"><span class="e">👀</span><span style="flex:1"><b class="ar" style="text-align:right">أنت داخل كضيف</b><span class="ar" style="color:#075985">تقدمك ما ينحفظ. سجّل حساب مجاني عشان نحفظ لك كل شي</span></span>›</button>` : ''}${U.notice && U.notice.t ? `<div class="cheer ar" id="ntc" style="white-space:pre-line;background:#f3e8ff;color:#581c87;border-color:#c084fc;position:relative;padding-left:36px">${esc(U.notice.t)}${U.notice.qid ? `<button class="btn" id="ntcq" style="background:#7e22ce;margin-top:10px;white-space:normal">👀 ${F() ? 'شوفي' : 'شوف'} السؤال بعد التعديل</button>` : ''}<button class="link" id="ntcx" aria-label="Close" style="position:absolute;left:8px;top:6px;color:#581c87">✕</button></div>` : ''}${dcRemindHTML()}` + `
+  app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">${U.guest ? 'Sign up · سجّل' : 'Log out'}</button>`) + `${U.guest ? `<button class="row" id="gsign" style="background:#e0f2fe;color:#0c4a6e"><span class="e">👀</span><span style="flex:1"><b class="ar" style="text-align:right">أنت داخل كضيف</b><span class="ar" style="color:#075985">تقدمك ما ينحفظ. سجّل حساب مجاني عشان نحفظ لك كل شي</span></span>›</button>` : ''}${U.notice && U.notice.t ? `<div class="cheer ar" id="ntc" style="white-space:pre-line;background:#f3e8ff;color:#581c87;border-color:#c084fc;position:relative;padding-left:36px">${esc(U.notice.t)}${U.notice.url ? `<a class="btn" href="${esc(U.notice.url)}" style="background:#7e22ce;margin-top:10px;display:flex;align-items:center;justify-content:center;text-decoration:none;color:#fff">${esc(U.notice.btn || 'افتح')}</a>` : ''}${U.notice.qid ? `<button class="btn" id="ntcq" style="background:#7e22ce;margin-top:10px;white-space:normal">👀 ${F() ? 'شوفي' : 'شوف'} السؤال بعد التعديل</button>` : ''}<button class="link" id="ntcx" aria-label="Close" style="position:absolute;left:8px;top:6px;color:#581c87">✕</button></div>` : ''}${dcRemindHTML()}` + `
   <section class="garden" style="padding:10px 14px"><div style="flex:none">${gardenSVG(SEC.map((_, i) => secPct(i)), pr.plant || 'rose', pr.pot || 'clay', 72)}</div>
   <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:6px"><b>🪴 My garden <span class="ar" style="font-size:13px">(زرعتي)</span></b>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">${SEC.map((S, i) => `<span style="font-size:11px;font-weight:700;text-align:center">${S.e} ${Math.round(secPct(i) * 100)}%<span class="bar sm" style="display:block;margin-top:3px"><i style="display:block;width:${Math.round(secPct(i) * 100)}%;background:${S.c}"></i></span></span>`).join('')}</div>
@@ -1568,6 +1569,7 @@ function finish() {
   if (z.kind === 'ecg') { U.done.e = U.done.e || {}; U.done.e[z.t] = Math.max(pct, U.done.e[z.t] || 0); }
   if (!z.sim && z.s !== undefined) ipDrop(z.s, z.t);
   if (z.sim) z.qs.forEach((q, k) => { if (z.ans[k] !== undefined) misNote(z, q, z.ans[k], true); });
+  if (z.kind === 'trial') { saveUser(true); return go('fb'); }
   saveUser(); z.right = right; z.pct = pct; go('result');
 }
 function simReview(z) {   // بعد المحاكاة: كل الأسئلة الغلط مع الجواب الصحيح والراشونال
@@ -1859,6 +1861,32 @@ async function idsLoad(list) {
   ids.forEach((a, s) => a.forEach((id, i) => { if (need.has(id)) jobs.add((s < 4 ? s : META.news[s - 4]) + ':' + Math.floor(i / CH)); }));
   await Promise.all([...jobs].map(j => chunk(...j.split(':'))));
 }
+/* ---------- تجربة الشرح الجديد + التقييم ---------- */
+const TRY_IDS = [30257, 3134, 1];
+function startTrial() { busy(idsLoad(TRY_IDS).then(() => 1), render).then(r => { if (!r) return; const qs = TRY_IDS.map(i => byId.get(i)).filter(Boolean); if (qs.length) startQuiz({ kind: 'trial', qs, title: 'جرّب الشرح الجديد 🎥', back: { name: 'fb' } }); }); }
+function fbView() {
+  const f = F(), r = view.r || 0;
+  app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
+  <div class="acard ar" style="text-align:center">
+    <b style="font-size:20px">وش رأيك في الشرح الجديد؟ 🎥</b>
+    <div id="stars" style="font-size:40px;letter-spacing:6px;direction:ltr">${[1, 2, 3, 4, 5].map(n => `<button data-st="${n}" style="background:none;border:0;font-size:40px;cursor:pointer;filter:${n <= r ? 'none' : 'grayscale(1) opacity(.45)'}">⭐</button>`).join('')}</div>
+    <textarea class="sugg ar" id="fbn" maxlength="1000" dir="auto" style="min-height:90px;background:#fff7ed;color:#0b4f4a" placeholder="وش عجبك؟ وش نعدّل؟ (اختياري)"></textarea>
+    <button class="btn" id="fbs" style="background:#f472b6">${f ? 'أرسلي' : 'أرسل'} رأيك</button>
+  </div>`;
+  document.getElementById('bk').onclick = () => go('home');
+  app.querySelectorAll('[data-st]').forEach(b => b.onclick = () => { view.r = +b.dataset.st; const t = document.getElementById('fbn').value; fbView(); document.getElementById('fbn').value = t; });
+  document.getElementById('fbs').onclick = async () => {
+    if (!uid) return toast('سجّل دخول أول 🙏');
+    if (!view.r) return toast(f ? 'اختاري عدد النجوم أول ⭐' : 'اختر عدد النجوم أول ⭐');
+    const b = document.getElementById('fbs'); b.disabled = true;
+    const { error } = await db.from('feedback').insert({ username: U.username, topic: 'explain-v1', rating: view.r, note: document.getElementById('fbn').value.trim() || null });
+    if (error && error.code !== '23505') { b.disabled = false; return toast('⚠️ ما انرسل، تأكد من الإنترنت'); }
+    P().tried = 1; saveUser(true); if (U.notice && U.notice.url) { U.notice = null; db.from('progress').update({ notice: null }).eq('user_id', uid).then(() => {}, () => {}); }
+    app.querySelector('.acard').innerHTML = `<b style="font-size:20px">شكرًا لك! رأيك بيفرق 💜</b><button class="btn" id="hm" style="background:#f472b6">رجوع للرئيسية</button>`;
+    document.getElementById('hm').onclick = () => go('home');
+  };
+}
+
 function misView() {
   if (!view.ok) { busy(idsLoad(misList()).then(() => 1), render).then(r => { if (r) { view.ok = 1; render(); } }); return; }
   const f = F(), qs = misList().map(id => byId.get(id)).filter(Boolean);
@@ -1918,7 +1946,7 @@ function savedView() {
         db.from('site_visits').insert({ visitor: vid, logged_in: !!data.session }).then(() => {}, () => {});
       }
     } catch (e) {}
-    if (data.session) { await loadUser(data.session.user); return go('home'); }
+    if (data.session) { await loadUser(data.session.user); go('home'); if (/[?&]try=1/.test(location.search)) startTrial(); return; }
   } catch (e) { console.error(e); }
   go('auth', { mode: 'signup' });
 })();
