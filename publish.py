@@ -35,7 +35,7 @@ for b in news:
     for s in range(4):
         a = [q for q in qs if q.get('nb') == b and q['s'] == s]
         if a: nk[f'n{b}s{s}'] = a; K[f'n{b}s{s}'] = unit(f'n{b}s{s}', a)
-meta = dict(n=len(qs), K=K, news=list(nk), subs=[[k for k, _ in x] for x in SUBS], rep=dict(n=len(rep), h=put('rep', rep)), ids=put('ids', [[q['id'] for q in a] for a in sec + list(nk.values())]))
+meta = dict(n=len(qs), K=K, news=list(nk), subs=[[k for k, _ in x] for x in SUBS], rep=dict(n=len(rep), h=put('rep', rep), s=[sum(1 for q in rep if q.get('s') == i) for i in range(4)]), ids=put('ids', [[q['id'] for q in a] for a in sec + list(nk.values())]))
 
 # daily compilations: days packed into files, whole days only
 by = {}
