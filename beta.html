@@ -104,6 +104,13 @@ h2{margin:4px 0 0;font-size:18px;font-weight:800}
 .xbtn{align-self:center;min-height:48px;padding:0 26px;border-radius:999px;border:0;background:#f472b6;color:#fff;font-weight:800;font-size:16px;box-shadow:0 4px 14px #f472b655}
 .qrow{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.qbox .qrow .trb{align-self:auto}
 #rptbox[hidden]{display:none!important}
+.acard{background:linear-gradient(170deg,#0b4f4a,#0f766e);border-radius:22px;padding:14px;display:flex;flex-direction:column;gap:12px;color:#fff7ed}
+.acard .field label{color:#fff7ed;font-size:14px}.acard .field .sub,.acard .sub{color:#a7f3d0!important}.acard input{min-height:46px;background:#fff7ed;color:#0b4f4a;border-color:transparent}
+.acard .btn{background:#f472b6;min-height:50px}.acard .err{color:#fecaca}
+.atabs{display:flex;background:rgba(0,0,0,.2);border-radius:999px;padding:4px}.atabs button{flex:1;border:0;border-radius:999px;min-height:40px;background:transparent;color:#a7f3d0;font-weight:800;font-size:14px}.atabs button[aria-pressed=true]{background:#fff7ed;color:#0b4f4a}
+.aperks{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}.aperks span{background:var(--card);border-radius:999px;padding:5px 10px;font-size:12px;font-weight:700}
+.acard .gsm button{background:transparent;color:#fff7ed;border-color:#a7f3d0}.acard .gsm button[aria-pressed=true]{background:#fff7ed;color:#0b4f4a;border-color:#fff7ed}
+.gsm{display:flex;gap:8px;align-items:center;justify-content:flex-start}.gsm button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700}.gsm button[aria-pressed=true]{background:#0f766e;border-color:#0f766e;color:#fff}
 .rchips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.rchips button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 10px;font-size:13px;font-weight:700}.rchips button.on{background:#b91c1c;border-color:#b91c1c;color:#fff}
 .xcap{background:rgba(0,0,0,.28);border-radius:14px;padding:12px;font-size:16px;line-height:1.6;direction:rtl;text-align:right;min-height:60px}.xcap b{color:#fde68a}
 .xnote{display:block;direction:rtl;text-align:right;margin-top:8px;background:#f472b6;color:#fff;border-radius:10px;padding:6px 10px;font-size:14px;font-weight:800}
@@ -655,36 +662,37 @@ function header(right) {
 }
 
 function authView() {
-  const up = view.mode === 'signup', g = view.g || 'female';
-  app.innerHTML = header() + themeBar() + `
-  <div><h2 style="font-size:22px">${up ? 'Create your account' : 'Log in'}</h2><div class="sub ar" style="text-align:left">${up ? '(بس عشان نحفظ تقدمك، بدون أي شروط)' : '(ادخل باسم المستخدم وكلمة المرور)'}</div></div>
-  <form id="f" style="display:flex;flex-direction:column;gap:14px" novalidate>
+  const up = view.mode === 'signup', g = view.g || '';
+  app.innerHTML = header() + `
+  <div class="aperks ar"><span>✅ مجاني</span><span>📝 +19 ألف سؤال</span><span>💡 مع الشرح</span></div>
+  <div class="acard">
+  <div class="atabs"><button type="button" id="tsu" aria-pressed="${up}">Sign up · <span class="ar">حساب جديد</span></button><button type="button" id="tli" aria-pressed="${!up}">Log in · <span class="ar">دخول</span></button></div>
+  <form id="f" style="display:flex;flex-direction:column;gap:10px" novalidate>
     <div class="field"><label for="u">Username <span class="ar sub">(اسم المستخدم)</span></label><input id="u" autocomplete="username" autocapitalize="none" spellcheck="false" required></div>
     ${up ? `<div class="field"><label for="n">Display name <span class="ar sub">(الاسم اللي يطلع لك في التحفيز)</span></label><input id="n" class="ar" style="text-align:right" maxlength="30"></div>` : ''}
     <div class="field"><label for="p">Password <span class="ar sub">(كلمة المرور)</span></label><input id="p" type="password" autocomplete="${up ? 'new-password' : 'current-password'}" required></div>
-    ${up ? `<div class="field"><span style="font-weight:800">I am <span class="ar sub">(عشان نخاطبك صح)</span></span>
-      <div class="choice"><button type="button" data-g="female" aria-pressed="${g === 'female'}">👩 Female · أنثى</button><button type="button" data-g="male" aria-pressed="${g === 'male'}">👨 Male · ذكر</button></div></div>
-    <div class="field"><label for="e">Email · optional <span class="ar sub">(اختياري، عشان تسترجع حسابك)</span></label><input id="e" type="email" autocomplete="email" placeholder="you@example.com"></div>
-    <div class="warn ar">⚠️ احفظ كلمة المرور عندك. إذا ما حطيت إيميل، ما نقدر نسترجع حسابك لو نسيتها.</div>` : ''}
+    ${up ? `<div class="gsm"><span class="ar sub">أنا:</span><button type="button" data-g="female" aria-pressed="${g === 'female'}">👩 أنثى</button><button type="button" data-g="male" aria-pressed="${g === 'male'}">👨 ذكر</button></div>
+    <p class="ar sub" style="margin:0;font-size:12px;text-align:right">⚠️ احفظ كلمة المرور عندك، ما نقدر نسترجعها لو نسيتها</p>` : ''}
     <p class="err" id="err" role="alert"></p>
     <button class="btn" type="submit" id="go">${up ? 'Create account · <span class="ar">ابدأ</span>' : 'Log in · <span class="ar">دخول</span>'}</button>
-  </form>
-  <button class="link" id="sw" style="text-align:center">${up ? 'Already have an account? Log in' : 'New here? Create an account'}</button>${devHTML()}`;
-  bindTheme();
+  </form></div>
+  <button class="ghost ar" id="guest" style="min-height:46px">👀 ادخل كضيف وتصفّح الموقع <span class="sub" style="font-size:12px">(بدون حفظ التقدم)</span></button>${devHTML()}`;
+  document.getElementById('guest').onclick = () => { uid = null; U = { username: 'guest', display_name: 'ضيف', gender: null, done: {}, saved: [], days: [], prefs: { per: 20 }, guest: true }; go('home'); };
   app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => { view.g = b.dataset.g; app.querySelectorAll('[data-g]').forEach(x => x.setAttribute('aria-pressed', x === b)); });
-  document.getElementById('sw').onclick = () => go('auth', { mode: up ? 'login' : 'signup' });
+  document.getElementById('tsu').onclick = () => go('auth', { mode: 'signup' });
+  document.getElementById('tli').onclick = () => go('auth', { mode: 'login' });
   document.getElementById('f').onsubmit = async ev => {
     ev.preventDefault();
     const u = document.getElementById('u').value.trim().toLowerCase(), p = document.getElementById('p').value, err = document.getElementById('err'), btn = document.getElementById('go');
     if (!/^[a-z0-9_.]{3,20}$/.test(u)) { err.textContent = 'Username: 3–20 English letters, numbers, _ or . (حروف إنجليزية وأرقام)'; return; }
     if (p.length < 6) { err.textContent = 'Password: at least 6 characters (6 خانات على الأقل)'; return; }
+    if (up && !view.g) { err.textContent = 'اختر أنثى أو ذكر 👆'; return; }
     const email = u + '@' + EMAIL_DOMAIN;
     btn.disabled = true; err.textContent = '';
     try {
       let res;
       if (up) {
-        const contact = document.getElementById('e').value.trim();
-        res = await db.auth.signUp({ email, password: p, options: { data: { username: u, display_name: document.getElementById('n').value.trim() || u, gender: view.g || 'female', contact_email: contact || null } } });
+        res = await db.auth.signUp({ email, password: p, options: { data: { username: u, display_name: document.getElementById('n').value.trim() || u, gender: view.g, contact_email: null } } });
         if (res.error) {
           const m = (res.error.message || '').toLowerCase();
           err.textContent = m.includes('registered') || m.includes('exists') ? 'This username is taken (اسم المستخدم مأخوذ)' : m.includes('rate') ? 'Too many tries, wait a bit (محاولات كثيرة، انتظر شوي)' : 'Error: ' + res.error.message;
@@ -709,7 +717,7 @@ function homeView() {
   if (pl && pl.past) planLine = `<span class="ar" style="font-size:12px;text-align:left">📅 موعد اختبارك فات، ${f ? 'حدّثيه' : 'حدّثه'} من هنا</span>`;
   else if (pl && pl.examDay) planLine = `<span class="ar" style="font-size:12px;text-align:left">🤲 اليوم اختبارك! الله يوفقك ويسهّل عليك</span>`;
   else if (pl) planLine = `<span class="ar" style="font-size:12px;text-align:left">⏳ باقي <b>${pl.days}</b> يوم · خطة اليوم: ${pl.doneToday}/${pl.perDay} ${pl.cur ? SEC[pl.cur.s].e : ''}</span>`;
-  app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">Log out</button>`) + `${U.notice && U.notice.t ? `<div class="cheer ar" id="ntc" style="white-space:pre-line;background:#f3e8ff;color:#581c87;border-color:#c084fc;position:relative;padding-left:36px">${esc(U.notice.t)}${U.notice.qid ? `<button class="btn" id="ntcq" style="background:#7e22ce;margin-top:10px;white-space:normal">👀 ${F() ? 'شوفي' : 'شوف'} السؤال بعد التعديل</button>` : ''}<button class="link" id="ntcx" aria-label="Close" style="position:absolute;left:8px;top:6px;color:#581c87">✕</button></div>` : ''}${dcRemindHTML()}<button class="row" id="demo" style="background:#fce7f3;border:2px dashed #f472b6;color:#831843"><span class="e">🧪</span><span style="flex:1"><b>تجربة الشرح المتحرك · 7 أسئلة</b><span class="ar" style="color:#9d174d">(صفحة التجربة بس، تبدأ من جديد كل مرة)</span></span>›</button>` + `
+  app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">${U.guest ? 'Sign up · سجّل' : 'Log out'}</button>`) + `${U.guest ? `<button class="row" id="gsign" style="background:#e0f2fe;color:#0c4a6e"><span class="e">👀</span><span style="flex:1"><b class="ar" style="text-align:right">أنت داخل كضيف</b><span class="ar" style="color:#075985">تقدمك ما ينحفظ. سجّل حساب مجاني عشان نحفظ لك كل شي</span></span>›</button>` : ''}${U.notice && U.notice.t ? `<div class="cheer ar" id="ntc" style="white-space:pre-line;background:#f3e8ff;color:#581c87;border-color:#c084fc;position:relative;padding-left:36px">${esc(U.notice.t)}${U.notice.qid ? `<button class="btn" id="ntcq" style="background:#7e22ce;margin-top:10px;white-space:normal">👀 ${F() ? 'شوفي' : 'شوف'} السؤال بعد التعديل</button>` : ''}<button class="link" id="ntcx" aria-label="Close" style="position:absolute;left:8px;top:6px;color:#581c87">✕</button></div>` : ''}${dcRemindHTML()}<button class="row" id="demo" style="background:#fce7f3;border:2px dashed #f472b6;color:#831843"><span class="e">🧪</span><span style="flex:1"><b>تجربة الشرح المتحرك · 7 أسئلة</b><span class="ar" style="color:#9d174d">(صفحة التجربة بس، تبدأ من جديد كل مرة)</span></span>›</button>` + `
   <section class="garden" style="padding:10px 14px"><div style="flex:none">${gardenSVG(SEC.map((_, i) => secPct(i)), pr.plant || 'rose', pr.pot || 'clay', 72)}</div>
   <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:6px"><b>🪴 My garden <span class="ar" style="font-size:13px">(زرعتي)</span></b>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">${SEC.map((S, i) => `<span style="font-size:11px;font-weight:700;text-align:center">${S.e} ${Math.round(secPct(i) * 100)}%<span class="bar sm" style="display:block;margin-top:3px"><i style="display:block;width:${Math.round(secPct(i) * 100)}%;background:${S.c}"></i></span></span>`).join('')}</div>
@@ -761,7 +769,8 @@ function homeView() {
   const eb = document.getElementById('ecg'); if (eb) eb.onclick = () => go('ecg');
   document.getElementById('secs').onclick = () => go('sections');
   document.getElementById('about').onclick = () => go('about');
-  document.getElementById('out').onclick = async () => { await pushUser(); await db.auth.signOut(); dirty = false; U = null; uid = null; go('auth', { mode: 'login' }); };
+  const gs = document.getElementById('gsign'); if (gs) gs.onclick = () => { U = null; go('auth', { mode: 'signup' }); };
+  document.getElementById('out').onclick = async () => { if (U.guest) { U = null; return go('auth', { mode: 'signup' }); } await pushUser(); await db.auth.signOut(); dirty = false; U = null; uid = null; go('auth', { mode: 'login' }); };
   document.getElementById('gar').onclick = () => go('garden');
   document.getElementById('day').onclick = () => go('daily');
   document.getElementById('sim').onclick = () => go('simintro');
@@ -1480,6 +1489,7 @@ function bindRpt(q) {
   let rk = null; box.querySelectorAll('[data-rk]').forEach(c => c.onclick = () => { rk = c.dataset.rk; box.querySelectorAll('[data-rk]').forEach(x => x.classList.toggle('on', x === c)); });
   document.getElementById('rps').onclick = async () => {
     const k = rk, s = document.getElementById('rps');
+    if (!uid) return toast('سجّل حساب عشان تقدر تبلّغ 🙏');
     if (!k) return toast('اختر نوع المشكلة أول ☝️');
     s.disabled = true;
     const note = document.getElementById('rpn').value.trim() || null;
@@ -1799,6 +1809,7 @@ function suggView() {
   document.getElementById('bk').onclick = () => go('home');
   document.getElementById('ss').onclick = async () => {
     const b = document.getElementById('ss'), v = document.getElementById('st').value.trim();
+    if (!uid) return toast('سجّل حساب عشان تقدر ترسل 🙏');
     if (v.length < 2) return toast('اكتب اقتراحك أول ✍️');
     b.disabled = true;
     const { error } = await db.from('suggestions').insert({ username: U.username, body: v });
