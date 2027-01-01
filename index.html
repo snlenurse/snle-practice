@@ -297,6 +297,18 @@ html.icu .gopt.ok{border-left-color:#16a34a}html.icu .gopt.no{border-left-color:
 .hmini span{font-size:24px;line-height:1.2}
 
 /* موعد الاختبار والخطة */
+.gar2.gw{flex-direction:row;align-items:center;gap:10px;direction:ltr;padding:12px 12px 10px;flex-wrap:wrap}
+.gar2.gw .gtop{width:100%;display:flex;justify-content:space-between;align-items:center;direction:rtl;order:0}.gar2.gw .ay,.gar2.gw>.ar{order:4;direction:rtl}
+.gar2.gw .gtop b{font-size:17px;font-family:'Tajawal',sans-serif}
+.gar2.gw .cust{position:static}
+.gxp{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px;text-align:right;direction:rtl;order:1;font-family:'Tajawal',sans-serif;color:#064e3b}
+.gxp b{font-size:16px}.gxp span{font-size:13px;color:#047857}
+.gxp .etk{background:#fff;color:#111827;border-color:#d1fae5;min-height:40px;padding:6px 8px;font-size:12.5px;gap:8px;border-radius:12px;cursor:default}.gxp .etk.on .etx{text-decoration:line-through;opacity:.6}.gxp .etk.on{opacity:1;text-decoration:none}
+.eck{flex:none;width:30px;height:30px;border-radius:9px;border:2px solid #0f766e;background:#fff;color:#fff;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center}.eck[aria-pressed=true]{background:#0f766e}
+.dnum{flex:none;width:58px;height:58px;border-radius:16px;background:#0b4f4a;color:#ecfdf5;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}.gxp .dnum b{font-size:24px;font-family:'Plus Jakarta Sans',sans-serif;color:#ecfdf5}.gxp .dnum small{font-size:12px;margin-top:3px;color:#a7f3d0}
+.gxl{align-self:flex-start;border:0;background:none;color:#0f766e;font-family:'Tajawal',sans-serif;font-weight:800;font-size:13px;padding:6px 2px;min-height:32px;cursor:pointer;text-decoration:underline}
+.gbtns{width:100%;order:3;display:flex;gap:6px;flex-wrap:wrap;direction:rtl}.gbtns button{flex:1;border:1px solid #99f6e4;background:#fff;color:#0f766e;border-radius:10px;padding:6px 8px;font-family:'Tajawal',sans-serif;font-weight:800;font-size:12.5px;min-height:36px;cursor:pointer;white-space:nowrap}
+.gxb{align-self:flex-start;border:0;border-radius:10px;padding:6px 12px;font-weight:800;font-family:'Tajawal',sans-serif;font-size:13px;min-height:36px;cursor:pointer}
 .exc{border-radius:22px;padding:16px;position:relative;direction:rtl;text-align:right;font-family:'Tajawal',sans-serif}
 .exc.e0{background:linear-gradient(135deg,#0b4f4a,#0f766e);color:#fff;display:flex;flex-direction:column;gap:8px}
 .exc.e0 .big{font-size:19px;font-weight:800}.exc.e0 p{margin:0;color:#ccfbf1;font-size:14px;line-height:1.6}
@@ -516,6 +528,9 @@ function flowerAt(type, x, y, s) {
   else if (type === 'cactus') g = Array.from({ length: 5 }, (_, i) => `<circle cx="0" cy="-7" r="6" fill="#EC4899" transform="rotate(${i * 72})"/>`).join('') + '<circle r="4.5" fill="#FDE047"/>';
   else g = '<circle r="15" fill="#FB7185"/><circle r="11" fill="#E11D48"/><path d="M-6 -2 Q0 -10 6 -2 Q0 6 -6 -2" fill="#FB7185"/><circle r="3" fill="#9F1239"/>';
   return `<g transform="translate(${x} ${y}) scale(${s})">${g}</g>`;
+}
+function gardenStack(p, plant, pot, w) {   // الزرعة كاملة باهتة ورا، والتقدم الحقيقي فوقها
+  return `<span style="position:relative;display:inline-block;width:${w}px;line-height:0"><span style="position:absolute;inset:0;opacity:.22;filter:grayscale(.35)" aria-hidden="true">${gardenSVG([1, 1, 1, 1], plant, pot, w)}</span><span style="position:relative">${gardenSVG(p, plant, pot, w)}</span></span>`;
 }
 function gardenSVG(p, plant, pot, w) {
   const id = 'gc' + (++svgN), P = POTSHAPE[pot] || POTSHAPE.clay, [a, b, c, d] = p.map(v => Math.max(0, Math.min(1, v)));
@@ -871,25 +886,28 @@ function todayTasks(pl) {
   if (d.type === 'sim') out.push({ t: 'محاكاة الأسبوع ⏱️ (200 أو 20 سؤال)', on: tdayN(['sim']) > 0, go: () => go('simintro') });
   if (d.type === 'rev') out.push({ t: `راجع أخطائي 🔁 (${misList().length} سؤال)`, on: tdayN(['m']) > 0, go: () => go('mis') });
   if (d.type === 'extra') out.push({ t: `${f ? 'حلّي' : 'حل'} من التجميعات 📅`, on: tdayN(Object.keys((P().tday || {}).k || {}).filter(x => x.startsWith('d:'))) > 0, go: () => go('daily') });
-  if (d.type === 'rest') out.push({ t: 'اليوم راحة 😴 ولو عندك وقت، تحدي اليوم يكفي', on: false, rest: true });
-  if (P().lvl) { const dc = dcState(), tries = dc.d === gday() ? dc.k || 1 : 0; out.push({ t: 'تحدي اليوم 🚑', on: tries > 0, go: () => go('dintro') }); }
+  if (d.type === 'rest') out.push({ t: 'اليوم راحة 😴', on: false, rest: true });
+  const tm = P().tman; if (tm && tm.d === gday()) out.forEach((x, i) => { if (tm.k[i]) x.on = true; });
   return out;
 }
-function examCardHTML() {
+function examCardHTML() { return ''; }
+function examPartHTML() {   // جزء موعد الاختبار داخل بطاقة زرعتي
   if (U.guest) return '';
   const pl = examPlan(), f = F();
-  if (!pl) return `<div class="exc e0"><span class="big">📅 متى اختبارك؟</span><p>${f ? 'حددي' : 'حدد'} موعد اختبارك، ونسوي لك خطة على قد وقتك، ونقولك وش ${f ? 'تحلين' : 'تحل'} كل يوم.</p><button class="cta" id="exset" style="background:#f472b6;color:#fff">${f ? 'حددي' : 'حدد'} موعد اختباري</button></div>`;
-  if (pl.past || pl.examDay) return `<div class="exc e0"><span class="big">${pl.examDay ? '🤲 اليوم اختبارك! الله يوفقك' : '📅 موعد اختبارك فات'}</span><p>${pl.examDay ? `${f ? 'توكلي' : 'توكل'} على الله، ${f ? 'وانتي' : 'وانت'} قدها 🤍` : `إذا عندك موعد جديد ${f ? 'حدّثيه' : 'حدّثه'} من هنا.`}</p><button class="cta" id="exset" style="background:#fff;color:#0f766e">${pl.examDay ? 'موعد جديد' : (f ? 'حدّثي الموعد' : 'حدّث الموعد')}</button></div>`;
-  const tk = todayTasks(pl), real = tk.filter(x => !x.rest), dn = real.filter(x => x.on).length;
-  return `<div class="exc e1"><div style="display:flex;align-items:center;gap:12px"><div class="num"><b>${pl.D}</b><span>${pl.D === 1 ? 'يوم' : pl.D === 2 ? 'يومين' : pl.D <= 10 ? 'أيام' : 'يوم'}</span></div><div style="flex:1"><b style="font-size:17px">باقي على اختبارك</b><div style="font-size:13px;color:var(--mut)">${fmtS(P().exam)} · ${pl.per} سؤال باليوم</div><div class="bar sm" style="margin-top:6px"><i style="width:${real.length ? Math.round(dn / real.length * 100) : 0}%;background:#0f766e"></i></div></div></div>
-  <b style="font-size:15px">مهمة اليوم${real.length ? ` (${dn}/${real.length})` : ''}</b>${tk.map((x, i) => `<button class="etk${x.on ? ' on' : ''}" data-tk="${i}" ${x.rest ? 'style="cursor:default"' : ''}><i>${x.on ? '✓' : ''}</i><span style="flex:1">${x.t}</span>${x.go && !x.on ? '‹' : ''}</button>`).join('')}
-  <div style="display:flex;gap:8px"><button class="cta" id="explan" style="flex:1;background:#0f766e;color:#fff">${f ? 'شوفي' : 'شوف'} خطتي ›</button><button class="cta" id="exset" style="background:#f0fdfa;color:#0f766e;border:1px solid #99f6e4" aria-label="Edit plan">⚙️</button></div></div>`;
+  if (!pl) return `<div class="gxp"><b>📅 متى اختبارك؟</b><span>${f ? 'حدديه' : 'حدده'} ونسوي لك خطة يوم بيوم</span><button class="gxb" id="exset" style="background:#0f766e;color:#fff">${f ? 'حددي' : 'حدد'} موعد اختباري</button></div>`;
+  if (pl.past || pl.examDay) return `<div class="gxp"><b>${pl.examDay ? '🤲 اليوم اختبارك!' : '📅 موعد اختبارك فات'}</b><span>${pl.examDay ? 'الله يوفقك ويسهّل عليك' : (f ? 'حدّثيه إذا عندك موعد جديد' : 'حدّثه إذا عندك موعد جديد')}</span><button class="gxb" id="exset" style="background:#0f766e;color:#fff">${pl.examDay ? 'موعد جديد' : (f ? 'حدّثي الموعد' : 'حدّث الموعد')}</button></div>`;
+  const tk = todayTasks(pl);
+  return `<div class="gxp"><div style="display:flex;align-items:center;gap:10px"><span class="dnum"><b>${pl.D}</b><small>${pl.D === 1 ? 'يوم' : pl.D === 2 ? 'يومين' : pl.D <= 10 ? 'أيام' : 'يوم'}</small></span><span style="display:flex;flex-direction:column"><b style="font-size:15px;line-height:1.3">باقي على يوم اختبارك</b><span style="font-size:12px">📅 ${fmtS(P().exam)}</span></span></div>
+  <small style="font-weight:800;color:#047857;font-size:12px;margin-top:2px">مهمة اليوم</small>
+  ${tk.map((x, i) => `<div class="etk${x.on ? ' on' : ''}"><span class="etx" data-tk="${i}" style="flex:1;${x.go ? 'cursor:pointer' : ''}">${x.t}${x.go && !x.on ? ' ‹' : ''}</span>${x.rest ? '' : `<button class="eck" data-ck="${i}" aria-pressed="${!!x.on}" aria-label="تم">${x.on ? '✓' : ''}</button>`}</div>`).join('')}</div>`;
 }
 function bindExamCard() {
   const s1 = document.getElementById('exset'); if (s1) s1.onclick = () => go('pset');
+  const s3 = document.getElementById('exset2'); if (s3) s3.onclick = () => go('pset');
   const s2 = document.getElementById('explan'); if (s2) s2.onclick = () => go('plan');
   const pl = examPlan(); if (!pl || !pl.days) return; const tk = todayTasks(pl);
   app.querySelectorAll('[data-tk]').forEach(b => { const x = tk[+b.dataset.tk]; if (x && x.go) b.onclick = x.go; });
+  app.querySelectorAll('[data-ck]').forEach(b => b.onclick = () => { const pr = P(), i = b.dataset.ck; if (!pr.tman || pr.tman.d !== gday()) pr.tman = { d: gday(), k: {} }; pr.tman.k[i] = !pr.tman.k[i]; saveUser(true); render(); });
 }
 function psetView() {
   const pr = P(), f = F(), sd = pr.sdays && pr.sdays.length ? pr.sdays.slice() : [0, 1, 2, 3, 4, 5, 6];
@@ -966,8 +984,12 @@ function homeView() {
   else if (pl) planLine = `<span class="ar" style="font-size:12px;text-align:left">⏳ باقي <b>${pl.days}</b> يوم · خطة اليوم: ${pl.doneToday}/${pl.perDay} ${pl.cur ? SEC[pl.cur.s].e : ''}</span>`;
   app.innerHTML = header(`<button class="ghost" id="out" style="align-self:flex-start;font-size:14px;min-height:40px">${U.guest ? 'Sign up · سجّل' : 'Log out'}</button>`) + `${U.guest ? `<button class="row" id="gsign" style="background:#e0f2fe;color:#0c4a6e"><span class="e">👀</span><span style="flex:1"><b class="ar" style="text-align:right">أنت داخل كضيف</b><span class="ar" style="color:#075985">تقدمك ما ينحفظ. سجّل حساب مجاني عشان نحفظ لك كل شي</span></span>›</button>` : ''}${noticeHTML()}` + `
   ${contHTML()}
-  ${examCardHTML()}
-  <section class="gar2"><button class="cust" id="gar">⚙️ ${F() ? 'خصّصي' : 'خصّص'}</button><b class="gt">زرعتي 🌱</b><div style="margin-top:22px">${gardenSVG(SEC.map((_, i) => secPct(i)), pr.plant || 'rose', pr.pot || 'clay', 124)}</div>${SEC.every((_, i) => !secPct(i)) ? `<span class="ar" style="font-size:13px;color:#047857;font-weight:700">${F() ? 'حلّي' : 'حل'} اختبارات الأقسام وتكبر زرعتك 🌱</span>` : ''}<span class="ay">﴿وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ﴾</span></section>
+  <section class="gar2 gw"><div class="gtop"><b>زرعتي 🌱</b><button class="cust" id="gar">⚙️ ${F() ? 'خصّصي' : 'خصّص'}</button></div>
+  <div style="flex:none;text-align:center;order:2">${gardenStack(SEC.map((_, i) => secPct(i)), pr.plant || 'rose', pr.pot || 'clay', U.guest ? 124 : 110)}</div>
+  ${examPartHTML()}
+  
+  <span class="ay" style="width:100%">(وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ)</span>
+  ${SEC.every((_, i) => !secPct(i)) ? `<span class="ar" style="width:100%;text-align:center;font-size:13px;color:#047857;font-weight:700">${F() ? 'حلّي' : 'حل'} اختبارات الأقسام وتكبر زرعتك 🌱</span>` : ''}</section>
   <section class="hbox"><div class="bh"><b>🚀 Start here</b><span class="ar">ابدأ من هنا</span></div>
   <button class="hsr" id="about" style="background:#0f766e;color:#fff;border:0"><span style="flex:none;width:48px;height:48px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;padding:4px"><img src="img/scfhs.jpg" alt="SCFHS logo" style="width:100%;height:auto"></span><span style="flex:1"><b>About the SNLE</b><span class="ar" style="display:block;font-size:13px;color:#ccfbf1;text-align:left">(عن اختبار الهيئة: شكله، درجاته، التسجيل فيه)</span></span>›</button>
   <div class="g2h">${gameTileHTML()}
@@ -1084,6 +1106,14 @@ const MATCH = [
  [0, 'Match the condition to the diet', 'وصّل الحالة بالنظام الغذائي', [['Celiac disease', 'Gluten-free'], ['Heart failure', 'Low sodium'], ['Phenylketonuria (PKU)', 'Low phenylalanine'], ['Chronic kidney disease', 'Low potassium & phosphorus']]],
  [1, 'Match the chest tube finding', 'وصّل ملاحظة أنبوب الصدر بمعناها', [['Tidaling in the water seal', 'Normal'], ['Continuous bubbling in the water seal', 'Air leak'], ['Tube disconnected', 'Put the end in sterile water'], ['Sudden heavy red drainage', 'Possible bleeding: notify'] ]],
 ];
+function dailyTF(d, g) {   // من 3 يناير: سؤالين صح ولا خطأ بدل التوصيل (نفسها لكل الناس في نفس اليوم)
+  const bad = /\b(not|except|all of|none of|both|neither|above|below|following)\b/i, h = hashStr('tf' + d), out = [];
+  const pool = g.filter(q => q.o && !bad.test(q.q) && q.o.every(o => o.length < 90 && !bad.test(o)));
+  [0, 2].forEach((s, i) => { const p = pool.filter(q => q.s === s); if (!p.length) return; const q = p[(h >>> (i * 5)) % p.length];
+    const truth = ((h >>> (i + 20)) & 1) === 1, wrong = q.o.map((_, k) => k).filter(k => k !== q.a), k = truth ? q.a : wrong[(h >>> (i + 24)) % wrong.length];
+    out.push({ type: 'tf', id: 'tf' + q.id, s: q.s, q: q.q + '\n➜ ' + q.o[k], qa: q.qa ? q.qa + '\n➜ ' + q.o[k] : '', o: ['True (صح) ✅', 'False (خطأ) ❌'], a: truth ? 0 : 1, x: (truth ? '' : 'The right answer: ' + q.o[q.a] + '. ') + (q.x || ''), xa: q.xa || '' }); });
+  return out;
+}
 function dailyMatch(d) {   // نفس سؤالين التوصيل لكل الناس في نفس اليوم
   const h = hashStr('match' + d), a = h % MATCH.length; let b = (h >>> 10) % MATCH.length; if (b === a) b = (b + 1) % MATCH.length;
   return [a, b].map((k, n) => { const [s, t, ta, pairs] = MATCH[k], ord = pairs.map((_, i) => i); let r = hashStr('ord' + d + 'm' + k) || 1;
@@ -1143,7 +1173,7 @@ function gameCardHTML() {
 }
 async function startGame(m) {
   if (!P().mute) sfx('beep');   // أول ضغطة تفتح الصوت في الجوال
-  const qs = await busy(m === 'lvl' ? getFile('game', META.game).then(g => shuffle(LVL_MIX.flatMap((n, s) => shuffle(g.filter(q => q.s === s)).slice(0, n)))) : dailyQs(gday()).then(a => { const mm = dailyMatch(gday()); return [a[0], a[1], mm[0], a[2], mm[1]].filter(Boolean); }), () => startGame(m));
+  const qs = await busy(m === 'lvl' ? getFile('game', META.game).then(g => shuffle(LVL_MIX.flatMap((n, s) => shuffle(g.filter(q => q.s === s)).slice(0, n)))) : dailyQs(gday()).then(async a => { if (gday() >= '2027-01-03') { const tf = dailyTF(gday(), await getFile('game', META.game)); return [a[0], tf[0], a[1], tf[1], a[2]].filter(Boolean); } const mm = dailyMatch(gday()); return [a[0], a[1], mm[0], a[2], mm[1]].filter(Boolean); }), () => startGame(m));
   if (!qs || !qs.length) return;
   game = { m, qs, i: 0, hearts: 3, res: [], picked: null, ar: false, mood: 2, t0: Date.now() };
   go('game');
@@ -1207,7 +1237,7 @@ function gameView() {
   <div class="gq${ans && !ok ? ' shake' : ''}">
     <span class="chart"><svg width="18" height="22" viewBox="0 0 18 22" aria-hidden="true"><rect x="1" y="3" width="16" height="18" rx="2" fill="#e2e8f0"/><rect x="5" y="1" width="8" height="4" rx="1" fill="#64748b"/><path d="M4 10h10M4 14h10M4 18h6" stroke="#64748b" stroke-width="1.5"/></svg>Patient chart</span>
     <span class="case">🩺 ${z.m === 'lvl' ? 'Case' : 'Today\'s case'} ${z.i + 1} · ${S.en}</span>
-    <div class="stem">${esc(q.q)}</div>
+    ${q.type === 'tf' ? `<b class="ar" style="text-align:right;color:#0f766e">صح ولا خطأ؟ <bdi dir="ltr">(True or False?)</bdi></b>` : ''}<div class="stem"${q.type === 'tf' ? ' style="white-space:pre-line"' : ''}>${esc(q.q)}</div>
     ${q.qa ? `<button class="link" id="tr" style="align-self:flex-start;font-size:13px">${z.ar ? 'Hide Arabic' : 'عربي'}</button>${z.ar ? `<div class="ar sub" style="text-align:right">(${esc(q.qa)})</div>` : ''}` : ''}
     ${q.type === 'match' ? matchHTML(z, q, ans) : q.o.map((o, k) => `<button class="gopt${ans ? (k === q.a ? ' ok' : k === z.picked ? ' no' : '') : ''}" data-k="${k}" ${ans ? 'disabled' : ''}><span class="lt">${L[k]}</span><span style="flex:1">${esc(o)}</span>${ans && k === q.a ? ' ✓' : ans && k === z.picked ? ' ✗' : ''}</button>`).join('')}
     ${ans ? `<div class="gx"><b>${ok ? '✅ ' + (f ? 'أحسنتِ! المريض تحسّن' : 'أحسنت! المريض تحسّن') : '🚨 ' + 'المريض تعب شوي، ' + (q.type === 'match' ? 'التوصيل الصح:' : 'الإجابة الصح ' + L[q.a])}</b><br>${q.type === 'match' ? matchAnswerHTML(q) : esc(q.x)}${q.xa ? `<br><span class="ar sub" style="display:block;text-align:right">(${esc(q.xa)})</span>` : ''}</div>
@@ -1302,7 +1332,7 @@ function dailyIntro() {
   const pr = P(), lb = pr.lb || { mode: 'name' }, f = F(), nmv = esc(nm());
   const opt = (m, e, en, ar) => `<button class="gopt" data-lb="${m}" aria-pressed="${lb.mode === m}" style="${lb.mode === m ? 'border-color:#0f766e;background:#ccfbf1;color:#134e4a' : ''}">${e} <b>${en}</b> <span class="ar sub">${ar}</span></button>`;
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
-  <div class="hero" style="background:linear-gradient(135deg,#0f766e,#14b8a6)"><span style="font-size:30px">🚑</span><b>Daily Challenge</b><span class="ar" style="font-size:13px;text-align:left">(5 حالات جديدة اليوم، منها سؤالين توصيل 🔗، نفسها لكل الناس. الأكثر صح والأسرع يطلع في أوائل اليوم 🏆)</span></div>
+  <div class="hero" style="background:linear-gradient(135deg,#0f766e,#14b8a6)"><span style="font-size:30px">🚑</span><b>Daily Challenge</b><span class="ar" style="font-size:13px;text-align:left">(5 حالات جديدة اليوم، منها ${gday() >= '2027-01-03' ? 'سؤالين صح ولا خطأ ✅❌' : 'سؤالين توصيل 🔗'}، نفسها لكل الناس. الأكثر صح والأسرع يطلع في أوائل اليوم 🏆)</span></div>
   <h2>Your name on the board <span class="ar sub">(اسمك في لوحة الأوائل)</span></h2>
   <div class="list">
     ${opt('name', '👤', 'Show my name', `(${nmv})`)}
@@ -1429,7 +1459,7 @@ function gardenView() {
     </div>`;
   }
   app.innerHTML = `<div class="top"><button class="link" id="bk">‹ Home</button></div>
-  <div class="garden" style="flex-direction:column;text-align:center">${gardenSVG(p, plant, pot, 210)}
+  <div class="garden" style="flex-direction:column;text-align:center">${gardenStack(p, plant, pot, 210)}
   <b style="font-size:18px">🪴 My garden · ${overall}%</b><span class="ar">${stage}</span>
   <div style="width:100%;display:flex;flex-direction:column;gap:5px">${SEC.map((S, i) => `<div class="gl" style="grid-template-columns:20px minmax(0,1fr) 90px 34px"><span>${S.e}</span><span class="ar" style="text-align:left">${['Fundamentals', 'Adult', 'Maternal-Child', 'Management'][i]} = ${BUILD[i]}</span><div class="bar sm"><i style="width:${Math.round(p[i] * 100)}%;background:${S.c}"></i></div><span>${Math.round(p[i] * 100)}%</span></div>`).join('')}</div></div>
   ${motiveHTML(dayNum() + 2)}
@@ -1438,11 +1468,16 @@ function gardenView() {
   <h2>Choose your pot <span class="ar sub">(${f ? 'اختاري' : 'اختر'} الحوض)</span></h2>
   <div class="pick">${POTS.map(x => `<button data-pot="${x.k}" aria-pressed="${pot === x.k}">${gardenSVG([1, 0, 0, 0], plant, x.k, 70)}<span class="ar">${x.ar}</span></button>`).join('')}</div>
   <h2>My exam date <span class="ar sub">(موعد اختباري)</span></h2>
-  <button class="row" id="toplan" style="background:#0f766e;color:#fff"><span class="e">📅</span><span style="flex:1"><b>${pr.exam ? 'My study plan' : 'Set your exam date'}</b><span class="ar" style="color:#ccfbf1">${pr.exam ? `(اختبارك ${fmtS(pr.exam)} · شوف خطتك وجدولك)` : `(${f ? 'حددي' : 'حدد'} موعد اختبارك ونسوي لك خطة)`}</span></span>›</button>`;
+  ${pr.exam ? `<div class="list"><button class="row" id="toplan" style="background:#0f766e;color:#fff"><span class="e">🗓️</span><span style="flex:1"><b>My study plan</b><span class="ar" style="color:#ccfbf1">(اختبارك ${fmtS(pr.exam)} · ${f ? 'شوفي' : 'شوف'} خطتك)</span></span>›</button>
+  <button class="row" id="tocal" style="background:#fce7f3;color:#831843"><span class="e">🖨️</span><span style="flex:1"><b>Download my schedule</b><span class="ar" style="color:#9d174d">(${f ? 'نزّلي' : 'نزّل'} جدولك صورة أو <bdi>PDF</bdi>)</span></span>›</button>
+  <button class="row" id="toset" style="background:var(--card);color:var(--ink);border:2px solid var(--line)"><span class="e">📅</span><span style="flex:1"><b>Change exam date or plan</b><span class="ar">(${f ? 'غيّري' : 'غيّر'} الموعد أو عدد الأسئلة أو أيام المذاكرة)</span></span>›</button></div>`
+  : `<button class="row" id="toset" style="background:#0f766e;color:#fff"><span class="e">📅</span><span style="flex:1"><b>Set your exam date</b><span class="ar" style="color:#ccfbf1">(${f ? 'حددي' : 'حدد'} موعد اختبارك ونسوي لك خطة يوم بيوم)</span></span>›</button>`}`;
   document.getElementById('bk').onclick = () => go('home');
   app.querySelectorAll('[data-plant]').forEach(b => b.onclick = () => { pr.plant = b.dataset.plant; saveUser(); render(); });
   app.querySelectorAll('[data-pot]').forEach(b => b.onclick = () => { pr.pot = b.dataset.pot; saveUser(); render(); });
-  document.getElementById('toplan').onclick = () => go(pr.exam ? 'plan' : 'pset');
+  const tp = document.getElementById('toplan'); if (tp) tp.onclick = () => go('plan');
+  const tc = document.getElementById('tocal'); if (tc) tc.onclick = () => go('pcal');
+  document.getElementById('toset').onclick = () => go('pset');
 }
 
 /* ---------- daily compilations: past months whole, current month in weeks ---------- */
