@@ -706,7 +706,7 @@ function authView() {
         if (res.error) { err.textContent = 'Wrong username or password (البيانات غلط)'; btn.disabled = false; return; }
       }
       await loadUser(res.data.user);
-      go('home'); if (/[?&]try=1/.test(location.search)) startTrial();
+      go('home'); if (/[?&]try=1/.test(location.search) && XON()) startTrial();
     } catch (e) { err.textContent = 'Connection problem, try again (مشكلة اتصال، جرب مرة ثانية)'; btn.disabled = false; console.error(e); }
   };
 }
@@ -1420,7 +1420,8 @@ function quizView() {
 let xTimer = null;
 // الشرح المتحرك: يظهر في صفحة التجربة وحساب المالك بس، لين نعتمده للكل
 const XLIVE = false;
-const XON = () => XLIVE || /beta\.html$/.test(location.pathname) || (typeof U !== 'undefined' && U && U.username === 'mostly');
+const XTEST = ['mostly','jarjarbinks','rnsam7','roro1234567','kiwinewme','hadeel','1theonetheonly','tolayan','samar469','yuni','zalmaani','njood_123456'];
+const XON = () => XLIVE || (typeof U !== 'undefined' && U && XTEST.includes(U.username));
 function xSteps(q, mode) {
   const ex = q.ex || {}, st = [], L = 'ABCD', W = k => (ex.why || {})[q._p ? q._p[k] : k];   // الخيارات مخلوطة، فنرجع لترتيبها الأصلي
   if (mode === 'q') {   // شرح السؤال نفسه بس، بدون ما نكشف الإجابة
@@ -1949,7 +1950,7 @@ function savedView() {
         db.from('site_visits').insert({ visitor: vid, logged_in: !!data.session }).then(() => {}, () => {});
       }
     } catch (e) {}
-    if (data.session) { await loadUser(data.session.user); go('home'); if (/[?&]try=1/.test(location.search)) startTrial(); return; }
+    if (data.session) { await loadUser(data.session.user); go('home'); if (/[?&]try=1/.test(location.search) && XON()) startTrial(); return; }
   } catch (e) { console.error(e); }
   go('auth', { mode: 'signup' });
 })();
