@@ -496,5 +496,49 @@
  "688": {
   "x": "Koplik spots (small white spots on the inside of the cheeks) plus a rash that starts on the face and spreads down are the classic signs of measles (rubeola). Measles spreads through very small airborne particles that stay suspended in the air and travel on air currents, so the child needs airborne precautions: a negative-pressure room with the door closed and an N95 respirator for staff. Droplet precautions are for larger droplets that fall within about 1–2 meters (e.g., influenza, mumps), and contact precautions are for spread by touch (e.g., C. difficile). Diseases that need airborne precautions: measles, chickenpox (varicella) and tuberculosis.",
   "xa": "بقع Koplik (نقاط بيضاء صغيرة داخل الخد) مع طفح يبدأ من الوجه وينزل للجسم = علامات الحصبة (Measles). الحصبة تنتقل بجزيئات صغيرة جدًا تظل معلّقة في الهواء وتنتقل معه، عشان كذا عزلها Airborne: غرفة ضغط سالب والباب مسكّر، والطاقم يلبس كمامة N95. أما Droplet فهو للرذاذ الكبير اللي يطيح خلال متر أو مترين (مثل الإنفلونزا والنكاف)، وContact للأمراض اللي تنتقل باللمس (مثل C. difficile). الأمراض اللي عزلها Airborne: الحصبة، وجدري الماء، والسل."
+ },
+ "1": {
+  "ex": {
+   "kw": [
+    [
+     "(SIADH)",
+     "SIADH = هرمون ADH زايد ← الجسم يحبس ماء"
+    ],
+    [
+     "priority",
+     "Priority = أهم شي يعالج المشكلة"
+    ]
+   ],
+   "key": "SIADH يعني الجسم يحبس الماء، فينخفض الصوديوم (dilutional hyponatremia) 💧",
+   "why": {
+    "0": "مهم، بس مراقبة وما يعالج",
+    "1": "ما له علاقة بالمرض",
+    "2": "المشكلة في الصوديوم، مو البوتاسيوم",
+    "3": "يطلّع الماء الزايد ويرفع الصوديوم"
+   },
+   "tip": "احفظها كذا:\nSIADH = الجسم غرقان بالماء ← قيّد السوائل 🚫💧\nDI = الجسم ناشف ← عوّض السوائل 💧"
+  }
+ },
+ "151": {
+  "ex": {
+   "kw": [
+    [
+     "nasogastric tube",
+     "NG tube = أنبوب من الأنف للمعدة"
+    ],
+    [
+     "low suction",
+     "Suction = نسحب عصارة المعدة (فيها حمض)"
+    ]
+   ],
+   "key": "عصارة المعدة فيها حمض HCl. لما نسحبه، الجسم يخسر حمض فيصير قلوي ⬆️",
+   "why": {
+    "0": "تصير لما نخسر قاعدة، مثل الإسهال",
+    "2": "هذي مشكلة تنفس (احتباس CO₂)",
+    "3": "تصير مع فرط التنفس",
+    "1": "خسارة حمض المعدة = الجسم يصير قلوي"
+   },
+   "tip": "احفظها كذا:\nاللي يطلع من فوق (قيء أو شفط) = قلوي ⬆️\nاللي يطلع من تحت (إسهال) = حمضي ⬇️"
+  }
  }
 }
