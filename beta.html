@@ -1699,7 +1699,7 @@ function quizView() {
 /* ---------- الشرح المتحرك لأي سؤال ---------- */
 let xTimer = null;
 // الشرح المتحرك: يظهر في صفحة التجربة وحساب المالك بس، لين نعتمده للكل
-const XLIVE = false;
+const XLIVE = true;
 const XTEST = ['mostly','jarjarbinks','rnsam7','roro1234567','kiwinewme','hadeel','1theonetheonly','tolayan','samar469','yuni','zalmaani','njood_123456'];
 const XREP = ['mslll'];   // يشوفون الشرح داخل اختبارات المتكرر ⭐ بس
 const XON = () => XLIVE || (typeof U !== 'undefined' && U && (XTEST.includes(U.username) || (XREP.includes(U.username) && !!quiz && ['rep', 'reps'].includes(quiz.kind))));
