@@ -13,8 +13,9 @@
 <meta name="apple-mobile-web-app-title" content="SNLE">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="config.js"></script>
+<script src="supabase.js"></script>
+<script>window.supabase || document.write('<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"><\/script>')</script>
+<script>window.SNLE_CONFIG = { SUPABASE_URL: 'https://mtjrsnvpqugrfzrjybjd.supabase.co', SUPABASE_KEY: 'sb_publishable_UX1EddUlz5VeFNu_jX5d_g_HQZ14biH' };</script>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#111827,#f3f4f6);--mut:light-dark(#4b5563,#a1a1aa);--line:light-dark(#e5e7eb,#2a2e36);--card:light-dark(#f3f4f6,#1b1e25)}
 *{box-sizing:border-box;min-width:0}
@@ -355,9 +356,12 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 
 const cfg = window.SNLE_CONFIG || {};
 if (!window.supabase || !cfg.SUPABASE_URL || cfg.SUPABASE_URL.startsWith('PASTE')) {
-  app.innerHTML = '<div class="warn ar">⚠️ الموقع يحتاج إعداد: افتح ملف <b>config.js</b> والصق رابط Supabase والمفتاح.</div>';
+  app.innerHTML = '<div class="warn ar">📶 النت ضعيف والموقع ما كمل تحميله.<br><button class="btn ar" style="margin-top:12px" onclick="location.reload()">حاول مرة ثانية 🔄</button></div>';
+  let tried = 1; try { tried = +sessionStorage.getItem('snle-rl') || 0; sessionStorage.setItem('snle-rl', tried + 1); } catch (e) {}
+  if (tried < 2) setTimeout(() => location.reload(), 2500);
   throw new Error('Missing Supabase config');
 }
+try { sessionStorage.removeItem('snle-rl'); } catch (e) {}
 const db = window.supabase.createClient(cfg.SUPABASE_URL, cfg.SUPABASE_KEY);
 
 /* ---------- theme (لون الموقع) ---------- */
